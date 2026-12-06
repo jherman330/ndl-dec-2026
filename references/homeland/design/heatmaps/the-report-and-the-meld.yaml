@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 1 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/the-report-and-the-meld
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/the-report-and-the-meld
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-01#p68-p77
+  rationale: Report, catch, lie, and ritual happen in very little space. Successive turns, almost no dwell.
+- dimension: action_intensity
+  value: 2
+  confidence: high
+  locator: references/homeland/source/chapter-01#p75-p77
+  rationale: Kneeling and a hand on a forehead. The body is ceremonial.
+- dimension: dramatic_tension
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-01#p72-p74
+  rationale: The sisters are no longer the threat. The threat is a thought he has already had, in front of women who can read it.
+- dimension: emotional_intensity
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p72-p74
+  rationale: The chuckle dies into hurry, then a small easier breath. Feeling spikes and is contained.
+- dimension: character_development
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-01#p72-p73
+  rationale: He gives up the relish and chooses concealment. That is a shift in what he will risk.
+- dimension: worldbuilding
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p72-p76
+  rationale: Mind-reading and the meld are introduced at the moment they endanger him and then bind him.
+- dimension: mystery_and_intrigue
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-01#p72-p74
+  rationale: The return home had little mystery. This scene hides the zenith timing from the room while the reader keeps it.
+- dimension: stakes
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-01#p72-p73
+  rationale: Insubordination discovered here would cost him standing or his life, inside the larger war.
+- dimension: humor_and_levity
+  value: 2
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p72-p72
+  rationale: The chuckle is the mistake, not a comic beat.
+- dimension: narrative_progression
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-01#p75-p77
+  rationale: Information becomes mobilization. The house leaves planning.
+objective_metrics:
+  word_count: 234
+  dialogue_ratio_estimate: 0.286
+  beat_count: 3

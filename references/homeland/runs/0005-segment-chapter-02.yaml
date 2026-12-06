@@ -1,0 +1,23 @@
+# Checkpoint for the Chapter 2 segmentation.
+id: references/homeland/runs/0005-segment-chapter-02
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-02
+status: completed
+inputs:
+  - references/homeland/source/chapter-02
+outputs:
+  - references/homeland/design/scenes/march-on-house-devir
+  - references/homeland/design/scenes/two-circles-of-eight
+  - references/homeland/design/scenes/the-fence-comes-down
+  - references/homeland/design/scenes/zaknafein-drops-to-the-terrace
+  - references/homeland/design/scenes/the-birth-spell
+  - references/homeland/design/scenes/daylight-in-the-chapel
+  - references/homeland/design/scenes/dinin-kills-nalfein
+  - references/homeland/design/scenes/the-knife-stayed
+  - references/homeland/design/scenes/cleanup-of-house-devir
+  - references/homeland/design/scenes/zaknafein-asks-the-city
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because the full Chapter 2 pass was requested.

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Biography",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "name", "kind", "status"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "bio" },
+    "work": { "type": "string" },
+    "name": { "type": "string" },
+    "kind": { "enum": ["character", "monster"] },
+    "monster_scope": { "enum": ["kind", "individual"] },
+    "species_id": { "type": "string" },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
+    "motivation": { "type": "string" },
+    "abilities": { "type": "array", "items": { "type": "string" } },
+    "limitations": { "type": "array", "items": { "type": "string" } },
+    "facts": { "type": "array", "items": { "$ref": "#/$defs/claim" } },
+    "interpretations": { "type": "array", "items": { "$ref": "#/$defs/claim" } }
+  },
+  "$defs": {
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["statement", "confidence"],
+      "properties": {
+        "statement": { "type": "string" },
+        "confidence": { "enum": ["observed", "inferred"] },
+        "sources": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

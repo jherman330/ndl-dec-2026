@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sequence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "status", "origin", "confidence", "order", "objective"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "sequence" },
+    "work": { "type": "string" },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
+    "origin": { "enum": ["extracted", "authored"] },
+    "confidence": { "enum": ["observed", "inferred"] },
+    "order": { "type": "integer", "minimum": 1 },
+    "act_id": { "type": ["string", "null"] },
+    "objective": { "type": "string" },
+    "scene_ids": { "type": "array", "items": { "type": "string" } }
+  }
+}

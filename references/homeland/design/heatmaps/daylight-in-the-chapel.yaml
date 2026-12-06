@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 2 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/daylight-in-the-chapel
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/daylight-in-the-chapel
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-02#p48-p51
+  rationale: Entrance, pellet, and the tongue follow in four paragraphs with no dwell.
+- dimension: action_intensity
+  value: 9
+  confidence: high
+  locator: references/homeland/source/chapter-02#p49-p51
+  rationale: The birth was a spell. This room is a sword, a whip, and a blinding light, and the killing is the whole scene.
+- dimension: dramatic_tension
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-02#p51-p51
+  rationale: One recovered voice starts a spell. That is an immediate cost, ended by the whip.
+- dimension: emotional_intensity
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p50-p51
+  rationale: He smiles every time the sword bites. Pleasure is the tone of the slaughter.
+- dimension: character_development
+  value: 4
+  confidence: high
+  locator: references/homeland/source/chapter-02#p50-p50
+  rationale: The pleasure matches the man who wanted the clerics. He does not turn.
+- dimension: worldbuilding
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p49-p50
+  rationale: Daylight as a weapon against heat-sight is one fact used at full strength.
+- dimension: mystery_and_intrigue
+  value: 2
+  confidence: high
+  locator: references/homeland/source/chapter-02#p48-p51
+  rationale: The tools are revealed by being used. Little is withheld.
+- dimension: stakes
+  value: 9
+  confidence: high
+  locator: references/homeland/source/chapter-02#p51-p51
+  rationale: Ginafae's voice is the accusation that could destroy Do'Urden. He removes it.
+- dimension: humor_and_levity
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p48-p48
+  rationale: Quite a kick is one dry joke at the threshold, then the work is grim.
+- dimension: narrative_progression
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-02#p51-p51
+  rationale: The matron of the fourth house is silenced. The legal danger is cut mid-spell.
+objective_metrics:
+  word_count: 223
+  dialogue_ratio_estimate: 0.018
+  beat_count: 3

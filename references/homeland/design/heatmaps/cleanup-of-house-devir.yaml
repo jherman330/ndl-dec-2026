@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 2 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/cleanup-of-house-devir
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/cleanup-of-house-devir
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-02#p76-p85
+  rationale: The walk, the cubby, the lie, and the exit each turn. The zombie passage is allowed to linger.
+- dimension: action_intensity
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p79-p80
+  rationale: Soldiers kill the children. Zak does not fight. The violence is heard at the edge of a walk.
+- dimension: dramatic_tension
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p79-p83
+  rationale: The cubby is a death sentence, and Dinin's smile is an alibi Zak cannot accept.
+- dimension: emotional_intensity
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-02#p77-p83
+  rationale: The shudder, the run, and the suspicion dominate. Pleasure from the chapel does not survive this hallway.
+- dimension: character_development
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p80-p83
+  rationale: Running from the children shows a limit. Suspecting Dinin adds a belief he did not have an hour ago.
+- dimension: worldbuilding
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p76-p85
+  rationale: Zombies, resurrection as labor, the noble-child rule, and a disposable patron are the cleanup's system.
+- dimension: mystery_and_intrigue
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-02#p81-p83
+  rationale: The reader knows the killer. The open question is whether Zak will keep the doubt unspoken.
+- dimension: stakes
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-02#p79-p79
+  rationale: Those children are the last nobles whose survival could accuse the house.
+- dimension: humor_and_levity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-02#p76-p85
+  rationale: Dinin's smile is not levity for the scene. Zak's reaction strips it.
+- dimension: narrative_progression
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-02#p76-p83
+  rationale: The naming scene opened a new phase. This one closes the crime and plants a doubt. The war is not redirected.
+objective_metrics:
+  word_count: 565
+  dialogue_ratio_estimate: 0.073
+  beat_count: 4

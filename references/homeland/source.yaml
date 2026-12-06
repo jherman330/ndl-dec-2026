@@ -1,0 +1,10 @@
+# Source file pointer. Paragraph text is not stored.
+id: references/homeland/source
+type: source
+work: references/homeland/work
+format: fb2
+local_path: Homeland -- Salvatore, Robert Anthony -- Dark Elf Trilogy 1, 0 -- 3514b91a2d0099ada5659436f22684ad -- Anna’s Archive.fb2
+byte_length: 603409
+sha256: 6380756a72d7ff6c33a29fc5504ed5776332acf9adbc2a645659b0661734c027
+prose_in_repo: false
+status: draft

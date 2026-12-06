@@ -1,0 +1,63 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/the-hunett-bargain
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/the-hunett-bargain
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-03#p77-p107
+  rationale: Motive, alibi, counterplan, and mutual threat are successive pieces of talk.
+- dimension: action_intensity
+  value: 2
+  confidence: high
+  locator: references/homeland/source/chapter-03#p83-p101
+  rationale: He fingers a dart and kicks a corpse. The scene is the bargain.
+- dimension: dramatic_tension
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-03#p91-p106
+  rationale: The shot remains available while each clause of the deal includes a later murder.
+- dimension: emotional_intensity
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p87-p92
+  rationale: Masoj's old rage and Alton's humiliation are clear and then put to use.
+- dimension: character_development
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-03#p100-p106
+  rationale: Alton invents a survival that erases him. That is a new tactic, not yet a purpose.
+- dimension: worldbuilding
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-03#p78-p89
+  rationale: House numbers, early noble apprenticeship, and unquestioned student-master killings are the currency of the talk.
+- dimension: mystery_and_intrigue
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p100-p105
+  rationale: The plan is open to both of them and hidden from the school. Each still plans a betrayal.
+- dimension: stakes
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-03#p94-p106
+  rationale: A life, a place in Sorcere, and the protection of a fifth house are the trade.
+- dimension: humor_and_levity
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p92-p92
+  rationale: The bow to a house worth not mentioning is one sarcastic beat.
+- dimension: narrative_progression
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-03#p100-p107
+  rationale: The last DeVir agrees to disappear into the man sent to kill him.
+objective_metrics:
+  word_count: 677
+  dialogue_ratio_estimate: 0.607
+  beat_count: 4

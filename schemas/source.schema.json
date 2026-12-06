@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Source",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "format", "local_path", "byte_length", "sha256", "prose_in_repo", "status"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "source" },
+    "work": { "type": "string" },
+    "format": { "enum": ["fb2"] },
+    "local_path": { "type": "string" },
+    "byte_length": { "type": "integer", "minimum": 1 },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "prose_in_repo": { "const": false },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Outline",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "source", "prose_included", "status", "parts"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "outline" },
+    "work": { "type": "string" },
+    "source": { "type": "string" },
+    "prose_included": { "const": false },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
+    "parts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "order", "title", "locator", "paragraph_count", "word_count", "sections"],
+        "properties": {
+          "id": { "type": "string" },
+          "order": { "type": "integer", "minimum": 1 },
+          "title": { "type": "string" },
+          "locator": { "type": "string" },
+          "paragraph_count": { "type": "integer", "minimum": 0 },
+          "word_count": { "type": "integer", "minimum": 0 },
+          "sections": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["id", "kind", "order", "title", "locator", "paragraph_count", "word_count"],
+              "properties": {
+                "id": { "type": "string" },
+                "kind": { "enum": ["chapter", "epigraph"] },
+                "order": { "type": "integer", "minimum": 1 },
+                "book_order": { "type": ["integer", "null"] },
+                "title": { "type": "string" },
+                "locator": { "type": "string" },
+                "paragraph_count": { "type": "integer", "minimum": 0 },
+                "word_count": { "type": "integer", "minimum": 0 }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

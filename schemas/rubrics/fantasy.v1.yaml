@@ -1,0 +1,55 @@
+id: fantasy.v1
+scale: "Integers 0 through 10. Anchors at 0, 5, and 10. Scores between anchors interpolate."
+meaning: "A score measures how strongly the dimension is present in the scene. A high score is not a quality grade. A low score can be the intended craft choice. The rationale says what that level does for the reader."
+dimensions:
+  - id: pacing
+    anchors:
+      0: "Situation, information, and relationships do not move."
+      5: "One clear turn and steady forward motion."
+      10: "Successive turns with little dwell."
+  - id: action_intensity
+    anchors:
+      0: "No physical exertion, chase, or violence."
+      5: "A brief clash or a stretch of physical movement."
+      10: "Physical conflict or exertion dominates the scene."
+  - id: dramatic_tension
+    anchors:
+      0: "No meaningful pressure or uncertainty."
+      5: "A want is visibly opposed."
+      10: "An immediate, costly outcome presses through the scene."
+  - id: emotional_intensity
+    anchors:
+      0: "Affect is flat or unshown."
+      5: "One recognizable feeling changes the moment."
+      10: "Feeling dominates attention and consequences."
+  - id: character_development
+    anchors:
+      0: "People act and remain unchanged."
+      5: "A belief, bond, or intention shifts."
+      10: "The scene turns who someone is or what they will do next."
+  - id: worldbuilding
+    anchors:
+      0: "No new rule, place, custom, or history."
+      5: "One or two new facts that change understanding."
+      10: "Teaching the world is the scene's main work."
+  - id: mystery_and_intrigue
+    anchors:
+      0: "No open question."
+      5: "One question is planted or pressed."
+      10: "Withholding or revelation drives the scene."
+  - id: stakes
+    anchors:
+      0: "Nothing meaningful can be lost or gained."
+      5: "A concrete personal or local cost is in play."
+      10: "Life, identity, station, or an irreversible cost is immediate."
+  - id: humor_and_levity
+    anchors:
+      0: "No lightness, irony, or play."
+      5: "One distinct lighter beat."
+      10: "Humor carries the scene."
+  - id: narrative_progression
+    anchors:
+      0: "Plot state is unchanged."
+      5: "One thread moves."
+      10: "The story enters a new phase."
+evidence: "Each score records a rationale, a locator of the form <chapter-id>#p<start>-p<end>, and confidence high, medium, or low. A score with no locator is invalid."

@@ -1,0 +1,63 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/house-devir-is-no-more
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/house-devir-is-no-more
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-03#p32-p51
+  rationale: Web, false motive, true news, and the refused name turn in sequence. The web is allowed a little dwell.
+- dimension: action_intensity
+  value: 3
+  confidence: high
+  locator: references/homeland/source/chapter-03#p34-p36
+  rationale: The spell holds him. He struggles and cannot rise. It is restraint, not a fight.
+- dimension: dramatic_tension
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-03#p44-p51
+  rationale: The house is announced dead and the killing spell is raised again with the name withheld.
+- dimension: emotional_intensity
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-03#p44-p51
+  rationale: Horror pleases the master. Alton's collapse is the feeling of the news.
+- dimension: character_development
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p41-p45
+  rationale: Rank-pride fails. He has not yet chosen what to do with the ruin.
+- dimension: worldbuilding
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p41-p44
+  rationale: A matron's power to investigate is invoked and then made useless by the house's erasure.
+- dimension: mystery_and_intrigue
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-03#p47-p51
+  rationale: He asks the one question the reader can answer, and the master agrees, then refuses.
+- dimension: stakes
+  value: 9
+  confidence: high
+  locator: references/homeland/source/chapter-03#p46-p51
+  rationale: The last DeVir will die without a target unless the name is spoken.
+- dimension: humor_and_levity
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p37-p42
+  rationale: Killing him for the mirror is a nasty joke inside the worse news.
+- dimension: narrative_progression
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-03#p44-p51
+  rationale: The victim learns the outcome of the raid and not its author.
+objective_metrics:
+  word_count: 550
+  dialogue_ratio_estimate: 0.344
+  beat_count: 3

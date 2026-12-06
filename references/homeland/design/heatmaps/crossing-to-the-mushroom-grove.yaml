@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 1 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/crossing-to-the-mushroom-grove
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/crossing-to-the-mushroom-grove
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p34-p43
+  rationale: Travel is steady until the bugbears, then a short burst, then a rule. One clear turn inside a crossing.
+- dimension: action_intensity
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p39-p41
+  rationale: The alley had no clash. Here he charges and blinds four bugbears. It is brief, and it is physical.
+- dimension: dramatic_tension
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-01#p39-p43
+  rationale: Pride is opposed by the order to stay unseen. The opposition is real and small.
+- dimension: emotional_intensity
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-01#p39-p41
+  rationale: Insult and satisfaction change the moment, then calculation replaces them.
+- dimension: character_development
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p42-p43
+  rationale: The cautious rider of the opening chooses display. Rank envy has shifted his tactics.
+- dimension: worldbuilding
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-01#p34-p38
+  rationale: Slaves, rothe, noble markers, and the count of houses are delivered as the way the street works.
+- dimension: mystery_and_intrigue
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p42-p43
+  rationale: The grove is forbidden and still ahead. The question is present and not pressed hard.
+- dimension: stakes
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-01#p41-p43
+  rationale: Being caught near the grove would tie the house to the attack. The bugbears themselves are not the cost.
+- dimension: humor_and_levity
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p40-p41
+  rationale: The blinded stumble is played for his amusement. It is one lighter, mean beat, not the scene's carrier.
+- dimension: narrative_progression
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-01#p34-p43
+  rationale: He changes entrances and moves toward the target. The plot's terms do not change.
+objective_metrics:
+  word_count: 598
+  dialogue_ratio_estimate: 0.015
+  beat_count: 4

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Thread",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "thread_kind", "title", "status"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "thread" },
+    "work": { "type": "string" },
+    "thread_kind": { "enum": ["plot", "mystery", "arc", "foreshadow"] },
+    "title": { "type": "string" },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
+    "summary": { "type": "string" },
+    "setup_id": { "type": "string" },
+    "payoff_id": { "type": "string" },
+    "scene_ids": { "type": "array", "items": { "type": "string" } },
+    "bio_ids": { "type": "array", "items": { "type": "string" } }
+  }
+}

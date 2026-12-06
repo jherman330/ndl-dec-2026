@@ -1,0 +1,21 @@
+# Checkpoint for chapter-03 / segment-chapter.
+id: references/homeland/runs/0009-segment-chapter-chapter-03
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-03
+status: completed
+inputs:
+  - references/homeland/source/chapter-03
+outputs:
+  - references/homeland/design/scenes/alton-is-summoned
+  - references/homeland/design/scenes/alton-charges-the-mirror
+  - references/homeland/design/scenes/the-eyes-of-the-child
+  - references/homeland/design/scenes/house-devir-is-no-more
+  - references/homeland/design/scenes/masoj-looses-the-dart
+  - references/homeland/design/scenes/purple-in-both-worlds
+  - references/homeland/design/scenes/the-hunett-bargain
+  - references/homeland/design/scenes/get-the-acid
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because the next three chapters were requested together.

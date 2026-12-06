@@ -1,0 +1,63 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ninth-house-and-the-warning
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ninth-house-and-the-warning
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-04#p56-p68
+  rationale: The erasure, the rank, the doctrine, and the silent ride home. The unshown two hours are a gap the chapter admits.
+- dimension: action_intensity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-04#p56-p68
+  rationale: Talk and a departure. The compound does the moving.
+- dimension: dramatic_tension
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-04#p64-p68
+  rationale: Praise and a cap on ambition occupy the same audience. The smile is gone on the way out.
+- dimension: emotional_intensity
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-04#p61-p68
+  rationale: Brightness, offense, enjoyment, and the final unsmiling ride.
+- dimension: character_development
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p61-p68
+  rationale: She decides Lloth shares the pleasure, then leaves carrying the limit. The ambition is checked, not removed.
+- dimension: worldbuilding
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-04#p57-p66
+  rationale: A house that never existed, the council's real weakness, and Lloth's preference for rivals are the lesson.
+- dimension: mystery_and_intrigue
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p61-p61
+  rationale: Whether Lloth is actually pleased is Malice's inference from Baenre's mood.
+- dimension: stakes
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-04#p59-p68
+  rationale: Eighth house and the council are one step away, and wanting them too openly is the danger she is shown.
+- dimension: humor_and_levity
+  value: 2
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p62-p64
+  rationale: Meddling old females is Baenre's own dry joke.
+- dimension: narrative_progression
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-04#p58-p68
+  rationale: Ninth house is spoken by the first matron, and the raid's reward is paired with a ceiling.
+objective_metrics:
+  word_count: 483
+  dialogue_ratio_estimate: 0.28
+  beat_count: 3

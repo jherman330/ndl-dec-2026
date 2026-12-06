@@ -1,0 +1,63 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/the-baenre-disk
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/the-baenre-disk
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-04#p1-p19
+  rationale: Identification, fear, argument, and departure move in order. The family's objections repeat.
+- dimension: action_intensity
+  value: 2
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p3-p15
+  rationale: Levitation and a robe grabbed. No violence.
+- dimension: dramatic_tension
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-04#p7-p10
+  rationale: A call from the first house may mean the council has enough evidence to act.
+- dimension: emotional_intensity
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p6-p11
+  rationale: Shared dread, Malice's annoyance, and Rizzen's selfish fear are all readable.
+- dimension: character_development
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p15-p15
+  rationale: She rejects advice because she is matron. That confirms her, and Zak's partial obedience is a small separate choice.
+- dimension: worldbuilding
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p7-p9
+  rationale: An open summons and the claim that even Baenre must respect the city's tenets are the rules in play.
+- dimension: mystery_and_intrigue
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-04#p7-p8
+  rationale: Whether the evidence forces the council is the question the scene names and does not answer.
+- dimension: stakes
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-04#p7-p10
+  rationale: Punishment of the house, or Malice's death and Briza's inheritance, sit under a blue disk.
+- dimension: humor_and_levity
+  value: 2
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p16-p16
+  rationale: Zak nearly snickers at her wording. One private flicker.
+- dimension: narrative_progression
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-04#p18-p19
+  rationale: The raid meets Baenre's attention, and Malice goes to it alone.
+objective_metrics:
+  word_count: 802
+  dialogue_ratio_estimate: 0.287
+  beat_count: 4

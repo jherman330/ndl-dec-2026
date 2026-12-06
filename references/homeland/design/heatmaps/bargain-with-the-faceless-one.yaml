@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 1 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/bargain-with-the-faceless-one
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/bargain-with-the-faceless-one
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-01#p19-p33
+  rationale: Password, insult, price, and a changed death follow with little dwell. Each speech turns the bargain.
+- dimension: action_intensity
+  value: 2
+  confidence: high
+  locator: references/homeland/source/chapter-01#p22-p27
+  rationale: A man kneels. There is no fight. The body is used for rank, not combat.
+- dimension: dramatic_tension
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-01#p24-p33
+  rationale: The overlook only promised deaths. Here a named boy is sold for a face, and the wizard's fear is in the room.
+- dimension: emotional_intensity
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p27-p33
+  rationale: Fear, temper, and relish are all active. Relish is what Dinin leaves with.
+- dimension: character_development
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p30-p33
+  rationale: He stops being a courier and edits his mother's cruelty. The intention he will act on has shifted.
+- dimension: worldbuilding
+  value: 6
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p23-p28
+  rationale: Hand-code, rank, and potions matter because they are the bargain's tools, not because the scene stops to teach.
+- dimension: mystery_and_intrigue
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-01#p28-p33
+  rationale: The target is named and a second secret, the altered hour, is opened.
+- dimension: stakes
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-01#p28-p33
+  rationale: A life, a ruined face, and the timing of a house war are on the table together.
+- dimension: humor_and_levity
+  value: 2
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p30-p33
+  rationale: The grin is nasty amusement, not a lighter beat. It does not carry the scene.
+- dimension: narrative_progression
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-01#p28-p33
+  rationale: The unknown battle becomes a house, a victim, and a discrepancy. That is a new phase of the plot.
+objective_metrics:
+  word_count: 522
+  dialogue_ratio_estimate: 0.199
+  beat_count: 4

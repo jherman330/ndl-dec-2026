@@ -1,0 +1,18 @@
+# Checkpoint for chapter-05 / segment-chapter.
+id: references/homeland/runs/0017-segment-chapter-chapter-05
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-05
+status: completed
+inputs:
+  - references/homeland/source/chapter-05
+outputs:
+  - references/homeland/design/scenes/five-years-of-weaning
+  - references/homeland/design/scenes/will-yourself-up
+  - references/homeland/design/scenes/a-little-inspiration
+  - references/homeland/design/scenes/what-more-could-he-become
+  - references/homeland/design/scenes/cry-for-a-faerie
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because the next three chapters were requested together.

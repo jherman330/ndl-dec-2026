@@ -1,0 +1,18 @@
+---
+description: Narrative Data Layer rules for study files, ids, and context
+alwaysApply: true
+---
+
+# NDL
+
+Read `AGENTS.md` before adding roots, schemas, or skills.
+
+Study files under `references/` keep real names, bios, and scores. Original fiction under `works/` and `worlds/` does not cast those characters. The novel text stays gitignored.
+
+Artifact `id` is the repo-relative path without the extension, with forward slashes. Link artifacts by id.
+
+Open only the files named by the active skill. Do not load a whole book.
+
+Do not edit an approved body without setting `status` back to `draft` and listing dependents. Evaluation skills write a new file and do not revise the subject in that run.
+
+`ndl outline` and `ndl index` outputs are generated. Do not hand-edit them.

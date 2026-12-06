@@ -1,0 +1,63 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/get-the-acid
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/get-the-acid
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-03#p108-p123
+  rationale: The statue, the acid, the offered death, and the repeated demand each turn.
+- dimension: action_intensity
+  value: 2
+  confidence: high
+  locator: references/homeland/source/chapter-03#p119-p120
+  rationale: A crossbow is raised and lowered. The acid is still offstage.
+- dimension: dramatic_tension
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-03#p117-p122
+  rationale: The kinder choice is a poisoned dart. The web will hold him for the burn.
+- dimension: emotional_intensity
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-03#p120-p123
+  rationale: Panic, wrath, and Masoj's near-fear dominate the ending.
+- dimension: character_development
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-03#p122-p123
+  rationale: The bargain was a tactic. Naming revenge, and smiling while he demands the acid, gives him a direction he did not speak before.
+- dimension: worldbuilding
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p110-p112
+  rationale: The panther figurine is one payment from a lower plane, claimed and pocketed.
+- dimension: mystery_and_intrigue
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p122-p122
+  rationale: Revenge is named and the house to revenge upon is still unknown.
+- dimension: stakes
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-03#p117-p123
+  rationale: His face is the price of a life that now has a stated purpose.
+- dimension: humor_and_levity
+  value: 2
+  confidence: low
+  locator: references/homeland/source/chapter-03#p119-p121
+  rationale: The teasing is cruel rather than light.
+- dimension: narrative_progression
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-03#p122-p123
+  rationale: He commits to living as the Faceless One in order to hunt.
+objective_metrics:
+  word_count: 491
+  dialogue_ratio_estimate: 0.385
+  beat_count: 4

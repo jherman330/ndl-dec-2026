@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 2 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/zaknafein-asks-the-city
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/zaknafein-asks-the-city
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 4
+  confidence: high
+  locator: references/homeland/source/chapter-02#p86-p95
+  rationale: The procession is watched, then the scene sits. One shout is the only turn.
+- dimension: action_intensity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-02#p89-p95
+  rationale: He sits, speaks, and stands. The army's march is leaving without a new clash.
+- dimension: dramatic_tension
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p90-p94
+  rationale: Witnesses could kill him for the words. No one answers, so the pressure stays possible rather than immediate.
+- dimension: emotional_intensity
+  value: 10
+  confidence: high
+  locator: references/homeland/source/chapter-02#p90-p95
+  rationale: The lament and the yell are the scene. Rage, hopelessness, and a bleak comfort take all of the attention.
+- dimension: character_development
+  value: 6
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p90-p94
+  rationale: The narration calls the disclaimer old. The new act is shouting it where the powerful quarter might hear. The belief does not change. The exposure does.
+- dimension: worldbuilding
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p86-p88
+  rationale: Defectors, new identities, and loyalty-as-survival are one block of aftermath, not the scene's main work.
+- dimension: mystery_and_intrigue
+  value: 3
+  confidence: low
+  locator: references/homeland/source/chapter-02#p91-p93
+  rationale: The speech is damaged in the source, so what he holds dear is unclear. The yell itself is plain.
+- dimension: stakes
+  value: 6
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p90-p94
+  rationale: His life is in play if he is heard. The house war is no longer the stake.
+- dimension: humor_and_levity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-02#p86-p95
+  rationale: No joke. The whip's comfort is grim.
+- dimension: narrative_progression
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p93-p95
+  rationale: The raid is finished, and the opposition inside the winning house has been said aloud.
+objective_metrics:
+  word_count: 527
+  dialogue_ratio_estimate: 0.156
+  beat_count: 4

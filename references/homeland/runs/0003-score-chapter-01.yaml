@@ -1,0 +1,23 @@
+# Checkpoint for the Chapter 1 observed heatmaps.
+id: references/homeland/runs/0003-score-chapter-01
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-01
+status: completed
+inputs:
+  - references/homeland/source/chapter-01
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/dinin-rides-to-the-academy
+  - references/homeland/design/heatmaps/view-from-tier-breche
+  - references/homeland/design/heatmaps/bargain-with-the-faceless-one
+  - references/homeland/design/heatmaps/crossing-to-the-mushroom-grove
+  - references/homeland/design/heatmaps/house-devir-from-the-grove
+  - references/homeland/design/heatmaps/council-in-the-chapel
+  - references/homeland/design/heatmaps/dinin-returns-to-house-do-urden
+  - references/homeland/design/heatmaps/the-report-and-the-meld
+  - references/homeland/design/heatmaps/zaknafein-leaves-the-balcony
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

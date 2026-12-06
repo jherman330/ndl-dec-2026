@@ -1,0 +1,63 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/will-yourself-up
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/will-yourself-up
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-05#p6-p17
+  rationale: Command, explanation, a brief rise, and repeated falls. The failures are the motion.
+- dimension: action_intensity
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-05#p13-p17
+  rationale: The summary had no body in motion. Here he rises, collapses, and drops from nearly ten feet, then gets up. It is a stretch of physical attempt, not a fight.
+- dimension: dramatic_tension
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-05#p14-p17
+  rationale: The whip is reached for, and the next fall could injure him. He continues.
+- dimension: emotional_intensity
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-05#p13-p17
+  rationale: Amazement, self-blame, and her flinch at the drop are the feeling.
+- dimension: character_development
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p16-p17
+  rationale: She judges his mind equal to the females of the house. That is a new estimate, and his stubbornness is shown rather than changed.
+- dimension: worldbuilding
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-05#p10-p11
+  rationale: The emblem, the difficulty of levitation, and the house's repeated use of it are the lesson.
+- dimension: mystery_and_intrigue
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p10-p11
+  rationale: Whether a child under ten can do it is the only question, and it begins to be answered.
+- dimension: stakes
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-05#p14-p17
+  rationale: A beating and a serious fall are immediate. Her experiment on a boy this young is the other cost.
+- dimension: humor_and_levity
+  value: 2
+  confidence: low
+  locator: references/homeland/source/chapter-05#p13-p13
+  rationale: The smile before the tumble is a flicker of play, then it is punished by the fall.
+- dimension: narrative_progression
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-05#p16-p17
+  rationale: The child is no longer only a summary. A capacity and a refusal are on the page.
+objective_metrics:
+  word_count: 609
+  dialogue_ratio_estimate: 0.13
+  beat_count: 3

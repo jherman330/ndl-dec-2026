@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Book",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "role", "title", "status", "cast_policy"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "type": { "const": "book" },
+    "role": { "enum": ["reference", "original"] },
+    "title": { "type": "string" },
+    "author": { "type": "string" },
+    "series": { "type": "string" },
+    "series_order": { "type": "integer", "minimum": 1 },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
+    "cast_policy": { "enum": ["study-only", "original-cast"] },
+    "study": { "type": "string" }
+  }
+}

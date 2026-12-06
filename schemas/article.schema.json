@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Knowledge article",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "subtype", "title", "status"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "article" },
+    "work": { "type": "string" },
+    "subtype": { "enum": ["location", "faction", "culture", "magic", "artifact", "history", "other"] },
+    "title": { "type": "string" },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["statement", "confidence"],
+        "properties": {
+          "statement": { "type": "string" },
+          "confidence": { "enum": ["observed", "inferred"] },
+          "sources": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "interpretations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["statement", "confidence"],
+        "properties": {
+          "statement": { "type": "string" },
+          "confidence": { "enum": ["observed", "inferred"] },
+          "sources": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

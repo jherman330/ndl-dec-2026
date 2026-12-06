@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Technique pattern",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "title", "technique", "how_used", "cites", "status"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "pattern" },
+    "work": { "type": "string" },
+    "title": { "type": "string" },
+    "technique": { "type": "string" },
+    "how_used": { "type": "string" },
+    "cites": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] }
+  }
+}

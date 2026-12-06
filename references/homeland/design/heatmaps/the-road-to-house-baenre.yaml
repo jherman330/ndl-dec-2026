@@ -1,0 +1,63 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/the-road-to-house-baenre
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/the-road-to-house-baenre
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-04#p20-p28
+  rationale: The escort and the compound are one approach. Description holds the middle.
+- dimension: action_intensity
+  value: 2
+  confidence: high
+  locator: references/homeland/source/chapter-04#p20-p27
+  rationale: A procession and a gate that opens. No clash.
+- dimension: dramatic_tension
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p20-p21
+  rationale: Personal danger was the disk's question. Here safety is displayed, and the pressure is status.
+- dimension: emotional_intensity
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p23-p28
+  rationale: A private hope for such power, covered by performed indifference.
+- dimension: character_development
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p23-p23
+  rationale: The wish is admitted and not acted on.
+- dimension: worldbuilding
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-04#p24-p27
+  rationale: The disk scene only named Baenre. This ride's work is the compound, the daughters, the open insignia, and the web that holds until the matron wills it free.
+- dimension: mystery_and_intrigue
+  value: 3
+  confidence: low
+  locator: references/homeland/source/chapter-04#p26-p26
+  rationale: The fence's divine origin is a thing some say. It is not pressed.
+- dimension: stakes
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p23-p23
+  rationale: The immediate cost is no longer her life. The stake is how large her ambition looks beside this house.
+- dimension: humor_and_levity
+  value: 2
+  confidence: low
+  locator: references/homeland/source/chapter-04#p23-p28
+  rationale: Rolling her eyes is a small refusal of awe, not comedy.
+- dimension: narrative_progression
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p27-p28
+  rationale: She arrives inside the fence. The meeting has not started.
+objective_metrics:
+  word_count: 449
+  dialogue_ratio_estimate: 0.007
+  beat_count: 2

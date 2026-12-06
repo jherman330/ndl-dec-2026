@@ -1,0 +1,22 @@
+# Checkpoint for chapter-03 / score-scene.
+id: references/homeland/runs/0011-score-scene-chapter-03
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-03
+status: completed
+inputs:
+  - references/homeland/source/chapter-03
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/alton-is-summoned
+  - references/homeland/design/heatmaps/alton-charges-the-mirror
+  - references/homeland/design/heatmaps/the-eyes-of-the-child
+  - references/homeland/design/heatmaps/house-devir-is-no-more
+  - references/homeland/design/heatmaps/masoj-looses-the-dart
+  - references/homeland/design/heatmaps/purple-in-both-worlds
+  - references/homeland/design/heatmaps/the-hunett-bargain
+  - references/homeland/design/heatmaps/get-the-acid
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

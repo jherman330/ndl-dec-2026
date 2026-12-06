@@ -1,0 +1,63 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/five-years-of-weaning
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/five-years-of-weaning
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 4
+  confidence: high
+  locator: references/homeland/source/chapter-05#p1-p5
+  rationale: Five years pass as summary. Nothing in the passage is a sudden turn.
+- dimension: action_intensity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-05#p1-p5
+  rationale: No scene of exertion. Cleaning and worship are described, not shown.
+- dimension: dramatic_tension
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p4-p5
+  rationale: Maya may be ordained first, and Malice's judgment is still out. The pressure is career, not immediate.
+- dimension: emotional_intensity
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p4-p4
+  rationale: Envy is named and set aside. The child has no feeling on the page.
+- dimension: character_development
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p5-p5
+  rationale: She recommits to a bargain she already accepted.
+- dimension: worldbuilding
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-05#p1-p3
+  rationale: Weaning as doctrine, male silence, and the chapel's scale are the passage's work.
+- dimension: mystery_and_intrigue
+  value: 2
+  confidence: high
+  locator: references/homeland/source/chapter-05#p1-p5
+  rationale: No question is planted beyond whether she will be paid for the chore.
+- dimension: stakes
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p5-p5
+  rationale: Her due as a priestess depends on a child who has not yet been tested in a scene.
+- dimension: humor_and_levity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-05#p1-p5
+  rationale: No lightness.
+- dimension: narrative_progression
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p1-p5
+  rationale: The birth-night assignment becomes a childhood. The story does not change phase.
+objective_metrics:
+  word_count: 355
+  dialogue_ratio_estimate: 0.0
+  beat_count: 2

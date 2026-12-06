@@ -1,0 +1,24 @@
+# Checkpoint for the Chapter 2 observed heatmaps.
+id: references/homeland/runs/0007-score-chapter-02
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-02
+status: completed
+inputs:
+  - references/homeland/source/chapter-02
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/march-on-house-devir
+  - references/homeland/design/heatmaps/two-circles-of-eight
+  - references/homeland/design/heatmaps/the-fence-comes-down
+  - references/homeland/design/heatmaps/zaknafein-drops-to-the-terrace
+  - references/homeland/design/heatmaps/the-birth-spell
+  - references/homeland/design/heatmaps/daylight-in-the-chapel
+  - references/homeland/design/heatmaps/dinin-kills-nalfein
+  - references/homeland/design/heatmaps/the-knife-stayed
+  - references/homeland/design/heatmaps/cleanup-of-house-devir
+  - references/homeland/design/heatmaps/zaknafein-asks-the-city
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

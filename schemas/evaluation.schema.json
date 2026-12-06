@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evaluation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "status", "scope", "challenges"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "evaluation" },
+    "work": { "type": "string" },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
+    "scope": { "type": "array", "items": { "type": "string" } },
+    "challenges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["target_id", "claim", "reason"],
+        "properties": {
+          "target_id": { "type": "string" },
+          "claim": { "type": "string" },
+          "reason": { "type": "string" },
+          "locator": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 1 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/dinin-returns-to-house-do-urden
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/dinin-returns-to-house-do-urden
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p60-p67
+  rationale: Gate, balcony, dark room, and confrontation move in order. The house description slows the middle without stopping the return.
+- dimension: action_intensity
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p62-p65
+  rationale: Levitation and a shove past guards are physical and brief. Nobody is struck.
+- dimension: dramatic_tension
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p65-p67
+  rationale: The whips rise and then the matron's face withdraws the threat. Opposition is social and armed.
+- dimension: emotional_intensity
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p60-p67
+  rationale: Disappointment, bravado, fear, and filial relief all register. Relief is the exit feeling.
+- dimension: character_development
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p65-p67
+  rationale: He tests a male's limit and learns, again, that his safety is his mother's mood.
+- dimension: worldbuilding
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-01#p60-p66
+  rationale: The gate, the missing stair, levitation, chapel dark, and the whips are the route home.
+- dimension: mystery_and_intrigue
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p65-p67
+  rationale: The altered hour is not yet in play. The question of how he will report is only approaching.
+- dimension: stakes
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p65-p67
+  rationale: The cost in the room is punishment before he can speak. The war is sensed by the courtyard and not fought here.
+- dimension: humor_and_levity
+  value: 2
+  confidence: low
+  locator: references/homeland/source/chapter-01#p65-p65
+  rationale: His pleasure in the offense is thin and private. It does not lighten the sisters.
+- dimension: narrative_progression
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-01#p62-p67
+  rationale: The scout arrives. The plan does not advance until he speaks, which is the next scene.
+objective_metrics:
+  word_count: 664
+  dialogue_ratio_estimate: 0.0
+  beat_count: 4

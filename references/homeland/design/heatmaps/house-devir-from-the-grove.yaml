@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 1 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/house-devir-from-the-grove
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/house-devir-from-the-grove
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-01#p44-p49
+  rationale: Looking, cause, inventory, and a spoken wish. One turn, at a measured pace.
+- dimension: action_intensity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-01#p44-p49
+  rationale: After the charge, action falls away on purpose. He does not approach. The scene is surveillance.
+- dimension: dramatic_tension
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p45-p47
+  rationale: A whole house is visibly unready, and he is inside the distance he was denied.
+- dimension: emotional_intensity
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-01#p48-p49
+  rationale: Pleasure in the weakness is clear, especially when he likes the sound of ninth house.
+- dimension: character_development
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p49-p49
+  rationale: He rehearses a rank. The ambition was already there. Saying it aloud sharpens it without turning him.
+- dimension: worldbuilding
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-01#p44-p48
+  rationale: Shriekers, Lloth's favor, soldier counts, and pillar-houses are the content of the look.
+- dimension: mystery_and_intrigue
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p46-p47
+  rationale: The city expects a strike, and DeVir is the last to understand its own danger.
+- dimension: stakes
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-01#p46-p47
+  rationale: A fourth house and hundreds of soldiers are the offered loss. It is larger than Dinin's personal risk.
+- dimension: humor_and_levity
+  value: 2
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p49-p49
+  rationale: The muttered promotion is grim play, a flicker only.
+- dimension: narrative_progression
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-01#p46-p49
+  rationale: Motive and victim are now visible. The attack has a cause, not only a courier.
+objective_metrics:
+  word_count: 382
+  dialogue_ratio_estimate: 0.016
+  beat_count: 3

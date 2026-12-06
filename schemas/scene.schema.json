@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scene",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "status", "origin", "chapter_id", "source_spans"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "scene" },
+    "work": { "type": "string" },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
+    "origin": { "enum": ["extracted", "authored"] },
+    "confidence": { "enum": ["observed", "inferred"] },
+    "act_id": { "type": ["string", "null"] },
+    "sequence_id": { "type": ["string", "null"] },
+    "order": { "type": "integer", "minimum": 1 },
+    "chapter_id": { "type": "string" },
+    "source_spans": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["chapter_id", "paragraph_start", "paragraph_end"],
+        "properties": {
+          "chapter_id": { "type": "string" },
+          "paragraph_start": { "type": "integer", "minimum": 1 },
+          "paragraph_end": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "word_count": { "type": "integer", "minimum": 0 },
+    "pov": { "type": "string" },
+    "participants": { "type": "array", "items": { "type": "string" } },
+    "location": { "type": "string" },
+    "temporal_context": { "type": "string" },
+    "purpose": { "type": "string" },
+    "objectives": { "type": "array", "items": { "type": "string" } },
+    "conflict": { "type": "string" },
+    "obstacles": { "type": "array", "items": { "type": "string" } },
+    "stakes": { "type": "string" },
+    "outcome": { "type": "string" },
+    "state_changes": { "type": "array", "items": { "type": "string" } },
+    "plot_progression": { "type": "string" },
+    "character_development": { "type": "string" },
+    "worldbuilding": { "type": "array", "items": { "type": "string" } },
+    "entry_hook": { "type": "string" },
+    "exit_hook": { "type": "string" },
+    "foreshadowing": { "type": "array", "items": { "type": "string" } },
+    "payoffs": { "type": "array", "items": { "type": "string" } },
+    "reader": { "$ref": "#/$defs/reader" },
+    "beats": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/beat" }
+    }
+  },
+  "$defs": {
+    "reader": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "knows_at_start": { "type": "string" },
+        "knows_at_end": { "type": "string" },
+        "wonders": { "type": "string" },
+        "feels": { "type": "string" },
+        "questions": { "type": "string" },
+        "expectations": { "type": "string" },
+        "continues_because": { "type": "string" },
+        "confidence": { "const": "inferred" }
+      }
+    },
+    "beat": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "order", "beat_type"],
+      "properties": {
+        "id": { "type": "string" },
+        "order": { "type": "integer", "minimum": 1 },
+        "beat_type": {
+          "enum": [
+            "reveal", "decision", "reversal", "confrontation", "pursuit",
+            "reflection", "arrival", "departure", "loss", "gain", "alliance",
+            "betrayal", "setup", "payoff", "levity", "exposition", "recognition",
+            "other"
+          ]
+        },
+        "beat_type_label": { "type": "string" },
+        "function": { "type": "string" },
+        "participants": { "type": "array", "items": { "type": "string" } },
+        "action": { "type": "string" },
+        "information": { "type": "string" },
+        "emotional_change": { "type": "string" },
+        "tension_change": { "type": "string" },
+        "state_change": { "type": "string" },
+        "related_beats": { "type": "array", "items": { "type": "string" } },
+        "confidence": { "enum": ["observed", "inferred"] }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "beat_type": { "const": "other" } }, "required": ["beat_type"] },
+          "then": { "required": ["beat_type_label"] }
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "const": "approved" } }, "required": ["status"] },
+      "then": {
+        "required": ["pov", "purpose", "outcome", "word_count", "reader", "beats"],
+        "properties": { "beats": { "minItems": 1 } }
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/purple-in-both-worlds
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/purple-in-both-worlds
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-03#p55-p76
+  rationale: Inspection, candle, warning, and the assignment move in order. The ten-year threat slows the end.
+- dimension: action_intensity
+  value: 2
+  confidence: high
+  locator: references/homeland/source/chapter-03#p63-p65
+  rationale: A candle is brought near a baby. The dart scene's violence is elsewhere.
+- dimension: dramatic_tension
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-03#p71-p75
+  rationale: A thought may have been read, and the chore can destroy Vierna if she fails.
+- dimension: emotional_intensity
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-03#p68-p75
+  rationale: Startlement, swallowed gossip, and dread of a decade with the child.
+- dimension: character_development
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p73-p76
+  rationale: Vierna accepts a post she hates because the alternative is worse. That is a forced commitment.
+- dimension: worldbuilding
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-03#p63-p74
+  rationale: Sacred objects, the page prince, and the danger of thinking ill of a high priestess are the terms of the order.
+- dimension: mystery_and_intrigue
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p66-p71
+  rationale: Purple in both spectra is unexplained. Whether Malice read the gossip is only a scare.
+- dimension: stakes
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-03#p75-p76
+  rationale: Vierna's future and the child's training are tied to one threat.
+- dimension: humor_and_levity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-03#p55-p76
+  rationale: No lightness. The baby's silence is amazement, not comedy.
+- dimension: narrative_progression
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-03#p73-p76
+  rationale: The spared child is given a teacher and a ten-year method.
+objective_metrics:
+  word_count: 718
+  dialogue_ratio_estimate: 0.313
+  beat_count: 4

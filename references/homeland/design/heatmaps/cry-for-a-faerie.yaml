@@ -1,0 +1,63 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/cry-for-a-faerie
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/cry-for-a-faerie
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 4
+  confidence: high
+  locator: references/homeland/source/chapter-05#p32-p33
+  rationale: Five years in two paragraphs. The cry is the only beat.
+- dimension: action_intensity
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p33-p33
+  rationale: The whip cuts. It is one stroke inside a summary, not a scene of fighting.
+- dimension: dramatic_tension
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p33-p33
+  rationale: The pressure is the reflex itself. Nobody in the passage resists it.
+- dimension: emotional_intensity
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-05#p33-p33
+  rationale: Pain comes out as hatred. The narration's chill is part of the effect.
+- dimension: character_development
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p33-p33
+  rationale: The cry is conditioned. He does not choose a new belief on the page.
+- dimension: worldbuilding
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-05#p32-p33
+  rationale: The day before was one woman's doubt. These paragraphs teach the faerie hatred as the society's method, from first speech to the whip.
+- dimension: mystery_and_intrigue
+  value: 2
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p33-p33
+  rationale: The narration explains the trick. Little is withheld.
+- dimension: stakes
+  value: 6
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p32-p33
+  rationale: A world's enemy is installed in a child. The cost is enormous and not immediate.
+- dimension: humor_and_levity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-05#p32-p33
+  rationale: No play.
+- dimension: narrative_progression
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-05#p33-p33
+  rationale: The weaning reaches its doctrinal result. The plot does not add an event.
+objective_metrics:
+  word_count: 137
+  dialogue_ratio_estimate: 0.0
+  beat_count: 2

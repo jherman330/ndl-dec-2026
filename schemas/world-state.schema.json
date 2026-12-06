@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "World state journal entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "after", "status", "changes"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "world-state" },
+    "work": { "type": "string" },
+    "after": { "type": "string" },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["subject", "fact", "confidence"],
+        "properties": {
+          "subject": { "type": "string" },
+          "fact": { "type": "string" },
+          "confidence": { "enum": ["observed", "inferred"] },
+          "sources": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

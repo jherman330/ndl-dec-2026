@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 2 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/the-birth-spell
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/the-birth-spell
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-02#p37-p47
+  rationale: The stall, the countdown, the scream, and the impact are successive turns with little explanation between them.
+- dimension: action_intensity
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p43-p47
+  rationale: The labor is exertion and the blast throws bodies, but the scene is a spell being spoken, not a fight. It stays at the line of a brief physical crisis.
+- dimension: dramatic_tension
+  value: 10
+  confidence: high
+  locator: references/homeland/source/chapter-02#p37-p46
+  rationale: A winning attack is collapsing in the same seconds the child is crowning. The costly outcome is immediate and unrepeatable.
+- dimension: emotional_intensity
+  value: 9
+  confidence: high
+  locator: references/homeland/source/chapter-02#p40-p46
+  rationale: Agony, fear of the rune, and exultation dominate. The daughters watch a blur of heat.
+- dimension: character_development
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p40-p46
+  rationale: Malice turns pain into a weapon by will. Briza's calculation is a role she already holds.
+- dimension: worldbuilding
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p38-p47
+  rationale: The legendary birth-spell and Lloth's louder hearing are taught as the mechanism of the victory.
+- dimension: mystery_and_intrigue
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p38-p44
+  rationale: Whether an untried legend will work is the pressed question, and it is answered inside the scene.
+- dimension: stakes
+  value: 10
+  confidence: high
+  locator: references/homeland/source/chapter-02#p38-p47
+  rationale: The raid, the chapel, and the child's birth are one irreversible moment.
+- dimension: humor_and_levity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-02#p36-p47
+  rationale: No lightness. The scream is not a joke.
+- dimension: narrative_progression
+  value: 9
+  confidence: high
+  locator: references/homeland/source/chapter-02#p46-p47
+  rationale: The clerical condition is broken and the child enters the world as the weapon.
+objective_metrics:
+  word_count: 488
+  dialogue_ratio_estimate: 0.043
+  beat_count: 4

@@ -1,0 +1,21 @@
+# Checkpoint for chapter-03 / analyze-scene.
+id: references/homeland/runs/0010-analyze-scene-chapter-03
+type: run
+work: references/homeland/work
+skill: analyze-scene
+target: references/homeland/source/chapter-03
+status: completed
+inputs:
+  - references/homeland/source/chapter-03
+outputs:
+  - references/homeland/design/scenes/alton-is-summoned
+  - references/homeland/design/scenes/alton-charges-the-mirror
+  - references/homeland/design/scenes/the-eyes-of-the-child
+  - references/homeland/design/scenes/house-devir-is-no-more
+  - references/homeland/design/scenes/masoj-looses-the-dart
+  - references/homeland/design/scenes/purple-in-both-worlds
+  - references/homeland/design/scenes/the-hunett-bargain
+  - references/homeland/design/scenes/get-the-acid
+prompt: .cursor/skills/analyze-scene/SKILL.md
+git_commit: none
+next_action: Score the scenes.

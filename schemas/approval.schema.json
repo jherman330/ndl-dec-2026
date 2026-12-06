@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Approval",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "reviewer", "decided_at", "decision", "artifact_ids"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "approval" },
+    "work": { "type": "string" },
+    "reviewer": { "type": "string" },
+    "decided_at": { "type": "string" },
+    "decision": { "enum": ["approved", "rejected"] },
+    "artifact_ids": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "hashes": { "type": "object", "additionalProperties": { "type": "string" } },
+    "notes": { "type": "string" }
+  }
+}

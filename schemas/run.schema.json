@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Run checkpoint",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "skill", "target", "status", "inputs", "outputs"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "run" },
+    "work": { "type": "string" },
+    "skill": { "type": "string" },
+    "target": { "type": "string" },
+    "status": { "enum": ["completed", "partial"] },
+    "inputs": { "type": "array", "items": { "type": "string" } },
+    "outputs": { "type": "array", "items": { "type": "string" } },
+    "prompt": { "type": "string" },
+    "git_commit": { "type": "string" },
+    "next_action": { "type": "string" }
+  }
+}

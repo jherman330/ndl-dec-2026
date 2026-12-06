@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 1 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/council-in-the-chapel
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/council-in-the-chapel
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-01#p50-p59
+  rationale: The cut is abrupt and the argument keeps turning. Schedule, sacrifice, and silencing follow without a descriptive pause.
+- dimension: action_intensity
+  value: 3
+  confidence: high
+  locator: references/homeland/source/chapter-01#p56-p57
+  rationale: A hand goes to a whip and is stopped. The violence is threatened, not spent.
+- dimension: dramatic_tension
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-01#p53-p59
+  rationale: A birth, a war, and a male who speaks out of place are pressed together. Malice barely has to raise the pressure.
+- dimension: emotional_intensity
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-01#p54-p59
+  rationale: Disgust, fear, and satisfaction about a child are the scene's heat. Feeling decides who may talk.
+- dimension: character_development
+  value: 6
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p55-p59
+  rationale: Nalfein's rivalry and Briza's brutality become commitments the reader can use. Malice herself does not change.
+- dimension: worldbuilding
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-01#p54-p58
+  rationale: Sacrifice, station, and the living whip are taught by being used, not by a tour.
+- dimension: mystery_and_intrigue
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p53-p55
+  rationale: Whether the child is actually killed here, and whether pain can stop Malice, stay open.
+- dimension: stakes
+  value: 9
+  confidence: high
+  locator: references/homeland/source/chapter-01#p54-p58
+  rationale: An infant's life and a house war are immediate. This is the chapter's heaviest declared cost.
+- dimension: humor_and_levity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-01#p50-p59
+  rationale: No relief. The crooked smile is dominance, not levity.
+- dimension: narrative_progression
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-01#p53-p58
+  rationale: The assault no longer waits on the scout, and the child is made part of the weapon. That is a phase change.
+objective_metrics:
+  word_count: 420
+  dialogue_ratio_estimate: 0.243
+  beat_count: 4

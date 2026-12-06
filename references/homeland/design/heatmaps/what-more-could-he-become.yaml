@@ -1,0 +1,63 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/what-more-could-he-become
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/what-more-could-he-become
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-05#p27-p31
+  rationale: Success, the question, and the reversal. A quiet day, three moves.
+- dimension: action_intensity
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p28-p31
+  rationale: He is already hovering and working. The new violence is decided, not shown.
+- dimension: dramatic_tension
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-05#p29-p31
+  rationale: A spoken doubt threatens her station, and she answers by choosing another beating.
+- dimension: emotional_intensity
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-05#p28-p31
+  rationale: Disappointment, the ache of the question, and guilt turned into anger dominate a short scene.
+- dimension: character_development
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-05#p29-p31
+  rationale: She asks what he might become and then makes the question his fault. The opening and the shutting are both in the scene.
+- dimension: worldbuilding
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p28-p29
+  rationale: Heat-visible scars and the rule about males and weapons are the facts attached to the doubt.
+- dimension: mystery_and_intrigue
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p29-p29
+  rationale: What he could become is asked and immediately treated as unaskable.
+- dimension: stakes
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-05#p30-p31
+  rationale: Her future as a priestess and his body are the same decision.
+- dimension: humor_and_levity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-05#p27-p31
+  rationale: No lightness.
+- dimension: narrative_progression
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-05#p29-p31
+  rationale: The training now includes a doubt the teacher will not keep.
+objective_metrics:
+  word_count: 239
+  dialogue_ratio_estimate: 0.059
+  beat_count: 3

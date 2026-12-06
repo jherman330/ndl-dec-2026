@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 2 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/the-knife-stayed
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/the-knife-stayed
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p62-p75
+  rationale: Name, interruption, argument, command, and the long fatigue of Malice's life. The argument is quick. The life span slows the exit.
+- dimension: action_intensity
+  value: 2
+  confidence: high
+  locator: references/homeland/source/chapter-02#p63-p73
+  rationale: The murder was a thrust. This scene is a knife that does not fall. Speech replaces the blow.
+- dimension: dramatic_tension
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-02#p63-p72
+  rationale: Lloth may be angered by a second gift or by a broken promise. The knife is still in Briza's hand until Malice speaks.
+- dimension: emotional_intensity
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p65-p73
+  rationale: Suspicion, hunger, disgust, and exhausted welcome all change the decision.
+- dimension: character_development
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-02#p72-p74
+  rationale: Malice chooses to keep the boy. Vierna chooses silence about Dinin. Both are decisions, not new natures.
+- dimension: worldbuilding
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-02#p64-p74
+  rationale: The meld's break, the counting of sons, and drow fertility across centuries are the terms of the reprieve.
+- dimension: mystery_and_intrigue
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p65-p72
+  rationale: Whether Lloth truly accepts Nalfein is asserted by Malice and not shown.
+- dimension: stakes
+  value: 10
+  confidence: high
+  locator: references/homeland/source/chapter-02#p63-p72
+  rationale: Drizzt lives or dies on the wording of a promise to the goddess.
+- dimension: humor_and_levity
+  value: 2
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p73-p74
+  rationale: Just a male, and the joke about doing better next time, are bitter and brief.
+- dimension: narrative_progression
+  value: 10
+  confidence: high
+  locator: references/homeland/source/chapter-02#p62-p72
+  rationale: The child is named and spared. The book’s interest changes phase, from the raid’s sacrifice to the boy who remains.
+objective_metrics:
+  word_count: 388
+  dialogue_ratio_estimate: 0.33
+  beat_count: 4

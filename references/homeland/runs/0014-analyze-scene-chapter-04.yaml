@@ -1,0 +1,18 @@
+# Checkpoint for chapter-04 / analyze-scene.
+id: references/homeland/runs/0014-analyze-scene-chapter-04
+type: run
+work: references/homeland/work
+skill: analyze-scene
+target: references/homeland/source/chapter-04
+status: completed
+inputs:
+  - references/homeland/source/chapter-04
+outputs:
+  - references/homeland/design/scenes/the-baenre-disk
+  - references/homeland/design/scenes/the-road-to-house-baenre
+  - references/homeland/design/scenes/methil-in-the-chapel
+  - references/homeland/design/scenes/three-hundred-or-three-hundred-fifty
+  - references/homeland/design/scenes/ninth-house-and-the-warning
+prompt: .cursor/skills/analyze-scene/SKILL.md
+git_commit: none
+next_action: Score the scenes.

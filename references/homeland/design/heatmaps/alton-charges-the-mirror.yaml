@@ -1,0 +1,63 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/alton-charges-the-mirror
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/alton-charges-the-mirror
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-03#p9-p26
+  rationale: Explosion, three rooms, a sealed door, and the crash follow with little rest.
+- dimension: action_intensity
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-03#p9-p25
+  rationale: The summons was only a braced body. Here a blast, a burning flight, and a charge into stone make a stretch of exertion.
+- dimension: dramatic_tension
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-03#p16-p23
+  rationale: Each exit fails as the master closes. The courtyard hope dies at the latch.
+- dimension: emotional_intensity
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-03#p9-p25
+  rationale: Terror, a brief fantasy of escape, and the shock of impact run the chase.
+- dimension: character_development
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p23-p25
+  rationale: He gambles. Panic does not become a new intention.
+- dimension: worldbuilding
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p15-p22
+  rationale: Light-adapted sight, held portals, and a mirror he has never seen are taught while he runs.
+- dimension: mystery_and_intrigue
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p20-p22
+  rationale: The glowing patch might be a door. It is answered inside the scene.
+- dimension: stakes
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-03#p14-p18
+  rationale: The courtyard might turn a master's attack back on him. Missing it leaves only capture.
+- dimension: humor_and_levity
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-03#p24-p26
+  rationale: The imagined planar gate and the flat discovery that it was just a mirror are one full lighter beat.
+- dimension: narrative_progression
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p9-p26
+  rationale: The assassination fails and he is still ignorant. The plot waits on the next room.
+objective_metrics:
+  word_count: 823
+  dialogue_ratio_estimate: 0.028
+  beat_count: 4

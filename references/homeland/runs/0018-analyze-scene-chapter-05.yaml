@@ -1,0 +1,18 @@
+# Checkpoint for chapter-05 / analyze-scene.
+id: references/homeland/runs/0018-analyze-scene-chapter-05
+type: run
+work: references/homeland/work
+skill: analyze-scene
+target: references/homeland/source/chapter-05
+status: completed
+inputs:
+  - references/homeland/source/chapter-05
+outputs:
+  - references/homeland/design/scenes/five-years-of-weaning
+  - references/homeland/design/scenes/will-yourself-up
+  - references/homeland/design/scenes/a-little-inspiration
+  - references/homeland/design/scenes/what-more-could-he-become
+  - references/homeland/design/scenes/cry-for-a-faerie
+prompt: .cursor/skills/analyze-scene/SKILL.md
+git_commit: none
+next_action: Score the scenes.

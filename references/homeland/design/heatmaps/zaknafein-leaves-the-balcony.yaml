@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 1 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/zaknafein-leaves-the-balcony
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/zaknafein-leaves-the-balcony
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p78-p93
+  rationale: Army, status, tools, chill, summoning, and leap. The summoning waits on purpose. One departure completes it.
+- dimension: action_intensity
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-01#p84-p90
+  rationale: The report was ceremony. Here a body is chilled, a creature is called, and he leaps into open air. Still not the battle.
+- dimension: dramatic_tension
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-01#p79-p92
+  rationale: The raid is launched, and the sharper pressure is the dagger he does not use on Briza.
+- dimension: emotional_intensity
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-01#p82-p92
+  rationale: Pleasure in killing clerics, hatred of Briza, and the death-like chill dominate the ending.
+- dimension: character_development
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p79-p92
+  rationale: Zak does not change his mind or his loyalty. A stable hatred is displayed. The score stays under a true shift.
+- dimension: worldbuilding
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-01#p80-p89
+  rationale: His legal status, the heat-wand, and the elemental are taught as equipment for the exit.
+- dimension: mystery_and_intrigue
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p81-p92
+  rationale: The hood and spheres stay unexplained, and his real preferred victims are only half said.
+- dimension: stakes
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-01#p81-p92
+  rationale: Ginafae's house is now in motion against him, and Zak's allegiance is a second risk inside the raid.
+- dimension: humor_and_levity
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p91-p93
+  rationale: Good fighting is ironic and private. One lighter beat at the exit, aimed at Briza's ignorance.
+- dimension: narrative_progression
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-01#p90-p93
+  rationale: The chapter enters the raid itself and changes whose desire the reader follows.
+objective_metrics:
+  word_count: 780
+  dialogue_ratio_estimate: 0.081
+  beat_count: 6

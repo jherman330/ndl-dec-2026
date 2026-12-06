@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 2 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/dinin-kills-nalfein
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/dinin-kills-nalfein
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-02#p52-p61
+  rationale: The knife is raised, the boast is spoken, the lie works, and the title is claimed. No rest between turns.
+- dimension: action_intensity
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-02#p58-p61
+  rationale: One sword thrust kills. It is the scene's physical center and not a sustained fight.
+- dimension: dramatic_tension
+  value: 9
+  confidence: high
+  locator: references/homeland/source/chapter-02#p52-p59
+  rationale: A baby is under a knife and a brother is one turn from a blade in the spine.
+- dimension: emotional_intensity
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p59-p61
+  rationale: Dinin's cheek-to-cheek watching of the heat leaving the eyes is the feeling that sticks.
+- dimension: character_development
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-02#p58-p61
+  rationale: The chapel showed Zak's existing skill. Here Dinin becomes his brother's killer and claims elderboy. What he will be in the house has turned.
+- dimension: worldbuilding
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p52-p57
+  rationale: The unnamed-sacrifice rule and the habit of defecting are used, not taught at length.
+- dimension: mystery_and_intrigue
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-02#p55-p57
+  rationale: The reader knows the knife is still up, and the brothers speak as if the war were already settled.
+- dimension: stakes
+  value: 10
+  confidence: high
+  locator: references/homeland/source/chapter-02#p52-p61
+  rationale: A child's life and a brother's life are both in play, with succession as the prize.
+- dimension: humor_and_levity
+  value: 2
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p60-p61
+  rationale: The echoed taunt is cruel wit, a flicker after the murder.
+- dimension: narrative_progression
+  value: 9
+  confidence: high
+  locator: references/homeland/source/chapter-02#p61-p61
+  rationale: The third living son is gone and the elderboy has changed, while the chapel still does not know.
+objective_metrics:
+  word_count: 334
+  dialogue_ratio_estimate: 0.368
+  beat_count: 4

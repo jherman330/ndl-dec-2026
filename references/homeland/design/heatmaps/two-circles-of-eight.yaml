@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 2 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/two-circles-of-eight
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/two-circles-of-eight
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p8-p12
+  rationale: Cast, trigger, and recognition happen in a short cross-cut with almost no dwell.
+- dimension: action_intensity
+  value: 2
+  confidence: high
+  locator: references/homeland/source/chapter-02#p9-p12
+  rationale: The violence is a mental wave and a stutter. Bodies have not met.
+- dimension: dramatic_tension
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-02#p11-p12
+  rationale: Ginafae feels the attack and names it. The pressure is immediate and one-sided.
+- dimension: emotional_intensity
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-02#p10-p12
+  rationale: Her fear and the broken prayer are the feeling that changes the room.
+- dimension: character_development
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p12-p12
+  rationale: She understands the night. She does not yet choose a new course.
+- dimension: worldbuilding
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-02#p8-p10
+  rationale: The circle, the idol, and the count of houses that might dare this are taught by being used.
+- dimension: mystery_and_intrigue
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p10-p12
+  rationale: She does not know which house. The reader does, so the mystery is hers, not ours.
+- dimension: stakes
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-02#p10-p12
+  rationale: Her house's disadvantage is now an attack in progress, with the clerics as the prize.
+- dimension: humor_and_levity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-02#p8-p12
+  rationale: Prayer and pain, with no play.
+- dimension: narrative_progression
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p9-p12
+  rationale: The street force and the chapel force become one attack, and the victim knows.
+objective_metrics:
+  word_count: 286
+  dialogue_ratio_estimate: 0.014
+  beat_count: 3

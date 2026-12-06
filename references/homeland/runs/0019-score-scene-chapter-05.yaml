@@ -1,0 +1,19 @@
+# Checkpoint for chapter-05 / score-scene.
+id: references/homeland/runs/0019-score-scene-chapter-05
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-05
+status: completed
+inputs:
+  - references/homeland/source/chapter-05
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/five-years-of-weaning
+  - references/homeland/design/heatmaps/will-yourself-up
+  - references/homeland/design/heatmaps/a-little-inspiration
+  - references/homeland/design/heatmaps/what-more-could-he-become
+  - references/homeland/design/heatmaps/cry-for-a-faerie
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

@@ -1,0 +1,63 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/a-little-inspiration
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/a-little-inspiration
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-05#p18-p26
+  rationale: Intrusion, threat, Malice's name, the snap, and the drawn whip follow without dwell.
+- dimension: action_intensity
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p20-p26
+  rationale: A whip is displayed and then drawn. The blow is not in the scene.
+- dimension: dramatic_tension
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-05#p22-p26
+  rationale: Sisters threaten each other, then the child's tone gives Vierna the reason she had refused.
+- dimension: emotional_intensity
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-05#p25-p26
+  rationale: She likes the determination and punishes the tone. The flip is the feeling.
+- dimension: character_development
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-05#p26-p26
+  rationale: She takes up the method she just rejected. That is a small surrender, not a new nature.
+- dimension: worldbuilding
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p20-p22
+  rationale: The whip as a pet of her thoughts, and Malice's name as a stop, are used rather than taught.
+- dimension: mystery_and_intrigue
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-05#p26-p26
+  rationale: How hard she will hit is withheld by the cut.
+- dimension: stakes
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-05#p24-p26
+  rationale: His body, and which sister owns the rearing.
+- dimension: humor_and_levity
+  value: 2
+  confidence: low
+  locator: references/homeland/source/chapter-05#p20-p20
+  rationale: Calling the whip inspiration is Briza's dryness, one beat.
+- dimension: narrative_progression
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-05#p26-p26
+  rationale: The experiment becomes punishment. The result waits until the next day.
+objective_metrics:
+  word_count: 277
+  dialogue_ratio_estimate: 0.303
+  beat_count: 2

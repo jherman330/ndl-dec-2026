@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Heatmap",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "scene_id", "intent", "rubric", "status", "scores"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "heatmap" },
+    "work": { "type": "string" },
+    "scene_id": { "type": "string" },
+    "intent": { "enum": ["observed", "prescribed"] },
+    "rubric": { "const": "fantasy.v1" },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
+    "scores": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["dimension", "value", "rationale", "locator", "confidence"],
+        "properties": {
+          "dimension": {
+            "enum": [
+              "pacing", "action_intensity", "dramatic_tension", "emotional_intensity",
+              "character_development", "worldbuilding", "mystery_and_intrigue",
+              "stakes", "humor_and_levity", "narrative_progression"
+            ]
+          },
+          "value": { "type": "integer", "minimum": 0, "maximum": 10 },
+          "rationale": { "type": "string", "minLength": 1 },
+          "locator": { "type": "string", "minLength": 3 },
+          "confidence": { "enum": ["high", "medium", "low"] }
+        }
+      }
+    },
+    "objective_metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "word_count": { "type": "integer", "minimum": 0 },
+        "dialogue_ratio_estimate": { "type": "number", "minimum": 0, "maximum": 1 },
+        "beat_count": { "type": "integer", "minimum": 0 },
+        "activity_share": {
+          "type": "object",
+          "additionalProperties": { "type": "number", "minimum": 0, "maximum": 1 }
+        }
+      }
+    }
+  }
+}

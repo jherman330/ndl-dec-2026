@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 2 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/the-fence-comes-down
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/the-fence-comes-down
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p13-p20
+  rationale: Cut, charge, darkness, and the fathers' signals follow without a descriptive pause.
+- dimension: action_intensity
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p13-p16
+  rationale: The clerical wave only struck minds. Here slaves cut the fence, glyphs kill, and sixty drow charge. The clash is real and not yet the whole battle.
+- dimension: dramatic_tension
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p14-p19
+  rationale: Battle-lust, traps, and the unsolved clerics press together. Rizzen's trust does not remove the condition.
+- dimension: emotional_intensity
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-02#p13-p15
+  rationale: Sarcasm, laughter, and glee mark the entry. They are ugly and distinct.
+- dimension: character_development
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p13-p19
+  rationale: Dinin enjoys the fall of a guard he feared. The enjoyment fits the man from the grove.
+- dimension: worldbuilding
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p14-p17
+  rationale: Fodder, glyphs, and the etiquette of a darkness blot are the method of the entry.
+- dimension: mystery_and_intrigue
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p19-p19
+  rationale: The only open question he names is whether the clerics stay down.
+- dimension: stakes
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p16-p17
+  rationale: Witnesses are acceptable. A failed disguise of the attacking house is not.
+- dimension: humor_and_levity
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p13-p14
+  rationale: The gargoyle joke and the laughter at dying slaves are one mean lighter beat inside the charge.
+- dimension: narrative_progression
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p18-p20
+  rationale: All three brigades are in, and victory is explicitly conditional.
+objective_metrics:
+  word_count: 448
+  dialogue_ratio_estimate: 0.029
+  beat_count: 3

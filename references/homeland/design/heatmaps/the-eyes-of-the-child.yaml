@@ -1,0 +1,63 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/the-eyes-of-the-child
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/the-eyes-of-the-child
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-03#p27-p31
+  rationale: One look, one test, one question. The cut itself is fast. The moment is still.
+- dimension: action_intensity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-03#p27-p31
+  rationale: The chase and the crash are over. A hand passes above a baby. The drop is the change of subject.
+- dimension: dramatic_tension
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p29-p30
+  rationale: Strange eyes can mean death. The finger test opposes that hope and does not end the worry.
+- dimension: emotional_intensity
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p29-p31
+  rationale: Eagerness, anger, and curiosity are all present and none of them is gentle.
+- dimension: character_development
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p30-p30
+  rationale: Vierna checks her sisters. She does not soften.
+- dimension: worldbuilding
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-03#p28-p29
+  rationale: Expected red eyes and the death of deficient children are the whole content of the look.
+- dimension: mystery_and_intrigue
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-03#p28-p31
+  rationale: The comic mirror is finished. The open question is what the violet eyes see.
+- dimension: stakes
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-03#p29-p29
+  rationale: A physical difference is again a reason to give him to Lloth.
+- dimension: humor_and_levity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-03#p27-p31
+  rationale: The mirror joke is over. This room has no play.
+- dimension: narrative_progression
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-03#p30-p31
+  rationale: Blindness is rejected and the child becomes a mystery instead of a defect.
+objective_metrics:
+  word_count: 190
+  dialogue_ratio_estimate: 0.147
+  beat_count: 3

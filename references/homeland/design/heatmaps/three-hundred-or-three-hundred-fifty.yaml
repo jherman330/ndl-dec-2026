@@ -1,0 +1,63 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/three-hundred-or-three-hundred-fifty
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/three-hundred-or-three-hundred-fifty
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-04#p42-p55
+  rationale: Portrait, numbers, and a silent question about the daughters. One tease is the turn.
+- dimension: action_intensity
+  value: 1
+  confidence: high
+  locator: references/homeland/source/chapter-04#p42-p55
+  rationale: Two women talking. No physical stake is spent.
+- dimension: dramatic_tension
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-04#p49-p52
+  rationale: Three hundred fifty is the raid. Repeating three hundred is the lie they both accept.
+- dimension: emotional_intensity
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p44-p50
+  rationale: Contempt has to be hidden, and the grimace escapes anyway.
+- dimension: character_development
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p50-p51
+  rationale: She learns she can be teased into a confession of the face. She corrects the number and not herself.
+- dimension: worldbuilding
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-04#p44-p55
+  rationale: Drow lifespan, Baenre's births, and the fate of daughters who stay are the portrait's information.
+- dimension: mystery_and_intrigue
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p55-p55
+  rationale: Why the daughters have not killed her or left is asked and not answered.
+- dimension: stakes
+  value: 6
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p49-p51
+  rationale: A flinch is a confession. The council is not yet in the room.
+- dimension: humor_and_levity
+  value: 2
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p49-p52
+  rationale: The wrong number is a tease, one lighter cruelty.
+- dimension: narrative_progression
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-04#p49-p52
+  rationale: Baenre shows that she knows the spoils without making an accusation.
+objective_metrics:
+  word_count: 429
+  dialogue_ratio_estimate: 0.098
+  beat_count: 3

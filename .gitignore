@@ -1,0 +1,12 @@
+# Full text of source novels stays on disk and out of history.
+*.fb2
+*.epub
+*.mobi
+*.azw
+*.azw3
+
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/

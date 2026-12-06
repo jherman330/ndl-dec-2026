@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Act",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "status", "origin", "confidence", "order", "label"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "act" },
+    "work": { "type": "string" },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
+    "origin": { "enum": ["extracted", "authored"] },
+    "confidence": { "enum": ["observed", "inferred"] },
+    "order": { "type": "integer", "minimum": 1 },
+    "label": { "type": "string" },
+    "premise": { "type": "string" },
+    "evidence": { "type": "array", "items": { "type": "string" } },
+    "sequence_ids": { "type": "array", "items": { "type": "string" } }
+  }
+}

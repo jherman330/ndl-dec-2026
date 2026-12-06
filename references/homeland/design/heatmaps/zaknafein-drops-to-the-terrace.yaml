@@ -1,0 +1,63 @@
+# Observed heatmap for one Chapter 2 scene. Presence, not quality.
+id: references/homeland/design/heatmaps/zaknafein-drops-to-the-terrace
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/zaknafein-drops-to-the-terrace
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+- dimension: pacing
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p21-p35
+  rationale: Overview, drop, kills, hunt, spider, and the call to Malice. The corridor creep is the only dwell.
+- dimension: action_intensity
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-02#p24-p32
+  rationale: Three guards and a giant spider die in close fighting. The battle below is also fully joined.
+- dimension: dramatic_tension
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p34-p35
+  rationale: He is perfectly placed, and DeVir is finally holding. Lateness is the threat.
+- dimension: emotional_intensity
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-02#p26-p35
+  rationale: Craft and impatience are clear. Feeling serves the timing.
+- dimension: character_development
+  value: 4
+  confidence: high
+  locator: references/homeland/source/chapter-02#p29-p30
+  rationale: He ignores the war for the chant. That selection matches the task he was given.
+- dimension: worldbuilding
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p21-p23
+  rationale: The aerial servant, the wizard brigade, and Lloth's speed are one vantage of facts, not the scene's main work.
+- dimension: mystery_and_intrigue
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p30-p33
+  rationale: The hood goes on, and he hopes the spider fight went unnoticed.
+- dimension: stakes
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-02#p34-p35
+  rationale: The clerics recover if Malice is late, and the raid's stated condition fails.
+- dimension: humor_and_levity
+  value: 3
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p30-p33
+  rationale: This must be the place, said twice around a spider's death, is a dry private joke.
+- dimension: narrative_progression
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-02#p30-p35
+  rationale: The specialist reaches the door. The phase does not change until the spell hits.
+objective_metrics:
+  word_count: 653
+  dialogue_ratio_estimate: 0.028
+  beat_count: 5

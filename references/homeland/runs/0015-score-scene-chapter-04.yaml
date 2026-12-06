@@ -1,0 +1,19 @@
+# Checkpoint for chapter-04 / score-scene.
+id: references/homeland/runs/0015-score-scene-chapter-04
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-04
+status: completed
+inputs:
+  - references/homeland/source/chapter-04
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/the-baenre-disk
+  - references/homeland/design/heatmaps/the-road-to-house-baenre
+  - references/homeland/design/heatmaps/methil-in-the-chapel
+  - references/homeland/design/heatmaps/three-hundred-or-three-hundred-fifty
+  - references/homeland/design/heatmaps/ninth-house-and-the-warning
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.
