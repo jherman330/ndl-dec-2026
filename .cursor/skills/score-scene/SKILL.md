@@ -14,8 +14,10 @@ Write `references/homeland/design/heatmaps/<scene-slug>.yaml`:
 - `intent: observed`
 - `rubric: fantasy.v1`
 - `scene_id` pointing at the scene
-- ten scores, integers 0 through 10
+- eleven scores, integers 0 through 10, one for each dimension in `fantasy.v1`
 
 Each score has `dimension`, `value`, `rationale`, `locator` (`<chapter-id>#p<start>-p<end>`), and `confidence` of high, medium, or low. The rationale says what that level of presence does for the reader. A quiet scene may score low on action and high on emotion.
+
+`character_development` is how much a person changes. `character_revelation` is how much the reader's understanding of a person changes. A scene can reveal a nature that was already there and still score low on development. Score them apart. `emotional_intensity` is how strongly feeling is present. The scene's emotional-intent fields name what the reader is meant to feel.
 
 A score with no locator is invalid. Set `status` to `draft`. Do not edit the scene card in this pass.

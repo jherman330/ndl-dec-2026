@@ -15,11 +15,16 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["subject", "fact", "confidence"],
+        "required": ["subject", "fact", "confidence", "stance"],
         "properties": {
+          "domain": {
+            "enum": ["characters", "knowledge", "abilities", "locations", "world", "threads"]
+          },
           "subject": { "type": "string" },
+          "before": { "type": "string", "minLength": 1 },
           "fact": { "type": "string" },
           "confidence": { "enum": ["observed", "inferred"] },
+          "stance": { "enum": ["fact", "belief", "intention", "speculation", "contradicted"] },
           "sources": { "type": "array", "items": { "type": "string" } }
         }
       }

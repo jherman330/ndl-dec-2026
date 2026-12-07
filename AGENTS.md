@@ -10,7 +10,7 @@ NDL is a file-based study and authoring system for long-form fiction. Homeland, 
 - `schemas/` and `schemas/rubrics/fantasy.v1.yaml` are the contracts.
 - `.cursor/skills/reverse-engineer-book/` is the runbook. Child skills are invoked by name.
 
-The narrative tree is book, act, sequence, scene, beat. Chapters are a separate source index. Act count is not fixed at three. Beats live inside the scene file. A heatmap is one vector of ten presence scores on a scene: observed when read from a book, prescribed when writing an original scene.
+The narrative tree is book, act, sequence, scene, beat. Chapters are a separate source index. Act count is not fixed at three. Beats live in their own file, linked both ways to the scene. A heatmap is one vector of eleven presence scores on a scene: observed when read from a book, prescribed when writing an original scene. Character development scores how much a person changes. Character revelation scores how much the reader's understanding of that person changes. A scene records the reader's emotion on entry, on exit, and the transition between them. A reader question has a stable id and a state of introduced, reinforced, partially answered, or resolved. A journal change names a domain and can record the state before the scene. The fact is the state after it.
 
 ## Identity
 
@@ -31,4 +31,4 @@ python -m ndl span --work references/homeland --locator fb2:body/section[1]/sect
 
 ## Current limit
 
-The outline and contracts are in place. Scene segmentation of a sample chapter has not been run. Acts stay empty until several chapters have scenes.
+Chapters 1 through 29 have draft scenes, beats, and reader-experience fields. Chapters 1 through 21 also have observed heatmaps and chapter evaluations. Chapters 22 through 29 do not have heatmaps or challenge evaluations. The knowledge layer covers chapters 1 through 29: bios, articles, relationships, and one journal file per scene. Those drafted scenes still use one emotion line, prose questions, ten-score heatmaps, and journals without a before-state. Question files are not written yet. Acts stay empty until the book is decomposed. Threads and technique notes are not written yet.

@@ -18,8 +18,10 @@ SCHEMA_FOR_TYPE = {
     "act": "act.schema.json",
     "sequence": "sequence.schema.json",
     "scene": "scene.schema.json",
+    "beats": "beats.schema.json",
     "heatmap": "heatmap.schema.json",
     "world-state": "world-state.schema.json",
+    "question": "question.schema.json",
     "bio": "bio.schema.json",
     "article": "article.schema.json",
     "relationship": "relationship.schema.json",
@@ -37,6 +39,7 @@ RUBRIC_DIMENSIONS = (
     "dramatic_tension",
     "emotional_intensity",
     "character_development",
+    "character_revelation",
     "worldbuilding",
     "mystery_and_intrigue",
     "stakes",
@@ -78,6 +81,7 @@ def validate_repo(root: Path | None = None) -> list[str]:
         if doc_type == "outline":
             errors.extend(_outline_errors(_rel(path, root), loaded))
     errors.extend(_reference_errors(documents))
+    errors.extend(_coverage_errors(documents))
     return errors
 
 
@@ -166,6 +170,17 @@ def _reference_errors(documents: dict[str, dict]) -> list[str]:
             errors.append(f"{identifier}: work {work} does not resolve")
         if doc.get("type") == "scene":
             errors.extend(_scene_reference_errors(identifier, doc, documents))
+            errors.extend(_emotion_intent_errors(identifier, doc))
+            errors.extend(_scene_question_errors(identifier, doc, documents))
+        if doc.get("type") == "question":
+            errors.extend(_question_file_errors(identifier, doc, documents))
+        if doc.get("type") == "beats":
+            errors.extend(_beats_reference_errors(identifier, doc, documents))
+        if doc.get("type") == "world-state":
+            errors.extend(_world_state_errors(identifier, doc, documents))
+        if doc.get("type") == "relationship":
+            errors.extend(_relationship_errors(identifier, doc, documents))
+        errors.extend(_claim_ref_errors(identifier, doc, documents))
     return errors
 
 
@@ -174,15 +189,258 @@ def _scene_reference_errors(identifier: str, doc: dict, documents: dict[str, dic
     chapter_id = doc.get("chapter_id")
     if isinstance(chapter_id, str) and not _chapter_exists(chapter_id, documents):
         errors.append(f"{identifier}: chapter_id {chapter_id} is not in an outline")
-    for key in ("act_id", "sequence_id"):
+    for key in ("act_id", "sequence_id", "beats_id"):
         value = doc.get(key)
         if isinstance(value, str) and value not in documents:
             errors.append(f"{identifier}: {key} {value} does not resolve")
-    if doc.get("status") == "approved":
-        beats = doc.get("beats") or []
-        if not beats:
-            errors.append(f"{identifier}: approved scene has no beats")
+    beats_id = doc.get("beats_id")
+    if isinstance(beats_id, str) and beats_id in documents:
+        beats_doc = documents[beats_id]
+        if beats_doc.get("type") != "beats":
+            errors.append(f"{identifier}: beats_id {beats_id} is not a beats file")
+        elif beats_doc.get("scene_id") != identifier:
+            errors.append(f"{identifier}: beats file {beats_id} belongs to another scene")
+    if doc.get("status") == "approved" and not isinstance(beats_id, str):
+        errors.append(f"{identifier}: approved scene has no beats file")
     return errors
+
+
+def _beats_reference_errors(identifier: str, doc: dict, documents: dict[str, dict]) -> list[str]:
+    errors = []
+    scene_id = doc.get("scene_id")
+    if not isinstance(scene_id, str) or scene_id not in documents:
+        errors.append(f"{identifier}: scene_id {scene_id} does not resolve")
+        return errors
+    scene = documents[scene_id]
+    if scene.get("type") != "scene":
+        errors.append(f"{identifier}: scene_id {scene_id} is not a scene")
+    elif scene.get("beats_id") != identifier:
+        errors.append(f"{identifier}: scene {scene_id} does not point back at this beats file")
+    errors.extend(_beat_span_errors(identifier, doc, scene))
+    return errors
+
+
+def _world_state_errors(identifier: str, doc: dict, documents: dict[str, dict]) -> list[str]:
+    after = doc.get("after")
+    if not isinstance(after, str) or documents.get(after, {}).get("type") != "scene":
+        return [f"{identifier}: after {after} is not a scene"]
+    errors = []
+    for index, change in enumerate(doc.get("changes") or []):
+        if not isinstance(change, dict):
+            continue
+        before = change.get("before")
+        fact = change.get("fact")
+        if isinstance(before, str) and isinstance(fact, str) and before.strip() == fact.strip():
+            errors.append(f"{identifier}: changes/{index}: before and fact are the same state")
+    return errors
+
+
+def _emotion_intent_errors(identifier: str, doc: dict) -> list[str]:
+    keys = ("reader_emotion_entering", "reader_emotion_leaving", "reader_emotion_transition")
+    present = [key for key in keys if key in doc]
+    if present and len(present) != len(keys):
+        missing = ", ".join(key for key in keys if key not in present)
+        return [f"{identifier}: reader emotional intent is missing {missing}"]
+    return []
+
+
+def _scene_question_errors(identifier: str, doc: dict, documents: dict[str, dict]) -> list[str]:
+    errors = []
+    seen: set[str] = set()
+    for index, item in enumerate(doc.get("reader_questions") or []):
+        if not isinstance(item, dict):
+            continue
+        question_id = item.get("question_id")
+        if not isinstance(question_id, str):
+            continue
+        if question_id in seen:
+            errors.append(f"{identifier}: reader_questions/{index}: duplicate question {question_id}")
+            continue
+        seen.add(question_id)
+        question = documents.get(question_id)
+        if question is None:
+            continue
+        if question.get("type") != "question":
+            errors.append(f"{identifier}: reader_questions/{index}: {question_id} is not a question")
+            continue
+        if question.get("text") != item.get("text"):
+            errors.append(f"{identifier}: reader_questions/{index}: text does not match {question_id}")
+        state = item.get("state")
+        matched = any(
+            isinstance(event, dict) and event.get("scene_id") == identifier and event.get("state") == state
+            for event in question.get("events") or []
+        )
+        if not matched:
+            errors.append(
+                f"{identifier}: reader_questions/{index}: {question_id} has no {state} event for this scene"
+            )
+    return errors
+
+
+def _question_file_errors(identifier: str, doc: dict, documents: dict[str, dict]) -> list[str]:
+    errors = []
+    seen: set[str] = set()
+    for index, event in enumerate(doc.get("events") or []):
+        if not isinstance(event, dict):
+            continue
+        scene_id = event.get("scene_id")
+        state = event.get("state")
+        if not isinstance(scene_id, str):
+            continue
+        if scene_id in seen:
+            errors.append(f"{identifier}: events/{index}: duplicate scene {scene_id}")
+            continue
+        seen.add(scene_id)
+        scene = documents.get(scene_id)
+        if not isinstance(scene, dict) or scene.get("type") != "scene":
+            errors.append(f"{identifier}: events/{index}: {scene_id} is not a scene")
+            continue
+        matched = False
+        for item in scene.get("reader_questions") or []:
+            if not isinstance(item, dict) or item.get("question_id") != identifier:
+                continue
+            if item.get("text") != doc.get("text"):
+                errors.append(f"{identifier}: events/{index}: scene text does not match this question")
+            if item.get("state") != state:
+                errors.append(f"{identifier}: events/{index}: scene state is {item.get('state')}, file state is {state}")
+            matched = True
+            break
+        if not matched:
+            errors.append(f"{identifier}: events/{index}: {scene_id} does not list this question")
+    return errors
+
+
+def _relationship_errors(identifier: str, doc: dict, documents: dict[str, dict]) -> list[str]:
+    errors = []
+    for index, endpoint in enumerate(doc.get("endpoints") or []):
+        if isinstance(endpoint, str) and endpoint not in documents:
+            errors.append(f"{identifier}: endpoints/{index} {endpoint} does not resolve")
+    learned = doc.get("learned_in")
+    if isinstance(learned, str) and documents.get(learned, {}).get("type") != "scene":
+        errors.append(f"{identifier}: learned_in {learned} is not a scene")
+    return errors
+
+
+def _claim_ref_errors(identifier: str, doc: dict, documents: dict[str, dict]) -> list[str]:
+    errors = []
+    for key in ("facts", "interpretations", "changes"):
+        for index, claim in enumerate(doc.get(key) or []):
+            if not isinstance(claim, dict):
+                continue
+            for field in ("learned_in", "true_in"):
+                value = claim.get(field)
+                if isinstance(value, str) and documents.get(value, {}).get("type") != "scene":
+                    errors.append(f"{identifier}: {key}/{index}/{field} {value} is not a scene")
+    return errors
+
+
+def _beat_span_errors(identifier: str, doc: dict, scene: dict) -> list[str]:
+    errors = []
+    spans = scene.get("source_spans") or []
+    for index, beat in enumerate(doc.get("beats") or []):
+        if not isinstance(beat, dict):
+            continue
+        start = beat.get("paragraph_start")
+        end = beat.get("paragraph_end")
+        if start is None and end is None:
+            continue
+        if not isinstance(start, int) or not isinstance(end, int):
+            errors.append(f"{identifier}: beats/{index}: paragraph span needs a start and an end")
+            continue
+        if start > end:
+            errors.append(f"{identifier}: beats/{index}: paragraph {start} starts after {end}")
+            continue
+        if not _paragraphs_inside_scene(spans, start, end):
+            errors.append(
+                f"{identifier}: beats/{index}: paragraphs {start}-{end} fall outside the scene"
+            )
+    return errors
+
+
+def _paragraphs_inside_scene(spans: object, start: int, end: int) -> bool:
+    if not isinstance(spans, list):
+        return False
+    for span in spans:
+        if not isinstance(span, dict):
+            continue
+        span_start = span.get("paragraph_start")
+        span_end = span.get("paragraph_end")
+        if isinstance(span_start, int) and isinstance(span_end, int) and span_start <= start and end <= span_end:
+            return True
+    return False
+
+
+def _coverage_errors(documents: dict[str, dict]) -> list[str]:
+    errors = []
+    expected = _chapter_lengths(documents)
+    covered: dict[str, list[str | None]] = {}
+    for identifier, doc in documents.items():
+        if doc.get("type") != "scene":
+            continue
+        for span in doc.get("source_spans") or []:
+            if not isinstance(span, dict):
+                continue
+            chapter_id = span.get("chapter_id")
+            start = span.get("paragraph_start")
+            end = span.get("paragraph_end")
+            if not isinstance(chapter_id, str) or chapter_id not in expected:
+                continue
+            if not isinstance(start, int) or not isinstance(end, int) or start > end:
+                errors.append(f"{identifier}: span {start}-{end} is not an ordered range")
+                continue
+            length = expected[chapter_id]
+            if start < 1 or end > length:
+                errors.append(
+                    f"{identifier}: paragraphs {start}-{end} fall outside {chapter_id} ({length} paragraphs)"
+                )
+                continue
+            slots = covered.setdefault(chapter_id, [None] * length)
+            for paragraph in range(start, end + 1):
+                prior = slots[paragraph - 1]
+                if prior is not None:
+                    errors.append(
+                        f"{chapter_id}: paragraph {paragraph} is in {prior} and {identifier}"
+                    )
+                else:
+                    slots[paragraph - 1] = identifier
+    for chapter_id, slots in covered.items():
+        missing = [index + 1 for index, owner in enumerate(slots) if owner is None]
+        if missing:
+            errors.append(f"{chapter_id}: paragraphs not in a scene: {_ranges(missing)}")
+    return errors
+
+
+def _chapter_lengths(documents: dict[str, dict]) -> dict[str, int]:
+    lengths = {}
+    for doc in documents.values():
+        if doc.get("type") != "outline":
+            continue
+        for part in doc.get("parts") or []:
+            if not isinstance(part, dict):
+                continue
+            for section in part.get("sections") or []:
+                if not isinstance(section, dict) or section.get("kind") != "chapter":
+                    continue
+                section_id = section.get("id")
+                count = section.get("paragraph_count")
+                if isinstance(section_id, str) and isinstance(count, int):
+                    lengths[section_id] = count
+    return lengths
+
+
+def _ranges(paragraphs: list[int]) -> str:
+    if not paragraphs:
+        return ""
+    groups: list[str] = []
+    start = previous = paragraphs[0]
+    for paragraph in paragraphs[1:]:
+        if paragraph == previous + 1:
+            previous = paragraph
+            continue
+        groups.append(f"{start}-{previous}" if start != previous else str(start))
+        start = previous = paragraph
+    groups.append(f"{start}-{previous}" if start != previous else str(start))
+    return ", ".join(groups)
 
 
 def _chapter_exists(chapter_id: str, documents: dict[str, dict]) -> bool:
@@ -206,7 +464,7 @@ def _artifact_paths(root: Path) -> list[Path]:
             continue
         for path in base.rglob("*"):
             if path.suffix.lower() in {".yaml", ".yml", ".md"} and path.is_file():
-                if path.name == ".gitkeep":
+                if path.name == ".gitkeep" or "archive" in path.parts:
                     continue
                 found.append(path)
     return sorted(found)

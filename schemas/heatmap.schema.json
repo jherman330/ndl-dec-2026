@@ -22,8 +22,8 @@
           "dimension": {
             "enum": [
               "pacing", "action_intensity", "dramatic_tension", "emotional_intensity",
-              "character_development", "worldbuilding", "mystery_and_intrigue",
-              "stakes", "humor_and_levity", "narrative_progression"
+              "character_development", "character_revelation", "worldbuilding",
+              "mystery_and_intrigue", "stakes", "humor_and_levity", "narrative_progression"
             ]
           },
           "value": { "type": "integer", "minimum": 0, "maximum": 10 },

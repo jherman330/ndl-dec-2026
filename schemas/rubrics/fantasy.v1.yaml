@@ -27,6 +27,11 @@ dimensions:
       0: "People act and remain unchanged."
       5: "A belief, bond, or intention shifts."
       10: "The scene turns who someone is or what they will do next."
+  - id: character_revelation
+    anchors:
+      0: "The reader learns nothing new about who someone is."
+      5: "One new reading of a person becomes available."
+      10: "What the reader understands about someone is overturned."
   - id: worldbuilding
     anchors:
       0: "No new rule, place, custom, or history."

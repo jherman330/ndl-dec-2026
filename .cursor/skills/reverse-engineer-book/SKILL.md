@@ -22,10 +22,11 @@ The novel text stays gitignored. Do not write chapter prose into the repository.
 1. Outline, then a human spot-checks titles and counts.
 2. `segment-chapter` for one chapter. Stop until the scene cuts are approved.
 3. `analyze-scene` for each approved scene.
-4. `score-scene` in a fresh pass. It writes an observed heatmap.
-5. `validate-analysis` challenges the sample and does not edit it.
-6. After approval, extract knowledge and the after-scene journal, then render heatmaps.
-7. A technique note cites the real scene and bio and says how the device is used. A retelling goes back to draft.
+4. `enrich-scene` adds point of view, scene objective, reader knowledge, reader questions, the reader's emotional intent, and the transition. It does not rewrite the description, the intent, or the beats.
+5. `score-scene` in a fresh pass. It writes an observed heatmap of eleven presence scores, including character revelation.
+6. `validate-analysis` challenges the sample and does not edit it.
+7. `extract-knowledge` writes bios, articles, relationships, question files, and the after-scene journal. It does not rewrite the scenes.
+8. A technique note cites the real scene and bio and says how the device is used. A retelling goes back to draft.
 
 Acts and sequences stay provisional until several chapters exist. Do not assume three acts.
 
