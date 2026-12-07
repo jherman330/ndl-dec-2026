@@ -1,0 +1,15 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/how-long-can-dinins-presence-stand-in
+type: question
+work: references/homeland/work
+status: draft
+text: How long can Dinin's presence stand in for the kill order SiNafay has withheld?
+events:
+- scene_id: references/homeland/design/scenes/ch17-another-enemy-defeated
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch18-never-ask-me-again
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch19-i-do
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch21-within-ten-days
+  state: resolved

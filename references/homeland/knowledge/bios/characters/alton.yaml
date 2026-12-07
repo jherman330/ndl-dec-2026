@@ -1,0 +1,273 @@
+# Biography drawn from chapters 1, 2, and 18 through 21. Alton DeVir.
+id: references/homeland/knowledge/bios/characters/alton
+type: bio
+work: references/homeland/work
+name: Alton DeVir
+kind: character
+status: draft
+motivation: He wants the old assassination answered, and SiNafay will not give him Drizzt.
+abilities: []
+limitations:
+- His death is ordered and not shown.
+- SiNafay orders him off Drizzt and aims him at the high priestesses.
+- He wants to strike Vierna and does not.
+- The acid is ordered and not brought.
+facts:
+- statement: Dinin places him at Sorcere and tells the Faceless One to kill him.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/bargain-with-the-faceless-one
+  sources:
+  - references/homeland/source/chapter-01#p28-p33
+  - references/homeland/design/scenes/bargain-with-the-faceless-one
+- statement: Dinin reports to Malice that Alton is at his studies in Sorcere and that he will be dealt with tonight.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/the-report-and-the-meld
+  sources:
+  - references/homeland/source/chapter-01#p68-p73
+  - references/homeland/design/scenes/the-report-and-the-meld
+- statement: Vierna addresses him as the Faceless One in his Sorcere chambers and hires him as House Do'Urden's eyes and ears. He already knew Dinin had resigned. He agrees to do what he can. He wants to strike her and does not.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-eyes-and-ears
+  sources:
+  - references/homeland/source/chapter-18#p1-p4
+  - references/homeland/source/chapter-18#p9
+  - references/homeland/source/chapter-18#p14-p16
+  - references/homeland/design/scenes/ch18-eyes-and-ears
+- statement: The apology names the assassination target with a damaged token. It is not repaired. His own understanding is that the jar, thirty years ago, was House Do'Urden's payment for the Faceless One's assassination of Alton, and that he never tried the salve.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch18-eyes-and-ears
+  sources:
+  - references/homeland/source/chapter-18#p11-p12
+  - references/homeland/design/scenes/ch18-eyes-and-ears
+- statement: He wants to name another house, even Baenre, take the staff, and turn it on Malice. SiNafay forbids that plan and orders him home. From the floor he sees that he is a pawn.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch18-never-ask-me-again
+  sources:
+  - references/homeland/source/chapter-18#p33
+  - references/homeland/source/chapter-18#p41
+  - references/homeland/source/chapter-18#p52
+  - references/homeland/design/scenes/ch18-never-ask-me-again
+- statement: He tells the council he is Alton DeVir, son of Matron Ginafae, a student of Sorcere on the night House Do'Urden attacked. A matron's spell is said to confirm the words.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p79-p82
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: By his count there has been no surface raid in two decades. An unnamed sister of his went once. He has been inside House Hun'ett only a few weeks.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch19-i-do
+  sources:
+  - references/homeland/source/chapter-19#p32-p34
+  - references/homeland/source/chapter-19#p38
+  - references/homeland/design/scenes/ch19-i-do
+- statement: He begs the right to kill Drizzt. She will not give it. He says he would have destroyed Drizzt in the attempt she calls bungled, and that he did not care. That attempt is not shown, and Drizzt's death is not shown. He still wants the son who embarrassed him in the Sorcere chambers. A broken word for the people in that complaint is not repaired. The promise of the high priestesses is enough that he holds. No date is set.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch21-foolish-devir
+  sources:
+  - references/homeland/source/chapter-21#p64
+  - references/homeland/source/chapter-21#p70-p75
+  - references/homeland/design/scenes/ch21-foolish-devir
+- statement: He is fifty-five and has never seen a mirror. He charges one in the entry hall and hits the stone behind the glass.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/alton-charges-the-mirror
+  sources:
+  - references/homeland/source/chapter-03#p22-p26
+  - references/homeland/design/scenes/alton-charges-the-mirror
+- statement: He claims House DeVir, fourth in the city, and Matron Ginafae. The master says the house is nothing, not fourth and not fifty-fourth, that Ginafae sees Lloth more clearly, and that everyone is dead except Alton. Those deaths are not shown. The attacking house is offered and then refused because of the mirror.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/house-devir-is-no-more
+  sources:
+  - references/homeland/source/chapter-03#p41-p51
+  - references/homeland/design/scenes/house-devir-is-no-more
+- statement: He offers to wear the Faceless One's identity and to burn the corpse as Alton DeVir. He claims thirty years of study can cover basic teaching. He says a dead master would be questioned and a dead student from a dead house would not. Masoj has not accepted.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/the-hunett-bargain
+  sources:
+  - references/homeland/source/chapter-03#p100-p107
+  - references/homeland/design/scenes/the-hunett-bargain
+- statement: He says not yet to Hun'ett as fifth house, then names fifth as the rank he cannot anger with no family behind him. Fifth is not settled.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/the-hunett-bargain
+  sources:
+  - references/homeland/source/chapter-03#p81-p82
+  - references/homeland/source/chapter-03#p106
+  - references/homeland/design/scenes/the-hunett-bargain
+- statement: He orders the acid and names revenge. He calls Masoj his young student. The acid is not brought. The page does not say the acid touches his face.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/get-the-acid
+  sources:
+  - references/homeland/source/chapter-03#p115-p123
+  - references/homeland/design/scenes/get-the-acid
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: Masoj is his only tie to the outside. For sixteen years he has let the contempt pass. He has no cleric at his call. He believes a surface tome from the Sorcere library is translated enough to try a spirit. The incantation syllables are not repaired into a spell.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/no-cleric-at-my-call
+  sources:
+  - references/homeland/source/chapter-07#p6-p18
+  - references/homeland/source/chapter-07#p22-p31
+  - references/homeland/design/scenes/a-translation
+- statement: He claims the book of a dead surface archmage, stolen by an orc and sold to drow agents. Masoj does not grant it. Who translated it is asked and not answered. A line is spoken. Nothing answers.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/a-translation
+  sources:
+  - references/homeland/source/chapter-07#p27-p32
+  - references/homeland/design/scenes/a-translation
+- statement: The spirit has Ginafae's face and does not know him. He calls the scars a disguise for revenge in the city. She begins a house name. The page stops at "It was House-". That name is not filled in. Run-together spirit lines and a Masoi spelling are not repaired.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/it-was-house
+  sources:
+  - references/homeland/source/chapter-07#p40
+  - references/homeland/source/chapter-07#p49-p52
+  - references/homeland/design/scenes/it-was-house
+- statement: He drops a fireball at his own feet and comes out burned. Masoj's line that he is a dead one is not a death. The lament about the web is Masoj's, and that killing is not done.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/fireball-at-his-own-feet
+  sources:
+  - references/homeland/source/chapter-07#p75-p78
+  - references/homeland/design/scenes/fireball-at-his-own-feet
+- statement: Sixteen years of the search have failed. He has just passed seventy and is called young. The narration's notion that a tenth of his life is behind him is not a comfort. He is not a real master. Masoj's title is Alton of No House Worth Mentioning. He reckons perhaps seven centuries left and growls vengeance. The guilty house is still unnamed. A joke about the Matron Mistress is dropped and is not a person.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/seven-centuries-of-searching
+  sources:
+  - references/homeland/source/chapter-07#p83-p92
+  - references/homeland/design/scenes/seven-centuries-of-searching
+- statement: He tells SiNafay he is Alton of House DeVir, the only survivor, that he did not know Gelroos's name, and that Gelroos would have killed him. The deaths in that claim are not shown. She says the life as Alton DeVir ended with the house and that he remains the Faceless One, Gelroos Hun'ett.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/gelroos-hunett
+  sources:
+  - references/homeland/source/chapter-09#p29-p33
+  - references/homeland/source/chapter-09#p42
+  - references/homeland/design/scenes/gelroos-hunett
+- statement: She says House Do'Urden. He cannot believe a house so far back defeated DeVir. She forbids any action and calls him a son of Hun'ett. The scene does not show him planning a blow.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/house-do-urden
+  sources:
+  - references/homeland/source/chapter-09#p53-p56
+  - references/homeland/design/scenes/house-do-urden
+- statement: If he strikes early in Gelroos's guise, she will expose him as an imposter, an unhoused rogue with an executioner on every side. That exposure is not carried out.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/eyes-in-the-academy
+  sources:
+  - references/homeland/source/chapter-09#p79
+  - references/homeland/design/scenes/eyes-in-the-academy
+
+# Appended from chapters 11 and 13. Existing claims above are unchanged.
+- statement: He has sat against a gigantic mushroom every day for a week, and the brothers do not see him. He names Daermon N'a'shezbaernon, which he calls the Ninth House, as the house that murdered his matron, his sisters and brothers, and all of House DeVir except himself. The ninth is that naming, not a new charter. Twenty years is this page's figure for the search. SiNafay Hun'ett, his adopted matron, ended it. The rage has not diminished. No plan is chosen. This scene does not show those deaths. Gelroos is not restated.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch11-twenty-years
+  sources:
+  - references/homeland/source/chapter-11#p75-p81
+  - references/homeland/design/scenes/ch11-twenty-years
+- statement: As a student at the fall he did not see what twenty years have since shown him. A damaged spelling of that span is read as the same twenty. Ginafae, by this account, spent Lloth-given power on a gnomish patrol and the house was doomed. The wizard son and the third house are not named.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch11-twenty-years
+  sources:
+  - references/homeland/source/chapter-11#p78-p80
+  - references/homeland/design/scenes/ch11-twenty-years
+- statement: Eighth after the grand melee is, he says, a fine achievement. He promises Drizzt will never live to claim the prowess and names the purple-eyed youth the first target so the death will hurt Matron Malice. Two decades is that round figure in his mouth, not a count of Drizzt's age. What is left of his chin is acid-torn. The application is not on the page. He asks for the plan and does not strike. The death is not done.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch13-you-will-not-harm-him
+  sources:
+  - references/homeland/source/chapter-13#p20-p30
+  - references/homeland/design/scenes/ch13-you-will-not-harm-him
+- statement: He cannot refute the threat. He is a rogue. Beyond the adopted house he has no family and would find no allies. Imposter is Masoj's threat, not a completed disguise. A letter-short printing of the house name is still Hun'ett.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch13-you-will-not-harm-him
+  sources:
+  - references/homeland/source/chapter-13#p25-p30
+  - references/homeland/design/scenes/ch13-you-will-not-harm-him
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: The master Drizzt knows as the Faceless One is Alton in this room. Gelroos is not restated. He praises the progress, cites a first rank year after year as what he has heard, and looses two lightning bolts. Drizzt is unhit. Alton decides the revenge will wait no longer on SiNafay and is about to speak the truth. The truth is not said. A damaged letter in the sword sentence is not a second claim. The panther pins him. He is unhurt. Fearing SiNafay, he tells them to go.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch15-guenhwyvar
+  sources:
+  - references/homeland/source/chapter-15#p19-p52
+  - references/homeland/design/scenes/ch15-guenhwyvar
+- statement: He had summoned Drizzt to watch and savor. An unprotected Do'Urden broke that plan. A broken word in the refusal of a debt is not repaired. The incident is done between them. Masoj will not tell SiNafay, because telling her would likely kill Alton and strip the war of its basis. Alton is not killed. He warns Masoj to watch for scimitars. His tenure is ending.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch15-panther-claws
+  sources:
+  - references/homeland/source/chapter-15#p57-p83
+  - references/homeland/design/scenes/ch15-panther-claws
+
+# Appended from chapters 22 through 25. Existing claims above are unchanged.
+- statement: He was behind the curtain and heard the grant. He does not think Masoj should have been sent back. She did not give him a second chance, though he desires Drizzt's death as fiercely as any. He kneels. She sends him to follow Masoj, keep him safe, and finish the deed, on his life. He beams. The threat does not land. A split word in that indifference is not used. The kill is not done. Gelroos is not restated.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch24-finish-the-deed
+  sources:
+  - references/homeland/source/chapter-24#p123-p137
+  - references/homeland/design/scenes/ch24-finish-the-deed
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: He watches from behind the stalagmite mound. Matron SiNafay gave him the wand when he set out after Masoj. He is disappointed the cat will do the killing. He keeps the wand for the remainder of House Do'Urden. Drizzt does not know he is there. The death he wants to see is not shown.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch26-too-easy
+  sources:
+  - references/homeland/source/chapter-26#p33-p35
+  - references/homeland/design/scenes/ch26-too-easy
+- statement: He throws back the cowl and shows a face scarred by acid for a disguise. He names himself Alton DeVir, lone survivor, and promises House Do'Urden will die, starting with Drizzt. Drizzt says he was not yet born. Alton answers that being a Do'Urden is the charge. The acid's application is not this scene. He is not yet in pieces.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch28-only-guenhwyvar
+  sources:
+  - references/homeland/source/chapter-28#p11-p19
+  - references/homeland/design/scenes/ch28-only-guenhwyvar
+- statement: He draws the wand SiNafay gave him. Masoj stops him to ask about betrayal. He sneers that corpses do not fight. The sneer is not a body.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch28-your-lives
+  sources:
+  - references/homeland/source/chapter-28#p26-p38
+  - references/homeland/design/scenes/ch28-your-lives
+- statement: A lightning bolt hits the cat and the cat still knocks him off the mound. He is face down between the melted holes that were his eyes. The wand snaps. He fits the pieces and protests that the glowing ends cannot do what they are doing. The wand explodes as the cat leaps. The blast alone does not put the pieces on the page.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch28-the-broken-wand
+  sources:
+  - references/homeland/source/chapter-28#p42-p57
+  - references/homeland/design/scenes/ch28-the-broken-wand
+- statement: Pieces of him lie at the bottom among smoldering robes. Drizzt asks the Faceless One if he has found peace and speaks to the scattered corpse. The question is not answered. The body is on the page.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch28-the-figurine-was-warm
+  sources:
+  - references/homeland/source/chapter-28#p76-p79
+  - references/homeland/design/scenes/ch28-the-figurine-was-warm
+- statement: Drizzt tells the family the Faceless One's name was Alton DeVir, and that Alton is dead. Malice concludes he proved the stronger and that Matron SiNafay accepted him and used him. The body was already the pieces. Gelroos as the Faceless One is not restated as a new discovery. The line that Gelroos was to kill him has no speaker.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch29-two-less-wizards
+  sources:
+  - references/homeland/source/chapter-29#p43-p55
+  - references/homeland/design/scenes/ch29-two-less-wizards

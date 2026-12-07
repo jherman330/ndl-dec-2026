@@ -1,0 +1,15 @@
+# Relationship established in chapter 15. Silence bought with nothing else. The leash file is unchanged.
+id: references/homeland/knowledge/relationships/masoj-and-alton-the-silence
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/characters/alton
+claim: Masoj says SiNafay need not know and wants nothing from the master whose tenure is ending. A broken word in the refusal of a debt is corrupted and is not repaired. Between them the incident is done. Telling her would likely kill Alton and strip the war of its basis. Masoj wants the battle and will keep Alton alive to protect it. Alton is not killed. SiNafay does not hear of the bolts.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch15-panther-claws
+sources:
+- references/homeland/source/chapter-15#p57-p64
+- references/homeland/design/scenes/ch15-panther-claws

@@ -1,0 +1,130 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/zaknafein
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Zaknafein offers himself
+status: draft
+summary: He wants a dagger in Briza's spine and does not use it, and a spider-shaped dagger hovers over his chest.
+setup_id: references/homeland/design/scenes/zaknafein-leaves-the-balcony
+payoff_id: references/homeland/design/scenes/ch27-final-prayers
+scene_ids:
+- references/homeland/design/scenes/zaknafein-leaves-the-balcony
+- references/homeland/design/scenes/zaknafein-leaves-the-balcony
+- references/homeland/design/scenes/daylight-in-the-chapel
+- references/homeland/design/scenes/zaknafein-asks-the-city
+- references/homeland/design/scenes/a-child-of-his-loins
+- references/homeland/design/scenes/this-one-is-different
+- references/homeland/design/scenes/this-one-is-different
+- references/homeland/design/scenes/show-her
+- references/homeland/design/scenes/drow-justice
+- references/homeland/design/scenes/ch10-do-not-send-him
+- references/homeland/design/scenes/ch10-do-not-send-him
+- references/homeland/design/scenes/ch11-extension-of-his-rage
+- references/homeland/design/scenes/ch11-claim-your-second-kill
+- references/homeland/design/scenes/ch11-to-lose-is-to-die
+- references/homeland/design/scenes/ch11-this-is-the-world
+- references/homeland/design/scenes/ch17-two-hands-is-dead
+- references/homeland/design/scenes/ch17-ninth-house
+- references/homeland/design/scenes/ch17-claws-and-fangs
+- references/homeland/design/scenes/ch21-a-female-child
+- references/homeland/design/scenes/ch21-as-it-once-was
+- references/homeland/design/scenes/ch21-a-clean-blow
+- references/homeland/design/scenes/ch25-child-killer
+- references/homeland/design/scenes/ch25-i-kill-drow
+- references/homeland/design/scenes/ch25-my-son
+- references/homeland/design/scenes/ch25-no-longer-alone
+- references/homeland/design/scenes/ch27-untroubled-dreams
+- references/homeland/design/scenes/ch27-a-young-drow-must-die
+- references/homeland/design/scenes/ch27-in-the-boys-stead
+- references/homeland/design/scenes/ch27-final-prayers
+bio_ids:
+- references/homeland/knowledge/bios/characters/zaknafein
+steps:
+- scene_id: references/homeland/design/scenes/zaknafein-leaves-the-balcony
+  statement: On the balcony he wants a dagger in Briza's spine and does not use it.
+  stance: intention
+- scene_id: references/homeland/design/scenes/zaknafein-leaves-the-balcony
+  statement: Nothing pleases him more than killing drow, particularly clerics of Lloth. He would as happily kill Do'Urden's clerics.
+  stance: fact
+- scene_id: references/homeland/design/scenes/daylight-in-the-chapel
+  statement: He takes Matron Ginafae's tongue with the whip after the daylight pellet blinds the chapel.
+  stance: fact
+- scene_id: references/homeland/design/scenes/zaknafein-asks-the-city
+  statement: The lament is damaged in the source. What can be read is a plea against the place, a wish to leave or to stand against his kin, and the claim that he is not a drow by choice or deed.
+  stance: fact
+- scene_id: references/homeland/design/scenes/a-child-of-his-loins
+  statement: Vierna's report makes him hope the boy is a child of his blood. He whispers it and does not say it to her. The hope does not name him the father.
+  stance: intention
+- scene_id: references/homeland/design/scenes/this-one-is-different
+  statement: He will train this one, as he trained a thousand, to be a killer. The thousand is his accounting, not a census. He has not resisted that revulsion in four centuries. The boy does not hear the purpose.
+  stance: intention
+- scene_id: references/homeland/design/scenes/this-one-is-different
+  statement: He decides the boy is different and does not know whether to thank his blood or the wean-mother. The dream returns the screams of the children of House DeVir under swords of soldiers he trained. He cries that this one is different. He has to believe it. The dream is not a death this scene shows.
+  stance: belief
+- scene_id: references/homeland/design/scenes/show-her
+  statement: Malice says the boy has the proper blood and looks back at Zak. The claim does not name him. A hope that he is the father is not upgraded. He charges so she will not hear an answer that would hand the training to Dinin. A damaged join in that motive is not a different order. He breaks the nose. The hatred sickens him, and he decides it was required. He knocks Drizzt out and does not answer her verdict that the boy is ready.
+  stance: intention
+- scene_id: references/homeland/design/scenes/drow-justice
+  statement: He says this is drow justice and wants the brutality to stay for the rest of the boy's life. He offers no consolation.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch10-do-not-send-him
+  statement: From below the throne he asks for two more years. He claims Drizzt is already better than half the Academy and would be the finest swordsman in Menzoberranzan with that delay. She does not deny the skill and still says he goes. Drizzt has told him the farce. He calls the other lessons treachery. He wins by passion, and so does Drizzt, and the Academy's conforming ways must not take it.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch10-do-not-send-him
+  statement: She says the boy is her son, not his sire's. The sire is not named. A hope that Zak is the father is not upgraded. If he interferes, his heart will be given to Lloth. That giving is not done. He leaves with no plan. The screams of House DeVir's dying children return. They never reached the Academy. He thinks they may have been better off dead. The raid is not replayed.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch11-extension-of-his-rage
+  statement: He hopes the boy does not have a drow warrior's heart, and he concludes that either answer dooms him. The scene does not prove the doom. The act he walks toward stays unnamed. Another problem the sword might answer is not named.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch11-claim-your-second-kill
+  statement: He defines the title as the feeling of murder. He offers the pleasure of killing a high priestess and the screams of dying children. This scene does not say which children. He tells Drizzt to claim a second kill in the belly, so the screams will echo. Drizzt does not take it. A ceramic ball stays in Zak's hand, unused. The preferable outcome he dreads is not named in this scene.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch11-to-lose-is-to-die
+  statement: At the throat he believes one clean blow would be mercy, before the Academy's masters get the boy, and he throws the sword. To lose is to die, by his shout. He has no answer when asked if he enjoys killing drow. The narration says he has come to see that penchant as cowardice. Drizzt does not hear that sentence. Either way, the Drizzt he knew will die. No death is done. The last whisper meets a closed door.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch11-this-is-the-world
+  statement: He does not come to the training room in the morning. No new message arrives. Drizzt classes the five-year bond as finished.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch17-two-hands-is-dead
+  statement: He stands behind the bow, pricing the decade the page carries and does not restore. He heard the accord with Lloth, not the ambiguity. A finer blade that had tasted Drizzt's blood stays a wish. Two-hands is long dead is his declaration, not a body. The secondboy lives. The sword clangs. A hope that he is the father is not upgraded.
+  stance: belief
+- scene_id: references/homeland/design/scenes/ch17-ninth-house
+  statement: He covers a smile. He dares to hope a bit of the old Drizzt remains, and that the Academy has not fully tainted him. The hope is hidden from the room. He kneels as if he is elsewhere. Drizzt's wonder, that a war would thrill him with more drow to kill, is not his answer.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch17-claws-and-fangs
+  statement: He stays on the balcony, torn between sneaking to Drizzt's side and hoping for news of his death. He watches for safety and secretly hopes a lurking monster's claws and fangs end the dilemma. A comma in that hope is damage. One hope remains. Both outcomes stay live. The patrol has no result from this balcony. He is often her lover, a tie already recorded, and they share little else. The battles over Vierna are centuries-old memory and are not replayed. A hope that he is the father is not upgraded.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch21-a-female-child
+  statement: From the shadows he hears Dinin's account and takes it that Drizzt killed a child. The hacking is Dinin's story. The child was left alive.
+  stance: belief
+- scene_id: references/homeland/design/scenes/ch21-as-it-once-was
+  statement: He offers the gym, as it once was, in a week. The friendliness hides a thought of cutting Drizzt down. The narration calls him Drizzt's uncle in that corridor. The house token in his welcome is damaged and is not repaired.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch21-a-clean-blow
+  statement: The edge must have no jags or burrs, and the deed no malice or anger. A clean blow would do what he says he should have done a decade before. He has decided Drizzt is past reason. He cannot stay the sword. He has to kill Drizzt. That death is not shown.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch25-child-killer
+  statement: The charge that Drizzt killed the surface child is his accusation, not a death this scene shows. He asks about the screams. The kick flattens his nose. He returns hating himself and Drizzt equally.
+  stance: belief
+- scene_id: references/homeland/design/scenes/ch25-i-kill-drow
+  statement: Enjoyment is corrected to satisfaction, and the killing is to kill drow. Malice would not let him live if he did not serve her. She hates him for what he knows. The lament is missing a pronoun and is not completed into a credo. He kills drow to serve her and to placate the rage. The children's screams bring the fury back. He pins Drizzt. Dinin said stays cut off. He leaps back when the child is declared alive.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch25-my-son
+  statement: The words that hit him are the confession in the gym. The matrons' he decided wrongly is not given to him. He throws the swords aside, weeps, and says Drizzt survived the Academy where all the others died. The cause of those deaths is not given. He says my son. The scene title is not that statement. A hope that he is the father is stated here.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch25-no-longer-alone
+  statement: The narration calls him the newfound father after the claim. He has no road out. A digit in where he would go is not restored. Tho and Th are not a route. He is trapped, as Drizzt is trapped. He says Drizzt will kill drow in Menzoberranzan or be killed. He does not lament killing dark elves, except the children, whose cries he promises he has never caused. Born or bent stays his question. He would sacrifice everything for a chance at Lloth's face. Broken quotes on that agreement are not patched.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch27-untroubled-dreams
+  statement: The first peaceful sleep of his life is deep enough for the sisters to take both swords. He is free, in the dream, of the secret and of the lie that dominated his adult life, because Drizzt survived with spirit and morality intact. He is no longer alone inside that dream. Briza's whip wakes him. His warning lowers it. He goes unarmed. He does not yet know the charge.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch27-a-young-drow-must-die
+  statement: He refuses to whip Drizzt. She says they grew close in the gym, father and son. He concludes she watched, and probably Briza. That wording is her use of the meeting, not a new discovery of the kinship. He begs her not to kill the boy. She prices a living elven child at a young drow's death. That death is not done. He hears her regret as a lie. Briza's whip lowers under his look and does not strike him.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch27-in-the-boys-stead
+  statement: He offers himself in the boy's place. The narration says this was what she wanted from the beginning. He hopes the son finds an escape he never found. If he disrupts the ceremony, Drizzt goes to Briza. A split word in that warning is not a further threat. He says he will be at peace and she will ever be at war. The death is not shown.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch27-final-prayers
+  statement: He does not resist the ties on the spider-shaped altar. Readable pieces of the next utterance include a cry and the words my daughter. Those pieces are not smoothed into a sentence and are not a finished kinship. Vierna slaps him and tells him to take his lies to the grave. He tells her to deny it as she chooses. He prays that the son live and follow the heart. A spider-shaped dagger hovers over his chest. The narration calls the prayers final. That frame is not a completed death. The stroke is not on the page.
+  stance: intention

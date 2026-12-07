@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-house-treat-the-thrust-as-his-crime
+type: question
+work: references/homeland/work
+status: draft
+text: Will the house treat the compelled thrust as his crime?
+events:
+- scene_id: references/homeland/design/scenes/ch10-finish-the-strike
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch10-never-strike-a-female
+  state: partially_answered

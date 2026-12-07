@@ -1,0 +1,16 @@
+# Relationship established in chapter 11. The hall. The later gym file is unchanged.
+id: references/homeland/knowledge/relationships/drizzt-and-zaknafein-the-farewell
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/zaknafein
+claim: Zak offers his own stomach as the second kill that would prove the title. Drizzt wins the throat and will not take it. At the throat Zak believes one clean blow would be mercy and throws the sword. He says the boy will take a dagger for being blind to their world, or become one of them. Either way the Drizzt he knew will die. No death is done. The last whisper meets a closed door.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch11-to-lose-is-to-die
+sources:
+- references/homeland/source/chapter-11#p25-p30
+- references/homeland/source/chapter-11#p51-p67
+- references/homeland/design/scenes/ch11-claim-your-second-kill

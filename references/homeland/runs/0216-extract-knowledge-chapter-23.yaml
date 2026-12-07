@@ -1,0 +1,35 @@
+# Checkpoint for Chapter 23 knowledge.
+id: references/homeland/runs/0216-extract-knowledge-chapter-23
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-23
+status: completed
+inputs:
+  - references/homeland/source/chapter-23
+  - references/homeland/design/scenes/ch23-the-gnomes-took-him
+  - references/homeland/design/scenes/ch23-a-single-clean-blow
+  - references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+  - references/homeland/design/scenes/ch23-bring-me-more
+outputs:
+  - references/homeland/knowledge/bios/characters/belwar
+  - references/homeland/knowledge/bios/monsters/earth-elemental
+  - references/homeland/knowledge/articles/deep-gnomes
+  - references/homeland/knowledge/articles/summoning-stone
+  - references/homeland/knowledge/articles/drow-innate-power
+  - references/homeland/knowledge/articles/onyx-figurine
+  - references/homeland/knowledge/locations/blingdenstone
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/dinin
+  - references/homeland/knowledge/bios/characters/masoj-hunett
+  - references/homeland/knowledge/bios/monsters/guenhwyvar
+  - references/homeland/knowledge/relationships/belwar-and-drizzt-the-clean-blow
+  - references/homeland/knowledge/relationships/belwar-and-drizzt-the-hands
+  - references/homeland/knowledge/relationships/masoj-and-guenhwyvar-bring-me-more
+  - references/homeland/knowledge/journal/ch23-the-gnomes-took-him
+  - references/homeland/knowledge/journal/ch23-a-single-clean-blow
+  - references/homeland/knowledge/journal/ch23-cut-off-the-gnomes-hands
+  - references/homeland/knowledge/journal/ch23-bring-me-more
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

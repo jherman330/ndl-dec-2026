@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/were-the-children-who-died-before-it-spared
+type: question
+work: references/homeland/work
+status: draft
+text: Were the children who died before it actually spared?
+events:
+- scene_id: references/homeland/design/scenes/ch10-do-not-send-him
+  state: introduced

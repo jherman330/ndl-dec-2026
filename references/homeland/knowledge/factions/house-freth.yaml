@@ -1,0 +1,22 @@
+# Knowledge article. House Freth.
+id: references/homeland/knowledge/factions/house-freth
+type: article
+work: references/homeland/work
+subtype: faction
+title: House Freth
+status: draft
+facts:
+- statement: Three young drow, two female and one male, are all that remain. The eldest is a cleric just finished at the Academy. Asked who attacked them, they shout the guilty house together. Zak calls the shout rehearsed. The spelling they shout is damaged and is not recorded as a separate house.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/orphans-of-house-freth
+  sources:
+  - references/homeland/source/chapter-09#p104-p105
+  - references/homeland/design/scenes/orphans-of-house-freth
+- statement: Baenre accepts them. Nobles they were born and remain. They bear the name Baenre. Whispers dislike the adoption. Three young nobles, two of them female, are a prize other houses would have taken.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/orphans-of-house-freth
+  sources:
+  - references/homeland/source/chapter-09#p110-p114
+  - references/homeland/design/scenes/orphans-of-house-freth

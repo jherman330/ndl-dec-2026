@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-he-keep-calling-the-pleasure-wrong
+type: question
+work: references/homeland/work
+status: draft
+text: Can he keep calling the pleasure wrong after he has felt it?
+events:
+- scene_id: references/homeland/design/scenes/onlookers-not-witnesses
+  state: introduced
+- scene_id: references/homeland/design/scenes/drow-justice
+  state: partially_answered

@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-malice-punish-the-greeting
+type: question
+work: references/homeland/work
+status: draft
+text: Will Malice still punish the greeting once the stun breaks?
+events:
+- scene_id: references/homeland/design/scenes/greetings-zaknafein
+  state: introduced
+- scene_id: references/homeland/design/scenes/two-hands
+  state: resolved

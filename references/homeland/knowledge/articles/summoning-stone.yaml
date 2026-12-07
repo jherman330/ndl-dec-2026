@@ -1,0 +1,36 @@
+# Knowledge article. The emerald summoning stone.
+id: references/homeland/knowledge/articles/summoning-stone
+type: article
+work: references/homeland/work
+subtype: artifact
+title: Summoning stone
+status: draft
+facts:
+- statement: Belwar wears a magical emerald, the summoning stone, on a chain at his neck while the camp is cut for escape. What it summons is not shown in the camp.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-plucking-gems
+  sources:
+  - references/homeland/source/chapter-22#p4-p5
+  - references/homeland/design/scenes/ch22-plucking-gems
+- statement: Dinin calls the gnome leader the key to their strength with the stone and orders Drizzt to reach him. Drizzt does not fully understand the gnomish power hinted at.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch22-might-we-parley
+  sources:
+  - references/homeland/source/chapter-22#p34-p36
+  - references/homeland/design/scenes/ch22-might-we-parley
+- statement: Belwar pulls the emerald from his neck and throws it at Drizzt's feet. An earth elemental rises from the floor. The stone is the camp's emerald, and the body it raises is that elemental.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-summoning-stone
+  sources:
+  - references/homeland/source/chapter-22#p42-p46
+  - references/homeland/design/scenes/ch22-summoning-stone
+- statement: The patrol's high priestess says she carried a releasing spell as a safeguard against earth elementals, especially for gnome tricks with the stone. The spell turns a traced square of the floor to mud and frees Masoj. She sees it was not needed against the rubble in the manner she prepared.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch23-the-gnomes-took-him
+  sources:
+  - references/homeland/source/chapter-23#p4-p13
+  - references/homeland/design/scenes/ch23-the-gnomes-took-him

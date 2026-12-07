@@ -1,0 +1,22 @@
+# Knowledge article. The scrying bowl and the onyx chalice.
+id: references/homeland/knowledge/articles/scrying-bowl
+type: article
+work: references/homeland/work
+subtype: artifact
+title: Scrying bowl
+status: draft
+facts:
+- statement: Briza names the scrying bowl. It is wide and golden, laced with black pearls, kept in the central altar of the chapel. The prized possession she brings from the most sacred compartment is a great onyx chalice. Malice dips it in the sticky unholy water of the font and pours the water into the bowl. She chants the syllables printed as Spide-rae aught icor ven. The chant is not translated. She and Briza sit down to watch. No image has appeared yet.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch25-the-scrying-bowl
+  sources:
+  - references/homeland/source/chapter-25#p21-p23
+  - references/homeland/design/scenes/ch25-the-scrying-bowl
+- statement: Briza and Malice stare into the bowl. They have watched the conclusion of the battle in the gym and heard every word. The bowl is the window. The matrons' sentence over it is not carried back into the gym.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch25-so-now-we-know
+  sources:
+  - references/homeland/source/chapter-25#p70-p72
+  - references/homeland/design/scenes/ch25-so-now-we-know

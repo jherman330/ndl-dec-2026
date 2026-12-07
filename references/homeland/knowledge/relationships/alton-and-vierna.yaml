@@ -1,0 +1,15 @@
+# Relationship established in chapters 18 through 21.
+id: references/homeland/knowledge/relationships/alton-and-vierna
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/alton
+- references/homeland/knowledge/bios/characters/vierna
+claim: She hires him as Do'Urden's spy and still thinks she is speaking to the Faceless One. He wants to strike her and does not.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch18-eyes-and-ears
+sources:
+- references/homeland/source/chapter-18#p1-p17
+- references/homeland/design/scenes/ch18-eyes-and-ears

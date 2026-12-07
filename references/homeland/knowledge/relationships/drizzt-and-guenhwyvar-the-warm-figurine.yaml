@@ -1,0 +1,15 @@
+# Relationship. The figurine is pocketed. The call is not made. Survival is a hope.
+id: references/homeland/knowledge/relationships/drizzt-and-guenhwyvar-the-warm-figurine
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/monsters/guenhwyvar
+claim: No sign of the cat remains in the rubble. GuenhwyYar is not a second name, and hmt is not a word. The onyx figurine is warm and its magic feels diminished. He wants to call and does not, because he holds that travel between planes taxes the cat. He can only hope Guenhwyvar survived. Survival is not shown in this scene.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch28-the-figurine-was-warm
+sources:
+- references/homeland/source/chapter-28#p80-p84
+- references/homeland/design/scenes/ch28-the-figurine-was-warm

@@ -1,0 +1,68 @@
+# Observed heatmap for Zak's watch. Presence, not quality.
+id: references/homeland/design/heatmaps/ch17-claws-and-fangs
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch17-claws-and-fangs
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-17#p116-p120
+    rationale: The lake's fights stop, which is why the motion drops. He looks at the city, remembers centuries, and does not receive a result. Situation and relationship stay where they were.
+  - dimension: action_intensity
+    value: 0
+    confidence: high
+    locator: references/homeland/source/chapter-17#p116-p120
+    rationale: The scrags are elsewhere, which is why action leaves the page. He does not draw, sneak, or strike. The monsters he hopes for are not in the house.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-17#p116-p120
+    rationale: Her eye keeps him in, and the two news he wants cannot both arrive. A want to act is opposed by the matron and by his own split. Nothing on the vantage is about to happen.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-17#p116-p120
+    rationale: The tear between a safe return and a monster's end, plus the old defeat over Vierna, fills the watch. Feeling is the scene. No event competes with it.
+  - dimension: character_development
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p118-p120
+    rationale: He adds the doubt that he ever influenced the boy, using Vierna as the proof a mother's religion can outlast him. The dilemma itself is not resolved into one wish.
+  - dimension: character_revelation
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p116-p119
+    rationale: The split wish was seeded when the sword hit the stone. What is new is the older loss. Vierna's fate is the measure he cannot apply to a male child, and he cannot tell whether Malice is right to fear him.
+  - dimension: worldbuilding
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p117-p119
+    rationale: Lover and little else, and a female child's fate sealed at birth, are two facts that frame why he stays. They are memory, not the scene's main teaching.
+  - dimension: mystery_and_intrigue
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p119-p120
+    rationale: Whether his influence is real, and which news would actually free him, are left open on purpose. One question presses. No revelation arrives.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-17#p116-p120
+    rationale: Drizzt's life is the stake that would end the watch either by returning or by a monster. Zak's own confinement is the local cost. The outcome stays offstage.
+  - dimension: humor_and_levity
+    value: 0
+    confidence: high
+    locator: references/homeland/source/chapter-17#p116-p120
+    rationale: The secret hope is not witty. The city and the memory of Vierna give the reader no lightness.
+  - dimension: narrative_progression
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-17#p116-p120
+    rationale: The patrol thread is watched from home and not advanced. The dilemma deepens by the Vierna comparison and remains the same unresolved wish.
+objective_metrics:
+  word_count: 237
+  dialogue_ratio_estimate: 0.05
+  beat_count: 1

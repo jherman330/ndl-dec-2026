@@ -1,0 +1,309 @@
+# Biography drawn from chapters 1, 2, and 18 through 21. Dinin Do'Urden.
+id: references/homeland/knowledge/bios/characters/dinin
+type: bio
+work: references/homeland/work
+name: Dinin Do'Urden
+kind: character
+status: draft
+motivation: He wants the house raised, and he wants the cruelty of the night to be his.
+abilities:
+- Rides a lizard across floor, wall, and ceiling.
+- Silent hand code.
+- Innate globe of darkness.
+- Levitation.
+- Kills with a sword from behind.
+- Patrol leader on the surface raid.
+- Masoj calls him a former master of Melee-Magthere.
+limitations:
+- A male in a priestess-ruled house.
+- He fears a high priestess reading the thought he does not say.
+facts:
+- statement: He is secondboy of House Do'Urden and a son of Matron Malice.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/bargain-with-the-faceless-one
+  sources:
+  - references/homeland/source/chapter-01#p24-p25
+  - references/homeland/design/scenes/bargain-with-the-faceless-one
+- statement: He goes alone to the Academy so no unfriendly drow will see the errand.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/dinin-rides-to-the-academy
+  sources:
+  - references/homeland/source/chapter-01#p5-p11
+  - references/homeland/design/scenes/dinin-rides-to-the-academy
+- statement: He delays Alton DeVir's death until Narbondel nears its zenith and wants Alton to die without hope.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/bargain-with-the-faceless-one
+  sources:
+  - references/homeland/source/chapter-01#p30-p33
+  - references/homeland/design/scenes/bargain-with-the-faceless-one
+- statement: He tells Malice only that Alton will die tonight, and hides the changed hour.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/the-report-and-the-meld
+  sources:
+  - references/homeland/source/chapter-01#p72-p73
+  - references/homeland/design/scenes/the-report-and-the-meld
+- statement: He kills Nalfein by turning him with a false alert, then names himself elderboy.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/dinin-kills-nalfein
+  sources:
+  - references/homeland/source/chapter-02#p58-p61
+  - references/homeland/design/scenes/dinin-kills-nalfein
+- statement: He tells Zaknafein that a DeVir soldier killed Nalfein.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/cleanup-of-house-devir
+  sources:
+  - references/homeland/source/chapter-02#p82
+  - references/homeland/design/scenes/cleanup-of-house-devir
+- statement: He has resigned from the Academy. Alton already knew. Vierna treats the resignations as one withdrawal. SiNafay agrees Do'Urden planted him in the patrol with Drizzt and Masoj.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-eyes-and-ears
+  sources:
+  - references/homeland/source/chapter-18#p4
+  - references/homeland/source/chapter-18#p28
+  - references/homeland/design/scenes/ch18-never-ask-me-again
+- statement: He hears the doubt Drizzt meant for the cat. He names the mission a surface raid on the elves. The duration he gives is two weeks, maybe three, leaving in a fortnight. A damaged name tags the question he answers, and that question is not given to Drizzt.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch19-a-surface-raid
+  sources:
+  - references/homeland/source/chapter-19#p10
+  - references/homeland/source/chapter-19#p26-p30
+  - references/homeland/design/scenes/ch19-a-surface-raid
+- statement: From the doorway he hears the song of justice as a younger brother convincing himself.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch19-song-of-justice
+  sources:
+  - references/homeland/source/chapter-19#p64
+  - references/homeland/design/scenes/ch19-song-of-justice
+- statement: He calls the moment the glory of being a drow. He counts the spared child as Drizzt's victory and later whispers that his brother has at last learned what it is to be a drow warrior.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch20-sparkling-eyes
+  sources:
+  - references/homeland/source/chapter-20#p43
+  - references/homeland/source/chapter-20#p54
+  - references/homeland/source/chapter-20#p64
+  - references/homeland/design/scenes/ch20-sparkling-eyes
+- statement: In the hall he says no drow was slain, that he killed five, all females, and that Drizzt's one kill was a female child hacked apart. The child was not killed. He says Shar Nadal stole another female and would not answer the challenge.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch21-a-female-child
+  sources:
+  - references/homeland/source/chapter-21#p2-p14
+  - references/homeland/design/scenes/ch21-a-female-child
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: Zak names him as the brother Drizzt knows. He is not named as Nalfein's killer.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/died-at-the-hands-of-a-drow
+  sources:
+  - references/homeland/source/chapter-08#p43
+  - references/homeland/design/scenes/died-at-the-hands-of-a-drow
+- statement: Zak fears Malice will use a slip as the excuse to hand Drizzt's training to Dinin or some other passionless killer.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/show-her
+  sources:
+  - references/homeland/source/chapter-08#p66
+  - references/homeland/design/scenes/show-her
+- statement: Malice says he will leave the Academy soon. Zak holds that he is still twice the fighter and ten times the heartless killer.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/not-the-point
+  sources:
+  - references/homeland/source/chapter-08#p93
+  - references/homeland/source/chapter-08#p98
+  - references/homeland/design/scenes/not-the-point
+- statement: He has gone to the council's summons with Vierna. Drizzt hopes for a glimpse during the siege. He is not shown in it.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/nineteen-years-inside
+  sources:
+  - references/homeland/source/chapter-09#p88
+  - references/homeland/source/chapter-09#p121
+  - references/homeland/design/scenes/drow-justice
+
+# Appended from chapters 11 through 13. Existing claims above are unchanged.
+- statement: He comes early, calls Drizzt Secondboy, and says the Academy will teach him Menzoberranzan and who he and his people are. The question he answers was rhetorical. They leave the balcony by a magical descent. The scene does not name a new spell.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch11-this-is-the-world
+  sources:
+  - references/homeland/source/chapter-11#p71-p74
+  - references/homeland/design/scenes/ch11-this-is-the-world
+- statement: He stands among the masters. The scene does not date the appointment. Drizzt pretends not to see him, as warned.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-tier-breche
+  sources:
+  - references/homeland/source/chapter-12#p12
+  - references/homeland/design/scenes/ch12-tier-breche
+- statement: On the fiftieth morning he whispers the formal house to Drizzt alone and moves on.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-only-one-victor
+  sources:
+  - references/homeland/source/chapter-12#p44-p47
+  - references/homeland/design/scenes/ch12-only-one-victor
+- statement: From the catwalk he swells with pride, then, after Kelnozz's blow, his face is bright with embarrassment and anger.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-it-is-our-way
+  sources:
+  - references/homeland/source/chapter-12#p85-p109
+  - references/homeland/design/scenes/ch12-it-is-our-way
+- statement: Pride in the compliments becomes wariness. He is elderboy because he eliminated Nalfein. The knife, the meld, and the chapel are not retold. He fears Drizzt is eyeing, perhaps, the title. The perhaps keeps that eyeing as his fear, not as Drizzt's declared intent.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch13-eyeing-the-title
+  sources:
+  - references/homeland/design/scenes/ch13-eyeing-the-title
+- statement: He mutters that Drizzt is still a fool for showing his position. Hatch'net's reminder, that elderboys should beware secondboys with such skills, takes his widening smile. The warning is spoken to him, not to Drizzt.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch13-so-i-have-learned
+  sources:
+  - references/homeland/source/chapter-13#p49-p59
+  - references/homeland/design/scenes/ch13-so-i-have-learned
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: He leads the other half of the ninth-year patrol, with Berg'inyon at its point.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-practice-patrols
+  sources:
+  - references/homeland/source/chapter-14#p1-p4
+  - references/homeland/design/scenes/ch14-practice-patrols
+- statement: He and Berg'inyon come off Drizzt's ledge and help drop the last hook horror.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-steal-the-child
+  sources:
+  - references/homeland/source/chapter-14#p39-p45
+  - references/homeland/design/scenes/ch14-steal-the-child
+- statement: He calls it a fine fight with one loss. He lays a blade across the back wound and threatens to cut the tongue out. He does not confirm the staging. The tongue is not cut.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch14-of-no-consequence
+  sources:
+  - references/homeland/source/chapter-14#p46-p62
+  - references/homeland/design/scenes/ch14-of-no-consequence
+- statement: He answers the plant with rank in the Academy and the family. He weighs the end of a rival. Malice would accept punishment of an impertinent younger brother. He thinks the two hook horrors would hard-press Zaknafein. He does not strike. Vierna's door is the exit he is glad of. Both put the weapons away.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch14-learn-your-place
+  sources:
+  - references/homeland/source/chapter-14#p63-p76
+  - references/homeland/design/scenes/ch14-learn-your-place
+- statement: He thanks Drizzt for the attack on the night House DeVir ceased to exist. He laughs and calls him the child. The battle was won and the act brought the family no peril, by his say. His last word is that it never happened. Vierna says he put his sword into Nalfein's back. This scene does not show that death. Drizzt's reading, that Dinin wants him dead and would use the females, is Drizzt's reading.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch14-it-never-happened
+  sources:
+  - references/homeland/source/chapter-14#p85-p126
+  - references/homeland/design/scenes/ch14-it-never-happened
+- statement: He answers, unbidden, that no house behind them in rank could be the conspirator. He reasons from ninth place, four high priestesses, two former mistresses, two former masters, Drizzt's laurels, and nearly four hundred soldiers. That count is his claim and is not reconciled. The look at Zak leaves the two masters unnamed. Ninth stays a declaration. He will lead the patrol. His eyes light at assassination. He will strike only with her consent. A doubled mark on the past disobedience is not a second event. Nothing pleases him more than the chance, and the chance is not taken in the chapel.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch17-ninth-house
+  sources:
+  - references/homeland/source/chapter-17#p48-p87
+  - references/homeland/design/scenes/ch17-ninth-house
+- statement: On the lake he watches more than casually. That presence keeps Masoj's third bolt a want. He orders a guard. No drow dies.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch17-another-enemy-defeated
+  sources:
+  - references/homeland/source/chapter-17#p102-p115
+  - references/homeland/design/scenes/ch17-another-enemy-defeated
+
+# Appended from chapters 22 through 25. Existing claims above are unchanged.
+- statement: He calls the gnomes wicked and powerful. Asked if they are as wicked as surface elves, he answers Almost and misses the sarcasm. A high priestess joins the muster. She is not named. His patrol will lead.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+  sources:
+  - references/homeland/source/chapter-22#p6-p13
+  - references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+- statement: He confirms the hammer, closes the parley by the cloak, and orders Drizzt to darken the corridor and reach the gnome leader, the key to the stone. Other patrols are already moving. The issue is closed.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch22-might-we-parley
+  sources:
+  - references/homeland/source/chapter-22#p22-p36
+  - references/homeland/design/scenes/ch22-might-we-parley
+- statement: He returns to a cavern he did not witness. Masoj says the gnomes took Drizzt. He threatens the ruling council if the cat is refused. The cat is sent on the scent. Some gnomes have escaped, by his say, before the door is opened.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch23-the-gnomes-took-him
+  sources:
+  - references/homeland/source/chapter-23#p1-p21
+  - references/homeland/design/scenes/ch23-the-gnomes-took-him
+- statement: He calls the survival luck, returns the scimitars, and orders the two paralyzed gnomes finished. Svirfnebli do not make good slaves. The print Dillin is him, not a second brother. One gnome dies. For Belwar he prices the life at the hands and wants the screams. The scream does not come. He does not trust the motive. He does not slaughter Belwar.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+  sources:
+  - references/homeland/source/chapter-23#p55-p81
+  - references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+- statement: Healthy escapees are a different failure from a handless message. He wants them caught. The day is won, the losses great, and the wizard's pet may still be fun. The closing mark is damaged. He does not see Masoj's kick. He laughs with the patrol.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch23-bring-me-more
+  sources:
+  - references/homeland/source/chapter-23#p82-p99
+  - references/homeland/design/scenes/ch23-bring-me-more
+- statement: Briza's report gives him five gnome kills, the main assault, and the largest tally. That five is the report.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-eight-drow-dead
+  sources:
+  - references/homeland/source/chapter-24#p1-p4
+  - references/homeland/design/scenes/ch24-eight-drow-dead
+- statement: On the corridor the victory does not buy him the conversation. Zak stops the sword before it clears, on his life. He says Malice will hear of it and leaves on the word hero. He is not killed.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch24-on-your-life
+  sources:
+  - references/homeland/source/chapter-24#p64-p77
+  - references/homeland/design/scenes/ch24-on-your-life
+- statement: Zak says he was not always elderboy, that he killed Nalfein, and that he may suspect another secondboy of the same course. Drizzt already knows the killing. The suspicion is Zak's offer, not a plan shown in Dinin. He is not in the talk.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-the-gym-awaits
+  sources:
+  - references/homeland/source/chapter-24#p78-p85
+  - references/homeland/design/scenes/ch24-the-gym-awaits
+- statement: In the chapel he is under the whip for memory. Doubt invites more. He offers Masoj's exclusion from the surface raid and a jealousy many share. A mid-word capital in his name is not another person. He says the cat holds closer to Drizzt, a point he ordered, and that Masoj does not like it. An if-we-are-wrong is screamed down. He slumps with nothing to add. He is not killed.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-house-hunett
+  sources:
+  - references/homeland/source/chapter-24#p138-p171
+  - references/homeland/design/scenes/ch24-house-hunett
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: He stands by the left wall with Rizzen. Zak is the one not there. He calls the Faceless One master of the Academy, of Sorcere. The next clause has no subject, and no person is supplied for have dealt with him often. He growls the link. The paragraph that follows, about Gelroos and the night House DeVir fell, names no speaker and is not given to him.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch29-two-less-wizards
+  sources:
+  - references/homeland/source/chapter-29#p21-p23
+  - references/homeland/source/chapter-29#p43-p50
+  - references/homeland/design/scenes/ch29-two-less-wizards
+- statement: He is not the only one who gasps when Malice pairs Drizzt's life with the elven child's life. The gasp is the room's. He does not speak a killing.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch29-you-killed-him
+  sources:
+  - references/homeland/source/chapter-29#p61-p66
+  - references/homeland/design/scenes/ch29-you-killed-him

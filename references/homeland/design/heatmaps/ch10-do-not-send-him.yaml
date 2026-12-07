@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch10-do-not-send-him
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch10-do-not-send-him
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-10#p67-p80
+    rationale: A plea, a refusal, a dismissal, a last warning, and a corridor. One turn decides the departure. The memory at the end is dwell the reader cannot skip, because it is the option he does not have.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-10#p67-p80
+    rationale: The drop from the whipping is total. This room is speech and a bow. A fantasy of a sword is not a blow. The reader leaves the body and stays in the argument.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-10#p71-p79
+    rationale: He wants the boy kept, and the answer is a heart given to Lloth if he interferes. The pressure is real and not a stroke in the room.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-10#p74-p80
+    rationale: Passion, a capped tongue, and the screams he carries out. Feeling is what he spends, and what he has left when the audience ends.
+  - dimension: character_development
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-10#p76-p80
+    rationale: He spends the tolerance he lived on and leaves picturing dead children as luckier. The reader sees what he is willing to think after the plea fails.
+  - dimension: character_revelation
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-10#p74-p80
+    rationale: She has kept him because killing clerics helped the house, and the new limit is his heart. His envy of the dead DeVir children overturns the comfort of having spared this boy.
+  - dimension: worldbuilding
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-10#p69-p79
+    rationale: The throne, the sculptures, and a heart owed to Lloth are mostly reminders. The useful fact is why she has tolerated him. The reader is not being taught a new city.
+  - dimension: mystery_and_intrigue
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-10#p77-p80
+    rationale: One question presses as he leaves. What option is left in a picture he calls hopeless. The scene does not answer it.
+  - dimension: stakes
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-10#p78-p80
+    rationale: His heart and the boy's character are both named. Neither is taken in the scene. The reader feels a forfeit posted for the next act.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-10#p77-p77
+    rationale: One private fantasy about a smug smile. It is brief, grim, and gone as soon as she speaks alone.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-10#p73-p80
+    rationale: The Academy is confirmed and the mentor is forbidden. The reader feels the house years close and the warning settle on whatever he tries next.
+objective_metrics:
+  word_count: 581
+  dialogue_ratio_estimate: 0.58
+  beat_count: 4

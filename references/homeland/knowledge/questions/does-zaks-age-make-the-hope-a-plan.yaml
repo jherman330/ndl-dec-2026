@@ -1,0 +1,12 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-zaks-age-make-the-hope-a-plan
+type: question
+work: references/homeland/work
+status: draft
+text: Does Zak's age make the hope of using Drizzt a plan they will return to, or
+  only a lament?
+events:
+- scene_id: references/homeland/design/scenes/ch25-so-now-we-know
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch27-in-the-boys-stead
+  state: resolved

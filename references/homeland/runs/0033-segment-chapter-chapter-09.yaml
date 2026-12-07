@@ -1,0 +1,21 @@
+# Checkpoint for chapter-09 / segment-chapter.
+id: references/homeland/runs/0033-segment-chapter-chapter-09
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-09
+status: completed
+inputs:
+  - references/homeland/source/chapter-09
+outputs:
+  - references/homeland/design/scenes/onlookers-not-witnesses
+  - references/homeland/design/scenes/gelroos-hunett
+  - references/homeland/design/scenes/house-do-urden
+  - references/homeland/design/scenes/eyes-in-the-academy
+  - references/homeland/design/scenes/nineteen-years-inside
+  - references/homeland/design/scenes/half-of-these-carts
+  - references/homeland/design/scenes/orphans-of-house-freth
+  - references/homeland/design/scenes/drow-justice
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because chapters 6 through 9 were requested together.

@@ -1,0 +1,19 @@
+# Checkpoint for chapter-07 / score-scene.
+id: references/homeland/runs/0027-score-scene-chapter-07
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-07
+status: completed
+inputs:
+  - references/homeland/source/chapter-07
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/no-cleric-at-my-call
+  - references/homeland/design/heatmaps/a-translation
+  - references/homeland/design/heatmaps/it-was-house
+  - references/homeland/design/heatmaps/fireball-at-his-own-feet
+  - references/homeland/design/heatmaps/seven-centuries-of-searching
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

@@ -7,3 +7,5 @@ text: Will Vierna or Maya expose Dinin?
 events:
 - scene_id: references/homeland/design/scenes/the-knife-stayed
   state: introduced
+- scene_id: references/homeland/design/scenes/ch14-it-never-happened
+  state: partially_answered

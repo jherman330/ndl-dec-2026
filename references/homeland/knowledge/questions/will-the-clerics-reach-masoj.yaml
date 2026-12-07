@@ -1,0 +1,14 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-clerics-reach-masoj
+type: question
+work: references/homeland/work
+status: draft
+text: Will the clerics reach a wizard buried in a closing gate, and will Drizzt wake
+  in gnome hands?
+events:
+- scene_id: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch23-the-gnomes-took-him
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch23-a-single-clean-blow
+  state: resolved

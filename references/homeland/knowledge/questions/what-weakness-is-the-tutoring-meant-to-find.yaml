@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-weakness-is-the-tutoring-meant-to-find
+type: question
+work: references/homeland/work
+status: draft
+text: What weakness is the tutoring meant to find before the houses move?
+events:
+- scene_id: references/homeland/design/scenes/ch15-dark-side-of-magic
+  state: introduced

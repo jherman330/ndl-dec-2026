@@ -1,0 +1,36 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/three-hundred-or-three-hundred-fifty
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/three-hundred-or-three-hundred-fifty
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/matron-baenre
+  fact: She is withered, pregnant and due in a few weeks, and has given birth twenty times, fifteen of them daughters she counts as high priestesses. Three of the children are older than Malice. A millennium is only "by some accounts." Malice judges that she should already be dead.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-04#p44-p46
+  domain: characters
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: Malice says three hundred soldiers. Baenre offers three hundred fifty, the troops taken from DeVir. Malice repeats three hundred, and Baenre accepts that figure. No city population is counted from this exchange.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-04#p47-p52
+  domain: threads
+  before: The column has left DeVir longer than it arrived, with captured slaves and DeVir commoners who joined.
+- subject: references/homeland/knowledge/factions/house-baenre
+  fact: Baenre says the house's own number has been a thousand for many years.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-04#p53-p54
+  domain: threads
+- subject: references/homeland/knowledge/locations/menzoberranzan
+  fact: A noble daughter past her fifth century normally founds her own house. Children born while a daughter still lives under Baenre are commoners, not nobles. The daughters have neither killed Baenre nor left. That is Malice's question, not an event.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-04#p55
+  domain: world

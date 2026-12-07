@@ -1,0 +1,15 @@
+# Relationship established in chapter 13. The withheld plan. The later death-order file is unchanged.
+id: references/homeland/knowledge/relationships/masoj-and-sinafay-the-task
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/characters/sinafay-hunett
+claim: Their matron put the handling of Drizzt on Masoj. He knows she did not forbid the telling, and that she would have told Alton herself if she wanted him to know. He says only that Do'Urden's power threatens the great houses, points at DeVir's trail-less fall, and stops before a next victim is named. The plan stays unsaid.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch13-you-will-not-harm-him
+sources:
+- references/homeland/source/chapter-13#p25-p34
+- references/homeland/design/scenes/ch13-you-will-not-harm-him

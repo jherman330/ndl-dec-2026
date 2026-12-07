@@ -1,0 +1,36 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch24-already-known
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch24-already-known
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/monsters/yochlol
+  fact: The four high priestesses summon a handmaiden from incense in a deep onyx bowl. The flame becomes a hairless head and then a half-melted form. It speaks into their heads, then stands full size behind Malice with tentacles on her shoulders. One short line has no speaker tag and is left unassigned. After a pause it greets her aloud, says Daermon N'a'shezbaernon has pleased Lloth, says the males won the day even above the females who went with them, and accepts the summons. That name is the house already recorded, not a second house. A later war warning is untagged and is not pinned on the yochlol. It says Lloth is pleased and will favor Do'Urden more than the enemies when battle rings out, then adds perhaps. A flash leaves it tiny in the bowl. It declares that the Spider Queen does not give an answer already known. The bowl shatters into a dozen pieces. The handmaiden is gone.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-24#p13-p46
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She answers part of the exchange silently. Her daughters hear the handmaiden and only guess her replies. Her defense of her sources is missing a subject on its second clause. That clause is not completed. She pleads for the name. One token in the plea is printed Qnly and is not taken as a word. She refuses to ask Lloth to save the house. She promises the attackers pain from the powers Lloth has already given. She flinches at the hedge. The name is withheld because it is already known. She does not yet know which person holds it.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-24#p17-p46
+  domain: knowledge
+- subject: references/homeland/knowledge/articles/lloth
+  fact: The handmaiden says the house has pleased the Spider Queen, and that she will favor Do'Urden more than the enemies when battle rings out, then perhaps. Lloth never promises, by Malice's acceptance of the flinch. The Spider Queen does not give an answer already known. No name is given. The goddess is not shown apart from the handmaiden.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-24#p23-p46
+  domain: knowledge
+  before: "A handmaiden told SiNafay that Do'Urden has lost the Spider Queen's favor. She does not know the details and guesses at a son. The city is still praising the raid. Malice is not to be told soon."
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: An untagged line addresses Malice by title, says the rumors are more than rumors, and says another house plans war. The speaker is not named and is not the yochlol by this page. Maya gasps. The enemy house is still unnamed. The precious bowl is destroyed. The secret is declared to be already inside what the handmaiden calls already known.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-24#p29-p46
+  domain: threads

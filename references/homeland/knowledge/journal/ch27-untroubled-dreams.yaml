@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch27-untroubled-dreams
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch27-untroubled-dreams
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He sleeps as if the secret and the daily lie of his adult life are over. Drizzt survived the Academy with spirit and morality intact, so he is no longer alone. The dreams repeat the partnership. Briza wakes him with the snake whip. Vierna holds one sword and Maya the other. Nothing had caught him unawares before. He credits magical silence and the depth of the sleep. His warning lowers the whip. He goes unarmed to a matron who is already leaning toward the door. He does not yet know the charge.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-27#p1-p16
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/briza
+  fact: She announces that Matron Malice will see him and says he will not need the weapons. The snap is aimed more at her sisters than at him. She raises the whip and lowers it when he warns her to be certain of Malice's intentions. Her smile on the way does not name the charge.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-27#p4-p16
+  domain: characters

@@ -1,0 +1,51 @@
+# Checkpoint for Chapter 9 knowledge.
+id: references/homeland/runs/0206-extract-knowledge-chapter-09
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-09
+status: completed
+inputs:
+  - references/homeland/source/chapter-09
+outputs:
+  - references/homeland/knowledge/bios/characters/alton
+  - references/homeland/knowledge/bios/characters/masoj-hunett
+  - references/homeland/knowledge/bios/characters/faceless-one
+  - references/homeland/knowledge/bios/characters/gelroos
+  - references/homeland/knowledge/bios/characters/sinafay-hunett
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/zaknafein
+  - references/homeland/knowledge/bios/characters/malice
+  - references/homeland/knowledge/bios/characters/vierna
+  - references/homeland/knowledge/bios/characters/briza
+  - references/homeland/knowledge/bios/characters/maya
+  - references/homeland/knowledge/bios/characters/rizzen
+  - references/homeland/knowledge/bios/characters/dinin
+  - references/homeland/knowledge/bios/characters/matron-baenre
+  - references/homeland/knowledge/factions/house-do-urden
+  - references/homeland/knowledge/factions/house-devir
+  - references/homeland/knowledge/factions/house-hunett
+  - references/homeland/knowledge/factions/house-baenre
+  - references/homeland/knowledge/factions/house-freth
+  - references/homeland/knowledge/factions/house-teken-duis
+  - references/homeland/knowledge/articles/house-elimination
+  - references/homeland/knowledge/articles/lloth
+  - references/homeland/knowledge/articles/drow-innate-power
+  - references/homeland/knowledge/articles/duergar
+  - references/homeland/knowledge/locations/menzoberranzan
+  - references/homeland/knowledge/locations/tier-breche
+  - references/homeland/knowledge/relationships/masoj-and-gelroos
+  - references/homeland/knowledge/relationships/alton-and-gelroos
+  - references/homeland/knowledge/relationships/baenre-and-house-freth
+  - references/homeland/knowledge/relationships/freth-and-teken-duis
+  - references/homeland/knowledge/journal/onlookers-not-witnesses
+  - references/homeland/knowledge/journal/gelroos-hunett
+  - references/homeland/knowledge/journal/house-do-urden
+  - references/homeland/knowledge/journal/eyes-in-the-academy
+  - references/homeland/knowledge/journal/nineteen-years-inside
+  - references/homeland/knowledge/journal/half-of-these-carts
+  - references/homeland/knowledge/journal/orphans-of-house-freth
+  - references/homeland/knowledge/journal/drow-justice
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

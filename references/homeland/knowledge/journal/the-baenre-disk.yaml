@@ -1,0 +1,36 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/the-baenre-disk
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/the-baenre-disk
+status: draft
+changes:
+- subject: references/homeland/knowledge/factions/house-baenre
+  fact: Four days after DeVir's fall, a blue disk with the Baenre standard waits at the Do'Urden gate. One disk means one passenger.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-04#p1-p4
+  - references/homeland/source/chapter-04#p15
+  domain: threads
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She says every house knows of the attack, and that the question is whether the evidence forces the council. She believes Baenre will not openly harm a guest. She signals that she has never sat in audience with Baenre, and she goes alone.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-04#p7-p18
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/rizzen
+  fact: His worry is for himself if Briza inherits. He is not her father and is not as old as she is. Malice knows that.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-04#p10-p11
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He shuts the gate and sends the spy network after the sled.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-04#p19
+  domain: threads

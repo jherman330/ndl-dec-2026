@@ -1,0 +1,15 @@
+# Relationship established in chapter 16. The keeping, priced at the drider. The later file is unchanged.
+id: references/homeland/knowledge/relationships/malice-and-drizzt-the-drider
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/malice
+- references/homeland/knowledge/bios/characters/drizzt
+claim: They cannot afford to lose him. He whispers mother. She demands Matron Malice. Vierna brought him to have him killed and showed mercy, and the glance is disappointed. If he speaks ill of the goddess again, Malice herself will bring him back to become a drider. A killing would be too easy. He is kept. The next ill word is priced at the corpse he made, and the keeping is no favor.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch16-to-become-a-drider
+sources:
+- references/homeland/source/chapter-16#p93-p106
+- references/homeland/design/scenes/ch16-to-become-a-drider

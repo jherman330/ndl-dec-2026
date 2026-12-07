@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch29-two-less-wizards
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch29-two-less-wizards
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He says the first strikes already have. He keeps from pushing the question of Zak because he fears further trouble for himself and for Zak, if Zak is alive. He says the Faceless One's name was Alton DeVir. He says Alton is dead and, without pride, that Masoj Hun'ett is no more. Those two deaths were already on the page as a corpse and as pieces. His hand slips into Zak's pouch while the others plot. Nothing in the pouch is identified yet.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-29#p40-p56
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She cackles at Alton's death and calls two fewer wizards a great edge. They will destroy Hun'ett this day and become the Eighth House of Menzoberranzan. That rank is her boast, not a settled rank. She will not wait to be attacked. With both wizards dead and surprise lost, she says Matron SiNafay will move to stop the battle, and that the ruling council surely knew Hun'ett's intentions. Those next moves are her surely, not a report from the council. A word in the spreading of the elation is split and is not restored. The cry breaks a name as Daermon N'a'shez. baernon. That name is not rejoined into a new house.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-29#p51-p56
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/gelroos
+  fact: Dinin calls the Faceless One master of the Academy, of Sorcere. The next clause has no subject, so no person is supplied for have dealt with him often. Malice says he is a Hun'ett, Gelroos Hun'ett. Drizzt says once he may have been, and that the name was Alton DeVir. The following paragraph says Gelroos was to kill Alton on the night House DeVir fell, and it names no speaker. That killing is not shown. Gelroos as the Faceless One is not a new discovery.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-29#p43-p50
+  domain: knowledge
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: Malice orders an immediate attack so the house can become the Eighth House. The eighth is the boast in the room, not a council act. The broken Daermon N'a'shez. baernon is not a second house. The clean name already on file is not rewritten.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-29#p51-p55
+  domain: threads

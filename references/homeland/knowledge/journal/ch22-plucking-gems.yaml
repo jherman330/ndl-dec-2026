@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch22-plucking-gems
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch22-plucking-gems
+status: draft
+changes:
+- subject: references/homeland/knowledge/articles/deep-gnomes
+  fact: The svirfnebli are the deep gnomes. The narration gives them haughty fighting, craft, a stone-sense beyond the evil gray dwarves, and the work of plucking gems. It withholds both kind and evil. They are the same people already named the worst enemy in an earlier account. This page shows the camp.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-22#p1
+  domain: world
+- subject: references/homeland/knowledge/locations/blingdenstone
+  fact: Their city of tunnels and caverns receives news of a rich vein. Twenty miles to the east, as the rockworm burrows, is the report. Forty miles is the danger line beside Menzoberranzan. Fewer than five miles is what the leader knows at the cavern. The three figures stay side by side. A jammed eastas is not a place.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-22#p2-p3
+  domain: locations
+- subject: references/homeland/knowledge/bios/characters/belwar
+  fact: Belwar Dissengulp climbs over a dozen burrow-wardens to lead forty miners. He refuses the excitement. He knows twenty thousand drow, the gnomes' most hated and feared enemy, live fewer than five miles away. Escape tunnels, breaker walls, and a third of the crew on guard come before the mining. The summoning stone stays on the chain. What it calls is not shown.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-22#p2-p5
+  domain: characters

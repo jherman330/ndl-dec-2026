@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-laugh-a-kindness
+type: question
+work: references/homeland/work
+status: draft
+text: Is the laugh a kindness, or the city's ordinary tone?
+events:
+- scene_id: references/homeland/design/scenes/ch11-this-is-the-world
+  state: introduced

@@ -1,0 +1,17 @@
+# Relationship established in chapters 1 and 2.
+id: references/homeland/knowledge/relationships/malice-and-her-daughters
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/malice
+- references/homeland/knowledge/bios/characters/briza
+- references/homeland/knowledge/bios/characters/maya
+- references/homeland/knowledge/bios/characters/vierna
+claim: Briza, Maya, and Vierna are Malice's daughters and the priestesses beside her in the attack.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/council-in-the-chapel
+sources:
+- references/homeland/source/chapter-01#p50
+- references/homeland/design/scenes/council-in-the-chapel

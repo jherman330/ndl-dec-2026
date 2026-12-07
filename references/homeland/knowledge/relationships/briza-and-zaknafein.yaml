@@ -1,0 +1,15 @@
+# Relationship established in chapters 1 and 2.
+id: references/homeland/knowledge/relationships/briza-and-zaknafein
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/briza
+- references/homeland/knowledge/bios/characters/zaknafein
+claim: She arms him and sends him. He wants her dead and does not strike. She is careful of his anger.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/zaknafein-leaves-the-balcony
+sources:
+- references/homeland/source/chapter-01#p79-p80
+- references/homeland/design/scenes/zaknafein-leaves-the-balcony

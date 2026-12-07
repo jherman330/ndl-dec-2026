@@ -1,0 +1,17 @@
+# Checkpoint for the Chapter 23 reader fields.
+id: references/homeland/runs/0141-enrich-scene-chapter-23
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-23
+status: completed
+inputs:
+  - references/homeland/source/chapter-23
+outputs:
+  - references/homeland/design/scenes/ch23-the-gnomes-took-him
+  - references/homeland/design/scenes/ch23-a-single-clean-blow
+  - references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+  - references/homeland/design/scenes/ch23-bring-me-more
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: none
+next_action: Score the four scenes.

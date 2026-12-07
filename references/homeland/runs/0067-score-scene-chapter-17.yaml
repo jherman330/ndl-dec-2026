@@ -1,0 +1,20 @@
+# Checkpoint for chapter-17 / score-scene.
+id: references/homeland/runs/0067-score-scene-chapter-17
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-17
+status: completed
+inputs:
+  - references/homeland/source/chapter-17
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/ch17-so-i-am-home
+  - references/homeland/design/heatmaps/ch17-two-hands-is-dead
+  - references/homeland/design/heatmaps/ch17-ninth-house
+  - references/homeland/design/heatmaps/ch17-protect-your-brother
+  - references/homeland/design/heatmaps/ch17-another-enemy-defeated
+  - references/homeland/design/heatmaps/ch17-claws-and-fangs
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

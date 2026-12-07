@@ -1,0 +1,16 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-the-hope-be-recovered
+type: question
+work: references/homeland/work
+status: draft
+text: Can the hope that just left the chapel be recovered if the two of them never
+  speak?
+events:
+- scene_id: references/homeland/design/scenes/ch17-protect-your-brother
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch17-claws-and-fangs
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch21-a-female-child
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch21-as-it-once-was
+  state: partially_answered

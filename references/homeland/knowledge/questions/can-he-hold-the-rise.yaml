@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-he-hold-the-rise
+type: question
+work: references/homeland/work
+status: draft
+text: Can he hold the rise long enough to reach the carving?
+events:
+- scene_id: references/homeland/design/scenes/will-yourself-up
+  state: introduced
+- scene_id: references/homeland/design/scenes/what-more-could-he-become
+  state: resolved

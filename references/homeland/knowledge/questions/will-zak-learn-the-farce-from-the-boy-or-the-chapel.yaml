@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-zak-learn-the-farce-from-the-boy-or-the-chapel
+type: question
+work: references/homeland/work
+status: draft
+text: Will Zaknafein learn the farce from the boy or from the chapel?
+events:
+- scene_id: references/homeland/design/scenes/ch10-this-farce
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch10-do-not-send-him
+  state: resolved

@@ -1,0 +1,19 @@
+# Checkpoint for the Chapter 26 reader fields.
+id: references/homeland/runs/0160-enrich-scene-chapter-26
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-26
+status: completed
+inputs:
+  - references/homeland/source/chapter-26
+outputs:
+  - references/homeland/design/scenes/ch26-where-would-i-go
+  - references/homeland/design/scenes/ch26-line-of-the-angler
+  - references/homeland/design/scenes/ch26-too-easy
+  - references/homeland/design/scenes/ch26-death-might-be-preferable
+  - references/homeland/design/scenes/ch26-beyond-the-magic
+  - references/homeland/design/scenes/ch26-false-master
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: none
+next_action: Score the six scenes.

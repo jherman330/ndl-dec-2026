@@ -1,0 +1,15 @@
+# Relationship established in chapter 16. The passage. The weaning file is unchanged.
+id: references/homeland/knowledge/relationships/vierna-and-drizzt-sacrilege
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/vierna
+- references/homeland/knowledge/bios/characters/drizzt
+claim: She reads the exit as privacy. He refuses the rite. She says the law lets that high priestess kill him, and that instruction is enough. The death is not done. Zaknafein and Malice are her analogy. She says there is still time, and the invitation is cut off before a closed quote. He damns the Spider Queen. The word she sneers is sacrilege, and a damaged letter is not a different word. She has had the similar experience, by her reply. Cost is the question she will not discuss. She takes the robe toward a place with no name yet.
+confidence: inferred
+stance: fact
+learned_in: references/homeland/design/scenes/ch16-sacrilege
+sources:
+- references/homeland/source/chapter-16#p32-p59
+- references/homeland/design/scenes/ch16-sacrilege

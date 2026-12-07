@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-the-denial-come-back
+type: question
+work: references/homeland/work
+status: draft
+text: Does the denial he was spared come back as a doubt, or only as a better hook?
+events:
+- scene_id: references/homeland/design/scenes/ch12-we-are-the-drow
+  state: introduced

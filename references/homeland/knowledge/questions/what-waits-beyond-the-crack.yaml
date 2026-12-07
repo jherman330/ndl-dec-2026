@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-waits-beyond-the-crack
+type: question
+work: references/homeland/work
+status: draft
+text: What waits on the other side of a crack a body cannot enter?
+events:
+- scene_id: references/homeland/design/scenes/ch20-half-a-cycle
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch20-under-the-stars
+  state: resolved

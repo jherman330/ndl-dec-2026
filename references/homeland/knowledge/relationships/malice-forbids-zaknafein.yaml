@@ -1,0 +1,15 @@
+# Relationship established in chapter 10. The heart is priced. Earlier files for this pair are unchanged.
+id: references/homeland/knowledge/relationships/malice-forbids-zaknafein
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/malice
+- references/homeland/knowledge/bios/characters/zaknafein
+claim: She has tolerated his blasphemies for his skill, the soldiers he trained, and his love of killing drow, especially Spider Queen clerics. She says Drizzt is her son, not his sire's. The sire is not named, and a hope that Zak is the father is not upgraded. If he interferes, she will stop turning her eyes away and his heart will be given to Lloth. That giving is not done.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch10-do-not-send-him
+sources:
+- references/homeland/source/chapter-10#p77-p79
+- references/homeland/design/scenes/ch10-do-not-send-him

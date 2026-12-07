@@ -1,0 +1,29 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/five-years-of-weaning
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/five-years-of-weaning
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: The first five years are indoctrination in the family chapel. He learns that a male is inferior. He meets no males except at communal rites, and even then he stays silent at Vierna's side with his eyes on the floor.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-05#p1-p2
+  domain: characters
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: The chapel is about a fifth the size of the great hall in House Baenre and can hold House Do'Urden with a hundred seats to spare. Once he can follow commands, Vierna teaches the silent code and sets him to cleaning it.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-05#p3
+  domain: locations
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She wishes Maya had been given the child and fears Maya may be ordained first. About five years remain. On or around his tenth birthday she expects him to become page prince. If the work does not disappoint Malice, Vierna expects her due.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-05#p4-p5
+  domain: characters
+  before: Malice warns her, on her life, that the child is her brother, refuses Briza, and gives her Drizzt to wean as a page prince. The task can aid her or destroy her. Vierna counts at least ten years. A retort about her mother's lovers stays unsaid.

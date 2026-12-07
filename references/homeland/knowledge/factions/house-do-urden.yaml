@@ -1,0 +1,278 @@
+# Knowledge article. House Do'Urden.
+id: references/homeland/knowledge/factions/house-do-urden
+type: article
+work: references/homeland/work
+subtype: faction
+title: House Do'Urden
+status: draft
+facts:
+- statement: Its formal name is Daermon N'a'shezbaernon. The insignia is a weaponed spider marked DN, and it controls the house pets.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/dinin-rides-to-the-academy
+  sources:
+  - references/homeland/source/chapter-01#p8-p9
+  - references/homeland/design/scenes/dinin-rides-to-the-academy
+- statement: At the attack it is the tenth house. Ninth is what Dinin wants to hear and what Nalfein later boasts. It is not yet a settled rank.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/bargain-with-the-faceless-one
+  sources:
+  - references/homeland/source/chapter-01#p25
+  - references/homeland/source/chapter-01#p49
+  - references/homeland/source/chapter-02#p57
+  - references/homeland/design/scenes/dinin-kills-nalfein
+- statement: The compound is a defended cave behind an adamantite spider gate, plainer than the grove houses. The noble balcony has no stair.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/dinin-returns-to-house-do-urden
+  sources:
+  - references/homeland/source/chapter-01#p60-p63
+  - references/homeland/design/scenes/dinin-returns-to-house-do-urden
+- statement: Malice forbade anyone of the house from being caught near the mushroom grove.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/crossing-to-the-mushroom-grove
+  sources:
+  - references/homeland/source/chapter-01#p42
+  - references/homeland/design/scenes/crossing-to-the-mushroom-grove
+- statement: Vierna says Malice has brought the family home because war is stirring. SiNafay counts four high priestesses and calls Drizzt second boy and first graduate. Baenre measures the house as deserving better than ninth.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p5
+  - references/homeland/source/chapter-18#p86
+  - references/homeland/source/chapter-18#p94
+  - references/homeland/design/scenes/ch18-eyes-and-ears
+- statement: The formal name spoken in the charge is damaged and is not repaired. Drizzt later walks the halls under the clean name Daermon N'a'shezbaernon.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch21-as-it-once-was
+  sources:
+  - references/homeland/source/chapter-18#p60
+  - references/homeland/source/chapter-21#p41
+  - references/homeland/design/scenes/ch21-as-it-once-was
+- statement: Malice expects Lloth to guide a victory over an unknown house. SiNafay says that house is Hun'ett, and that Lloth already knows the attack is planned. Malice has not been told.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch21-within-ten-days
+  sources:
+  - references/homeland/source/chapter-21#p16
+  - references/homeland/source/chapter-21#p28
+  - references/homeland/design/scenes/ch21-a-female-child
+- statement: Malice says three hundred soldiers. Baenre had heard three hundred fifty, the troops taken from DeVir. Malice repeats three hundred, and Baenre accepts it. This is a soldier count they agree to say. It is not a city census.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/three-hundred-or-three-hundred-fifty
+  sources:
+  - references/homeland/source/chapter-04#p47-p52
+  - references/homeland/design/scenes/three-hundred-or-three-hundred-fifty
+- statement: Baenre calls Malice matron of the ninth house and says ninth is one seat from the council. Malice says eighth would be better. The speech is a declaration. It is not a council act, and the rank stays unsettled.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ninth-house-and-the-warning
+  sources:
+  - references/homeland/source/chapter-04#p58-p61
+  - references/homeland/design/scenes/ninth-house-and-the-warning
+- statement: Zak sends the spy network after the Baenre disk.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/the-baenre-disk
+  sources:
+  - references/homeland/source/chapter-04#p19
+  - references/homeland/design/scenes/the-baenre-disk
+- statement: The family chapel is about a fifth the size of Baenre's great hall and can hold the house with a hundred seats to spare.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/five-years-of-weaning
+  sources:
+  - references/homeland/source/chapter-05#p3
+  - references/homeland/design/scenes/five-years-of-weaning
+- statement: The training hall is the southernmost room. Zak calls that hall the boy's home.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/your-home
+  sources:
+  - references/homeland/source/chapter-06#p69-p72
+  - references/homeland/design/scenes/your-home
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: Zak has trained its army. Malice says the house is ninth and boasts more power than a handful, and that no attack will come from behind. The ninth house is that boast, not a settled rank. Three of the first eight houses will have at least four children in the Academy over two decades. Baenre's own son, unnamed, starts in Drizzt's class. Zak's warning is that DeVir failed by not watching the lesser houses.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/not-the-point
+  sources:
+  - references/homeland/source/chapter-08#p40
+  - references/homeland/source/chapter-08#p99-p106
+  - references/homeland/design/scenes/not-the-point
+- statement: SiNafay says this house destroyed DeVir. The rite she is asked to perform is not shown. She forbids Alton any action against it.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/house-do-urden
+  sources:
+  - references/homeland/source/chapter-09#p48-p55
+  - references/homeland/design/scenes/house-do-urden
+- statement: She calls it Daermon N'a'shezbaernon, the ninth house known as Do'Urden. That is one house. She lists a master and a mistress, three high priestesses with a fourth nearing, and legions of more than three hundred fifty, trained by Zaknafein. The soldier figure is hers. Drizzt begins soon. A report says he will match Zaknafein. Masoj is not to kill him yet.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/eyes-in-the-academy
+  sources:
+  - references/homeland/source/chapter-09#p68-p77
+  - references/homeland/design/scenes/eyes-in-the-academy
+- statement: In nineteen years Drizzt has never walked beyond the adamantite fence.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/nineteen-years-inside
+  sources:
+  - references/homeland/source/chapter-09#p84
+  - references/homeland/design/scenes/nineteen-years-inside
+- statement: Half the duergar carts are ordered to the gate and are not yet received.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/half-of-these-carts
+  sources:
+  - references/homeland/source/chapter-09#p98
+  - references/homeland/design/scenes/half-of-these-carts
+- statement: The gathering gives Malice room as ninth, one step from the council. That place is the same declaration, not a new charter.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/orphans-of-house-freth
+  sources:
+  - references/homeland/source/chapter-09#p102
+  - references/homeland/design/scenes/orphans-of-house-freth
+
+# Appended from chapters 10 through 13. Existing claims above are unchanged.
+- statement: Malice will bear no more children and wants every member if the house is to rise. She keeps Drizzt from Lloth. A damaged house-name on the execution they watched is not a second house.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch10-this-farce
+  sources:
+  - references/homeland/source/chapter-10#p13-p19
+  - references/homeland/design/scenes/ch10-this-farce
+- statement: Alton, watching the departure, names Daermon N'a'shezbaernon and calls it the Ninth House of Menzoberranzan, the house that murdered House DeVir. That ninth is his naming, not a new charter. This scene does not show those deaths.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch11-twenty-years
+  sources:
+  - references/homeland/source/chapter-11#p77
+  - references/homeland/design/scenes/ch11-twenty-years
+- statement: Masoj says the house's power has grown into a real threat to all the great houses. He points at DeVir's trail-less fall and stops before a next victim is named. The elimination is not done in this scene.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch13-you-will-not-harm-him
+  sources:
+  - references/homeland/source/chapter-13#p31-p34
+  - references/homeland/design/scenes/ch13-you-will-not-harm-him
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: Vierna says the house cannot afford the brothers' infighting. Malice is unwarned. The weapons are put away.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-learn-your-place
+  sources:
+  - references/homeland/source/chapter-14#p74-p76
+  - references/homeland/design/scenes/ch14-learn-your-place
+- statement: On the night Drizzt was born, by Dinin's telling, House DeVir ceased to exist, and he thanks Drizzt for the attack. Vierna boasts one of the finest eliminations. In the city's eyes a perfect deed never happened. The ninth rank is not resettled by that telling. If either brother strikes during a course of war, the four high priestesses come down. That rule is not carried out in the room.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch14-it-never-happened
+  sources:
+  - references/homeland/source/chapter-14#p85-p126
+  - references/homeland/design/scenes/ch14-it-never-happened
+- statement: The eastern wall's damaged house name is read as Do'Urden, not a second house.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch16-behold-a-drider
+  sources:
+  - references/homeland/source/chapter-16#p67-p68
+  - references/homeland/design/scenes/ch16-behold-a-drider
+- statement: They cannot afford to lose the fighter. He is kept, and the next ill word against Lloth is priced at becoming a drider. The transformation is not done.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch16-to-become-a-drider
+  sources:
+  - references/homeland/source/chapter-16#p93-p106
+  - references/homeland/design/scenes/ch16-to-become-a-drider
+- statement: Dinin reasons from ninth place and nearly four hundred soldiers. That count is his claim and is not reconciled with any earlier figure. Malice laughs that they are ninth and that in a short time only seven houses will remain ahead. The number is ambition. No bodies are chosen. Ninth stays a declaration, not a settled rank. The patrol will include a member of at least four houses above them. Two Do'Urdens are the deterrent. The strike waits on her consent. Unfriendly eyes are watching for the time to strike. No enemy house is named.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch17-ninth-house
+  sources:
+  - references/homeland/source/chapter-17#p48-p87
+  - references/homeland/design/scenes/ch17-ninth-house
+
+# Appended from chapters 22 through 25. Existing claims above are unchanged.
+- statement: The handmaiden greets Daermon N'a'shezbaernon as having pleased Lloth, and ranks the males' day above the females who went. That formal name is this house, not a second house. An untagged line says another house plans war. The speaker is not named. Favor in the battle is hedged with perhaps. The onyx bowl shatters. The name of the enemy is refused because it is already known.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-already-known
+  sources:
+  - references/homeland/source/chapter-24#p23-p46
+  - references/homeland/design/scenes/ch24-already-known
+- statement: The embarrassment stays inside the direct family. Rizzen, Zaknafein, Dinin, and Drizzt are summoned. Soldiers and cousins are refused. No enemy is named yet.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch24-i-do-not-enjoy-being-embarrassed
+  sources:
+  - references/homeland/source/chapter-24#p55-p63
+  - references/homeland/design/scenes/ch24-i-do-not-enjoy-being-embarrassed
+- statement: Malice says House Hun'ett is the enemy, on Drizzt's tale of the lightning. Scouts go for a count of soldiers, wizards, and clerics. A communion is ordered. The house is on a war footing it is glad to hold. The rank of the enemy is Briza's Fifth House and is not a new charter.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch24-house-hunett
+  sources:
+  - references/homeland/source/chapter-24#p146-p171
+  - references/homeland/design/scenes/ch24-house-hunett
+- statement: A second summons is told that one pleasing act does not pardon the recent past. The act is unnamed. Without Lloth's favor the house likely ceases to exist. That end is Malice's reading and has not happened. The search for the guilty one is secret. Torture is refused. The daughters are cleared by her reading of the handmaiden's restraint.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch25-not-forgiven
+  sources:
+  - references/homeland/source/chapter-25#p1-p16
+  - references/homeland/design/scenes/ch25-not-forgiven
+- statement: Over the scrying bowl, Drizzt is the one who angered Lloth, in the matrons' account. Mercy is refused because a war requires appeasement. He decided wrongly is Briza's sentence in the chapel and is not carried to the gym. The punishment is not done.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch25-so-now-we-know
+  sources:
+  - references/homeland/source/chapter-25#p70-p76
+  - references/homeland/design/scenes/ch25-so-now-we-know
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: Malice had confined the family against a Hun'ett assassination. Drizzt leaves anyway. A stray mark on the walk adds no second house. The clean name already on file is not replaced.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch26-where-would-i-go
+  sources:
+  - references/homeland/source/chapter-26#p1-p3
+  - references/homeland/design/scenes/ch26-where-would-i-go
+- statement: The house is about to war and is out of Lloth's favor. Malice uses the formal name Daermon N'a'shezbaernon for the hope against Hun'ett. That is this house. The price she states is a young drow's death. That death is not done.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch27-a-young-drow-must-die
+  sources:
+  - references/homeland/source/chapter-27#p50-p63
+  - references/homeland/design/scenes/ch27-a-young-drow-must-die
+- statement: Malice boasts they will destroy Hun'ett this day and become the Eighth House. That rank is not a settled rank. The cry breaks the formal name as Daermon N'a'shez. baernon. That break is not rejoined into a new house. The clean name already on file is not a second house.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch29-two-less-wizards
+  sources:
+  - references/homeland/source/chapter-29#p51-p55
+  - references/homeland/design/scenes/ch29-two-less-wizards
+- statement: She offers Drizzt the weapon master's station. He answers Not likely. She wants him dead. That death is not done. He is already out of the house. The one already out is spelled Dmzt, and that spelling is not a second person.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch29-not-likely
+  sources:
+  - references/homeland/source/chapter-29#p57-p60
+  - references/homeland/source/chapter-29#p74-p92
+  - references/homeland/design/scenes/ch29-not-likely
+- statement: He looks down on the city for the last time and leaves it for the untamed Underdark, with Guenhwyvar ahead of him. The house stays behind the light he broke.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch29-for-zaknafein
+  sources:
+  - references/homeland/source/chapter-29#p95-p100
+  - references/homeland/design/scenes/ch29-for-zaknafein

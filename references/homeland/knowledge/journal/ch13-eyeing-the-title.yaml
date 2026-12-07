@@ -1,0 +1,24 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch13-eyeing-the-title
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch13-eyeing-the-title
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Disappointments fill the first year. The one fact he cannot shake is that the treachery he has witnessed, and often, has been at drow hands. Weapons and stealth let him set the questions down. He excels by methods of his own. Particular inventions are not listed. When the next grand melee comes he is inundated with offers. He is not chasing the elderboy title.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-13#p35-p36
+  - references/homeland/design/scenes/ch13-eyeing-the-title
+  domain: characters
+  before: He refuses to consider that kind of treachery in the Academy. He calls Berg'inyon the finest he saw and says he could beat Kelnozz with any weapon. A master fills the doorway. No punishment is shown. Afterward he concludes the friendship has ended, and perhaps they were never friends. The perhaps is his conclusion, not a proof about the first bow.
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: Pride in the compliments becomes wariness. He is elderboy because he eliminated Nalfein. The knife, the meld, and the chapel are not retold. He fears Drizzt is eyeing, perhaps, the title. The perhaps keeps that eyeing as Dinin's fear, not as a declared intent. Beats that share the year's last sentence have no paragraph range, and none is invented.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/design/scenes/ch13-eyeing-the-title
+  domain: knowledge
+  before: He swells with pride on the catwalk. After the blow his face is bright with embarrassment and anger.

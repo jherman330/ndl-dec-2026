@@ -1,0 +1,15 @@
+# Relationship established in chapter 12.
+id: references/homeland/knowledge/relationships/drizzt-and-berg-inyon
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/berg-inyon
+claim: Drizzt saves Kelnozz from him, uses the cross-down Zak had proved wrong, then the kick, and chooses to fight inside a globe of darkness. Berg'inyon concedes with a pole at the neck and takes the blue light. He is not killed.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch12-it-is-our-way
+sources:
+- references/homeland/source/chapter-12#p96-p105
+- references/homeland/design/scenes/ch12-it-is-our-way

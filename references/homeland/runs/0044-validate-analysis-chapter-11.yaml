@@ -1,0 +1,24 @@
+# Checkpoint for chapter-11 / validate-analysis.
+id: references/homeland/runs/0044-validate-analysis-chapter-11
+type: run
+work: references/homeland/work
+skill: validate-analysis
+target: references/homeland/source/chapter-11
+status: completed
+inputs:
+  - references/homeland/evaluations/chapter-11
+  - references/homeland/design/scenes/ch11-extension-of-his-rage
+  - references/homeland/design/heatmaps/ch11-extension-of-his-rage
+  - references/homeland/design/scenes/ch11-claim-your-second-kill
+  - references/homeland/design/heatmaps/ch11-claim-your-second-kill
+  - references/homeland/design/scenes/ch11-to-lose-is-to-die
+  - references/homeland/design/heatmaps/ch11-to-lose-is-to-die
+  - references/homeland/design/scenes/ch11-this-is-the-world
+  - references/homeland/design/heatmaps/ch11-this-is-the-world
+  - references/homeland/design/scenes/ch11-twenty-years
+  - references/homeland/design/heatmaps/ch11-twenty-years
+outputs:
+  - references/homeland/evaluations/chapter-11
+prompt: .cursor/skills/validate-analysis/SKILL.md
+git_commit: none
+next_action: The next chapter was continued in the same sitting because chapters 10 through 13 were requested together.

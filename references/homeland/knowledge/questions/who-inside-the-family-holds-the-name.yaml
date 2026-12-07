@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/who-inside-the-family-holds-the-name
+type: question
+work: references/homeland/work
+status: draft
+text: Who inside the family already holds the name?
+events:
+- scene_id: references/homeland/design/scenes/ch24-already-known
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch24-i-do-not-enjoy-being-embarrassed
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch24-house-hunett
+  state: partially_answered

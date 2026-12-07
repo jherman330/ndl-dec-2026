@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/which-of-the-four-males-can-answer
+type: question
+work: references/homeland/work
+status: draft
+text: Which of the four males can answer, and does he know that he knows?
+events:
+- scene_id: references/homeland/design/scenes/ch24-i-do-not-enjoy-being-embarrassed
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch24-house-hunett
+  state: partially_answered

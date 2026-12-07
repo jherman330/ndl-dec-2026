@@ -1,0 +1,41 @@
+# Checkpoint for Chapter 10 knowledge.
+id: references/homeland/runs/0207-extract-knowledge-chapter-10
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-10
+status: completed
+inputs:
+  - references/homeland/source/chapter-10
+  - references/homeland/design/scenes/ch10-this-farce
+  - references/homeland/design/scenes/ch10-finish-the-strike
+  - references/homeland/design/scenes/ch10-never-strike-a-female
+  - references/homeland/design/scenes/ch10-do-not-send-him
+outputs:
+  - references/homeland/knowledge/bios/characters/byuchyuch
+  - references/homeland/knowledge/bios/characters/vartha
+  - references/homeland/knowledge/bios/characters/malice
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/zaknafein
+  - references/homeland/knowledge/bios/characters/briza
+  - references/homeland/knowledge/bios/characters/maya
+  - references/homeland/knowledge/bios/characters/rizzen
+  - references/homeland/knowledge/bios/characters/vierna
+  - references/homeland/knowledge/bios/characters/nalfein
+  - references/homeland/knowledge/factions/house-do-urden
+  - references/homeland/knowledge/articles/lloth
+  - references/homeland/knowledge/locations/narbondel
+  - references/homeland/knowledge/relationships/malice-and-vartha
+  - references/homeland/knowledge/relationships/malice-and-byuchyuch
+  - references/homeland/knowledge/relationships/maya-and-byuchyuch
+  - references/homeland/knowledge/relationships/drizzt-and-byuchyuch
+  - references/homeland/knowledge/relationships/drizzt-and-maya
+  - references/homeland/knowledge/relationships/briza-and-drizzt-the-stain
+  - references/homeland/knowledge/relationships/malice-forbids-zaknafein
+  - references/homeland/knowledge/journal/ch10-this-farce
+  - references/homeland/knowledge/journal/ch10-finish-the-strike
+  - references/homeland/knowledge/journal/ch10-never-strike-a-female
+  - references/homeland/knowledge/journal/ch10-do-not-send-him
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

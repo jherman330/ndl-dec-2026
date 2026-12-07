@@ -7,3 +7,11 @@ text: Will Zak accuse Dinin, or only know?
 events:
 - scene_id: references/homeland/design/scenes/cleanup-of-house-devir
   state: introduced
+- scene_id: references/homeland/design/scenes/died-at-the-hands-of-a-drow
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch17-ninth-house
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch24-the-gym-awaits
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch29-you-killed-him
+  state: partially_answered

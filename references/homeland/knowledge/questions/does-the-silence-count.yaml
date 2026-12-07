@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-the-silence-count
+type: question
+work: references/homeland/work
+status: draft
+text: Does the silence he cannot break count once the bows begin?
+events:
+- scene_id: references/homeland/design/scenes/ch20-unlike-the-stories
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch20-sparkling-eyes
+  state: partially_answered

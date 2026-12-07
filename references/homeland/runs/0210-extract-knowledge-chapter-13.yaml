@@ -1,0 +1,50 @@
+# Checkpoint for Chapter 13 knowledge.
+id: references/homeland/runs/0210-extract-knowledge-chapter-13
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-13
+status: completed
+inputs:
+  - references/homeland/source/chapter-13
+  - references/homeland/design/scenes/ch13-who-was-left-standing
+  - references/homeland/design/scenes/ch13-you-will-not-harm-him
+  - references/homeland/design/scenes/ch13-eyeing-the-title
+  - references/homeland/design/scenes/ch13-as-opponents
+  - references/homeland/design/scenes/ch13-so-i-have-learned
+  - references/homeland/design/scenes/ch13-unscathed
+outputs:
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/dinin
+  - references/homeland/knowledge/bios/characters/kelnozz
+  - references/homeland/knowledge/bios/characters/berg-inyon
+  - references/homeland/knowledge/bios/characters/hatchnet
+  - references/homeland/knowledge/bios/characters/alton
+  - references/homeland/knowledge/bios/characters/masoj-hunett
+  - references/homeland/knowledge/bios/characters/sinafay-hunett
+  - references/homeland/knowledge/articles/grand-melee
+  - references/homeland/knowledge/factions/house-kenafin
+  - references/homeland/knowledge/factions/house-do-urden
+  - references/homeland/knowledge/factions/house-hunett
+  - references/homeland/knowledge/factions/house-baenre
+  - references/homeland/knowledge/articles/house-elimination
+  - references/homeland/knowledge/articles/lloth
+  - references/homeland/knowledge/articles/drow-innate-power
+  - references/homeland/knowledge/locations/tier-breche
+  - references/homeland/knowledge/relationships/dinin-watches-the-title
+  - references/homeland/knowledge/relationships/drizzt-and-kelnozz-opponents
+  - references/homeland/knowledge/relationships/drizzt-and-berg-inyon-the-wire
+  - references/homeland/knowledge/relationships/hatchnet-warns-dinin
+  - references/homeland/knowledge/relationships/alton-and-drizzt
+  - references/homeland/knowledge/relationships/masoj-leashes-alton
+  - references/homeland/knowledge/relationships/masoj-and-drizzt-the-handling
+  - references/homeland/knowledge/relationships/masoj-and-sinafay-the-task
+  - references/homeland/knowledge/journal/ch13-who-was-left-standing
+  - references/homeland/knowledge/journal/ch13-you-will-not-harm-him
+  - references/homeland/knowledge/journal/ch13-eyeing-the-title
+  - references/homeland/knowledge/journal/ch13-as-opponents
+  - references/homeland/knowledge/journal/ch13-so-i-have-learned
+  - references/homeland/knowledge/journal/ch13-unscathed
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

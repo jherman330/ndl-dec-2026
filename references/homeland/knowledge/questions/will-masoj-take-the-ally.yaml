@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-masoj-take-the-ally
+type: question
+work: references/homeland/work
+status: draft
+text: Will Masoj take the ally or loose the dart?
+events:
+- scene_id: references/homeland/design/scenes/the-hunett-bargain
+  state: introduced
+- scene_id: references/homeland/design/scenes/get-the-acid
+  state: resolved

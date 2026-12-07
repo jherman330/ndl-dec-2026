@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch21-in-a-week
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch21-in-a-week
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-21#p76-p85
+    rationale: One haunting replaced by another, then a decision. The bed dwells, and the last line is the turn.
+  - dimension: action_intensity
+    value: 0
+    confidence: high
+    locator: references/homeland/source/chapter-21#p76-p85
+    rationale: He lies on a soft bed and argues with what he was told. No body moves against another.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-21#p83-p85
+    rationale: Lloth may already know the raid or this thought, and he has set the killing anyway. The want for a private change is opposed by a goddess he will not examine.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-21#p76-p85
+    rationale: The rise from a whimper and a rare pity is this pain. The child's horror, the sarcasm, and the shudder share the bed, and the decision comes out of them.
+  - dimension: character_development
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-21#p84-p85
+    rationale: The rise from that refusal is the bed. Drizzt decides the gym is where Zak dies, and he keeps the decision against the punishments he can imagine.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-21#p84-p85
+    rationale: The DeVir telling was already in the house. What is new is the use he makes of it. The mentor becomes the man he will kill in a week, and he keeps that date against the punishments he will not name.
+  - dimension: worldbuilding
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-21#p80-p83
+    rationale: A drow mother's death is, in his reasoning, a station problem, and Lloth's interest cannot be measured. Two bitter observations, not a lesson that leads the scene.
+  - dimension: mystery_and_intrigue
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-21#p77-p83
+    rationale: What the brother and sister told him about DeVir, and whether the goddess knows the glade, are the questions under the choice. He refuses to explore her and decides anyway.
+  - dimension: stakes
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-21#p83-p85
+    rationale: Zak's life is scheduled, and the punishments for the truth are accepted without being named. Identity and a death are immediate in the intention.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-21#p79-p79
+    rationale: The muttered sarcasm, that he so pleased her on the surface, is one small comfort. It does not carry the night.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-21#p84-p85
+    rationale: The friendly gym becomes, on his side, a resolved murder. The reunion thread changes phase from doubt to a date with a blade.
+objective_metrics:
+  word_count: 418
+  dialogue_ratio_estimate: 0.08
+  beat_count: 2

@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch24-the-gym-awaits
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch24-the-gym-awaits
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He has made many enemies and will make more before the day ends. Dinin's open hate is the smaller danger, because Dinin would gain nothing from his death. Drizzt is the threat to the elderboy's power. Dinin was not always elderboy. He offers, as Dinin's suspicion, that another secondboy may follow the course that killed Nalfein. That suspicion is not a plan Drizzt holds. His bow for the earth elemental is mockery. He claims a dozen earth elementals and daemons have fallen to his blade. The dozen is a boast, not a settled tally. He calls Drizzt one warrior among a race of warriors. He says their mother bids them all to the chapel, and that there will be time for the meeting. The gym is deferred, not cancelled. A hope that he is the father is not spoken in this corridor and is not upgraded.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-24#p78-p97
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He knows Dinin killed Nalfein, the brother he never met. He is tired of the ascension system. In thought he credits Zak's station to murders. No number is given. A digit stands where a pronoun would in his reply about learning to survive. The digit is not restored. He calls the gym. He expects the blades to finish the talk. He cannot tell whether Zak hardened after the return from the Academy or whether the stories of Zak's exploits changed the memory of the teacher.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-24#p78-p97
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He is not in the talk. Zak names him the elderboy who was not always elderboy, and the one who would gain nothing by Zak's death and might fear another secondboy on the same course as Nalfein's. The fear is Zak's reading of him. No attack on Drizzt is shown.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-24#p78-p85
+  domain: knowledge

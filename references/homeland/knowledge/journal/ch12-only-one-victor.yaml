@@ -1,0 +1,31 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch12-only-one-victor
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch12-only-one-victor
+status: draft
+changes:
+- subject: references/homeland/knowledge/articles/grand-melee
+  fact: On the fiftieth morning the lore segment ends. There can be only one victor. If a master calls you out, you are out. The rule of engagement Kelnozz gives is win. For every student this is the first time out of Menzoberranzan. They pass the two guardian spider statues at the back of Tier Breche.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-12#p44-p52
+  domain: world
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Two slightly curved poles, about three and a half feet, are close to the scimitars in weight and balance. Dinin whispers the formal house and moves on. Drizzt wants one-against-one. With the count near seventy-five he accepts a team. No oath is spoken. The single prize is unchanged.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-12#p44-p47
+  - references/homeland/source/chapter-12#p53-p62
+  domain: characters
+  before: By the end of the first week he calls the life far better than the six years he served as page prince. Those six years are not added here to the five years of teaching. Late one night the scimitar feels heavier and the edge feels gone. He sheathes it. He is beginning to fear that acceptance is the shape of his future in Menzoberranzan. No punishment for practicing is shown.
+- subject: references/homeland/knowledge/bios/characters/kelnozz
+  fact: He winks and says they will defeat the others and then decide the issue. The wink is his. The postponed contest is already in the wording.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-12#p53-p62
+  domain: characters
+  before: He says the grand melee is barely ten cycles away, and that for the next nine years the blade will rarely leave Drizzt's hands.

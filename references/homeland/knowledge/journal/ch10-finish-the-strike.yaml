@@ -1,0 +1,30 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch10-finish-the-strike
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch10-finish-the-strike
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Maya claims a youngest child's right he has never heard of. The boots, the chain, and the jeweled belt are real noble gear, still conditional. He thinks the bout is sparring, stops the point, and says he cannot finish. Commands on the hand drive the blade into the heart. He does not choose the killing.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-10#p25-p52
+  domain: characters
+  before: The first screams take whatever macabre pleasure he had. He hopes for a glimpse of Dinin or Vierna and does not get one on the page. He stays, horrified and too afraid of the consequences to run. On the return he does not notice the city he stared at that morning.
+- subject: references/homeland/knowledge/bios/characters/byuchyuch
+  fact: Briza freezes him, still aware. The blade slips between his ribs. She lets the spell go in time for him to see it. He is dead. The commoner's place is not given.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-10#p42-p52
+  domain: characters
+  before: After ten years indentured, his appearance only is changed into a male drow. Maya promises a commoner's place if he kills one inferior fighter. He is led out pleased and unaware. The place is not given.
+- subject: references/homeland/knowledge/bios/characters/briza
+  fact: The holding spell is hers. With Malice, she puts the commands on Drizzt's hand. The command is a weight, not a persuasion he accepts.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-10#p42-p52
+  domain: abilities

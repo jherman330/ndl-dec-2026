@@ -1,0 +1,18 @@
+# Checkpoint for chapter-14 / segment-chapter.
+id: references/homeland/runs/0053-segment-chapter-chapter-14
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-14
+status: completed
+inputs:
+  - references/homeland/source/chapter-14
+outputs:
+  - references/homeland/design/scenes/ch14-practice-patrols
+  - references/homeland/design/scenes/ch14-steal-the-child
+  - references/homeland/design/scenes/ch14-of-no-consequence
+  - references/homeland/design/scenes/ch14-learn-your-place
+  - references/homeland/design/scenes/ch14-it-never-happened
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because chapters 14 through 17 were requested together.

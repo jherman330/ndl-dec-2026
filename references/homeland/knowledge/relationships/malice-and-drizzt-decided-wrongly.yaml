@@ -1,0 +1,16 @@
+# Relationship. Mercy is refused over the bowl. The sentence is not given to Zak.
+id: references/homeland/knowledge/relationships/malice-and-drizzt-decided-wrongly
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/malice
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/briza
+claim: The bowl has every word of the gym. Briza says Drizzt angered the Spider Queen. Both had hoped otherwise. Mercy is refused because a war requires Lloth's appeasement. He brought his fate on himself. Briza says he decided wrongly. That sentence stays in the chapel and is not given to him, or to Zak. The punishment is not done.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch25-so-now-we-know
+sources:
+- references/homeland/source/chapter-25#p70-p76
+- references/homeland/design/scenes/ch25-so-now-we-know

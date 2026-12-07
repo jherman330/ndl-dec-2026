@@ -1,0 +1,108 @@
+# Biography drawn from chapters 18 through 21. Matron Baenre.
+id: references/homeland/knowledge/bios/characters/matron-baenre
+type: bio
+work: references/homeland/work
+name: Matron Baenre
+kind: character
+status: draft
+motivation: She will let Hun'ett and Do'Urden fight, and she hopes the fight removes Malice and lifts her own son.
+abilities:
+- First Matron. She sits at the head of the ruling council.
+limitations:
+- She will not discuss an accusation thirty years old as a punishment.
+facts:
+- statement: She sits at the head of the spider table and is called the most powerful figure in Menzoberranzan. She gathers the eight.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p56-p57
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: The years have been quiet since a conflict whose other name is damaged. The readable end of that token is Freth. The other house is not repaired. She knows of nothing blatant enough to force the council.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p59
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: She says an accusation of that age cannot be discussed. If Do'Urden carried the fall of House DeVir through to perfection, the act deserves compliments. She says House DeVir is no more and does not exist. That is her rule. These chapters do not show the house die.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p69
+  - references/homeland/source/chapter-18#p74
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: She has another matron test the unmasked man. He says he is Alton DeVir, son of Ginafae, a student of Sorcere on the night House Do'Urden attacked, and the matron assures Baenre that he speaks the truth. She compliments his survival, for a male, and refuses a punishment so old.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p79-p85
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: She measures Do'Urden as deserving better than ninth. She suspects that if the fight comes, Malice takes the council seat and replaces SiNafay. She hopes a young Do'Urden male falls and lifts her own son. The son's name is split in the source, and the nine years in that broken sentence are not recorded as a clean fact.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p86
+  - references/homeland/source/chapter-18#p94-p95
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: She declares the matter settled and says it is good that they never met this day. Every matron at the table nods.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p96-p97
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: She is withered and pregnant, due in a few weeks. The narration says she has given birth twenty times, fifteen of them daughters she counts as high priestesses, and that three of the children are older than Malice. A millennium is only "by some accounts." Malice judges that she should already be dead. Drow, in the same passage, rarely live past a seventh century and certainly not an eighth.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/three-hundred-or-three-hundred-fifty
+  sources:
+  - references/homeland/source/chapter-04#p44-p46
+  - references/homeland/design/scenes/three-hundred-or-three-hundred-fifty
+- statement: She says she had heard three hundred fifty soldiers and accepts three hundred when Malice repeats it. She says House Baenre's number has been a thousand for many years.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/three-hundred-or-three-hundred-fifty
+  sources:
+  - references/homeland/source/chapter-04#p49-p54
+  - references/homeland/design/scenes/three-hundred-or-three-hundred-fifty
+- statement: She calls Malice matron mother of the ninth house and says ninth is one position from the council. She calls the council meddling old females and says the city has no choice about her rule. Conquest was possible long ago and is not the way. Houses should balance and pounce on any that fall out of favor. The verb in the total-rule sentence is damaged and is not repaired. The ninth house is her declaration, not a council act.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ninth-house-and-the-warning
+  sources:
+  - references/homeland/source/chapter-04#p58-p66
+  - references/homeland/design/scenes/ninth-house-and-the-warning
+- statement: She credits Gomph, names Methil, answers a thought Malice has not spoken, and sends the illithid out. She says she did not realize the thought was still unspoken.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/methil-in-the-chapel
+  sources:
+  - references/homeland/source/chapter-04#p31-p40
+  - references/homeland/design/scenes/methil-in-the-chapel
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: Malice says Baenre's own son will begin in Drizzt's class. The son is not named.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/not-the-point
+  sources:
+  - references/homeland/source/chapter-08#p99
+  - references/homeland/design/scenes/not-the-point
+- statement: She and the other seven ruling matrons head more than a thousand nobles. She proclaims that the guilty house has angered the Spider Queen. Zak says that is only because they failed. She accepts the three Freth orphans. They bear the name Baenre. The eldest is a cleric just finished at the Academy.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/orphans-of-house-freth
+  sources:
+  - references/homeland/source/chapter-09#p101-p111
+  - references/homeland/design/scenes/orphans-of-house-freth
+- statement: She tells the house they have broken the laws and brought the doom whether they fight or not. A broken proclamation is not extra speech. Her hand sets the Academy moving.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/drow-justice
+  sources:
+  - references/homeland/source/chapter-09#p120-p121
+  - references/homeland/design/scenes/drow-justice

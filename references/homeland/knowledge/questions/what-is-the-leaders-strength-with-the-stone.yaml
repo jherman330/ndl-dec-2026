@@ -1,0 +1,12 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-is-the-leaders-strength-with-the-stone
+type: question
+work: references/homeland/work
+status: draft
+text: What is the leader's strength with the stone, the power Dinin assigns and Drizzt
+  does not understand?
+events:
+- scene_id: references/homeland/design/scenes/ch22-might-we-parley
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch22-summoning-stone
+  state: partially_answered

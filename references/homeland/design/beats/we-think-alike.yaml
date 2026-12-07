@@ -1,0 +1,56 @@
+# Beats for one scene.
+id: references/homeland/design/beats/we-think-alike
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/we-think-alike
+status: draft
+beats:
+- id: references/homeland/design/beats/we-think-alike#1
+  order: 1
+  paragraph_start: 26
+  paragraph_end: 30
+  beat_type: recognition
+  function: Name the likeness.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  action: The laugh pulls Drizzt up. Zak looks him out to arm's length, marvels at the stance and at scimitars that already seem part of the arms, and measures a few months of training against nearly the whole armory. The curve of the blades suits the sweeping style. Half the Academy would lose to him now, and the future makes Zak shiver. The pause is not only skill. Zak sees innocence and a lack of malice, and the same unusual principles he holds. Drizzt, who does not know how rare that is, calls him Uncle Zak and sets him against Briza's religion and against a mother who speaks only to command. Zak can smile where no one is hurt. He seems content. He is the first drow laugh Drizzt has heard.
+  information: The family Drizzt has met is his own house and a few dozen soldiers. A throw of the sword and the word "first" are damaged on the page and paraphrased. Lavender eyes and the moral claim are clear.
+  emotional_change: The bout's anger breaks into pride and a boy's recognition.
+  tension_change: A killing point becomes a likeness.
+  state_change: The bond is mutual and, on Drizzt's side, uninformed about how strange it is.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/we-think-alike#2
+  order: 2
+  paragraph_start: 31
+  paragraph_end: 40
+  beat_type: exposition
+  function: Keep the technique in the older man's hands.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  action: Zak concedes a good try. Drizzt says a real battle would have killed him. Zak agrees, says the plan and the timing were masterful and the situation wrong, and says he expected the maneuver because he watched another student fail at it from the same angle. Drizzt feels less special. They agree that they think alike. Zak sets four centuries against a life that has not reached a score of years and asks for trust. The cross-down is the correct parry until Drizzt finds a better counter. He hides a smile at the reluctance, then counts the soldiers, the Melee-Magthere years, Rizzen, the sisters, and both brothers.
+  information: The other student is not named. The experience is the authority. "Both" is the new fact.
+  emotional_change: Specialness dips, then returns when the failed counter was also Zak's view of someone else.
+  tension_change: The argument is postponed, not won.
+  state_change: Trust is requested. The parry stands. A second brother has been implied.
+  related_beats:
+  - references/homeland/design/beats/we-think-alike#1
+  confidence: observed
+- id: references/homeland/design/beats/we-think-alike#3
+  order: 3
+  paragraph_start: 39
+  paragraph_end: 39
+  beat_type: decision
+  function: Let the student withhold agreement.
+  participants:
+  - Drizzt Do'Urden
+  action: He answers the request for trust with "perhaps."
+  information: Zak has already hidden a smile at that reluctance. The word is not a yes.
+  emotional_change: Affection does not become obedience.
+  tension_change: The doctrine stays open by a single word.
+  state_change: The cross-down is provisionally in force.
+  related_beats:
+  - references/homeland/design/beats/we-think-alike#2
+  confidence: observed

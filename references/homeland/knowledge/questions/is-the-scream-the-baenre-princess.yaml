@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-scream-the-baenre-princess
+type: question
+work: references/homeland/work
+status: draft
+text: Is the scream the Baenre princess the alert named?
+events:
+- scene_id: references/homeland/design/scenes/ch14-practice-patrols
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch14-steal-the-child
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch14-of-no-consequence
+  state: resolved

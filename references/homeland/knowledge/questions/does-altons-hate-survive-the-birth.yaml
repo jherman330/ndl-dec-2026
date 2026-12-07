@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-altons-hate-survive-the-birth
+type: question
+work: references/homeland/work
+status: draft
+text: Does Alton's hate survive the fact that Drizzt was not born for the raid he
+  is accusing?
+events:
+- scene_id: references/homeland/design/scenes/ch28-only-guenhwyvar
+  state: resolved

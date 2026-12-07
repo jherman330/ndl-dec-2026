@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch20-sparkling-eyes
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch20-sparkling-eyes
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-20#p32-p65
+    rationale: Bows, the mother, the raised blade, the miss, the mask, the punch, and the wrong praise. Turns come faster than the glade can be mourned.
+  - dimension: action_intensity
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-20#p32-p58
+    rationale: The rise from the glade's stillness is the dozen bows. Slaughter, a beheading, a spared stroke, and a punch dominate what the reader watches.
+  - dimension: dramatic_tension
+    value: 10
+    confidence: high
+    locator: references/homeland/source/chapter-20#p41-p61
+    rationale: The child's life is under his blade and then under the patrol's inspection. He is ready to die fighting his own brother if the trick is seen. The costly outcome presses until they walk away.
+  - dimension: emotional_intensity
+    value: 10
+    confidence: high
+    locator: references/homeland/source/chapter-20#p36-p49
+    rationale: Rage, horror, the temptation to go numb, and the finding of himself in her eyes. Feeling decides the blow and then has to wear a killer's face.
+  - dimension: character_development
+    value: 10
+    confidence: high
+    locator: references/homeland/source/chapter-20#p44-p61
+    rationale: The rise from wanting to stop them, and failing to speak, is the choice. He almost becomes his kin, finds himself, spares her, and builds the lie. The reader sees who he will be from this night on.
+  - dimension: character_revelation
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-20#p44-p65
+    rationale: The child's eyes hand the reader the self he finds, and the curse hands the patrol a warrior. Mercy was the running guess. What is new, and nearly overturns the guess that he cannot act the part, is the lie that lets the patrol count her dead.
+  - dimension: worldbuilding
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-20#p35-p51
+    rationale: Unarmed elves, a dialect he cannot translate except by a face, and a tally kept for the matrons. A few facts of the raid, inside a scene that is not teaching.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-20#p50-p57
+    rationale: The question is whether the blood and the cut clothes will hold. It is pressed and then answered when the boaster claims the mother instead of the trick.
+  - dimension: stakes
+    value: 10
+    confidence: high
+    locator: references/homeland/source/chapter-20#p41-p56
+    rationale: Her life, his life if he turns on the patrol, and the self he nearly throws away. The cost is immediate and irreversible for everyone the blades actually reach.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-20#p51-p63
+    rationale: Their laughter and his bile. The lightness belongs to the killers and does not relieve the reader.
+  - dimension: narrative_progression
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-20#p46-p65
+    rationale: The excuse he carried up the tunnels is spent. He has acted against the raid and been congratulated for joining it. The story's moral phase turns inside the lie.
+objective_metrics:
+  word_count: 1310
+  dialogue_ratio_estimate: 0.18
+  beat_count: 5

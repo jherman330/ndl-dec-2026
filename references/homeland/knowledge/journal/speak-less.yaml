@@ -1,0 +1,22 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/speak-less
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/speak-less
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He says that speaking less will let the jaw heal faster. He starts "We have become" and the chapter ends with no predicate. The relationship is not given a new name.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-08#p107-p109
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He looks at Zak with open vileness. Nothing after the unfinished sentence is in the chapter.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-08#p108-p109
+  domain: characters
+  before: Faerie fire outlines him. He drops darkness and scrambles out low while Zak, levitating, sweeps at face height. A hilt into the face knocks him unconscious. Zak names a feint within a feint within a feint.

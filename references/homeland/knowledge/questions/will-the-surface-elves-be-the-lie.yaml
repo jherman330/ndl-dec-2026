@@ -1,0 +1,17 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-surface-elves-be-the-lie
+type: question
+work: references/homeland/work
+status: draft
+text: Will the surface elves be the evil cousins, or one more lie?
+events:
+- scene_id: references/homeland/design/scenes/ch19-a-surface-raid
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch19-song-of-justice
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch20-half-a-cycle
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch20-under-the-stars
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch20-unlike-the-stories
+  state: resolved

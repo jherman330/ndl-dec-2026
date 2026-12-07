@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-04#p36-p39
   rationale: She masters the flinch and still protests. She does not gain power by it.
+- dimension: character_revelation
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-04#p35-p40
+  rationale: Baenre's courtesy is the theft. She spends a thought Malice has not spoken, apologizes, and does not give it back. The flinch is a small change. The reading of the first matron's advantage is the large one.
 - dimension: worldbuilding
   value: 7
   confidence: high

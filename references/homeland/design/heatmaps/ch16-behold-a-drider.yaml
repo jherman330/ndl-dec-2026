@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 16 walk to the chasm. Presence, not quality.
+id: references/homeland/design/heatmaps/ch16-behold-a-drider
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch16-behold-a-drider
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-16#p60-p79
+    rationale: An hour of tunnels and a lost maze slow the page to one arrival. The drider is the turn. The reader endures the walk because the place was promised and not named.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-16#p69-p75
+    rationale: Levitation down a chasm and a creature that does not yet shoot are movement without a clash. The body on the boulder is a display.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-16#p71-p76
+    rationale: He may not legally be outside the pillars, the air is wicked, and a bow is in the hands of something that cannot see them. A want to understand is opposed by dread. The stroke is withheld by the mask.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-16#p75-p79
+    rationale: Disgust is the feeling she came for, and his pity for a body that hates itself changes the moral. One feeling revises the lesson without a breakdown.
+  - dimension: character_development
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-16#p63-p79
+    rationale: He follows against his doubt of her authority. Faced with the drider he pities it instead of accepting the warning as justice. A belief about punishment is stated by her and not adopted by him.
+  - dimension: character_revelation
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-16#p76-p79
+    rationale: One new reading arrives with the body. Vierna is pleased by the disgust, and Drizzt pities the drider instead of taking the warning as justice. The lesson is shown. Agreement is not given.
+  - dimension: worldbuilding
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-16#p60-p78
+    rationale: The pillars, the scorpion tunnels, levitation, masking, and the drider's body are the scene's work. The reader is being shown the fate the corridor only named as sacrilege. The damaged house name is not a new house.
+  - dimension: mystery_and_intrigue
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-16#p65-p78
+    rationale: Home is refused, the tunnel is chosen after a pause, and the they of the mask become one creature with a name. One question is carried across the hour and then answered.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-16#p76-p78
+    rationale: The fate of angering Lloth is standing on the boulder, and he has just angered her. The cost is shown and not yet put on him. Station at the Academy gate was the earlier, smaller risk.
+  - dimension: humor_and_levity
+    value: 0
+    confidence: high
+    locator: references/homeland/source/chapter-16#p71-p79
+    rationale: The mist, the bow, and the bloated body have no irony or play. The reader is not offered relief.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-16#p76-p79
+    rationale: Sacrilege acquires its picture. The punishment thread moves from a word in the corridor to a body in the chasm, and it has not yet been assigned to him.
+objective_metrics:
+  word_count: 601
+  dialogue_ratio_estimate: 0.12
+  beat_count: 3

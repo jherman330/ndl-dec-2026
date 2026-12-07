@@ -1,0 +1,19 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-alton-be-given-the-name
+type: question
+work: references/homeland/work
+status: draft
+text: Will anyone ever give Alton the name that was just refused?
+events:
+- scene_id: references/homeland/design/scenes/house-devir-is-no-more
+  state: introduced
+- scene_id: references/homeland/design/scenes/get-the-acid
+  state: reinforced
+- scene_id: references/homeland/design/scenes/no-cleric-at-my-call
+  state: reinforced
+- scene_id: references/homeland/design/scenes/it-was-house
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/seven-centuries-of-searching
+  state: reinforced
+- scene_id: references/homeland/design/scenes/house-do-urden
+  state: resolved

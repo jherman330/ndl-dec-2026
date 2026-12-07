@@ -1,0 +1,29 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch20-under-the-stars
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch20-under-the-stars
+status: draft
+changes:
+- subject: references/homeland/knowledge/articles/surface-raid
+  fact: The orb passes all fourteen. The command word is spoken and not recorded. The cleric stays in the cave and says the Spider Queen is watching.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-20#p12-p18
+  domain: world
+  before: Fourteen have traveled a week. The air is moist and full of flowers. It is spring above, and they have no seasons with which to know that.
+- subject: references/homeland/knowledge/locations/the-surface
+  fact: They are under the stars. One fire shows in the wooded valley. From the first step the world is not the vile one the masters described.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-20#p19-p24
+  domain: locations
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He cannot tell whether the comfort is a trap or his companions see through tainted eyes.
+  confidence: observed
+  stance: speculation
+  sources:
+  - references/homeland/source/chapter-20#p24
+  domain: knowledge

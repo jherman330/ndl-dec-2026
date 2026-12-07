@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-nervous-laugh-a-crack
+type: question
+work: references/homeland/work
+status: draft
+text: Is the nervous laugh a crack in the wand, or only pride?
+events:
+- scene_id: references/homeland/design/scenes/ch28-your-lives
+  state: introduced

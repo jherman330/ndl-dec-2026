@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-next-refusal-be-a-lesson
+type: question
+work: references/homeland/work
+status: draft
+text: Will the next refusal be treated as a lesson or as the defiance he has killed
+  for?
+events:
+- scene_id: references/homeland/design/scenes/the-parry-is-wrong
+  state: introduced

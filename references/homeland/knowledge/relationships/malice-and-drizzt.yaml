@@ -1,0 +1,16 @@
+# Relationship established in chapter 21.
+id: references/homeland/knowledge/relationships/malice-and-drizzt
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/malice
+- references/homeland/knowledge/bios/characters/drizzt
+claim: She suspects he carries too much of Zaknafein, then accepts Dinin's false child-kill and expects Lloth's favor from it.
+confidence: observed
+stance: belief
+learned_in: references/homeland/design/scenes/ch21-a-female-child
+sources:
+- references/homeland/source/chapter-21#p5
+- references/homeland/source/chapter-21#p7-p16
+- references/homeland/design/scenes/ch21-a-female-child

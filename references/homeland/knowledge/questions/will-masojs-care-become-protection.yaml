@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-masojs-care-become-protection
+type: question
+work: references/homeland/work
+status: draft
+text: Will Masoj's care around Drizzt become protection, or only a better moment?
+events:
+- scene_id: references/homeland/design/scenes/ch13-you-will-not-harm-him
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch15-dark-side-of-magic
+  state: partially_answered

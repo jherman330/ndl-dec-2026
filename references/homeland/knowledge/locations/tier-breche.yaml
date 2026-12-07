@@ -1,0 +1,169 @@
+# Knowledge article. Tier Breche.
+id: references/homeland/knowledge/locations/tier-breche
+type: article
+work: references/homeland/work
+subtype: location
+title: Tier Breche
+status: draft
+facts:
+- statement: The Academy quarter holds Arach Tinilith, Sorcere, and Melee Magthere. Spider statues guard the tunnel Dinin uses, and they may refuse a drow.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/dinin-rides-to-the-academy
+  sources:
+  - references/homeland/source/chapter-01#p6-p11
+  - references/homeland/source/chapter-01#p12
+  - references/homeland/design/scenes/view-from-tier-breche
+- statement: Only a master may walk there while Narbondel is fully dark.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/bargain-with-the-faceless-one
+  sources:
+  - references/homeland/source/chapter-01#p21
+  - references/homeland/design/scenes/bargain-with-the-faceless-one
+- statement: Vierna is no longer a mistress of Arach-Tinilith. Dinin has resigned from the Academy. The chosen raiders spend a week in a Melee-Magthere barrack. Sorcere's decree, repeated there, bars wizards from the surface, and a cleric of Arach-Tinilith goes in the wizard's place.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch19-the-cat-stays
+  sources:
+  - references/homeland/source/chapter-18#p3-p4
+  - references/homeland/source/chapter-19#p47
+  - references/homeland/source/chapter-19#p52
+  - references/homeland/design/scenes/ch18-eyes-and-ears
+- statement: Masoj says the Faceless One meant to keep him out of Sorcere and send him to Melee-Magthere, the fighters' school. His twenty-fifth birthday is two weeks away. Alton claims thirty years of study can cover basic teaching.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/the-hunett-bargain
+  sources:
+  - references/homeland/source/chapter-03#p87-p89
+  - references/homeland/source/chapter-03#p103
+  - references/homeland/design/scenes/the-hunett-bargain
+- statement: Malice wants Sorcere for Drizzt. Zak says the boy belongs in Melee-Magthere. She concedes the fighter's school.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/two-hands
+  sources:
+  - references/homeland/source/chapter-06#p39
+  - references/homeland/source/chapter-06#p55
+  - references/homeland/source/chapter-06#p64
+  - references/homeland/design/scenes/two-hands
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: Alton keeps a four-room complex in Sorcere. The summoning is in the uppermost chamber. The surface tome came from the Sorcere library.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/no-cleric-at-my-call
+  sources:
+  - references/homeland/source/chapter-07#p7
+  - references/homeland/source/chapter-07#p18
+  - references/homeland/design/scenes/no-cleric-at-my-call
+- statement: He is not a real master. Masoj is more than halfway through his studies.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/seven-centuries-of-searching
+  sources:
+  - references/homeland/source/chapter-07#p84-p86
+  - references/homeland/design/scenes/seven-centuries-of-searching
+- statement: Zak once trained ten times the Do'Urden army as a master in Melee-Magthere.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/we-think-alike
+  sources:
+  - references/homeland/source/chapter-08#p40
+  - references/homeland/design/scenes/we-think-alike
+- statement: Malice says Vierna is already a mistress in Arach-Tinilith.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/not-the-point
+  sources:
+  - references/homeland/source/chapter-08#p91
+  - references/homeland/design/scenes/not-the-point
+- statement: The three schools surround the doomed compound and march back to Tier Breche when the siege ends.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/orphans-of-house-freth
+  sources:
+  - references/homeland/source/chapter-09#p102
+  - references/homeland/source/chapter-09#p131
+  - references/homeland/design/scenes/drow-justice
+
+# Appended from chapters 12 and 13. Existing claims above are unchanged.
+- statement: Drizzt places Sorcere, Arach-Tinilith, and Melee-Magthere. The pyramid is his home for nine years. Twenty-five novice fighters is unusually large. Two last-year guards stand between the pillars. A damaged Sorcere phrase prints sixth where the parallel on the page is six. That word is read as six months in the tenth year, not as a sixth school.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-tier-breche
+  sources:
+  - references/homeland/source/chapter-12#p1-p5
+  - references/homeland/design/scenes/ch12-tier-breche
+- statement: Weapons are forbidden for fifty cycles of Narbondel in the lore room.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-we-are-the-drow
+  sources:
+  - references/homeland/source/chapter-12#p13-p18
+  - references/homeland/design/scenes/ch12-we-are-the-drow
+- statement: On the way to the melee, two guardian spider statues stand at the back of Tier Breche. For this class it is the first time out of the city.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-only-one-victor
+  sources:
+  - references/homeland/source/chapter-12#p48-p52
+  - references/homeland/design/scenes/ch12-only-one-victor
+- statement: A fighter spends ten years and begins at twenty. A wizard endures thirty in Sorcere and starts at twenty-five. A budding priestess spends fifty in Arach-Tinilith and starts at forty. The age of twenty is not applied to Drizzt as a stated birthday. Four fighter years are single weapons, and the masters have little to add to Zaknafein. Two years are group tactics. Three put those tactics beside and against wizards and clerics. The last year is six months in Sorcere and six months, the prelude to graduation, under the priestesses. Prowess does not shorten the term. The narration calls the continuing precepts lies of hatred that keep the drow in controllable chaos.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch13-unscathed
+  sources:
+  - references/homeland/source/chapter-13#p63-p68
+  - references/homeland/design/scenes/ch13-unscathed
+- statement: The highest chamber of Alton's quarters in Sorcere is still scorched from his fireball, which is not replayed. Younger students are repairing the blasted room.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch13-you-will-not-harm-him
+  sources:
+  - references/homeland/source/chapter-13#p20-p24
+  - references/homeland/design/scenes/ch13-you-will-not-harm-him
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: Ninth-year fighters are trusted outside the city on practice patrols. The class has lost three. Those deaths are not shown. In three months they have seen one cave fisher, and it got away. Darkness and darts are set aside against hook horrors.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-practice-patrols
+  sources:
+  - references/homeland/source/chapter-14#p1-p16
+  - references/homeland/design/scenes/ch14-practice-patrols
+- statement: The six months in the tower are the best of his Academy stay. He learns innate darkness and flame, cantrips, and lesser spells. Wands, staves, and an enchanted sword that tingles in the hand are there. The sword is not named. Wizards rank under the clerics and above the rest. The rank sentence's damaged punctuation is not repaired. A fighter spends ten years, so one remains.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch15-dark-side-of-magic
+  sources:
+  - references/homeland/source/chapter-15#p1-p16
+  - references/homeland/design/scenes/ch15-dark-side-of-magic
+- statement: A bolt ruins a door and the next room in the master's chambers. The truth is not said. The student's death is not done.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch15-guenhwyvar
+  sources:
+  - references/homeland/source/chapter-15#p19-p36
+  - references/homeland/design/scenes/ch15-guenhwyvar
+- statement: Highest honors in the ceremony go to the first graduate of Lloth's school. Fighters line the wall. He leaves before the rite ends. The graduating student is not named, and her death is not shown.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch16-ceremony-of-graduation
+  sources:
+  - references/homeland/source/chapter-16#p7-p31
+  - references/homeland/design/scenes/ch16-ceremony-of-graduation
+- statement: At the pillars he believes he cannot pass because he has not graduated Melee-Magthere. A mistress's claim that she can graduate him is not a ceremony this walk completes. They take the wide stairs into the city. Home is refused.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch16-behold-a-drider
+  sources:
+  - references/homeland/source/chapter-16#p60-p66
+  - references/homeland/design/scenes/ch16-behold-a-drider
+- statement: Arach-Tinilith's last six months keep the fighter out of a student's reach. Masoj says they graduate together and will share indenture. The shared group is his arrangement, not yet Drizzt's acceptance.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch15-panther-claws
+  sources:
+  - references/homeland/source/chapter-15#p76-p83
+  - references/homeland/design/scenes/ch15-panther-claws

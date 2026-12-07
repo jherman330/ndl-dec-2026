@@ -1,0 +1,95 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch23-a-single-clean-blow
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch23-a-single-clean-blow
+status: draft
+beats:
+- id: references/homeland/design/beats/ch23-a-single-clean-blow#1
+  order: 1
+  paragraph_start: 22
+  paragraph_end: 27
+  beat_type: arrival
+  function: Wake the prisoner inside a flight and aim him at Blingdenstone.
+  participants:
+  - Drizzt Do'Urden
+  - Belwar Dissengulp
+  - svirfnebli
+  action: Drizzt climbs a long way out of unconsciousness asking where. He is sitting. His hands are bound in front of him. A small, undeniably strong hand catches his hair and pulls his head back roughly. Belwar whispers "Quiet!" Drizzt is surprised the creature can speak his language. Belwar lets go and turns to the other svirfnebli. The low chamber and the nervous movement tell Drizzt this group has taken flight. They talk quietly in their own tongue, which he cannot understand. One asks the gnome who ordered silence, apparently the leader, a heated question. Another grunts accord, speaks harshly, and turns on Drizzt with a dangerous look. The leader slaps that gnome hard on the back, sends him off through one of two low exits, and puts the others into defensive positions. He tells Drizzt, in hesitant words, "You come with us to Blingdenstone."
+  information: Drizzt is a bound prisoner of fleeing gnomes, not a corpse in the battle cavern. The leader speaks Drizzt's language hesitantly. The destination named to him is Blingdenstone. The argument in the gnome tongue is heated and partly aimed at the prisoner. Its content is not translated.
+  emotional_change: Unconsciousness becomes a rough waking and a surprise that the captor has his language.
+  tension_change: A blow from behind opens into a flight that has not decided him yet.
+  state_change: Drizzt is bound, quieted, and told he is going to the gnome city. The group is posted for defense.
+  related_beats:
+  - references/homeland/design/beats/ch22-enemy-saved-his-life#8
+  confidence: observed
+- id: references/homeland/design/beats/ch23-a-single-clean-blow#2
+  order: 2
+  paragraph_start: 28
+  paragraph_end: 33
+  beat_type: confrontation
+  function: Set the clean blow against the torture Drizzt expects.
+  participants:
+  - Drizzt Do'Urden
+  - Belwar Dissengulp
+  action: Drizzt asks "Then?" Belwar shrugs. The king will decide. If Drizzt causes no trouble, Belwar will tell the king to let him go. Drizzt laughs cynically. Belwar answers that if the king says to kill him, it will come in a single clean blow. Drizzt laughs again and asks if he is supposed to believe that. He tells Belwar to torture him now and have the fun. That is the evil way. Belwar starts a slap and holds his hand. He declares, louder than he should, that svirfnebli do not torture and that drow elves torture. He turns away, spins back, and repeats the promise. The line prints a quote mark in place of a clean open on that repetition. The words are the same promise.
+  information: Release depends on a king and on Drizzt causing no trouble. The clean blow is the offered form of a death, not a promise that there will be no death. Torture is refused as a svirfneblin practice and assigned to drow. The declaration is loud enough that he himself is past caution.
+  emotional_change: Cynical laughter meets a held slap and a declaration that comes out too loud.
+  tension_change: A captive's dare for torture is answered with a limit.
+  state_change: Belwar has promised either a word to the king or one clean blow. Drizzt has been told which people torture.
+  related_beats:
+  - references/homeland/design/beats/ch23-a-single-clean-blow#1
+  confidence: observed
+- id: references/homeland/design/beats/ch23-a-single-clean-blow#3
+  order: 3
+  paragraph_start: 34
+  paragraph_end: 40
+  beat_type: recognition
+  function: Let sincerity carry a guest where Drizzt expected a slave.
+  participants:
+  - Drizzt Do'Urden
+  - Belwar Dissengulp
+  action: Drizzt believes the sincerity in the voice, and he has to accept the promise as a mercy far greater than the gnome would have received if Dinin's patrol had captured him. Belwar turns to go. Drizzt, intrigued, asks how he learned the language. Belwar retorts that gnomes are not stupid, unsure what the question is leading to. Drizzt replies earnestly that nor are drow, but he has never heard svirfnebli spoken in his city. Belwar explains there once was a drow in Blingdenstone, now nearly as curious about Drizzt as Drizzt is about him. Drizzt reasons "Slave." Belwar snaps "Guest!" and that svirfnebli keep no slaves. Again Drizzt cannot refute the sincerity.
+  information: The comparison is Drizzt's. A captured gnome in Dinin's patrol would have had less mercy than this promise. The language came from a drow who was in Blingdenstone as a guest, by Belwar's correction. No name is given for that drow. Slavery is refused as a svirfneblin practice.
+  emotional_change: Cynicism yields to belief, and the insult of "slave" is snapped back into curiosity on both sides.
+  tension_change: A death-promise becomes a conversation he wants to keep open.
+  state_change: Drizzt accepts the promise as real mercy. The old drow of Blingdenstone is a guest in the record Belwar gives, and nowhere yet a person with a name.
+  related_beats:
+  - references/homeland/design/beats/ch23-a-single-clean-blow#2
+  confidence: observed
+- id: references/homeland/design/beats/ch23-a-single-clean-blow#4
+  order: 4
+  paragraph_start: 41
+  paragraph_end: 46
+  beat_type: decision
+  function: Raise the pick over the name, then put the clean blow back in its place.
+  participants:
+  - Drizzt Do'Urden
+  - Belwar Dissengulp
+  action: Drizzt asks the name. Belwar laughs and asks if he is thought stupid. He says Drizzt wants the name so its power can be used in dark magic. The question and the accusation are split by the paragraph break. Drizzt protests "No." Belwar growls that he should kill him now for the thought, and lifts the heavy pick ominously. Drizzt shifts, not knowing what comes next. Belwar says the offer remains, and lowers the pick. No trouble, and he will tell the king to let Drizzt go. The source prints "and 1 tell." It is read as that same offer, not as a count. Belwar does not believe the letting-go will happen, any more than Drizzt does. With a helpless shrug he offers the next best thing, a single clean blow.
+  information: Names are power Belwar expects a drow to spend. The pick is a threat he withdraws. Both of them disbelieve the king's release. The clean blow is explicitly the next best thing after a freedom neither expects.
+  emotional_change: A laugh and a growl settle into a helpless shrug.
+  tension_change: The ask for a name nearly becomes a killing, then returns to the same two outcomes.
+  state_change: The name is still ungiven by Belwar. The terms are restated. The pick is down.
+  related_beats:
+  - references/homeland/design/beats/ch23-a-single-clean-blow#2
+  confidence: observed
+- id: references/homeland/design/beats/ch23-a-single-clean-blow#5
+  order: 5
+  paragraph_start: 47
+  paragraph_end: 50
+  beat_type: reveal
+  function: Let another mouth spend the name while the patrol arrives.
+  participants:
+  - Belwar Dissengulp
+  - Drizzt Do'Urden
+  - svirfnebli
+  action: A commotion from one tunnel turns Belwar. A gnome rushes in calling "Belwar." The leader turns a wary eye on Drizzt to see if the drow caught the name. Drizzt keeps his head turned away and pretends not to listen. He did hear the name of the leader who showed him mercy. The narration says Belwar is a name he will never forget. Fighting down the passageway catches everyone. Several svirfnebli scramble back in. Drizzt knows from their excitement that the drow patrol is close behind. Belwar barks commands, mostly the retreat down the chamber's other tunnel. Drizzt wonders where he fits. The broken "won. dered" and "Cer. tainly" are wondered and certainly. Belwar cannot hope to outrun the patrol dragging a prisoner.
+  information: The name is Belwar, overheard, not bestowed. Drizzt conceals that he caught it. The patrol is close. The retreat is down the other tunnel. No decision about the prisoner is completed before the scene's last sentence.
+  emotional_change: The conversation's curiosity is cut by the wary eye, then by the scramble.
+  tension_change: A kept name arrives in the same moment as the pursuit.
+  state_change: Drizzt knows the name Belwar and is still bound. The gnomes are turning to flight. The drow are close behind.
+  related_beats:
+  - references/homeland/design/beats/ch23-a-single-clean-blow#4
+  - references/homeland/design/beats/ch23-the-gnomes-took-him#3
+  confidence: observed

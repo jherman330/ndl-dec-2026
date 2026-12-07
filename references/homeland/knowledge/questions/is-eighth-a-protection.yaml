@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-eighth-a-protection
+type: question
+work: references/homeland/work
+status: draft
+text: Is eighth a protection, or only a delay before the daggers?
+events:
+- scene_id: references/homeland/design/scenes/ch13-who-was-left-standing
+  state: introduced

@@ -1,0 +1,58 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch24-eight-drow-dead
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch24-eight-drow-dead
+status: draft
+beats:
+- id: references/homeland/design/beats/ch24-eight-drow-dead#1
+  order: 1
+  paragraph_start: 1
+  paragraph_end: 4
+  beat_type: exposition
+  function: Deliver the patrol's cost and Dinin's tally while Malice waits for the withheld name.
+  participants:
+  - Briza Do'Urden
+  - Matron Malice Do'Urden
+  action: On the balcony, Briza reports eight drow dead, one a cleric, and nearly two score gnomes dead. She left Vierna and Maya at the central plaza with the crowd. Malice asks how the house fared. Briza gives Dinin five kills, a fearless main assault, and the largest gnome tally. Malice beams and still expects a drama behind the smile. She demands Drizzt's count.
+  information: The plaza is still waiting on further news. Closing marks in the report are damaged. The numbers that remain are eight drow, one cleric among them, nearly two score gnomes, and five for Dinin.
+  emotional_change: A rushed report becomes a mother's pleasure with an edge of suspicion.
+  tension_change: A victory tally starts to feel incomplete.
+  state_change: The first report is in the house. Drizzt's part is the open question.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch24-eight-drow-dead#2
+  order: 2
+  paragraph_start: 5
+  paragraph_end: 6
+  beat_type: reveal
+  function: Replace a gnome count of none with an elemental the high priestess gave to Drizzt.
+  participants:
+  - Briza Do'Urden
+  - Matron Malice Do'Urden
+  - Drizzt Do'Urden
+  action: Briza says none. The smile stays. She adds that the day still belonged to Drizzt, because Malice's scowl is already spreading and the matron is not amused. Drizzt defeated an earth elemental, almost alone, with only minor help from a wizard, and the patrol's high priestess named the kill his. Malice gasps and turns away. She knows him as fine with a blade and lacking the attitude and the respect she wants. She has seen such a monster ravage a raiding party and kill a dozen warriors before wandering on. Her son did it single-handedly.
+  information: The wizard is unnamed. The high priestess of the patrol is unnamed. A line-broken word in the memory of those warriors is left unused.
+  emotional_change: Anger at a zero flips into stunned pride at an enigma.
+  tension_change: A missing kill becomes a feat she can barely credit.
+  state_change: Drizzt, not Dinin, holds the report's marvel.
+  related_beats:
+  - references/homeland/design/beats/ch24-eight-drow-dead#1
+  confidence: observed
+- id: references/homeland/design/beats/ch24-eight-drow-dead#3
+  order: 3
+  paragraph_start: 7
+  paragraph_end: 12
+  beat_type: decision
+  function: Spend the favor on the identity of the threatening house.
+  participants:
+  - Briza Do'Urden
+  - Matron Malice Do'Urden
+  action: Briza says Lloth will favor them this day and does not understand the reaction. The words strike an idea. Malice orders the sisters gathered for the chapel. If the house won so fully in the tunnels, the Spider Queen may grace them with information. Briza thinks she means the rest of the battle and says Vierna and Maya are already waiting in the plaza. Malice scolds that she cares nothing for a battle against gnomes. The important part has been told. They must parlay the brothers' heroics into gain. Briza blurts the aim, to learn of their enemies. Malice agrees. If the favor is real, Lloth may give the knowledge they need to defeat the house that threatens them.
+  information: The chapter title is spoken here as the aim. The threatening house is still unnamed. Quotation marks on the orders are damaged and the commands are taken from the tagged speech.
+  emotional_change: Religious optimism becomes a sharp, practical hunger.
+  tension_change: A finished battle opens a political errand.
+  state_change: The priestesses are bound for the chapel with one question.
+  related_beats:
+  - references/homeland/design/beats/ch24-eight-drow-dead#2
+  confidence: observed

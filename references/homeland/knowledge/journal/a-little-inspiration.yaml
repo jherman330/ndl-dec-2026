@@ -1,0 +1,22 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/a-little-inspiration
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/a-little-inspiration
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/briza
+  fact: She says to whip him when he fails and calls it inspiration. A snake head moves on her face. The snakes are extensions of her thoughts. Vierna cites Malice, and the whip goes back to the belt. A stray mark sits in Briza's last sentence and is not read as a word.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-05#p18-p24
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She stops the tired child. He snaps that he will do it. She likes the determination and not the tone, and she draws her own whip.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-05#p24-p26
+  domain: characters
+  before: She would not normally try this on a male younger than ten. She thinks his mind as sharp as any in the house, including the females, and she does not say so. She calls him a foolish male and reaches for the whip.

@@ -1,0 +1,28 @@
+# Biography drawn from chapter 4. Methil.
+id: references/homeland/knowledge/bios/monsters/methil
+type: bio
+work: references/homeland/work
+name: Methil
+kind: monster
+monster_scope: individual
+status: draft
+motivation: Baenre calls him a friend and uses what he hears.
+abilities:
+- Baenre says he hears thoughts as others hear words, and that he communicates telepathically.
+limitations:
+- Several words in the printed portrait are damaged and are not a clean record.
+facts:
+- statement: An illithid steps from the chapel shadows. He is about six feet tall, a foot taller than Malice, with a glistening octopus-like head and milky eyes. Baenre says to call him Methil, that his true name is beyond her pronunciation, and that he is a friend. Damaged words in that portrait are not repaired.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/methil-in-the-chapel
+  sources:
+  - references/homeland/source/chapter-04#p35-p37
+  - references/homeland/design/scenes/methil-in-the-chapel
+- statement: Before Malice can answer, Baenre replies to a thought that was not spoken, admits the advantage, and sends him out. Malice never learns what was taken.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/methil-in-the-chapel
+  sources:
+  - references/homeland/source/chapter-04#p38-p41
+  - references/homeland/design/scenes/methil-in-the-chapel

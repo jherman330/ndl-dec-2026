@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-a-handless-belwar-reach-blingdenstone
+type: question
+work: references/homeland/work
+status: draft
+text: Will a handless Belwar reach Blingdenstone, and what will the city do with the
+  drow mercy that arrived as a mutilation?
+events:
+- scene_id: references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+  state: introduced

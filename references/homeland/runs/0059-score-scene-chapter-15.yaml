@@ -1,0 +1,17 @@
+# Checkpoint for chapter-15 / score-scene.
+id: references/homeland/runs/0059-score-scene-chapter-15
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-15
+status: completed
+inputs:
+  - references/homeland/source/chapter-15
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/ch15-dark-side-of-magic
+  - references/homeland/design/heatmaps/ch15-guenhwyvar
+  - references/homeland/design/heatmaps/ch15-panther-claws
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

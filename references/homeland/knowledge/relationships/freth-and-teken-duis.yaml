@@ -1,0 +1,17 @@
+# Relationship established in chapter 9.
+id: references/homeland/knowledge/relationships/freth-and-teken-duis
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/factions/house-freth
+- references/homeland/knowledge/factions/house-teken-duis
+claim: The Freth orphans shout a house name together. That spelling is damaged and is not its own house. Where the siege page is readable, the destroyed house is Teken'duis. Zak calls the shout rehearsed.
+confidence: inferred
+stance: belief
+learned_in: references/homeland/design/scenes/drow-justice
+sources:
+- references/homeland/source/chapter-09#p104-p105
+- references/homeland/source/chapter-09#p122
+- references/homeland/source/chapter-09#p131
+- references/homeland/design/scenes/orphans-of-house-freth

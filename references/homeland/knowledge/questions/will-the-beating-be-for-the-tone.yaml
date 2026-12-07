@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-beating-be-for-the-tone
+type: question
+work: references/homeland/work
+status: draft
+text: Will the beating be for the failed rise or for the way he answered?
+events:
+- scene_id: references/homeland/design/scenes/a-little-inspiration
+  state: partially_answered

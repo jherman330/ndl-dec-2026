@@ -1,0 +1,29 @@
+# Knowledge article. Blingdenstone, the svirfneblin city.
+id: references/homeland/knowledge/locations/blingdenstone
+type: article
+work: references/homeland/work
+subtype: location
+title: Blingdenstone
+status: draft
+facts:
+- statement: It is the svirfnebli city of tunnels and caverns. News of a rich vein reaches it, and Belwar's expedition leaves from there. The vein is reported twenty miles to the east, as the rockworm burrows. Forty miles is the danger line in that same paragraph. Fewer than five miles is the distance he gives for Menzoberranzan at the cavern. Those figures are not reconciled. A jammed "eastas" is not a second place.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-plucking-gems
+  sources:
+  - references/homeland/source/chapter-22#p1-p3
+  - references/homeland/design/scenes/ch22-plucking-gems
+- statement: Belwar tells Drizzt he comes with them to Blingdenstone. The king there will decide. A drow was once in the city, and Belwar learned the language from that drow. He corrects slave to guest and says svirfnebli keep no slaves. The guest is not named. The king does not appear. The journey is not completed in these scenes.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch23-a-single-clean-blow
+  sources:
+  - references/homeland/source/chapter-23#p22-p40
+  - references/homeland/design/scenes/ch23-a-single-clean-blow
+- statement: Dinin damns the difference between a handless victim sent back to Blingdenstone and healthy members of the expedition escaping. He says the escapees are running all the way back, if the patrol lets them. Asked if they will return, he answers with whether Drizzt would. The return is not shown.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch23-bring-me-more
+  sources:
+  - references/homeland/source/chapter-23#p82-p92
+  - references/homeland/design/scenes/ch23-bring-me-more

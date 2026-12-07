@@ -1,0 +1,95 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch27-in-the-boys-stead
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch27-in-the-boys-stead
+status: draft
+beats:
+- id: references/homeland/design/beats/ch27-in-the-boys-stead#1
+  order: 1
+  paragraph_start: 64
+  paragraph_end: 66
+  beat_type: recognition
+  function: Hear the trial as a request for his life.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice
+  action: He begins to understand. The meeting was not about Drizzt at all. He tells her to take him in the boy's place. Her narrow grin cannot hide the feigned surprise. This was what she desired from the very beginning.
+  information: The substitution is his inference and then his offer. The narration confirms the desire was hers from the start, and that the surprise is acted.
+  emotional_change: Defeat of the pleas turns into a terrible clarity.
+  tension_change: The hidden aim of the audience is suddenly the offer on the table.
+  state_change: He has volunteered for the death she wanted.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch27-in-the-boys-stead#2
+  order: 2
+  paragraph_start: 67
+  paragraph_end: 72
+  beat_type: confrontation
+  function: Make him argue that the son can fill the void.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice
+  - Drizzt Do'Urden
+  action: She argues that he is a proven fighter whose value, as he has already admitted, cannot be underestimated. Sacrificing him would appease the Spider Queen, and she asks what void the house would suffer. He answers with a void Drizzt can fill. He secretly hopes the son, unlike him, will find some escape from her plots. She asks if he is certain. He assures her the boy is his equal in battle and will grow stronger than Zaknafein has ever attained. She sneers the question of whether he is willing to do this for the boy, eager drool at her mouth. He says she knows that he is.
+  information: The value she spends against the offer is the value he claimed for himself a moment ago. The private hope is an escape for Drizzt, not a rescue of himself. His willingness is stated as something she already knows.
+  emotional_change: The offer is tested until it sounds like eagerness on her side and certainty on his.
+  tension_change: A staged objection becomes a confirmation.
+  state_change: He has pledged the trade and named Drizzt as the fighter who replaces him.
+  related_beats:
+  - references/homeland/design/beats/ch27-in-the-boys-stead#1
+  confidence: observed
+- id: references/homeland/design/beats/ch27-in-the-boys-stead#3
+  order: 3
+  paragraph_start: 73
+  paragraph_end: 76
+  beat_type: reversal
+  function: Spoil the grin with the way she taught him.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice
+  - Drizzt Do'Urden
+  action: She calls him a fool. He continues, undaunted, that to her dismay she knows Drizzt would do the same for him. She purrs that the boy is young and will be taught better. He snaps the question of whether that teaching will be as she taught him. Her victorious grin becomes a grimace.
+  information: The mutual sacrifice is his claim about the son. The teaching is her threat of what the house will make of Drizzt. His last question turns her victory into a flinch.
+  emotional_change: Her pleasure sours. He stays unafraid of the insult.
+  tension_change: A completed bargain loses its taste for her.
+  state_change: The grin is gone. The offer still stands.
+  related_beats:
+  - references/homeland/design/beats/ch27-in-the-boys-stead#2
+  confidence: observed
+- id: references/homeland/design/beats/ch27-in-the-boys-stead#4
+  order: 4
+  paragraph_start: 77
+  paragraph_end: 77
+  beat_type: confrontation
+  function: Price any disruption at the boy's body.
+  participants:
+  - Matron Malice
+  - Zaknafein Do'Urden
+  - Briza
+  - Drizzt Do'Urden
+  action: In open rage she warns him. If he does anything to disrupt the ceremony that appeases the Spider Queen, if at the end of his life he chooses to anger her one final time, she will give Drizzt to Briza. Briza and her torturous toys will give the boy to Lloth. A split word inside the warning is not expanded into a further threat.
+  information: The ceremony is the appeasement. The penalty for ruining it is Drizzt in Briza's hands, and then Lloth's. The broken word is refused as extra content.
+  emotional_change: The grimace becomes rage aimed past him at the son.
+  tension_change: His own death stops being the only stake.
+  state_change: Drizzt's safety is now the condition of Zaknafein's compliance.
+  related_beats:
+  - references/homeland/design/beats/ch27-in-the-boys-stead#3
+  confidence: observed
+- id: references/homeland/design/beats/ch27-in-the-boys-stead#5
+  order: 5
+  paragraph_start: 78
+  paragraph_end: 79
+  beat_type: payoff
+  function: Answer the warning with a peace she cannot share.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice
+  action: Unafraid, he holds his head high. He tells her to have her fun while she may. In the end he will be at peace, and Matron Malice Do'Urden will ever be at war. Shaking with anger, the triumph stolen by those words, she can only whisper the order to take him.
+  information: The peace is his claim about his own death. The endless war is his claim about her. The whisper is the command that moves his body.
+  emotional_change: Her victory is stolen in the moment she should be enjoying it. He is past fear.
+  tension_change: The argument ends because she has no answer but the order.
+  state_change: He is to be taken. The ceremony has its volunteer, and she has lost the taste of it.
+  related_beats:
+  - references/homeland/design/beats/ch27-in-the-boys-stead#4
+  confidence: observed

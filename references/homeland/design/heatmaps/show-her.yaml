@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/show-her
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/show-her
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-08#p56-p72
+    rationale: The rise from a five-paragraph summary is this visit. Greeting, terms, decision, and blood arrive in order, with little dwell after she states the test.
+  - dimension: action_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-08#p67-p72
+    rationale: The rise from reported bouts is a charge the reader can see. A killing cut missed, and a kick that breaks the nose, dominate the end. The opening is still talk.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-08#p64-p72
+    rationale: The rise from a forecast is her presence. One wrong sentence could move him to Dinin, and the blows are already real.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-08#p65-p71
+    rationale: His confusion, Zak's fear of losing the time, and the pain of the nose. Feeling causes the charge.
+  - dimension: character_development
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-08#p66-p67
+    rationale: Zak chooses to be the one who hurts him, in order to keep him. The reader sees what he will do to protect the tutelage.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-08#p64-p72
+    rationale: She wants the heart, and the bloodline claim does not name Zak. Protection, in this room, is a charge past her and a heel in the boy's nose. The choice is his. The reading is that the boy has no safe sentence.
+  - dimension: worldbuilding
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p62-p64
+    rationale: A year until the Academy, and "proper blood" as a phrase. The reader is not being taught a new system.
+  - dimension: mystery_and_intrigue
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p64-p64
+    rationale: Her phrase about proper blood is suggestive and unexplained. The scene's energy is the fight, not the hint.
+  - dimension: stakes
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-08#p66-p71
+    rationale: The tutelage, and a cut that would have killed him. The reader feels both costs as present.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-08#p58-p72
+    rationale: She laughs at his bow. The reader is not in a light scene. The charge swallows the courtesy.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-08#p62-p67
+    rationale: The Academy has a date, and the inspection has begun as violence. The verdict is still ahead.
+objective_metrics:
+  word_count: 559
+  dialogue_ratio_estimate: 0.3
+  beat_count: 3

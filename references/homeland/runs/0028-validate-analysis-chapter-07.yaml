@@ -1,0 +1,14 @@
+# Checkpoint for chapter-07 / validate-analysis.
+id: references/homeland/runs/0028-validate-analysis-chapter-07
+type: run
+work: references/homeland/work
+skill: validate-analysis
+target: references/homeland/source/chapter-07
+status: completed
+inputs:
+  - references/homeland/evaluations/chapter-07
+outputs:
+  - references/homeland/evaluations/chapter-07
+prompt: .cursor/skills/validate-analysis/SKILL.md
+git_commit: none
+next_action: Chapters 8 and 9 were continued in the same request. The challenges stay open.

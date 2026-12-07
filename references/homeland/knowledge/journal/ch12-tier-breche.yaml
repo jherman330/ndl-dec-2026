@@ -1,0 +1,37 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch12-tier-breche
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch12-tier-breche
+status: draft
+changes:
+- subject: references/homeland/knowledge/locations/tier-breche
+  fact: He places Sorcere, Arach-Tinilith, and Melee-Magthere. The pyramid is his home for nine years. Twenty-five novice fighters is unusually large. A damaged Sorcere phrase prints sixth where the parallel on the page is six. That word is read as six months in the tenth year, not as a sixth school.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-12#p1-p5
+  domain: locations
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He climbs in the noble outfit with a dagger in one boot from Dinin. He dismisses the duel with Zak and the questions it forced. He decides this day has no place for them. He answers Kelnozz with Malice's formula, the formal name and the ninth rank. The ninth is the formula, not a new charter. At home he hardly thinks of himself as a noble.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-12#p1-p11
+  domain: characters
+  before: He looks back and concludes Zak will not come. He had thought them friends beyond the five years of teaching. The scene does not give his age. On the balcony the city is a place he cannot read. He follows Dinin over the rail. The narration calls the descent the first steps of the dark path.
+- subject: references/homeland/knowledge/bios/characters/kelnozz
+  fact: He names House Kenafin, fifteenth house, and bows because Drizzt bears the house surname. Fifteenth is his declaration, not a settled charter.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-12#p7-p11
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He stands among the masters. The scene does not date the appointment. Drizzt pretends not to see him, as warned.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-12#p12
+  domain: characters
+  before: He comes early, laughs, calls Drizzt Secondboy, and says the Academy will teach him Menzoberranzan and who he and his people are. The question he answers was rhetorical.

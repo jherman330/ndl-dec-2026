@@ -1,0 +1,26 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/maya
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Maya's meld breaks
+status: draft
+summary: Her meld with Nalfein breaks, and Drizzt's blade nicks her breast.
+setup_id: references/homeland/design/scenes/the-knife-stayed
+payoff_id: references/homeland/design/scenes/ch10-never-strike-a-female
+scene_ids:
+- references/homeland/design/scenes/the-knife-stayed
+- references/homeland/design/scenes/ch10-finish-the-strike
+- references/homeland/design/scenes/ch10-never-strike-a-female
+bio_ids:
+- references/homeland/knowledge/bios/characters/maya
+steps:
+- scene_id: references/homeland/design/scenes/the-knife-stayed
+  statement: Her meld with Nalfein breaks. She tells the chapel he is dead and that the baby is no longer the third living son.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch10-finish-the-strike
+  statement: She claims a youngest child's right of challenge Drizzt has never heard of, and gives him the boots, the chain, and the belt.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch10-never-strike-a-female
+  statement: She knocks him down and demands a fight for her champion. She is skilled and stronger. His second blade only nicks her breast. The second murder is not commanded.
+  stance: fact

@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch12-we-are-the-drow
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch12-we-are-the-drow
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-12#p13-p33
+    rationale: A whip, a history, a spared beating, and a rally. The speech is long and still turns. The reader is carried by a performance rather than by a plot reversal.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-12#p13-p14
+    rationale: One student is taken off his feet. After that the action is pacing, a grimace, and a fist. The body is an instrument of the lecture.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-12#p18-p24
+    rationale: A denial might earn a beating, and the surface is told as a terror greater than the priestesses' light. A want to interrupt is opposed, then used.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-12#p19-p33
+    rationale: Gasps, lament, a malicious smile, and a catch that includes Drizzt. Feeling is the method. The reader watches a class get carried.
+  - dimension: character_development
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p33-p33
+    rationale: He absorbs and is caught. No belief is revised in his own voice. The reader sees susceptibility, not a decision.
+  - dimension: character_revelation
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p26-p33
+    rationale: Hatch'net's practiced tongue is a new reading of a male the matrons keep for the creed, and Drizzt sitting silent inside it is a new reading of how easily the rally holds him.
+  - dimension: worldbuilding
+    value: 10
+    confidence: high
+    locator: references/homeland/source/chapter-12#p17-p32
+    rationale: Teaching this origin is the scene. Surface fire, night lights, faerie kinship and slaughter, Lloth's rescue, and the Underdark as the chosen home. The reader is given a creed in the form of a history.
+  - dimension: mystery_and_intrigue
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-12#p23-p32
+    rationale: The denial is answered at once. Nothing important is withheld. The reader is shown the telling, not a gap.
+  - dimension: stakes
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p23-p24
+    rationale: A beating is possible and declined. Identity is rhetorical. The reader is not shown a concrete loss.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p26-p32
+    rationale: The widening smile and the laugh at anyone who would return to the surface. Grim, brief, and in the service of the rally.
+  - dimension: narrative_progression
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-12#p15-p33
+    rationale: The drop from the stair's phase change is this first class, which stays in one room. The creed moves. He does not receive a new duty. The reader feels indoctrination begin, not a new chapter of his rank.
+objective_metrics:
+  word_count: 764
+  dialogue_ratio_estimate: 0.7
+  beat_count: 3

@@ -1,0 +1,15 @@
+# Relationship. The public charge is the house name. The raid is not replayed.
+id: references/homeland/knowledge/relationships/alton-and-drizzt-lone-survivor
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/alton
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Alton throws back the cowl, shows a face scarred by acid for a disguise, and names himself Alton DeVir, lone survivor. House Do'Urden will die for the crimes against his family, starting with Drizzt, by his promise. Drizzt says he was not yet born when that battle took place. Alton answers that being a Do'Urden is the whole charge. Those earlier deaths are not shown here.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch28-only-guenhwyvar
+sources:
+- references/homeland/source/chapter-28#p11-p19
+- references/homeland/design/scenes/ch28-only-guenhwyvar

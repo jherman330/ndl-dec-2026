@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch12-edge-leaving-my-hands
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch12-edge-leaving-my-hands
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-12#p34-p43
+    rationale: Days, then one night. The reader feels time pass as summary before a single quiet turn, the sheathing of a blade he will not practice.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-12#p38-p43
+    rationale: He holds a scimitar and lies down. Fights among students are reported, not shown. The body is tired, not in contest.
+  - dimension: dramatic_tension
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p40-p43
+    rationale: A dulled edge is opposed by a calendar. The pressure is soft. Nothing in the bunk forces the acceptance except his own reading of his life.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-12#p37-p43
+    rationale: Longing for the old practice, and a fear that acceptance is the future. One feeling changes the night from fatigue into a pattern.
+  - dimension: character_development
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p43-p43
+    rationale: He accepts that he has no choice and is afraid that this is how he will keep living. A belief about his future shifts. It is not yet a new conduct.
+  - dimension: character_revelation
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p40-p43
+    rationale: The dull scimitar is one new reading of what the lore hours do to the fighter, and the fear that acceptance is his future is the reading the night leaves.
+  - dimension: worldbuilding
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-12#p34-p37
+    rationale: The drop from the origin speech is this week's chores. The reader learns the expanded list of enemies, the lie-label, and the barracks routine, not a second history of the world.
+  - dimension: mystery_and_intrigue
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-12#p34-p43
+    rationale: The repetition is explained. Little is withheld. The melee is a date, not a secret.
+  - dimension: stakes
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p40-p43
+    rationale: The skill in his hands is the concrete thing he may lose before a test. Life and station are not on the bedroll.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p39-p42
+    rationale: A bunkmate's practical reassurance. It is not a joke. The reader gets almost no lightness.
+  - dimension: narrative_progression
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-12#p36-p42
+    rationale: The first weeks pass and the melee is dated. The plot inches. The reader feels duration more than a new phase.
+objective_metrics:
+  word_count: 454
+  dialogue_ratio_estimate: 0.18
+  beat_count: 4

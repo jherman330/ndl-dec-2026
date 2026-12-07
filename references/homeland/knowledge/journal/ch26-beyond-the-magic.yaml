@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch26-beyond-the-magic
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch26-beyond-the-magic
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: The sight of Drizzt seconds from death gives the cat a strength the creator of the figurine did not foresee. The narration calls that instant a life beyond the magic. The cat opens the fisher. When Drizzt climbs back, the cat retreats with ears flat and teeth bared. A stray mark in the killing sentence is not dialogue.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-26#p45-p56
+  domain: characters
+- subject: references/homeland/knowledge/bios/monsters/cave-fisher
+  fact: The fisher's blood dissolves the adhesive. The cat's bite crushes organs in the opening Drizzt made. The fisher shudders in death. Six remaining legs are not explained as a subtraction. A damaged spelling in the spin is not a second captive.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-26#p47-p56
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: One hand comes free. He stabs, is shaken off the line, and loses that scimitar to the floor. He is clinging, then climbing back toward a friend who is backing away. He is alive.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-26#p51-p56
+  domain: characters

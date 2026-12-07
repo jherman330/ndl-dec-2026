@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-disgust-become-obedience
+type: question
+work: references/homeland/work
+status: draft
+text: Will the disgust become the obedience she walked him down here to collect?
+events:
+- scene_id: references/homeland/design/scenes/ch16-behold-a-drider
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch16-goodbye-little-brother
+  state: partially_answered

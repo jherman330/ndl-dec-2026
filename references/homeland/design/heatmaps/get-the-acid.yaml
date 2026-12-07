@@ -32,6 +32,11 @@ scores:
   confidence: high
   locator: references/homeland/source/chapter-03#p122-p123
   rationale: The bargain was a tactic. Naming revenge, and smiling while he demands the acid, gives him a direction he did not speak before.
+- dimension: character_revelation
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-03#p119-p123
+  rationale: Survival was already on the table. What becomes available is the purpose under it. Alton will ask for the burn, and the smile is hunger for revenge. Masoj's respect, close to fear, is a new reading of the boy who had the bow.
 - dimension: worldbuilding
   value: 4
   confidence: medium

@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-he-free-a-hand-before-the-maw
+type: question
+work: references/homeland/work
+status: draft
+text: Can he free a hand, or a blade, before the maw?
+events:
+- scene_id: references/homeland/design/scenes/ch26-line-of-the-angler
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch26-death-might-be-preferable
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch26-beyond-the-magic
+  state: resolved

@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 16 corridor. Presence, not quality.
+id: references/homeland/design/heatmaps/ch16-sacrilege
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch16-sacrilege
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-16#p32-p59
+    rationale: Misreading, law, slap, curse, scream, cost, and the grab each turn the corridor. Little dwells. The reader is carried by the escalation.
+  - dimension: action_intensity
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-16#p45-p59
+    rationale: Two slaps and a fist in the robe are a brief clash. The scene is the argument. The blows punctuate it.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-16#p36-p51
+    rationale: She can kill him for the refusal, and he damns Lloth anyway. The costly outcome is present in the law and in the word she puts on the crime, even though she does not strike to kill.
+  - dimension: emotional_intensity
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-16#p44-p58
+    rationale: Fear under the principle, her shriek, his scream back, and the outrage when power is the only value of her union dominate the corridor. Feeling is the argument.
+  - dimension: character_development
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-16#p48-p58
+    rationale: The charge he would not speak to Dinin is spoken to a high priestess. He will not go back. What he is willing to say about Lloth, and what she will do instead of killing him, both turn.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-16#p34-p58
+    rationale: The reader hears the refusal said to a high priestess, and sees Vierna try privacy, the law, Zak, and power before she will name a place. Neither person is overturned. Both become sharper.
+  - dimension: worldbuilding
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-16#p36-p57
+    rationale: The death allowed for refusing a high priestess, and the power a similar union bought her, are two rules that change the price of the door he shut. They are the terms of the fight, not a lesson that replaces it.
+  - dimension: mystery_and_intrigue
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-16#p58-p59
+    rationale: The place she will show is planted in the last grab. The corridor itself is an open quarrel, not a secret being kept or opened.
+  - dimension: stakes
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-16#p36-p51
+    rationale: Insolvence is priced at death, and he raises it to damnation of the goddess. Life and standing are immediate. She spends the moment on an errand instead of the execution, which does not lower what he has risked.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-16#p46-p46
+    rationale: The line about kissing a spider is one savage insult. It is not lightness, and it does not give the reader a rest.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-16#p51-p59
+    rationale: The flight becomes the named sacrilege, and the punishment changes from a return to the hall into a place she will show. The rite's thread now has a sentence waiting offstage.
+objective_metrics:
+  word_count: 525
+  dialogue_ratio_estimate: 0.55
+  beat_count: 3

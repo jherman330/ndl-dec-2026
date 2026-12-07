@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch28-only-guenhwyvar
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch28-only-guenhwyvar
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: He stands on a stalagmite mound, throws back the cowl, and shows a face scarred by acid for a disguise. He names himself Alton DeVir, lone survivor, and promises House Do'Urden will die, starting with Drizzt. Drizzt says he was not yet born. Alton answers that being a Do'Urden is the charge. He is not yet the pieces on the ground.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-28#p11-p19
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: Masoj orders the cat gone and insists he is the master. The cat looks to Drizzt, receives the nod, and only then lopes to the figurine and dissipates. Drizzt says the owner is Guenhwyvar alone. The cat walks the planar tunnel toward the Astral Plane. One sentence breaks and is not glued shut. The next paragraph says the cat had been anxious to escape the commands of drow masters, and that this time it hesitates and looks back at Menzoberranzan.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-28#p17-p25
+  domain: characters
+- subject: references/homeland/knowledge/articles/onyx-figurine
+  fact: Masoj throws it to the ground to dismiss the cat. The cat dissipates into it. The figurine remains after the cat is gone from the stone.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-28#p17-p23
+  domain: abilities

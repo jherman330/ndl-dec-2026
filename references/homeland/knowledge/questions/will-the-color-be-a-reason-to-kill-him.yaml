@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-color-be-a-reason-to-kill-him
+type: question
+work: references/homeland/work
+status: draft
+text: Will the house still treat the color as a reason to kill him?
+events:
+- scene_id: references/homeland/design/scenes/the-eyes-of-the-child
+  state: introduced
+- scene_id: references/homeland/design/scenes/purple-in-both-worlds
+  state: resolved

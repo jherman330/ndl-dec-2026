@@ -1,0 +1,18 @@
+# Checkpoint for chapter-14 / analyze-scene.
+id: references/homeland/runs/0054-analyze-scene-chapter-14
+type: run
+work: references/homeland/work
+skill: analyze-scene
+target: references/homeland/source/chapter-14
+status: completed
+inputs:
+  - references/homeland/source/chapter-14
+outputs:
+  - references/homeland/design/scenes/ch14-practice-patrols
+  - references/homeland/design/scenes/ch14-steal-the-child
+  - references/homeland/design/scenes/ch14-of-no-consequence
+  - references/homeland/design/scenes/ch14-learn-your-place
+  - references/homeland/design/scenes/ch14-it-never-happened
+prompt: .cursor/skills/analyze-scene/SKILL.md
+git_commit: none
+next_action: Score the scenes.

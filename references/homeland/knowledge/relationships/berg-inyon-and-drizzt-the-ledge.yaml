@@ -1,0 +1,15 @@
+# Relationship established in chapter 14. The ledge, after the melee. Earlier files are unchanged.
+id: references/homeland/knowledge/relationships/berg-inyon-and-drizzt-the-ledge
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/berg-inyon
+- references/homeland/knowledge/bios/characters/drizzt
+claim: He checks the child, is relieved, and laughs that it is not his house and not a princess. The body is a boy of a lesser emblem. One student had named House Barrison'del'armgo. That name is the guess, not the emblem. Berg'inyon is not the student who died on the sentries.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch14-of-no-consequence
+sources:
+- references/homeland/source/chapter-14#p46-p55
+- references/homeland/design/scenes/ch14-of-no-consequence

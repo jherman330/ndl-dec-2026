@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-lightning-a-house-war
+type: question
+work: references/homeland/work
+status: draft
+text: Is the lightning a house war, or one wizard's jealousy, as Dinin claims?
+events:
+- scene_id: references/homeland/design/scenes/ch24-house-hunett
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch28-do-as-i-bid
+  state: resolved

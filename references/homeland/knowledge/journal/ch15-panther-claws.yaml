@@ -1,0 +1,42 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch15-panther-claws
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch15-panther-claws
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He tells Alton that SiNafay need not know. A broken word in the refusal of a debt is not repaired. Between them the incident is done. Telling her would likely kill Alton and strip the war on House Do'Urden of its basis. Alton is the link that justifies the attack. Masoj wants the battle and will keep him alive to protect it. He has already arranged the same patrol group. The kill still needs an order this scene does not give.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-15#p57-p83
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: He had summoned Drizzt to watch and savor. An unprotected Do'Urden broke that plan. He warns Masoj to watch his back for scimitars. He is not killed. His tenure is ending. SiNafay does not hear of the bolts from Masoj.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-15#p57-p83
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He is absent. Masoj's grievance is the person, not the house. No ambition, nine years of the grand melee, a grasp of magic strong enough for a wizard, gains without scars. Those are Masoj's claims. The narration supplies the passion and the unpaid price. They are not Drizzt's self-description. Arach-Tinilith's last six months keep him out of a student's reach. The fondness for the pet is why Masoj expects him to accept the patrol. The acceptance is not shown here.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-15#p65-p83
+  domain: knowledge
+- subject: references/homeland/knowledge/factions/house-hunett
+  fact: The war's excuse is Alton's continued life. The posting Masoj has arranged puts him and Drizzt in one patrol group after graduation. That group is his account, not a roster read aloud.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-15#p57-p83
+  domain: threads
+- subject: references/homeland/knowledge/bios/characters/sinafay-hunett
+  fact: She is not told of the bolts. Masoj judges that telling her would likely kill Alton and leave the war with no basis. No report is sent.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-15#p57-p64
+  domain: knowledge

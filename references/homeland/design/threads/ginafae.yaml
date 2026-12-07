@@ -1,0 +1,26 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/ginafae
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Ginafae loses her tongue
+status: draft
+summary: She has fallen from Lloth's favor, and the whip takes her tongue.
+setup_id: references/homeland/design/scenes/house-devir-from-the-grove
+payoff_id: references/homeland/design/scenes/daylight-in-the-chapel
+scene_ids:
+- references/homeland/design/scenes/house-devir-from-the-grove
+- references/homeland/design/scenes/two-circles-of-eight
+- references/homeland/design/scenes/daylight-in-the-chapel
+bio_ids:
+- references/homeland/knowledge/bios/characters/ginafae
+steps:
+- scene_id: references/homeland/design/scenes/house-devir-from-the-grove
+  statement: It is general knowledge that she has fallen out of favor with Lloth and that a lower house will strike.
+  stance: fact
+- scene_id: references/homeland/design/scenes/two-circles-of-eight
+  statement: She feels the mental attack and tells her circle they are under attack. She does not name the attacker in that line.
+  stance: fact
+- scene_id: references/homeland/design/scenes/daylight-in-the-chapel
+  statement: Zaknafein's whip takes her tongue as she begins a spell. The scenes do not show her dead.
+  stance: fact

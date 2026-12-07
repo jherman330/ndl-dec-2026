@@ -1,0 +1,77 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch28-only-guenhwyvar
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch28-only-guenhwyvar
+status: draft
+beats:
+- id: references/homeland/design/beats/ch28-only-guenhwyvar#1
+  order: 1
+  paragraph_start: 11
+  paragraph_end: 16
+  beat_type: reveal
+  function: Give the war the survivor's name.
+  participants:
+  - Alton DeVir
+  - Drizzt Do'Urden
+  - Masoj Hun'ett
+  action: A voice from another direction claims the vengeance of House DeVir. Alton looks down from the side of a stalagmite mound. Masoj smiles because the odds have changed. Drizzt, still composed, says Hun'ett cares nothing for DeVir and that one house's fate is not another's concern. Alton throws back the cowl, shows the face scarred by acid for a disguise, and names himself Alton DeVir, lone survivor. House Do'Urden will die for the crimes against his family, starting with Drizzt. Drizzt protests that he was not born when the battle took place.
+  information: The acid scarring is for the disguise. The birth protest is Drizzt's. Alton has not yet answered it.
+  emotional_change: Masoj's fear turns into a smile. Drizzt stays composed. Alton's cry is the heat.
+  tension_change: Two opponents become three, and the charge becomes a house.
+  state_change: Alton DeVir is named, hood back, above them.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch28-only-guenhwyvar#2
+  order: 2
+  paragraph_start: 17
+  paragraph_end: 19
+  beat_type: confrontation
+  function: Spend the cat as if it were still Masoj's.
+  participants:
+  - Alton DeVir
+  - Masoj Hun'ett
+  - Guenhwyvar
+  - Drizzt Do'Urden
+  action: Alton snarls that the birth is of little consequence and that a filthy Do'Urden is all that matters. Masoj tosses the onyx figurine to the ground and commands Guenhwyvar to be gone. The cat looks over its shoulder to Drizzt, who nods. Masoj cries the command again and insists he is the master and cannot be disobeyed.
+  information: The figurine is on the ground before the cat moves. The nod is Drizzt's approval of the leaving, not of the kill. A hyphen splits the word of disobedience, and the command itself is intact.
+  emotional_change: Alton's hate stays on the house name. Masoj reaches for authority. The cat asks Drizzt without a word.
+  tension_change: The revealed name is set aside so the cat can be removed.
+  state_change: The figurine is down. The cat is waiting on Drizzt's nod, which it has.
+  related_beats:
+  - references/homeland/design/beats/ch28-only-guenhwyvar#1
+  confidence: observed
+- id: references/homeland/design/beats/ch28-only-guenhwyvar#3
+  order: 3
+  paragraph_start: 20
+  paragraph_end: 23
+  beat_type: recognition
+  function: Name the cat as its own master.
+  participants:
+  - Drizzt Do'Urden
+  - Masoj Hun'ett
+  - Guenhwyvar
+  action: Drizzt says calmly that Masoj does not own the cat. Masoj snaps the question of who does, and whether it is Drizzt. Drizzt answers Guenhwyvar, only Guenhwyvar, and that a wizard should better understand the magic around him. With a low growl that might have been a mocking laugh, the cat lopes to the figurine and dissipates into smoky nothingness.
+  information: Ownership is refused for both men. The laugh is only a might-have-been. The leaving is into the figurine, as smoke.
+  emotional_change: Drizzt's calm holds. Masoj's mastery is answered with a growl.
+  tension_change: A command becomes a definition, and the cat acts on it.
+  state_change: Guenhwyvar is gone from the stone. The figurine remains.
+  related_beats:
+  - references/homeland/design/beats/ch28-only-guenhwyvar#2
+  confidence: observed
+- id: references/homeland/design/beats/ch28-only-guenhwyvar#4
+  order: 4
+  paragraph_start: 24
+  paragraph_end: 25
+  beat_type: departure
+  function: Let the cat look back without staying.
+  participants:
+  - Guenhwyvar
+  action: The cat walks the planar tunnel toward its home in the Astral Plane. The paragraph ends in the middle of a sentence. The next paragraph, opening on that break, says the cat had been anxious to make this journey and to escape the foul commands of its drow masters, and that this time it hesitates at every stride and looks back at the dot of darkness that is Menzoberranzan.
+  information: The home is named the Astral Plane in the first of the two paragraphs. The hesitation and the backward look are in the second. The sentence is not glued into a cleaned line. No missing words are supplied.
+  emotional_change: Old eagerness to escape gives way to hesitation.
+  tension_change: A finished exit becomes a look that has not yet chosen.
+  state_change: Guenhwyvar is on the tunnel home and is looking back at the city.
+  related_beats:
+  - references/homeland/design/beats/ch28-only-guenhwyvar#3
+  confidence: observed

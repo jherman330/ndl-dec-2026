@@ -1,0 +1,15 @@
+# Relationship. The clean blow is the mercy a king may still withhold.
+id: references/homeland/knowledge/relationships/belwar-and-drizzt-the-clean-blow
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/belwar
+- references/homeland/knowledge/bios/characters/drizzt
+claim: If Drizzt causes no trouble, Belwar will tell the king to let him go. Neither of them believes that release. If the king says kill, the death is a single clean blow. Svirfnebli do not torture. Drizzt believes the promise and rates it as mercy Dinin's patrol would not have given. The king does not appear. A digit in the restated offer is not a count. The name Belwar is overheard, not given.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch23-a-single-clean-blow
+sources:
+- references/homeland/source/chapter-23#p28-p50
+- references/homeland/design/scenes/ch23-a-single-clean-blow

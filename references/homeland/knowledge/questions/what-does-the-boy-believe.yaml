@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-the-boy-believe
+type: question
+work: references/homeland/work
+status: draft
+text: What does the boy on the bank believe about the man keeping this watch?
+events:
+- scene_id: references/homeland/design/scenes/ch17-claws-and-fangs
+  state: partially_answered

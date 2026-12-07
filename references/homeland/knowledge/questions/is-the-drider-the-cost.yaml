@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-drider-the-cost
+type: question
+work: references/homeland/work
+status: draft
+text: Is the body on the boulder the cost she refused in the passage?
+events:
+- scene_id: references/homeland/design/scenes/ch16-behold-a-drider
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch16-to-become-a-drider
+  state: reinforced

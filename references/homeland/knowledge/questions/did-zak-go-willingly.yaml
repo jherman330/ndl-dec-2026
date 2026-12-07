@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/did-zak-go-willingly
+type: question
+work: references/homeland/work
+status: draft
+text: Did Zaknafein go to the altar willingly, or is that the payment story she needs?
+events:
+- scene_id: references/homeland/design/scenes/ch29-you-killed-him
+  state: partially_answered

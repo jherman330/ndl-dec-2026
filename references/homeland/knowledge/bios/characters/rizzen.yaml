@@ -1,0 +1,108 @@
+# Biography drawn from chapters 1 and 2. Rizzen.
+id: references/homeland/knowledge/bios/characters/rizzen
+type: bio
+work: references/homeland/work
+name: Rizzen
+kind: character
+status: draft
+motivation: He wants a useful report and a son's approval, and the room will not let him have either.
+abilities:
+- Commands a brigade of fighters.
+limitations:
+- He may not question the matron. Briza reaches for the whip when he tries.
+facts:
+- statement: He is the present patron of House Do'Urden.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/council-in-the-chapel
+  sources:
+  - references/homeland/source/chapter-01#p51
+  - references/homeland/design/scenes/council-in-the-chapel
+- statement: He asks whether the birth will distract Malice and is sent back to the fighting.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/council-in-the-chapel
+  sources:
+  - references/homeland/source/chapter-01#p56-p59
+  - references/homeland/design/scenes/council-in-the-chapel
+- statement: He tells Zaknafein that Nalfein is dead and praises the weapon master's work in the prayer room.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/cleanup-of-house-devir
+  sources:
+  - references/homeland/source/chapter-02#p81
+  - references/homeland/source/chapter-02#p84
+  - references/homeland/design/scenes/cleanup-of-house-devir
+- statement: If Malice is killed, he fears Briza will not want him. He is not Briza's father and is not as old as she is. Malice knows the fear is for himself.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/the-baenre-disk
+  sources:
+  - references/homeland/source/chapter-04#p10-p11
+  - references/homeland/design/scenes/the-baenre-disk
+- statement: Malice gives him the magic if Drizzt is to replace Nalfein, and she calls that knowledge limited. Everyone, down to the slaves, knows Drizzt is not his child. The paragraph names no father.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/two-hands
+  sources:
+  - references/homeland/source/chapter-06#p39
+  - references/homeland/source/chapter-06#p68
+  - references/homeland/design/scenes/two-hands
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: Zak counts him among the students he has trained, with the sisters and both brothers.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/we-think-alike
+  sources:
+  - references/homeland/source/chapter-08#p40
+  - references/homeland/design/scenes/we-think-alike
+- statement: He walks in the second rank of the procession to the gathering, beside Maya.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/nineteen-years-inside
+  sources:
+  - references/homeland/source/chapter-09#p88
+  - references/homeland/design/scenes/nineteen-years-inside
+# Appended from chapter 10. Existing claims above are unchanged.
+- statement: He and Zaknafein were sent to the Academy with a message for Vierna and will not return for many hours. The word for the message is printed damaged and is read as a message.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-this-farce
+  sources:
+  - references/homeland/source/chapter-10#p1-p3
+  - references/homeland/design/scenes/ch10-this-farce
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: He is in the chapel with Maya and Zaknafein when the second day's audience begins, among those Drizzt expected. He kneels. He does not speak the climb.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch17-ninth-house
+  sources:
+  - references/homeland/source/chapter-17#p33-p47
+  - references/homeland/design/scenes/ch17-ninth-house
+
+# Appended from chapters 22 through 25. Existing claims above are unchanged.
+- statement: He is summoned with Zaknafein because the secret may sit with a male. He is not yet in the room. Soldiers and cousins are not to be brought with him.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch24-i-do-not-enjoy-being-embarrassed
+  sources:
+  - references/homeland/source/chapter-24#p55-p63
+  - references/homeland/design/scenes/ch24-i-do-not-enjoy-being-embarrassed
+- statement: He is unarmed under Briza's whip. Patron is meaningless, by her say. He claims four children. She corrects him to three. A daughter spelled Viema is called Zaknafein's in that correction. The count is not a family tree and does not name Drizzt as Zaknafein's. He does not deny it. Drizzt, listening, had always suspected Rizzen was not his father. The non-denial is what lands for the son. He warns that a dagger will expedite the throne. The whip takes his next words. He is not killed.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-it-is-our-way
+  sources:
+  - references/homeland/source/chapter-24#p98-p112
+  - references/homeland/design/scenes/ch24-it-is-our-way
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: He stands with Dinin by the left wall of the anteroom. Zak is the one not there. He is not given a speech. No denial and no new fatherhood are spoken.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch29-where-is-zaknafein
+  sources:
+  - references/homeland/source/chapter-29#p21-p23
+  - references/homeland/design/scenes/ch29-where-is-zaknafein

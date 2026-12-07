@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch25-the-scrying-bowl
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch25-the-scrying-bowl
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She sends Vierna and Maya out. They are to say nothing of the revelations and do nothing that hints at the purpose. She tells Briza they will look first, and see if they can learn of the guilty one from afar. She dips the onyx chalice in the unholy water, chants the syllables printed as Spide-rae aught icor ven, and pours. The chant is not translated. She sits down to watch. No face has appeared yet.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-25#p17-p23
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/briza
+  fact: She understands and names the scrying bowl. Her hands tremble as she sets the golden bowl, laced with black pearls, on the central altar and brings the great onyx chalice from the most sacred compartment. She sits with Malice to watch.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-25#p21-p23
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She and Maya are dismissed under silence. They bow and scurry, unhappy with the secondary role and unable to change it. They do not see the bowl charged.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-25#p17-p20
+  domain: characters
+- subject: references/homeland/knowledge/articles/scrying-bowl
+  fact: The instrument is open. The bowl, the pearls, the chalice, the unholy water, and the untranslated chant are in place. The watching has started. The guilty one is not yet in the water.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-25#p21-p23
+  domain: abilities

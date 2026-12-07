@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/which-house-starts-the-war
+type: question
+work: references/homeland/work
+status: draft
+text: Which house above them is frightened enough to start a war from ahead?
+events:
+- scene_id: references/homeland/design/scenes/ch17-ninth-house
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch18-eyes-and-ears
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch18-never-ask-me-again
+  state: resolved

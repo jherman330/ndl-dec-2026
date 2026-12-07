@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/how-long-can-the-house-keep-the-fighter
+type: question
+work: references/homeland/work
+status: draft
+text: How long can a house keep a fighter it has just shown this mirror?
+events:
+- scene_id: references/homeland/design/scenes/ch16-to-become-a-drider
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch17-protect-your-brother
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch19-a-surface-raid
+  state: reinforced

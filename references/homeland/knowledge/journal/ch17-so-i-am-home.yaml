@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch17-so-i-am-home
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch17-so-i-am-home
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He is graduated on schedule, with the highest honors. He suspects Malice smoothed the indiscretion, or that the ceremony forgot the exit. Under the balcony the place is home only if he asks what the word means after the lair. The wording of the lateness is corrupted and is not restored. The length of the separation is corrupted and is carried as ten years, not restored to another count. He bows, says he has learned his place, asks forgiveness, and promises he will not disappoint the house in such a way again. An ambiguity slips past, and he lets it. His best private answer, that Lloth's disfavor would be the best thing he could do for Malice, is killed because he holds that Briza reads minds. This scene does not show her catch a thought. An untagged line says the tides of war hang thick. He leaves the speaker unassigned.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-17#p1-p19
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/briza
+  fact: She says it is good he is home. At the latch she says they know the indiscretions. The speech tag is damaged, and the line is hers. She adds that he might have put Malice in Lloth's disfavor. The hands go to the snake whips before the bow, and the bow pleases her. She shouts all praises to the Spider Queen after him.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-17#p1-p19
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/maya
+  fact: She greets the prince, cites the honors, and chuckles that she is glad he avoided becoming drider food. His glare takes the smile. The sisters know Vierna's punishment and Malice's scolding. She asks why he could not enjoy the ceremony. The mistresses were too busy to note him, and shame would have hit the whole house.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-17#p1-p19
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He is the kin Drizzt is measuring, the one who pretended to be what he was not. That pretender is Drizzt's conclusion, carried from the birth-night telling and not reargued here. At the anteroom door Zak is absent, and he is not in the room Drizzt enters. Patrol is in two days.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-17#p9-p19
+  domain: characters

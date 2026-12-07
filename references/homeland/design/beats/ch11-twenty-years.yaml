@@ -1,0 +1,69 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch11-twenty-years
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch11-twenty-years
+status: draft
+beats:
+- id: references/homeland/design/beats/ch11-twenty-years#1
+  order: 1
+  paragraph_start: 75
+  paragraph_end: 76
+  beat_type: arrival
+  function: Place a survivor where the departure can be seen.
+  participants:
+  - Alton DeVir
+  action: Another set of eyes follows Dinin and Drizzt as they start out. Alton DeVir sits against a gigantic mushroom, as he has every day for a week, staring at the complex.
+  information: The week is habit by the time this morning arrives. His face and clothes are not described.
+  emotional_change: The watch is intent, not startled.
+  tension_change: The departure gains a witness the brothers do not see.
+  state_change: Alton is on station outside House Do'Urden.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch11-twenty-years#2
+  order: 2
+  paragraph_start: 77
+  paragraph_end: 77
+  beat_type: reveal
+  function: Give the formal name and the guilt in one breath.
+  participants:
+  - Alton DeVir
+  action: He names Daermon N'a'shezbaernon, Ninth House of Menzoberranzan, as the house that murdered his matron, his sisters and brothers, and all there ever was of House DeVir except himself.
+  information: The rank is ninth. The scene states the murder as his knowledge, supplied before this morning.
+  emotional_change: The name arrives already guilty.
+  tension_change: A viewpoint shift becomes an accusation.
+  state_change: The house Drizzt just left is identified, for this watcher, as the killer of DeVir.
+  related_beats:
+  - references/homeland/design/beats/ch11-twenty-years#1
+  confidence: observed
+- id: references/homeland/design/beats/ch11-twenty-years#3
+  order: 3
+  paragraph_start: 78
+  paragraph_end: 80
+  beat_type: exposition
+  function: Explain the favor Ginafae lost, which made the slaughter possible.
+  participants:
+  - Alton DeVir
+  action: He thinks back to Ginafae gathering the family to discuss aspirations. He was only a student at the fall. Twenty years have changed his insight. A damaged spelling of that span appears once and is read as the same twenty. Ginafae was the youngest ruling matron, with unlimited-seeming potential, until she aided a gnomish patrol and spent Lloth-given power to hinder the drow ambush outside the city. She wanted one death, a wizard son of the third house, the house labeled as DeVir's next victim, who was in that party. Lloth objected because deep gnomes are the worst enemy in the Underdark. Out of favor, the house was doomed.
+  information: The third house is not given a family name. The wizard son is not named. The card does not invent either.
+  emotional_change: Memory is analytic. The doom is Lloth's before it is the killers'.
+  tension_change: The guilt of Do'Urden is set beside his mother's choice of weapon.
+  state_change: The reader has the cause of the fall as Alton now understands it.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch11-twenty-years#4
+  order: 4
+  paragraph_start: 81
+  paragraph_end: 81
+  beat_type: recognition
+  function: Close the search and leave the rage standing.
+  participants:
+  - Alton DeVir
+  action: He has spent twenty years trying to learn which family took advantage of his mother's mistake and slaughtered his kin. A damaged break splits the word for that advantage. SiNafay Hun'ett, his adopted matron, ended the quest as abruptly as it began. Watching the guilty house, the one thing he knows for certain is that the years have not diminished his rage.
+  information: The end of the quest means he knows the house. The "one thing" is the rage, not a remaining ignorance of the name.
+  emotional_change: A long search empties into an undiminished rage.
+  tension_change: The mystery of which house is over. The wait is not.
+  state_change: SiNafay is the source of the answer. Alton is still only watching.
+  related_beats:
+  - references/homeland/design/beats/ch11-twenty-years#2
+  confidence: observed

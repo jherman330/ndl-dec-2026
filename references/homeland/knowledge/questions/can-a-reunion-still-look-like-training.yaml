@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-a-reunion-still-look-like-training
+type: question
+work: references/homeland/work
+status: draft
+text: Can a reunion he has already rewritten still look like training when they meet?
+events:
+- scene_id: references/homeland/design/scenes/ch24-the-gym-awaits
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch25-which-has-changed
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch25-my-son
+  state: resolved

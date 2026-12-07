@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-he-do-with-a-rescue
+type: question
+work: references/homeland/work
+status: draft
+text: If he has just hoped for death, what does he do with a rescue?
+events:
+- scene_id: references/homeland/design/scenes/ch26-death-might-be-preferable
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch28-the-figurine-was-warm
+  state: resolved

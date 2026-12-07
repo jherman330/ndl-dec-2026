@@ -1,0 +1,28 @@
+# Checkpoint for Chapter 5 knowledge.
+id: references/homeland/runs/0202-extract-knowledge-chapter-05
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-05
+status: completed
+inputs:
+  - references/homeland/source/chapter-05
+outputs:
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/vierna
+  - references/homeland/knowledge/bios/characters/briza
+  - references/homeland/knowledge/bios/characters/maya
+  - references/homeland/knowledge/factions/house-do-urden
+  - references/homeland/knowledge/articles/drow-innate-power
+  - references/homeland/knowledge/articles/lloth
+  - references/homeland/knowledge/articles/surface-elves
+  - references/homeland/knowledge/relationships/vierna-and-drizzt
+  - references/homeland/knowledge/relationships/briza-and-drizzt
+  - references/homeland/knowledge/journal/five-years-of-weaning
+  - references/homeland/knowledge/journal/will-yourself-up
+  - references/homeland/knowledge/journal/a-little-inspiration
+  - references/homeland/knowledge/journal/what-more-could-he-become
+  - references/homeland/knowledge/journal/cry-for-a-faerie
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

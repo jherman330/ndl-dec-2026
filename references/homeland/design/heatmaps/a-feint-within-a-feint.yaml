@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/a-feint-within-a-feint
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/a-feint-within-a-feint
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-08#p73-p89
+    rationale: Fire, darkness, a flurry, a nested feint, and the knockout. The reader gets successive turns until he drops.
+  - dimension: action_intensity
+    value: 10
+    confidence: high
+    locator: references/homeland/source/chapter-08#p73-p87
+    rationale: The fight is the scene. Magic, kicks, and a hilt to the face leave the reader no separate plot to hold.
+  - dimension: dramatic_tension
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-08#p75-p89
+    rationale: A high cut would have killed him, she is watching for softness, and speech would cost the tutelage. The outcome stays immediate until he is unconscious.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-08#p76-p79
+    rationale: Rage on the boy's face, and Zak sickened by the hatred he required. Feeling is part of the blows.
+  - dimension: character_development
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p79-p90
+    rationale: Zak accepts an ugliness he hates and will not agree that readiness is good news. The reader sees a confirmed choice, not a new one.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-08#p79-p90
+    rationale: The kinship now includes a face full of hatred he required. She approves the body and he will not agree. The ugliness is not a new tactic. It is the reading the inspection was allowed to take away.
+  - dimension: worldbuilding
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-08#p73-p78
+    rationale: Faerie fire, a darkness globe, and a short levitation, used as weapons. The reader sees known powers in a fight. The rise toward the next scene's politics is not here.
+  - dimension: mystery_and_intrigue
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-08#p82-p88
+    rationale: Zak's motive is already known. The feints are surprises of craft, not withheld facts.
+  - dimension: stakes
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-08#p75-p89
+    rationale: Death in the exchange, and the Academy verdict on an unconscious body. The reader feels a life and a posting decided by a hilt.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-08#p73-p90
+    rationale: No play. The cleverness of the feint is grim.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-08#p89-p90
+    rationale: She declares him ready. The reader leaves the private years and enters the Academy's claim on him.
+objective_metrics:
+  word_count: 699
+  dialogue_ratio_estimate: 0.12
+  beat_count: 3

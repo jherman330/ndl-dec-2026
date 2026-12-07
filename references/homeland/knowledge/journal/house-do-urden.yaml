@@ -1,0 +1,30 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/house-do-urden
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/house-do-urden
+status: draft
+changes:
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: SiNafay says House Do'Urden destroyed Alton's family. He asks her to ask the nether world. The rite is not shown. She says she already knows.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-09#p48-p53
+  domain: threads
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: He cannot believe a house so far back defeated DeVir. She forbids any action, forgives the insolence once, and tells him he is a son of Hun'ett. The scene does not show him planning a blow.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-09#p54-p56
+  domain: characters
+  before: He says he is Alton of House DeVir, the only survivor, that he did not know Gelroos's name, and that Gelroos would have killed him. She says the life as Alton DeVir ended with the house. He remains under the dead man's name as her eyes. The other deaths he claims are not shown.
+- subject: references/homeland/knowledge/bios/characters/sinafay-hunett
+  fact: She counts the better part of two decades of the ruse as proof he will obey. She takes Masoj away.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-09#p55-p56
+  domain: knowledge
+  before: The narration calls her head of the fifth house and Masoj's mother. A spell confirms her suspicion. The result is not a quoted thought. She smiles. An enemy is dead, by her account, and a master has been forged. She will use Alton's eyes on her son and her enemies.

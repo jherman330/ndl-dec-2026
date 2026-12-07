@@ -1,0 +1,37 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch16-to-become-a-drider
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch16-to-become-a-drider
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: They cannot afford to lose him. His whisper of mother is the mistake. She demands Matron Malice and tells him to remember it. Vierna brought him here to have him killed and showed mercy. Malice's glance is disappointed. If he speaks ill of the goddess again, Malice herself will bring him back to become a drider. A killing would be too easy. He is kept. The next ill word is priced at that body, and the keeping is no favor.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-16#p93-p106
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She says he lives and the wounds must be tended quickly. She thought this the best way. The apology is to the matron, not to him. Mercy is Malice's word for whatever stopped the death. The intention to kill is Malice's statement about Vierna, not a confession replayed from the goodbye.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-16#p93-p106
+  domain: knowledge
+  before: She signals that she is merciful, sinks into the stone, and the last call is goodbye, this fate better than he deserves. The abandonment is spoken as mercy and as a penalty. Once she is gone the drider can aim. She is still in the stone when he loses the eyelids.
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He is lifted, slammed, and awake. The relief leaves as fast as it flooded in. He hears the command that has haunted his young life. He must learn his place. He will come back to become a drider if he speaks ill again. The sentence is conditional and future. He is not transformed.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-16#p93-p106
+  domain: characters
+  before: Poison is named when the wounded leg goes numb. He kills the axe-drider under the belly. His arms go numb. The other descends, and he cannot fight it. He loses the eyelids. He is not shown dead. The climb back to the ledge is not reached.
+- subject: references/homeland/knowledge/bios/monsters/drider
+  fact: The remains she shows him are the drider he killed. The next offense is aimed at that corpse. No new creature is introduced.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-16#p103-p106
+  domain: world

@@ -1,0 +1,23 @@
+# Checkpoint for Chapter 1 knowledge.
+id: references/homeland/runs/0088-extract-knowledge-chapter-01
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-01
+status: completed
+inputs:
+  - references/homeland/source/chapter-01
+outputs:
+  - references/homeland/knowledge/bios/characters/dinin
+  - references/homeland/knowledge/bios/characters/malice
+  - references/homeland/knowledge/bios/characters/briza
+  - references/homeland/knowledge/bios/characters/maya
+  - references/homeland/knowledge/bios/characters/vierna
+  - references/homeland/knowledge/bios/characters/rizzen
+  - references/homeland/knowledge/bios/characters/zaknafein
+  - references/homeland/knowledge/bios/characters/nalfein
+  - references/homeland/knowledge/journal/dinin-rides-to-the-academy
+  - references/homeland/knowledge/journal/zaknafein-leaves-the-balcony
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Track threads for chapters 1 and 2.

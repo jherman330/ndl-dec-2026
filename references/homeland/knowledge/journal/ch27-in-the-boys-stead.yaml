@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch27-in-the-boys-stead
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch27-in-the-boys-stead
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He concludes the meeting was about him and offers himself in the boy's place. He answers that Drizzt can fill the void, and he privately hopes the son finds an escape. He says he will be at peace and Matron Malice will ever be at war. The death is not shown. A split word in the warning is not a further threat.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-27#p64-p79
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: Her surprise is feigned. The narration says the substitution was what she wanted from the beginning. If he disrupts the ceremony that appeases Lloth, she will give Drizzt to Briza, and Briza's toys will give the boy to Lloth. That giving is not done. Shaking, she orders him taken.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-27#p64-p79
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/briza
+  fact: The penalty Malice names for a spoiled ceremony is Drizzt in Briza's hands. Briza is the instrument in that warning. The toys are not used. A split word inside the warning is not an extra threat.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-27#p77
+  domain: knowledge

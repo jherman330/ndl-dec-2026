@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-baenre-have-evidence
+type: question
+work: references/homeland/work
+status: draft
+text: Does the first house have evidence, or only the public fact of a fallen house?
+events:
+- scene_id: references/homeland/design/scenes/the-baenre-disk
+  state: introduced
+- scene_id: references/homeland/design/scenes/ninth-house-and-the-warning
+  state: partially_answered

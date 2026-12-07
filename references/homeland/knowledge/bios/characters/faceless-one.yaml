@@ -1,0 +1,106 @@
+# Biography drawn from chapters 1, 2, and 18 through 21. Faceless One.
+id: references/homeland/knowledge/bios/characters/faceless-one
+type: bio
+work: references/homeland/work
+name: Faceless One
+kind: character
+status: draft
+motivation: He wants the salve enough to kill for it.
+abilities:
+- Master of Sorcere.
+- The posture and the hand code of the Academy.
+limitations:
+- His face was destroyed by his own experiment. He kneels when he doubts Matron Malice.
+facts:
+- statement: Malice offered him a salve for a face an experiment destroyed. He agrees to kill Alton DeVir for it.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/bargain-with-the-faceless-one
+  sources:
+  - references/homeland/source/chapter-01#p27-p29
+  - references/homeland/design/scenes/bargain-with-the-faceless-one
+- statement: He accepts Dinin's crueler hour.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/bargain-with-the-faceless-one
+  sources:
+  - references/homeland/source/chapter-01#p29-p33
+  - references/homeland/design/scenes/bargain-with-the-faceless-one
+- statement: The man Vierna hires in the Sorcere chambers is Alton DeVir. She still addresses him as the Faceless One and leaves certain of the agent.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-eyes-and-ears
+  sources:
+  - references/homeland/source/chapter-18#p1
+  - references/homeland/source/chapter-18#p17
+  - references/homeland/design/scenes/ch18-eyes-and-ears
+- statement: The council learns the name in the chamber. Alton says it, and the testing matron assures Baenre that he speaks the truth.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p80-p82
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: He keeps his back turned and prepares a spell that will kill Alton before the student can learn his family's fate. He knows that breaks Dinin's final instructions. The sentence that names the stake is printed "To much" and is not repaired.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/alton-is-summoned
+  sources:
+  - references/homeland/source/chapter-03#p4
+  - references/homeland/design/scenes/alton-is-summoned
+- statement: The doors explode. He calls the shot a misfire and orders the mess swept. He sees by light after decades of candles.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/alton-charges-the-mirror
+  sources:
+  - references/homeland/source/chapter-03#p9-p19
+  - references/homeland/design/scenes/alton-charges-the-mirror
+- statement: Webbing pins Alton. He withholds the attacking house because of the mirror and raises his hands. The cast does not finish.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/house-devir-is-no-more
+  sources:
+  - references/homeland/source/chapter-03#p32-p51
+  - references/homeland/design/scenes/house-devir-is-no-more
+- statement: A poisoned dart from his own two-handed crossbow takes him in the back. He falls and expires. Masoj is the shooter.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/masoj-looses-the-dart
+  sources:
+  - references/homeland/source/chapter-03#p52-p54
+  - references/homeland/design/scenes/masoj-looses-the-dart
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: Alton has worn the identity for sixteen years and is not a real master. Masoj says he should have killed Alton in the web. That killing is not done. The crossbow in the spider room is the one that killed this master.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/seven-centuries-of-searching
+  sources:
+  - references/homeland/source/chapter-07#p69
+  - references/homeland/source/chapter-07#p80
+  - references/homeland/source/chapter-07#p85-p86
+  - references/homeland/design/scenes/fireball-at-his-own-feet
+- statement: SiNafay says Alton remains the Faceless One, Gelroos Hun'ett. That identification is her sentence in this scene. Masoj says he killed Gelroos on the night House DeVir fell. That death is not shown here.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/gelroos-hunett
+  sources:
+  - references/homeland/source/chapter-09#p34-p35
+  - references/homeland/source/chapter-09#p42
+  - references/homeland/design/scenes/gelroos-hunett
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: Drizzt asks the scattered corpse whether the Faceless One has found peace, and he remembers an Academy assault the faceless master and Masoj explained as a test. The question is not answered. The pieces are Alton's. This scene does not make a second master.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch28-the-figurine-was-warm
+  sources:
+  - references/homeland/source/chapter-28#p76-p79
+  - references/homeland/design/scenes/ch28-the-figurine-was-warm
+- statement: Dinin says the Faceless One is master of the Academy, of Sorcere. The next clause has no subject. Malice says he is Gelroos Hun'ett and has been of use. Drizzt says the name was Alton DeVir. The following line has no speaker. Gelroos as the Faceless One is not restated as a new discovery, and Alton is not a second Faceless One.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch29-two-less-wizards
+  sources:
+  - references/homeland/source/chapter-29#p43-p50
+  - references/homeland/design/scenes/ch29-two-less-wizards

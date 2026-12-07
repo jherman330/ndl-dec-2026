@@ -1,0 +1,15 @@
+# Relationship. The cat answers. The goodbye is not a new discovery of fatherhood, and it is not a body.
+id: references/homeland/knowledge/relationships/drizzt-and-guenhwyvar-for-zaknafein
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/monsters/guenhwyvar
+claim: On the Astral Plane the panther stands despite its pains and runs to a familiar voice. The narration calls the summoner its new master. The words of the call are not given. A short while later the cat is beside him. He steps into the untamed Underdark behind Guenhwyvar and leaves Menzoberranzan. The goodbye calls Zak father. That address is not a new discovery of the kinship already spoken in the gym, and Zak is not present. The split word and the stray quote are not cleaned into a new speech.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch29-for-zaknafein
+sources:
+- references/homeland/source/chapter-29#p93-p100
+- references/homeland/design/scenes/ch29-for-zaknafein

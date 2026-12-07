@@ -1,0 +1,57 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch19-i-do
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch19-i-do
+status: draft
+beats:
+- id: references/homeland/design/beats/ch19-i-do#1
+  order: 1
+  paragraph_start: 32
+  paragraph_end: 41
+  beat_type: exposition
+  function: Take the wizard off the raid with the old ruling.
+  participants:
+  - Alton DeVir
+  - Masoj Hun'ett
+  action: Alton calls the surface marvelous, on a sister's report, and envies the patrol. He cannot read Masoj's forlorn face. Masoj says he is not going. Alton gasps. A surface raid is rare. None in two decades, to Lloth's anger, and perhaps none for twenty more, by which time Masoj will be done with patrols. Far from eyes, two Do'Urden might be removed. Masoj whirls and asks if Alton has forgotten a ruling he helped make. Two decades ago Sorcere decided no wizard goes anywhere near the surface. Alton remembers. He has been inside Hun'ett only a few weeks, and the school already feels distant. They concluded that magic might behave unexpectedly in the open. On that raid a fireball expanded and killed several drow. Masoj finishes the sentence himself and adds his belief that the wizard disposed of enemies and called it an accident. Alton agrees that the rumors said so, in the absence of evidence, and drops it. He asks if there is a recourse. Masoj says none. The city moves slowly. He doubts the investigation has even begun.
+  information: The convenient murder is Masoj's belief and the rumor Alton will not press. The sister is unnamed.
+  emotional_change: Envy meets a forlorn refusal, then accusation.
+  tension_change: A rare honor is shut by a twenty-year rule.
+  state_change: Masoj is off the surface party. The ban is intact.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch19-i-do#2
+  order: 2
+  paragraph_start: 42
+  paragraph_end: 43
+  beat_type: confrontation
+  function: Separate the matron's command from Alton's hunger.
+  participants:
+  - Masoj Hun'ett
+  - Alton DeVir
+  action: Alton calls the missed raid a pity and the perfect opportunity. Masoj scolds him off the subject. SiNafay has not commanded the deaths of Drizzt or Dinin. Alton has already been warned to keep personal desires to himself. When she bids the strike, Masoj will not fail. Opportunities can be made. A broken sentence at the end of that assurance is paraphrased as the claim that opportunities can be created.
+  information: There is still no order. The warning to Alton is treated as already given.
+  emotional_change: Alton's scheming is slapped flat. Masoj's obedience is the posture.
+  tension_change: A murder plan is postponed to a command that has not come.
+  state_change: The brothers are not his authorized targets.
+  related_beats:
+  - references/homeland/design/beats/ch19-i-do#1
+  confidence: inferred
+- id: references/homeland/design/beats/ch19-i-do#3
+  order: 3
+  paragraph_start: 44
+  paragraph_end: 46
+  beat_type: reveal
+  function: Let the figurine answer the question of how.
+  participants:
+  - Masoj Hun'ett
+  - Alton DeVir
+  action: Alton says Masoj speaks as if the manner of Drizzt's death were known. A smile, the article damaged and paraphrased, and Masoj takes out the onyx figurine. He calls it his unthinking magical slave, the thing the foolish Drizzt has come to trust. He tosses it, catches it, and holds it out. He says he does know. He says it again.
+  information: The display is the explanation. No stroke, command word, or moment is given.
+  emotional_change: The scolding relaxes into a private pleasure.
+  tension_change: The postponed order sits beside a weapon he is willing to show.
+  state_change: Alton has seen the intended instrument. Drizzt has not.
+  related_beats:
+  - references/homeland/design/beats/ch19-i-do#2
+  confidence: inferred

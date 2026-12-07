@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-will-the-whip-be-used-for
+type: question
+work: references/homeland/work
+status: draft
+text: What will the whip be used for if the next failure is witnessed?
+events:
+- scene_id: references/homeland/design/scenes/will-yourself-up
+  state: introduced
+- scene_id: references/homeland/design/scenes/a-little-inspiration
+  state: partially_answered

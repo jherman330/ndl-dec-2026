@@ -1,0 +1,31 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/drow-justice
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/drow-justice
+status: draft
+changes:
+- subject: references/homeland/knowledge/factions/house-teken-duis
+  fact: Where the page is readable, the house under the siege is Teken'duis. Earlier spellings are damaged and are not other houses. Eight braziers open. A son of the house is struck on a high balcony and pulled back inside to be devoured. That death is shown. He is not named. The siege runs more than an hour. The house is molten stone. The broken proclamation and a damaged stare are not extra speech or extra sight.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-09#p120-p131
+  domain: threads
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He says, coldly, that this is drow justice, and he offers no consolation. He wants the brutality to stay for the rest of the boy's life.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-09#p130
+  domain: characters
+  before: His private forecast is a failed raid and a council that wants every noble to feel the weight of justice. That lesson is not told to Drizzt.
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: The first screams take whatever macabre pleasure he had. He hopes for a glimpse of Dinin or Vierna and does not get one on the page. He stays, horrified and too afraid of the consequences to run. On the return he does not notice the city he stared at that morning.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-09#p121
+  - references/homeland/source/chapter-09#p126-p132
+  domain: characters
+  before: The night seems wrong in his heart, and he cannot deny the excitement or the pleasure on the three faces with him. The perpetrators stay rumors.

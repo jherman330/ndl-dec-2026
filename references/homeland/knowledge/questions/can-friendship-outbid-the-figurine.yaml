@@ -1,0 +1,19 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-friendship-outbid-the-figurine
+type: question
+work: references/homeland/work
+status: draft
+text: Can a friendship outbid the figurine once they are back in the wizard's reach?
+events:
+- scene_id: references/homeland/design/scenes/ch26-false-master
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch28-do-as-i-bid
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch28-only-guenhwyvar
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch28-your-lives
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch28-the-figurine-was-warm
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch29-for-zaknafein
+  state: resolved

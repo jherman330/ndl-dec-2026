@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-he-interfere-after-the-heart-is-named
+type: question
+work: references/homeland/work
+status: draft
+text: Will he interfere after the heart has been named?
+events:
+- scene_id: references/homeland/design/scenes/ch10-do-not-send-him
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch11-extension-of-his-rage
+  state: reinforced

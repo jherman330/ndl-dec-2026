@@ -1,0 +1,15 @@
+# Relationship reported in chapter 21.
+id: references/homeland/knowledge/relationships/shar-nadal-and-drizzt
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/shar-nadal
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Dinin says Shar Nadal stole a female kill and would not answer Drizzt's challenge. The raid does not show it, and a damaged memory-name is not joined to him.
+confidence: observed
+stance: belief
+learned_in: references/homeland/design/scenes/ch21-a-female-child
+sources:
+- references/homeland/source/chapter-21#p12-p15
+- references/homeland/design/scenes/ch21-a-female-child

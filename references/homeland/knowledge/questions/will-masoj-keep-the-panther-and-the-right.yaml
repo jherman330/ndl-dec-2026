@@ -1,0 +1,15 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-masoj-keep-the-panther-and-the-right
+type: question
+work: references/homeland/work
+status: draft
+text: Will Masoj keep both the panther and the right to kill the new master?
+events:
+- scene_id: references/homeland/design/scenes/get-the-acid
+  state: introduced
+- scene_id: references/homeland/design/scenes/no-cleric-at-my-call
+  state: reinforced
+- scene_id: references/homeland/design/scenes/fireball-at-his-own-feet
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch15-panther-claws
+  state: reinforced

@@ -1,0 +1,38 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch10-never-strike-a-female
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch10-never-strike-a-female
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He fights defensively, as Zaknafein's prime student, and only nicks Maya's breast. He is hoping they will not compel a second murder. The stained scimitar becomes a fanged viper. The venom blinds him. An hour later he wakes tended. The healing spells are not shown. Malice calls him a drow warrior and leaves the blood on the blade. The armor will be replaced. That replacement is not shown.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-10#p53-p66
+  domain: characters
+  before: Maya claims a youngest child's right he has never heard of. The boots, the chain, and the jeweled belt are real noble gear, still conditional. He thinks the bout is sparring, stops the point, and says he cannot finish. Commands on the hand drive the blade into the heart. He does not choose the killing.
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She reads the intention to drop the weapons and warns that Maya will kill him if he does not fight. She hardly watches the blades. She never doubted he could beat his sister. The title is her receipt for the blood.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-10#p53-p66
+  domain: knowledge
+  before: Zaknafein and Rizzen are at the Academy with a message for Vierna and will not return for many hours. She refuses to give Drizzt to Lloth. She will bear no more children and wants every member if the house is to rise. The daughters do not hear that a converted Drizzt would also distress Zaknafein. A damaged house-name on the execution they watched is not a second house.
+- subject: references/homeland/knowledge/bios/characters/briza
+  fact: Her six heads beat him unconscious through the new armor while she screams that he must never strike a drow female.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-10#p61-p64
+  domain: characters
+  before: The holding spell is hers. With Malice, she puts the commands on Drizzt's hand. The command is a weight, not a persuasion he accepts.
+- subject: references/homeland/knowledge/bios/characters/maya
+  fact: She is nicked on the breast. The second murder Drizzt fears is not commanded.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-10#p57-p60
+  domain: characters

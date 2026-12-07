@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-hope-outrun-the-nod
+type: question
+work: references/homeland/work
+status: draft
+text: Will the hope she read on the other faces outrun the nod?
+events:
+- scene_id: references/homeland/design/scenes/ch18-we-never-met
+  state: introduced

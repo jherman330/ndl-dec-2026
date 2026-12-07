@@ -1,0 +1,15 @@
+# Relationship. The pieces are the body. The peace question is not answered.
+id: references/homeland/knowledge/relationships/drizzt-and-alton-the-pieces
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/alton
+claim: Pieces of Alton DeVir lie at the bottom among smoldering robes. Drizzt asks the Faceless One if he has found peace, remembers the Academy assault they explained as a test, and then sets him aside. The question is not answered. GuenhwyYar is not a second cat, and hmt is not a word.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch28-the-figurine-was-warm
+sources:
+- references/homeland/source/chapter-28#p76-p80
+- references/homeland/design/scenes/ch28-the-figurine-was-warm

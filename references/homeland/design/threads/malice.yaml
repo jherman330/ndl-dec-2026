@@ -1,0 +1,102 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/malice
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Malice spends the son and wants him dead
+status: draft
+summary: She orders the attack because the child comes that night, and after he answers Not likely she wants him dead.
+setup_id: references/homeland/design/scenes/bargain-with-the-faceless-one
+payoff_id: references/homeland/design/scenes/ch29-not-likely
+scene_ids:
+- references/homeland/design/scenes/bargain-with-the-faceless-one
+- references/homeland/design/scenes/the-birth-spell
+- references/homeland/design/scenes/the-knife-stayed
+- references/homeland/design/scenes/purple-in-both-worlds
+- references/homeland/design/scenes/no-more-a-servant
+- references/homeland/design/scenes/two-hands
+- references/homeland/design/scenes/show-her
+- references/homeland/design/scenes/ch10-this-farce
+- references/homeland/design/scenes/ch10-finish-the-strike
+- references/homeland/design/scenes/ch10-do-not-send-him
+- references/homeland/design/scenes/ch11-this-is-the-world
+- references/homeland/design/scenes/ch16-to-become-a-drider
+- references/homeland/design/scenes/ch17-ninth-house
+- references/homeland/design/scenes/ch17-protect-your-brother
+- references/homeland/design/scenes/ch24-house-hunett
+- references/homeland/design/scenes/ch25-not-forgiven
+- references/homeland/design/scenes/ch25-so-now-we-know
+- references/homeland/design/scenes/ch27-a-young-drow-must-die
+- references/homeland/design/scenes/ch27-in-the-boys-stead
+- references/homeland/design/scenes/ch27-final-prayers
+- references/homeland/design/scenes/ch29-you-killed-him
+- references/homeland/design/scenes/ch29-not-likely
+bio_ids:
+- references/homeland/knowledge/bios/characters/malice
+steps:
+- scene_id: references/homeland/design/scenes/bargain-with-the-faceless-one
+  statement: She ordered Alton dead as the battle commenced. Dinin changes that hour without telling her.
+  stance: intention
+- scene_id: references/homeland/design/scenes/the-birth-spell
+  statement: Her scream in childbirth is the spell that breaks House DeVir's chapel.
+  stance: fact
+- scene_id: references/homeland/design/scenes/the-knife-stayed
+  statement: She names the child Drizzt and orders the knife to stop.
+  stance: fact
+- scene_id: references/homeland/design/scenes/purple-in-both-worlds
+  statement: She finds the new body sound and has never heard of purple eyes. The candle shows purple in both worlds. She warns Vierna, on her life, that the child is her brother, refuses Briza, and gives Drizzt to Vierna as a page prince. The task can aid Vierna or destroy her. A damaged "Thke" is not repaired into a different order.
+  stance: intention
+- scene_id: references/homeland/design/scenes/no-more-a-servant
+  statement: She names sixteen years, says the page prince years are over, and names him secondboy. The privilege sentence is cut off and is not filled in. She strikes him for the fallen gaze, forbids the servant act, and promises needles in his purple eyes.
+  stance: intention
+- scene_id: references/homeland/design/scenes/two-hands
+  statement: She wants Sorcere if he is to replace Nalfein, and she calls Rizzen's magic limited. She concedes that the secondboy is a fighter. The line that he may soon be weapon master is sarcasm, not a station.
+  stance: fact
+- scene_id: references/homeland/design/scenes/show-her
+  statement: She has come because they spend so much time in the training room. Drizzt goes to the Academy in a year. She does not doubt the blade. She says he has the proper blood and wants the heart and the attitude. The blood does not name Zak. She says he is ready for the Academy after the knockout. Zak does not answer.
+  stance: belief
+- scene_id: references/homeland/design/scenes/ch10-this-farce
+  statement: Zaknafein and Rizzen are sent to the Academy with a message for Vierna and will not return for many hours. The same test was planned for Zaknafein until Matron Vartha, her mother, died. Malice had not passed her first century. Duties kept them from trying it on him, so Drizzt is the one they will use. An execution they watched convinced her. A damaged house-name on that execution is not a second house. Briza would give him to Lloth. Malice will bear no more children and wants every member. The daughters do not hear that a converted Drizzt would distress Zaknafein.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch10-finish-the-strike
+  statement: She greets him more like a mother than he has heard, says the gifts must be earned, and tells him to finish. The command is a weight on the hand. He does not choose the killing.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch10-do-not-send-him
+  statement: She says Drizzt is her son, not his sire's, and that he will learn a prince's place. The sire is not named. A hope that Zak is the father is not upgraded. If Zak interferes, she will stop turning her eyes away and his heart will be given to Lloth. That giving is not done.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch11-this-is-the-world
+  statement: What she has seen does not let her deny the skill. She still says he goes, because other lessons remain. She does not deny the farce. She tells Zak to watch his tongue.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch16-to-become-a-drider
+  statement: They cannot afford to lose him. She punches the whisper of mother into Matron Malice. Vierna brought him to have him killed and showed mercy. The glance is disappointed. If he speaks ill of the goddess again, Malice herself will bring him back to become a drider. A killing would be too easy. He is kept. The keeping is no favor.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch17-ninth-house
+  statement: Survival's subtle method is the recall. Staying at the Academy would separate the power. She has nothing incriminating on any one house. She forgives the foolish thoughts this time and drops him. Ninth, she laughs, and in a short time only seven houses will remain ahead. The number is ambition. No bodies are chosen. Ninth stays that boast, not a settled rank. Lloth has shown favor, by her say, and no sign is staged. Dinin leads and strikes only with her consent. A doubled mark on the past disobedience is not a second event. She knew about Nalfein, and she did nothing. Briza receives approval to finish the thought if the enemy and the opportunity appear. The narration calls Briza a fine successor.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch17-protect-your-brother
+  statement: The mission is on his shoulders. She will tolerate no failure. Protect Dinin, or she gives Drizzt to Lloth for judgment as a drider. The body is the one he has seen. The transformation is not done.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch24-house-hunett
+  statement: She slaps Drizzt. Garbled tokens in the demand and in the whip line are not restored. When he names the lightning she whispers House Hun'ett. Briza's Fifth House under SiNafay is the identification she accepts. The rank is not a new charter. She screams down doubt, sends scouts for soldiers, wizards, and particularly clerics, and orders a communion on SiNafay's standing. The answer is not back.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch25-not-forgiven
+  statement: The second summons finds the handmaiden enraged. One pleasing act does not pardon a displeasure from the recent past. The act is not named. A stray mark on the blast and the sentence split after House are one departure, not a second event. Without Lloth's favor the house likely ceases to exist. That is her reading. She clears the daughters by the handmaiden's restraint. She forbids a public hunt and refuses torture. The guilty one, soldier or family, is still unnamed.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch25-so-now-we-know
+  statement: The bowl has every word of the gym. She hoped the suspicion of Drizzt was wrong. The close of that reply is damaged and is not patched. Mercy would further invoke displeasure, and she refuses it. They are about to fight a war and Lloth must be appeased. He brought his fate on himself. The punishment is not done in the room. Briza's he decided wrongly is not sent back to the gym.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch27-a-young-drow-must-die
+  statement: An elven child lives, so a young drow must die. That death is not done. The punishment is none of Zaknafein's concern. She says he and Drizzt grew close in the gym, father and son. That wording uses the meeting. It is not a new discovery of the kinship. Lloth demands the death if Daermon N'a'shezbaernon is to have hope against Hun'ett. That formal name is the house already on file. He hears her regret as a lie. The narration limits her care to the Spider Queen's favor. She sees no alternative before the war.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch27-in-the-boys-stead
+  statement: The substitution is what she wanted from the beginning. The surprise is feigned. If he disrupts the ceremony, Drizzt goes to Briza and then to Lloth. A split word in the warning is not a further threat. His peace steals the triumph. She orders him taken. The death is not shown.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch27-final-prayers
+  statement: She enters in the greatest ceremonial robe, black and weblike. The spider-shaped dagger hovers over his chest in her hands. The stroke is not on the page.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch29-you-killed-him
+  statement: She names Drizzt weapon master. That station is an offer, not a settled rank. She says Lloth has forgiven his insolence. He whispers that she killed Zak. She returns that he killed Zak and that Zaknafein went willingly to the altar for the boy's sake. The page does not show the body or the stroke. A damaged opening mark on the elven-child line is not repaired.
+  stance: belief
+- scene_id: references/homeland/design/scenes/ch29-not-likely
+  statement: She takes the smile, then Not likely, as something other than a refusal. She wants him dead after the light breaks. The throne goes over. The others have hardly recovered. The death is not done.
+  stance: intention

@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-end-has-he-preferred-and-cannot-start
+type: question
+work: references/homeland/work
+status: draft
+text: What end has he already preferred and still cannot start?
+events:
+- scene_id: references/homeland/design/scenes/ch11-claim-your-second-kill
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch11-to-lose-is-to-die
+  state: partially_answered

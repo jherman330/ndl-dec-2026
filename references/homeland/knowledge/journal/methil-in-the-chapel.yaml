@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/methil-in-the-chapel
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/methil-in-the-chapel
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/gomph
+  fact: Baenre credits him with the image that shifts between a spider and a drow woman. He is her son, her principal wizard, and Archmage of Menzoberranzan, often on Narbondel. Malice already knew the office.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-04#p31-p34
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/triel
+  fact: The narration says everybody knew she is Baenre's daughter and Matron Mistress of the Academy. Her name does not come up in the talk.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-04#p34
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/monsters/methil
+  fact: An illithid steps out. Baenre says to call him Methil, that his true name is beyond her pronunciation, and that he is a friend. Several words in the portrait are damaged and are not repaired. She answers a thought Malice has not spoken, admits the advantage, and sends him out. Malice never learns what was taken.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-04#p35-p41
+  domain: characters
+- subject: references/homeland/knowledge/articles/lloth
+  fact: Reading a high priestess's thoughts is a crime of the highest order. Baenre's apology does not tell Malice what was read.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-04#p39-p40
+  domain: world

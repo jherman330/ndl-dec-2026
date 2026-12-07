@@ -1,0 +1,18 @@
+# Checkpoint for the Chapter 4 reader fields.
+id: references/homeland/runs/0091-enrich-scene-chapter-04
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-04
+status: completed
+inputs:
+  - references/homeland/source/chapter-04
+outputs:
+  - references/homeland/design/scenes/the-baenre-disk
+  - references/homeland/design/scenes/the-road-to-house-baenre
+  - references/homeland/design/scenes/methil-in-the-chapel
+  - references/homeland/design/scenes/three-hundred-or-three-hundred-fifty
+  - references/homeland/design/scenes/ninth-house-and-the-warning
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: none
+next_action: Read the enrichment challenges before extracting knowledge.

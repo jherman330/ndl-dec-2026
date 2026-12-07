@@ -1,0 +1,15 @@
+# Relationship. Terror outranks the figurine long enough to kill the fisher.
+id: references/homeland/knowledge/relationships/guenhwyvar-and-drizzt-beyond-the-magic
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/monsters/guenhwyvar
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Guenhwyvar came under Masoj's command. The sight of Drizzt seconds from death gives the cat a strength the creator of the figurine did not foresee. They kill the cave fisher. The cat then retreats from him with ears flat and teeth bared. A damaged spelling on the spin is not a second person.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch26-beyond-the-magic
+sources:
+- references/homeland/source/chapter-26#p45-p56
+- references/homeland/design/scenes/ch26-beyond-the-magic

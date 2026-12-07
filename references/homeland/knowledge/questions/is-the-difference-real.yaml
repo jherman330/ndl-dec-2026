@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-difference-real
+type: question
+work: references/homeland/work
+status: draft
+text: Is the difference real, or only the sentence the dream is already attacking?
+events:
+- scene_id: references/homeland/design/scenes/this-one-is-different
+  state: introduced
+- scene_id: references/homeland/design/scenes/we-think-alike
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/speak-less
+  state: reinforced

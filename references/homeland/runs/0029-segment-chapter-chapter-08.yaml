@@ -1,0 +1,21 @@
+# Checkpoint for chapter-08 / segment-chapter.
+id: references/homeland/runs/0029-segment-chapter-chapter-08
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-08
+status: completed
+inputs:
+  - references/homeland/source/chapter-08
+outputs:
+  - references/homeland/design/scenes/the-parry-is-wrong
+  - references/homeland/design/scenes/we-think-alike
+  - references/homeland/design/scenes/died-at-the-hands-of-a-drow
+  - references/homeland/design/scenes/steal-that-smile
+  - references/homeland/design/scenes/show-her
+  - references/homeland/design/scenes/a-feint-within-a-feint
+  - references/homeland/design/scenes/not-the-point
+  - references/homeland/design/scenes/speak-less
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because chapters 6 through 9 were requested together.

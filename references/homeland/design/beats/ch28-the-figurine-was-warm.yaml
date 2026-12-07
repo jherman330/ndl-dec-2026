@@ -1,0 +1,72 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch28-the-figurine-was-warm
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch28-the-figurine-was-warm
+status: draft
+beats:
+- id: references/homeland/design/beats/ch28-the-figurine-was-warm#1
+  order: 1
+  paragraph_start: 76
+  paragraph_end: 79
+  beat_type: reflection
+  function: Spend the last of the anger on the scattered dead.
+  participants:
+  - Drizzt Do'Urden
+  - Alton DeVir
+  action: Limping, Drizzt finds the other scimitar and picks across the rubble. Fighting the fear in his broken heart, he looks over the crest. The back of the mound glows with residual heat, a beacon for the waking city, and he takes that as the end of stealth. Pieces of Alton lie at the bottom around smoldering robes. He asks, whispering, whether the Faceless One has found peace, and exhales the last of his anger. He remembers the assault Alton launched in the Academy years ago, explained at the time by the faceless master and by Masoj as a test for a budding warrior. He mutters at the blasted corpse about how long the hate was carried.
+  information: The peace question is whispered and not answered. The Academy assault is memory, and the test is the explanation they gave, recorded here as that explanation. The extra period after stealth is damage and adds no second fact.
+  emotional_change: Fear in the heart is fought. Anger is exhaled down to a mutter.
+  tension_change: A killing climb ends on a glow the city can see.
+  state_change: Alton is in pieces. Drizzt's anger at him is spent. Stealth is given up.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch28-the-figurine-was-warm#2
+  order: 2
+  paragraph_start: 80
+  paragraph_end: 80
+  beat_type: loss
+  function: Refuse a repaired reading of the empty rubble.
+  participants:
+  - Drizzt Do'Urden
+  action: Alton is no longer the concern. Drizzt scans the rubble for a clue to the cat's fate and is not certain how a magical creature would fare in the disaster. No sign of the cat remains.
+  information: The sentence that says nothing remains spells the name GuenhwyYar and contains the letters hmt where a word should be. Those are not repaired into a meaning or into a second creature. What remains discernible is that no sign of the cat is there.
+  emotional_change: The search meets an absence.
+  tension_change: A scan that could have found a body finds nothing to find.
+  state_change: The rubble holds no sign of the cat. The fate is unknown.
+  related_beats:
+  - references/homeland/design/beats/ch28-the-broken-wand#4
+  confidence: inferred
+- id: references/homeland/design/beats/ch28-the-figurine-was-warm#3
+  order: 3
+  paragraph_start: 81
+  paragraph_end: 82
+  beat_type: decision
+  function: Keep the call unmade.
+  participants:
+  - Drizzt Do'Urden
+  action: He reminds himself there is no hope, and the spring in his steps mocks the stern face. He rushes to the other stalagmite, where he and Masoj were when the wand exploded, and sees the onyx figurine at once. He lifts it. It is warm, as though the blast had caught it too, and he senses that its magic has diminished. He wants to call the cat and does not dare. He figures that travel between the planes taxes the cat, and that an injury would be better served by time to recuperate.
+  information: The hope he states and the hurry in his steps contradict each other. The warmth and the diminished magic are what he senses. In the taxing sentence the name is spelled GuenhwyYar. The spelling is not normalized, and no second cat is made from it.
+  emotional_change: A stern refusal of hope loses to anxious steps, then to care.
+  tension_change: The search finds the object and withholds the act that would test it.
+  state_change: The figurine is in his hands, warm and lessened. The cat is not called.
+  related_beats:
+  - references/homeland/design/beats/ch28-the-figurine-was-warm#2
+  confidence: inferred
+- id: references/homeland/design/beats/ch28-the-figurine-was-warm#4
+  order: 4
+  paragraph_start: 83
+  paragraph_end: 84
+  beat_type: reflection
+  function: Pocket the hope without proving it.
+  participants:
+  - Drizzt Do'Urden
+  - Guenhwyvar
+  action: He moans the name, spelled Guenhwyvar in this line, and calls the cat his friend, his brave friend. He drops the figurine into his pocket. He can only hope that Guenhwyvar survived.
+  information: This paragraph uses the spelling Guenhwyvar. Survival is a hope, not a result. The chapter ends on that hope.
+  emotional_change: Care becomes a moan, and the moan becomes a pocketed hope.
+  tension_change: The unmade call settles into a wait.
+  state_change: The figurine is in his pocket. The cat's survival is untested.
+  related_beats:
+  - references/homeland/design/beats/ch28-the-figurine-was-warm#3
+  confidence: observed

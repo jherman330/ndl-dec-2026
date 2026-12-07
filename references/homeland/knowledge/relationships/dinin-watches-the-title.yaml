@@ -1,0 +1,14 @@
+# Relationship established in chapter 13. Dinin's fear. The raid file and the stair file are unchanged.
+id: references/homeland/knowledge/relationships/dinin-watches-the-title
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/dinin
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Pride in the compliments becomes wariness. Dinin is elderboy because he eliminated Nalfein. He fears Drizzt, secondboy, is eyeing that title. The perhaps keeps the eyeing as Dinin's fear, not as Drizzt's declared intent. The knife, the meld, and the chapel are not retold.
+confidence: inferred
+stance: belief
+learned_in: references/homeland/design/scenes/ch13-eyeing-the-title
+sources:
+- references/homeland/design/scenes/ch13-eyeing-the-title

@@ -1,0 +1,56 @@
+# Checkpoint for chapters 3 through 8 character revelation scores.
+id: references/homeland/runs/0301-score-scene-chapters-03-08
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-03
+status: completed
+inputs:
+- references/homeland/source/chapter-03
+- references/homeland/source/chapter-04
+- references/homeland/source/chapter-05
+- references/homeland/source/chapter-06
+- references/homeland/source/chapter-07
+- references/homeland/source/chapter-08
+- schemas/rubrics/fantasy.v1.yaml
+outputs:
+- references/homeland/design/heatmaps/alton-is-summoned
+- references/homeland/design/heatmaps/alton-charges-the-mirror
+- references/homeland/design/heatmaps/the-eyes-of-the-child
+- references/homeland/design/heatmaps/house-devir-is-no-more
+- references/homeland/design/heatmaps/masoj-looses-the-dart
+- references/homeland/design/heatmaps/purple-in-both-worlds
+- references/homeland/design/heatmaps/the-hunett-bargain
+- references/homeland/design/heatmaps/get-the-acid
+- references/homeland/design/heatmaps/the-baenre-disk
+- references/homeland/design/heatmaps/the-road-to-house-baenre
+- references/homeland/design/heatmaps/methil-in-the-chapel
+- references/homeland/design/heatmaps/three-hundred-or-three-hundred-fifty
+- references/homeland/design/heatmaps/ninth-house-and-the-warning
+- references/homeland/design/heatmaps/five-years-of-weaning
+- references/homeland/design/heatmaps/will-yourself-up
+- references/homeland/design/heatmaps/a-little-inspiration
+- references/homeland/design/heatmaps/what-more-could-he-become
+- references/homeland/design/heatmaps/cry-for-a-faerie
+- references/homeland/design/heatmaps/no-more-a-servant
+- references/homeland/design/heatmaps/a-child-of-his-loins
+- references/homeland/design/heatmaps/greetings-zaknafein
+- references/homeland/design/heatmaps/two-hands
+- references/homeland/design/heatmaps/your-home
+- references/homeland/design/heatmaps/this-one-is-different
+- references/homeland/design/heatmaps/no-cleric-at-my-call
+- references/homeland/design/heatmaps/a-translation
+- references/homeland/design/heatmaps/it-was-house
+- references/homeland/design/heatmaps/fireball-at-his-own-feet
+- references/homeland/design/heatmaps/seven-centuries-of-searching
+- references/homeland/design/heatmaps/the-parry-is-wrong
+- references/homeland/design/heatmaps/we-think-alike
+- references/homeland/design/heatmaps/died-at-the-hands-of-a-drow
+- references/homeland/design/heatmaps/steal-that-smile
+- references/homeland/design/heatmaps/show-her
+- references/homeland/design/heatmaps/a-feint-within-a-feint
+- references/homeland/design/heatmaps/not-the-point
+- references/homeland/design/heatmaps/speak-less
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: 608edeb
+next_action: Add journal domains and before-states for chapters 3 through 8.

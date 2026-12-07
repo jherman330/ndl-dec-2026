@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch23-the-gnomes-took-him
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch23-the-gnomes-took-him
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He tells Dinin the gnomes took Drizzt, points at a secret door, and says they would have taken him too except the floor holds him, and would have killed him but for Dinin's arrival. The lightning, the split skull, and Belwar's fist are not in this speech. A spell turns the floor to mud and pulls him out. He says he destroyed the elemental. The high priestess is unconvinced. The cut of the rubble tells her a blade made the wound. She lets the issue drop. Ordered, or the ruling council will hear that gnomes escaped because he refused to help, he calls Guenhwyvar without knowing whether the elemental destroyed the cat. He does not want Drizzt rescued.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-23#p1-p21
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He returns to the cavern and hears the story. He was not a witness to the duel. He says some have escaped. His idea is that the gnomes have his brother and the cat can smell Drizzt. He threatens the council and the escaped gnomes. The patrol follows the cat in silence.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-23#p1-p21
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: The mist becomes the panther's body in seconds. The cat survived the stone. Masoj did not know that before the mist formed. Ordered to find Drizzt, the cat sniffs and bounds down the small tunnel.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-23#p14-p21
+  domain: characters
+- subject: references/homeland/knowledge/bios/monsters/earth-elemental
+  fact: Masoj's claim that he destroyed it is contradicted by a blade's cut in the rubble. The high priestess does not press the lie. The elemental is not restored.
+  confidence: observed
+  stance: contradicted
+  sources:
+  - references/homeland/source/chapter-23#p4-p13
+  domain: knowledge

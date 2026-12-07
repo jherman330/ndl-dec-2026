@@ -1,0 +1,15 @@
+# Relationship established in chapter 14. The lesson priced on the point man. Earlier files are unchanged.
+id: references/homeland/knowledge/relationships/hatchnet-and-drizzt-the-lesson
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/hatchnet
+- references/homeland/knowledge/bios/characters/drizzt
+claim: After the cul-de-sac he praises the class and excepts Drizzt. Two horrors and help on a third leave the missing command and the dead student on Drizzt's hands. He says they all meant to save the child. Drizzt says Hatch'net knew the bend. The line that makes the day look staged is damaged, and the plant stays Drizzt's conclusion. Hatch'net does not confirm it.
+confidence: inferred
+stance: belief
+learned_in: references/homeland/design/scenes/ch14-of-no-consequence
+sources:
+- references/homeland/source/chapter-14#p56-p62
+- references/homeland/design/scenes/ch14-of-no-consequence

@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch19-the-cat-stays
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch19-the-cat-stays
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-19#p47-p57
+    rationale: A week of drill, one question, one loss. The reader gets a steady briefing and a single turn when the chair is explained.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-19#p47-p56
+    rationale: Maps and tales around a table. The danger is described. Nobody moves on an enemy.
+  - dimension: dramatic_tension
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-19#p50-p57
+    rationale: He wants the cat and the true tales. Dinin's glance and the new tactics oppose both wants in the open.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-19#p48-p57
+    rationale: He forces belief because the principles need it, then loses the companion and puts the sulk down. The strain is recognizable and contained.
+  - dimension: character_development
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-19#p55-p57
+    rationale: He yields the plea and turns back to the plan. The reader sees obedience under pressure, not a new aim.
+  - dimension: character_revelation
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-19#p53-p57
+    rationale: Little about either brother is revised. The new detail is tactical. The cat is surplus on the surface, and Drizzt drops a plea he already knows will fail.
+  - dimension: worldbuilding
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-19#p47-p56
+    rationale: Lore's hypnotic tales, the memorized tunnels, the decree, and a surface fought by closing distance. The briefing is the reader's preparation.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-19#p49-p54
+    rationale: The drop from the unshown stroke of the figurine is an empty chair with a public answer. The decree settles the absence. Little stays hidden from the table.
+  - dimension: stakes
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-19#p56-p57
+    rationale: He names the greatest danger of his young life, and he will walk it without the panther. The cost is ahead of them.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-19#p47-p57
+    rationale: Swallowed cheers and a glare. The room is too intent for play.
+  - dimension: narrative_progression
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-19#p52-p57
+    rationale: The roster closes. A cleric replaces the wizard, and the point guard is cancelled. One preparation thread finishes.
+objective_metrics:
+  word_count: 546
+  dialogue_ratio_estimate: 0.35
+  beat_count: 3

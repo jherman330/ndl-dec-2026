@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/why-does-lloths-name-terrify-the-dead
+type: question
+work: references/homeland/work
+status: draft
+text: Why does Lloth's name terrify a matron who is already dead?
+events:
+- scene_id: references/homeland/design/scenes/it-was-house
+  state: introduced

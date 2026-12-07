@@ -1,0 +1,60 @@
+# Beats for one scene.
+id: references/homeland/design/beats/gelroos-hunett
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/gelroos-hunett
+status: draft
+beats:
+- id: references/homeland/design/beats/gelroos-hunett#1
+  order: 1
+  paragraph_start: 15
+  paragraph_end: 24
+  beat_type: arrival
+  function: Let her greet a man who is not there.
+  participants:
+  - Matron SiNafay Hun'ett
+  - Alton DeVir
+  - Masoj Hun'ett
+  action: The door opens before he reaches it. She enters without a flinch at the candle. Masoj trots in at her side, smug. She greets Gelroos from House Hun'ett and says it has been seventy-five years and more. Alton almost repeats the name, covers it, and asks if it has been so long. She invites him to the house. His chambers remain empty. He feels sick. She sees the look.
+  information: Fifth house, Masoj's mother, a partner in the conspiracy by the narration's phrase. A visit from a matron to a master outside the School of Lloth is rare. He has been hiding suspect articles.
+  emotional_change: Anxiety becomes sickness when the name is wrong.
+  tension_change: A formal greeting is already a test he is failing.
+  state_change: She is inside, and the name Gelroos has been spoken at him.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/gelroos-hunett#2
+  order: 2
+  paragraph_start: 25
+  paragraph_end: 37
+  beat_type: reveal
+  function: Replace the guess with a confession and a counter-confession.
+  participants:
+  - Matron SiNafay Hun'ett
+  - Alton DeVir
+  - Masoj Hun'ett
+  action: She casts. Her eyes widen. The suspicion is confirmed. She asks who he is, then draws the whip. He says Alton, of House DeVir, the only survivor, because a lie will not pass. She snarls that he killed Gelroos Hun'ett and took the mastership. He says he did not know the name and that Gelroos would have killed him. Masoj says he killed Gelroos, with the crossbow, on the night the house fell, and that the battle with Alton was the excuse. She reminds him that Gelroos was his brother. He damns the bones. Four years of service, and the brother would have barred Sorcere for Melee-Magthere.
+  information: The spell's result is confirmation, not a quoted thought. The whip is out before the name DeVir. The killer, in this room, is Masoj.
+  emotional_change: Doom, then the shock of the son's interruption.
+  tension_change: A sentence aimed at Alton turns onto Masoj.
+  state_change: Both crimes are spoken in front of her.
+  related_beats:
+  - references/homeland/design/beats/gelroos-hunett#1
+  confidence: observed
+- id: references/homeland/design/beats/gelroos-hunett#3
+  order: 3
+  paragraph_start: 38
+  paragraph_end: 42
+  beat_type: reversal
+  function: Turn a kinsman's murder into an adoption.
+  participants:
+  - Matron SiNafay Hun'ett
+  - Masoj Hun'ett
+  - Alton DeVir
+  action: She looks from son to imposter and smiles. He killed an enemy and forged a master in one move. Masoj says he was taught, through his teeth, unsure of punishment or praise. She realizes the timetable. He was a child. Alton asks if his life is forfeit. She says the life as Alton DeVir ended with the house. He remains the Faceless One, Gelroos Hun'ett. She can use his eyes on her son and her enemies.
+  information: The adoption is a use. His own name is the part she ends.
+  emotional_change: Masoj's dread becomes a clenched lesson. Alton's doom becomes a breath he can barely take.
+  tension_change: The whip's errand is canceled by a job.
+  state_change: He is a Hun'ett instrument under a dead man's name.
+  related_beats:
+  - references/homeland/design/beats/gelroos-hunett#2
+  confidence: observed

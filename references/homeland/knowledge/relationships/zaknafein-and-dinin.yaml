@@ -1,0 +1,15 @@
+# Relationship established in chapters 1 and 2.
+id: references/homeland/knowledge/relationships/zaknafein-and-dinin
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/zaknafein
+- references/homeland/knowledge/bios/characters/dinin
+claim: Zak does not believe Dinin's claim that a DeVir killed Nalfein.
+confidence: observed
+stance: belief
+learned_in: references/homeland/design/scenes/cleanup-of-house-devir
+sources:
+- references/homeland/source/chapter-02#p82-p83
+- references/homeland/design/scenes/cleanup-of-house-devir

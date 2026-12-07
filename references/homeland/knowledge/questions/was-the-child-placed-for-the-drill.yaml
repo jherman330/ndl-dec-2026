@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/was-the-child-placed-for-the-drill
+type: question
+work: references/homeland/work
+status: draft
+text: Was the child placed here for the drill?
+events:
+- scene_id: references/homeland/design/scenes/ch14-steal-the-child
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch14-of-no-consequence
+  state: partially_answered

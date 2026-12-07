@@ -1,0 +1,21 @@
+# Checkpoint for the Chapter 25 reader fields.
+id: references/homeland/runs/0151-enrich-scene-chapter-25
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-25
+status: completed
+inputs:
+  - references/homeland/source/chapter-25
+outputs:
+  - references/homeland/design/scenes/ch25-not-forgiven
+  - references/homeland/design/scenes/ch25-the-scrying-bowl
+  - references/homeland/design/scenes/ch25-which-has-changed
+  - references/homeland/design/scenes/ch25-child-killer
+  - references/homeland/design/scenes/ch25-i-kill-drow
+  - references/homeland/design/scenes/ch25-so-now-we-know
+  - references/homeland/design/scenes/ch25-my-son
+  - references/homeland/design/scenes/ch25-no-longer-alone
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: none
+next_action: Score the eight scenes.

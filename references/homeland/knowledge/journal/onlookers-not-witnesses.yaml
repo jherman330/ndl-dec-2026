@@ -1,0 +1,22 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/onlookers-not-witnesses
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/onlookers-not-witnesses
+status: draft
+changes:
+- subject: references/homeland/knowledge/articles/house-elimination
+  fact: Lights mark a raid of minor houses. No witnesses may survive, or the ruling council answers. Drizzt is corrected from witness to onlooker. Only the defending nobles may accuse, and only if any are left. No house is named.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-09#p1-p12
+  domain: world
+  before: A clean raid such as House DeVir's leaves an accuser more exposed than the killers. A discovered botched raid is extinguished. Public embarrassment turns the wheels of justice. No house is named.
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: The night seems wrong in his heart, and he cannot deny the excitement or the pleasure on the three faces with him. The perpetrators stay rumors.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-09#p13-p14
+  domain: characters

@@ -1,0 +1,15 @@
+# Relationship established in chapter 15. The tutelage under the order not to strike. Later files are unchanged.
+id: references/homeland/knowledge/relationships/masoj-and-drizzt-the-tutelage
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Masoj is the appointed tutor and calls weapon prowess useless beside the wizardly arts, which he names the dark side of magic. The rank sentence is damaged and is not repaired into a different order. He sees ways to eliminate Drizzt and judges them prudent. SiNafay's order holds. The killing is not done. Drizzt does not hear the leash. The six months are the best of his Academy stay, and he does not come to care for Masoj.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch15-dark-side-of-magic
+sources:
+- references/homeland/source/chapter-15#p1-p18
+- references/homeland/design/scenes/ch15-dark-side-of-magic

@@ -1,0 +1,16 @@
+# Relationship established in chapters 1 and 2.
+id: references/homeland/knowledge/relationships/malice-and-rizzen
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/malice
+- references/homeland/knowledge/bios/characters/rizzen
+claim: He is her present patron. She sends him to the fighting when he questions the birth.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/council-in-the-chapel
+sources:
+- references/homeland/source/chapter-01#p51
+- references/homeland/source/chapter-01#p58
+- references/homeland/design/scenes/council-in-the-chapel

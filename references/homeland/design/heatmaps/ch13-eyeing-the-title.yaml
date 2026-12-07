@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch13-eyeing-the-title
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch13-eyeing-the-title
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-13#p35-p38
+    rationale: A year in summary, then the tilt into the next melee. The reader feels duration and one political turn, not successive scenes.
+  - dimension: action_intensity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-13#p36-p37
+    rationale: Duels and stealth are reported as hours. No single pass is shown. Exertion is the climate, not the event.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-13#p37-p38
+    rationale: Pride is opposed by the title he took from a dead brother. A want to enjoy the compliments becomes a watch on his own place.
+  - dimension: emotional_intensity
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-13#p35-p37
+    rationale: Ambiguous truth, then pride curdling into wariness. One feeling changes Dinin's stance. The year itself stays cool.
+  - dimension: character_development
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-13#p35-p37
+    rationale: Drizzt chooses the blades over the question of truth. Dinin starts to fear the secondboy. The reader sees a brother's intention shift from pride to suspicion.
+  - dimension: character_revelation
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-13#p35-p38
+    rationale: One new reading of Dinin, pride turning into a watch on the title he took, and of Drizzt using the blades to set a question of truth aside.
+  - dimension: worldbuilding
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-13#p36-p37
+    rationale: Standard routines versus inventions, and the elderboy title's origin in an elimination. Mostly reminders. The reader is not given a new institution.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-13#p37-p37
+    rationale: The drop from the withheld war is this smaller perhaps. Whether he eyes the title is planted and not pressed. Masoj's plan leaves the page.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-13#p37-p37
+    rationale: The elderboy title, gained by a killing, is the concrete station in play. It is not taken. The reader feels it become vulnerable.
+  - dimension: humor_and_levity
+    value: 0
+    confidence: high
+    locator: references/homeland/source/chapter-13#p35-p38
+    rationale: No lightness. The summary does not joke about the offers or the title.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-13#p36-p38
+    rationale: A year passes and the next melee is framed as politics. The skill thread and the house thread move together one step.
+objective_metrics:
+  word_count: 409
+  dialogue_ratio_estimate: 0.0
+  beat_count: 4

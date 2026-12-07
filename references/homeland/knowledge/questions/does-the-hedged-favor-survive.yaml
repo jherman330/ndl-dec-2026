@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-the-hedged-favor-survive
+type: question
+work: references/homeland/work
+status: draft
+text: Does the hedged favor survive a war against a house that may also please Lloth?
+events:
+- scene_id: references/homeland/design/scenes/ch24-already-known
+  state: introduced

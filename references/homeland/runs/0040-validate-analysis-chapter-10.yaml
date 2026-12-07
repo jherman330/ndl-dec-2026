@@ -1,0 +1,22 @@
+# Checkpoint for chapter-10 / validate-analysis.
+id: references/homeland/runs/0040-validate-analysis-chapter-10
+type: run
+work: references/homeland/work
+skill: validate-analysis
+target: references/homeland/source/chapter-10
+status: completed
+inputs:
+  - references/homeland/evaluations/chapter-10
+  - references/homeland/design/scenes/ch10-this-farce
+  - references/homeland/design/heatmaps/ch10-this-farce
+  - references/homeland/design/scenes/ch10-finish-the-strike
+  - references/homeland/design/heatmaps/ch10-finish-the-strike
+  - references/homeland/design/scenes/ch10-never-strike-a-female
+  - references/homeland/design/heatmaps/ch10-never-strike-a-female
+  - references/homeland/design/scenes/ch10-do-not-send-him
+  - references/homeland/design/heatmaps/ch10-do-not-send-him
+outputs:
+  - references/homeland/evaluations/chapter-10
+prompt: .cursor/skills/validate-analysis/SKILL.md
+git_commit: none
+next_action: The next chapter was continued in the same sitting because chapters 10 through 13 were requested together.

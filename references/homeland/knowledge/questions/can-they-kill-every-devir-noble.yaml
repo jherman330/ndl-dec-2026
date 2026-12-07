@@ -9,3 +9,15 @@ events:
   state: introduced
 - scene_id: references/homeland/design/scenes/cleanup-of-house-devir
   state: partially_answered
+- scene_id: references/homeland/design/scenes/house-devir-is-no-more
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/the-hunett-bargain
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/get-the-acid
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/the-baenre-disk
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ninth-house-and-the-warning
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/no-cleric-at-my-call
+  state: reinforced

@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-acceptance-the-future-he-fears
+type: question
+work: references/homeland/work
+status: draft
+text: Is the acceptance a night's fatigue, or the future he is starting to fear?
+events:
+- scene_id: references/homeland/design/scenes/ch12-edge-leaving-my-hands
+  state: introduced

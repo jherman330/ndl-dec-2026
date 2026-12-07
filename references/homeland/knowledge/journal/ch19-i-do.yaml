@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch19-i-do
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch19-i-do
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He is not going to the surface. The Sorcere decree bars wizards. His story that a fireball killed several drow is not a death this scene shows.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-19#p33-p39
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/sinafay-hunett
+  fact: She has not ordered the deaths of Drizzt or Dinin.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-19#p43
+  domain: characters
+- subject: references/homeland/knowledge/articles/onyx-figurine
+  fact: Masoj shows the figurine as the means he will not explain. Drizzt is not in the room.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-19#p44-p46
+  domain: abilities
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: By his count the city has staged no surface raid in two decades. An unnamed sister of his went once.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-19#p32-p34
+  domain: knowledge

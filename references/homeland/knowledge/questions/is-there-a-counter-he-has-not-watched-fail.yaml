@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-there-a-counter-he-has-not-watched-fail
+type: question
+work: references/homeland/work
+status: draft
+text: Is there a counter Zak has not already watched fail from the same angle?
+events:
+- scene_id: references/homeland/design/scenes/the-parry-is-wrong
+  state: introduced

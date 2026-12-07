@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-04#p15-p15
   rationale: She rejects advice because she is matron. That confirms her, and Zak's partial obedience is a small separate choice.
+- dimension: character_revelation
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-04#p10-p19
+  rationale: Rizzen's concern reads as care and is his own survival if Briza inherits. Malice already knows that. Zak's snicker and the spies he sends after a refusal are a new reading of how he serves.
 - dimension: worldbuilding
   value: 5
   confidence: medium

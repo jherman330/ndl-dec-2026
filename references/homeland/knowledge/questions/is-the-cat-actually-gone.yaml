@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-cat-actually-gone
+type: question
+work: references/homeland/work
+status: draft
+text: Is the cat actually gone, or only gone from the rubble Masoj is using?
+events:
+- scene_id: references/homeland/design/scenes/ch28-they-will-heal
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch28-the-figurine-was-warm
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch29-for-zaknafein
+  state: resolved

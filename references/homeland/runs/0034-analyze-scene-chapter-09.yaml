@@ -1,0 +1,21 @@
+# Checkpoint for chapter-09 / analyze-scene.
+id: references/homeland/runs/0034-analyze-scene-chapter-09
+type: run
+work: references/homeland/work
+skill: analyze-scene
+target: references/homeland/source/chapter-09
+status: completed
+inputs:
+  - references/homeland/source/chapter-09
+outputs:
+  - references/homeland/design/scenes/onlookers-not-witnesses
+  - references/homeland/design/scenes/gelroos-hunett
+  - references/homeland/design/scenes/house-do-urden
+  - references/homeland/design/scenes/eyes-in-the-academy
+  - references/homeland/design/scenes/nineteen-years-inside
+  - references/homeland/design/scenes/half-of-these-carts
+  - references/homeland/design/scenes/orphans-of-house-freth
+  - references/homeland/design/scenes/drow-justice
+prompt: .cursor/skills/analyze-scene/SKILL.md
+git_commit: none
+next_action: Score the scenes.

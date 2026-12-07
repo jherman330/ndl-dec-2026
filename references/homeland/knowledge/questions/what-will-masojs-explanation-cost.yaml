@@ -1,0 +1,12 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-will-masojs-explanation-cost
+type: question
+work: references/homeland/work
+status: draft
+text: What will Masoj's explanation to his mother cost, now that the kill has been
+  missed and the suffering has been taken instead?
+events:
+- scene_id: references/homeland/design/scenes/ch23-bring-me-more
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch28-they-will-heal
+  state: resolved

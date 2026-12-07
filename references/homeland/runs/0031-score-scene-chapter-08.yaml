@@ -1,0 +1,22 @@
+# Checkpoint for chapter-08 / score-scene.
+id: references/homeland/runs/0031-score-scene-chapter-08
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-08
+status: completed
+inputs:
+  - references/homeland/source/chapter-08
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/the-parry-is-wrong
+  - references/homeland/design/heatmaps/we-think-alike
+  - references/homeland/design/heatmaps/died-at-the-hands-of-a-drow
+  - references/homeland/design/heatmaps/steal-that-smile
+  - references/homeland/design/heatmaps/show-her
+  - references/homeland/design/heatmaps/a-feint-within-a-feint
+  - references/homeland/design/heatmaps/not-the-point
+  - references/homeland/design/heatmaps/speak-less
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

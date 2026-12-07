@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-he-do-with-zaknafein
+type: question
+work: references/homeland/work
+status: draft
+text: What does he do with Zaknafein, now that the chapel has this night attached
+  to it?
+events:
+- scene_id: references/homeland/design/scenes/ch14-it-never-happened
+  state: introduced

@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch18-never-ask-me-again
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch18-never-ask-me-again
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-18#p18-p52
+    rationale: Report, laugh, refused scheme, resignation, and the table. The reader is moved through several turns before the floor ends it.
+  - dimension: action_intensity
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-18#p49-p51
+    rationale: The rise from a visit that never touches him is the table, the grab, and the floor. A brief clash replaces the talk, and the rest of the evening stays verbal.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-18#p34-p50
+    rationale: A lie told to Malice could cost his body, the true face could cost the house, and the thirty-year question costs him the floor. Pressure stays on him after the strategy is settled.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-18#p24-p52
+    rationale: Terror, a belly laugh, crestfallen ambition, and her open threat all change what he is allowed to want.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-18#p46-p52
+    rationale: He offers a clever war and a personal question. Both are reduced, and he sees the pawn's rank. The reader gets a correction, not a conversion.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-18#p46-p52
+    rationale: The laugh makes SiNafay easy to share. The table revises that. Irony is allowed, a personal claim on the old permission is not, and Alton sees the pawn's rank from the floor.
+  - dimension: worldbuilding
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-18#p26-p43
+    rationale: The Academy posting was a cover for spies, a male may not slight a matron, and an informant is lent by permission. Two facts the reader needs for the refusal.
+  - dimension: mystery_and_intrigue
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-18#p46-p50
+    rationale: Did she permit Gelroos thirty years ago? The question drives the last turn and is forbidden instead of answered.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-18#p36-p50
+    rationale: His body under Malice's hands, and Hun'ett's exposure if the mask fails, are concrete and close. The war itself is still a plan.
+  - dimension: humor_and_levity
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-18#p24-p32
+    rationale: She laughs from the belly at the irony, and laughs again at his terror of the wrong identity. The lightness is one real beat, and the table ends it.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-18#p41-p45
+    rationale: The double agent is pulled home. The next move is a feigned complaint, so the spy thread changes direction without starting the war.
+objective_metrics:
+  word_count: 874
+  dialogue_ratio_estimate: 0.55
+  beat_count: 4

@@ -1,0 +1,15 @@
+# Relationship established in chapter 13. The death is ordered and not shown. The later figurine file is unchanged.
+id: references/homeland/knowledge/relationships/alton-and-drizzt
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/alton
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Alton names the purple-eyed youth the first target, so the death will hurt Matron Malice, and promises Drizzt will never live to claim the prowess. Masoj forbids the harm and the approach. The death is not done. Two decades is Alton's round figure for the wait, not a count of Drizzt's age.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch13-you-will-not-harm-him
+sources:
+- references/homeland/source/chapter-13#p20-p27
+- references/homeland/design/scenes/ch13-you-will-not-harm-him

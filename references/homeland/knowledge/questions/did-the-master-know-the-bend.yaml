@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/did-the-master-know-the-bend
+type: question
+work: references/homeland/work
+status: draft
+text: Did the master know the cul-de-sac before the scream?
+events:
+- scene_id: references/homeland/design/scenes/ch14-of-no-consequence
+  state: introduced

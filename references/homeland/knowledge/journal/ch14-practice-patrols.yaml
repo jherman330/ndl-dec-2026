@@ -1,0 +1,43 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch14-practice-patrols
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch14-practice-patrols
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Ninth-year fighters are trusted outside the city. He leads ten students and Master Hatch'net. A doubled letter on his name is corruption, not another student. The class has lost three. Those three deaths are not shown. In three months they have seen one cave fisher, and it got away. A child's scream pulls him out of the order. He sprints with the scimitars leading.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-14#p1-p21
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/hatchnet
+  fact: He has warned that practice patrols meet real monsters. He scolds the student messenger, signals hook horrors, and is impressed when Drizzt solves the echo. Broken wording in the takedown is not repaired. He hates the thought of losing the point man and is already counting what the class would remember if that death looked stupid.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-14#p5-p21
+  domain: knowledge
+  before: He names a Do'Urden the champion and tells Dinin that elderboys should beware secondboys with such skills. The warning is spoken to Dinin, not to Drizzt.
+- subject: references/homeland/knowledge/bios/characters/berg-inyon
+  fact: He leads the other half of the class under Dinin. The princess alert is House Baenre. The body around the bend is not yet seen.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-14#p1-p16
+  domain: characters
+- subject: references/homeland/knowledge/bios/monsters/hook-horror
+  fact: The clacking is hook horrors. They hear better than other Underdark creatures. Darkness and darts are set aside. The first cut has to reach flesh through bone.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-14#p5-p16
+  domain: world
+- subject: references/homeland/knowledge/factions/house-baenre
+  fact: A student reports a missing princess of House Baenre. The report is the alert. She is not shown.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-14#p5-p16
+  domain: threads

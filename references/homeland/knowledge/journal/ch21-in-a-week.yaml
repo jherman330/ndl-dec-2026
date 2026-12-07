@@ -1,0 +1,29 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch21-in-a-week
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch21-in-a-week
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: Drizzt takes Dinin and Vierna's telling, that Zak helped bring down House DeVir and enjoys slaughtering drow who did not deserve it, as the man. The goddess in the next line is damaged and is not repaired.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-21#p77-p78
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Saving the child seems minor beside the raid. He doubts Lloth's notice and does not name the punishments he fears.
+  confidence: observed
+  stance: speculation
+  sources:
+  - references/homeland/source/chapter-21#p80-p84
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: Drizzt has decided to kill him in a week, at the gym. That death is not shown.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-21#p84-p85
+  domain: characters
+  before: They agree to the gym, as it once was, in a week. Each hides a thought of cutting the other down. Neither hears the match.

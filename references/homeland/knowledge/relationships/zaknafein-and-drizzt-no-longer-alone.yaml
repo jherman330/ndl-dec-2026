@@ -1,0 +1,15 @@
+# Relationship. He will not kill drow. The city, Zak says, will require it. They are not alone.
+id: references/homeland/knowledge/relationships/zaknafein-and-drizzt-no-longer-alone
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/zaknafein
+- references/homeland/knowledge/bios/characters/drizzt
+claim: The narration calls Zak the newfound father after the claim in the gym. He has no road out. Where would 1 go, Tho, and Th are not expanded into a route. Both are trapped. Drizzt declares he will not kill drow. Zak says that in Menzoberranzan he will, or be killed. They agree about the demon Lloth on lines whose quotation is broken and not patched. Drizzt catches the spinning scimitar and says that no longer would he be alone.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch25-no-longer-alone
+sources:
+- references/homeland/source/chapter-25#p83-p102
+- references/homeland/design/scenes/ch25-no-longer-alone

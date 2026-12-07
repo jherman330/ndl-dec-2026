@@ -1,0 +1,36 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/two-hands
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/two-hands
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: If Drizzt is to replace Nalfein, she wants Sorcere, with Rizzen teaching magic she calls limited. She concedes. The secondboy is a fighter. "Perhaps one day soon to be the weapon master" is sarcasm, not a settled station.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-06#p39-p66
+  domain: threads
+  before: She says the page prince years are over and he is secondboy. The rest of that privilege sentence is cut off and is not filled in. His gaze falls. She strikes him to the floor, forbids the servant act, and promises needles in his purple eyes.
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He has never been told a profession or the name Sorcere until this room. He catches ten coins on the attempt the room is watching. Zak says he needed a dozen tries for ten.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-06#p45-p64
+  domain: abilities
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He was once her proclaimed husband and often her lover since, spared on more than a dozen occasions. His contempt for the Spider Queen has put the house in trouble. The narration calls him the finest weapon master in the city.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-06#p51
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/rizzen
+  fact: Everyone, down to the slaves, knows Drizzt is not his child. The paragraph names no father.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-06#p68
+  domain: knowledge

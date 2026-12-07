@@ -15,6 +15,19 @@
     "setup_id": { "type": "string" },
     "payoff_id": { "type": "string" },
     "scene_ids": { "type": "array", "items": { "type": "string" } },
-    "bio_ids": { "type": "array", "items": { "type": "string" } }
+    "bio_ids": { "type": "array", "items": { "type": "string" } },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["scene_id", "statement", "stance"],
+        "properties": {
+          "scene_id": { "type": "string" },
+          "statement": { "type": "string", "minLength": 1 },
+          "stance": { "enum": ["fact", "belief", "intention", "speculation", "contradicted"] }
+        }
+      }
+    }
   }
 }

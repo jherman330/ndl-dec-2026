@@ -1,0 +1,15 @@
+# Relationship established in chapter 17. The welcome. The earlier fight file is unchanged.
+id: references/homeland/knowledge/relationships/maya-and-drizzt-homecoming
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/maya
+- references/homeland/knowledge/bios/characters/drizzt
+claim: She greets the prince, cites the highest honors, and chuckles that she is glad he avoided becoming drider food. His glare takes the smile. The sisters know Vierna's punishment and Malice's scolding. She asks why he could not enjoy the ceremony. Shame, she says, would have hit the whole house. The bow pleases her. He is not made a drider.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch17-so-i-am-home
+sources:
+- references/homeland/source/chapter-17#p1-p19
+- references/homeland/design/scenes/ch17-so-i-am-home

@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch13-unscathed
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch13-unscathed
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-13#p60-p70
+    rationale: The drop from the melee's turns is a decade told as results and a calendar. The reader moves through years without a dramatized reversal until the last sentence withdraws the promise.
+  - dimension: action_intensity
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-13#p61-p62
+    rationale: The drop from the wire and the poles is a list of victories. Later melees are outcomes without the blows. Exertion is asserted. The reader does not watch it.
+  - dimension: dramatic_tension
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-13#p61-p70
+    rationale: Conspiracies and a promise are opposed by battles that will not stay brushable. A want to remain untouched is visibly failing. No single crisis is staged.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-13#p60-p70
+    rationale: The blades become the only friends, and the promise to stay unpoisoned is already heating up. Feeling frames the calendar. It does not replace it.
+  - dimension: character_development
+    value: 7
+    confidence: medium
+    locator: references/homeland/source/chapter-13#p68-p70
+    rationale: He promises immunity inside the skill, and the narrator begins to take it back. The reader sees a belief set and already cracking, without the scene that will break it.
+  - dimension: character_revelation
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-13#p60-p70
+    rationale: The scimitars as his only friends, and the promise to stay unscathed already heating, are one new reading of the shelter he is building inside the decade.
+  - dimension: worldbuilding
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-13#p62-p68
+    rationale: The rise from one wire is the school's clock. Ten, thirty, and fifty years, the starting ages, and the fighter's sequence through the priestess months. Teaching that calendar is most of the scene.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-13#p70-p70
+    rationale: The situations he cannot brush away are withheld. One question opens at the exit. It does not drive the curriculum.
+  - dimension: stakes
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-13#p68-p70
+    rationale: His heart against the lies, over years. The cost is real and not a single immediate death. The reader feels a long risk rather than a blade.
+  - dimension: humor_and_levity
+    value: 0
+    confidence: high
+    locator: references/homeland/source/chapter-13#p60-p70
+    rationale: No lightness. The wins and the timetable are told straight.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-13#p62-p70
+    rationale: The decade's shape is fixed and the insulation fails in advance. The reader feels the Academy point past padded poles, without being shown the next battle.
+objective_metrics:
+  word_count: 525
+  dialogue_ratio_estimate: 0.0
+  beat_count: 4

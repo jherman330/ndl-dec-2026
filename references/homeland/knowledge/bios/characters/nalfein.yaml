@@ -1,0 +1,91 @@
+# Biography drawn from chapters 1, 2, and 18. Nalfein Do'Urden.
+id: references/homeland/knowledge/bios/characters/nalfein
+type: bio
+work: references/homeland/work
+name: Nalfein Do'Urden
+kind: character
+status: draft
+motivation: He wants no more brothers between him and the rank he has.
+abilities:
+- Wizard.
+- Commands the brigade practiced in wizardry.
+limitations:
+- He turns his back when Dinin cries an alert.
+facts:
+- statement: He is elderboy and stands with Zaknafein in favoring the sacrifice, because he does not want another rival.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/council-in-the-chapel
+  sources:
+  - references/homeland/source/chapter-01#p55
+  - references/homeland/design/scenes/council-in-the-chapel
+- statement: During the raid he says two score of DeVir soldiers have changed sides and calls Do'Urden the ninth house.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/dinin-kills-nalfein
+  sources:
+  - references/homeland/source/chapter-02#p56-p57
+  - references/homeland/design/scenes/dinin-kills-nalfein
+- statement: Dinin's sword enters his spine. The heat leaves his eyes.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/dinin-kills-nalfein
+  sources:
+  - references/homeland/source/chapter-02#p59
+  - references/homeland/design/scenes/dinin-kills-nalfein
+- statement: Vierna says the house holds his wizard's staff and has no wizard worthy to wield it. She offers it to the spy. Her clause that he died in the victory over DeVir is not a death this chapter shows.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-eyes-and-ears
+  sources:
+  - references/homeland/source/chapter-18#p13
+  - references/homeland/design/scenes/ch18-eyes-and-ears
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: Zak tells Drizzt there was an older brother, Nalfein, a wizard of considerable power, killed in battle the night Drizzt drew breath, at the hands of a drow. This scene does not show that death and does not name the killer. A guess of war with another city is not confirmed. A broken "I . ." is not a confession of the hand.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/died-at-the-hands-of-a-drow
+  sources:
+  - references/homeland/source/chapter-08#p42-p49
+  - references/homeland/design/scenes/died-at-the-hands-of-a-drow
+# Appended from chapter 10. Existing claims above are unchanged.
+- statement: Malice's account is that he and Briza became nobles when Matron Vartha died, nearly four centuries before this test. This chapter does not show that death, and it does not retell his own.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-this-farce
+  sources:
+  - references/homeland/source/chapter-10#p4-p12
+  - references/homeland/design/scenes/ch10-this-farce
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: Vierna says that on the night of the DeVir battle Dinin became elderboy by putting his sword into Nalfein's back, and that the act is too old to punish. She knows because they were melded. This scene does not show that death. Drizzt had known only that another drow killed him.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-it-never-happened
+  sources:
+  - references/homeland/source/chapter-14#p98-p110
+  - references/homeland/design/scenes/ch14-it-never-happened
+- statement: In the chapel a doubled mark damages the wording of a past disobedience. It is not a second event. Drizzt hears Nalfein in it. Malice knew, and she did nothing. The death is not replayed.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch17-ninth-house
+  sources:
+  - references/homeland/source/chapter-17#p71-p87
+  - references/homeland/design/scenes/ch17-ninth-house
+
+# Appended from chapters 24 and 25. Existing claims above are unchanged.
+- statement: Zak treats the killing as something Drizzt already knows, and offers Dinin's suspicion that another secondboy may follow the same course. The suspicion is not a plan Drizzt holds. The death is not replayed.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-the-gym-awaits
+  sources:
+  - references/homeland/source/chapter-24#p78-p85
+  - references/homeland/design/scenes/ch24-the-gym-awaits
+- statement: Briza's correction says he is dead, inside a count of children that is not straightened and is not a family tree. Viema is not rewritten. The lines do not name Drizzt as Zaknafein's. The death is not staged again.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch24-it-is-our-way
+  sources:
+  - references/homeland/source/chapter-24#p98-p104
+  - references/homeland/design/scenes/ch24-it-is-our-way

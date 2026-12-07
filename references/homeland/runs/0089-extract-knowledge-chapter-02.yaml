@@ -1,0 +1,18 @@
+# Checkpoint for Chapter 2 knowledge.
+id: references/homeland/runs/0089-extract-knowledge-chapter-02
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-02
+status: completed
+inputs:
+  - references/homeland/source/chapter-02
+outputs:
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/ginafae
+  - references/homeland/knowledge/bios/characters/alton
+  - references/homeland/knowledge/journal/the-knife-stayed
+  - references/homeland/knowledge/journal/zaknafein-asks-the-city
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Track threads for chapters 1 and 2.

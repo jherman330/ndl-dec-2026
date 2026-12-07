@@ -1,0 +1,29 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch19-the-cat-stays
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch19-the-cat-stays
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/hatchnet
+  fact: The chosen raiders spend the week in a Melee-Magthere barrack on his elven tales and Dinin's route.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-19#p47
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: The reason spoken at the table is the Sorcere decree. He waits in the city. A cleric of Arach-Tinilith goes instead. Hun'ett's private refusal is not said here.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-19#p51-p52
+  domain: characters
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: The cat belongs to Masoj, so the cat stays. Dinin says a point guard is unnecessary.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-19#p54-p56
+  domain: characters
+  before: A week ago Dinin put the cat at the point and ended Masoj's claim by answering that Masoj was his.

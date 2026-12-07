@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-doom-the-boy-or-the-house
+type: question
+work: references/homeland/work
+status: draft
+text: Is the doom a reading of the boy, or of the house he is about to enter?
+events:
+- scene_id: references/homeland/design/scenes/ch11-extension-of-his-rage
+  state: introduced

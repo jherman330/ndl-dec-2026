@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-blow-land-for-her-thought
+type: question
+work: references/homeland/work
+status: draft
+text: Will the next blow land for a thought he did not speak?
+events:
+- scene_id: references/homeland/design/scenes/what-more-could-he-become
+  state: partially_answered

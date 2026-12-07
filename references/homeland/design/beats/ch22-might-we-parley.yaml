@@ -1,0 +1,113 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch22-might-we-parley
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch22-might-we-parley
+status: draft
+beats:
+- id: references/homeland/design/beats/ch22-might-we-parley#1
+  order: 1
+  paragraph_start: 20
+  paragraph_end: 21
+  beat_type: reflection
+  function: Make the point a solitude the war party can hide inside.
+  participants:
+  - Drizzt Do'Urden
+  - Guenhwyvar
+  action: Beyond the familiar tunnels, Drizzt is gladder for the cat. He stops at the far end of a wide way and listens and looks back along the trails. More than forty drow are coming, arrayed and agitated, and he detects no sound and no motion in the shadows. A broken "mo. tion" is the word motion. He looks at Guenhwyvar waiting by his side and starts again. The hot presence at his back is the only thing that disproves the feeling that he and the cat are quite alone. The city's saying, that no one is as alone as the point of a drow patrol, is one he has come to understand in the last few months.
+  information: The patrol's silence is complete to the point's senses. The companionship is the cat, and the army is an intangible heat.
+  emotional_change: Gladness for the cat sits inside a practiced loneliness.
+  tension_change: Safety in silence becomes the knowledge that the silence is armed.
+  state_change: Drizzt and Guenhwyvar are ahead of a war party they cannot perceive except as heat.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch22-might-we-parley#2
+  order: 2
+  paragraph_start: 22
+  paragraph_end: 27
+  beat_type: reveal
+  function: Turn a vibration in the stone into a shared approach.
+  participants:
+  - Drizzt Do'Urden
+  - Dinin Do'Urden
+  - Guenhwyvar
+  action: Near the end of the day, pressed to a wall at an intersection, Drizzt feels a subtle vibration, then again, then again, and knows it as a pick or a hammer. He flashes a magically heated sheet, leather on one side, bright to infravision on the other. Dinin comes up. Drizzt signals "Hammer" at the wall. Dinin presses the stone and nods. Dinin's hands ask fifty yards. Drizzt confirms less than one hundred. A stray mark after "asked" is left as the question. Dinin flashes get-ready into the gloom and moves with Drizzt and the cat around the intersection toward the tapping.
+  information: The miners are close enough to feel, under one hundred yards, and the patrol has a ready-signal. The sheet is standard gear for both brothers.
+  emotional_change: Solitude tightens into caution at a wall.
+  tension_change: A march becomes a contact.
+  state_change: The point and the patrol leader are together, moving on the hammer.
+  related_beats:
+  - references/homeland/design/beats/ch22-might-we-parley#1
+  confidence: observed
+- id: references/homeland/design/beats/ch22-might-we-parley#3
+  order: 3
+  paragraph_start: 28
+  paragraph_end: 30
+  beat_type: recognition
+  function: Show the guards as stone-kin and send Dinin back to plan.
+  participants:
+  - Drizzt Do'Urden
+  - Dinin Do'Urden
+  - Guenhwyvar
+  - svirfnebli guards
+  action: Drizzt looks on svirfnebli for the first time. Guards stand barely twenty feet away, chest-high, hairless, skin akin to the stone in texture and in heat radiation, eyes glowing the red of infravision. That glow reminds both brothers that deep gnomes are as home in the dark as drow are. They duck behind an outcropping. Dinin passes the alert back until the party knows. He peeks low. The tunnel goes another thirty feet past the guards, around a slight bend, into a larger chamber he cannot see clearly. Heat of work and a cluster of bodies spill into the corridor. He signals again, tells Drizzt to stay with the cat, and darts back to plan with the other leaders.
+  information: The gnomes see by infravision. The work chamber is occupied and glowing. Drizzt is posted at the front alone with Guenhwyvar while the plan is made.
+  emotional_change: First sight is prudently fear, not the wickedness Dinin promised.
+  tension_change: A sound becomes an enemy who can see them back.
+  state_change: The patrol is alerted and hidden. Drizzt is ordered to hold.
+  related_beats:
+  - references/homeland/design/beats/ch22-might-we-parley#2
+  confidence: observed
+- id: references/homeland/design/beats/ch22-might-we-parley#4
+  order: 4
+  paragraph_start: 31
+  paragraph_end: 31
+  beat_type: setup
+  function: Offer Masoj a private shot and take it away.
+  participants:
+  - Masoj Hun'ett
+  - Dinin Do'Urden
+  - Drizzt Do'Urden
+  action: A few places back, Masoj notes Dinin's movement and wonders if the moment to deal with Drizzt has come. If the patrol were discovered with Drizzt alone up front, could the wizard secretly blast him? Other drow come up beside the plotting wizard. The opportunity, if it was truly there, passes. Dinin returns from the back of the line and heads forward to his brother.
+  information: The blast is a wish Masoj does not get to cast. Discovery of the patrol is the condition he needs, and it does not happen. No spell is thrown.
+  emotional_change: A private hope rises and is crowded out.
+  tension_change: The front is briefly a killing ground, then a staffed line again.
+  state_change: Masoj is still in the line, still looking for the chance, and Dinin is going back to Drizzt.
+  related_beats:
+  - references/homeland/design/beats/ch22-as-wicked-as-surface-elves#4
+  confidence: observed
+- id: references/homeland/design/beats/ch22-might-we-parley#5
+  order: 5
+  paragraph_start: 32
+  paragraph_end: 33
+  beat_type: decision
+  function: Let the parley be asked and then declared forgotten.
+  participants:
+  - Dinin Do'Urden
+  - Drizzt Do'Urden
+  action: Dinin signals that the chamber has many exits and that the other patrols are moving into position. Drizzt's hands ask if they might parley, almost subconsciously, and then, because he has already plunged in, whether the gnomes can be sent away without conflict. He recognizes the expression on Dinin's face. Dinin grabs the piwafwi, pulls him too close to the scowl, whispers that he will forget the question, and drops him back to the stone. The issue is closed.
+  information: The encirclement is already moving. The parley is a hand-sign, not a speech to the gnomes. Dinin's answer is a promise to erase the question, not an argument.
+  emotional_change: A subconscious plea meets a terrible scowl and a manhandling.
+  tension_change: A last diplomatic opening is pinched shut.
+  state_change: Parley is off the table. Drizzt has been put back in place.
+  related_beats:
+  - references/homeland/design/beats/ch22-might-we-parley#3
+  confidence: observed
+- id: references/homeland/design/beats/ch22-might-we-parley#6
+  order: 6
+  paragraph_start: 34
+  paragraph_end: 36
+  beat_type: setup
+  function: Assign the opening blow to the doubter and bring the signal in on top of it.
+  participants:
+  - Dinin Do'Urden
+  - Drizzt Do'Urden
+  - Guenhwyvar
+  action: Dinin signals the start of the fight. On the sign from behind, Drizzt is to darken the corridor, rush the guards, and get to the gnome leader, the key to their strength with the stone. Drizzt does not fully understand the gnomish power hinted at. The instructions seem simple and somewhat suicidal. He may take the cat if the cat will go. The patrol will be beside him in moments. The remaining groups will come in from the other passages. Printed "corne" and "carne" are the discernible come and came. Guenhwyvar nuzzles in, ready. That comforts him when Dinin leaves him alone at the front again. Seconds later the attack signal comes. He shakes his head. He cannot believe how fast the warriors found their positions.
+  information: The leader is the objective because of the stone. Darkness is Drizzt's opening tool. The other passages are already part of the plan. The cat volunteers by nuzzling.
+  emotional_change: The closed question leaves him unbelieving at the speed, with the cat as the comfort.
+  tension_change: A plan becomes an imminent charge.
+  state_change: Drizzt is ordered to open the battle and to reach the gnome leader. The signal has been given.
+  related_beats:
+  - references/homeland/design/beats/ch22-might-we-parley#5
+  confidence: observed

@@ -1,0 +1,18 @@
+# Checkpoint for chapter-16 / segment-chapter.
+id: references/homeland/runs/0061-segment-chapter-chapter-16
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-16
+status: completed
+inputs:
+  - references/homeland/source/chapter-16
+outputs:
+  - references/homeland/design/scenes/ch16-ceremony-of-graduation
+  - references/homeland/design/scenes/ch16-sacrilege
+  - references/homeland/design/scenes/ch16-behold-a-drider
+  - references/homeland/design/scenes/ch16-goodbye-little-brother
+  - references/homeland/design/scenes/ch16-to-become-a-drider
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because chapters 14 through 17 were requested together.

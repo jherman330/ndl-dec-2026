@@ -1,0 +1,15 @@
+# Relationship established in chapter 4.
+id: references/homeland/knowledge/relationships/baenre-and-methil
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/matron-baenre
+- references/homeland/knowledge/bios/monsters/methil
+claim: She calls him a friend, uses the thought he hears, admits the advantage, and sends him out. Malice is not told what was taken.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/methil-in-the-chapel
+sources:
+- references/homeland/source/chapter-04#p37-p40
+- references/homeland/design/scenes/methil-in-the-chapel

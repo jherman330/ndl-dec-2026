@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/did-the-leap-put-guenhwyvar-in-the-blast
+type: question
+work: references/homeland/work
+status: draft
+text: Did the leap put Guenhwyvar inside the blast?
+events:
+- scene_id: references/homeland/design/scenes/ch28-the-broken-wand
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch28-the-figurine-was-warm
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch29-for-zaknafein
+  state: resolved

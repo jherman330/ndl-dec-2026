@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 14 birth-night telling. Presence, not quality.
+id: references/homeland/design/heatmaps/ch14-it-never-happened
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch14-it-never-happened
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-14#p78-p126
+    rationale: Warning, elimination, chapel, meld, sword, and the closing denial come in sequence. Each horror is given a beat of argument, so the reveals move and also dwell.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-14#p77-p126
+    rationale: Vierna has already ordered the weapons away, which is why action falls from the standoff. The scene is talk, a shut door, and a man who wants to leave and may not.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-14#p111-p118
+    rationale: A vague war sits over the room, and speaking against the religion would give Dinin the females. The pressure is social and mortal, not a blade still in hand.
+  - dimension: emotional_intensity
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-14#p87-p116
+    rationale: Confusion, the failure of a hope about his family, nausea at the sword, and a disgust that almost welcomes the floor dominate the listening. Their pride makes his reaction the scene's center.
+  - dimension: character_development
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-14#p87-p118
+    rationale: He loses the belief that his house was above this murder and that Zak killed only in self-defense. He also learns to keep the charge against Lloth unspoken because Dinin wants him dead. What he will risk saying has changed.
+  - dimension: character_revelation
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-14#p87-p126
+    rationale: The reader already watched the raid and the knife. What changes is the reading of Drizzt, who had hoped the house stood above it, and of the siblings who boast the blank page.
+  - dimension: worldbuilding
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-14#p90-p108
+    rationale: Rank insults give way to the birth-night laws, which is why the world's rules thicken after the standoff. A clean elimination never happened, a meld carries knowledge, and a third living son is promised to Lloth. Those rules are the content of the telling.
+  - dimension: mystery_and_intrigue
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-14#p80-p108
+    rationale: The standoff withheld a confession about the child. Her warning opens the DeVir night instead, which is why revelation takes over the scene. Each answer raises the next question until Dinin closes with the official lie. Who would still seek vengeance stays vague.
+  - dimension: stakes
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-14#p103-p111
+    rationale: The past stake was his own promised life, paid with Nalfein. The present stake is a war rumor plus the priestesses if the brothers strike. Identity and station are on the table even though no one dies in the room.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-14#p83-p121
+    rationale: Her laugh at wrongful, his laugh at the child, and the wicked laugh at a true warrior are brief and cruel. They prick the revelations. They do not lighten them.
+  - dimension: narrative_progression
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-14#p85-p108
+    rationale: The standoff was family rank. The meld and the sword in Nalfein's back rewrite the life he thought he had, which is why the story moves farther here than in the room's duel. His ignorance of the house ends. The war itself does not begin.
+objective_metrics:
+  word_count: 1012
+  dialogue_ratio_estimate: 0.62
+  beat_count: 4

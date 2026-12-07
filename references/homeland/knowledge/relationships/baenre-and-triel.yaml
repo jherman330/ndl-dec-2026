@@ -1,0 +1,15 @@
+# Relationship established in chapter 4.
+id: references/homeland/knowledge/relationships/baenre-and-triel
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/matron-baenre
+- references/homeland/knowledge/bios/characters/triel
+claim: The narration says everybody knew Triel is Baenre's daughter and Matron Mistress of the Academy. The audience never says the name.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/methil-in-the-chapel
+sources:
+- references/homeland/source/chapter-04#p34
+- references/homeland/design/scenes/methil-in-the-chapel

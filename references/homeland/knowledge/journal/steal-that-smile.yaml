@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/steal-that-smile
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/steal-that-smile
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: By the third year, at nineteen, he holds for hours and often takes the offensive. Laughter and adamantite together are new in Zak's memory.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-08#p51-p54
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He thinks the Academy's masters would be hard put to stalemate Drizzt even in the first year. The theft of the smile is his forecast, not a scene of the Academy.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-08#p54-p55
+  domain: knowledge

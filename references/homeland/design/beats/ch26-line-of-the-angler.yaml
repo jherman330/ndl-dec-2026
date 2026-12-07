@@ -1,0 +1,40 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch26-line-of-the-angler
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch26-line-of-the-angler
+status: draft
+beats:
+- id: references/homeland/design/beats/ch26-line-of-the-angler#1
+  order: 1
+  paragraph_start: 15
+  paragraph_end: 17
+  beat_type: reversal
+  function: Turn the leaning wall into the angler's line.
+  participants:
+  - Drizzt Do'Urden
+  - cave fisher
+  action: He rolls against the wall without noticing, still lost in the maze of his future, and only then feels that his back is not on stone. The leap fails. His feet leave the ground and he lands in the same hold. Both hands, reaching behind his neck, stick to the translucent cord. He knows the folly. Tugging will not free him from the line of the angler of the Underdark, a cave fisher.
+  information: The narration gives the creature both names. The cord is translucent. Hands, back, and line are one hold.
+  emotional_change: Abstraction breaks into alarm, then into the knowledge of the mistake.
+  tension_change: A private argument becomes a physical capture.
+  state_change: He is stuck to the filament, hands included.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch26-line-of-the-angler#2
+  order: 2
+  paragraph_start: 18
+  paragraph_end: 19
+  beat_type: loss
+  function: Take the blades out of reach by leaving them sheathed.
+  participants:
+  - Drizzt Do'Urden
+  - cave fisher
+  action: A damaged cry is his self-scolding and is not restored to a word. He knows he should have suspected a fisher and should not have reached with bare hands. He looks down at the hilts, useless in the sheaths, while the cave fisher reels him up the wall toward the waiting maw.
+  information: The scolding's wording is refused. The usable facts are the bare-hand mistake, the sheathed scimitars, and the upward reel.
+  emotional_change: Alarm settles into the helplessness of watching his own hilts.
+  tension_change: The capture acquires a destination, the maw.
+  state_change: He is off the ground and being reeled in, still armed only in theory.
+  related_beats:
+  - references/homeland/design/beats/ch26-line-of-the-angler#1
+  confidence: observed

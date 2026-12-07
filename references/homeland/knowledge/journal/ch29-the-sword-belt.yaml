@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch29-the-sword-belt
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch29-the-sword-belt
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Narbondel's light is general and the drow day is beginning. He rolls wide of House Hun'ett, meets no further enemy, and enters the Do'Urden compound. The house is strangely quiet. At the gym door he wants to propose the Underdark trails and remembers that the heat drained from Zaknafein's face when he asked why Zak stayed. He does not have the answer beyond that draining. The gym's next words are the damaged Tho quiet, not restored. The bed is empty. He reasons that Malice sent Zak out to search for him, then drops a guess of a magical night attack because the soldiers would have known. The compound's calm is split as se. rene and is not rejoined. The sword belt has no blood, and the clasp is neatly unbuckled. He puts the belt back and slings the pouch across his neck. The pouch's contents are not shown. Zak's death is not shown.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-29#p5-p17
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He is not in the gym or the bed. The sword belt is still beside the bed, unbloodied, clasp neatly unbuckled. No enemy tore it away. The search story and the night-attack story are Drizzt's guesses, and the attack guess is dropped. This scene does not show a body.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-29#p9-p17
+  domain: characters
+- subject: references/homeland/knowledge/locations/narbondel
+  fact: Its light is general, and the drow day is beginning. The narration sets the drow daytime, inside the city's darkness, as more dangerous than the night.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-29#p5
+  domain: locations

@@ -1,0 +1,50 @@
+# Checkpoint for Chapter 14 knowledge.
+id: references/homeland/runs/0211-extract-knowledge-chapter-14
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-14
+status: completed
+inputs:
+  - references/homeland/source/chapter-14
+  - references/homeland/design/scenes/ch14-practice-patrols
+  - references/homeland/design/scenes/ch14-steal-the-child
+  - references/homeland/design/scenes/ch14-of-no-consequence
+  - references/homeland/design/scenes/ch14-learn-your-place
+  - references/homeland/design/scenes/ch14-it-never-happened
+outputs:
+  - references/homeland/knowledge/bios/monsters/hook-horror
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/hatchnet
+  - references/homeland/knowledge/bios/characters/berg-inyon
+  - references/homeland/knowledge/bios/characters/dinin
+  - references/homeland/knowledge/bios/characters/zaknafein
+  - references/homeland/knowledge/bios/characters/vierna
+  - references/homeland/knowledge/bios/characters/malice
+  - references/homeland/knowledge/bios/characters/briza
+  - references/homeland/knowledge/bios/characters/maya
+  - references/homeland/knowledge/bios/characters/nalfein
+  - references/homeland/knowledge/factions/house-baenre
+  - references/homeland/knowledge/factions/house-do-urden
+  - references/homeland/knowledge/factions/house-devir
+  - references/homeland/knowledge/articles/house-elimination
+  - references/homeland/knowledge/articles/lloth
+  - references/homeland/knowledge/articles/the-meld
+  - references/homeland/knowledge/articles/drow-innate-power
+  - references/homeland/knowledge/locations/tier-breche
+  - references/homeland/knowledge/locations/menzoberranzan
+  - references/homeland/knowledge/relationships/hatchnet-and-drizzt-the-lesson
+  - references/homeland/knowledge/relationships/dinin-and-drizzt-the-tongue
+  - references/homeland/knowledge/relationships/dinin-and-drizzt-learn-your-place
+  - references/homeland/knowledge/relationships/vierna-and-drizzt-it-never-happened
+  - references/homeland/knowledge/relationships/drizzt-and-zaknafein-the-chapel
+  - references/homeland/knowledge/relationships/berg-inyon-and-drizzt-the-ledge
+  - references/homeland/knowledge/relationships/drizzt-and-nalfein-the-sword
+  - references/homeland/knowledge/journal/ch14-practice-patrols
+  - references/homeland/knowledge/journal/ch14-steal-the-child
+  - references/homeland/knowledge/journal/ch14-of-no-consequence
+  - references/homeland/knowledge/journal/ch14-learn-your-place
+  - references/homeland/knowledge/journal/ch14-it-never-happened
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

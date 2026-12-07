@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-priestesses-satisfy-him
+type: question
+work: references/homeland/work
+status: draft
+text: Will the priestesses still satisfy him once Masoj's kill is underway?
+events:
+- scene_id: references/homeland/design/scenes/ch21-foolish-devir
+  state: introduced

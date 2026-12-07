@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch25-which-has-changed
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch25-which-has-changed
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He steps onto Zaknafein's training floor for the first time in more than a decade and feels he has come home. He keeps a brief sparkle of innocence from being a student here. Zak's face has a perpetual scowl where the smile used to be. He asks aloud which has changed, Zaknafein, the memories, or the perceptions. The question is split across two paragraphs. Zak seems not to hear it. The protest of the mockery spells the name Dnzzt. That spelling is not a second person. He draws his scimitars. He knew before he came that there would be no rules this time. The weapons are the ones each prefers. A hope that Zak is the father is not spoken in the question and is not upgraded.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-25#p24-p32
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He enters with nothing familiar in his face. He does not seem to hear the question. He greets the young hero and the warrior with exploits beyond his years, and continues with the one who killed the hook horrors. The swords are out. The hook horrors are his item in the mockery. He does not say what they prove. A hope that he is the father is not spoken here and is not upgraded.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-25#p24-p32
+  domain: characters

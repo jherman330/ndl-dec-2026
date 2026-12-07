@@ -9,3 +9,5 @@ events:
   state: introduced
 - scene_id: references/homeland/design/scenes/daylight-in-the-chapel
   state: partially_answered
+- scene_id: references/homeland/design/scenes/house-devir-is-no-more
+  state: partially_answered

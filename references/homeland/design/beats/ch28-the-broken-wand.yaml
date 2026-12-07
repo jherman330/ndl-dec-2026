@@ -1,0 +1,79 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch28-the-broken-wand
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch28-the-broken-wand
+status: draft
+beats:
+- id: references/homeland/design/beats/ch28-the-broken-wand#1
+  order: 1
+  paragraph_start: 40
+  paragraph_end: 41
+  beat_type: decision
+  function: Choose the fight with the wand as the farther threat.
+  participants:
+  - Drizzt Do'Urden
+  - Masoj Hun'ett
+  - Alton DeVir
+  action: Drizzt growls that Guenhwyvar is free. The scimitars come out. He has never really fought a wizard, let alone two, and he remembers the sting of their spells. Masoj has already begun to cast. Alton, out of quick reach and pointing the slender wand, is the greater concern. Drizzt has not yet decided a course.
+  information: The freedom claim is his growl, set against Masoj's ownership scream. The sting is memory, not a spell landing in this beat. The indecision is explicit.
+  emotional_change: The refused bargain hardens into a growl.
+  tension_change: Talk is over. Two spells are ahead of the blades.
+  state_change: Both scimitars are drawn. The course is still unchosen.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch28-the-broken-wand#2
+  order: 2
+  paragraph_start: 42
+  paragraph_end: 45
+  beat_type: pursuit
+  function: Let the cat take the far wizard and send Drizzt into an image.
+  participants:
+  - Guenhwyvar
+  - Masoj Hun'ett
+  - Alton DeVir
+  - Drizzt Do'Urden
+  action: Before Drizzt chooses, smoke engulfs Masoj and the spell breaks. Guenhwyvar is back. Alton is beyond Drizzt's reach and not beyond the panther's. The cat launches, takes a mighty bolt in the chest, and still slams the faceless wizard off the back of the mound. The flash, called a lightning bolt in the next clause, stuns Drizzt. He pursues Masoj hoping the cat survived, comes face to face with him casting again, and barrels in with the scimitars leading. He slips through the image of his opponent.
+  information: The return is the cat's, not a new command spoken here. One bolt is not enough to stop the leap. The man he hits is a projection.
+  emotional_change: Shock replaces the unfinished choice. Hope for the cat is carried into the charge.
+  tension_change: A preparing spell becomes a miss, then a second miss against an image.
+  state_change: Masoj's cast is disrupted. Alton is off the mound. Drizzt has passed through an image.
+  related_beats:
+  - references/homeland/design/beats/ch28-the-broken-wand#1
+  confidence: observed
+- id: references/homeland/design/beats/ch28-the-broken-wand#3
+  order: 3
+  paragraph_start: 46
+  paragraph_end: 51
+  beat_type: confrontation
+  function: Show the real wizard standing where the image was not.
+  participants:
+  - Drizzt Do'Urden
+  - Masoj Hun'ett
+  action: Drizzt crashes into the stone and rolls, expecting the attack. Masoj, thirty feet behind the projection, launches a volley of magical missiles of energy that follow the dodges and bruise Drizzt under the skin. Drizzt shakes the pain off, knows where the real Masoj stands, and stalks him. He does not understand why no further spell is being prepared. The fall has reopened the shoulder wound, and the bolts have torn his side and a leg. He judges them not serious, and he judges that Masoj has no chance in physical combat. Masoj waits with a dagger and a wicked smile, unconcerned.
+  information: The missiles are energy and they do not miss. The smile is unexplained in these paragraphs. The wound judgment is Drizzt's.
+  emotional_change: Numbing pain gives way to a stalk. Masoj's unconcern replaces the casting.
+  tension_change: A magical hit should have ended the approach, and instead the dagger is the whole defense on display.
+  state_change: Drizzt is bruised, cut, and closing. Masoj is in sight and not casting.
+  related_beats:
+  - references/homeland/design/beats/ch28-the-broken-wand#2
+  confidence: observed
+- id: references/homeland/design/beats/ch28-the-broken-wand#4
+  order: 4
+  paragraph_start: 52
+  paragraph_end: 57
+  beat_type: reversal
+  function: Turn the second strike back on the wand.
+  participants:
+  - Alton DeVir
+  - Guenhwyvar
+  - Drizzt Do'Urden
+  - Masoj Hun'ett
+  action: Alton, face down, feels his blood running between the melted holes that were his eyes. The cat is higher on the mound, not fully recovered from the bolt. He forces himself up for a second strike and finds the wand snapped in half. He fits the other piece before his eyes and does not notice Guenhwyvar coming. The glowing ends enthrall him. He whispers a protest that they cannot do that. The cat leaps as the broken wand explodes. A ball of fire roars into Menzoberranzan's night, rubble hits the eastern wall and ceiling, and Drizzt and Masoj are knocked from their feet.
+  information: The eyes are melted holes. The explosion is the wand's, at the moment of the leap. Whether the cat is inside the fire is not stated in this beat.
+  emotional_change: Alton's second attempt becomes enthralled disbelief. The fighters are simply knocked down.
+  tension_change: A second bolt, already aimed, becomes a blast that takes the ground out from under both survivors.
+  state_change: The wand is exploded. Alton is at the center of that blast. Drizzt and Masoj are on the ground.
+  related_beats:
+  - references/homeland/design/beats/ch28-the-broken-wand#2
+  confidence: observed

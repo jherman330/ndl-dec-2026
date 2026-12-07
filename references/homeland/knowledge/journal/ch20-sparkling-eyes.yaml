@@ -1,0 +1,31 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch20-sparkling-eyes
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch20-sparkling-eyes
+status: draft
+changes:
+- subject: references/homeland/knowledge/locations/the-surface
+  fact: The bows and the blades kill the unarmed camp. An unnamed warrior kills the woman at Drizzt's feet and takes her head. Dinin's scorn for the dead is not recorded as a bestiary fact.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-20#p32-p38
+  domain: locations
+  before: Dinin says the trees are akin to the mushroom groves, neither sentient nor harmful. A score of surface elves dance, children among them, and they are not described as armed.
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He spares the child, hides her under blood and cut cloth, and leaves her alive. The patrol counts her as his kill.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-20#p45-p63
+  domain: characters
+  before: He finds them unlike Hatch'net's wretches. He misses the hand signals and does not report what he sees. He hopes the labored breath is mistaken for battle-lust.
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He believes his brother has at last learned what it is to be a drow warrior.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-20#p64
+  domain: knowledge
+  before: From the doorway he hears the vow as a younger brother convincing himself. Drizzt does not see him.

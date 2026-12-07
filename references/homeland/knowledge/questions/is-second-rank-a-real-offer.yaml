@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-second-rank-a-real-offer
+type: question
+work: references/homeland/work
+status: draft
+text: Is second rank a real offer, or only the line that gets him close enough?
+events:
+- scene_id: references/homeland/design/scenes/ch13-as-opponents
+  state: introduced

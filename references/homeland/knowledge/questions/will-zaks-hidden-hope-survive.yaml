@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-zaks-hidden-hope-survive
+type: question
+work: references/homeland/work
+status: draft
+text: Will Zak's hidden hope survive a patrol whose prize is an assassination?
+events:
+- scene_id: references/homeland/design/scenes/ch17-ninth-house
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch17-claws-and-fangs
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch21-a-female-child
+  state: partially_answered

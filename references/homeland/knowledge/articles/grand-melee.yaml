@@ -1,0 +1,46 @@
+# Knowledge article. The grand melee at Melee-Magthere.
+id: references/homeland/knowledge/articles/grand-melee
+type: article
+work: references/homeland/work
+subtype: other
+title: Grand melee
+status: draft
+facts:
+- statement: Hatch'net says the class must have an order, and thus the grand melee, and that there can be only one victor. For every student in this class it is the first time out of Menzoberranzan. If a master calls you out, you are out. Asked the rules of engagement, Kelnozz says win.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-only-one-victor
+  sources:
+  - references/homeland/source/chapter-12#p48-p52
+  - references/homeland/design/scenes/ch12-only-one-victor
+- statement: The poles are slightly curved, about three and a half feet, and close to the scimitars in weight and balance. Masters watch from catwalks. A blue light from a master's wand and a fall mean defeat. Continuing after the call draws the master's lightning. Aid is forbidden. The hand code is used and not taught on this page.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-it-is-our-way
+  sources:
+  - references/homeland/source/chapter-12#p44-p47
+  - references/homeland/source/chapter-12#p63-p84
+  - references/homeland/design/scenes/ch12-only-one-victor
+- statement: In the barracks Kelnozz states the standing as himself above third if he had waited, Drizzt eighth, and Berg'inyon of the ruling house tenth. He says higher rank only means more daggers aimed at the back, and that the rule is to do whatever you can get away with. Drizzt refuses to consider that kind of treachery in the Academy. No punishment for the argument is shown.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch13-who-was-left-standing
+  sources:
+  - references/homeland/source/chapter-13#p5-p18
+  - references/homeland/design/scenes/ch13-who-was-left-standing
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: Masoj says nine years of the grand melee, unprecedented, and gains without scars. That count is his claim. The narration supplies the passion he cannot name. Neither is a new record of blows. No melee of this chapter is shown.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch15-panther-claws
+  sources:
+  - references/homeland/source/chapter-15#p65-p75
+  - references/homeland/design/scenes/ch15-panther-claws
+- statement: Alton cites the first rank, year after year, as what Sorcere has heard. That standing is his report. Drizzt does not claim it in the room.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch15-guenhwyvar
+  sources:
+  - references/homeland/source/chapter-15#p19-p36
+  - references/homeland/design/scenes/ch15-guenhwyvar

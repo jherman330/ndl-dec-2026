@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-remains-of-the-innocence
+type: question
+work: references/homeland/work
+status: draft
+text: What remains of the innocence once someone decides the story is worth finishing?
+events:
+- scene_id: references/homeland/design/scenes/died-at-the-hands-of-a-drow
+  state: introduced

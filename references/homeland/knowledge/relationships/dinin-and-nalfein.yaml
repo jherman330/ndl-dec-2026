@@ -1,0 +1,15 @@
+# Relationship established in chapters 1 and 2.
+id: references/homeland/knowledge/relationships/dinin-and-nalfein
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/dinin
+- references/homeland/knowledge/bios/characters/nalfein
+claim: Dinin kills his elder brother during the raid and takes the name elderboy.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/dinin-kills-nalfein
+sources:
+- references/homeland/source/chapter-02#p58-p61
+- references/homeland/design/scenes/dinin-kills-nalfein

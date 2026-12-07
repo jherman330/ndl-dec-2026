@@ -1,0 +1,49 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch24-house-hunett
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch24-house-hunett
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Malice is in his face. One word of her demand is garbled, and a later line about accepting the whip starts with a damaged token. Neither is restored into dialogue. She slaps him. He names Masoj Hun'ett. In the fight against the gnomes, Masoj tried to kill him. During the elemental, which he spits as a curse on Zaknafein, Masoj struck him with lightning and waited until Drizzt began to gain the advantage, hoping to destroy both. He asserts the attempt and the intent, and says he does not know the reasons. He thinks, and does not say, that the cat may have been put at the point so Masoj would not like it. He asks himself whether he is seeing conspiracies in coincidence. He hears Dinin's last words as an open threat. He watches the eager gleam. The precision of the defense does not amaze him. The eagerness does.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-24#p138-p171
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She says one of the sons learned the enemy's identity out on patrol. She silences Dinin and orders Briza to help him find his memory. When Drizzt names the lightning she whispers House Hun'ett. Briza says Fifth House, under Matron SiNafay. Malice says that is the enemy. The Fifth House is that identification, not a settled rank. She asks if Drizzt is certain, screams down an if-we-are-wrong, and asks if Dinin is hiding something. She orders the scouts out. She will know the count of soldiers, wizards, and particularly clerics. She tells Briza to prepare a communion and learn Matron SiNafay's standing with the Spider Queen. The communion is ordered, not yet the answer.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-24#p138-p171
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He was grilled a moment ago and kneels with his chin in hand. He arches his back for the whip. Doing otherwise would enrage her more. A damaged token opens that line and is not restored. Knowing that doubt invites more whipping, he offers another reading. Masoj was angry at being excluded from the surface raid. The source spells Dinin's name with a capital in the middle of that speech once. That spelling is not another person. He says Masoj has ever been jealous of Drizzt, and that many are jealous and would see Drizzt dead. He mentions the cat, which holds closer to Drizzt than to the wizard, and says Masoj does not like the point position Dinin ordered. He starts an if-we-are-wrong and is screamed down. The blood leaves his face. He shakes his head and slumps, with nothing to add.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-24#p138-p171
+  domain: knowledge
+- subject: references/homeland/knowledge/factions/house-hunett
+  fact: The chapel takes the lightning as the enemy's name. Briza calls it Fifth House, under Matron SiNafay. That rank is her identification, not a new charter. Scouts are sent for the count of soldiers, wizards, and clerics. A communion is ordered to learn SiNafay's standing. The reader has already seen Hun'ett assign the kill. The family has only the tale. Gelroos is not restated.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-24#p146-p171
+  domain: threads
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She says Masoj may have been shooting for the monster, and that Masoj claimed the kill while the patrol's high priestess denied the claim. Later she reminds them that the yochlol said one of them knows the enemy, and that all they have is Drizzt's tale.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-24#p146-p171
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: Drizzt spits the elemental as a curse on him. He is smiling when Dinin's words land as a threat. The smile is seen and not explained. A hope that he is the father is not in this room and is not upgraded.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-24#p146-p160
+  domain: characters

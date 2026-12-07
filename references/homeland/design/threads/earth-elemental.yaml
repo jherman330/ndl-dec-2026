@@ -1,0 +1,22 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/earth-elemental
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: The elemental is split
+status: draft
+summary: Living stone rises from the emerald, and Drizzt splits its head.
+setup_id: references/homeland/design/scenes/ch22-summoning-stone
+payoff_id: references/homeland/design/scenes/ch22-enemy-saved-his-life
+scene_ids:
+- references/homeland/design/scenes/ch22-summoning-stone
+- references/homeland/design/scenes/ch22-enemy-saved-his-life
+bio_ids:
+- references/homeland/knowledge/bios/monsters/earth-elemental
+steps:
+- scene_id: references/homeland/design/scenes/ch22-summoning-stone
+  statement: Belwar throws the emerald and a monster of living stone rises, angry, fifteen feet tall and seven wide. Masoj screams the name elemental. Enchanted scimitars can chip it. It tries to crush Drizzt with its bulk. It dives and sinks into the stone with Guenhwyvar instead of slamming on the floor.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  statement: It erupts again. The panther comes off its shoulders as broken mist and breaks apart before the floor. Drizzt's flurry takes pieces of stone skin. A lightning bolt hits Drizzt, and the broken elemental slips back into the floor. A stone hand then grabs Masoj's leg. Drizzt splits the head. This rubble does not sink back into its plane. The elemental is destroyed. The narration says Drizzt's enemy saved his life.
+  stance: fact

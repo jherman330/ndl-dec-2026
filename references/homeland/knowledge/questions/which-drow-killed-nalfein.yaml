@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/which-drow-killed-nalfein
+type: question
+work: references/homeland/work
+status: draft
+text: Which drow killed Nalfein?
+events:
+- scene_id: references/homeland/design/scenes/died-at-the-hands-of-a-drow
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch14-it-never-happened
+  state: resolved

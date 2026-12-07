@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-figurine-the-method
+type: question
+work: references/homeland/work
+status: draft
+text: Is the figurine the method, or only the smile?
+events:
+- scene_id: references/homeland/design/scenes/ch19-i-do
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch21-within-ten-days
+  state: reinforced

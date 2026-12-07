@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-ruling-council-let-them-strike
+type: question
+work: references/homeland/work
+status: draft
+text: Will the ruling council actually let Do'Urden strike once the link is gone?
+events:
+- scene_id: references/homeland/design/scenes/ch29-two-less-wizards
+  state: introduced

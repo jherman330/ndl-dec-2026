@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch10-finish-the-strike
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch10-finish-the-strike
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-10#p25-p52
+    rationale: Gifts, a short match, a freeze, commands, and the thrust. The dressing dwells. After that the reader gets little rest between the halt and the heart.
+  - dimension: action_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-10#p37-p52
+    rationale: The rise from the anteroom's spell is this room's steel. A clumsy spar and one compelled thrust are the violence. Gifts and resistance still take as much of the scene as the blades, so the fight does not dominate.
+  - dimension: dramatic_tension
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-10#p42-p52
+    rationale: A life sits under a point he cannot withdraw. The reader waits through seconds of a refusal that is visibly losing.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-10#p45-p52
+    rationale: Disgust, strain, and the released face of the dying slave take the end. Feeling is what breaks, and what he is forced to watch.
+  - dimension: character_development
+    value: 7
+    confidence: medium
+    locator: references/homeland/source/chapter-10#p45-p52
+    rationale: He refuses and then fails. The reader sees a limit crossed by command, which changes what he has done more clearly than what he intends to be.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-10#p43-p52
+    rationale: The decent halt and the broken will are one hard new reading of how far his refusal can stand against a matron's command. The disgust stays his. The thrust does not.
+  - dimension: worldbuilding
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-10#p29-p47
+    rationale: Silent boots, drow chain, a noble belt, a claimed right of challenge, a holding spell, and a command with weight. The facts serve the trap. They are not the scene's main work.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-10#p35-p41
+    rationale: The reader already knows the champion. His suspicion that the clumsiness is bait is a question only he is asking. Withholding does not drive the page.
+  - dimension: stakes
+    value: 10
+    confidence: high
+    locator: references/homeland/source/chapter-10#p42-p52
+    rationale: The slave's life and the innocence the house meant to steal are on the thrust. The outcome is immediate and not reversible.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: medium
+    locator: references/homeland/source/chapter-10#p40-p41
+    rationale: Calling the match too easy is contempt, not play. The reader gets almost no lightness once the gifts are on.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-10#p41-p52
+    rationale: The stain the anteroom ordered is completed. The reader feels the day's crime arrive, and the Academy's prerequisite is no longer a plan.
+objective_metrics:
+  word_count: 848
+  dialogue_ratio_estimate: 0.28
+  beat_count: 3

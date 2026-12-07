@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch24-on-your-life
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch24-on-your-life
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He meets the brothers in the corridor and greets Drizzt. The battle has already been endlessly recounted in the city. He calls the business with Drizzt unfinished and orders the elderboy out. Before Dinin's hilt moves an inch, he slaps him twice with one hand and puts a dagger at the throat with the other. He sends him off on his life, laughs that he will tell Malice himself, and says she lets the family males set their own hierarchy. He tells Dinin to return when he has the courage to challenge. Drizzt stays. A hope that he is the father is not spoken here and is not upgraded.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-24#p64-p77
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: The victory does not buy him a place in the conversation. He reaches for his sword and is stopped before the draw. He warns that Malice will hear of this. He tells Drizzt to come with him. Drizzt stays. He spits the word hero and storms away. He is not killed.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-24#p64-p77
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He hears the sarcasm in the greeting. He believes Zak will kill Dinin if the reach continues. He looks at both, stunned that they are willing to kill each other, and stays. The stay is his own sentence.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-24#p68-p77
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She is not in the corridor. Zak's stated protection is that she will not trouble herself on Dinin's behalf, and that the family males determine their own hierarchy. That indifference is his claim. She has not heard the insult in this scene.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-24#p74-p77
+  domain: knowledge

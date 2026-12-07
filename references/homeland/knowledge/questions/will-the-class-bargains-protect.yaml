@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-class-bargains-protect
+type: question
+work: references/homeland/work
+status: draft
+text: Will the class's bargains protect Drizzt, or only surround him?
+events:
+- scene_id: references/homeland/design/scenes/ch13-eyeing-the-title
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch13-as-opponents
+  state: partially_answered

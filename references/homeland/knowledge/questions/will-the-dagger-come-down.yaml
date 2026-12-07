@@ -1,0 +1,15 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-dagger-come-down
+type: question
+work: references/homeland/work
+status: draft
+text: Will the dagger come down, and does the peace he claimed survive the stroke?
+events:
+- scene_id: references/homeland/design/scenes/ch27-final-prayers
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch29-the-sword-belt
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch29-where-is-zaknafein
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch29-you-killed-him
+  state: partially_answered

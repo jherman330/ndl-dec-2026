@@ -1,0 +1,17 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-the-council-do-with-attackers-who-fail
+type: question
+work: references/homeland/work
+status: draft
+text: What does the council do with attackers who fail in public?
+events:
+- scene_id: references/homeland/design/scenes/onlookers-not-witnesses
+  state: introduced
+- scene_id: references/homeland/design/scenes/nineteen-years-inside
+  state: reinforced
+- scene_id: references/homeland/design/scenes/half-of-these-carts
+  state: reinforced
+- scene_id: references/homeland/design/scenes/orphans-of-house-freth
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/drow-justice
+  state: resolved

@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/how-long-does-the-masking-hold
+type: question
+work: references/homeland/work
+status: draft
+text: How long does the masking hold if she wants him found?
+events:
+- scene_id: references/homeland/design/scenes/ch16-behold-a-drider
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch16-goodbye-little-brother
+  state: resolved

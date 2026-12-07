@@ -42,4 +42,4 @@ Each change names a `domain`: `characters`, `knowledge`, `abilities`, `locations
 
 ## Done
 
-A run file exists. Leave scenes, beats, and heatmaps unchanged. Do not write thread files or technique notes in this pass.
+A run file exists. Leave scenes, beats, and heatmaps unchanged. Do not write thread files or technique notes in this pass. `draw-journeys` writes the arc threads after the chapters being studied have been extracted.

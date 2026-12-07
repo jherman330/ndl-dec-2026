@@ -1,0 +1,17 @@
+# Relationship established in chapters 3 through 6.
+id: references/homeland/knowledge/relationships/vierna-and-drizzt
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/vierna
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Malice gives him to Vierna to wean as a page prince, on Vierna's life that he is her brother. The charge can aid her or destroy her. She later reports the early levitation and the floor-gaze, and the whip still cuts him into the cry for a faerie.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/purple-in-both-worlds
+sources:
+- references/homeland/source/chapter-03#p68-p76
+- references/homeland/source/chapter-05#p33
+- references/homeland/source/chapter-06#p24
+- references/homeland/design/scenes/purple-in-both-worlds

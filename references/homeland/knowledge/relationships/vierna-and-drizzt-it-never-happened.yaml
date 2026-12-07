@@ -1,0 +1,15 @@
+# Relationship established in chapter 14. The birth night told in the room. Earlier files are unchanged.
+id: references/homeland/knowledge/relationships/vierna-and-drizzt-it-never-happened
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/vierna
+- references/homeland/knowledge/bios/characters/drizzt
+claim: She warns of vengeance she presumes from the DeVir elimination, boasts no witness left alive, and tells him he was the third living son, promised to Lloth. She says Dinin put his sword into Nalfein's back, that she knows because they were melded, and that the life is a debt. This scene does not show that death. If either brother strikes during a course of war, the four high priestesses come down. He keeps the charge against the Spider Queen unsaid. Dinin's last word is that it never happened.
+confidence: inferred
+stance: fact
+learned_in: references/homeland/design/scenes/ch14-it-never-happened
+sources:
+- references/homeland/source/chapter-14#p77-p126
+- references/homeland/design/scenes/ch14-it-never-happened

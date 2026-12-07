@@ -1,0 +1,59 @@
+# Knowledge article. The surface raid.
+id: references/homeland/knowledge/articles/surface-raid
+type: article
+work: references/homeland/work
+subtype: culture
+title: Surface raid
+status: draft
+facts:
+- statement: Dinin says the patrol was chosen as the finest. They leave Menzoberranzan in a fortnight, for many days and many miles. He gives the duration as two weeks, maybe three. The target is a surface raid on the elves, a blow for the Spider Queen. The question before that duration is tagged with a damaged name and is not attributed to Drizzt.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch19-a-surface-raid
+  sources:
+  - references/homeland/source/chapter-19#p24-p30
+  - references/homeland/design/scenes/ch19-a-surface-raid
+- statement: By Alton's count, Menzoberranzan has staged no surface raid in two decades. He is certain that angers Lloth, and he says it may be twenty more years before the next. An unnamed sister of his went once.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch19-i-do
+  sources:
+  - references/homeland/source/chapter-19#p32-p34
+  - references/homeland/design/scenes/ch19-i-do
+- statement: Two decades ago the masters of Sorcere decided no wizard goes near the surface, because drow magic might work unexpectedly under the open sky. Masoj's story that a fireball then killed several drow is not a death these chapters show. Hatch'net repeats the decree at the raid table. A cleric of Arach-Tinilith goes instead.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch19-i-do
+  sources:
+  - references/homeland/source/chapter-19#p37-p39
+  - references/homeland/source/chapter-19#p52
+  - references/homeland/design/scenes/ch19-the-cat-stays
+- statement: Fourteen travel a week on magical boots, nearly unseen in piwafwis, speaking by hand code. By the week's end the air is moist and full of flowers. It is spring above, and they have no seasons with which to know that.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch20-half-a-cycle
+  sources:
+  - references/homeland/source/chapter-20#p1
+  - references/homeland/source/chapter-20#p3
+  - references/homeland/design/scenes/ch20-half-a-cycle
+- statement: The cleric will not promise more than half a cycle of Narbondel. A couple of hours later she says the time has come. Dinin does not speak against her.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch20-half-a-cycle
+  sources:
+  - references/homeland/source/chapter-20#p9-p11
+  - references/homeland/design/scenes/ch20-half-a-cycle
+- statement: Her many-holed orb narrows a body so it can pass a crack no wider than a finger. The command word is spoken and not recorded. She stays in the cave and says the Spider Queen is watching.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch20-under-the-stars
+  sources:
+  - references/homeland/source/chapter-20#p12-p18
+  - references/homeland/design/scenes/ch20-under-the-stars
+- statement: Only the cleric knew the second purpose. The matrons want the party to witness the surface's ultimate horror so they can warn their kindred. Drizzt's unspoken answer is that the horror was the raiders.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch20-a-thousand-suns
+  sources:
+  - references/homeland/source/chapter-20#p66-p67
+  - references/homeland/design/scenes/ch20-a-thousand-suns

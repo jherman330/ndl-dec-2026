@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch10-never-strike-a-female
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch10-never-strike-a-female
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-10#p53-p66
+    rationale: A forced fight, a nick, a living blade, a whipping, and an hour-later title. The reader is carried through successive turns. The waking slows the exit without undoing them.
+  - dimension: action_intensity
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-10#p53-p64
+    rationale: Mace, parries, a viper, venom, and six whip-heads until he is unconscious. Physical punishment dominates. The bed is only the receipt.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-10#p55-p64
+    rationale: Refusal means she will kill him, and winning means the blade in his hand turns on his eyes. An immediate cost presses until the blackness.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-10#p59-p66
+    rationale: He is still hoping for a sane stop when the pain takes him. The stained weapon, not the tended wounds, is what the reader is left holding.
+  - dimension: character_development
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-10#p59-p66
+    rationale: He tries for a win that is not another murder and is answered with a rule and a title. The reader sees a lesson beaten in and a name conferred, not a creed he chooses.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-10#p61-p66
+    rationale: The viper, the whip, and the title give a new reading of what the house means by a drow warrior. The stain on the blade is the receipt the reader is left holding.
+  - dimension: worldbuilding
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-10#p57-p64
+    rationale: Female weapon-training, a blade enchanted into a viper, and a six-headed whip that defeats drow chain. The rule against striking a female is the fact that organizes the pain.
+  - dimension: mystery_and_intrigue
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-10#p58-p64
+    rationale: The reader can see Malice casting. The trap is not withheld. What remains is only the moment it lands.
+  - dimension: stakes
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-10#p55-p64
+    rationale: His life is the price of dropping the weapons, and his body is the price of the nick. The title arrives only after that cost is paid.
+  - dimension: humor_and_levity
+    value: 0
+    confidence: high
+    locator: references/homeland/source/chapter-10#p53-p66
+    rationale: No lightness, irony played for relief, or play. The reader is not given a beat that loosens the whipping.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-10#p65-p66
+    rationale: The house finishes its work and names him a warrior. The reader feels the day's goal achieved and the mentor still absent.
+objective_metrics:
+  word_count: 506
+  dialogue_ratio_estimate: 0.2
+  beat_count: 4

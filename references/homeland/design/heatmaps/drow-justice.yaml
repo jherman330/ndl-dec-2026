@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/drow-justice
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/drow-justice
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-09#p120-p131
+    rationale: Order, gates, a single death, an hour, and the walk. The reader gets the siege in successive strokes, then a cold summary of the rest.
+  - dimension: action_intensity
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-09#p121-p129
+    rationale: The rise from a slap and a ceremony is the assault. Monsters, lightning, quarrels, and a body pulled back through a window dominate what the reader watches.
+  - dimension: dramatic_tension
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-09#p126-p132
+    rationale: The house is dying in front of him, and running has consequences he is afraid of. The outcome presses until the stone is molten.
+  - dimension: emotional_intensity
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-09#p126-p132
+    rationale: The rise from crowd-muttering and a joke is this break. Awe, the screams that steal it, a plea, and a walk on which the city disappears. Feeling takes the end of the chapter.
+  - dimension: character_development
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-09#p126-p132
+    rationale: The pleasure of the night before fails in his body. He stays from fear. Zak chooses a memory over a comfort. The reader sees what the boy will carry.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-09#p126-p132
+    rationale: The awe on his face and the horror after the screams are one corrected reading of the boy, and Zak's cold name for it shows a teacher who wants the memory to last. The reader walks home with that intention.
+  - dimension: worldbuilding
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-09#p121-p124
+    rationale: Braziers, the three schools' roles, and creatures that accept the work. The reader sees the justice machine the last scene only named.
+  - dimension: mystery_and_intrigue
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-09#p130-p130
+    rationale: He begs an explanation and receives a label. The reader is shown the act. Little is withheld.
+  - dimension: stakes
+    value: 10
+    confidence: high
+    locator: references/homeland/source/chapter-09#p128-p131
+    rationale: A house is erased, a son is devoured, and the lesson is meant to be permanent. The cost is immediate and irreversible.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-09#p120-p132
+    rationale: The drop from the slap's joke is the change. That lightness is gone. Zak's smile dies on purpose, and nothing replaces it.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-09#p130-p132
+    rationale: The public law has been performed for him. The reader leaves the training's innocence in a city he can no longer see on the way home.
+objective_metrics:
+  word_count: 505
+  dialogue_ratio_estimate: 0.12
+  beat_count: 3

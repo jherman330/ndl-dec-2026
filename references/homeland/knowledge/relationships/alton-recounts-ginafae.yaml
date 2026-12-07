@@ -1,0 +1,15 @@
+# Relationship established in chapter 11. The patrol, as he now understands it. The earlier invocation file is unchanged.
+id: references/homeland/knowledge/relationships/alton-recounts-ginafae
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/alton
+- references/homeland/knowledge/bios/characters/ginafae
+claim: Twenty years on, he holds that she was the youngest ruling matron and spent Lloth-given power to hinder a drow ambush of a gnomish patrol, wanting one death, a wizard son of the third house. That son and that house are not named. Lloth's objection, by this account, doomed the house. This scene does not show her dead.
+confidence: inferred
+stance: belief
+learned_in: references/homeland/design/scenes/ch11-twenty-years
+sources:
+- references/homeland/source/chapter-11#p78-p81
+- references/homeland/design/scenes/ch11-twenty-years

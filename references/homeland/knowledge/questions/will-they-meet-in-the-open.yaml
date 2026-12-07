@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-they-meet-in-the-open
+type: question
+work: references/homeland/work
+status: draft
+text: Will they meet, and will the open fight he demands be what the melee allows?
+events:
+- scene_id: references/homeland/design/scenes/ch13-as-opponents
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch13-so-i-have-learned
+  state: partially_answered

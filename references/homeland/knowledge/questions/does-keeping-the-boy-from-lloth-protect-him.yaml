@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-keeping-the-boy-from-lloth-protect-him
+type: question
+work: references/homeland/work
+status: draft
+text: Does keeping the boy from Lloth protect him, or only keep the house at its present
+  size?
+events:
+- scene_id: references/homeland/design/scenes/ch10-this-farce
+  state: introduced

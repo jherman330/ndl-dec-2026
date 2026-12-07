@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch16-behold-a-drider
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch16-behold-a-drider
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: At the Tier Breche pillars he believes he cannot pass. He has not graduated Melee-Magthere. Vierna calls it a formality and claims a mistress can graduate him. He is unsure, and he follows. This walk does not complete a graduation he can see. He asks if they are going home. Not yet. On the chasm floor he sees the drider and gives her the disgust. The agreement is still his to withhold. The self-hatred is his inference.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-16#p60-p79
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She claims a mistress of Arach-Tinilith can graduate him. That power is her claim. She knows the catacombs, levitates them, and masks them. She is pleased by his disgust and names the fate and the word drider. Lloth's mercy is what she withholds in the signal, not a sentence this scene shows the goddess speak.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-16#p60-p79
+  domain: characters
+- subject: references/homeland/knowledge/locations/eastern-catacombs
+  fact: The eastern wall's house name is damaged, and the reading that remains is Do'Urden, not a second house. Three tunnels, glowing scorpion statues, an hour, a ledge, a chasm, mist. He loses the way back.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-16#p67-p74
+  domain: locations
+- subject: references/homeland/knowledge/bios/monsters/drider
+  fact: She tells him to look well. This is the fate of those who anger the Spider Queen. The bow has no target while the masking holds. Gender is impossible to tell. It will leave no descendants.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-16#p75-p79
+  domain: world

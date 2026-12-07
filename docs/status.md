@@ -2,11 +2,11 @@
 
 ## Now
 
-Chapters 1 through 29 of Homeland are in draft scenes, beats, and reader-experience fields. Chapters 1 through 21 also have observed heatmaps and chapter evaluations. Chapters 22 through 29 have no heatmaps and no challenge evaluations. Bios, articles, relationships, and the after-scene journal cover chapters 1 through 29. The contracts now include reader emotional intent, question ids, a character-revelation score, and a before-state on journal changes. Chapters 1 and 2 have those fields. Chapters 3 through 29 still use the earlier fields. `python -m ndl validate` passes, and `python -m ndl index` has been rebuilt. Real names stay in the study.
+Chapters 1 through 29 of Homeland are in draft scenes, beats, and reader-experience fields. Each scene has entering and leaving feelings, a transition, and structured reader questions. Journals name a domain, and some changes also record the prior fact. Chapters 1 through 21 also have observed heatmaps, including a character-revelation score, and chapter evaluations. Chapters 22 through 29 have no heatmaps and no challenge evaluations. Bios, articles, relationships, the after-scene journal, and 402 reader questions cover chapters 1 through 29. `python -m ndl index` has been rebuilt. `python -m ndl validate` reports one error, `worlds/anvernish/raw-context.md`, which has no front matter. Real names stay in the study.
 
 ## Next
 
-Heatmaps and challenge evaluations for chapters 22 through 29 are not started. Backfill of emotional intent, question ids, character revelation, and journal before-states is not started. Threads, technique notes, and acts are still unwritten.
+Heatmaps and challenge evaluations for chapters 22 through 29 are not started. Arc threads now exist for the people who change at least twice. Technique notes and acts are still unwritten.
 
 ## Blocked
 

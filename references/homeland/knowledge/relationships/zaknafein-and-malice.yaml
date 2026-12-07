@@ -1,0 +1,17 @@
+# Relationship established in chapter 8.
+id: references/homeland/knowledge/relationships/zaknafein-and-malice
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/zaknafein
+- references/homeland/knowledge/bios/characters/malice
+claim: She comes to see the benefit of the training, credits the proper blood without naming him, and wants the heart. He starts the fight so she will not hear the boy. She says Drizzt is ready for the Academy. He does not answer. She prices sarcasm at his tongue and does not take it. She knows his feeling about the climb, and that is not the point.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/show-her
+sources:
+- references/homeland/source/chapter-08#p60-p67
+- references/homeland/source/chapter-08#p89-p90
+- references/homeland/source/chapter-08#p100-p106
+- references/homeland/design/scenes/not-the-point

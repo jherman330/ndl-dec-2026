@@ -1,0 +1,21 @@
+# Creature kind. The trolls on the underground lake. The page uses both words for the same bodies.
+id: references/homeland/knowledge/bios/monsters/scrag
+type: bio
+work: references/homeland/work
+name: Scrag
+kind: monster
+monster_scope: kind
+status: draft
+motivation: They come at the patrol across a black underground lake.
+abilities:
+- Regeneration. Taking the arms is not enough. The torso has to be finished.
+limitations:
+- Only fire keeps them down, even from the grave.
+facts:
+- statement: Lightning sears scrags on the lake. Drizzt finishes one on a peninsula and Guenhwyvar tears the life from the one slipping out behind him. He later makes short work of another. He burns a dead troll's wounds. The fire and the salvage are the same bodies, not a second kind. Slaves, goblins, and orcs salvage the scrags. No drow is struck in this fight.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch17-another-enemy-defeated
+  sources:
+  - references/homeland/source/chapter-17#p95-p115
+  - references/homeland/design/scenes/ch17-another-enemy-defeated

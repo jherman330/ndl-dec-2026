@@ -1,0 +1,12 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-better-than-he-deserves-mean
+type: question
+work: references/homeland/work
+status: draft
+text: What does better than he deserves mean if the drider was meant to be the whole
+  penalty?
+events:
+- scene_id: references/homeland/design/scenes/ch16-goodbye-little-brother
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch16-to-become-a-drider
+  state: resolved

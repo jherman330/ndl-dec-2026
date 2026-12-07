@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch11-claim-your-second-kill
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch11-claim-your-second-kill
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-11#p11-p40
+    rationale: The rise from the meditation is the speed of the cuts. A heart-thrust, a halt, an invitation, a fury, and a throat. The reader gets successive turns, with the taunts as the only dwell.
+  - dimension: action_intensity
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-11#p11-p40
+    rationale: The rise from a walk is a duel aimed at heart, belly, and throat. The fight dominates. Talk happens inside the blades, not instead of them.
+  - dimension: dramatic_tension
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-11#p13-p40
+    rationale: Impalement is an inch away more than once, and the kill is invited. The reader holds a life that the winner will not take.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-11#p18-p30
+    rationale: Fury, shame, and a damned refusal. The feeling chooses a display instead of a murder, which is the scene's human turn.
+  - dimension: character_development
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-11#p25-p30
+    rationale: He drops the boast and will not buy a name with this death. The reader sees a limit held under a dare, and a new fury that still stops.
+  - dimension: character_revelation
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-11#p18-p40
+    rationale: The spar is reread as a dare to murder him and as a stalled end Zak has already preferred. The inch at the throat leaves the reader holding both the refusal and the unused ball.
+  - dimension: worldbuilding
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-11#p16-p25
+    rationale: The drop from the blade-lore is this hall they already share. Murder's pleasures and a school's reputation are accusations, not a new map. The reader is not being taught the Underdark here.
+  - dimension: mystery_and_intrigue
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-11#p32-p37
+    rationale: The preferable end is named and not glossed, and the ball stays in the fist. One withheld duty keeps the win from feeling finished.
+  - dimension: stakes
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-11#p25-p40
+    rationale: His life is offered at the belly and then available at the throat. A reputation is the price named for taking it. The reader feels an immediate death declined.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-11#p16-p27
+    rationale: Dancer, pretender, and the whispered fame of a boy who slew his master. The lightness is derision. It carries the taunt and not the scene.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-11#p25-p40
+    rationale: The question of a second murder is answered no, and the student can beat the master. The reader feels the test move without learning the end Zaknafein still owes.
+objective_metrics:
+  word_count: 926
+  dialogue_ratio_estimate: 0.42
+  beat_count: 4

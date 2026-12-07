@@ -1,0 +1,15 @@
+# Relationship established in chapter 13.
+id: references/homeland/knowledge/relationships/hatchnet-warns-dinin
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/hatchnet
+- references/homeland/knowledge/bios/characters/dinin
+claim: Hatch'net names a Do'Urden the champion and tells Dinin that elderboys should beware secondboys with such skills. The warning is spoken to Dinin, not to Drizzt. Dinin's widening smile is taken.
+confidence: observed
+stance: belief
+learned_in: references/homeland/design/scenes/ch13-so-i-have-learned
+sources:
+- references/homeland/source/chapter-13#p59
+- references/homeland/design/scenes/ch13-so-i-have-learned

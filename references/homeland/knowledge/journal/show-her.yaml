@@ -1,0 +1,30 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/show-her
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/show-her
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: Drizzt goes to the Academy in a year. She does not doubt the blade. She says he has the proper blood and wants the heart and the attitude. The bloodline claim does not name Zak. A hope that Zak is the father is not upgraded.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-08#p62-p64
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He has seen his mother only a few times in three years, and they have exchanged no words. Zak kicks him in the nose. Cartilage crackles and blood runs. "What are you. ." is not completed. A damaged join in the sight of Zak is not extra sight.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-08#p65
+  - references/homeland/source/chapter-08#p70-p72
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He charges so she will not hear an answer that would let her pull the boy from him and hand the training to Dinin or some other passionless killer. A damaged join in that motive is paraphrased, not repaired into a different order.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-08#p66-p67
+  domain: characters
+  before: He thinks the Academy's masters would be hard put to stalemate Drizzt even in the first year. The theft of the smile is his forecast, not a scene of the Academy.

@@ -1,0 +1,58 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/vierna
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Vierna shows mercy and loses him
+status: draft
+summary: She starts the mental wave and is given the child to wean, and her counterspell does not catch him.
+setup_id: references/homeland/design/scenes/two-circles-of-eight
+payoff_id: references/homeland/design/scenes/ch29-not-likely
+scene_ids:
+- references/homeland/design/scenes/two-circles-of-eight
+- references/homeland/design/scenes/purple-in-both-worlds
+- references/homeland/design/scenes/what-more-could-he-become
+- references/homeland/design/scenes/a-child-of-his-loins
+- references/homeland/design/scenes/ch14-learn-your-place
+- references/homeland/design/scenes/ch14-it-never-happened
+- references/homeland/design/scenes/ch16-behold-a-drider
+- references/homeland/design/scenes/ch16-to-become-a-drider
+- references/homeland/design/scenes/ch18-eyes-and-ears
+- references/homeland/design/scenes/ch27-final-prayers
+- references/homeland/design/scenes/ch29-not-likely
+bio_ids:
+- references/homeland/knowledge/bios/characters/vierna
+steps:
+- scene_id: references/homeland/design/scenes/two-circles-of-eight
+  statement: She starts the first mental wave when she knows Dinin's group is in position.
+  stance: fact
+- scene_id: references/homeland/design/scenes/purple-in-both-worlds
+  statement: Malice warns her, on her life, that the child is her brother, refuses Briza, and gives her Drizzt to wean as a page prince. The task can aid her or destroy her. She counts at least ten years. A retort about her mother's lovers stays unsaid. She cannot tell whether the thought was read.
+  stance: intention
+- scene_id: references/homeland/design/scenes/what-more-could-he-become
+  statement: She draws her own whip after refusing Briza's. The next day she asks what he might become, calls the question blasphemy against Lloth the Merciless, and chooses another whipping.
+  stance: intention
+- scene_id: references/homeland/design/scenes/a-child-of-his-loins
+  statement: She has been ordained a high priestess. Zak liked her better than the others and now finds her too eager. She reports that Drizzt could levitate at five and that the floor-gaze took weeks of punishment.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch14-learn-your-place
+  statement: She speaks from the doorway, a mistress of Arach-Tinilith, and orders the weapons away. House Do'Urden cannot afford the infighting. She will keep the stupidity from Malice, who would show no mercy. The reason for the visit is still unsaid.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch14-it-never-happened
+  statement: She warns of rumors of vengeance, which she presumes come from the elimination of House DeVir. Little is known. She boasts one of the finest eliminations, with no witness left alive. That boast is hers. She says third living sons are customarily sacrificed to Lloth, that he was promised, and that Dinin put his sword into Nalfein's back. She knows because they were melded. The act is too old to punish. The life is a debt. This scene does not show that death. If either brother strikes while the house is on a course of war, the four high priestesses come down. She leaves.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch16-behold-a-drider
+  statement: She calls graduation a formality and claims a mistress of Arach-Tinilith can graduate him. He is unsure. This walk does not show the ceremony completing. Home is refused. She levitates them and masks them. She is pleased by the disgust and names the drider as the fate of those who anger the Spider Queen. The house name on the eastern wall is read as Do'Urden, not a second house.
+  stance: belief
+- scene_id: references/homeland/design/scenes/ch16-to-become-a-drider
+  statement: She says he lives and the wounds must be tended quickly. She thought this the best way. The apology is to Malice, not to him. Malice says Vierna brought him to be killed and showed mercy. The glance is disappointed. The intention to kill is Malice's statement about her, not a replay of the goodbye.
+  stance: belief
+- scene_id: references/homeland/design/scenes/ch18-eyes-and-ears
+  statement: She is no longer a mistress of Arach-Tinilith. Malice has brought her home. She hires the man she calls the Faceless One as the house's eyes and ears in the Academy, and she leaves certain of him.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch27-final-prayers
+  statement: She holds one of his swords when he wakes, and she ties him to the spider-shaped altar. He sees sympathy and judges that any likeness to him was buried under the Spider Queen's preaching. She would have liked to see father and son fight together. The next utterance is damaged. Readable pieces include a cry and the words my daughter, and those pieces are not a finished kinship. She slaps him and tells him to take his lies to the grave.
+  stance: belief
+- scene_id: references/homeland/design/scenes/ch29-not-likely
+  statement: She stands at Malice's side in the anteroom. She gets a counterspell off after the light and returns the room to its customary gloom. She does not catch him.
+  stance: fact

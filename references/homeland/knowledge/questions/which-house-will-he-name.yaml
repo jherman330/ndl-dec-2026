@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/which-house-will-he-name
+type: question
+work: references/homeland/work
+status: draft
+text: Which house will he name, if he names one?
+events:
+- scene_id: references/homeland/design/scenes/ch18-eyes-and-ears
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch18-never-ask-me-again
+  state: resolved

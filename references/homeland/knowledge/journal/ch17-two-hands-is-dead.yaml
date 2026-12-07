@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch17-two-hands-is-dead
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch17-two-hands-is-dead
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He has been behind them, pricing the decade the page carries and does not restore. The customary smile is gone. He caught portions, and most clearly the accord with Lloth. The ambiguity at the latch stays on the reader's side of that hearing. A finer blade, had it tasted Drizzt's blood, would have denied the world another soul. The wish stays a wish. He calls himself a coward who failed the one meaningful act. The secondboy lives. Two-hands is long dead. That death is his declaration, not a body. The sword clangs. A hope that he is the father is not upgraded.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-17#p20-p32
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He answers the praise with a second bow and the words that it should be so. The same paragraph carries the next day in his room. Malice dismissed him without a word at a first meeting the page reports and does not stage. He keeps away from her, from Briza and Maya, and most of all from Zak. The mentor he had thought a salvation, he now believes, was a lie. Neither reading is corrected.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-17#p20-p32
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: The first meeting is reported, not staged. She dismissed him without a word. No sentence of that audience is supplied.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-17#p27-p32
+  domain: characters

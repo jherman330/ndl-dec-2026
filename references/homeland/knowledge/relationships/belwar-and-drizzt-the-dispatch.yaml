@@ -1,0 +1,15 @@
+# Relationship. Belwar reads a dispatch. The page shows a kick. He is not given the spare.
+id: references/homeland/knowledge/relationships/belwar-and-drizzt-the-dispatch
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/belwar
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Drizzt kicks the gnome with the pick and does not take the kill. Belwar, next in line, reads that moment as the young drow dispatching one of his finest, and he spends the summoning stone. He does not recognize a spare.
+confidence: observed
+stance: belief
+learned_in: references/homeland/design/scenes/ch22-summoning-stone
+sources:
+- references/homeland/source/chapter-22#p39-p46
+- references/homeland/design/scenes/ch22-summoning-stone

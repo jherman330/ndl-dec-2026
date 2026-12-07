@@ -1,0 +1,37 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch11-twenty-years
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch11-twenty-years
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: He has sat against the mushroom every day for a week. The brothers do not see him. He names Daermon N'a'shezbaernon, which he calls the Ninth House, as the house that murdered his matron and the rest of House DeVir except himself. The ninth is that naming, not a new charter. Twenty years is this page's figure. SiNafay ended the search. The rage has not diminished. No plan is chosen. This scene does not show those deaths.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-11#p75-p81
+  domain: characters
+  before: If he strikes early while wearing Gelroos, Hun'ett will expose him as an imposter. He would be an unhoused rogue with an executioner on every side. That exposure is her plan, not an event this scene shows.
+- subject: references/homeland/knowledge/bios/characters/ginafae
+  fact: As he now understands it, she was the youngest ruling matron and spent Lloth-given power to hinder a drow ambush of a gnomish patrol, wanting one unnamed wizard son of an unnamed third house. Out of favor, the house was doomed. This scene does not show her dead.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-11#p78-p80
+  domain: knowledge
+- subject: references/homeland/knowledge/articles/deep-gnomes
+  fact: His reason for Lloth's objection is that deep gnomes are the worst enemy in the Underdark. The patrol is not shown.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-11#p78-p80
+  domain: world
+- subject: references/homeland/knowledge/bios/characters/sinafay-hunett
+  fact: He names her, his adopted matron, as the one who ended the quest. What she kept back is not said on this page. Gelroos is not restated.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-11#p81
+  domain: knowledge
+  before: She counts the better part of two decades of the ruse as proof he will obey. She takes Masoj away.

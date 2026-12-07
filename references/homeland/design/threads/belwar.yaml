@@ -1,0 +1,34 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/belwar
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Belwar loses the hands he offered to spare
+status: draft
+summary: He leads the miners to the vein, and he leaves alive without his hands.
+setup_id: references/homeland/design/scenes/ch22-plucking-gems
+payoff_id: references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+scene_ids:
+- references/homeland/design/scenes/ch22-plucking-gems
+- references/homeland/design/scenes/ch22-summoning-stone
+- references/homeland/design/scenes/ch22-enemy-saved-his-life
+- references/homeland/design/scenes/ch23-a-single-clean-blow
+- references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+bio_ids:
+- references/homeland/knowledge/bios/characters/belwar
+steps:
+- scene_id: references/homeland/design/scenes/ch22-plucking-gems
+  statement: News of a rich vein reaches Blingdenstone, and he climbs over a dozen burrow-wardens of his rank to lead forty miners. The vein is reported twenty miles to the east, as the rockworm burrows. The same paragraph's danger line is forty miles. At the marked cavern he knows twenty thousand drow live fewer than five miles away. The twenty, the forty, and the five are not reconciled. A jammed "eastas" is not a second place.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch22-summoning-stone
+  statement: He is next in line and reads the young drow as dispatching one of his finest fighters. He throws the emerald at Drizzt's feet. The reader has the kick. His sentence has a dispatch. This scene does not show him recognizing a spare.
+  stance: belief
+- scene_id: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  statement: A slab in the wall slides away and his fist slams into the back of Drizzt's head. The narration names the fist. Drizzt does not receive the name in dialogue. The clerics have not been reached.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch23-a-single-clean-blow
+  statement: He tells the bound prisoner, in hesitant words, that Drizzt comes with them to Blingdenstone. The king will decide. If Drizzt causes no trouble, he will tell the king to let him go. If the king says to kill him, the death will come in a single clean blow. He declares that svirfnebli do not torture and that drow elves torture. A quote mark sits where the repetition of the promise begins. The promise is the discernible sentence. He does not believe the king will let Drizzt go. The clean blow is the next best thing. A digit in the restated offer is not a count.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+  statement: Clerical paralysis stops him. The life is bought with a story of reputation, and the price is the hands. He holds both arms straight out. He notes Drizzt looking away and asks himself if it was compassion. He does not scream. At the door he recognizes anguish and an apology behind the impassive face. He is ushered out alive. The clean blow he promised is not the stroke he receives. These scenes do not show him dead.
+  stance: fact

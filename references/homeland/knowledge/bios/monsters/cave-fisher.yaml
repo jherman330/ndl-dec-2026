@@ -1,0 +1,38 @@
+# Creature kind. The angler of the Underdark. One fisher dies on the ledge.
+id: references/homeland/knowledge/bios/monsters/cave-fisher
+type: bio
+work: references/homeland/work
+name: Cave fisher
+kind: monster
+monster_scope: kind
+status: draft
+motivation: The line on the wall reels a stuck body toward the maw.
+abilities:
+- A translucent cord holds hands and back. Tugging does not free them.
+- The narration names the creature the angler of the Underdark.
+- Fisher blood dissolves the adhesive that roots the legs and holds the line.
+limitations:
+- Drizzt has seen one before, and it fled a patrol. That sighting was not a fight.
+- What the count of six remaining legs subtracts is not defined.
+facts:
+- statement: The support at his back is the translucent cord of a cave fisher, the angler of the Underdark. Both hands stick. The scimitars stay sheathed while the fisher reels him toward the maw. A damaged cry of self-scolding is not restored to a word.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch26-line-of-the-angler
+  sources:
+  - references/homeland/source/chapter-26#p15-p19
+  - references/homeland/design/scenes/ch26-line-of-the-angler
+- statement: He expects eight crablike legs, two of them pincers, and a maw behind a long proboscis. At the lip the pincers reach him before he can kick. A split word on the ascent is not reconstructed.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch26-death-might-be-preferable
+  sources:
+  - references/homeland/source/chapter-26#p36-p44
+  - references/homeland/design/scenes/ch26-death-might-be-preferable
+- statement: Six remaining legs are rooted by the same substance as the filament. The monster's blood dissolves it. Drizzt stabs, loses one scimitar to the floor, and the cat's bite finishes the opening. The fisher shudders in death. A damaged spelling in the spin is not a second captive. A stray mark in the killing sentence is not dialogue.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch26-beyond-the-magic
+  sources:
+  - references/homeland/source/chapter-26#p45-p56
+  - references/homeland/design/scenes/ch26-beyond-the-magic

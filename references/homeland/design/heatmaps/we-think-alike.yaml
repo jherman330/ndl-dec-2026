@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/we-think-alike
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/we-think-alike
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-08#p26-p40
+    rationale: The drop from the bout is the change. One laugh, a long recognition, and a pedigree. The reader dwells on the likeness.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-08#p26-p31
+    rationale: The drop from the charge and the heel is the change. He throws the sword down to pull the boy up. The reader is in a conversation.
+  - dimension: dramatic_tension
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p38-p40
+    rationale: The drop from a blade at the throat is the change. What remains is a request for trust and a single withheld yes. The pressure is mild.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-08#p26-p30
+    rationale: Pride, a shiver at the boy's future, and the first laugh Drizzt has heard from a drow. Feeling is what the reader is asked to trust.
+  - dimension: character_development
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-08#p28-p30
+    rationale: Zak names a shared ethic, and Drizzt finds the first drow who can smile without a victim. The bond becomes a fact for the reader.
+  - dimension: character_revelation
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-08#p26-p40
+    rationale: The laugh, the shared principles, and the name Uncle Zak overturn the weapon master as only a killer's teacher. A second brother is mentioned and not named. The kinship is the new reading. The perhaps does not cancel it.
+  - dimension: worldbuilding
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-08#p38-p40
+    rationale: Four centuries, Melee-Magthere, and the list of students. The reader gets the authority behind the parry.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p40-p40
+    rationale: The word both is one planted question. The likeness itself is explained as far as Zak will explain it.
+  - dimension: stakes
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p27-p28
+    rationale: A future greatness and a moral kinship, with no immediate price. The throat is already behind them.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-08#p26-p37
+    rationale: The belly laugh and a wink. One lighter release after the blood, and it does not carry the whole talk.
+  - dimension: narrative_progression
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-08#p28-p40
+    rationale: The training becomes a kinship, and a second brother is implied. One thread moves toward a story he has not heard.
+objective_metrics:
+  word_count: 606
+  dialogue_ratio_estimate: 0.22
+  beat_count: 3

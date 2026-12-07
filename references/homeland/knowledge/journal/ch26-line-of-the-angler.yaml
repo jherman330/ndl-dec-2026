@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch26-line-of-the-angler
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch26-line-of-the-angler
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: His back is on the translucent cord, not on stone. Both hands stick. The scimitars stay in their sheaths while he is reeled up toward the maw. The self-scolding is a damaged cry and is not restored to a word.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-26#p15-p19
+  domain: characters
+- subject: references/homeland/knowledge/bios/monsters/cave-fisher
+  fact: The narration names the creature the angler of the Underdark, a cave fisher. Tugging will not free him from the line.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-26#p15-p19
+  domain: characters

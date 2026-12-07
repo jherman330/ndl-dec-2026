@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch21-foolish-devir
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch21-foolish-devir
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: He begs for Drizzt. She refuses. The time is almost on him, and the tone threatens.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-21#p64-p67
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/sinafay-hunett
+  fact: She knows a bungled attempt on Drizzt. She thinks Drizzt would probably have slain Alton if Masoj had not arrived. Alton says he would have destroyed Drizzt. Neither death is shown.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-21#p69-p71
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: Masoj will kill Drizzt, and maybe Dinin. She promises Alton the high priestesses. He holds. No date is set. A broken word in his complaint is not repaired into drow.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-21#p73-p75
+  domain: characters

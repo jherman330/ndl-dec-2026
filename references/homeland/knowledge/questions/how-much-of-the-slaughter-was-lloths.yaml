@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/how-much-of-the-slaughter-was-lloths
+type: question
+work: references/homeland/work
+status: draft
+text: How much of the slaughter was Lloth's judgment, and how much was Do'Urden's
+  choice?
+events:
+- scene_id: references/homeland/design/scenes/ch11-twenty-years
+  state: introduced

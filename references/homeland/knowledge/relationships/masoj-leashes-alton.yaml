@@ -1,0 +1,15 @@
+# Relationship established in chapter 13. The leash. The acid file is unchanged.
+id: references/homeland/knowledge/relationships/masoj-leashes-alton
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/characters/alton
+claim: Masoj warns him not to harm Drizzt and not to go near him. The untagged prohibition is read as Masoj's. SiNafay put the handling on Masoj. Disobedience would let her expose Alton as a murderous imposter. Imposter is the threat, not a completed disguise. Masoj withholds the plan and reads the eyes as patience bought. A letter-short printing of the house name is still Hun'ett.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch13-you-will-not-harm-him
+sources:
+- references/homeland/source/chapter-13#p25-p34
+- references/homeland/design/scenes/ch13-you-will-not-harm-him

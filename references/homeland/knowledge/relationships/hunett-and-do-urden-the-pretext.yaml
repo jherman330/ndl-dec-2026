@@ -1,0 +1,15 @@
+# Relationship established in chapter 15. Alton is the pretext. The later council file is unchanged.
+id: references/homeland/knowledge/relationships/hunett-and-do-urden-the-pretext
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/factions/house-hunett
+- references/homeland/knowledge/factions/house-do-urden
+claim: Masoj wants the battle with House Do'Urden and will not risk it for the pleasure of Alton's demise. Alton is the link that justifies the attack. Without him the war would have no basis. The attack is not begun. The kill order is not given.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch15-panther-claws
+sources:
+- references/homeland/source/chapter-15#p57-p64
+- references/homeland/design/scenes/ch15-panther-claws

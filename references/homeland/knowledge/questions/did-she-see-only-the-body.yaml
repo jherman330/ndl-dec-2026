@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/did-she-see-only-the-body
+type: question
+work: references/homeland/work
+status: draft
+text: Did she see only the body, or did the hatred tell her what the silence was hiding?
+events:
+- scene_id: references/homeland/design/scenes/a-feint-within-a-feint
+  state: introduced

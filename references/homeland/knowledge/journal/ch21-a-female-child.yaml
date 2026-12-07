@@ -1,0 +1,37 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch21-a-female-child
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch21-a-female-child
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He reports no drow slain, five females for himself, and a hacked female child for Drizzt. The child is alive. The house hears the lie.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-21#p2-p10
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She accepts both sons and expects the Spider Queen's favor against an unknown house. No sign of that favor appears.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-21#p16
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/shar-nadal
+  fact: Dinin names him of House Maevret and says he stole a kill and would not answer. That exchange is not shown. A later memory's damaged name is not joined to him.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-21#p12-p14
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He takes the child-killing as fact. He remembers a mercy he did not give, and this chapter does not show that hour. He reads Drizzt's look as hate.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-21#p9
+  - references/homeland/source/chapter-21#p17-p21
+  domain: knowledge
+  before: He looks over Menzoberranzan while the patrol is out, torn between sneaking to Drizzt's side and hoping the group returns with news of his death. He stays. He watches for the return, waiting for safety, and secretly hoping a lurking monster's claws and fangs end the dilemma. A comma in that hope is damage on the page. One hope remains. Both outcomes stay live. The patrol just seen alive at the lake is, from this balcony, a watch with no result. He is often her lover, a tie already recorded, and they share little else. A hope that he is the father is not upgraded. The battles over Vierna are memory, centuries old, and this balcony does not replay them.

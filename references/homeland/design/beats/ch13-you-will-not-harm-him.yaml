@@ -1,0 +1,74 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch13-you-will-not-harm-him
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch13-you-will-not-harm-him
+status: draft
+beats:
+- id: references/homeland/design/beats/ch13-you-will-not-harm-him#1
+  order: 1
+  paragraph_start: 20
+  paragraph_end: 24
+  beat_type: reveal
+  function: Name Drizzt as the first body on Alton's list.
+  participants:
+  - Alton DeVir
+  - Masoj Hun'ett
+  action: Alton asks if Masoj has seen him, tapping the table in the highest chamber. Younger students of Sorcere are repairing the blasted room. Scorch remains, a legacy of Alton's fireball. Masoj has seen him and heard of the weapons. Eighth after the grand melee is a fine achievement, Alton says, and Masoj adds that by all accounts the prowess could be first, that he will claim it one day, and that Masoj will be careful. Alton promises he will never live to claim it. A damaged digit prints the word for Alton's decision. House Do'Urden's pride in this purple-eyed youth has made Drizzt the first target. His death is to hurt Matron Malice.
+  information: Purple is this scene's color for the eyes. The fireball is attributed to Alton and not replayed. The students' repairs are ongoing.
+  emotional_change: Anxiety in the fingers. Masoj's caution. Alton's promise is eager.
+  tension_change: A rank becomes a death sentence in one speaker's mouth.
+  state_change: Drizzt is selected. Masoj has marked him as someone to be careful around.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch13-you-will-not-harm-him#2
+  order: 2
+  paragraph_start: 25
+  paragraph_end: 27
+  beat_type: confrontation
+  function: Forbid the approach and invoke the matron's task.
+  participants:
+  - Masoj Hun'ett
+  - Alton DeVir
+  action: Masoj decides to end the problem. He warns Alton not to harm Drizzt. The next prohibition, not to go near him, has no speech tag. The card gives it to Masoj, because Alton's grim reply is that he has waited two decades. Masoj snaps that he can wait a few more, reminds him of SiNafay's invitation into the house, the name printed a letter short in this sentence, and of the obedience that alliance requires. Their matron has put the handling of Drizzt on Masoj's shoulders, and he will execute her will.
+  information: Two decades matches the twenty years of the watch, as a round figure in Alton's mouth. The card does not merge it with any other chapter's count of Drizzt's age. The untagged prohibition is inferred.
+  emotional_change: The promise hits a wall. Alton's grimness does not move Masoj.
+  tension_change: A private revenge is claimed as a matron's assignment, and the assignment is not Alton's.
+  state_change: Harm and nearness are forbidden. Masoj holds the task.
+  related_beats:
+  - references/homeland/design/beats/ch13-you-will-not-harm-him#1
+  confidence: inferred
+- id: references/homeland/design/beats/ch13-you-will-not-harm-him#3
+  order: 3
+  paragraph_start: 28
+  paragraph_end: 30
+  beat_type: reveal
+  function: Price disobedience at exposure.
+  participants:
+  - Alton DeVir
+  - Masoj Hun'ett
+  action: Alton rests back and sets what is left of his acid-torn chin in a slender palm, weighing the words of his secret partner. Masoj says SiNafay's plans will bring all the revenge Alton could desire. He snarls the surname that is not Hun'ett and warns that a war with Do'Urden, or any violence they are not sanctioned to commit, brings Hun'ett's wrath. SiNafay will expose him as a murderous imposter and exact every punishment the ruling council allows. Alton cannot refute it. He is a rogue. Beyond the adopted house he has no family and would find no allies. He asks, calmly, what plan she has, so he can survive the torturous years of waiting.
+  information: The acid is a result on the chin. The application is not on the page. "Imposter" is Masoj's threat, not a description of a completed disguise scene.
+  emotional_change: Eagerness sits back into calculation, then into a controlled plea.
+  tension_change: The death he wanted is replaced by the death he would earn by taking it.
+  state_change: He knows the penalty. He has asked for the plan instead of the strike.
+  related_beats:
+  - references/homeland/design/beats/ch13-you-will-not-harm-him#2
+  confidence: observed
+- id: references/homeland/design/beats/ch13-you-will-not-harm-him#4
+  order: 4
+  paragraph_start: 31
+  paragraph_end: 34
+  beat_type: decision
+  function: Withhold the plan and buy the patience with a hint.
+  participants:
+  - Masoj Hun'ett
+  - Alton DeVir
+  action: Masoj knows his mother did not forbid the telling, and also that she would have told Alton herself if she wanted him to know. He says only that Do'Urden's power has grown into a real threat to all the great houses. He loves the intrigue of positioning before a war. He points at House DeVir's fall, perfectly executed with no obvious trail, and starts a sentence about nobles resting easier. He stops, deciding he has said too much. The hot glimmer in Alton's eyes tells him the lure was enough to buy patience.
+  information: The trail-less fall is the example. He does not say the next victim's name. The patience is Masoj's reading of the eyes.
+  emotional_change: Masoj's pleasure in the intrigue. Alton's heat is the sign of a delay accepted.
+  tension_change: A war is almost spoken and then withdrawn. The wait continues.
+  state_change: Alton is leashed. The plan remains SiNafay's and Masoj's.
+  related_beats:
+  - references/homeland/design/beats/ch13-you-will-not-harm-him#3
+  confidence: inferred

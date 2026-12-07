@@ -1,0 +1,15 @@
+# Relationship established in chapter 15. The secret posting. Later files are unchanged.
+id: references/homeland/knowledge/relationships/sinafay-and-masoj-the-posting
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/sinafay-hunett
+- references/homeland/knowledge/bios/characters/masoj-hunett
+claim: She secretly arranged the common one-on-one posting and told him it is scouting only for an expected war. He must not hint at the planned conflict. He sees prudent ways to kill Drizzt and is not fool enough to disobey. The killing is not done.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch15-dark-side-of-magic
+sources:
+- references/homeland/source/chapter-15#p17-p18
+- references/homeland/design/scenes/ch15-dark-side-of-magic

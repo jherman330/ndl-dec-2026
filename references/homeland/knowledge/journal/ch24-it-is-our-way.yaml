@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch24-it-is-our-way
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch24-it-is-our-way
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/briza
+  fact: She holds the snake-headed whip on an unarmed Rizzen and calls patron a meaningless title. He is a male lending seed to the matron. He says he has sired four. She snaps the whip and says three. In the same correction a daughter is spelled Viema and assigned to Zaknafein. Nalfein is said to be dead, leaving only two, one of them female and above Rizzen, and only Dinin truly under his rank. The arithmetic is not straightened. Viema is not rewritten into another name and is not a second person. The child-count is not a family tree. The spoken lines do not name Drizzt as Zaknafein's. She says every eldest daughter seeks the title, that she will take it when Malice is weak with age, and that if not her then Vierna, and if not Vierna then Maya. She calls it their way and the word of Lloth. Quotation at the ends of those claims is damaged and is not patched. The whip answers until Rizzen's next words are an indecipherable scream. The whip is six-headed in this passage. She does not kill him. Drizzt believes she is following Lloth and will not kill Rizzen. That belief is his.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-24#p98-p112
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/rizzen
+  fact: He is unarmed. He does not deny the correction. He asks if Malice knows the eldest daughter seeks her title, and if Briza admits she will kill her. He says Briza will not wait for age when a dagger will expedite the transfer. The whip takes the rest of that answer. He is not killed.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-24#p98-p112
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He follows the whip and stays at the corner. He had always suspected Rizzen was not his true father. Rizzen never scolded him, praised him, or offered advice or training. Hearing it said, and hearing no denial, is what lands. The spoken lines do not name him as Zaknafein's. A hope that Zak is the father is not upgraded by this correction. He wants to cut them both down and cannot. A void beginning to grow in his heart asks whether he would care if the frenzy killed Rizzen.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-24#p98-p112
+  domain: knowledge
+- subject: references/homeland/knowledge/articles/lloth
+  fact: Briza calls daughter-succession their way and the word of Lloth. The goddess is not shown speaking. The claim is hers. The closing quotes are damaged.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-24#p105-p108
+  domain: knowledge

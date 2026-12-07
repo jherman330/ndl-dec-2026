@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-he-protect-dinin-or-his-body
+type: question
+work: references/homeland/work
+status: draft
+text: Will he protect Dinin to keep his own body, or because the brother is still
+  his to guard?
+events:
+- scene_id: references/homeland/design/scenes/ch17-protect-your-brother
+  state: introduced

@@ -1,0 +1,18 @@
+# Checkpoint for chapter-11 / segment-chapter.
+id: references/homeland/runs/0041-segment-chapter-chapter-11
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-11
+status: completed
+inputs:
+  - references/homeland/source/chapter-11
+outputs:
+  - references/homeland/design/scenes/ch11-extension-of-his-rage
+  - references/homeland/design/scenes/ch11-claim-your-second-kill
+  - references/homeland/design/scenes/ch11-to-lose-is-to-die
+  - references/homeland/design/scenes/ch11-this-is-the-world
+  - references/homeland/design/scenes/ch11-twenty-years
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because chapters 10 through 13 were requested together.

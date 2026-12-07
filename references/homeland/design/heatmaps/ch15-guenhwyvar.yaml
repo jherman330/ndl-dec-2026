@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 15 chamber and the cat. Presence, not quality.
+id: references/homeland/design/heatmaps/ch15-guenhwyvar
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch15-guenhwyvar
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-15#p20-p56
+    rationale: Interview, two bolts, the pin, the lie, and the dismissal turn quickly, then the hours with the cat dwell. The reader gets a spike and a deliberate cooling.
+  - dimension: action_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-15#p31-p40
+    rationale: The tutelage had no blow, which is why the bolts and the panther are a jump. Lightning, a dive, drawn scimitars, and a body slammed to the floor carry the chamber. Talk and play take the scene back, so the fight does not dominate every page.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-15#p31-p51
+    rationale: Alton decides the revenge will not wait, and the truth is one sentence from being spoken when the cat hits. Drizzt's life and the war's secrecy are immediate until Masoj's lie and Alton's permission to leave spend them.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-15#p37-p54
+    rationale: Alarm gives way to wonder at the muscles and the eyes, and that wonder is strong enough to bury the question. Feeling changes the scene once. It does not run the bolts.
+  - dimension: character_development
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-15#p52-p56
+    rationale: He sets a recognized lie aside because of the cat. Alton's patience breaks and then retreats. A bond starts. Neither person leaves as someone new beyond that choice.
+  - dimension: character_revelation
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-15#p37-p56
+    rationale: The panther overturns an attempted murder into wonder, and the pause before Drizzt is a new reading of a creature the figurine can still send away.
+  - dimension: worldbuilding
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-15#p31-p40
+    rationale: The wand, the mind-magic boast, and a panther stored in onyx and returned to its own plane are new instruments. They change what a Sorcere master and a student's pocket can do. The plane is not named here.
+  - dimension: mystery_and_intrigue
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-15#p36-p48
+    rationale: Who the master is, why he attacked, and why a student may pin him drive the chamber. The reader knows more than Drizzt. He notices the lie and lets it go, so the intrigue is pressed and then declined.
+  - dimension: stakes
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-15#p36-p44
+    rationale: The bolts are meant to kill, and Alton's life with SiNafay is the price of being caught. Both are personal and close. The hours of play lower them only after the pin.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-15#p33-p36
+    rationale: The taunt about how many bolts he can dodge is threat, not play. The lesson-voice is a cover. Neither gives the reader a lighter beat.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-15#p37-p56
+    rationale: The revenge inside the mask fails, the cover holds, and Guenhwyvar becomes the interest that will outlast the lesson. The Hun'ett thread gains a companion it can use.
+objective_metrics:
+  word_count: 1150
+  dialogue_ratio_estimate: 0.4
+  beat_count: 3

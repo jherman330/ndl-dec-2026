@@ -1,0 +1,42 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch17-another-enemy-defeated
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch17-another-enemy-defeated
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Weeks of patrol sit behind the peninsula. He and Guenhwyvar clear it. A nearer bolt blinds him, and he walks away rather than watch the scolding. He burns the dead troll because only fire keeps them down. He wonders whether all twelve of the other drow, by his count, survived, and whether he cares. The companion who matters is safe at home, and this chapter names that home the Astral Plane. He likes the work on monsters. Lethargy still marks every step. The chapel is still in him. He knows the scimitars will soon meet drow flesh. This scene's kills stay on the scrags.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-17#p95-p115
+  domain: characters
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: The cat was placed at the peninsula's base, crosses in one stride, and tears the life out. It manages a brush along his leg as it obeys Masoj, then is ordered gone. The figurine sends it home. It is not killed. A damaged word in Masoj's snarl is not a new name.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-17#p95-p109
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He wants a third bolt between the shoulders. Dinin is watching more than casually, and the bolt stays a want. He whispers for Matron SiNafay to give the kill order soon. He wonders how much longer he can carry the task, and whether he could win even now. The kill still needs her order. The order is not given.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-17#p102-p109
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He is off to the side, watching more than casually. That presence is the restraint on the bolt. He orders a guard. Slaves, goblins, and orcs search and salvage. No drow dies.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-17#p102-p115
+  domain: characters
+- subject: references/homeland/knowledge/bios/monsters/scrag
+  fact: The peninsula scrags are dead, and another after them. Fire finishes the dead troll. The page's troll and the scrags are the same work, not two kinds.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-17#p95-p115
+  domain: world

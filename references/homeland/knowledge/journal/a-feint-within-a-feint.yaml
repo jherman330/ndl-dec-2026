@@ -1,0 +1,32 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/a-feint-within-a-feint
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/a-feint-within-a-feint
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Faerie fire outlines him. He drops darkness and scrambles out low while Zak, levitating, sweeps at face height. A hilt into the face knocks him unconscious. Zak names a feint within a feint within a feint.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-08#p73-p88
+  domain: characters
+  before: He has seen his mother only a few times in three years, and they have exchanged no words. Zak kicks him in the nose. Cartilage crackles and blood runs. "What are you. ." is not completed. A damaged join in the sight of Zak is not extra sight.
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She says he is ready for the Academy. She has seen the body. Zak does not answer.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-08#p81
+  - references/homeland/source/chapter-08#p89-p90
+  domain: knowledge
+  before: Drizzt goes to the Academy in a year. She does not doubt the blade. She says he has the proper blood and wants the heart and the attitude. The bloodline claim does not name Zak. A hope that Zak is the father is not upgraded.
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: The hatred on the student's face sickens him. He decides the ugliness was required so she would not hear the attitudes she would not approve.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-08#p80-p81
+  domain: knowledge
+  before: He charges so she will not hear an answer that would let her pull the boy from him and hand the training to Dinin or some other passionless killer. A damaged join in that motive is paraphrased, not repaired into a different order.

@@ -1,0 +1,15 @@
+# Knowledge article. House Maevret.
+id: references/homeland/knowledge/factions/house-maevret
+type: article
+work: references/homeland/work
+subtype: faction
+title: House Maevret
+status: draft
+facts:
+- statement: Dinin says Shar Nadal of this house stole a female kill from Drizzt, and that the son would not answer Drizzt's challenge. Briza reasons Lloth would then favor Maevret. Dinin says no. The exchange is not shown on the raid.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch21-a-female-child
+  sources:
+  - references/homeland/source/chapter-21#p12-p14
+  - references/homeland/design/scenes/ch21-a-female-child

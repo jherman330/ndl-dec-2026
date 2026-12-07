@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-he-lower-the-blades
+type: question
+work: references/homeland/work
+status: draft
+text: Can he lower the blades before another opponent is put in front of them?
+events:
+- scene_id: references/homeland/design/scenes/ch10-finish-the-strike
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch10-never-strike-a-female
+  state: resolved

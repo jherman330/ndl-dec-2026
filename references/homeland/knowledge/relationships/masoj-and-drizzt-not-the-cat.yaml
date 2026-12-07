@@ -1,0 +1,15 @@
+# Relationship. The mutter is a method, and it is not heard.
+id: references/homeland/knowledge/relationships/masoj-and-drizzt-not-the-cat
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/characters/drizzt
+claim: He mutters that he shall not use the cat to kill Drizzt and that he wants the pleasure himself. The mutter shares its paragraph with the scowl. Drizzt is not shown hearing it. What Drizzt acts on is jealousy. The killing is not done.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+sources:
+- references/homeland/source/chapter-22#p17-p19
+- references/homeland/design/scenes/ch22-as-wicked-as-surface-elves

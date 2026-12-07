@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-viernas-gloom-bring-the-pursuit
+type: question
+work: references/homeland/work
+status: draft
+text: Can Vierna's gloom bring the pursuit back before he is beyond the compound?
+events:
+- scene_id: references/homeland/design/scenes/ch29-not-likely
+  state: introduced

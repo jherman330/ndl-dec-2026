@@ -1,0 +1,23 @@
+# Checkpoint for chapter-12 / analyze-scene.
+id: references/homeland/runs/0046-analyze-scene-chapter-12
+type: run
+work: references/homeland/work
+skill: analyze-scene
+target: references/homeland/source/chapter-12
+status: completed
+inputs:
+  - references/homeland/source/chapter-12
+  - references/homeland/design/scenes/ch12-tier-breche
+  - references/homeland/design/scenes/ch12-we-are-the-drow
+  - references/homeland/design/scenes/ch12-edge-leaving-my-hands
+  - references/homeland/design/scenes/ch12-only-one-victor
+  - references/homeland/design/scenes/ch12-it-is-our-way
+outputs:
+  - references/homeland/design/scenes/ch12-tier-breche
+  - references/homeland/design/scenes/ch12-we-are-the-drow
+  - references/homeland/design/scenes/ch12-edge-leaving-my-hands
+  - references/homeland/design/scenes/ch12-only-one-victor
+  - references/homeland/design/scenes/ch12-it-is-our-way
+prompt: .cursor/skills/analyze-scene/SKILL.md
+git_commit: none
+next_action: Score the scenes.

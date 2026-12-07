@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/when-will-drizzt-hear-the-name
+type: question
+work: references/homeland/work
+status: draft
+text: When will Drizzt hear the name and the motive the bolts were about to spend?
+events:
+- scene_id: references/homeland/design/scenes/ch15-guenhwyvar
+  state: introduced

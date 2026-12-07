@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-did-sinafay-tell-him
+type: question
+work: references/homeland/work
+status: draft
+text: What did SiNafay tell him, and what did she keep?
+events:
+- scene_id: references/homeland/design/scenes/ch11-twenty-years
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch13-you-will-not-harm-him
+  state: reinforced

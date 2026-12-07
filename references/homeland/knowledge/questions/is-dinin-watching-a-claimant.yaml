@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-dinin-watching-a-claimant
+type: question
+work: references/homeland/work
+status: draft
+text: Is Dinin watching a claimant, or the title he took from Nalfein?
+events:
+- scene_id: references/homeland/design/scenes/ch13-eyeing-the-title
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch13-so-i-have-learned
+  state: reinforced

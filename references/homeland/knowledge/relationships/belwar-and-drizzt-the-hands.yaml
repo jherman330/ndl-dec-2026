@@ -1,0 +1,15 @@
+# Relationship. The life is bought, and the price is the hands.
+id: references/homeland/knowledge/relationships/belwar-and-drizzt-the-hands
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/belwar
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Drizzt withholds the mercy speech and buys the life with a story of reputation. Dinin prices it at the hands and wants the screams. Drizzt does not flinch. Belwar does not scream, reads an apology in the face that looks away, and is ushered out alive. The clean blow he promised is not the stroke he receives. He is not dead.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+sources:
+- references/homeland/source/chapter-23#p66-p81
+- references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands

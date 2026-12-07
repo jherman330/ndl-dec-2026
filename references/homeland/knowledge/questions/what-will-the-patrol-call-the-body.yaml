@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-will-the-patrol-call-the-body
+type: question
+work: references/homeland/work
+status: draft
+text: What will the patrol call a body it has not yet named?
+events:
+- scene_id: references/homeland/design/scenes/ch14-steal-the-child
+  state: introduced

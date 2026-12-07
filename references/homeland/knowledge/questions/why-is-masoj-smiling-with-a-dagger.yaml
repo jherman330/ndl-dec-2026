@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/why-is-masoj-smiling-with-a-dagger
+type: question
+work: references/homeland/work
+status: draft
+text: Why is Masoj smiling with only a dagger if another spell is still available?
+events:
+- scene_id: references/homeland/design/scenes/ch28-the-broken-wand
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch28-they-will-heal
+  state: resolved

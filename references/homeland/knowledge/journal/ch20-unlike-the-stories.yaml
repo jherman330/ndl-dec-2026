@@ -1,0 +1,23 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch20-unlike-the-stories
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch20-unlike-the-stories
+status: draft
+changes:
+- subject: references/homeland/knowledge/locations/the-surface
+  fact: Dinin says the trees are akin to the mushroom groves, neither sentient nor harmful. A score of surface elves dance, children among them, and they are not described as armed.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-20#p25
+  - references/homeland/source/chapter-20#p28
+  domain: locations
+  before: They are under the stars. One fire shows in the wooded valley. From the first step the world is not the vile one the masters described.
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He finds them unlike Hatch'net's wretches. He misses the hand signals and does not report what he sees. He hopes the labored breath is mistaken for battle-lust.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-20#p31
+  domain: characters

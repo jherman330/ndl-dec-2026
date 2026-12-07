@@ -1,0 +1,26 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/yochlol
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: The handmaiden exacts a penance
+status: draft
+summary: Spiders pour from the handmaiden, and the second summons takes penance and leaves.
+setup_id: references/homeland/design/scenes/fireball-at-his-own-feet
+payoff_id: references/homeland/design/scenes/ch25-not-forgiven
+scene_ids:
+- references/homeland/design/scenes/fireball-at-his-own-feet
+- references/homeland/design/scenes/ch24-already-known
+- references/homeland/design/scenes/ch25-not-forgiven
+bio_ids:
+- references/homeland/knowledge/bios/monsters/yochlol
+steps:
+- scene_id: references/homeland/design/scenes/fireball-at-his-own-feet
+  statement: The mouth pours spiders. Masoj's cry that to kill spiders is forbidden breaks off at "by the-" and is not completed. Alton throws the clerics and their laws aside. That broken clause is not repaired into a statute.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch24-already-known
+  statement: Incense in a deep onyx bowl brings a hairless head, then a half-melted form, then a body behind Malice with tentacles on her shoulders. It speaks into their heads. One short line has no speaker and is left unassigned. It greets her aloud, accepts the summons, and says the males pleased Lloth even above the females. A war warning in a later paragraph is untagged and is not pinned on the yochlol. Favor is hedged with perhaps. It declares that the Spider Queen does not give an answer already known. The bowl shatters. The handmaiden is gone.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch25-not-forgiven
+  statement: The second summons finds it enraged, not toying. One pleasing act does not pardon the recent past. The act is not named. Flames and flying spiders are taken as penance. It says, one final time, that already-known answers are not given. A blast follows. A stray mark on that word and a sentence broken after House are one departure, not a second event. The four tumble. The handmaiden is gone. Briza closes the gate to the Abyss.
+  stance: fact

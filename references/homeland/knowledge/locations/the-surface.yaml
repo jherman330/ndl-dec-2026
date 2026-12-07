@@ -1,0 +1,46 @@
+# Knowledge article. The surface.
+id: references/homeland/knowledge/locations/the-surface
+type: article
+work: references/homeland/work
+subtype: location
+title: The surface
+status: draft
+facts:
+- statement: Drizzt makes himself call the scented approach wholly evil, a bait into a murderous grip.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch20-half-a-cycle
+  sources:
+  - references/homeland/source/chapter-20#p4
+  - references/homeland/design/scenes/ch20-half-a-cycle
+- statement: Under the stars the world is not the vile one the masters described. One fire shows in a wooded valley. Dinin knows the song on the wind as the elves' calling. Drizzt cannot tell whether the comfort is a trap or his companions see through tainted eyes.
+  confidence: observed
+  stance: speculation
+  learned_in: references/homeland/design/scenes/ch20-under-the-stars
+  sources:
+  - references/homeland/source/chapter-20#p20-p24
+  - references/homeland/design/scenes/ch20-under-the-stars
+- statement: Dinin says the trees are akin to the mushroom groves, neither sentient nor harmful. A score of surface elves dance and sing in a glade, children among them. They are not described as armed.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch20-unlike-the-stories
+  sources:
+  - references/homeland/source/chapter-20#p25
+  - references/homeland/source/chapter-20#p28
+  - references/homeland/design/scenes/ch20-unlike-the-stories
+- statement: The bows drop several elves. The drow cut down the unarmed camp and hack the bodies after death. An unnamed warrior kills the woman who reaches Drizzt and takes her head. The child who runs at that corpse is left alive.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch20-sparkling-eyes
+  sources:
+  - references/homeland/source/chapter-20#p32-p38
+  - references/homeland/source/chapter-20#p48-p49
+  - references/homeland/design/scenes/ch20-sparkling-eyes
+- statement: The sun's rim hits drow eyes like fire. The cleric calls it the horror and a fitting punishment for the surface cousins. Drizzt stays in it, calls the dawn beautiful, and wishes a thousand such suns on the chapels of Menzoberranzan. The wish is not spoken to her. He is hurt and still able to lead the descent.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch20-a-thousand-suns
+  sources:
+  - references/homeland/source/chapter-20#p70
+  - references/homeland/source/chapter-20#p75-p81
+  - references/homeland/design/scenes/ch20-a-thousand-suns

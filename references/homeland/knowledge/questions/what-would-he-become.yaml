@@ -1,0 +1,17 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-would-he-become
+type: question
+work: references/homeland/work
+status: draft
+text: What would he become if that question were allowed to stand?
+events:
+- scene_id: references/homeland/design/scenes/what-more-could-he-become
+  state: introduced
+- scene_id: references/homeland/design/scenes/cry-for-a-faerie
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/a-child-of-his-loins
+  state: reinforced
+- scene_id: references/homeland/design/scenes/this-one-is-different
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/we-think-alike
+  state: partially_answered

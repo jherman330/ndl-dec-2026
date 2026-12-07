@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-spell-land-before-alton-moves
+type: question
+work: references/homeland/work
+status: draft
+text: Will the spell land before Alton can move?
+events:
+- scene_id: references/homeland/design/scenes/alton-is-summoned
+  state: introduced

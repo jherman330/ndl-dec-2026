@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch29-you-killed-him
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch29-you-killed-him
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He demands Zak again. She says Zak is of no concern and names Drizzt weapon master of House Do'Urden. Lloth has forgiven his insolence, by her say. The words cut him. He whispers that she killed Zak. That is the truth he names. It is an accusation. The page does not show the body or the stroke. She returns that he killed Zak, that he lives as the elven child lives, and that the Spider Queen demanded restitution. He asks if she sacrificed Zaknafein. She says Zak went willingly to the altar for Drizzt's sake. The sting does not become the guilt. He has not accepted the station. A damaged opening mark on the elven-child line is not repaired. The scene title is not a death.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-29#p57-p73
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: The weapon master title is her offer, not a settled rank. She warns him about how he speaks of Queen Lloth, tells him to forget Zaknafein, and offers his life in exchange for doing as she bids, as Zaknafein once did. Her protest is that she kept the bargain and that Zaknafein went willingly to the altar. That protest is not the stroke. The offer is spoken in front of the family and is still a question.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-29#p57-p73
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He is still not in the room. Drizzt's whisper and Malice's altar story are the accounts. Neither is a body, and neither is the act. The willingness is her protest. The fatherhood already spoken is not edited by this scene.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-29#p57-p73
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He is not the only one who gasps when she pairs Drizzt's life with the elven child's life. The gasp marks the deception as news in the room. He does not speak the killing.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-29#p61-p66
+  domain: characters

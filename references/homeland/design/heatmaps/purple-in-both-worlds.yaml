@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-03#p73-p76
   rationale: Vierna accepts a post she hates because the alternative is worse. That is a forced commitment.
+- dimension: character_revelation
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-03#p68-p76
+  rationale: Malice turns an unheard-of color into a sister's decade and a threat. Vierna's ambition is the study she is about to lose, and the thought she swallows is about her mother, not the child. Briza wants the boy in order to teach a male his place.
 - dimension: worldbuilding
   value: 6
   confidence: high

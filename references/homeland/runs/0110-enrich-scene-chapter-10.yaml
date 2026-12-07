@@ -1,0 +1,17 @@
+# Checkpoint for the Chapter 10 reader fields.
+id: references/homeland/runs/0110-enrich-scene-chapter-10
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-10
+status: completed
+inputs:
+  - references/homeland/source/chapter-10
+outputs:
+  - references/homeland/design/scenes/ch10-this-farce
+  - references/homeland/design/scenes/ch10-finish-the-strike
+  - references/homeland/design/scenes/ch10-never-strike-a-female
+  - references/homeland/design/scenes/ch10-do-not-send-him
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: none
+next_action: Read the enrichment challenges before extracting knowledge.

@@ -9,3 +9,7 @@ events:
   state: introduced
 - scene_id: references/homeland/design/scenes/zaknafein-asks-the-city
   state: partially_answered
+- scene_id: references/homeland/design/scenes/three-hundred-or-three-hundred-fifty
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ninth-house-and-the-warning
+  state: partially_answered

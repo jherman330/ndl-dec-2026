@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch19-a-surface-raid
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch19-a-surface-raid
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-19#p1-p31
+    rationale: Quiet doubt, a caught lecture, and the announcement. The faerie passage dwells, then the raid arrives as the turn.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-19#p1-p22
+    rationale: He sheathes a blade and kneels. The gnomes are already gone. The reader gets a pause, not a hunt.
+  - dimension: dramatic_tension
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-19#p10-p28
+    rationale: He wants a bearable account of his people, and the brother's doctrine opposes it. The danger of the loud tunnel is real and brief.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-19#p7-p31
+    rationale: Confusion, the clinging hope, and the refusal to feel the pride. Feeling is what the announcement is for.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-19#p9-p31
+    rationale: He says the conclusions are unacceptable and still clings to the legend he calls a lie. The raid gives that split a date.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-19#p18-p31
+    rationale: The reader gets one new reading of the hope. He needs the surface elves to be the cause of everything he hates, and he already suspects the legend is a lie. The raid gives that split a date without choosing a side.
+  - dimension: worldbuilding
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-19#p5-p18
+    rationale: The Astral figurine, the heat-limit of a route, and the split between Underdark enemies and the blamed cousins. The reader gets the terms of the doubt.
+  - dimension: mystery_and_intrigue
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-19#p17-p30
+    rationale: He suspects Dinin is hiding something, and the suspicion is the raid itself. What the elves will turn out to be stays open.
+  - dimension: stakes
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-19#p26-p31
+    rationale: Weeks away from the city, against the foes he needs to be villains. The cost is the hope, and the journey has not started.
+  - dimension: humor_and_levity
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-19#p19-p21
+    rationale: Whatever they may be, and Dinin's chuckle at sarcasm that has become ordinary. One lighter beat inside a grave correction.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-19#p24-p31
+    rationale: A patrol argument becomes a surface raid. The reader leaves the tunnels' routine for a mission that can confirm or kill the excuse.
+objective_metrics:
+  word_count: 1094
+  dialogue_ratio_estimate: 0.42
+  beat_count: 4

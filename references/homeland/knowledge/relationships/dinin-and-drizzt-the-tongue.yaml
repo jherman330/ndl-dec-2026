@@ -1,0 +1,15 @@
+# Relationship established in chapter 14. The blade on the wound. The duel file is unchanged.
+id: references/homeland/knowledge/relationships/dinin-and-drizzt-the-tongue
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/dinin
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Dinin calls it a fine fight with one loss. When Drizzt says Hatch'net knew the bend, Dinin lays a blade across the back wound and threatens to cut the tongue out. The staging stays unspoken. The tongue is not cut.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch14-of-no-consequence
+sources:
+- references/homeland/source/chapter-14#p46-p62
+- references/homeland/design/scenes/ch14-of-no-consequence

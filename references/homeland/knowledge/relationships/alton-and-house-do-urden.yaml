@@ -1,0 +1,15 @@
+# Relationship established in chapter 11. He watches the house SiNafay already named. The attack file is unchanged.
+id: references/homeland/knowledge/relationships/alton-and-house-do-urden
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/alton
+- references/homeland/knowledge/factions/house-do-urden
+claim: He sits against a mushroom every day for a week and names Daermon N'a'shezbaernon, which he calls the Ninth House, as the house that murdered his family. The ninth is his naming, not a new charter. SiNafay ended the search. The rage has not diminished. No plan is chosen. This scene does not show those deaths.
+confidence: observed
+stance: belief
+learned_in: references/homeland/design/scenes/ch11-twenty-years
+sources:
+- references/homeland/source/chapter-11#p75-p81
+- references/homeland/design/scenes/ch11-twenty-years

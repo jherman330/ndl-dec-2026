@@ -1,0 +1,16 @@
+# Relationship established in chapter 10. The whip after the nick. The earlier whip-lesson file is unchanged.
+id: references/homeland/knowledge/relationships/briza-and-drizzt-the-stain
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/briza
+- references/homeland/knowledge/bios/characters/drizzt
+claim: She freezes the goblin and, with Malice, puts commands on the hand until the blade finds the heart. After the nick on Maya, the stained scimitar is a viper, and Briza's six heads beat him unconscious through the new armor while she screams that he must never strike a drow female.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch10-never-strike-a-female
+sources:
+- references/homeland/source/chapter-10#p42-p52
+- references/homeland/source/chapter-10#p61-p64
+- references/homeland/design/scenes/ch10-finish-the-strike

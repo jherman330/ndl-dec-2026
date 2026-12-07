@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/greetings-zaknafein
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/greetings-zaknafein
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-06#p29-p37
+    rationale: Cloak, greeting, freeze, and the reading of the eyes. The reader gets successive reactions with little dwell.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-06#p30-p35
+    rationale: A cloak is placed and a whip is fumbled. The reader watches faces, not a fight.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-06#p31-p36
+    rationale: He spoke without leave, and the whip is in Briza's uncertain hand. The reader waits for a blow that the eldest daughter, for once, does not start.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-06#p30-p37
+    rationale: Elation, stun, a hidden laugh, and a smile that survives in the eyes. Feeling is what the reader uses to judge the breach.
+  - dimension: character_development
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-06#p37-p37
+    rationale: Zak decides the disrespect was deliberate. The reader sees the choice form, and the scene stops before he spends it.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-06#p31-p37
+    rationale: The greeting refuses the reading of a slip or of innocence. The smile stays in the eyes, Briza fumbles a whip she almost never hesitates to use, and Zak is the one trying not to laugh at Malice's heat.
+  - dimension: worldbuilding
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-06#p30-p31
+    rationale: The piwafwi and the rule about leave to speak. The reader already knows station. This adds the garment and the privilege.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-06#p37-p37
+    rationale: Innocence or intent. Zak settles it for the reader as intent, so the question does not stay open.
+  - dimension: stakes
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-06#p31-p35
+    rationale: A public punishment is available and does not fall. The reader feels a local, immediate cost hovering over a greeting.
+  - dimension: humor_and_levity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-06#p32-p36
+    rationale: The rise from the walk is this laugh. The approach had none. Here Malice's bright face, Zak's pinched mouth, and Briza's first hesitation carry the middle of the scene.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-06#p30-p37
+    rationale: The boy is cloaked and has greeted Zak by breaking the ceremony. The reader has the meeting, and the school is not yet the question.
+objective_metrics:
+  word_count: 296
+  dialogue_ratio_estimate: 0.34
+  beat_count: 3

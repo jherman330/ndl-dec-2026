@@ -1,0 +1,15 @@
+# Relationship established in chapter 11. The morning after the hall.
+id: references/homeland/knowledge/relationships/drizzt-and-zaknafein-no-farewell
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/zaknafein
+claim: Drizzt looks back for another attack or a goodbye and concludes Zak will not come. He had thought them friends beyond the five years of lessons. He classes the bond as finished. No new message arrives.
+confidence: observed
+stance: belief
+learned_in: references/homeland/design/scenes/ch11-this-is-the-world
+sources:
+- references/homeland/source/chapter-11#p68-p70
+- references/homeland/design/scenes/ch11-this-is-the-world

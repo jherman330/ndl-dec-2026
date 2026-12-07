@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-the-brush-survive
+type: question
+work: references/homeland/work
+status: draft
+text: Does the brush along the leg survive the order that sends the cat home?
+events:
+- scene_id: references/homeland/design/scenes/ch17-another-enemy-defeated
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch19-a-surface-raid
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch19-the-cat-stays
+  state: partially_answered

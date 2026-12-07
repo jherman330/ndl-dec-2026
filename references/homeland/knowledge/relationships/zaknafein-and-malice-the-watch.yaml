@@ -1,0 +1,15 @@
+# Relationship established in chapter 17. The balcony watch. The earlier file is unchanged.
+id: references/homeland/knowledge/relationships/zaknafein-and-malice-the-watch
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/zaknafein
+- references/homeland/knowledge/bios/characters/malice
+claim: While the patrol is out she keeps a close eye, senses the anguish, and withholds her approval. He stays. The confinement is his reading of her attention. He is often her lover, a tie already recorded, and they share little else. He thinks of the battles over Vierna, centuries ago, and this balcony does not replay them. He wonders if she fears he might do better with a male. Apparently she does. He cannot measure the influence. A comma keeps the monster's claws and fangs inside one hope. A hope that he is Drizzt's father is not upgraded.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch17-claws-and-fangs
+sources:
+- references/homeland/source/chapter-17#p116-p120
+- references/homeland/design/scenes/ch17-claws-and-fangs

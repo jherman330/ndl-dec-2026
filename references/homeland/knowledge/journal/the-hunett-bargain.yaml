@@ -1,0 +1,30 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/the-hunett-bargain
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/the-hunett-bargain
+status: draft
+changes:
+- subject: references/homeland/knowledge/factions/house-hunett
+  fact: Masoj calls himself a prince of the sixth house, then supposes fifth because DeVir is gone. Alton says the house is sixth, and says not yet to fifth. Fifth is not settled.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-03#p78-p82
+  domain: threads
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: He offers to become the Faceless One and to let the burned corpse be Alton DeVir. He claims thirty years of study. Masoj has not accepted.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-03#p100-p107
+  domain: characters
+  before: Alton is alive and still the target of the second dart.
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He adds the right to kill the witness later. That killing is not done. He is still weighing the ally.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-03#p105-p107
+  domain: characters
+  before: Masoj shot him with the master's two-handed crossbow. He praises the weapon and fits another dart.

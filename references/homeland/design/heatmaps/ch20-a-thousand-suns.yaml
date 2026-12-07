@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch20-a-thousand-suns
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch20-a-thousand-suns
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-20#p66-p81
+    rationale: The second duty, the dawn, the stay, the wish, and the descent. One ordeal with a clear end when the body gives out.
+  - dimension: action_intensity
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-20#p69-p81
+    rationale: The drop from the killing is the second duty. Recoil, stripping, a burn in the eyes, and a dizzy scramble. The reader watches an assault by light, not a fight.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-20#p70-p80
+    rationale: Calling the dawn beautiful draws both glares, and staying in the ray risks the skin she names. The want to keep the light is opposed by the body and by rank.
+  - dimension: emotional_intensity
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-20#p70-p80
+    rationale: Sarcasm, beauty, purgatory, and a hopeless wish aimed at the chapels. Feeling still dominates after the slaughter's peak has passed.
+  - dimension: character_development
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-20#p77-p80
+    rationale: He takes the assigned horror as a cleansing and wishes it on his own city. The reader gets a new aim, and then watches him lead them home anyway.
+  - dimension: character_revelation
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-20#p77-p80
+    rationale: The burn was assigned as horror. He takes it as a cleaning and aims it, unspoken, at the chapels. The reader now has that wish, and still watches him lead them down.
+  - dimension: worldbuilding
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-20#p66-p75
+    rationale: A secret second purpose, gear shadowed from the light, and a dawn that hits these eyes like fire. The reader learns what the matrons meant by the ultimate horror.
+  - dimension: mystery_and_intrigue
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-20#p66-p68
+    rationale: The second purpose is explained at once. His inward sarcasm and the chapel-wish stay private, and they do not drive a withheld plot.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-20#p71-p80
+    rationale: The light can burn them, and the spoken beauty is already an offense. Identity and the body are in play, with the killing behind them.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-20#p67-p80
+    rationale: The inward sarcasm and the hopeless chuckle are one bitter lightness. They do not lift the ordeal.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-20#p77-p81
+    rationale: The surface test is complete, and he names the raiders as the horror. The way down starts with him at the point.
+objective_metrics:
+  word_count: 528
+  dialogue_ratio_estimate: 0.25
+  beat_count: 4

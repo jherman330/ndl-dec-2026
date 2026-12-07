@@ -20,7 +20,9 @@
           "target_id": { "type": "string" },
           "claim": { "type": "string" },
           "reason": { "type": "string" },
-          "locator": { "type": "string" }
+          "locator": { "type": "string" },
+          "severity": { "enum": ["note", "question", "defect"] },
+          "suggested_skill": { "type": "string" }
         }
       }
     }

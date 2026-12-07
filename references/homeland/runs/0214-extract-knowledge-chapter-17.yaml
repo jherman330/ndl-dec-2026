@@ -1,0 +1,56 @@
+# Checkpoint for Chapter 17 knowledge.
+id: references/homeland/runs/0214-extract-knowledge-chapter-17
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-17
+status: completed
+inputs:
+  - references/homeland/source/chapter-17
+  - references/homeland/design/scenes/ch17-so-i-am-home
+  - references/homeland/design/scenes/ch17-two-hands-is-dead
+  - references/homeland/design/scenes/ch17-ninth-house
+  - references/homeland/design/scenes/ch17-protect-your-brother
+  - references/homeland/design/scenes/ch17-another-enemy-defeated
+  - references/homeland/design/scenes/ch17-claws-and-fangs
+outputs:
+  - references/homeland/knowledge/bios/monsters/scrag
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/zaknafein
+  - references/homeland/knowledge/bios/characters/dinin
+  - references/homeland/knowledge/bios/characters/vierna
+  - references/homeland/knowledge/bios/characters/malice
+  - references/homeland/knowledge/bios/characters/briza
+  - references/homeland/knowledge/bios/characters/maya
+  - references/homeland/knowledge/bios/characters/nalfein
+  - references/homeland/knowledge/bios/characters/rizzen
+  - references/homeland/knowledge/bios/characters/masoj-hunett
+  - references/homeland/knowledge/bios/characters/sinafay-hunett
+  - references/homeland/knowledge/bios/monsters/guenhwyvar
+  - references/homeland/knowledge/factions/house-do-urden
+  - references/homeland/knowledge/factions/house-baenre
+  - references/homeland/knowledge/factions/house-hunett
+  - references/homeland/knowledge/articles/house-elimination
+  - references/homeland/knowledge/articles/lloth
+  - references/homeland/knowledge/articles/onyx-figurine
+  - references/homeland/knowledge/articles/drow-innate-power
+  - references/homeland/knowledge/locations/menzoberranzan
+  - references/homeland/knowledge/locations/narbondel
+  - references/homeland/knowledge/relationships/briza-and-drizzt-the-bow
+  - references/homeland/knowledge/relationships/maya-and-drizzt-homecoming
+  - references/homeland/knowledge/relationships/zaknafein-and-drizzt-two-hands
+  - references/homeland/knowledge/relationships/zaknafein-and-drizzt-the-hope
+  - references/homeland/knowledge/relationships/malice-and-drizzt-protect-the-brother
+  - references/homeland/knowledge/relationships/dinin-and-drizzt-the-patrol-charge
+  - references/homeland/knowledge/relationships/masoj-and-drizzt-the-third-bolt
+  - references/homeland/knowledge/relationships/masoj-and-guenhwyvar-the-loyalties
+  - references/homeland/knowledge/relationships/zaknafein-and-malice-the-watch
+  - references/homeland/knowledge/journal/ch17-so-i-am-home
+  - references/homeland/knowledge/journal/ch17-two-hands-is-dead
+  - references/homeland/knowledge/journal/ch17-ninth-house
+  - references/homeland/knowledge/journal/ch17-protect-your-brother
+  - references/homeland/knowledge/journal/ch17-another-enemy-defeated
+  - references/homeland/knowledge/journal/ch17-claws-and-fangs
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

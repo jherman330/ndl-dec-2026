@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 14 reckoning in the cul-de-sac. Presence, not quality.
+id: references/homeland/design/heatmaps/ch14-of-no-consequence
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch14-of-no-consequence
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-14#p46-p62
+    rationale: House, sex, purse, praise, blame, and the blade arrive as short turns. The argument dwells once he accuses the master, so the motion is steady rather than unbroken.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-14#p54-p61
+    rationale: The fight is over, which is why action falls from the cul-de-sac. A ring of scimitars and one slap of a blade across a wound replace the monsters. Speech does the rest.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-14#p56-p62
+    rationale: He wants the day called a staged death. Hatch'net wants it called bravado, and Dinin threatens the tongue. The want is opposed in public, with the blood already spilled.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-14#p49-p61
+    rationale: His attention sticks on their callousness, then on blame for the student, then on pain that cuts the accusation off. Feeling is what makes the purse unbearable, even while the facts are simple.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-14#p59-p62
+    rationale: Private doubt becomes a sentence aimed at a master. He is not certain they meant to save the child. The belief is stated and punished, not replaced with a new course.
+  - dimension: character_revelation
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-14#p46-p62
+    rationale: The purse and the lesser emblem overturn the princess into a waif of no consequence, and the blade on the wound shows what the patrol will do with the student who says so.
+  - dimension: worldbuilding
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-14#p46-p60
+    rationale: A contested house name, a lesser-house emblem, and the real patrols farther from the city explain why a practice day this close to Menzoberranzan can look arranged. The rules feed his suspicion.
+  - dimension: mystery_and_intrigue
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-14#p60-p62
+    rationale: The corpse's purse replaces the fight's tactics, which is why mystery rises once the monsters are dead. Whether Hatch'net knew the bend, and whether the child was planted, organize the accusation and are not answered.
+  - dimension: stakes
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-14#p52-p62
+    rationale: The lives have already been spent, which is why stakes fall from the foot over the child. What remains is blame, a tongue, and the meaning of a boy called of no consequence.
+  - dimension: humor_and_levity
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-14#p48-p53
+    rationale: The cul-de-sac had no play, which is why the laughter is a jump. Berg'inyon's relief, the joke that the corpse is not a princess, and Hatch'net's waif are one cruel lighter register. They do not carry the rebuke that follows.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-14#p51-p58
+    rationale: The rescue is reclassified as a successful drill with an acceptable boy and one regrettable student. The patrol thread moves from battle to the Academy's accounting.
+objective_metrics:
+  word_count: 483
+  dialogue_ratio_estimate: 0.48
+  beat_count: 2

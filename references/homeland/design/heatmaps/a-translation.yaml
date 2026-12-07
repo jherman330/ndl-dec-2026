@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/a-translation
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/a-translation
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-07#p19-p32
+    rationale: Slip, glare, pedigree, restart. The reader gets one comic sequence and a single completion of a line.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-07#p21-p31
+    rationale: A man sits and speaks. The reader is in a voice, not a struggle.
+  - dimension: dramatic_tension
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-07#p22-p30
+    rationale: The opposition is embarrassment. After the law of the whip, the reader is watching a quarrel about pronunciation.
+  - dimension: emotional_intensity
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-07#p29-p32
+    rationale: A roar, then a forced trance, then hidden laughter. The feeling is irritation, and it does not decide anything.
+  - dimension: character_development
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-07#p27-p32
+    rationale: He shouts and tries again. Masoj already despised the attempt. The reader sees a habit, not a change.
+  - dimension: character_revelation
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-07#p27-p32
+    rationale: Little about either of them is new. Alton will roar and restart a formula he needs to believe. Masoj will hide the laughter and still refuse to cause the restart.
+  - dimension: worldbuilding
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-07#p27-p28
+    rationale: An orc, a dead archmage, and drow agents. The drop from the justice lecture is the point. This scene adds a dubious pedigree, not a system. The syllables themselves are too damaged to teach a magic.
+  - dimension: mystery_and_intrigue
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-07#p32-p32
+    rationale: The drop from the unnamed house is the change. That question is set aside. The reader is shown a spell neither man trusts, and nothing is withheld except whether the babble works.
+  - dimension: stakes
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-07#p32-p32
+    rationale: The drop from the whip and the devil is the change. What can be lost here is dignity, and a repetition of the same paragraph.
+  - dimension: humor_and_levity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-07#p22-p32
+    rationale: The rise from a few sour lines is this whole attempt. Slips, gibberish, the orc, and a student hiding laughter carry the scene for the reader.
+  - dimension: narrative_progression
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-07#p31-p32
+    rationale: A line is spoken. The search does not gain a fact. The reader is held for the tone, not for a new phase.
+objective_metrics:
+  word_count: 301
+  dialogue_ratio_estimate: 0.48
+  beat_count: 3

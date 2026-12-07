@@ -1,0 +1,26 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/byuchyuch
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Byuchyuch is made a fighter and killed
+status: draft
+summary: A spell makes him look like a drow and Maya promises him a free place, and the blade finds his heart.
+setup_id: references/homeland/design/scenes/ch10-this-farce
+payoff_id: references/homeland/design/scenes/ch10-finish-the-strike
+scene_ids:
+- references/homeland/design/scenes/ch10-this-farce
+- references/homeland/design/scenes/ch10-this-farce
+- references/homeland/design/scenes/ch10-finish-the-strike
+bio_ids:
+- references/homeland/knowledge/bios/characters/byuchyuch
+steps:
+- scene_id: references/homeland/design/scenes/ch10-this-farce
+  statement: A chest walks in on eight spider legs and he comes behind it. Malice calls him by name and casts a long spell. His features bulge, his skin darkens, and he looks like a male drow. One printed form of the name is split by a hyphen. That is the same slave. He is pleased and unaware.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch10-this-farce
+  statement: Maya names him her champion and promises a free commoner's place if he kills one inferior fighter. After ten years indentured he is eager. The place is not given.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch10-finish-the-strike
+  statement: Briza freezes him, still aware and trying to dive. Further commands drive the blade between his ribs. She lets the holding spell go in time for him to see it. He is dead.
+  stance: fact

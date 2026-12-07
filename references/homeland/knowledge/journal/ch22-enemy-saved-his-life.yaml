@@ -1,0 +1,43 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch22-enemy-saved-his-life
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch22-enemy-saved-his-life
+status: draft
+changes:
+- subject: references/homeland/knowledge/articles/deep-gnomes
+  fact: Purple faerie fire outlines the gnomes. Their answer is mostly illusion. The narration says deep gnomes hate the drow above all others, and that nothing a dark elf enjoys more than slicing a svirfnebli into littler pieces. That hatred is the narrator's summary of the melee, not a speech. Escape tunnels take the living. Dead and wounded of both sides lie behind. No full tally is given in the chamber.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-22#p60-p72
+  domain: world
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: The panther returns as broken mist and breaks apart before the floor. He asks if his only friend is gone forever. Rage takes him at the elemental. A lightning bolt blinds him and throws him to the wall. He survives. The narration says his enemy saved his life when the stone hand takes Masoj. He splits the elemental's head. The figurine shows no flaw. That is not a stated return of the cat. He hands it back. He is sent for the clerics. Before he can start, Belwar's fist hits the back of his head. The name is not given to him in dialogue.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-22#p64-p94
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: Invisible, he decides the time has come to strike. The bolt drops his invisibility. He laughs, wants the death less painless, and sees no returning witnesses. The elemental pulls him waist-deep. The name is printed Masoi in the sentence of Drizzt's disbelief and is read as Masoj, not a second person. He explains the gate in order to calm Drizzt and to deflect the suspicion that the lightning was aimed at him. He still holds the figurine. He snaps that Guenhwyvar is not Drizzt's concern, and he is himself worried. Guenhwyvar is the least of his troubles. He orders the clerics. He is still in the floor when the fist lands. He is not dead.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-22#p73-p94
+  domain: characters
+- subject: references/homeland/knowledge/bios/monsters/earth-elemental
+  fact: The beaten body is not gone. Its last act traps the wizard and, by interrupting him, saves Drizzt. Drizzt splits the head. This rubble does not sink back. The elemental is destroyed.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-22#p79-p82
+  domain: characters
+  before: "Living stone rises, fifteen feet tall and seven wide. Enchanted blades can chip it. Living gnomes flee and drow pursue. Cat and monster sink into the stone. Whether the cat survives is not answered."
+- subject: references/homeland/knowledge/bios/characters/belwar
+  fact: His fist, from a sliding slab, takes Drizzt before the errand starts. What the blow does to consciousness is the chapter's last image, not a sentence of waking.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-22#p94
+  domain: characters

@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-the-day-stay-clear-of-the-questions
+type: question
+work: references/homeland/work
+status: draft
+text: Can a day at Melee-Magthere stay clear of the questions he just refused?
+events:
+- scene_id: references/homeland/design/scenes/ch12-tier-breche
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch12-we-are-the-drow
+  state: partially_answered

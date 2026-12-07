@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/who-pays-if-the-name-is-spoken
+type: question
+work: references/homeland/work
+status: draft
+text: Which house destroyed DeVir, and who pays if the name is spoken without proof?
+events:
+- scene_id: references/homeland/design/scenes/no-cleric-at-my-call
+  state: introduced
+- scene_id: references/homeland/design/scenes/house-do-urden
+  state: partially_answered

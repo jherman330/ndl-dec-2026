@@ -1,0 +1,30 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/cry-for-a-faerie
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/cry-for-a-faerie
+status: draft
+changes:
+- subject: references/homeland/knowledge/articles/surface-elves
+  fact: Five more years pass with the same chapel lessons. From the first understood words, drow children are taught that surface elves explain whatever is wrong. The narration calls that enemy fabricated.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-05#p32
+  domain: world
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: When the fangs of Vierna's whip cut his back, he calls for a faerie's death. The narration adds that this hatred is rarely rational.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-05#p33
+  domain: characters
+  before: The next day he holds the full twenty feet on the first try and does not look down to smile. Whip lines show on his back where skin was stripped. A letter in the carving's printed name is damaged and is not repaired into a new object.
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: Female supremacy stays the point the whip accents across those five years.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-05#p32
+  domain: characters
+  before: She asks aloud how much is lost, and what someone like Drizzt might become. Heard aloud, the question is blasphemy against the high priesthood she wants. She puts the guilt on him and takes the whip out to beat him for inspiring it. That blow is chosen, not yet shown.

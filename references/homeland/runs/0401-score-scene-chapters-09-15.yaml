@@ -1,0 +1,55 @@
+# Checkpoint for chapters 9 through 15.
+id: references/homeland/runs/0401-score-scene-chapters-09-15
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-09
+status: completed
+inputs:
+- references/homeland/source/chapter-09
+- references/homeland/source/chapter-10
+- references/homeland/source/chapter-11
+- references/homeland/source/chapter-12
+- references/homeland/source/chapter-13
+- references/homeland/source/chapter-14
+- references/homeland/source/chapter-15
+outputs:
+- references/homeland/design/heatmaps/onlookers-not-witnesses
+- references/homeland/design/heatmaps/gelroos-hunett
+- references/homeland/design/heatmaps/house-do-urden
+- references/homeland/design/heatmaps/eyes-in-the-academy
+- references/homeland/design/heatmaps/nineteen-years-inside
+- references/homeland/design/heatmaps/half-of-these-carts
+- references/homeland/design/heatmaps/orphans-of-house-freth
+- references/homeland/design/heatmaps/drow-justice
+- references/homeland/design/heatmaps/ch10-this-farce
+- references/homeland/design/heatmaps/ch10-finish-the-strike
+- references/homeland/design/heatmaps/ch10-never-strike-a-female
+- references/homeland/design/heatmaps/ch10-do-not-send-him
+- references/homeland/design/heatmaps/ch11-extension-of-his-rage
+- references/homeland/design/heatmaps/ch11-claim-your-second-kill
+- references/homeland/design/heatmaps/ch11-to-lose-is-to-die
+- references/homeland/design/heatmaps/ch11-this-is-the-world
+- references/homeland/design/heatmaps/ch11-twenty-years
+- references/homeland/design/heatmaps/ch12-tier-breche
+- references/homeland/design/heatmaps/ch12-we-are-the-drow
+- references/homeland/design/heatmaps/ch12-edge-leaving-my-hands
+- references/homeland/design/heatmaps/ch12-only-one-victor
+- references/homeland/design/heatmaps/ch12-it-is-our-way
+- references/homeland/design/heatmaps/ch13-who-was-left-standing
+- references/homeland/design/heatmaps/ch13-you-will-not-harm-him
+- references/homeland/design/heatmaps/ch13-eyeing-the-title
+- references/homeland/design/heatmaps/ch13-as-opponents
+- references/homeland/design/heatmaps/ch13-so-i-have-learned
+- references/homeland/design/heatmaps/ch13-unscathed
+- references/homeland/design/heatmaps/ch14-practice-patrols
+- references/homeland/design/heatmaps/ch14-steal-the-child
+- references/homeland/design/heatmaps/ch14-of-no-consequence
+- references/homeland/design/heatmaps/ch14-learn-your-place
+- references/homeland/design/heatmaps/ch14-it-never-happened
+- references/homeland/design/heatmaps/ch15-dark-side-of-magic
+- references/homeland/design/heatmaps/ch15-guenhwyvar
+- references/homeland/design/heatmaps/ch15-panther-claws
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: 608edeb
+next_action: Add journal domains and before-states for chapters 9 through 15.

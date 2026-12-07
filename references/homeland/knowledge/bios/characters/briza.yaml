@@ -1,0 +1,256 @@
+# Biography drawn from chapters 1, 2, and 18 through 21. Briza Do'Urden.
+id: references/homeland/knowledge/bios/characters/briza
+type: bio
+work: references/homeland/work
+name: Briza Do'Urden
+kind: character
+status: draft
+motivation: She wants Lloth paid and males put back in their place.
+abilities:
+- High priestess.
+- Snake-headed whip, six heads.
+- Mental assault.
+- Times the birth and feeds Malice the incantation.
+- Wand that cools a body to stone-gray, and a summoned living wind.
+limitations:
+- She will not quite treat Zaknafein as she treats other males.
+facts:
+- statement: She is the eldest daughter and a newly ordained high priestess.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/council-in-the-chapel
+  sources:
+  - references/homeland/source/chapter-01#p50
+  - references/homeland/design/scenes/council-in-the-chapel
+- statement: She expects a boy, the third living son, and moves to sacrifice him.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/council-in-the-chapel
+  sources:
+  - references/homeland/source/chapter-01#p54-p55
+  - references/homeland/design/scenes/council-in-the-chapel
+- statement: She believes the birth-attack is known from legend and has not been tried.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/the-birth-spell
+  sources:
+  - references/homeland/source/chapter-02#p38
+  - references/homeland/design/scenes/the-birth-spell
+- statement: After Nalfein's death she still wants the knife to fall, and Malice overrules her.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/the-knife-stayed
+  sources:
+  - references/homeland/source/chapter-02#p67-p73
+  - references/homeland/design/scenes/the-knife-stayed
+- statement: She watches the raid report, hiding jealousy. She reasons that Lloth will favor House Maevret for the female Dinin says was stolen. Dinin says the son of that house would not answer the challenge.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch21-a-female-child
+  sources:
+  - references/homeland/source/chapter-21#p1
+  - references/homeland/source/chapter-21#p13-p14
+  - references/homeland/design/scenes/ch21-a-female-child
+- statement: Only a high priestess may touch the holy items. She fetches the sacred candle. She offers to wean the boy and is refused because she has other duties.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/purple-in-both-worlds
+  sources:
+  - references/homeland/source/chapter-03#p63
+  - references/homeland/source/chapter-03#p74-p75
+  - references/homeland/design/scenes/purple-in-both-worlds
+- statement: She asks in the silent code whether Baenre knows of the attack.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/the-baenre-disk
+  sources:
+  - references/homeland/source/chapter-04#p7
+  - references/homeland/design/scenes/the-baenre-disk
+- statement: She tells Vierna to whip him when he fails and calls it inspiration. The snakes are extensions of her thoughts. A stray mark in her last sentence is not read as a word. At the cloak she fumbles the whip and does not strike.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/greetings-zaknafein
+  sources:
+  - references/homeland/source/chapter-05#p18-p24
+  - references/homeland/source/chapter-06#p32-p36
+  - references/homeland/design/scenes/a-little-inspiration
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: She calls the lights a raid of minor houses, of no concern, and enjoys that only defending nobles may accuse, if any are left.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/onlookers-not-witnesses
+  sources:
+  - references/homeland/source/chapter-09#p4
+  - references/homeland/source/chapter-09#p12
+  - references/homeland/design/scenes/onlookers-not-witnesses
+- statement: She clears a few duergar with the snake-headed whip so Malice can reach the leaders.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/half-of-these-carts
+  sources:
+  - references/homeland/source/chapter-09#p91
+  - references/homeland/design/scenes/half-of-these-carts
+- statement: She glares at Zak's whisper and demands silence. She says the first house hardly needs more clerics, and she expects Baenre to take the surviving soldiers too.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/orphans-of-house-freth
+  sources:
+  - references/homeland/source/chapter-09#p104-p105
+  - references/homeland/source/chapter-09#p115-p117
+  - references/homeland/design/scenes/orphans-of-house-freth
+# Appended from chapter 10. Existing claims above are unchanged.
+- statement: She reports that Zaknafein and Rizzen were sent to the Academy with a message for Vierna. She says the test was planned for another of the house nearly four centuries ago, and that they survived the time of Vartha's death. She would give Drizzt to Lloth. Malice refuses.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch10-this-farce
+  sources:
+  - references/homeland/source/chapter-10#p1-p19
+  - references/homeland/design/scenes/ch10-this-farce
+- statement: She became a noble when Matron Vartha died. This chapter does not show that death.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-this-farce
+  sources:
+  - references/homeland/source/chapter-10#p4-p12
+  - references/homeland/design/scenes/ch10-this-farce
+- statement: She freezes the goblin, who stays aware, and with Malice puts commands on Drizzt's hand until the blade finds the heart. She lets the holding spell go in time for the goblin to see it.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-finish-the-strike
+  sources:
+  - references/homeland/source/chapter-10#p42-p52
+  - references/homeland/design/scenes/ch10-finish-the-strike
+- statement: After the nick on Maya, her six heads beat Drizzt unconscious through the new armor while she screams that he must never strike a drow female.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-never-strike-a-female
+  sources:
+  - references/homeland/source/chapter-10#p61-p64
+  - references/homeland/design/scenes/ch10-never-strike-a-female
+- statement: When Malice sends the daughters out, Briza goes more slowly and looks back at Zak with suspicion. He does not return the look.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-do-not-send-him
+  sources:
+  - references/homeland/source/chapter-10#p77
+  - references/homeland/design/scenes/ch10-do-not-send-him
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: Vierna counts her among the four high priestesses who come down if either brother strikes during a course of war. That coming down is not done in the room.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch14-it-never-happened
+  sources:
+  - references/homeland/source/chapter-14#p111-p114
+  - references/homeland/design/scenes/ch14-it-never-happened
+- statement: She says it is good he is home. At the latch she says they know the indiscretions. The speech tag is damaged, and the line is hers. She adds that he might have put Malice in Lloth's disfavor. He holds that she reads minds and kills the thought. This scene does not show her catch one. The bow pleases her. She shouts all praises to the Spider Queen after him. An untagged tides-of-war line has no speaker.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch17-so-i-am-home
+  sources:
+  - references/homeland/source/chapter-17#p1-p19
+  - references/homeland/design/scenes/ch17-so-i-am-home
+- statement: She hopes the conspirator is not Baenre and pleads they are not yet a threat there. Conspiracy without action is no crime, by her say. She finishes the thought of a strike if they learn the enemy and the opportunity presents, and she receives approval. The narration calls her a fine successor. That mark is the narration's. The strike is not made.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch17-ninth-house
+  sources:
+  - references/homeland/source/chapter-17#p61-p87
+  - references/homeland/design/scenes/ch17-ninth-house
+
+# Appended from chapters 22 through 25. Existing claims above are unchanged.
+- statement: She brings the patrol report to the balcony. Eight drow, one a cleric, and nearly two score gnomes are the words that remain under damaged closing marks. Dinin slew five. Drizzt killed no gnomes and still has the day, because the high priestess named the elemental his, with only minor help from an unnamed wizard. She is sent to gather the sisters for the chapel, not for the rest of the battle.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-eight-drow-dead
+  sources:
+  - references/homeland/source/chapter-24#p1-p12
+  - references/homeland/design/scenes/ch24-eight-drow-dead
+- statement: She guesses she, then corrects it to he. A son, Zaknafein, or Rizzen may hold the secret. The patrol mixes children of every powerful house that would dare the threat. She is to bring Rizzen and Zaknafein. Cousins and soldiers are refused.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-i-do-not-enjoy-being-embarrassed
+  sources:
+  - references/homeland/source/chapter-24#p47-p63
+  - references/homeland/design/scenes/ch24-i-do-not-enjoy-being-embarrassed
+- statement: Patron is a meaningless title. Rizzen is a male lending seed. He says four. She says three, with the whip. A daughter is spelled Viema and called Zaknafein's. The count is not a family tree. Viema is not rewritten. The lines do not name Drizzt as Zaknafein's. Nalfein is said to be dead. She will take the title when Malice is weak with age, or Vierna will, or Maya. It is their way and the word of Lloth. The closing quotes are damaged and are not patched. The six-headed whip leaves Rizzen screaming. He is not killed.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch24-it-is-our-way
+  sources:
+  - references/homeland/source/chapter-24#p98-p112
+  - references/homeland/design/scenes/ch24-it-is-our-way
+- statement: She stops the memory-whip when Masoj's name arrives, to her dismay. She says Fifth House, under Matron SiNafay. That rank is her identification, not a settled charter. She calls Hun'ett a mighty foe and is ordered to prepare a communion on SiNafay's standing with the Spider Queen. The communion's answer is not in the room.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-house-hunett
+  sources:
+  - references/homeland/source/chapter-24#p146-p171
+  - references/homeland/design/scenes/ch24-house-hunett
+- statement: She smothers the flames and closes the gate to the Abyss. The whip comes out and goes back. Torture is forbidden. The search must stay hidden.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch25-not-forgiven
+  sources:
+  - references/homeland/source/chapter-25#p9-p16
+  - references/homeland/design/scenes/ch25-not-forgiven
+- statement: She names the scrying bowl, sets it with trembling hands, and brings the onyx chalice. She sits to watch. The chant is Malice's and is not translated.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch25-the-scrying-bowl
+  sources:
+  - references/homeland/source/chapter-25#p21-p23
+  - references/homeland/design/scenes/ch25-the-scrying-bowl
+- statement: The bowl gives her the gym and every word. She says Drizzt angered the Spider Queen. Mercy is refused. She had hoped to use him as Malice has used Zaknafein, who is growing older. She says he decided wrongly. That sentence stays in the chapel. It is not given to Zak.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch25-so-now-we-know
+  sources:
+  - references/homeland/source/chapter-25#p70-p76
+  - references/homeland/design/scenes/ch25-so-now-we-know
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: She wakes Zaknafein with the snake whip. The refusal of his weapons is aimed more at her sisters than at him. His warning about Malice's intentions lowers the whip. She does not strike him in the bedroom. The charge is not yet named.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch27-untroubled-dreams
+  sources:
+  - references/homeland/source/chapter-27#p4-p13
+  - references/homeland/design/scenes/ch27-untroubled-dreams
+- statement: Her lines in the audience read to him as rehearsed. She starts the whip when he uses Malice's name, and his look lowers it before it is used. The familiar address is what she moves to punish. She does not strike him.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch27-a-young-drow-must-die
+  sources:
+  - references/homeland/source/chapter-27#p42-p61
+  - references/homeland/design/scenes/ch27-a-young-drow-must-die
+- statement: Malice prices a spoiled ceremony at Drizzt in Briza's hands, and Briza's toys would give the boy to Lloth. A split word in that warning is not a further threat. The toys are not used. She carries the sacred coffer into the rite. The dagger is Malice's. It does not fall.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch27-in-the-boys-stead
+  sources:
+  - references/homeland/source/chapter-27#p77
+  - references/homeland/source/chapter-27#p85-p86
+  - references/homeland/design/scenes/ch27-in-the-boys-stead
+- statement: She recoils from Drizzt's glare and feels the same bitter chill Zaknafein cast earlier in the night. That earlier casting is not in this chapter. Malice stays the whip. Punishment can wait until Hun'ett is defeated.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch29-where-is-zaknafein
+  sources:
+  - references/homeland/source/chapter-29#p24-p39
+  - references/homeland/design/scenes/ch29-where-is-zaknafein
+- statement: She counts one less wizard and puts the whip away. Drizzt corrects her to two. The whip comes out again when he asks for Zak, and Malice has already stayed it once.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch29-two-less-wizards
+  sources:
+  - references/homeland/source/chapter-29#p51-p55
+  - references/homeland/design/scenes/ch29-two-less-wizards
+- statement: She demands the title matron and holds because the room is ignoring her. She calls him an insolent slug and raises the snake whip. He strikes first with the globe. The whip does not land.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch29-not-likely
+  sources:
+  - references/homeland/source/chapter-29#p79-p87
+  - references/homeland/design/scenes/ch29-not-likely

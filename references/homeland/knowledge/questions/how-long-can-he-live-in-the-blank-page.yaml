@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/how-long-can-he-live-in-the-blank-page
+type: question
+work: references/homeland/work
+status: draft
+text: How long can he live in a house whose cleanest murder is a blank page?
+events:
+- scene_id: references/homeland/design/scenes/ch14-it-never-happened
+  state: introduced

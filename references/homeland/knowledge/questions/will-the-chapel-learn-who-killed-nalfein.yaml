@@ -11,3 +11,9 @@ events:
   state: partially_answered
 - scene_id: references/homeland/design/scenes/cleanup-of-house-devir
   state: reinforced
+- scene_id: references/homeland/design/scenes/died-at-the-hands-of-a-drow
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch13-eyeing-the-title
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch14-it-never-happened
+  state: partially_answered

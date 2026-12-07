@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-will-dinin-do-with-the-doubt
+type: question
+work: references/homeland/work
+status: draft
+text: What will Dinin do with the doubt he was not invited to hear?
+events:
+- scene_id: references/homeland/design/scenes/ch19-a-surface-raid
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch19-song-of-justice
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch20-sparkling-eyes
+  state: resolved

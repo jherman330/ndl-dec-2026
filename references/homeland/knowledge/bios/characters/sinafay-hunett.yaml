@@ -1,0 +1,222 @@
+# Biography drawn from chapters 18 through 21. Matron SiNafay Hun'ett.
+id: references/homeland/knowledge/bios/characters/sinafay-hunett
+type: bio
+work: references/homeland/work
+name: Matron SiNafay Hun'ett
+kind: character
+status: draft
+motivation: She will move House Hun'ett against House Do'Urden with the council's eyes closed, and she will not give Alton the son he wants.
+abilities:
+- Matron mother of House Hun'ett.
+- She sits on the ruling council.
+limitations:
+- A male may not name Matron Malice without her title, even when the houses are about to be enemies.
+facts:
+- statement: She already knows Dinin and Vierna have resigned. Vierna's visit is the new fact, and she agrees that Masoj patrols with Drizzt and that Do'Urden has planted Dinin in the group.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-never-ask-me-again
+  sources:
+  - references/homeland/source/chapter-18#p19
+  - references/homeland/source/chapter-18#p28
+  - references/homeland/design/scenes/ch18-never-ask-me-again
+- statement: She calls the Academy posting of Dinin and Vierna a cover for Malice's spies. She closes Alton's plan to name another house, even Baenre, and orders him to resign and return to House Hun'ett.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch18-never-ask-me-again
+  sources:
+  - references/homeland/source/chapter-18#p26
+  - references/homeland/source/chapter-18#p33-p41
+  - references/homeland/design/scenes/ch18-never-ask-me-again
+- statement: She means to meet Malice in feigned anger, tell her to leave House Hun'ett out, and refuse permission to use one of the family as an informant. That meeting has not happened.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch18-never-ask-me-again
+  sources:
+  - references/homeland/source/chapter-18#p43-p45
+  - references/homeland/design/scenes/ch18-never-ask-me-again
+- statement: He asks about a permission thirty years ago, Gelroos Hun'ett, and the end of House DeVir. The verb in the question is damaged and is not repaired. She does not answer. She throws the table and forbids the question.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-never-ask-me-again
+  sources:
+  - references/homeland/source/chapter-18#p48-p49
+  - references/homeland/design/scenes/ch18-never-ask-me-again
+- statement: The house named when she says Do'Urden does not know its enemy, and the house named when she says Malice knows the Faceless One as Gelroos, are damaged tokens. They are not repaired into Hun'ett.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-never-ask-me-again
+  sources:
+  - references/homeland/source/chapter-18#p30
+  - references/homeland/source/chapter-18#p32
+  - references/homeland/design/scenes/ch18-never-ask-me-again
+- statement: She charges House Do'Urden before the eight. The formal name she speaks first is damaged and is not repaired. She knows a false accusation ranks with murder.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p60
+  - references/homeland/source/chapter-18#p67
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: She tells the council the unmasked man is not Gelroos and that Alton assumed Gelroos Hun'ett's identity and position. Her claim that Gelroos died that night is not a death these chapters show.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p78
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: She does not want a sentence. She asks the council to close its eyes. Alton is Hun'ett now, and she says the house is bound to the survivor's claim.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p86-p91
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: A handmaiden of the Spider Queen told her House Do'Urden has lost Lloth's favor. She does not know the details and guesses at a son. She says Malice will not be told soon, because Lloth knows the attack is planned.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch21-within-ten-days
+  sources:
+  - references/homeland/source/chapter-21#p24-p28
+  - references/homeland/design/scenes/ch21-within-ten-days
+- statement: The clock on her first strike uses a damaged pillar name and is not read as Narbondel. In a separate sentence she orders that Drizzt die within ten days, before Do'Urden can link the loss to Hun'ett. Dinin may be killed only if he gets in the way.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch21-within-ten-days
+  sources:
+  - references/homeland/source/chapter-21#p29
+  - references/homeland/source/chapter-21#p32
+  - references/homeland/source/chapter-21#p37-p39
+  - references/homeland/design/scenes/ch21-within-ten-days
+- statement: She knows of a bungled attempt on Drizzt and thinks that if Masoj had not arrived, the young warrior would probably have slain Alton. The attempt is not fought in this chapter, and neither death is shown. She promises Alton the high priestesses instead.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch21-foolish-devir
+  sources:
+  - references/homeland/source/chapter-21#p69-p74
+  - references/homeland/design/scenes/ch21-foolish-devir
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: The narration calls her head of the fifth house and Masoj's mother. She is smaller than Alton imagined, barely more than four feet, and no more than fifty pounds by his estimation. A matron visiting a master outside Arach-Tinilith is rare. Her spell confirms the suspicion. The result is not a quoted thought. The snake-headed whip is out before he says DeVir.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/gelroos-hunett
+  sources:
+  - references/homeland/source/chapter-09#p15-p17
+  - references/homeland/source/chapter-09#p25-p28
+  - references/homeland/design/scenes/gelroos-hunett
+- statement: She smiles. By her account an enemy is dead and a master has been forged. She says Alton's life as Alton DeVir ended with the house and that he remains the Faceless One, Gelroos Hun'ett, eyes on her son and her enemies.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/gelroos-hunett
+  sources:
+  - references/homeland/source/chapter-09#p38-p42
+  - references/homeland/design/scenes/gelroos-hunett
+- statement: He asks her, a high priestess, to ask the nether world which house destroyed his family. The rite is not shown. She says she already knows, then says House Do'Urden. She forbids any action, forgives the insolence once, and calls him a son of Hun'ett. The better part of two decades of the ruse is her proof he will obey.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/house-do-urden
+  sources:
+  - references/homeland/source/chapter-09#p46-p56
+  - references/homeland/design/scenes/house-do-urden
+- statement: Nineteen years of the ruse is her figure in the briefing. A noble's claim, whispered into the proper ears, might let the council look away. An open charge for a kill almost twenty years old would hit Hun'ett. She says a male does not grasp the hierarchy. A damaged letter in that verb is not a different claim. The phrase "fun weight" is not a fact about the mission.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/eyes-in-the-academy
+  sources:
+  - references/homeland/source/chapter-09#p58-p66
+  - references/homeland/source/chapter-09#p74
+  - references/homeland/design/scenes/eyes-in-the-academy
+- statement: She briefs Daermon N'a'shezbaernon, ninth, known as Do'Urden, with a master and a mistress, three high priestesses and a fourth nearing, and legions of more than three hundred fifty trained by Zaknafein. Those figures are hers. Drizzt begins soon and, by report, will match Zaknafein. Masoj is not to kill him yet. If Alton strikes early, she will expose the imposter. The gain she names is eliminating a growing Do'Urden. It is not done. She is not allowed to remember the names of failed aggressor houses.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/eyes-in-the-academy
+  sources:
+  - references/homeland/source/chapter-09#p68-p82
+  - references/homeland/design/scenes/eyes-in-the-academy
+
+# Appended from chapters 11 and 13. Existing claims above are unchanged.
+- statement: From the mushroom, Alton names her as the adopted matron who ended the twenty-year search. What she kept back is not said on that page. The rage he is left with has not diminished. No plan is chosen there.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch11-twenty-years
+  sources:
+  - references/homeland/source/chapter-11#p81
+  - references/homeland/design/scenes/ch11-twenty-years
+- statement: Masoj says her plans will bring all the revenge Alton could desire, and that she put the handling of Drizzt on Masoj's shoulders. He knows she did not forbid the telling, and that she would have told Alton herself if she wanted him to know. The plan is not said. A war they are not sanctioned to commit would bring her wrath, and she would expose Alton as a murderous imposter. That exposure is not carried out. Gelroos is not restated.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch13-you-will-not-harm-him
+  sources:
+  - references/homeland/source/chapter-13#p25-p34
+  - references/homeland/design/scenes/ch13-you-will-not-harm-him
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: She secretly arranged the one-on-one posting. It is scouting for an expected war, and the conflict is to stay unhinted. Masoj sees prudent ways to kill Drizzt and obeys. The killing is not done. Drizzt does not hear the order. Gelroos is not restated.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch15-dark-side-of-magic
+  sources:
+  - references/homeland/source/chapter-15#p17-p18
+  - references/homeland/design/scenes/ch15-dark-side-of-magic
+- statement: Masoj does not tell her of the bolts. He judges that telling her would likely kill Alton and leave the war on House Do'Urden with no basis. No report is sent.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch15-panther-claws
+  sources:
+  - references/homeland/source/chapter-15#p57-p64
+  - references/homeland/design/scenes/ch15-panther-claws
+- statement: On the lake he whispers that she should give the kill order soon. He does not know how much longer he can carry the task. The order is not given. Drizzt is not killed.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch17-another-enemy-defeated
+  sources:
+  - references/homeland/source/chapter-17#p102-p109
+  - references/homeland/design/scenes/ch17-another-enemy-defeated
+
+# Appended from chapters 22 through 25. Existing claims above are unchanged.
+- statement: She roars that Masoj let Drizzt escape. The closing mark on the threat is damaged. She accepts the gate as the reason the bolt did not finish. Killing him without an obvious trail will not be easy. She grants another chance. On his life, Masoj is to strike the first blow against House Do'Urden and kill the secondboy. The heart as a trophy is his obsession, and she cannot deny it. The kill is not done. Gelroos is not restated.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch24-before-the-tenth-cycle
+  sources:
+  - references/homeland/source/chapter-24#p113-p122
+  - references/homeland/design/scenes/ch24-before-the-tenth-cycle
+- statement: Behind the closed door she signals so Masoj will not hear. She is not certain she should have allowed the second opportunity. She would no more give Masoj a second chance than she gave Alton. Alton is to follow, keep Masoj safe, and finish the deed, on his life. The grant Masoj carries is privately not a trust. The kill is not done.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch24-finish-the-deed
+  sources:
+  - references/homeland/source/chapter-24#p123-p137
+  - references/homeland/design/scenes/ch24-finish-the-deed
+- statement: Briza names her matron of what she calls the Fifth House. That rank is the identification in the chapel, not a settled charter. Malice orders a communion to learn her standing with the Spider Queen. The standing is not returned in the scene.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-house-hunett
+  sources:
+  - references/homeland/source/chapter-24#p146-p171
+  - references/homeland/design/scenes/ch24-house-hunett
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: Masoj holds that she will be displeased if he fails again to destroy the secondboy. She gave Alton a wand when he set out after Masoj that night. She is not at the gate.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch26-too-easy
+  sources:
+  - references/homeland/source/chapter-26#p20
+  - references/homeland/source/chapter-26#p33-p35
+  - references/homeland/design/scenes/ch26-too-easy
+- statement: On the ledge Masoj thinks that if he had seen this rage he would have told her to go sit on a stalagmite and would not have agreed to the assassination. She is not there. The thought is his, after the stroke has already landed.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch28-they-will-heal
+  sources:
+  - references/homeland/source/chapter-28#p71-p75
+  - references/homeland/design/scenes/ch28-they-will-heal
+- statement: Malice concludes that SiNafay accepted Alton and used him, and that with both wizards dead SiNafay will move quickly to stop the battle. That move is Malice's forecast, not a scene of SiNafay. The rank of the house is not resettled here.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch29-two-less-wizards
+  sources:
+  - references/homeland/source/chapter-29#p43-p55
+  - references/homeland/design/scenes/ch29-two-less-wizards

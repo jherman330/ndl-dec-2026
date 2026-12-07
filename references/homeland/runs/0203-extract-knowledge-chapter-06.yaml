@@ -1,0 +1,28 @@
+# Checkpoint for Chapter 6 knowledge.
+id: references/homeland/runs/0203-extract-knowledge-chapter-06
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-06
+status: completed
+inputs:
+  - references/homeland/source/chapter-06
+outputs:
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/zaknafein
+  - references/homeland/knowledge/bios/characters/malice
+  - references/homeland/knowledge/bios/characters/vierna
+  - references/homeland/knowledge/bios/characters/briza
+  - references/homeland/knowledge/bios/characters/rizzen
+  - references/homeland/knowledge/factions/house-do-urden
+  - references/homeland/knowledge/locations/tier-breche
+  - references/homeland/knowledge/relationships/briza-and-drizzt
+  - references/homeland/knowledge/journal/no-more-a-servant
+  - references/homeland/knowledge/journal/a-child-of-his-loins
+  - references/homeland/knowledge/journal/greetings-zaknafein
+  - references/homeland/knowledge/journal/two-hands
+  - references/homeland/knowledge/journal/your-home
+  - references/homeland/knowledge/journal/this-one-is-different
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

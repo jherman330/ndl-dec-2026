@@ -1,0 +1,15 @@
+# Relationship. The partnership picture finishes as slaughter. Fatherhood is not a new discovery.
+id: references/homeland/knowledge/relationships/drizzt-and-zaknafein-killing-drow
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/zaknafein
+claim: The partnership he pictures with the father already claimed would cut through House Hun'ett, and the smile dies because those ranks are drow. He does not want Zaknafein's life of killing. The fatherhood spoken in the gym is not restated here as a new discovery. The only choice he can name is to kill drow.
+confidence: observed
+stance: belief
+learned_in: references/homeland/design/scenes/ch26-where-would-i-go
+sources:
+- references/homeland/source/chapter-26#p4-p14
+- references/homeland/design/scenes/ch26-where-would-i-go

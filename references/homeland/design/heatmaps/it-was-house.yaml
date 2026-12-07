@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/it-was-house
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/it-was-house
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-07#p33-p52
+    rationale: Recognition, rejection, terror, and a smashed sentence. The reader is moved in short exchanges. Broken lines in the file make the middle jagged rather than slow.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-07#p51-p52
+    rationale: He stands and shouts. The reader is in a voice and a twisting smoke, not in a blow.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-07#p45-p52
+    rationale: The rise from a comic quarrel is her demand to be released at the moment she remembers. The reader feels the name as a cost she may not be allowed to pay.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-07#p39-p52
+    rationale: A mother who finds him ugly, his excitement, her shriek, his scream. Feeling is how the near-answer lands.
+  - dimension: character_development
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-07#p48-p52
+    rationale: He refuses to let the witness go. The reader sees insistence, which he already had, pressed harder.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-07#p34-p52
+    rationale: The mother does not know the son, finds him ugly, and is already out of Lloth's favor. The insistence is old. The reading of Ginafae, and of a name that starts and is smashed, is new.
+  - dimension: worldbuilding
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-07#p45-p48
+    rationale: Green smoke, a fallen priestess, and disfavor that outlives her. The damaged dialogue is paraphrased. What the reader learns is that this ghost is not a free witness.
+  - dimension: mystery_and_intrigue
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-07#p49-p52
+    rationale: The rise from a scene that withheld nothing on purpose is this cutoff. The house name starts and is smashed. Withholding is the event the reader is here for.
+  - dimension: stakes
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-07#p46-p52
+    rationale: The rise from mere embarrassment is the life of the question. Her fear says the contact itself can damn him, and the name is the thing he is about to lose.
+  - dimension: humor_and_levity
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-07#p39-p40
+    rationale: The drop from a scene that laughter carried is this one ugly joke. A snicker that does not come, and a mutter of trouble. The reader is not in a comedy anymore.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-07#p33-p52
+    rationale: The rise from a line that changed nothing is an eyewitness on the table. The search touches its answer and does not receive it. The reader enters a new kind of failure.
+objective_metrics:
+  word_count: 368
+  dialogue_ratio_estimate: 0.55
+  beat_count: 3

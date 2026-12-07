@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-place-did-the-blow-buy
+type: question
+work: references/homeland/work
+status: draft
+text: What place did the blow buy, and will he treat it as a result or as a crime?
+events:
+- scene_id: references/homeland/design/scenes/ch12-it-is-our-way
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch13-who-was-left-standing
+  state: partially_answered

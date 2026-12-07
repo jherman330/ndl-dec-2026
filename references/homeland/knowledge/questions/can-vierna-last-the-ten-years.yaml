@@ -1,0 +1,15 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-vierna-last-the-ten-years
+type: question
+work: references/homeland/work
+status: draft
+text: Can Vierna last the ten years without the task being called a failure?
+events:
+- scene_id: references/homeland/design/scenes/purple-in-both-worlds
+  state: introduced
+- scene_id: references/homeland/design/scenes/five-years-of-weaning
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/cry-for-a-faerie
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/a-child-of-his-loins
+  state: resolved

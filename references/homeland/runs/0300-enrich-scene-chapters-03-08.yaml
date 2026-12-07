@@ -1,0 +1,55 @@
+# Checkpoint for chapters 3 through 8 emotional intent and question states.
+id: references/homeland/runs/0300-enrich-scene-chapters-03-08
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-03
+status: completed
+inputs:
+- references/homeland/source/chapter-03
+- references/homeland/source/chapter-04
+- references/homeland/source/chapter-05
+- references/homeland/source/chapter-06
+- references/homeland/source/chapter-07
+- references/homeland/source/chapter-08
+outputs:
+- references/homeland/design/scenes/alton-is-summoned
+- references/homeland/design/scenes/alton-charges-the-mirror
+- references/homeland/design/scenes/the-eyes-of-the-child
+- references/homeland/design/scenes/house-devir-is-no-more
+- references/homeland/design/scenes/masoj-looses-the-dart
+- references/homeland/design/scenes/purple-in-both-worlds
+- references/homeland/design/scenes/the-hunett-bargain
+- references/homeland/design/scenes/get-the-acid
+- references/homeland/design/scenes/the-baenre-disk
+- references/homeland/design/scenes/the-road-to-house-baenre
+- references/homeland/design/scenes/methil-in-the-chapel
+- references/homeland/design/scenes/three-hundred-or-three-hundred-fifty
+- references/homeland/design/scenes/ninth-house-and-the-warning
+- references/homeland/design/scenes/five-years-of-weaning
+- references/homeland/design/scenes/will-yourself-up
+- references/homeland/design/scenes/a-little-inspiration
+- references/homeland/design/scenes/what-more-could-he-become
+- references/homeland/design/scenes/cry-for-a-faerie
+- references/homeland/design/scenes/no-more-a-servant
+- references/homeland/design/scenes/a-child-of-his-loins
+- references/homeland/design/scenes/greetings-zaknafein
+- references/homeland/design/scenes/two-hands
+- references/homeland/design/scenes/your-home
+- references/homeland/design/scenes/this-one-is-different
+- references/homeland/design/scenes/no-cleric-at-my-call
+- references/homeland/design/scenes/a-translation
+- references/homeland/design/scenes/it-was-house
+- references/homeland/design/scenes/fireball-at-his-own-feet
+- references/homeland/design/scenes/seven-centuries-of-searching
+- references/homeland/design/scenes/the-parry-is-wrong
+- references/homeland/design/scenes/we-think-alike
+- references/homeland/design/scenes/died-at-the-hands-of-a-drow
+- references/homeland/design/scenes/steal-that-smile
+- references/homeland/design/scenes/show-her
+- references/homeland/design/scenes/a-feint-within-a-feint
+- references/homeland/design/scenes/not-the-point
+- references/homeland/design/scenes/speak-less
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: 608edeb
+next_action: Score character revelation for chapters 3 through 8.

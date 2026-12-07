@@ -1,0 +1,21 @@
+# Checkpoint for chapter-08 / analyze-scene.
+id: references/homeland/runs/0030-analyze-scene-chapter-08
+type: run
+work: references/homeland/work
+skill: analyze-scene
+target: references/homeland/source/chapter-08
+status: completed
+inputs:
+  - references/homeland/source/chapter-08
+outputs:
+  - references/homeland/design/scenes/the-parry-is-wrong
+  - references/homeland/design/scenes/we-think-alike
+  - references/homeland/design/scenes/died-at-the-hands-of-a-drow
+  - references/homeland/design/scenes/steal-that-smile
+  - references/homeland/design/scenes/show-her
+  - references/homeland/design/scenes/a-feint-within-a-feint
+  - references/homeland/design/scenes/not-the-point
+  - references/homeland/design/scenes/speak-less
+prompt: .cursor/skills/analyze-scene/SKILL.md
+git_commit: none
+next_action: Score the scenes.

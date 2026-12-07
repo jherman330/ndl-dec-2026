@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/which-of-the-sources-distances
+type: question
+work: references/homeland/work
+status: draft
+text: Which of the source's distances is the expedition actually walking?
+events:
+- scene_id: references/homeland/design/scenes/ch22-plucking-gems
+  state: introduced

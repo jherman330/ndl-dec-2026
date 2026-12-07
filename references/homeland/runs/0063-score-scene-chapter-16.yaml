@@ -1,0 +1,19 @@
+# Checkpoint for chapter-16 / score-scene.
+id: references/homeland/runs/0063-score-scene-chapter-16
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-16
+status: completed
+inputs:
+  - references/homeland/source/chapter-16
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/ch16-ceremony-of-graduation
+  - references/homeland/design/heatmaps/ch16-sacrilege
+  - references/homeland/design/heatmaps/ch16-behold-a-drider
+  - references/homeland/design/heatmaps/ch16-goodbye-little-brother
+  - references/homeland/design/heatmaps/ch16-to-become-a-drider
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

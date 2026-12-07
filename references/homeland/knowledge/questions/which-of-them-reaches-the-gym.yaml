@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/which-of-them-reaches-the-gym
+type: question
+work: references/homeland/work
+status: draft
+text: Which of them reaches the gym still wearing the courtesy?
+events:
+- scene_id: references/homeland/design/scenes/ch21-as-it-once-was
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch21-in-a-week
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch21-a-clean-blow
+  state: partially_answered

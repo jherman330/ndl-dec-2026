@@ -1,0 +1,277 @@
+# Biography drawn from chapters 18 through 21. Masoj Hun'ett.
+id: references/homeland/knowledge/bios/characters/masoj-hunett
+type: bio
+work: references/homeland/work
+name: Masoj Hun'ett
+kind: character
+status: draft
+motivation: He wants Drizzt dead by the figurine Drizzt trusts, and he wants the order that lets him do it.
+abilities:
+- He summons Guenhwyvar from the onyx figurine when its magic permits.
+- He kills with the Faceless One's two-handed crossbow.
+limitations:
+- Sorcere's decree keeps him off the surface.
+- SiNafay has not yet given him a manner he is willing to explain.
+facts:
+- statement: He patrols with Drizzt. A week before the tunnel talk, Dinin put Guenhwyvar at the point, and Masoj's claim that the cat was his ended when Dinin answered that Masoj was his.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch19-a-surface-raid
+  sources:
+  - references/homeland/source/chapter-18#p28
+  - references/homeland/source/chapter-19#p3-p5
+  - references/homeland/design/scenes/ch19-a-surface-raid
+- statement: He is not going on the surface raid. He cites the Sorcere ruling that no wizard goes near the surface. He believes the wizard of that old raid used an expanded fireball to dispose of enemies. The deaths in that story are not shown.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch19-i-do
+  sources:
+  - references/homeland/source/chapter-19#p33
+  - references/homeland/source/chapter-19#p37-p39
+  - references/homeland/design/scenes/ch19-i-do
+- statement: SiNafay has not commanded the deaths of Drizzt or Dinin. He says that when she bids the strike he will not fail, and that opportunities can be created.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch19-i-do
+  sources:
+  - references/homeland/source/chapter-19#p43
+  - references/homeland/design/scenes/ch19-i-do
+- statement: He shows the onyx figurine, calls it the slave Drizzt has come to trust, and says he knows the manner of Drizzt's death. No stroke or moment is given.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch19-i-do
+  sources:
+  - references/homeland/source/chapter-19#p44-p46
+  - references/homeland/design/scenes/ch19-i-do
+- statement: She names Drizzt, the favored son, as the death. He asks to kill Dinin too and is told only if Dinin gets in the way. His eagerness for that second death draws an open threat. He already knows how he wants to do it, does not say how, and hopes the chance comes soon.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch21-within-ten-days
+  sources:
+  - references/homeland/source/chapter-21#p32-p40
+  - references/homeland/design/scenes/ch21-within-ten-days
+- statement: He is a cleaning attendant in the spire. He moves his sweeping so he can watch Alton go in, and he expects a show.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/alton-is-summoned
+  sources:
+  - references/homeland/source/chapter-03#p1-p2
+  - references/homeland/design/scenes/alton-is-summoned
+- statement: He kills the Faceless One with the master's two-handed crossbow, praises the weapon, and fits another dart.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/masoj-looses-the-dart
+  sources:
+  - references/homeland/source/chapter-03#p52-p54
+  - references/homeland/design/scenes/masoj-looses-the-dart
+- statement: He calls himself a prince of the sixth house, then supposes fifth because DeVir is gone. Alton says not yet. Four years of boots and salve. The master meant to keep him out of Sorcere and send him to Melee-Magthere. His twenty-fifth birthday is two weeks away. His preferred story is a student and a master killing each other, a pattern he says is not questioned. He adds the right to kill the witness later.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/the-hunett-bargain
+  sources:
+  - references/homeland/source/chapter-03#p78-p92
+  - references/homeland/source/chapter-03#p105
+  - references/homeland/design/scenes/the-hunett-bargain
+- statement: He claims a small onyx hunting panther, a gift from a denizen of the lower planes, and says the Faceless One took the credit. He goes for acid so the web can hold Alton and the disguise can look authentic, then offers the dart as the easier death. Alton orders the acid. Masoj lowers the bow. The acid is not brought.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/get-the-acid
+  sources:
+  - references/homeland/source/chapter-03#p110-p123
+  - references/homeland/design/scenes/get-the-acid
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: He is Alton's only tie to the outside, with a powerful family behind him. A year ago his cat distracted an ice devil. His hand is on the onyx cat from the day the identity was assumed. He has used it sparingly. He does not believe the spirit attempt can succeed. A Masoi spelling is this same person. His damaged whisper is not repaired.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/no-cleric-at-my-call
+  sources:
+  - references/homeland/source/chapter-07#p6
+  - references/homeland/source/chapter-07#p10
+  - references/homeland/source/chapter-07#p13
+  - references/homeland/source/chapter-07#p48
+  - references/homeland/design/scenes/it-was-house
+- statement: He fires the crossbow that killed the Faceless One. The bolt cuts Alton's shoulder. He leaves him in the spiders, calls him a dead one, and later says he should have killed him in the web. Neither death is done. He comes out naked and hairless.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/fireball-at-his-own-feet
+  sources:
+  - references/homeland/source/chapter-07#p69-p80
+  - references/homeland/design/scenes/fireball-at-his-own-feet
+- statement: He is more than halfway through Sorcere. When he goes home to Hun'ett, Alton's outside tie goes with him.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/seven-centuries-of-searching
+  sources:
+  - references/homeland/source/chapter-07#p84
+  - references/homeland/design/scenes/seven-centuries-of-searching
+- statement: He says he killed Gelroos with the crossbow on the night House DeVir fell, using the battle with Alton as the excuse. SiNafay says Gelroos was his brother. He damns the bones. That death is not shown.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/gelroos-hunett
+  sources:
+  - references/homeland/source/chapter-09#p34-p37
+  - references/homeland/design/scenes/gelroos-hunett
+- statement: He asks if he should kill Drizzt. Not yet. He is to learn the motive of every move and be ready. The eyebrow that never grew back is still missing.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/eyes-in-the-academy
+  sources:
+  - references/homeland/source/chapter-09#p59
+  - references/homeland/source/chapter-09#p76-p77
+  - references/homeland/design/scenes/eyes-in-the-academy
+
+# Appended from chapter 13. Existing claims above are unchanged.
+- statement: He has seen Drizzt and heard of the weapons. He adds that the prowess could be first, that Drizzt will claim it one day, and that he himself will be careful. He forbids Alton to harm Drizzt. The next line, forbidding nearness, has no speech tag and is read as his. Their matron put the handling of Drizzt on his shoulders, and he will execute her will. The will is not quoted. This scene does not show a killing.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch13-you-will-not-harm-him
+  sources:
+  - references/homeland/source/chapter-13#p20-p27
+  - references/homeland/design/scenes/ch13-you-will-not-harm-him
+- statement: He says SiNafay's plans will bring the revenge, and he snarls a surname that is not Hun'ett. A war with Do'Urden, or any violence they are not sanctioned to commit, brings Hun'ett's wrath. He withholds the plan. He says only that Do'Urden's power has grown into a real threat to the great houses, points at House DeVir's fall as perfectly executed with no obvious trail, and stops before a next victim is named. The glimmer in Alton's eyes is his sign that the patience is bought. A letter-short printing is the same house. Imposter is the threat, not a completed disguise.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch13-you-will-not-harm-him
+  sources:
+  - references/homeland/source/chapter-13#p28-p34
+  - references/homeland/design/scenes/ch13-you-will-not-harm-him
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: He is the appointed tutor, in his thirtieth and final year. He calls the wizardly arts the dark side of magic and weapon prowess useless beside them. The rank sentence is damaged. What it supports is wizards under the clerics and above the rest. The punctuation is not repaired. He sees ways to eliminate Drizzt and judges them prudent. SiNafay's order holds. The killing is not done. Drizzt does not hear it.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch15-dark-side-of-magic
+  sources:
+  - references/homeland/source/chapter-15#p1-p18
+  - references/homeland/design/scenes/ch15-dark-side-of-magic
+- statement: Guenhwyvar is his pet. He calls the cat off, dismisses the body into the onyx statuette, and covers the bolts as a display of an obsessed wizard's weakness. He looks at Alton on that word. The cat smooths what Alton did. The closing word for the master is corrupted and is not repaired. Gelroos is not restated.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch15-guenhwyvar
+  sources:
+  - references/homeland/source/chapter-15#p37-p56
+  - references/homeland/design/scenes/ch15-guenhwyvar
+- statement: SiNafay need not know. A broken word in the refusal of a debt is not repaired. The incident is done between them. He wants the battle and will keep Alton alive because Alton is the link that justifies it. The grievance is the person, not the house. Nine years of the grand melee and a wizard's grasp are his claims. The passion and the unpaid price are the narration, not Drizzt's self-description. He has arranged the same patrol group. The fondness for the pet is why he expects Drizzt to accept. He answers Alton's warning with panther claws. The kill order is not given.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch15-panther-claws
+  sources:
+  - references/homeland/source/chapter-15#p57-p83
+  - references/homeland/design/scenes/ch15-panther-claws
+- statement: He wants a third bolt between the shoulders. Dinin is watching, and the bolt stays a want. He snarls at the cat to learn its loyalties. A damaged word in that snarl is not a new name. He throws the figurine down and orders the cat gone. He whispers for Matron SiNafay to give the kill order soon and wonders if he could win even now. The order is not given. Drizzt is not killed.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch17-another-enemy-defeated
+  sources:
+  - references/homeland/source/chapter-17#p102-p109
+  - references/homeland/design/scenes/ch17-another-enemy-defeated
+
+# Appended from chapters 22 through 25. Existing claims above are unchanged.
+- statement: He calls Guenhwyvar to Drizzt's side and scowls. He mutters that he shall not use the cat to kill Drizzt and that he wants the pleasure himself. The mutter is not answered. This scene does not show Drizzt hearing it.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+  sources:
+  - references/homeland/source/chapter-22#p14-p19
+  - references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+- statement: He wonders if Drizzt, alone at the front, could be secretly blasted. Other soldiers crowd the moment. The chance passes. No spell is thrown.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch22-might-we-parley
+  sources:
+  - references/homeland/source/chapter-22#p31
+  - references/homeland/design/scenes/ch22-might-we-parley
+- statement: He names the elemental, vanishes from Drizzt's sight, and stays invisible in the same spot. He decides to let the gnomish power do the work. He will not cast while the cat is in the way. No blast yet.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch22-summoning-stone
+  sources:
+  - references/homeland/source/chapter-22#p46-p59
+  - references/homeland/design/scenes/ch22-summoning-stone
+- statement: He spends the lightning on Drizzt while the elemental is nearly beaten. Invisibility falls. He wants a less painless end and sees no witnesses. The stone hand pulls him waist-deep and saves Drizzt, by the narration. The print Masoi in Drizzt's disbelief is him, not a second person. He explains the gate to deflect the suspicion that the bolt was aimed at Drizzt. The figurine is unflawed. He takes it back and snaps that the cat is not Drizzt's concern. He is worried, and the cat is the least of his troubles. He orders the clerics. He is still in the floor. He is not dead.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  sources:
+  - references/homeland/source/chapter-22#p73-p93
+  - references/homeland/design/scenes/ch22-enemy-saved-his-life
+- statement: He tells Dinin the gnomes took Drizzt and leaves the lightning, the split skull, and the fist out of the speech. He says he destroyed the elemental. A blade's cut contradicts him, and the priestess lets it drop. He stalls the cat because he does not want the rescue. The council threat forces the call. He did not know whether the cat had survived until the mist formed.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch23-the-gnomes-took-him
+  sources:
+  - references/homeland/source/chapter-23#p1-p21
+  - references/homeland/design/scenes/ch23-the-gnomes-took-him
+- statement: He sends the cat after the healthy escapees and kicks it back into the tunnel. He missed the kill and will have to explain the mistake to his unforgiving mother. This chapter does not name her. He postpones that encounter. The suffering is the satisfaction he takes now. Drizzt is not killed.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch23-bring-me-more
+  sources:
+  - references/homeland/source/chapter-23#p84-p99
+  - references/homeland/design/scenes/ch23-bring-me-more
+- statement: The protest spells him Masoi once and is not a second person. He says the bolt hit squarely, that Drizzt never suspected the aim, and that the monster caught him in the gate. A digit in the excuse is not restored. The weapon is readied and unnamed. Drizzt will be dead before the tenth cycle, as she commanded, by his promise. She grants the kill of the secondboy, the first blow against House Do'Urden, on his life. He leaves believing the task is his. The kill is not done.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch24-before-the-tenth-cycle
+  sources:
+  - references/homeland/source/chapter-24#p113-p122
+  - references/homeland/design/scenes/ch24-before-the-tenth-cycle
+- statement: The door closes on a talk he must not hear. She would no more give him a second chance than she gave Alton. He is still the one sent back, with Alton behind him to finish the deed. He is not told.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch24-finish-the-deed
+  sources:
+  - references/homeland/source/chapter-24#p123-p137
+  - references/homeland/design/scenes/ch24-finish-the-deed
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: Matron SiNafay will be displeased if he fails again to destroy the secondboy. Drizzt has come out alone. He counts no witnesses and misses Alton. He calls Guenhwyvar and orders the kill. An extra word in the companion phrase is not a rank. He claims he is the master. The kill is not done in the summoning.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch26-too-easy
+  sources:
+  - references/homeland/source/chapter-26#p20-p31
+  - references/homeland/design/scenes/ch26-too-easy
+- statement: He expected the corpse within the hour or two he has waited. The cat's maw is bloody and Drizzt is alive. The second kill order ends with the cat at Drizzt's feet. He blurts the question that admits the houses are to battle. A split word after the statue is not restored. A split word for the end of the wait is not restored. He thinks of one spell at ten feet and has little wish to try it.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch28-do-as-i-bid
+  sources:
+  - references/homeland/source/chapter-28#p1-p10
+  - references/homeland/design/scenes/ch28-do-as-i-bid
+- statement: He throws the figurine down, orders the cat gone, and insists he cannot be disobeyed. The cat leaves on Drizzt's nod. He asks who owns it. The answer is Guenhwyvar alone.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch28-only-guenhwyvar
+  sources:
+  - references/homeland/source/chapter-28#p17-p23
+  - references/homeland/design/scenes/ch28-only-guenhwyvar
+- statement: He refuses the bargain. The cat is his, by the scream. Drizzt is dead, he says, and the weapon master will follow to the grave. Neither death is done in the refusal. No spell is cast in that paragraph.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch28-your-lives
+  sources:
+  - references/homeland/source/chapter-28#p39
+  - references/homeland/design/scenes/ch28-your-lives
+- statement: The cat's return breaks his spell. An image takes Drizzt's charge. Thirty feet behind it, missiles of energy find the body. He waits with a dagger and a smile that this scene does not explain. The blast knocks him down. He is not dead yet.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch28-the-broken-wand
+  sources:
+  - references/homeland/source/chapter-28#p42-p57
+  - references/homeland/design/scenes/ch28-the-broken-wand
+- statement: He sneers that the cat belongs to no one. The closer is a stray mark, not another word. A finger-snap takes him out of the rush. Lightning misses the feint. A scimitar goes through his ribs. The dying gasp protests that the fingers are broken. If he had seen this rage he would not have agreed to the assassination, and he would have told Matron SiNafay to go sit on a stalagmite. She is not on the ledge. The stroke is on the page.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch28-they-will-heal
+  sources:
+  - references/homeland/source/chapter-28#p58-p75
+  - references/homeland/design/scenes/ch28-they-will-heal
+- statement: Drizzt walks back to the body and vows to the corpse. The body is on the page.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch29-never-again
+  sources:
+  - references/homeland/source/chapter-29#p1-p3
+  - references/homeland/design/scenes/ch29-never-again

@@ -1,0 +1,16 @@
+# Checkpoint for chapter-18 / segment-chapter.
+id: references/homeland/runs/0069-segment-chapter-chapter-18
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-18
+status: completed
+inputs:
+  - references/homeland/source/chapter-18
+outputs:
+  - references/homeland/design/scenes/ch18-eyes-and-ears
+  - references/homeland/design/scenes/ch18-never-ask-me-again
+  - references/homeland/design/scenes/ch18-we-never-met
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because chapters 18 through 21 were requested together.

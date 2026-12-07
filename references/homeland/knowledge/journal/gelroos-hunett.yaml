@@ -1,0 +1,33 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/gelroos-hunett
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/gelroos-hunett
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/gelroos
+  fact: SiNafay greets Gelroos. It has been seventy-five years and more, and his chambers at the house remain empty. Masoj says he killed Gelroos with the crossbow on the night House DeVir fell, and that the battle with Alton was the excuse. She says Gelroos was Masoj's brother. That death is not shown. She then says Alton remains the Faceless One, Gelroos Hun'ett.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-09#p19
+  - references/homeland/source/chapter-09#p34-p42
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: He says he is Alton of House DeVir, the only survivor, that he did not know Gelroos's name, and that Gelroos would have killed him. She says the life as Alton DeVir ended with the house. He remains under the dead man's name as her eyes. The other deaths he claims are not shown.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-09#p29-p33
+  - references/homeland/source/chapter-09#p42
+  domain: characters
+  before: Sixteen years of the search have failed. He has just passed seventy and is called young. The narration's notion that a tenth of his life is behind him is not a comfort. He is not a real master. Masoj's title for him is Alton of No House Worth Mentioning. He reckons perhaps seven centuries left and growls vengeance. The guilty house is not named. A joke about the Matron Mistress is dropped and is not a person.
+- subject: references/homeland/knowledge/bios/characters/sinafay-hunett
+  fact: The narration calls her head of the fifth house and Masoj's mother. A spell confirms her suspicion. The result is not a quoted thought. She smiles. An enemy is dead, by her account, and a master has been forged. She will use Alton's eyes on her son and her enemies.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-09#p15
+  - references/homeland/source/chapter-09#p25
+  - references/homeland/source/chapter-09#p38-p42
+  domain: characters

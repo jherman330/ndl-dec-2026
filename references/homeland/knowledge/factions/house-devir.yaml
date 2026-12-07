@@ -1,0 +1,106 @@
+# Knowledge article. House DeVir.
+id: references/homeland/knowledge/factions/house-devir
+type: article
+work: references/homeland/work
+subtype: faction
+title: House DeVir
+status: draft
+facts:
+- statement: 'It is the fourth house: five pillars, red gargoyles, and a shrieker ring, with wards Malice is expected to deal with.'
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/house-devir-from-the-grove
+  sources:
+  - references/homeland/source/chapter-01#p44-p45
+  - references/homeland/design/scenes/house-devir-from-the-grove
+- statement: Dinin judges the defenses late and the guards unsure, and he puts the soldiers near four hundred.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/house-devir-from-the-grove
+  sources:
+  - references/homeland/source/chapter-01#p47
+  - references/homeland/design/scenes/house-devir-from-the-grove
+- statement: The chapel idol is shattered and the doors are ruined. Noble children found in a cubby are killed. The scenes do not show every noble dead.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/cleanup-of-house-devir
+  sources:
+  - references/homeland/source/chapter-02#p47
+  - references/homeland/source/chapter-02#p79-p80
+  - references/homeland/design/scenes/the-birth-spell
+- statement: Baenre says the house is no more and does not exist, and that a perfected end would deserve compliments rather than a hearing. Alton then names himself a survivor, son of Ginafae. The deaths she attaches to the house are not shown.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p74
+  - references/homeland/source/chapter-18#p81
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: Alton claims fourth house. The Faceless One says the house is nothing, not fourth and not fifty-fourth, and that everyone is dead except Alton. Those deaths are not shown. Fifty-fourth is mockery, not a house. The attacking house is not named.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/house-devir-is-no-more
+  sources:
+  - references/homeland/source/chapter-03#p41-p51
+  - references/homeland/design/scenes/house-devir-is-no-more
+- statement: Asked about House DeVir, Malice answers as if no such house exists. By drow reckoning it is gone and was never there. That answer is the custom, not a death this scene shows.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ninth-house-and-the-warning
+  sources:
+  - references/homeland/source/chapter-04#p56-p57
+  - references/homeland/design/scenes/ninth-house-and-the-warning
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: A clean kill like DeVir's makes the accuser the likely victim. No one Alton asked would name the house. The spirit begins a name and the page stops at "It was House-". The name is not filled in.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/no-cleric-at-my-call
+  sources:
+  - references/homeland/source/chapter-07#p15-p16
+  - references/homeland/source/chapter-07#p50-p51
+  - references/homeland/design/scenes/it-was-house
+- statement: Alton presses fourth house and high priestess of Lloth as the titles that wake Ginafae.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/it-was-house
+  sources:
+  - references/homeland/source/chapter-07#p45
+  - references/homeland/design/scenes/it-was-house
+- statement: He tells SiNafay he is the only survivor. Those other deaths are not shown. She says his life as Alton DeVir ended with the house.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/gelroos-hunett
+  sources:
+  - references/homeland/source/chapter-09#p30-p31
+  - references/homeland/source/chapter-09#p42
+  - references/homeland/design/scenes/gelroos-hunett
+
+# Appended from chapter 11. Existing claims above are unchanged.
+- statement: Alton's account is that Ginafae spent Lloth-given power on a gnomish patrol, that Lloth's objection doomed the house, and that Do'Urden then slaughtered it. The wizard son and the third house are not named. This scene does not show those deaths.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch11-twenty-years
+  sources:
+  - references/homeland/source/chapter-11#p77-p80
+  - references/homeland/design/scenes/ch11-twenty-years
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: Vierna presumes rumors of vengeance come from the elimination of House DeVir. Little is known. Dinin says that on the night Drizzt was born the house ceased to exist. She boasts no witness left alive. That boast is hers and is not used to erase a survivor already recorded. In the city's eyes a perfect deed never happened. Zaknafein's place, as told here, is the clerics' chapel. The damaged name is not a second person. This scene does not replay the deaths.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch14-it-never-happened
+  sources:
+  - references/homeland/source/chapter-14#p77-p97
+  - references/homeland/design/scenes/ch14-it-never-happened
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: Alton names himself lone survivor and promises House Do'Urden will die for the crimes against his family, starting with Drizzt. Drizzt says he was not born for that battle. The earlier deaths are not replayed. Pieces of Alton then lie among the robes. Drizzt says no DeVir remains to claim vengeance. That end is this scene's body, not a rewriting of the house that fell.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch28-the-figurine-was-warm
+  sources:
+  - references/homeland/source/chapter-28#p11-p19
+  - references/homeland/source/chapter-28#p58-p59
+  - references/homeland/source/chapter-28#p76-p79
+  - references/homeland/design/scenes/ch28-the-figurine-was-warm

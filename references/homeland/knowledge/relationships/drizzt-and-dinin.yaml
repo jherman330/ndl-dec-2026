@@ -1,0 +1,16 @@
+# Relationship established in chapters 19 through 21.
+id: references/homeland/knowledge/relationships/drizzt-and-dinin
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/dinin
+claim: Dinin leads him on the surface raid, hears the vow fail, and files the spared child as a drow warrior's graduation.
+confidence: observed
+stance: belief
+learned_in: references/homeland/design/scenes/ch20-sparkling-eyes
+sources:
+- references/homeland/source/chapter-19#p64
+- references/homeland/source/chapter-20#p64
+- references/homeland/design/scenes/ch20-sparkling-eyes

@@ -1,0 +1,15 @@
+# Relationship established in chapter 17. Each buries the other. Later files are unchanged.
+id: references/homeland/knowledge/relationships/zaknafein-and-drizzt-two-hands
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/zaknafein
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Zak hears the accord with Lloth and not the ambiguity. Two-hands is long dead, by his declaration, and this pretender lives. The wish that a finer blade had tasted the blood stays a wish. The sword clangs. Drizzt, the next day, believes the mentor was a lie. Neither reading is corrected. A hope that Zak is the father is not upgraded. The separation's length stays the corrupted ten years and is not restored.
+confidence: inferred
+stance: belief
+learned_in: references/homeland/design/scenes/ch17-two-hands-is-dead
+sources:
+- references/homeland/source/chapter-17#p20-p32
+- references/homeland/design/scenes/ch17-two-hands-is-dead

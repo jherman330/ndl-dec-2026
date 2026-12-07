@@ -1,0 +1,29 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/a-child-of-his-loins
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/a-child-of-his-loins
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She has been ordained a high priestess. She calls Drizzt as intelligent as any male child she has known, says he could levitate at five, and says the floor-gaze took weeks of punishment.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-06#p22-p24
+  domain: characters
+  before: She wishes Maya had been given the child and fears Maya may be ordained first. About five years remain. On or around his tenth birthday she expects him to become page prince. If the work does not disappoint Malice, Vierna expects her due.
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He whispers that the difference is what he would hope for from a child of his blood. He does not say it to her. The hope is not a named father.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-06#p25
+  domain: knowledge
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: The anteroom is a formal meeting. Only Malice sits. The whole family is present, and the scene does not name every face. Drizzt stands bare to the waist beside the throne.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-06#p26-p28
+  domain: locations

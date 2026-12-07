@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-soldiers-come-up-for-bid
+type: question
+work: references/homeland/work
+status: draft
+text: Will the soldiers come up for bid, or will Baenre swallow them too?
+events:
+- scene_id: references/homeland/design/scenes/orphans-of-house-freth
+  state: introduced

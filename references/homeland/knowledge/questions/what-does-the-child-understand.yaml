@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-the-child-understand
+type: question
+work: references/homeland/work
+status: draft
+text: What does the child understand of a doctrine he has only been trained to obey?
+events:
+- scene_id: references/homeland/design/scenes/five-years-of-weaning
+  state: introduced
+- scene_id: references/homeland/design/scenes/no-more-a-servant
+  state: partially_answered

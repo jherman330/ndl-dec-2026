@@ -1,0 +1,15 @@
+# Relationship established in chapter 17. The bow at the latch. Earlier files are unchanged.
+id: references/homeland/knowledge/relationships/briza-and-drizzt-the-bow
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/briza
+- references/homeland/knowledge/bios/characters/drizzt
+claim: She says it is good he is home. At the latch she says they know the indiscretions. The speech tag is damaged, and the line is hers. She adds that he might have put Malice in Lloth's disfavor. He kills the thought that such disfavor would be the best thing he could do for her, because he holds that Briza reads minds. This scene does not show her catch a thought. He bows. They are pleased. An ambiguity slips past. She shouts all praises to the Spider Queen after him. An untagged tides-of-war line has no speaker.
+confidence: inferred
+stance: belief
+learned_in: references/homeland/design/scenes/ch17-so-i-am-home
+sources:
+- references/homeland/source/chapter-17#p1-p19
+- references/homeland/design/scenes/ch17-so-i-am-home

@@ -1,0 +1,42 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch25-not-forgiven
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch25-not-forgiven
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/monsters/yochlol
+  fact: The handmaiden is back, growling impudence, with tentacles again on Malice. It is truly enraged. The priestesses know it is not toying with them. House Do'Urden did please the Spider Queen, and that one act does not dispel a displeasure from the recent past. All is not forgiven. The act is not named. Laughter, a spout of flames, and flying spiders are taken as penance. It says it has told her before and tells her one final time that the Spider Queen does not reply to questions whose answers are already known. A blast follows. A stray mark sits on that word, and the sentence breaks across two paragraphs after House. The four females tumble. The handmaiden is gone. The stray mark is not made into a second event. The two breaks are one departure.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-25#p1-p8
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She feels small before a personal servant of Lloth. She whispers a request for the act and is refused. After the blast she demands who in the family invoked the wrath, then sees the war in front of them. Without Lloth's favor, House Do'Urden likely ceases to exist. She is certain none of the daughters is the perpetrator, because a misdeed in Lloth's eyes would have been punished on the spot, and the handmaiden alone could have leveled the house. She forbids revealing the search. Torture will not pull the confession. They must find the cause immediately, punish it properly, and have the Spider Queen behind them. The punishment is not done. The guilty one is not named.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-25#p5-p16
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/briza
+  fact: She smothers the remaining flames and closes the gate to the Abyss. She draws the snake whip and promises the information. Malice forbids the public hunt. She asks how, and puts the whip away.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-25#p9-p16
+  domain: knowledge
+- subject: references/homeland/knowledge/articles/lloth
+  fact: One pleasing act is not a pardon. The displeasure from the recent past is affirmed and not named. The Spider Queen does not reply to questions whose answers are already known. This is called the final telling. No sign names the act.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-25#p1-p8
+  domain: knowledge
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: The house is about to go to war. Without Lloth's favor it likely ceases to exist. That extinction is Malice's reading, not a fall that has happened. The search is secret. The daughters are cleared in her mouth by the handmaiden's restraint. Soldier or family, the guilty one is still unnamed.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-25#p9-p16
+  domain: threads

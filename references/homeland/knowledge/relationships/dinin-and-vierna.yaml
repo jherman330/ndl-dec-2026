@@ -1,0 +1,17 @@
+# Relationship established in chapters 1 and 2.
+id: references/homeland/knowledge/relationships/dinin-and-vierna
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/dinin
+- references/homeland/knowledge/bios/characters/vierna
+claim: The meld ties her to him. She can feel where he is and, later, his elation.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/two-circles-of-eight
+sources:
+- references/homeland/source/chapter-01#p76
+- references/homeland/source/chapter-02#p9
+- references/homeland/source/chapter-02#p65
+- references/homeland/design/scenes/the-report-and-the-meld

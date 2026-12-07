@@ -1,0 +1,15 @@
+# Relationship. The utterance is not a finished kinship. The slap, the grave, and the denial stay.
+id: references/homeland/knowledge/relationships/vierna-and-zaknafein-the-grave
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/vierna
+- references/homeland/knowledge/bios/characters/zaknafein
+claim: Readable pieces of the next utterance include a cry and the words my daughter. Those pieces are not smoothed into a sentence and are not a finished kinship. Vierna slaps him and tells him to take his lies to the grave. He tells her to deny it as she chooses.
+confidence: inferred
+stance: belief
+learned_in: references/homeland/design/scenes/ch27-final-prayers
+sources:
+- references/homeland/source/chapter-27#p81-p84
+- references/homeland/design/scenes/ch27-final-prayers

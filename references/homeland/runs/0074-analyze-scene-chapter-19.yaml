@@ -1,0 +1,17 @@
+# Checkpoint for chapter-19 / analyze-scene.
+id: references/homeland/runs/0074-analyze-scene-chapter-19
+type: run
+work: references/homeland/work
+skill: analyze-scene
+target: references/homeland/source/chapter-19
+status: completed
+inputs:
+  - references/homeland/source/chapter-19
+outputs:
+  - references/homeland/design/scenes/ch19-a-surface-raid
+  - references/homeland/design/scenes/ch19-i-do
+  - references/homeland/design/scenes/ch19-the-cat-stays
+  - references/homeland/design/scenes/ch19-song-of-justice
+prompt: .cursor/skills/analyze-scene/SKILL.md
+git_commit: none
+next_action: Score the scenes.

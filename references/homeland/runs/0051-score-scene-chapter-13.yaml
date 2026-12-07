@@ -1,0 +1,26 @@
+# Checkpoint for chapter-13 / score-scene.
+id: references/homeland/runs/0051-score-scene-chapter-13
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-13
+status: completed
+inputs:
+  - references/homeland/source/chapter-13
+  - schemas/rubrics/fantasy.v1.yaml
+  - references/homeland/design/scenes/ch13-who-was-left-standing
+  - references/homeland/design/scenes/ch13-you-will-not-harm-him
+  - references/homeland/design/scenes/ch13-eyeing-the-title
+  - references/homeland/design/scenes/ch13-as-opponents
+  - references/homeland/design/scenes/ch13-so-i-have-learned
+  - references/homeland/design/scenes/ch13-unscathed
+outputs:
+  - references/homeland/design/heatmaps/ch13-who-was-left-standing
+  - references/homeland/design/heatmaps/ch13-you-will-not-harm-him
+  - references/homeland/design/heatmaps/ch13-eyeing-the-title
+  - references/homeland/design/heatmaps/ch13-as-opponents
+  - references/homeland/design/heatmaps/ch13-so-i-have-learned
+  - references/homeland/design/heatmaps/ch13-unscathed
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

@@ -1,0 +1,15 @@
+# Relationship established in chapter 17. The patrol charge. Earlier files are unchanged.
+id: references/homeland/knowledge/relationships/dinin-and-drizzt-the-patrol-charge
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/dinin
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Dinin will lead. His eyes light at the chance that he and Drizzt might be the assassins. He will strike only with Malice's consent. A doubled mark damages the past-disobedience wording and is not a second event. Drizzt hears Nalfein in it. Each is there to protect the other. One kill must leave the advantage intact. The strike is not made in the chapel.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch17-ninth-house
+sources:
+- references/homeland/source/chapter-17#p71-p87
+- references/homeland/design/scenes/ch17-ninth-house

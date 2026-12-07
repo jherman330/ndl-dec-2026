@@ -1,0 +1,19 @@
+# Checkpoint for chapter-17 / analyze-scene.
+id: references/homeland/runs/0066-analyze-scene-chapter-17
+type: run
+work: references/homeland/work
+skill: analyze-scene
+target: references/homeland/source/chapter-17
+status: completed
+inputs:
+  - references/homeland/source/chapter-17
+outputs:
+  - references/homeland/design/scenes/ch17-so-i-am-home
+  - references/homeland/design/scenes/ch17-two-hands-is-dead
+  - references/homeland/design/scenes/ch17-ninth-house
+  - references/homeland/design/scenes/ch17-protect-your-brother
+  - references/homeland/design/scenes/ch17-another-enemy-defeated
+  - references/homeland/design/scenes/ch17-claws-and-fangs
+prompt: .cursor/skills/analyze-scene/SKILL.md
+git_commit: none
+next_action: Score the scenes.

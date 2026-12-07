@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/a-translation
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/a-translation
+status: draft
+changes:
+- subject: references/homeland/knowledge/articles/surface-spellbook
+  fact: Alton claims a dead surface archmage's private book, stolen by an orc and sold to drow agents. Masoj does not grant it. Who translated it is asked and not answered. The incantation syllables are not repaired into a spell.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-07#p22-p31
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He does not believe the attempt can succeed, and he does not want to be the cause of a restart. A line is spoken through. Nothing answers.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-07#p31-p32
+  domain: knowledge

@@ -1,0 +1,26 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/hatchnet
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Hatch'net keeps the lesson
+status: draft
+summary: He chooses to pull the class further in, and he puts a dead student on Drizzt's hands.
+setup_id: references/homeland/design/scenes/ch12-we-are-the-drow
+payoff_id: references/homeland/design/scenes/ch14-of-no-consequence
+scene_ids:
+- references/homeland/design/scenes/ch12-we-are-the-drow
+- references/homeland/design/scenes/ch12-it-is-our-way
+- references/homeland/design/scenes/ch14-of-no-consequence
+bio_ids:
+- references/homeland/knowledge/bios/characters/hatchnet
+steps:
+- scene_id: references/homeland/design/scenes/ch12-we-are-the-drow
+  statement: He teaches that the caverns were not always home, that a ball of fire burns the surface, and that the drow once walked there beside pale elves he calls faeries. He weighs a beating for the cry that it cannot be true and chooses to pull the class further in. Lloth, in the speech, guided the forematrons into the Underdark. The surface is left to the faeries. Drizzt is caught with the others.
+  stance: belief
+- scene_id: references/homeland/design/scenes/ch12-it-is-our-way
+  statement: From the catwalk he is more than a little impressed. He whispers the name Berg'inyon of House Baenre, whistles that Drizzt is good, then chuckles, puts the blue light on Drizzt, and calls him a fool and a good fool.
+  stance: belief
+- scene_id: references/homeland/design/scenes/ch14-of-no-consequence
+  statement: He empties a neck purse, shows a lesser emblem, tosses the purse, pockets the contents, and calls the child a lost waif of no consequence. He praises the class and excepts Drizzt. The dead student is put on Drizzt's hands. He says they all meant to save the child. He does not confirm the staging. The plant stays Drizzt's conclusion.
+  stance: fact

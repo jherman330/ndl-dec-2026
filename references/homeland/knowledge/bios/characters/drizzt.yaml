@@ -1,0 +1,749 @@
+# Biography drawn from chapters 1, 2, and 18 through 21. Drizzt Do'Urden.
+id: references/homeland/knowledge/bios/characters/drizzt
+type: bio
+work: references/homeland/work
+name: Drizzt Do'Urden
+kind: character
+status: draft
+motivation: He wants the surface elves to excuse his people. After the glade he means to kill Zaknafein.
+abilities:
+- Scimitars. He can cut cloth and leave the skin whole.
+- House-emblem levitation.
+- He catches ten coins while only his arms move.
+limitations:
+- He is a newborn male. Briza calls that fact a disappointment.
+- In the glade his feet stay, and no warning gets out.
+facts:
+- statement: He is born as Malice's spell breaks the other chapel. He is not named in that moment.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/the-birth-spell
+  sources:
+  - references/homeland/source/chapter-02#p43-p46
+  - references/homeland/design/scenes/the-birth-spell
+- statement: Malice names him Drizzt. The knife does not fall.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/the-knife-stayed
+  sources:
+  - references/homeland/source/chapter-02#p62-p72
+  - references/homeland/design/scenes/the-knife-stayed
+- statement: SiNafay names him second boy and first graduate of his class. She says it to wound Baenre. The prized son's name, and the nine years in that sentence, are broken and are not recorded as a clean fact.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p86
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: He can recite the Academy's first lessons and cannot use them on the future. The faerie story is the hope he still keeps and the lie he already half suspects. He will go on the raid, and he does not know whether the truth will excuse his people or take the excuse away.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch19-a-surface-raid
+  sources:
+  - references/homeland/source/chapter-19#p12
+  - references/homeland/source/chapter-19#p31
+  - references/homeland/design/scenes/ch19-a-surface-raid
+- statement: He forces himself to need Hatch'net's tales. He does not know what would hold his principles if they were not true.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch19-the-cat-stays
+  sources:
+  - references/homeland/source/chapter-19#p47
+  - references/homeland/design/scenes/ch19-the-cat-stays
+- statement: The night before departure he tells the scimitars their ring will sound in the song of justice. He dismisses doubt and seeks sleep on that rule.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch19-song-of-justice
+  sources:
+  - references/homeland/source/chapter-19#p60-p63
+  - references/homeland/design/scenes/ch19-song-of-justice
+- statement: He wants the dancers looked at before they are named enemies. No word gets out. He hopes the labored breath is mistaken for battle-lust.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch20-unlike-the-stories
+  sources:
+  - references/homeland/source/chapter-20#p31
+  - references/homeland/design/scenes/ch20-unlike-the-stories
+- statement: He screams a denial the patrol hears as a war cry. He lowers his blades for the woman. An unnamed warrior kills her and takes the head. He understands the girl's repeated word as mother.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch20-sparkling-eyes
+  sources:
+  - references/homeland/source/chapter-20#p33-p39
+  - references/homeland/design/scenes/ch20-sparkling-eyes
+- statement: He almost strikes the child. Her look stops him. He pulls her down unharmed, cuts cloth rather than skin, masks the trick with the mother's blood, and whispers a warning she cannot translate. The patrol believes the child is dead. She is alive and sobbing. He knocks the boaster flat and curses him for stealing a kill.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch20-sparkling-eyes
+  sources:
+  - references/homeland/source/chapter-20#p45-p63
+  - references/homeland/design/scenes/ch20-sparkling-eyes
+- statement: He calls the first light beautiful. He stays in the sun and takes the burn as a cleaning. He wishes a thousand such suns, eternal, in every chapel of Menzoberranzan. He does not say that wish to the cleric. He leads the way back down.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch20-a-thousand-suns
+  sources:
+  - references/homeland/source/chapter-20#p70
+  - references/homeland/source/chapter-20#p77-p81
+  - references/homeland/design/scenes/ch20-a-thousand-suns
+- statement: He wishes Shar Nadal had come back, so the rage could have gone further, and the wish brings guilt. The name is Dinin's. The glade did not use it.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch21-a-female-child
+  sources:
+  - references/homeland/source/chapter-21#p15
+  - references/homeland/design/scenes/ch21-a-female-child
+- statement: On the walk he keeps the girl's eyes and the mother's death. He does not rehearse the trick that kept the child alive. The house name in Zak's welcome is damaged and is not repaired. Drizzt believes none of that welcome.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch21-as-it-once-was
+  sources:
+  - references/homeland/source/chapter-21#p41-p42
+  - references/homeland/source/chapter-21#p58
+  - references/homeland/design/scenes/ch21-as-it-once-was
+- statement: The group leaves at Narbondel's first light, focused on the eastern tunnels, a week at the longest, then home. He agrees to the gym in a week and hides a thought of cutting Zaknafein down.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch21-as-it-once-was
+  sources:
+  - references/homeland/source/chapter-21#p45-p63
+  - references/homeland/design/scenes/ch21-as-it-once-was
+- statement: Dinin and Vierna have told him Zak's role in the fall of House DeVir and that Zak enjoys slaughtering drow who did nothing to deserve it. He takes the telling as the man. The goddess named in the next mutter is damaged and is not repaired into the Spider Queen.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch21-in-a-week
+  sources:
+  - references/homeland/source/chapter-21#p77-p78
+  - references/homeland/design/scenes/ch21-in-a-week
+- statement: He cannot measure whether Lloth noticed the raid or his thoughts. The punishments he fears stay unnamed. He has decided that in a week he returns, goes to the gym, and kills Zaknafein.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch21-in-a-week
+  sources:
+  - references/homeland/source/chapter-21#p83-p85
+  - references/homeland/design/scenes/ch21-in-a-week
+- statement: Less than an hour old, his eyes already track. The infrared glow is red tinted blue, a violet hue. He follows a hand, so blindness is rejected. In candlelight the eyes are purple as well. Vierna sees lavender. Malice has never heard of such eyes. He does not cry at the flame.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/purple-in-both-worlds
+  sources:
+  - references/homeland/source/chapter-03#p27-p31
+  - references/homeland/source/chapter-03#p60-p67
+  - references/homeland/design/scenes/the-eyes-of-the-child
+- statement: The first five years are chapel indoctrination. He is taught that a male is inferior, meets no males except at communal rites, and keeps his eyes on the floor.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/five-years-of-weaning
+  sources:
+  - references/homeland/source/chapter-05#p1-p3
+  - references/homeland/design/scenes/five-years-of-weaning
+- statement: He rises once on the house emblem, smiles, and falls. He goes on through a drop of nearly ten feet and does not cry out. The next day he holds the full twenty feet and does not look down to smile. Whip lines show where skin was stripped. A letter in the carving's printed name is damaged and is not repaired.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/what-more-could-he-become
+  sources:
+  - references/homeland/source/chapter-05#p12-p17
+  - references/homeland/source/chapter-05#p27-p28
+  - references/homeland/design/scenes/will-yourself-up
+- statement: When the fangs of Vierna's whip cut his back, he calls for a faerie's death.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/cry-for-a-faerie
+  sources:
+  - references/homeland/source/chapter-05#p33
+  - references/homeland/design/scenes/cry-for-a-faerie
+- statement: Malice names sixteen years, says the page prince years are over, and names him secondboy. The rest of the privilege sentence is cut off and is not filled in. His gaze falls. She strikes him to the floor. He keeps his eyes on hers. A line about his feet is broken and is not repaired. He believes she would enjoy needles in his eyes. A word in that belief is broken and is not repaired.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/no-more-a-servant
+  sources:
+  - references/homeland/source/chapter-06#p5-p21
+  - references/homeland/design/scenes/no-more-a-servant
+- statement: He wears the house piwafwi. Without leave he greets Zak, names himself secondboy, and says he may look at eyes rather than boots because his mother said so.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/greetings-zaknafein
+  sources:
+  - references/homeland/source/chapter-06#p29-p32
+  - references/homeland/design/scenes/greetings-zaknafein
+- statement: He has never been told a profession or the name Sorcere until the coin test. He catches ten. Malice concedes that the secondboy is a fighter. The weapon-master line aimed at Zak's back is sarcasm, not a station.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/two-hands
+  sources:
+  - references/homeland/source/chapter-06#p41-p66
+  - references/homeland/design/scenes/two-hands
+- statement: He says Zak pulled him from his mother, wakes about twenty minutes later, and does not remember a blow. He concedes that secondboys can be children. A modifier on the fist is damaged and is not repaired.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/your-home
+  sources:
+  - references/homeland/source/chapter-06#p74-p97
+  - references/homeland/design/scenes/your-home
+- statement: A halberd more than twice his height spins him to the floor. He does not hear Zak name the training as killer-making. The verb of the weapon instruction is damaged and is not repaired.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/this-one-is-different
+  sources:
+  - references/homeland/source/chapter-06#p98-p105
+  - references/homeland/design/scenes/this-one-is-different
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: He says the cross-down parry is wrong because the tips finish too low. Zak puts him on his back and draws a drop of blood at the throat. He says the parry is wrong again. Split words in the fall are not extra facts.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/the-parry-is-wrong
+  sources:
+  - references/homeland/source/chapter-08#p6-p25
+  - references/homeland/design/scenes/the-parry-is-wrong
+- statement: After a few months he has mastered nearly every weapon in the house armory. The scimitars suit the sweeping style. He calls Zak Uncle Zak and has heard no drow laugh before his. He answers a request for trust with perhaps. A damaged token in the sword throw is not repaired. He has not reached a score of years.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/we-think-alike
+  sources:
+  - references/homeland/source/chapter-08#p26-p39
+  - references/homeland/design/scenes/we-think-alike
+- statement: Zak tells him of an older brother, Nalfein, a wizard killed in battle the night he drew breath, at the hands of a drow. Dinin is the brother he knows and is not named as the killer. A broken "I . ." is not completed. War with another city is Drizzt's guess and is not confirmed. The raid and the house are not added.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/died-at-the-hands-of-a-drow
+  sources:
+  - references/homeland/source/chapter-08#p42-p50
+  - references/homeland/design/scenes/died-at-the-hands-of-a-drow
+- statement: By the third year, at nineteen, he holds for hours and often takes the offensive.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/steal-that-smile
+  sources:
+  - references/homeland/source/chapter-08#p52
+  - references/homeland/design/scenes/steal-that-smile
+- statement: He has seen Malice only a few times in three years and they have exchanged no words. He goes to the Academy in a year, by her word. Zak breaks his nose. "What are you. ." is not completed. A damaged join in the sight of Zak is not extra sight.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/show-her
+  sources:
+  - references/homeland/source/chapter-08#p62
+  - references/homeland/source/chapter-08#p65
+  - references/homeland/source/chapter-08#p70-p72
+  - references/homeland/design/scenes/show-her
+- statement: Faerie fire outlines him. He drops darkness and gets out low while Zak levitates and sweeps at face height. A hilt to the face knocks him unconscious. She says he is ready for the Academy.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/a-feint-within-a-feint
+  sources:
+  - references/homeland/source/chapter-08#p73-p90
+  - references/homeland/design/scenes/a-feint-within-a-feint
+- statement: He looks at Zak with open vileness. Zak starts "We have become" and the predicate is not there. The bond is not renamed.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/speak-less
+  sources:
+  - references/homeland/source/chapter-08#p107-p109
+  - references/homeland/design/scenes/speak-less
+- statement: He is corrected from witness to onlooker. The night seems wrong in his heart, and he cannot deny the excitement or the pleasure on the three faces with him. No house is named.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/onlookers-not-witnesses
+  sources:
+  - references/homeland/source/chapter-09#p12-p14
+  - references/homeland/design/scenes/onlookers-not-witnesses
+- statement: In nineteen years he has never walked beyond the adamantite fence. He goes out on foot behind the blue disk. The guilty house is not named on this road.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/nineteen-years-inside
+  sources:
+  - references/homeland/source/chapter-09#p84
+  - references/homeland/source/chapter-09#p88-p90
+  - references/homeland/design/scenes/nineteen-years-inside
+- statement: The first screams take whatever macabre pleasure he had. He hopes for a glimpse of Dinin or Vierna. A damaged stare is not extra sight. He stays, too afraid of the consequences to run. On the return he does not notice the city.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/drow-justice
+  sources:
+  - references/homeland/source/chapter-09#p121
+  - references/homeland/source/chapter-09#p126-p132
+  - references/homeland/design/scenes/drow-justice
+
+# Appended from chapters 10 through 13. Existing claims above are unchanged.
+- statement: He has never heard the youngest child's right Maya claims. He already knows what the boots do. The mail, the belt for two blades, and the lack of a shield dress him as a noble, and the outfit is still conditional. He thinks the bout is sparring. The clumsiness is hard to believe in a drow. He slaps the sword away and stops the point. He says he cannot finish. Commands on the hand hold him for seconds, then the blade finds the heart. He does not choose the killing.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-finish-the-strike
+  sources:
+  - references/homeland/source/chapter-10#p25-p52
+  - references/homeland/design/scenes/ch10-finish-the-strike
+- statement: He has no intention of fighting Maya. Malice reads that thought. Refusal is treated as suicide. He fights defensively, as Zaknafein's prime student, and only nicks her breast, hoping they will not compel a second murder. The viper blinds him. He wakes with the sting and the blood still on the scimitar. She calls him a drow warrior. The healing spells are not shown.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-never-strike-a-female
+  sources:
+  - references/homeland/source/chapter-10#p53-p66
+  - references/homeland/design/scenes/ch10-never-strike-a-female
+- statement: He has already told Zak what Malice and her daughters did. That account is not a second version of the fight. The departure stands.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-do-not-send-him
+  sources:
+  - references/homeland/source/chapter-10#p74-p76
+  - references/homeland/design/scenes/ch10-do-not-send-him
+- statement: He does not hear Zak's whisper. He laughs, promises to carve his name in Melee-Magthere, and does not yet know the bout is more than custom. A straight stab at the heart, and the refusal of the title, tell him. A damaged break in the pretender line is that refusal. He damns Zak and comes on to defeat the taunts, not to kill. He stops an inch from the throat.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch11-claim-your-second-kill
+  sources:
+  - references/homeland/source/chapter-11#p11-p40
+  - references/homeland/design/scenes/ch11-claim-your-second-kill
+- statement: The light is beyond anything he has imagined. He fights blind and still meets the cuts. He asks if Zak enjoys killing drow. He cannot dispute the two futures. He does not hear the whisper at the closed door. No death is done.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch11-to-lose-is-to-die
+  sources:
+  - references/homeland/source/chapter-11#p41-p67
+  - references/homeland/design/scenes/ch11-to-lose-is-to-die
+- statement: He looks back and concludes Zak will not come. He had thought them friends beyond five years of teaching. The scene does not give his age. Dinin calls him Secondboy and says the Academy will teach him the city and who his people are. He follows over the rail. The descent is magical. The scene does not name a new spell.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch11-this-is-the-world
+  sources:
+  - references/homeland/source/chapter-11#p68-p74
+  - references/homeland/design/scenes/ch11-this-is-the-world
+- statement: He climbs in the noble outfit with a dagger in one boot from Dinin. He dismisses the duel and the questions it forced, and decides this day has no place for them. He answers with Malice's formula, the formal name and the ninth rank. The ninth is the formula, not a new charter. At home he hardly thinks of himself as a noble. He pretends not to see Dinin among the masters. The appointment is not dated.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch12-tier-breche
+  sources:
+  - references/homeland/source/chapter-12#p1-p12
+  - references/homeland/design/scenes/ch12-tier-breche
+- statement: He recoils from the question of the surface and shakes his head. He sits silent, absorbs the rehearsed speech, and is caught with the others. These paragraphs do not call the speech a lie, and he does not say that word.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-we-are-the-drow
+  sources:
+  - references/homeland/source/chapter-12#p13-p33
+  - references/homeland/design/scenes/ch12-we-are-the-drow
+- statement: By the end of the first week he calls the life far better than the six years he served as page prince. Those six years are not added to the five years of teaching. The scimitar feels heavier and the edge feels gone. He sheathes it and lies down. He is beginning to fear that acceptance is the shape of his future. No punishment for practicing is shown.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch12-edge-leaving-my-hands
+  sources:
+  - references/homeland/source/chapter-12#p36-p43
+  - references/homeland/design/scenes/ch12-edge-leaving-my-hands
+- statement: The poles are close to the scimitars. He wants one-against-one and, with the count near seventy-five, accepts Kelnozz. No oath is spoken. There can be only one victor.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch12-only-one-victor
+  sources:
+  - references/homeland/source/chapter-12#p44-p62
+  - references/homeland/design/scenes/ch12-only-one-victor
+- statement: The narration says he lives up to the name two-hands. He uses the cross-down Zak had proved wrong, then the kick, and wants that correction for a later session. He chooses to fight inside a globe of darkness. That choice is not a claim that his eyes fail in ordinary dark. Berg'inyon concedes. Kelnozz strikes the back of the head. The rank that blow buys is not announced. His only thought is Zak's line that this is their way.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-it-is-our-way
+  sources:
+  - references/homeland/source/chapter-12#p85-p109
+  - references/homeland/design/scenes/ch12-it-is-our-way
+- statement: He refuses to consider Academy treachery of the dagger kind. He calls Berg'inyon the finest he saw. He concludes the friendship with Kelnozz has ended, and perhaps never existed. The perhaps is his conclusion, not a proof about the first bow. No punishment for the argument is shown.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch13-who-was-left-standing
+  sources:
+  - references/homeland/source/chapter-13#p10-p19
+  - references/homeland/design/scenes/ch13-who-was-left-standing
+- statement: The one fact he cannot shake is that the treachery he has witnessed, and often, has been at drow hands. Weapons and stealth let him set the questions down. He excels by methods of his own. Particular inventions are not listed. He is not chasing the elderboy title. Dinin's perhaps is Dinin's fear. When the next grand melee comes he is inundated with offers. The offers' paragraph range is not invented.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch13-eyeing-the-title
+  sources:
+  - references/homeland/source/chapter-13#p35-p36
+  - references/homeland/design/scenes/ch13-eyeing-the-title
+- statement: He will not join Kelnozz again. If they meet, it will be as opponents. He says Kelnozz cannot win in the open. It is not a boast.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch13-as-opponents
+  sources:
+  - references/homeland/source/chapter-13#p39-p45
+  - references/homeland/design/scenes/ch13-as-opponents
+- statement: The first combination takes Kelnozz down. He wants the full jab into the ribs and does not take it. The reason beyond that desire and that restraint is not stated. He calls Berg'inyon into the open and wins with a wire that was already set. The page does not show the setting. He says he has learned. Hatch'net names a Do'Urden the champion. The warning is spoken to Dinin, not to him.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch13-so-i-have-learned
+  sources:
+  - references/homeland/source/chapter-13#p46-p59
+  - references/homeland/design/scenes/ch13-so-i-have-learned
+- statement: He takes little pride in the second-year win. The scimitars become his only friends and the only things he dares trust. He wins the third year, the year after, and the melee of students three years older. No blow of those fights is shown. Duties shrink because the youngest are worked hardest, not because he is favored. He promises himself he will survive unscathed. Heated situations he cannot brush away are not narrated. The age of twenty is not applied to him as a birthday.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch13-unscathed
+  sources:
+  - references/homeland/source/chapter-13#p60-p70
+  - references/homeland/design/scenes/ch13-unscathed
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: Ninth-year fighters are trusted outside the city. He leads ten students and Hatch'net. A doubled letter on his name is corruption, not another student. The class has lost three. Those deaths are not shown. In three months they have seen one cave fisher, and it got away. A child's scream pulls him ahead of the order. Broken wording in the takedown is not repaired.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-practice-patrols
+  sources:
+  - references/homeland/source/chapter-14#p1-p21
+  - references/homeland/design/scenes/ch14-practice-patrols
+- statement: He means to steal the child. The patrol's noise forces the shout. He kills one horror through a crack into the brain. A claw opens his back. He watches another end the screams. Rage lets a charger impale itself. Dinin and Berg'inyon help drop the last. The kills bring no relief. Damaged wording on the crying shape is not a second child. One student dies against the sentries and is not named.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-steal-the-child
+  sources:
+  - references/homeland/source/chapter-14#p22-p45
+  - references/homeland/design/scenes/ch14-steal-the-child
+- statement: He says he meant to save the child and withholds belief when Hatch'net says they all did. The line that makes the day look arranged is damaged, and the plant stays his conclusion, not a fact that the day was staged. He says Hatch'net knew the bend. A blade on the wound stops the charge. The tongue is not cut.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch14-of-no-consequence
+  sources:
+  - references/homeland/source/chapter-14#p56-p62
+  - references/homeland/design/scenes/ch14-of-no-consequence
+- statement: He calls the child a plant sacrificed for the drill and says Dinin knew all along. Dinin does not answer yes. The curse on the Academy is corrupted and is not restored. He starts one against the family. He draws, says he will not attack, and says only one of them leaves if Dinin does. He complies when Vierna orders the weapons away.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch14-learn-your-place
+  sources:
+  - references/homeland/source/chapter-14#p63-p76
+  - references/homeland/design/scenes/ch14-learn-your-place
+- statement: He had hoped the family stood above such battles. He is told the elimination, the chapel, and the sword in Nalfein's back as facts the city is required to forget. He was to be the third living son, promised to Lloth. He keeps the charge against the Spider Queen unsaid. He understands that Dinin wants him dead and would use the females if given the chance. That want is his reading. A hope that Zaknafein is his father is not upgraded. The damaged name after the chapel line is the weapon master already placed.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch14-it-never-happened
+  sources:
+  - references/homeland/source/chapter-14#p77-p126
+  - references/homeland/design/scenes/ch14-it-never-happened
+- statement: A fighter spends ten years, so he has one left. The six months with Masoj are the best of his Academy stay. He learns innate darkness and flame, then cantrips and lesser spells. Resistance is the weakness Zak named. A perfect spell can fail on a drow. The sword does not. He does not hear the order that keeps him alive. The rank sentence's damaged punctuation is not repaired.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch15-dark-side-of-magic
+  sources:
+  - references/homeland/source/chapter-15#p1-p16
+  - references/homeland/design/scenes/ch15-dark-side-of-magic
+- statement: He dives before the first bolt and comes up armed and unhit. A damaged letter in the sword sentence is left as tact, and no second claim is taken from it. He knows Masoj's lesson is a lie and cannot find the motives. He lets the question go because he wants Guenhwyvar. By the end he has put the meeting behind him. The closing word for the master is corrupted. The person is the Faceless One. Gelroos is not restated. The truth Alton was about to speak is not said.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch15-guenhwyvar
+  sources:
+  - references/homeland/source/chapter-15#p19-p56
+  - references/homeland/design/scenes/ch15-guenhwyvar
+- statement: Sorcere was the best of the final year. Arach-Tinilith was the worst, and the word he cannot find there is love. He takes the females' path as selfish slavery. That wrongness is his judgment before the rite. He shuts the door on purpose and does not watch the rite end. A verb on the red smoke and a word for the incense are damaged and are not repaired. The student's death is not shown.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch16-ceremony-of-graduation
+  sources:
+  - references/homeland/source/chapter-16#p1-p31
+  - references/homeland/design/scenes/ch16-ceremony-of-graduation
+- statement: He pulls her arm away and demands what insanity this is. He would not be proud to speak the Spider Queen's will. He tells her to kiss a spider and hopes the pincers take her tongue. He damns Lloth and says Lloth found damnation long ago. He calls the rite an evil union, heard and not watched. He asks the cost. There is still time is cut off before a closed quote and is not completed. Sacrilege keeps a damaged letter and is still that word.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch16-sacrilege
+  sources:
+  - references/homeland/source/chapter-16#p32-p59
+  - references/homeland/design/scenes/ch16-sacrilege
+- statement: He believes he cannot pass the Tier Breche pillars because he has not graduated Melee-Magthere. Her claim that a mistress can graduate him stays a claim. This walk does not complete a graduation he can see. He follows. The house name on the eastern wall is read as Do'Urden, not a second house. He gives her the disgust and withholds the agreement. The drider's self-hatred is his inference.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch16-behold-a-drider
+  sources:
+  - references/homeland/source/chapter-16#p60-p79
+  - references/homeland/design/scenes/ch16-behold-a-drider
+- statement: An arrow takes his leg, and poison is named when the leg goes numb. He kills the axe-drider under the belly. His arms go numb. The other descends, and he loses the eyelids. He is not shown dead. The sister is still in the stone.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch16-goodbye-little-brother
+  sources:
+  - references/homeland/source/chapter-16#p80-p92
+  - references/homeland/design/scenes/ch16-goodbye-little-brother
+- statement: He whispers mother. The punch clears his mind. She demands Matron Malice. He is kept. If he speaks ill of the goddess again, she will bring him back to become a drider. The sentence is conditional. He is not transformed.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch16-to-become-a-drider
+  sources:
+  - references/homeland/source/chapter-16#p93-p106
+  - references/homeland/design/scenes/ch16-to-become-a-drider
+- statement: He is graduated on schedule, with the highest honors. He suspects Malice smoothed the indiscretion, or that the ceremony forgot the exit. The lateness is corrupted and is not restored. The separation is corrupted and is carried as ten years, not restored. He bows that he has learned his place. An ambiguity slips past. He kills the thought that Lloth's disfavor would be the best thing he could do for Malice. An untagged tides-of-war line has no speaker. Zak is absent from the room he enters.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch17-so-i-am-home
+  sources:
+  - references/homeland/source/chapter-17#p1-p19
+  - references/homeland/design/scenes/ch17-so-i-am-home
+- statement: He answers the praise with a second bow and the words that it should be so. The next day he keeps to his room. Malice dismissed him without a word at a meeting the page reports and does not stage. He believes the mentor was a lie. That belief is not corrected.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch17-two-hands-is-dead
+  sources:
+  - references/homeland/source/chapter-17#p20-p32
+  - references/homeland/design/scenes/ch17-two-hands-is-dead
+- statement: He asks whether a plot could be exposed and whether reason could let the weaker house submit. She forgives the foolish thoughts this time and drops him. Ninth, and only seven ahead, stays her ambition, not a settled rank. A doubled mark on the past disobedience is not a second event. He hears Nalfein in it and hides the horror. He is there to protect Dinin. The strike waits on her consent.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch17-ninth-house
+  sources:
+  - references/homeland/source/chapter-17#p61-p87
+  - references/homeland/design/scenes/ch17-ninth-house
+- statement: He reads Zak's spring as a desire to kill. The door locks that error. Failure to bring Dinin through the patrol is priced at the drider he has already seen. He already understands before she spells it.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch17-protect-your-brother
+  sources:
+  - references/homeland/source/chapter-17#p88-p94
+  - references/homeland/design/scenes/ch17-protect-your-brother
+- statement: Weeks of patrol sit behind the peninsula he clears with Guenhwyvar. He walks away from Masoj's scolding. Only fire keeps the trolls down. Twelve is his count of the other drow. He likes the work on monsters, and the chapel is still in him. He knows the scimitars will soon meet drow flesh. This scene's kills stay on the scrags. A damaged word in Masoj's snarl is not a new name.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch17-another-enemy-defeated
+  sources:
+  - references/homeland/source/chapter-17#p95-p115
+  - references/homeland/design/scenes/ch17-another-enemy-defeated
+
+# Appended from chapters 22 through 25. Existing claims above are unchanged.
+- statement: He asks if the gnomes are as wicked as surface elves and covers sarcasm with false exuberance. Fear of a repeat of the surface tragedy, not of the gnomes, cuts the excitement. He tells himself the home is invaded. The paragraph ends on If. Warning the gnomes is a thought he calls absurd against two score at his back. He takes the point. Masoj's mutter, that the cat will not be the weapon and that he wants the killing himself, shares the paragraph with the scowl. This scene does not show Drizzt hearing those words. He reads jealousy and backs off the cat.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+  sources:
+  - references/homeland/source/chapter-22#p6-p19
+  - references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+- statement: His hands ask for a parley that would send the miners away. Dinin makes him forget the question. He is ordered to darken the corridor and reach the gnome leader, the key to the stone. He does not fully understand that power. The signal comes before he can believe the speed.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch22-might-we-parley
+  sources:
+  - references/homeland/source/chapter-22#p32-p36
+  - references/homeland/design/scenes/ch22-might-we-parley
+- statement: He could kill the gnome with the pick. Doubts and memories send a kick instead. The gnome sprawls and is alive. Belwar does not receive that spare. He fights the elemental and cries for Masoj when he hears the wizard shout the cat's name. Cat and monster sink into the stone.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-summoning-stone
+  sources:
+  - references/homeland/source/chapter-22#p39-p59
+  - references/homeland/design/scenes/ch22-summoning-stone
+- statement: The panther returns as mist that fails before the floor. He asks if his only friend is gone. Rage takes him at the elemental. Masoj's lightning throws him to the wall. He survives. He splits the elemental's head. The figurine shows no flaw, which is not a stated return of the cat. He hands it back and is sent for clerics. Belwar's fist hits him from the wall before he starts. The name is not spoken to him.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  sources:
+  - references/homeland/source/chapter-22#p64-p94
+  - references/homeland/design/scenes/ch22-enemy-saved-his-life
+- statement: He wakes bound. He believes Belwar's promise of a single clean blow, and he rates it as mercy Dinin's patrol would not have given. He hears the name Belwar from another gnome's mouth and pretends not to. He will not forget it. A digit in the restated offer is not a count.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch23-a-single-clean-blow
+  sources:
+  - references/homeland/source/chapter-23#p22-p50
+  - references/homeland/design/scenes/ch23-a-single-clean-blow
+- statement: He blurts Prisoners. The print Dillin is the brother, and the draw is the fighter with the dagger. Neither is a new person. The slave argument fails. The speech he uses for Belwar is reputation, not the mercy he withholds. He does not flinch, because a flinch would let Dinin slaughter Belwar. He looks away and is seen.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+  sources:
+  - references/homeland/source/chapter-23#p61-p81
+  - references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+- statement: He cannot call the cat's hunt off. One corpse drops. He holds Guenhwyvar as a hunter and Masoj's use of the cat as murder for the joy of killing. The next body is not in the room.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch23-bring-me-more
+  sources:
+  - references/homeland/source/chapter-23#p84-p99
+  - references/homeland/design/scenes/ch23-bring-me-more
+- statement: He stays with Zaknafein, stunned that the two are willing to kill each other.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-on-your-life
+  sources:
+  - references/homeland/source/chapter-24#p74-p77
+  - references/homeland/design/scenes/ch24-on-your-life
+- statement: He knows Dinin killed Nalfein. He is tired of ascension. A digit stands in his reply about learning to survive and is not restored. He calls the gym. Zak defers it to the chapel. He cannot tell whether the teacher hardened or the stories changed the memory. A hope that Zak is the father is not spoken in the corridor and is not upgraded.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-the-gym-awaits
+  sources:
+  - references/homeland/source/chapter-24#p78-p97
+  - references/homeland/design/scenes/ch24-the-gym-awaits
+- statement: At the corner he hears Briza correct Rizzen and hears no denial. He had always suspected Rizzen was not his true father. The spoken lines do not name him as Zaknafein's. Viema is not rewritten, and the child-count is not a family tree. A hope that Zak is the father is not upgraded. He wants to stop the whip and cannot. A void asks whether he would care if Rizzen died. Rizzen does not die.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-it-is-our-way
+  sources:
+  - references/homeland/source/chapter-24#p98-p112
+  - references/homeland/design/scenes/ch24-it-is-our-way
+- statement: Under the whip he names Masoj Hun'ett and the lightning. He asserts the attempt and the intent, and he does not know the reasons. Garbled tokens in Malice's demand and in the line about the whip are not restored into dialogue. A mid-word capital in one spelling of Dinin is not another person. He hears Dinin's jealousy as an open threat and does not say his thought about why the cat walks the point.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-house-hunett
+  sources:
+  - references/homeland/source/chapter-24#p138-p166
+  - references/homeland/design/scenes/ch24-house-hunett
+- statement: The gym feels like home for the length of a memory. He asks which has changed, and the question splits across two paragraphs. Zak seems not to hear it. The protest spells him Dnzzt. That spelling is not a second person. There are no rules. The blades are the ones each uses to kill.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch25-which-has-changed
+  sources:
+  - references/homeland/source/chapter-25#p24-p32
+  - references/homeland/design/scenes/ch25-which-has-changed
+- statement: Zak's charge, that he killed the surface-elf child, hits like a whip. He takes it for hypocrisy. He kicks between the eyes. He asks if Zak enjoys the murder of clerics and of other drow. This scene does not show the child's death.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch25-child-killer
+  sources:
+  - references/homeland/source/chapter-25#p33-p52
+  - references/homeland/design/scenes/ch25-child-killer
+- statement: At the sword point he swears the elven child lives. He knocked her down only to spare her and covered her with the blood of her murdered mother. That death is his account and is not staged here. He killed no elves that day. The only desire to kill was for his companions. Dinin said stays cut off and is not completed.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch25-i-kill-drow
+  sources:
+  - references/homeland/source/chapter-25#p64-p69
+  - references/homeland/design/scenes/ch25-i-kill-drow
+- statement: Zak says my son. The scene title is not the statement. The words in the gym are. Drizzt nearly faints. The admission is what he always suspected, and he holds that he is not the only one angered by the ways of the drow. The matrons' he decided wrongly is not in this room and is not given to him.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch25-my-son
+  sources:
+  - references/homeland/source/chapter-25#p77-p82
+  - references/homeland/design/scenes/ch25-my-son
+- statement: He declares he will not kill drow. Zak says that in Menzoberranzan he will, or be killed. Where would 1 go, Tho, and Th are not expanded into a route. He finds no solution from his newfound father. Broken quotes around the agreement on Lloth are not patched. He catches the spinning scimitar and says that no longer would he be alone.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch25-no-longer-alone
+  sources:
+  - references/homeland/source/chapter-25#p83-p102
+  - references/homeland/design/scenes/ch25-no-longer-alone
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: Malice confined the family against a Hun'ett assassination. He leaves anyway. The partnership he pictures with the father already claimed finishes as cutting through drow. He does not want Zaknafein's life of killing. The Underdark and the surface both refuse a lone drow, by his reasoning, and nowhere in the Realms would a dark-skinned elf be accepted. The only choice he can name is to kill drow. The fatherhood spoken in the gym is not a new discovery. A sentence after the predator-hush is not a picture of the corners.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch26-where-would-i-go
+  sources:
+  - references/homeland/source/chapter-26#p1-p14
+  - references/homeland/design/scenes/ch26-where-would-i-go
+- statement: His back meets the cave fisher's cord. Both hands stick. The scimitars stay sheathed on the reel toward the maw. The self-scolding is a damaged cry and is not restored to a word.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch26-line-of-the-angler
+  sources:
+  - references/homeland/source/chapter-26#p15-p19
+  - references/homeland/design/scenes/ch26-line-of-the-angler
+- statement: Halfway up he sets death beside a life in Menzoberranzan. Zaknafein, by this measure, never came to terms with the city. At the lip the pincers deny the kick. He hopes again that death will be preferable. A familiar growl opens his eyes. He does not yet know the source. A split word on the ascent is not reconstructed. He is not dead.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch26-death-might-be-preferable
+  sources:
+  - references/homeland/source/chapter-26#p36-p44
+  - references/homeland/design/scenes/ch26-death-might-be-preferable
+- statement: Fisher blood loosens one hand. He stabs, is shaken off the line, and loses that scimitar to the floor. The cat's bite uses the opening. The fisher dies as he climbs back, and Guenhwyvar retreats from him. A damaged spelling of his name on the spin is not a second person. A stray mark in the killing sentence is not dialogue.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch26-beyond-the-magic
+  sources:
+  - references/homeland/source/chapter-26#p51-p56
+  - references/homeland/design/scenes/ch26-beyond-the-magic
+- statement: The visible wound on the cat is one and not serious. He will not draw the remaining scimitar. He names Masoj Hun'ett as the sender and does not know Alton is in the city with a wand. The cat knocks him down in play. The narration counts two foes and does not name them. He demands to be led to the master he calls false. The meeting is not on the page. A damaged spelling of that master is not a new person. The sentence that stops on the urges is not finished.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch26-false-master
+  sources:
+  - references/homeland/source/chapter-26#p57-p75
+  - references/homeland/design/scenes/ch26-false-master
+- statement: He is not in the chapel. Malice prices the living elven child at a young drow's death. That death is not done. She says he knew, does not regret, and is like Zaknafein.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch27-a-young-drow-must-die
+  sources:
+  - references/homeland/source/chapter-27#p50-p54
+  - references/homeland/design/scenes/ch27-a-young-drow-must-die
+- statement: He is alive when Masoj expected a corpse. The cat, ordered to kill him, lies at his feet. He says the houses are to battle and that he cannot guess Hun'ett's reason. His weapons stay sheathed.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch28-do-as-i-bid
+  sources:
+  - references/homeland/source/chapter-28#p4-p10
+  - references/homeland/design/scenes/ch28-do-as-i-bid
+- statement: He says he was not yet born when the battle against House DeVir took place. He says Masoj does not own the cat. The owner he names is Guenhwyvar alone. The cat leaves on his nod.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch28-only-guenhwyvar
+  sources:
+  - references/homeland/source/chapter-28#p11-p23
+  - references/homeland/design/scenes/ch28-only-guenhwyvar
+- statement: He will not betray his family. He damns both houses. The price is their lives, the figurine, his absence from the battle, and the weapon master's absence. The sentence that names Zaknafein is cut off and is not finished.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch28-your-lives
+  sources:
+  - references/homeland/source/chapter-28#p29-p38
+  - references/homeland/design/scenes/ch28-your-lives
+- statement: He has not fought a wizard before, let alone two. The charge takes an image. Missiles bruise him under the skin. He judges the reopened shoulder and the torn side and leg not serious. The wand's blast knocks him down. He is not dead.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch28-the-broken-wand
+  sources:
+  - references/homeland/source/chapter-28#p40-p57
+  - references/homeland/design/scenes/ch28-the-broken-wand
+- statement: He growls that no DeVir remains to claim vengeance. The narration guesses that he must have discarded one scimitar on the climb. That discard is not shown. A scimitar goes through Masoj's ribs. The dying gasp protests the fingers. Drizzt says perhaps they will heal. Guenhwyvar, to him, is lost. The stray closer on no one is not another word.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch28-they-will-heal
+  sources:
+  - references/homeland/source/chapter-28#p58-p75
+  - references/homeland/design/scenes/ch28-they-will-heal
+- statement: Pieces of Alton lie among smoldering robes. He asks the Faceless One if he has found peace. The question is not answered. No sign of the cat remains. GuenhwyYar is not a second name, and hmt is not a word. The figurine is warm and its magic feels diminished. He pockets it and does not call. Survival of the cat is a hope, not a result.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch28-the-figurine-was-warm
+  sources:
+  - references/homeland/source/chapter-28#p76-p84
+  - references/homeland/design/scenes/ch28-the-figurine-was-warm
+- statement: He walks back to Masoj's body. The guilt of having killed another drow stays. He vows to the corpse that he will never again kill a drow elf. He judges that he will not survive long in Menzoberranzan if he keeps the promise. The damaged vast draw city is not read as drow.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch29-never-again
+  sources:
+  - references/homeland/source/chapter-29#p1-p4
+  - references/homeland/design/scenes/ch29-never-again
+- statement: The bed is empty. Tho quiet is not restored to a reading. The sword belt has no blood and the clasp is neatly unbuckled. se. rene is not rejoined. He drops the guess of a Hun'ett night attack because the soldiers would have known. He slings Zak's pouch and does not yet know what is in it. Zak's death is not shown.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch29-the-sword-belt
+  sources:
+  - references/homeland/source/chapter-29#p9-p17
+  - references/homeland/design/scenes/ch29-the-sword-belt
+- statement: He believes none of the personal mission. Zak would not have left without his weapons. A truth hovers and he will not let it in. The chapter does not name that truth. it i nagged is not rejoined. No body is in the anteroom.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch29-where-is-zaknafein
+  sources:
+  - references/homeland/source/chapter-29#p18-p39
+  - references/homeland/design/scenes/ch29-where-is-zaknafein
+- statement: He tells the family Alton is dead and, without pride, that Masoj Hun'ett is no more. Those deaths were already the pieces and the stroke. He still holds Zak's being alive as an if. His hand is in the pouch. The Sorcere clause has no subject, and the following Gelroos line has no speaker.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch29-two-less-wizards
+  sources:
+  - references/homeland/source/chapter-29#p40-p56
+  - references/homeland/design/scenes/ch29-two-less-wizards
+- statement: He whispers that she killed Zak. That is the accusation he names as the truth. She says he killed Zak and that Zaknafein went willingly to the altar for his sake. The page does not show the body or the stroke. She offers him weapon master. He has not taken it. He refuses the guilt. A damaged opening mark on the elven-child line is not repaired. The scene title is not a death.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch29-you-killed-him
+  sources:
+  - references/homeland/source/chapter-29#p57-p73
+  - references/homeland/design/scenes/ch29-you-killed-him
+- statement: He answers Not likely and drops her title. He breaks the ceramic globe from Zak's pouch. A true god is cried and not named. The one already out of the house is spelled Dmzt. That spelling is not normalized and is not a second person. contii1ued is not restored. She wants him dead. That death is not done.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch29-not-likely
+  sources:
+  - references/homeland/source/chapter-29#p74-p92
+  - references/homeland/design/scenes/ch29-not-likely
+- statement: Guenhwyvar is beside him. He looks on Menzoberranzan for the last time, refuses the people as kin, and steps into the untamed Underdark. He names Zak a doomed soul and says he leaves as Zak could not. That saying is not a body. The goodbye calls Zak father. That address is not a new discovery of the kinship spoken in the gym. The split word and the stray quote are not cleaned into a new speech.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch29-for-zaknafein
+  sources:
+  - references/homeland/source/chapter-29#p95-p100
+  - references/homeland/design/scenes/ch29-for-zaknafein

@@ -1,0 +1,15 @@
+# Relationship. The tenth cycle is granted, and the kill is not done.
+id: references/homeland/knowledge/relationships/sinafay-and-masoj-the-tenth-cycle
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/sinafay-hunett
+- references/homeland/knowledge/bios/characters/masoj-hunett
+claim: She grants him another chance after the bolt failed to finish. On his life he is to strike the first blow against House Do'Urden and kill its secondboy. He cites the tenth cycle as her command. The weapon is readied and unnamed. He wants the heart as a trophy. A printed Masoi is not a second person. A digit in the excuse is not restored. He leaves believing the task is his. Drizzt is not dead.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch24-before-the-tenth-cycle
+sources:
+- references/homeland/source/chapter-24#p113-p122
+- references/homeland/design/scenes/ch24-before-the-tenth-cycle

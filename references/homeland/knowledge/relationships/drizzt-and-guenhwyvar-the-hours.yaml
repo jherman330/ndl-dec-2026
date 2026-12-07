@@ -1,0 +1,15 @@
+# Relationship established in chapter 15. The hours with the cat. The later file is unchanged.
+id: references/homeland/knowledge/relationships/drizzt-and-guenhwyvar-the-hours
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/monsters/guenhwyvar
+claim: The panther pauses to consider him. He lets the question of the attack go because he wants the cat. In Masoj's room they play and spar for hours. He senses a strength and dignity that belie the enchantment and thinks the movement could teach his own. The interest is craft and admiration, not ownership. The closing word for the master he has put behind him is corrupted, and the person is the Faceless One.
+confidence: inferred
+stance: fact
+learned_in: references/homeland/design/scenes/ch15-guenhwyvar
+sources:
+- references/homeland/source/chapter-15#p37-p56
+- references/homeland/design/scenes/ch15-guenhwyvar

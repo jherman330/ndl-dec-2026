@@ -1,0 +1,10 @@
+# Arc for book one. Steps wait until scenes exist. Statements live on the bio.
+id: works/anvernish/design/threads/sylvan
+type: thread
+work: works/anvernish/work
+thread_kind: arc
+title: Sylvan's peer finishes the order
+status: draft
+summary: She watches the decaying prison of a peer she helped lock away, and he spends his life on someone else's bond.
+bio_ids:
+  - worlds/anvernish/bios/characters/sylvan

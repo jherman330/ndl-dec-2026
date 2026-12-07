@@ -1,0 +1,16 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/where-does-the-road-go
+type: question
+work: references/homeland/work
+status: draft
+text: He has seen a road to his own freedom, and the Realms are still closed. Where
+  does the road go?
+events:
+- scene_id: references/homeland/design/scenes/ch26-false-master
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch29-never-again
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch29-not-likely
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch29-for-zaknafein
+  state: partially_answered

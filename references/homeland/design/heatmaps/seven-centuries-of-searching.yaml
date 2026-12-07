@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/seven-centuries-of-searching
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/seven-centuries-of-searching
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-07#p83-p92
+    rationale: The drop from the fire is the change. Hours on a stair, a joke, a social fact, and one turn into the vow. The reader dwells with him.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-07#p81-p90
+    rationale: The drop from the spiders and the fireball is the change. He walks out, sits, and watches a clock. The violence is over.
+  - dimension: dramatic_tension
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-07#p84-p91
+    rationale: The drop from the handmaiden is the change. What opposes him now is time, graduation, and a city of closed houses. The pressure is a life, not a minute.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-07#p86-p92
+    rationale: The wish to be dead, the title without a house, and the word he growls in order to keep breathing. Feeling makes the turn.
+  - dimension: character_development
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-07#p90-p92
+    rationale: He chooses the search over the wish that the crossbow had ended him. The reader sees what he will do with the centuries.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-07#p84-p92
+    rationale: The choice is the search. The new reading is the cage around it. He is seventy, a rogue noble with a stolen face, and the title Masoj gave him is a house that does not exist.
+  - dimension: worldbuilding
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-07#p85-p90
+    rationale: Bracers, Narbondel, the tenth of a life, and the difference between a rogue commoner and a rogue noble. The reader gets the cage around the vow.
+  - dimension: mystery_and_intrigue
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-07#p90-p91
+    rationale: One house in the view holds the secret. The reader is returned to the open question the fire interrupted, still without a name.
+  - dimension: stakes
+    value: 7
+    confidence: medium
+    locator: references/homeland/source/chapter-07#p87-p91
+    rationale: Identity and the rest of a life. Death is no longer in the room. What can be spent is the time he thinks he has, perhaps seven centuries by his own reckoning.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-07#p85-p85
+    rationale: The perpetual faceless master is one bleak joke, and he throws it away. The reader is not carried by it.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-07#p91-p92
+    rationale: The quest is renewed after a closed door. The reader leaves him armed with a word and no target.
+objective_metrics:
+  word_count: 681
+  dialogue_ratio_estimate: 0.12
+  beat_count: 3

@@ -1,0 +1,21 @@
+# Creature kind. The denizen summoned at the graduation.
+id: references/homeland/knowledge/bios/monsters/glabrezu
+type: bio
+work: references/homeland/work
+name: Glabrezu
+kind: monster
+monster_scope: kind
+status: draft
+motivation: The matron mistress calls it through the spider brazier for the first graduate of Lloth's school.
+abilities:
+- A goat-horned dog's head forms in the fire, and the denizen steps through, nine feet, with pincers and a smaller pair of arms.
+limitations:
+- He does not watch the rite end. What the glabrezu finishes after the door shuts is not shown. The student's screams follow, and no stone blocks them.
+facts:
+- statement: Highest honors in the ceremony go to the first graduate of Lloth's school. She stands naked before the spider brazier. Red smoke, sweet and heavy, pours out and is inhaled. A verb for that color is damaged and is not repaired. The smoke on the page is red. The matron mistress summons the glabrezu. He does not know where the whip was hidden. The priestesses urge the student on. They are not fleeing.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch16-ceremony-of-graduation
+  sources:
+  - references/homeland/source/chapter-16#p7-p22
+  - references/homeland/design/scenes/ch16-ceremony-of-graduation

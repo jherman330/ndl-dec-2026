@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch11-extension-of-his-rage
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch11-extension-of-his-rage
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-11#p1-p10
+    rationale: The blade's history dwells before one decision. The reader gets a turn only when both swords are out and the walk starts.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-11#p1-p10
+    rationale: A sword is drawn and a man walks. No clash. The reader is kept in the hand and the whisper.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-11#p5-p10
+    rationale: Both answers doom the boy, and the act is already decided. The pressure is real because the reader is not told what the act is.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-11#p4-p9
+    rationale: Rage at a life he cannot accept, then a hope he does not trust. Feeling is the reason the second blade comes out.
+  - dimension: character_development
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-11#p9-p10
+    rationale: He commits to an unnamed necessity about the student. The reader sees an intention change from watch to approach, not the act itself.
+  - dimension: character_revelation
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-11#p4-p10
+    rationale: The sword as an answer, and the hope that the boy has no warrior's heart, give one new reading of a teacher who already thinks either future is doom.
+  - dimension: worldbuilding
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-11#p1-p3
+    rationale: Gray-dwarf forging, drow enchantment, a cleric's blessing, and the refusal of showpiece weapons. Those facts take the opening and change how the coming fight's steel will read.
+  - dimension: mystery_and_intrigue
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-11#p5-p10
+    rationale: What he must do is withheld on purpose. That gap is the reason the reader follows him into the hall.
+  - dimension: stakes
+    value: 7
+    confidence: medium
+    locator: references/homeland/source/chapter-11#p8-p10
+    rationale: A student who may surpass him is called surely doomed. The cost is personal and possibly lethal, and the method is still off the page.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-11#p2-p3
+    rationale: One dry contrast with bards and the days of yore. It lightens the craft talk for a sentence and does not survive the whisper.
+  - dimension: narrative_progression
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-11#p6-p10
+    rationale: The anteroom's warning becomes a private approach with both swords. One thread moves. The Academy has not yet been answered.
+objective_metrics:
+  word_count: 393
+  dialogue_ratio_estimate: 0.08
+  beat_count: 4

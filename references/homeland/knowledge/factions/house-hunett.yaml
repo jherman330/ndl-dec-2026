@@ -1,0 +1,157 @@
+# Knowledge article. House Hun'ett.
+id: references/homeland/knowledge/factions/house-hunett
+type: article
+work: references/homeland/work
+subtype: faction
+title: House Hun'ett
+status: draft
+facts:
+- statement: SiNafay is its matron. Alton has been inside the house only a few weeks when Masoj tells him he is off the surface raid. She orders him to resign the Academy tenure and return within her protection.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-never-ask-me-again
+  sources:
+  - references/homeland/source/chapter-18#p41
+  - references/homeland/source/chapter-19#p38
+  - references/homeland/design/scenes/ch19-i-do
+- statement: Two sentences that name the threatening house, and that name Gelroos's house to Malice, use a damaged token. That token is not repaired into this house.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-never-ask-me-again
+  sources:
+  - references/homeland/source/chapter-18#p30
+  - references/homeland/source/chapter-18#p32
+  - references/homeland/design/scenes/ch18-never-ask-me-again
+- statement: Before the eight, SiNafay says Alton is Hun'ett now. The house will stand beside him and is therefore bound. Another matron calls the motive fear of Do'Urden's climb.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p88-p92
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: Baenre agrees a war might profit the other houses, and every matron nods that the day never happened. She suspects the profit is not the one SiNafay believes.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p94-p97
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: SiNafay says Lloth knows Hun'ett plans to attack House Do'Urden. The first death she names is Drizzt, within ten days, and the full battle is to follow before Do'Urden can link the loss to Hun'ett.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch21-within-ten-days
+  sources:
+  - references/homeland/source/chapter-21#p28-p29
+  - references/homeland/source/chapter-21#p39
+  - references/homeland/design/scenes/ch21-within-ten-days
+- statement: Masoj calls himself a prince of the sixth house. Alton says House Hun'ett is the sixth house. Masoj then supposes fifth because DeVir is gone. Alton says not yet, and later names fifth as the rank he cannot anger. Fifth is not settled.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/the-hunett-bargain
+  sources:
+  - references/homeland/source/chapter-03#p78-p82
+  - references/homeland/source/chapter-03#p106
+  - references/homeland/design/scenes/the-hunett-bargain
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: Masoj is more than halfway through Sorcere. When he goes home to Hun'ett, Alton's tie to the outside goes with him.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/seven-centuries-of-searching
+  sources:
+  - references/homeland/source/chapter-07#p84
+  - references/homeland/design/scenes/seven-centuries-of-searching
+- statement: The narration calls SiNafay head of the fifth house. She keeps Alton as the Faceless One, Gelroos Hun'ett, for eyes on her son and her enemies.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/gelroos-hunett
+  sources:
+  - references/homeland/source/chapter-09#p15
+  - references/homeland/source/chapter-09#p42
+  - references/homeland/design/scenes/gelroos-hunett
+- statement: She calls him a son of Hun'ett and forbids action against Do'Urden.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/house-do-urden
+  sources:
+  - references/homeland/source/chapter-09#p55
+  - references/homeland/design/scenes/house-do-urden
+- statement: Nineteen years is her figure for the ruse in the briefing. If he strikes early, she will expose him. The elimination she names is not carried out.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/eyes-in-the-academy
+  sources:
+  - references/homeland/source/chapter-09#p58
+  - references/homeland/source/chapter-09#p79-p80
+  - references/homeland/design/scenes/eyes-in-the-academy
+
+# Appended from chapter 13. Existing claims above are unchanged.
+- statement: SiNafay put the handling of Drizzt on Masoj. A letter-short printing of the house name in his reminder is the same house. Disobedience would let her expose Alton as a murderous imposter and take every punishment the ruling council allows. That exposure is not carried out. The plan Masoj withholds is not said. Gelroos is not restated.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch13-you-will-not-harm-him
+  sources:
+  - references/homeland/source/chapter-13#p25-p34
+  - references/homeland/design/scenes/ch13-you-will-not-harm-him
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: SiNafay secretly arranged Masoj's one-on-one posting as scouting for an expected war with Do'Urden. The conflict is not to be hinted. He obeys. The killing is not done. Gelroos is not restated.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch15-dark-side-of-magic
+  sources:
+  - references/homeland/source/chapter-15#p17-p18
+  - references/homeland/design/scenes/ch15-dark-side-of-magic
+- statement: Alton is the link that justifies the attack. Masoj will keep him alive so the war keeps its basis. SiNafay is not told of the bolts. The attack is not begun. He has arranged the same patrol group after graduation. That group is his account.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch15-panther-claws
+  sources:
+  - references/homeland/source/chapter-15#p57-p83
+  - references/homeland/design/scenes/ch15-panther-claws
+- statement: On the patrol Masoj wants the kill order and does not receive it. Dinin's watching keeps the third bolt uncast.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch17-another-enemy-defeated
+  sources:
+  - references/homeland/source/chapter-17#p102-p109
+  - references/homeland/design/scenes/ch17-another-enemy-defeated
+
+# Appended from chapters 22 through 25. Existing claims above are unchanged.
+- statement: SiNafay grants Masoj the first blow against House Do'Urden, the death of its secondboy, on his life, before the tenth cycle he cites as her command. The weapon is readied and unnamed. The kill is not done.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch24-before-the-tenth-cycle
+  sources:
+  - references/homeland/source/chapter-24#p118-p122
+  - references/homeland/design/scenes/ch24-before-the-tenth-cycle
+- statement: In private she withdraws the second chance as a trust and orders Alton to follow Masoj and finish the deed, on Alton's life. Masoj is not told. Gelroos is not restated.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch24-finish-the-deed
+  sources:
+  - references/homeland/source/chapter-24#p129-p137
+  - references/homeland/design/scenes/ch24-finish-the-deed
+- statement: The Do'Urden chapel takes the lightning as this house's name. Briza says Fifth House, under Matron SiNafay. That rank is her identification, not a settled charter. Scouts are ordered to count soldiers, wizards, and clerics. A communion is ordered on her standing. The family has the tale. The reader has the order to kill. Neither is a battle joined.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-house-hunett
+  sources:
+  - references/homeland/source/chapter-24#p146-p171
+  - references/homeland/design/scenes/ch24-house-hunett
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: Masoj's blurt confirms a battle with House Do'Urden. Drizzt cannot guess the reason. Alton claims the war as vengeance for House DeVir. Drizzt says Hun'ett does not care about DeVir. The battle is spoken outside the city and is not joined as a house attack.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch28-do-as-i-bid
+  sources:
+  - references/homeland/source/chapter-28#p8-p19
+  - references/homeland/design/scenes/ch28-do-as-i-bid
+- statement: Malice says they will destroy Hun'ett this day. With Alton and Masoj dead, the link that justifies the war is gone, by her say, and SiNafay will move to stop the battle. The destruction is not shown. Fifth House is not resettled. The two wizards' deaths are the edge she means to spend.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch29-two-less-wizards
+  sources:
+  - references/homeland/source/chapter-29#p51-p55
+  - references/homeland/design/scenes/ch29-two-less-wizards

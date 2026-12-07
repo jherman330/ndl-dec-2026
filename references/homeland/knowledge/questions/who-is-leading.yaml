@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/who-is-leading
+type: question
+work: references/homeland/work
+status: draft
+text: Who is leading once the priestess owns the clock?
+events:
+- scene_id: references/homeland/design/scenes/ch20-half-a-cycle
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch20-under-the-stars
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch20-a-thousand-suns
+  state: reinforced

@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-masoj-still-only-watching
+type: question
+work: references/homeland/work
+status: draft
+text: Is Masoj still only watching?
+events:
+- scene_id: references/homeland/design/scenes/alton-charges-the-mirror
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/masoj-looses-the-dart
+  state: resolved

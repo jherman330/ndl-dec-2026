@@ -1,0 +1,36 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch18-eyes-and-ears
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch18-eyes-and-ears
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She is no longer a mistress. Malice has brought the family home, and Vierna hires the Faceless One as the house's eyes and ears.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-18#p3-p9
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: The man in the chambers is Alton. Vierna still thinks she is speaking to the Faceless One. He agrees, and he does not strike her.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-18#p1
+  - references/homeland/source/chapter-18#p14-p17
+  domain: characters
+- subject: references/homeland/knowledge/articles/nalfeins-staff
+  fact: Nalfein's staff is promised if he names the plotting house. It is not given. Her death clause for Nalfein is not a death this scene shows.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-18#p13-p16
+  domain: abilities
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: The apology's name for the assassination target is damaged and is not repaired. He understands the jar as Do'Urden's unpaid salve, and he never tried it.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-18#p11-p12
+  domain: knowledge

@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 17 return. Presence, not quality.
+id: references/homeland/design/heatmaps/ch17-so-i-am-home
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch17-so-i-am-home
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-17#p1-p19
+    rationale: Gate, joke, dread of the passages, and one successful bow are a single social turn. The reader moves through the house at a steady walk, not through successive shocks.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-17#p6-p8
+    rationale: Hands rest on snake whips and do not swing. The return is talk and a glare. No blow lands.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-17#p12-p18
+    rationale: Shame, Lloth's disfavor, and a thought he must kill before Briza reads it oppose the bow he needs them to accept. The want is public compliance with a private crack. The cost stays social.
+  - dimension: emotional_intensity
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-17#p2-p9
+    rationale: The gate is not home after the lair, and the dread of Zak is sharper than the sisters. One recognizable estrangement changes the arrival without a breakdown.
+  - dimension: character_development
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p15-p18
+    rationale: He will bow, dismiss the disfavor thought, and leave an ambiguity they are pleased to miss. The tactic is new as a practiced survival. It is not a change of allegiance.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-17#p15-p18
+    rationale: The reader gets one new reading of the bow. He can feed the sisters an obedience that does not bind the thought he kills, and they are pleased to miss the gap.
+  - dimension: worldbuilding
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p4-p17
+    rationale: Ten years against a drow lifespan, a priestess who reads minds, and war thick in the corridor are a few facts that reset the house. They do not teach a system.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p1-p18
+    rationale: Whether Malice bought the graduation, what the ambiguity was, and where Zak is are questions the scene plants and does not answer. None of them drives the bow.
+  - dimension: stakes
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-17#p13-p18
+    rationale: A caught thought or a caught ambiguity could shame the house and touch Lloth's favor. The risk is personal and local. The drider is a joke here, not a sentence being passed.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p6-p7
+    rationale: Maya's chuckle about drider food is one nasty lightness, killed by his glare. It does not return in the accusation.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-17#p1-p18
+    rationale: The chasm's survivor is inside the house and already performing compliance. The return has started. The war has been smelled and not planned.
+objective_metrics:
+  word_count: 725
+  dialogue_ratio_estimate: 0.4
+  beat_count: 3

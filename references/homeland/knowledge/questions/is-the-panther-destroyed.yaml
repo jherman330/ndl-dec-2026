@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-panther-destroyed
+type: question
+work: references/homeland/work
+status: draft
+text: Is the panther destroyed in the stone, or only gone from the chamber?
+events:
+- scene_id: references/homeland/design/scenes/ch22-summoning-stone
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch23-the-gnomes-took-him
+  state: resolved

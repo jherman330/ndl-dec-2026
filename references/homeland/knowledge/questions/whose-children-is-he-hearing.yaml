@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/whose-children-is-he-hearing
+type: question
+work: references/homeland/work
+status: draft
+text: Whose children is he hearing?
+events:
+- scene_id: references/homeland/design/scenes/ch11-claim-your-second-kill
+  state: introduced

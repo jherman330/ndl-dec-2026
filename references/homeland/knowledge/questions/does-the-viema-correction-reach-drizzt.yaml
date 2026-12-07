@@ -1,0 +1,12 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-the-viema-correction-reach-drizzt
+type: question
+work: references/homeland/work
+status: draft
+text: Does the correction that spells a daughter Viema also reach Drizzt, or only
+  the child it names?
+events:
+- scene_id: references/homeland/design/scenes/ch24-it-is-our-way
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch25-my-son
+  state: resolved

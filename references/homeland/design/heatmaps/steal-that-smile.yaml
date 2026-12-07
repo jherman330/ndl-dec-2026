@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/steal-that-smile
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/steal-that-smile
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-08#p51-p55
+    rationale: Three years in five paragraphs. The reader is moved by summary, with one turn at the end.
+  - dimension: action_intensity
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p51-p53
+    rationale: They fight to exhaustion, reported rather than played. The reader hears the bouts and does not see a single exchange.
+  - dimension: dramatic_tension
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p55-p55
+    rationale: The Academy is an opponent that has not arrived. The pressure is a forecast.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-08#p53-p55
+    rationale: Laughter with the weapons, then the dread of a stolen smile. One feeling replaces the other and colors the years.
+  - dimension: character_development
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p52-p54
+    rationale: He becomes a potential equal, by report. The reader is told the growth and does not watch a choice.
+  - dimension: character_revelation
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p51-p55
+    rationale: The years are reported, not chosen. One new reading of the joy becomes available. Zak already prices the smile as something the Academy's principles will take.
+  - dimension: worldbuilding
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p53-p55
+    rationale: Adamantite in the room, and precepts named only by their effect. Little new system.
+  - dimension: mystery_and_intrigue
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-08#p51-p55
+    rationale: The drop from the withheld killer is the change. This passage does not press that question. It forecasts a theft and explains the feeling.
+  - dimension: stakes
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p55-p55
+    rationale: A smile and a first year among masters. The cost is personal and not in the room.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p53-p53
+    rationale: Laughter with the clash is reported as a new fact. It is one lighter note inside a dread.
+  - dimension: narrative_progression
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-08#p52-p55
+    rationale: He is nineteen, and the Academy is the next harm. One thread, the training, is given its term.
+objective_metrics:
+  word_count: 192
+  dialogue_ratio_estimate: 0.0
+  beat_count: 2

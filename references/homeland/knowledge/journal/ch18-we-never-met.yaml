@@ -1,0 +1,49 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch18-we-never-met
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch18-we-never-met
+status: draft
+changes:
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: SiNafay charges the house before the eight. The formal name in that charge is damaged and is not repaired.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-18#p60
+  domain: world
+- subject: references/homeland/knowledge/bios/characters/matron-baenre
+  fact: She says a charge this old cannot be discussed, and that a perfected end of House DeVir would be a compliment. She says the house does not exist. That death is not shown.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-18#p74
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: He names himself Alton DeVir, son of Ginafae. The testing matron assures Baenre that he speaks the truth. The council knows the name.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-18#p80-p82
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/gelroos
+  fact: SiNafay says Alton assumed Gelroos Hun'ett's identity. Her claim that Gelroos died that night is not a death this scene shows.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-18#p78
+  domain: knowledge
+- subject: references/homeland/knowledge/factions/house-hunett
+  fact: She asks the eight to close their eyes. Hun'ett is bound to the survivor. The right's name is broken and is not repaired.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-18#p88-p91
+  domain: world
+- subject: references/homeland/knowledge/bios/characters/matron-baenre
+  fact: She declares that they never met this day, and every matron nods. She hopes Malice takes SiNafay's seat, and she hopes a young Do'Urden male falls. Her son's name is split and is not recorded.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-18#p94-p97
+  domain: characters

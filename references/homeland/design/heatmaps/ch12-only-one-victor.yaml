@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch12-only-one-victor
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch12-only-one-victor
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-12#p44-p62
+    rationale: Poles, a first exit from the city, a rule of one word, and a decision under a count. One alliance is the turn. The reader is moved to the maze and stopped before the blows.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-12#p45-p55
+    rationale: A herd, a twirl, a tunnel. No clash. The body is choosing a weapon and a starting point.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-12#p48-p62
+    rationale: Only one victor, and he does not know the customs, while the count is already late. A want for a fair single fight is opposed by teams and a clock.
+  - dimension: emotional_intensity
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p46-p47
+    rationale: A whisper of house pride and the private test of old lessons. Feeling is present and does not decide the alliance. The count does.
+  - dimension: character_development
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-12#p58-p62
+    rationale: He drops the solo plan and takes a partner he does not trust. The reader sees a decision under pressure, not a change in what he thinks winning is.
+  - dimension: character_revelation
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-12#p57-p62
+    rationale: The wink is one new reading of the ally, and Drizzt's acceptance under the count shows a boy who can see the postponed contest and still take the team.
+  - dimension: worldbuilding
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-12#p44-p54
+    rationale: Padded poles, a master's call, the spider-statue tunnel, the first exit from the city, and a cavern maze. Several facts change the melee from a word into a place.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p52-p61
+    rationale: What "win" allows, and what the wink postpones. One question is planted. The scene does not hunt it.
+  - dimension: stakes
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-12#p46-p61
+    rationale: Rank and the house's pride are the concrete prizes. A partnership with a postponed issue is the local risk. Life is not the stated cost.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p52-p61
+    rationale: Win, as a complete answer, and a sly wink. Brief, and more warning than joke.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-12#p48-p62
+    rationale: The class leaves the city to be ordered, and he binds himself to the boy who will collect that order. The reader feels the test start.
+objective_metrics:
+  word_count: 503
+  dialogue_ratio_estimate: 0.32
+  beat_count: 3

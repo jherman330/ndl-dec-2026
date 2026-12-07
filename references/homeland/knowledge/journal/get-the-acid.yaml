@@ -1,0 +1,30 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/get-the-acid
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/get-the-acid
+status: draft
+changes:
+- subject: references/homeland/knowledge/articles/onyx-figurine
+  fact: Masoj claims a small onyx hunting panther, payment from a lower-planar being, and says the master took the credit. The text does not name the cat. He declares the figurine his.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-03#p110-p112
+  domain: abilities
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: He chooses the acid and names revenge. He calls Masoj his young student. The acid is ordered and has not been brought. The page does not show a burn, and it does not say the acid is for his face.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-03#p115-p123
+  domain: characters
+  before: He offers to become the Faceless One and to let the burned corpse be Alton DeVir. He claims thirty years of study. Masoj has not accepted.
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He lowers the crossbow, with respect close to fear. The right to kill the witness remains a threat he has not used.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-03#p119-p123
+  domain: characters
+  before: He adds the right to kill the witness later. That killing is not done. He is still weighing the ally.

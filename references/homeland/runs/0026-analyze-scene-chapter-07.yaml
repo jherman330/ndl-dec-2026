@@ -1,0 +1,18 @@
+# Checkpoint for chapter-07 / analyze-scene.
+id: references/homeland/runs/0026-analyze-scene-chapter-07
+type: run
+work: references/homeland/work
+skill: analyze-scene
+target: references/homeland/source/chapter-07
+status: completed
+inputs:
+  - references/homeland/source/chapter-07
+outputs:
+  - references/homeland/design/scenes/no-cleric-at-my-call
+  - references/homeland/design/scenes/a-translation
+  - references/homeland/design/scenes/it-was-house
+  - references/homeland/design/scenes/fireball-at-his-own-feet
+  - references/homeland/design/scenes/seven-centuries-of-searching
+prompt: .cursor/skills/analyze-scene/SKILL.md
+git_commit: none
+next_action: Score the scenes.

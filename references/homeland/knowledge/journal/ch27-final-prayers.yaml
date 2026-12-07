@@ -1,0 +1,37 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch27-final-prayers
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch27-final-prayers
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He does not resist. He is tied to the spider-shaped altar. He sees a rim of sympathy in Vierna and judges that any likeness to him was buried under the Spider Queen's preaching. The next utterance is damaged. Readable pieces include a cry and the words my daughter, and those pieces are not smoothed into a sentence. She slaps him and tells him to take his lies to the grave. He tells her to deny it as she chooses. His whisper asks the son to live and to follow the heart. Heat means to him that contact with a darker plane has been made. A spider-shaped dagger hovers over his chest. The narration calls the prayers final. That frame is not a completed death. The stroke is not on the page.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-27#p80-p91
+  domain: knowledge
+  before: "He concludes the meeting was about him and offers himself in the boy's place. He answers that Drizzt can fill the void, and he privately hopes the son finds an escape. He says he will be at peace and Matron Malice will ever be at war. The death is not shown. A split word in the warning is not a further threat."
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She tightens a bond and offers a cold pity. The house must give much to repay Drizzt's deed, and she would have liked to see the two of them fight. She slaps him and calls the damaged words lies to be taken to the grave. The kinship line is not finished. She fights to hold her scowl when Malice enters.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-27#p81-p86
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She enters in her greatest ceremonial robe, black and weblike. Briza carries a sacred coffer. The chant offers hopes of appeasement. The spider-shaped dagger is clenched in her hands above his chest. It does not fall.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-27#p85-p91
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/maya
+  fact: She holds the second sword at the waking, ties him with Vierna, and bites back an amused chuckle when Malice and Briza enter. The chuckle is not a sentence about the rite.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-27#p4-p8
+  - references/homeland/source/chapter-27#p85-p86
+  domain: characters

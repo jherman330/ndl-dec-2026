@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-resistance-hold
+type: question
+work: references/homeland/work
+status: draft
+text: Will the resistance hold when the panther reaches Drizzt?
+events:
+- scene_id: references/homeland/design/scenes/ch26-too-easy
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch26-beyond-the-magic
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch26-false-master
+  state: resolved

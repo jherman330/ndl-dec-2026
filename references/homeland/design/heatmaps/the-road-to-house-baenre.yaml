@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-04#p23-p23
   rationale: The wish is admitted and not acted on.
+- dimension: character_revelation
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-04#p21-p28
+  rationale: The indifference is a performance. What becomes available is the size of the want under it. She hopes to know this kind of open power before she dies, and the compound is what measures the hope.
 - dimension: worldbuilding
   value: 8
   confidence: high

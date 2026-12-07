@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch19-song-of-justice
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch19-song-of-justice
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-19#p58-p64
+    rationale: Two days of agitation collapse into one night and a watcher. The reader dwells with the vow more than he is turned.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-19#p60-p62
+    rationale: Slow blades over a cot. The practice is delicate and harmless. No opponent is in reach.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-19#p59-p64
+    rationale: He has to believe the fight is justice. The doorway hears the effort, so the belief stays under pressure after he dismisses the doubt.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-19#p58-p63
+    rationale: Sweat, a clenched vow, and the refusal of disappointment. Feeling is the work of the night, and it does not resolve into ease.
+  - dimension: character_development
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-19#p63-p64
+    rationale: He chooses the warrior's heart as a rule and shuts the question of hope. Dinin's hearing keeps the choice from looking easy.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-19#p63-p64
+    rationale: The song sounds like belief until the doorway revises it. The reader sees a sentence he is trying to make true in order to sleep, and a brother who hears the effort.
+  - dimension: worldbuilding
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-19#p58-p63
+    rationale: The drop from the barrack's decree, route, and cleric is this cot. The reader gets a private vow, and no new custom or place beyond the warrior's refusal of doubt.
+  - dimension: mystery_and_intrigue
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-19#p63-p64
+    rationale: Belief or hope is asked once and dismissed. The reader is left with Dinin's version, that the dismissal is still trying to work.
+  - dimension: stakes
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-19#p59-p63
+    rationale: The self he takes on the raid is the stake. A personal cost, with the enemies still a day away.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-19#p60-p64
+    rationale: The slow marvel of the blades is solemn. The doorway adds irony and no joke.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-19#p61-p64
+    rationale: The emotional order for the raid is issued and overheard. The journey can start on a conviction the leader already doubts.
+objective_metrics:
+  word_count: 358
+  dialogue_ratio_estimate: 0.1
+  beat_count: 3

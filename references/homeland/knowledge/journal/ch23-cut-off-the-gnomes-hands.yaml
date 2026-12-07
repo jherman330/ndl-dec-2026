@@ -1,0 +1,50 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch23-cut-off-the-gnomes-hands
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Relief at the unharmed cat is buried under the slaughter. Dinin calls the survival luck and returns the scimitars. Drizzt blurts Prisoners. The paragraph prints Dillin for the brother and the draw for the fighter with the dagger. Both are read as Dinin and that drow, not as new people. House profit is the argument he uses, and it is refused. For the leader he withholds the mercy speech. What he says is that a dead gnome cannot return to tell of drow strength. He does not flinch, because he realizes a flinch would make Dinin slaughter Belwar. He looks away. He is seen.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-23#p51-p81
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He orders the two paralyzed gnomes finished. Svirfnebli do not make good slaves, and the high priestess agrees. One gnome is struck dead. For the leader he accepts the reputation reason and, eyes on Drizzt, tells the warrior to cut off the hands. He wants the spell released first because he wants to hear the screams. The scream does not come. He does not trust the motive.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-23#p55-p81
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/belwar
+  fact: Paralysis, not the clean blow, stops him. He lives and loses the hands. He holds both arms out, does not scream, and will not give Dinin the satisfaction. He reads the look-away as a possible compassion and, at the door, sees anguish and an apology. He is ushered out alive. These scenes do not show him dead.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-23#p66-p81
+  domain: characters
+  before: "The king will decide. No trouble, and he will tell the king to let Drizzt go. He does not believe that letting-go, any more than Drizzt does. If the king says kill, the death is a single clean blow, repeated as the next best thing. Svirfnebli do not torture. Drow elves torture. Svirfnebli keep no slaves. The drow who taught him the language was a guest, and is not named. He will not give the name for dark magic. He lifts the pick and lowers it. The retreat is barked down the other tunnel. No decision about the prisoner is finished."
+- subject: references/homeland/knowledge/articles/deep-gnomes
+  fact: The paralysis leaves sight and understanding, and the high priestess names that remainder as the fun of the spell. One paralyzed gnome is killed under the knife. Several flee down the back corridor. Belwar is the remaining prisoner, handless and leaving. Svirfnebli do not make good slaves, by Dinin and the priestess. That is their reason, not a shown trial of slavery.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-23#p51-p81
+  domain: world
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He enters last, mud-covered. The source prints thorougly. He stays at the tunnel exit and does not look at Drizzt except to note the panther standing protectively beside the secondboy of House Do'Urden.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-23#p55-p57
+  domain: characters
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: The cat leads the drow charge and then stands protectively beside Drizzt. The cat is alive.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-23#p51-p57
+  domain: characters

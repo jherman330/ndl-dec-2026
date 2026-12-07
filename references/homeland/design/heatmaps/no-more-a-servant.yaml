@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/no-more-a-servant
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/no-more-a-servant
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-06#p5-p20
+    rationale: Sixteen years is named, ignored, and then enforced by a blow and a threat. The drawing slows the middle. The reader gets one hard turn after a stall.
+  - dimension: action_intensity
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-06#p16-p19
+    rationale: One slap and a hand at the throat. The reader feels the hit as punishment, and the scene stays a conversation around it.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-06#p9-p20
+    rationale: The gaze rule reverses while Briza's whip is still behind him. From the second command to the needles, a costly outcome is in her hand.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-06#p11-p21
+    rationale: Terror, a bruised fall he will not look away from, and the belief that she would enjoy blinding him. Feeling decides how the rank is received.
+  - dimension: character_development
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-06#p1-p21
+    rationale: He does not gain a new courage. The reader sees the fear already trained into him, and a rank laid on top of it.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-06#p8-p20
+    rationale: The fear was already the training. What becomes available is the doodle of the sister he will not strike, and a mother who will enjoy needles in the eyes she orders him to raise.
+  - dimension: worldbuilding
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-06#p4-p10
+    rationale: Page prince, the spider too high to look at, and heat-drawings on stone. The rules explain the blow the reader is about to watch.
+  - dimension: mystery_and_intrigue
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-06#p6-p7
+    rationale: He wonders what the next decades hold. The scene answers the day more than it withholds it.
+  - dimension: stakes
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-06#p19-p20
+    rationale: Disgrace to the house, and needles promised for the eyes. The cost is personal and immediate even though the needles do not fall.
+  - dimension: humor_and_levity
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-06#p8-p8
+    rationale: The viper on Briza is one private joke. It lightens his boredom and would not lighten the room if she saw it.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-06#p14-p20
+    rationale: Page prince ends and secondboy begins. The reader leaves the service years and has not yet entered the training.
+objective_metrics:
+  word_count: 757
+  dialogue_ratio_estimate: 0.28
+  beat_count: 4

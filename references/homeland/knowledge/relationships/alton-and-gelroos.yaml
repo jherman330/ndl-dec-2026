@@ -1,0 +1,16 @@
+# Relationship established in chapter 9.
+id: references/homeland/knowledge/relationships/alton-and-gelroos
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/alton
+- references/homeland/knowledge/bios/characters/gelroos
+claim: Alton says he did not know Gelroos's name and that Gelroos would have killed him. SiNafay says Alton remains the Faceless One, Gelroos Hun'ett, and that the life as Alton DeVir ended with the house.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/gelroos-hunett
+sources:
+- references/homeland/source/chapter-09#p32-p33
+- references/homeland/source/chapter-09#p42
+- references/homeland/design/scenes/gelroos-hunett

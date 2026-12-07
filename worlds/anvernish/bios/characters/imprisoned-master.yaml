@@ -1,0 +1,27 @@
+# Author statements for book one. He has no personal name yet. Not approved canon. No scene is cut yet, so claims have no learned_in.
+id: worlds/anvernish/bios/characters/imprisoned-master
+type: bio
+work: works/anvernish/work
+name: The imprisoned master
+kind: character
+status: draft
+motivation: He needs to right the wrong of the prison.
+abilities:
+  - He is a multi-weaver, a master from the days when that art was practiced and then went out of use.
+  - Broken, he is still a master. He can see into the spirit realm.
+limitations:
+  - A demon spirit took him. He has been imprisoned, possessed, for hundreds of years.
+  - No personal name is settled.
+facts:
+  - statement: He was Sylvan's peer. They fought side by side. A demon took him, and she helped imprison the possessed man. The world was told the demon had been banished.
+    confidence: inferred
+    stance: fact
+  - statement: Book one ends by freeing him from the demon. The demon's residue, the spawn, is bound to the mountain and killed on the cliff. Once he has escaped, he kills the demon himself.
+    confidence: inferred
+    stance: fact
+  - statement: He is a broken man of what he was, and he is still a master. He sees the bond Kaelen formed with Kimmy. He sees that she is essentially dead.
+    confidence: inferred
+    stance: fact
+  - statement: He says he does not know if it will help, and that he needs to do something to right the wrongs. He gives Kaelen one nod, acknowledging a multi-weaver, and pours his fading life into that bond. Kimmy comes back.
+    confidence: inferred
+    stance: fact

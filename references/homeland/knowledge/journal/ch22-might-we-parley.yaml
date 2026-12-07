@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch22-might-we-parley
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch22-might-we-parley
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Past the familiar routes he cannot hear or see more than forty drow behind him. A city's saying, that no one is as alone as the point of a drow patrol, is one he has come to understand. Near the end of the day he feels a hammer. His hands ask, almost subconsciously, for a parley that would send the gnomes away. Dinin grabs the piwafwi, whispers that he will forget the question, and drops him. On the signal he is to darken the corridor, rush the guards, and get to the gnome leader, the key to their strength with the stone. He does not fully understand that power. The signal arrives. He may take the cat.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-22#p20-p36
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He confirms the hammer, asks fifty yards, and takes Drizzt's confirmation of less than one hundred. He sees the guards, passes the alert, and goes back to plan. The chamber has many exits. Other patrols are moving. He closes the parley and assigns Drizzt the opening blow.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-22#p22-p36
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: A few places back he wonders if Drizzt, alone at the front, could be secretly blasted if the patrol were discovered. Other soldiers come up beside him. The chance, if it was truly there, passes. No spell is thrown.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-22#p31
+  domain: knowledge
+- subject: references/homeland/knowledge/articles/deep-gnomes
+  fact: The first sight of svirfnebli is guards barely twenty feet off, chest-high to a drow, hairless, skin akin to the stone in texture and in heat, eyes bright with infravision. That glow reminds both brothers that deep gnomes are as home in the dark as drow are. The work chamber spills heat and bodies. They are not yet called wicked by what Drizzt sees.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-22#p28-p30
+  domain: world

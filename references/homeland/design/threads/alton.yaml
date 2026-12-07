@@ -1,0 +1,62 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/alton
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Alton takes the face and dies in it
+status: draft
+summary: He offers to wear a dead master's face, and he ends as the pieces among the robes.
+setup_id: references/homeland/design/scenes/the-hunett-bargain
+payoff_id: references/homeland/design/scenes/ch28-the-figurine-was-warm
+scene_ids:
+- references/homeland/design/scenes/the-hunett-bargain
+- references/homeland/design/scenes/get-the-acid
+- references/homeland/design/scenes/fireball-at-his-own-feet
+- references/homeland/design/scenes/gelroos-hunett
+- references/homeland/design/scenes/house-do-urden
+- references/homeland/design/scenes/ch15-guenhwyvar
+- references/homeland/design/scenes/ch18-eyes-and-ears
+- references/homeland/design/scenes/ch18-never-ask-me-again
+- references/homeland/design/scenes/ch18-we-never-met
+- references/homeland/design/scenes/ch21-foolish-devir
+- references/homeland/design/scenes/ch24-finish-the-deed
+- references/homeland/design/scenes/ch28-the-figurine-was-warm
+bio_ids:
+- references/homeland/knowledge/bios/characters/alton
+steps:
+- scene_id: references/homeland/design/scenes/the-hunett-bargain
+  statement: He offers to wear the Faceless One's identity and to burn the corpse as Alton DeVir. He claims thirty years of study can cover basic teaching. He says a dead master would be questioned and a dead student from a dead house would not. Masoj has not accepted.
+  stance: intention
+- scene_id: references/homeland/design/scenes/get-the-acid
+  statement: He orders the acid and names revenge. He calls Masoj his young student. The acid is not brought. The page does not say the acid touches his face.
+  stance: intention
+- scene_id: references/homeland/design/scenes/fireball-at-his-own-feet
+  statement: He drops a fireball at his own feet and comes out burned. Masoj's line that he is a dead one is not a death. The lament about the web is Masoj's, and that killing is not done.
+  stance: fact
+- scene_id: references/homeland/design/scenes/gelroos-hunett
+  statement: He tells SiNafay he is Alton of House DeVir, the only survivor, that he did not know Gelroos's name, and that Gelroos would have killed him. The deaths in that claim are not shown. She says the life as Alton DeVir ended with the house and that he remains the Faceless One, Gelroos Hun'ett.
+  stance: belief
+- scene_id: references/homeland/design/scenes/house-do-urden
+  statement: She says House Do'Urden. He cannot believe a house so far back defeated DeVir. She forbids any action and calls him a son of Hun'ett. The scene does not show him planning a blow.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch15-guenhwyvar
+  statement: The master Drizzt knows as the Faceless One is Alton in this room. Gelroos is not restated. He praises the progress, cites a first rank year after year as what he has heard, and looses two lightning bolts. Drizzt is unhit. Alton decides the revenge will wait no longer on SiNafay and is about to speak the truth. The truth is not said. A damaged letter in the sword sentence is not a second claim. The panther pins him. He is unhurt. Fearing SiNafay, he tells them to go.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch18-eyes-and-ears
+  statement: Vierna addresses him as the Faceless One in his Sorcere chambers and hires him as House Do'Urden's eyes and ears. He already knew Dinin had resigned. He agrees to do what he can. He wants to strike her and does not.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch18-never-ask-me-again
+  statement: He wants to name another house, even Baenre, take the staff, and turn it on Malice. SiNafay forbids that plan and orders him home. From the floor he sees that he is a pawn.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch18-we-never-met
+  statement: He tells the council he is Alton DeVir, son of Matron Ginafae, a student of Sorcere on the night House Do'Urden attacked. A matron's spell is said to confirm the words.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch21-foolish-devir
+  statement: He begs the right to kill Drizzt. She will not give it. He says he would have destroyed Drizzt in the attempt she calls bungled, and that he did not care. That attempt is not shown, and Drizzt's death is not shown. He still wants the son who embarrassed him in the Sorcere chambers. A broken word for the people in that complaint is not repaired. The promise of the high priestesses is enough that he holds. No date is set.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch24-finish-the-deed
+  statement: He was behind the curtain and heard the grant. He does not think Masoj should have been sent back. She did not give him a second chance, though he desires Drizzt's death as fiercely as any. He kneels. She sends him to follow Masoj, keep him safe, and finish the deed, on his life. He beams. The threat does not land. A split word in that indifference is not used. The kill is not done. Gelroos is not restated.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch28-the-figurine-was-warm
+  statement: Pieces of him lie at the bottom among smoldering robes. Drizzt asks the Faceless One if he has found peace and speaks to the scattered corpse. The question is not answered. The body is on the page.
+  stance: fact

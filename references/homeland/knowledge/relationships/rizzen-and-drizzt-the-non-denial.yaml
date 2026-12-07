@@ -1,0 +1,15 @@
+# Relationship. The non-denial lands. It does not name the father.
+id: references/homeland/knowledge/relationships/rizzen-and-drizzt-the-non-denial
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/rizzen
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Drizzt had always suspected Rizzen was not his true father. Hearing Briza say it, and hearing no denial, is what lands. Rizzen never scolded him, praised him, or trained him. The spoken lines do not name Drizzt as Zaknafein's. A hope that Zak is the father is not upgraded. Drizzt stays at the corner. A void asks whether he would care if the whip killed Rizzen. It does not.
+confidence: inferred
+stance: belief
+learned_in: references/homeland/design/scenes/ch24-it-is-our-way
+sources:
+- references/homeland/source/chapter-24#p98-p112
+- references/homeland/design/scenes/ch24-it-is-our-way

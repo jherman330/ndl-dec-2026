@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch12-tier-breche
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch12-tier-breche
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-12#p1-p12
+    rationale: Stair, three schools, a greeting, and the whips. One arrival with a steady forward motion. The reader is oriented and then pushed indoors.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-12#p12-p12
+    rationale: A climb and a herding by whips. No fight. The snap is a threat of pain, not a bout.
+  - dimension: dramatic_tension
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-12#p5-p12
+    rationale: He wants to measure himself and to hide the brother. Delay has dire consequences. A want is opposed by the masters' entrance.
+  - dimension: emotional_intensity
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p6-p11
+    rationale: He puts a disturbing memory aside and likes a bow for a moment. The feelings are recognizable and do not dominate the map of the campus.
+  - dimension: character_development
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-12#p6-p12
+    rationale: He decides the old questions have no place today, then obeys the order not to see his brother. The reader sees a deferral and a disguise, not a changed nature.
+  - dimension: character_revelation
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-12#p6-p12
+    rationale: The bow and the whips give one new reading of how little the noble name is worth once the masters arrive, and of a boy who has decided the mentor's questions can wait.
+  - dimension: worldbuilding
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-12#p1-p10
+    rationale: Three schools, a ten-year shape, a class of twenty-five, noble surnames, and the ninth and fifteenth houses. The reader learns the Academy as a place before he learns it as a creed.
+  - dimension: mystery_and_intrigue
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p5-p6
+    rationale: How he will compare, and what the dismissed questions would have said. Neither question is pressed. The scene answers with architecture and a bow.
+  - dimension: stakes
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p11-p12
+    rationale: Pride and a first day. The cost of tarrying is threatened and not shown. Nothing irreversible is lost on the stair.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p7-p11
+    rationale: Another novice's greater nervousness is a comfort, and the bow is a small social joke on a boy who is not bowed to at home. One lighter beat, then the masters.
+  - dimension: narrative_progression
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-12#p1-p12
+    rationale: The house years give him to the Academy. The reader feels a phase begin at the pillars, even though the first lesson has not started.
+objective_metrics:
+  word_count: 555
+  dialogue_ratio_estimate: 0.22
+  beat_count: 4

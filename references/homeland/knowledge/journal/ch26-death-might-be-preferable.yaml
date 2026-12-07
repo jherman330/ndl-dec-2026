@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch26-death-might-be-preferable
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch26-death-might-be-preferable
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He cannot stop the pull. Halfway up, one shoulder is bloodied and the other bruised, and the floor is nearly thirty feet down. He sets death beside a life in Menzoberranzan and remembers that Zaknafein never came to terms with the city. At the lip the pincers reach him before he can kick. He closes his eyes and hopes again that death will be preferable. A familiar growl opens them. He does not yet see the source. A split word on the ascent is not reconstructed. He is not dead.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-26#p36-p44
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: Drizzt's measure, on the line, is that Zaknafein never came to terms with existing in Menzoberranzan. Zaknafein is not on the ledge. That measure is not a new road out.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-26#p38
+  domain: knowledge

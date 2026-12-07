@@ -1,0 +1,35 @@
+# Checkpoint for Chapter 27 knowledge.
+id: references/homeland/runs/0220-extract-knowledge-chapter-27
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-27
+status: completed
+inputs:
+  - references/homeland/source/chapter-27
+  - references/homeland/design/scenes/ch27-untroubled-dreams
+  - references/homeland/design/scenes/ch27-lloth-knew
+  - references/homeland/design/scenes/ch27-a-young-drow-must-die
+  - references/homeland/design/scenes/ch27-in-the-boys-stead
+  - references/homeland/design/scenes/ch27-final-prayers
+outputs:
+  - references/homeland/knowledge/bios/characters/zaknafein
+  - references/homeland/knowledge/bios/characters/malice
+  - references/homeland/knowledge/bios/characters/briza
+  - references/homeland/knowledge/bios/characters/vierna
+  - references/homeland/knowledge/bios/characters/maya
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/articles/lloth
+  - references/homeland/knowledge/factions/house-do-urden
+  - references/homeland/knowledge/relationships/briza-and-zaknafein-the-nightshirt
+  - references/homeland/knowledge/relationships/zaknafein-and-drizzt-in-the-boys-stead
+  - references/homeland/knowledge/relationships/malice-and-zaknafein-the-hover
+  - references/homeland/knowledge/relationships/vierna-and-zaknafein-the-grave
+  - references/homeland/knowledge/journal/ch27-untroubled-dreams
+  - references/homeland/knowledge/journal/ch27-lloth-knew
+  - references/homeland/knowledge/journal/ch27-a-young-drow-must-die
+  - references/homeland/knowledge/journal/ch27-in-the-boys-stead
+  - references/homeland/knowledge/journal/ch27-final-prayers
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

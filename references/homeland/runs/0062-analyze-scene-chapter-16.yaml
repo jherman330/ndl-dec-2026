@@ -1,0 +1,18 @@
+# Checkpoint for chapter-16 / analyze-scene.
+id: references/homeland/runs/0062-analyze-scene-chapter-16
+type: run
+work: references/homeland/work
+skill: analyze-scene
+target: references/homeland/source/chapter-16
+status: completed
+inputs:
+  - references/homeland/source/chapter-16
+outputs:
+  - references/homeland/design/scenes/ch16-ceremony-of-graduation
+  - references/homeland/design/scenes/ch16-sacrilege
+  - references/homeland/design/scenes/ch16-behold-a-drider
+  - references/homeland/design/scenes/ch16-goodbye-little-brother
+  - references/homeland/design/scenes/ch16-to-become-a-drider
+prompt: .cursor/skills/analyze-scene/SKILL.md
+git_commit: none
+next_action: Score the scenes.

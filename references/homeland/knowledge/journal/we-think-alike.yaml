@@ -1,0 +1,32 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/we-think-alike
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/we-think-alike
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He has trained only a few months and has mastered nearly every weapon in the house armory. He calls Zak Uncle Zak. Zak is the first drow laugh he has heard. He answers a request for trust with "perhaps." A damaged token in the sword throw is not repaired.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-08#p26-p30
+  - references/homeland/source/chapter-08#p39
+  domain: characters
+  before: He abandons the downward cross, takes a slap inside the thigh, and says the parry is wrong because the tips finish too low. Zak puts him on his back. A sword tip draws a drop of blood at the throat. He says again that the parry is wrong. Split words in the fall are not extra facts.
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He sees innocence, a lack of malice, and the same unusual principles he holds. He thinks half the Academy would lose to Drizzt now. He sets four centuries against a life that has not reached a score of years. The cross-down stands until a better counter is found. He has trained the army of House Do'Urden, ten times that number at Melee-Magthere, Rizzen, the sisters, and both brothers. The other student who tried the counter is not named.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-08#p27-p40
+  domain: knowledge
+  before: He decides the boy is different and does not know whether to thank his own blood or the wean-mother. Sleep returns the screams of the children of House DeVir under swords of soldiers he trained. He cries that this one is different. He has to believe it. The dream is not a death this scene shows.
+- subject: references/homeland/knowledge/bios/characters/nalfein
+  fact: Both brothers is said. The name is not given in this scene.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-08#p40-p41
+  domain: characters
+  before: Nalfein is dead. The chapel has not yet been told.

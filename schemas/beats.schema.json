@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Beats",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "scene_id", "status", "beats"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "beats" },
+    "work": { "type": "string" },
+    "scene_id": { "type": "string" },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
+    "beats": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/beat" }
+    }
+  },
+  "$defs": {
+    "beat": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "order", "beat_type"],
+      "properties": {
+        "id": { "type": "string" },
+        "order": { "type": "integer", "minimum": 1 },
+        "beat_type": {
+          "enum": [
+            "reveal", "decision", "reversal", "confrontation", "pursuit",
+            "reflection", "arrival", "departure", "loss", "gain", "alliance",
+            "betrayal", "setup", "payoff", "levity", "exposition", "recognition",
+            "other"
+          ]
+        },
+        "beat_type_label": { "type": "string" },
+        "function": { "type": "string" },
+        "participants": { "type": "array", "items": { "type": "string" } },
+        "action": { "type": "string" },
+        "information": { "type": "string" },
+        "emotional_change": { "type": "string" },
+        "tension_change": { "type": "string" },
+        "state_change": { "type": "string" },
+        "related_beats": { "type": "array", "items": { "type": "string" } },
+        "confidence": { "enum": ["observed", "inferred"] },
+        "paragraph_start": { "type": "integer", "minimum": 1 },
+        "paragraph_end": { "type": "integer", "minimum": 1 }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "beat_type": { "const": "other" } }, "required": ["beat_type"] },
+          "then": { "required": ["beat_type_label"] }
+        }
+      ]
+    }
+  }
+}

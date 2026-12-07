@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/fireball-at-his-own-feet
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/fireball-at-his-own-feet
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-07#p53-p80
+    rationale: Voice, spiders, bolt, tongue, fire, and the one-line regret. The reader gets little dwell once the face changes.
+  - dimension: action_intensity
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-07#p64-p78
+    rationale: The rise from a shouted interview is the attack. Spiders, a crossbow, a door that licks, and a fireball dominate the scene for the reader.
+  - dimension: dramatic_tension
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-07#p55-p77
+    rationale: A handmaiden is in the room and the exit wears his mother's mouth. The reader feels death as the current option, with one spell left.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-07#p65-p80
+    rationale: Terror, disgust, and a regret that sounds like a joke. Feeling is strong and shares the scene with the scramble to get out.
+  - dimension: character_development
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-07#p76-p80
+    rationale: He completes a casting he would have mocked, because he wants to live. Masoj's regret is an old wish, not a new nature.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-07#p69-p80
+    rationale: The wish to live was already the bargain. What becomes available is that he will put the fire at his own feet, and that Masoj's help is a bolt across the shoulder followed by the mercy he regrets.
+  - dimension: worldbuilding
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-07#p54-p68
+    rationale: The yochlol's form, the ban on killing spiders, and where a fallen priestess is kept. The reader learns the religion by being punished with it.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-07#p58-p60
+    rationale: The drop from the smashed name is the change. The house is gone as a question for this scene. The handmaiden explains herself. Little is withheld except the name already lost.
+  - dimension: stakes
+    value: 10
+    confidence: high
+    locator: references/homeland/source/chapter-07#p65-p77
+    rationale: Life is immediate. The reader watches him choose a fire at his own feet because the crawl is worse.
+  - dimension: humor_and_levity
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-07#p62-p80
+    rationale: Overkill, a silent agreement, good hunting, and the web. One nasty lighter line keeps returning while the room burns.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-07#p58-p77
+    rationale: The spirit path is forbidden, and he survives the forbidding. The reader leaves the search intact and the method closed.
+objective_metrics:
+  word_count: 816
+  dialogue_ratio_estimate: 0.32
+  beat_count: 5

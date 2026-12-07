@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-the-house-do-with-a-laugh
+type: question
+work: references/homeland/work
+status: draft
+text: What does the house do with a drow who can laugh without anyone being hurt?
+events:
+- scene_id: references/homeland/design/scenes/we-think-alike
+  state: introduced

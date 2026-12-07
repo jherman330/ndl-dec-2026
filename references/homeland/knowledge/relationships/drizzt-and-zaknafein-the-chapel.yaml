@@ -1,0 +1,15 @@
+# Relationship established in chapter 14. The chapel, as Drizzt is told it. Earlier files are unchanged.
+id: references/homeland/knowledge/relationships/drizzt-and-zaknafein-the-chapel
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/zaknafein
+claim: Asked where Zaknafein was, the answer is the chapel of House DeVir's clerics. The name on the next line is corrupted. The weapon master already placed is the one the line is about, not a second person. Drizzt had assumed those killings of drow and of Lloth's clerics were necessity and self-defense. This scene does not replay the chapel. A hope that Zak is the father is not in the room and is not upgraded.
+confidence: inferred
+stance: belief
+learned_in: references/homeland/design/scenes/ch14-it-never-happened
+sources:
+- references/homeland/source/chapter-14#p85-p97
+- references/homeland/design/scenes/ch14-it-never-happened

@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-secondboy-grant
+type: question
+work: references/homeland/work
+status: draft
+text: What does secondboy grant beyond the eyes, since the sentence does not finish?
+events:
+- scene_id: references/homeland/design/scenes/no-more-a-servant
+  state: introduced

@@ -1,0 +1,23 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch13-as-opponents
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch13-as-opponents
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: On the way down the tunnel he will not join Kelnozz again. He has not forgotten last year's blow. He says Kelnozz cannot win in the open. It is not a boast. If they meet, it will be as opponents. He walks off.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-13#p39-p45
+  domain: characters
+  before: Disappointments fill the first year. The one fact he cannot shake is that the treachery he has witnessed, and often, has been at drow hands. Weapons and stealth let him set the questions down. He excels by methods of his own. Particular inventions are not listed. When the next grand melee comes he is inundated with offers. He is not chasing the elderboy title.
+- subject: references/homeland/knowledge/bios/characters/kelnozz
+  fact: He asks to join again, this time to the top of the class, and calls second rank highly honored. He says a repeat of the blow would be foolish because Drizzt is more careful. He does not follow. The knowledge that he will not settle for less than the win is Drizzt's, not a confession in the tunnel.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-13#p39-p45
+  domain: characters
+  before: He expected the visit. He believes anger will not make this Do'Urden strike. That belief is not tested by a blow in the room. In the hand code he says he should have waited so a few more wins might have lifted him above third. He calls Drizzt the finest swordsman he has seen, and second the ceiling. He states Drizzt eighth and Berg'inyon of the ruling house tenth. Higher rank, he says, means more daggers aimed at the back. The rule he snaps is to do whatever you can get away with. He holds the higher rank.

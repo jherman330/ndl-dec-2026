@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-a-vow-bind-the-next-killing
+type: question
+work: references/homeland/work
+status: draft
+text: Can a vow spoken to a corpse bind him the next time the house requires a killing?
+events:
+- scene_id: references/homeland/design/scenes/ch29-never-again
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch29-not-likely
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch29-for-zaknafein
+  state: reinforced

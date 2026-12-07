@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-alton-dead-or-scattered
+type: question
+work: references/homeland/work
+status: draft
+text: Is Alton dead, or only scattered into the fire?
+events:
+- scene_id: references/homeland/design/scenes/ch28-the-broken-wand
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch28-they-will-heal
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch28-the-figurine-was-warm
+  state: resolved

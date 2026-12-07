@@ -1,0 +1,37 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch21-within-ten-days
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch21-within-ten-days
+status: draft
+changes:
+- subject: references/homeland/knowledge/articles/lloth
+  fact: A handmaiden told SiNafay that Do'Urden has lost the Spider Queen's favor. She does not know the details and guesses at a son. The city is still praising the raid. Malice is not to be told soon.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-21#p24-p28
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: She orders Masoj to kill him within ten days. The pillar name on the other clock is damaged and is not read as Narbondel. The death is not shown.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-21#p29
+  - references/homeland/source/chapter-21#p32
+  - references/homeland/source/chapter-21#p39
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He may be killed only if he gets in the way. Masoj's eagerness for that second death draws a threat.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-21#p34-p38
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He already knows how he wants to do it, does not say how, and hopes the chance comes soon.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-21#p40
+  domain: characters

@@ -1,0 +1,19 @@
+# Checkpoint for chapter-06 / segment-chapter.
+id: references/homeland/runs/0021-segment-chapter-chapter-06
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-06
+status: completed
+inputs:
+  - references/homeland/source/chapter-06
+outputs:
+  - references/homeland/design/scenes/no-more-a-servant
+  - references/homeland/design/scenes/a-child-of-his-loins
+  - references/homeland/design/scenes/greetings-zaknafein
+  - references/homeland/design/scenes/two-hands
+  - references/homeland/design/scenes/your-home
+  - references/homeland/design/scenes/this-one-is-different
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because chapters 6 through 9 were requested together.

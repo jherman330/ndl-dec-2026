@@ -1,0 +1,16 @@
+# Relationship established in chapter 3.
+id: references/homeland/knowledge/relationships/masoj-and-alton
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/characters/alton
+claim: Alton offers the Faceless One's identity and orders the acid for revenge. Masoj keeps the panther, has named the right to kill the witness, and lowers the bow. The acid is not brought, and that killing is not done.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/get-the-acid
+sources:
+- references/homeland/source/chapter-03#p100-p107
+- references/homeland/source/chapter-03#p120-p123
+- references/homeland/design/scenes/get-the-acid

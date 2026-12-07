@@ -1,0 +1,18 @@
+# Checkpoint for chapter-20 / segment-chapter.
+id: references/homeland/runs/0077-segment-chapter-chapter-20
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-20
+status: completed
+inputs:
+  - references/homeland/source/chapter-20
+outputs:
+  - references/homeland/design/scenes/ch20-half-a-cycle
+  - references/homeland/design/scenes/ch20-under-the-stars
+  - references/homeland/design/scenes/ch20-unlike-the-stories
+  - references/homeland/design/scenes/ch20-sparkling-eyes
+  - references/homeland/design/scenes/ch20-a-thousand-suns
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because chapters 18 through 21 were requested together.

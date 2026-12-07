@@ -1,0 +1,38 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch21-a-clean-blow
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch21-a-clean-blow
+status: draft
+beats:
+- id: references/homeland/design/beats/ch21-a-clean-blow#1
+  order: 1
+  paragraph_start: 86
+  paragraph_end: 88
+  beat_type: decision
+  function: Make the edge and the intention the same perfection.
+  participants:
+  - Zaknafein Do'Urden
+  action: Caught in the decision, he hardly hears the stone on the gleaming edge. The weapon has to be perfect, no jags or burrs. The deed has to be done without malice or anger. A clean blow, and he rids himself of the demons of his failures and hides again in the sanctuary of his chambers, his secret world. A clean blow, and he does what he should have done a decade before.
+  information: The decade is his date for the missed act. The emotional cleanness is a requirement he sets beside the edge.
+  emotional_change: The heartfelt decision swallows the sound of the work.
+  tension_change: A private grief becomes a preparation.
+  state_change: The sword is being made for Drizzt's death, on terms he calls merciful.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch21-a-clean-blow#2
+  order: 2
+  paragraph_start: 89
+  paragraph_end: 90
+  beat_type: reflection
+  function: Let the lament ring hollow and leave the choice closed.
+  participants:
+  - Zaknafein Do'Urden
+  action: If only he had found the strength then. How much grief might Drizzt have been spared? How much pain did the Academy give, that the boy is so changed? The words ring hollow in the empty room. They are useless. He has already decided Drizzt is out of reason's reach, a drow warrior with every wicked meaning of the title. If Zak wants any pretense of value in his wretched existence, the choice is gone. This time he cannot stay his sword. He has to kill Drizzt.
+  information: The Academy is the cause he gives for the change, and he dismisses the cause as too late to matter. The staying of the sword is his phrase for the mercy he is ending.
+  emotional_change: Lament collapses into a hollow that does not reopen the decision.
+  tension_change: A question about the past ends on a necessity.
+  state_change: The sword will not be stayed. Drizzt is the required death.
+  related_beats:
+  - references/homeland/design/beats/ch21-a-clean-blow#1
+  confidence: observed

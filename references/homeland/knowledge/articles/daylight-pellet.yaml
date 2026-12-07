@@ -1,0 +1,25 @@
+# Knowledge article. Daylight pellet.
+id: references/homeland/knowledge/articles/daylight-pellet
+type: article
+work: references/homeland/work
+subtype: artifact
+title: Daylight pellet
+status: draft
+facts:
+- statement: Zak carries small ceramic spheres for the DeVir clerics. One breaks at his feet and releases a pellet as bright as daylight, blinding eyes tuned to darkness.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/daylight-in-the-chapel
+  sources:
+  - references/homeland/source/chapter-01#p81
+  - references/homeland/source/chapter-02#p49-p50
+  - references/homeland/design/scenes/zaknafein-leaves-the-balcony
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: The object in Zaknafein's pouch is a tiny ceramic globe. Drizzt breaks it on the anteroom stone. A pebble inside, enchanted by a light-emanating dweomer, erupts into eyes tuned to darkness. He had shut his own eyes. Vierna's counterspell returns the gloom. This scene does not say the globe is one of the spheres already used against the DeVir clerics.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch29-not-likely
+  sources:
+  - references/homeland/source/chapter-29#p87-p90
+  - references/homeland/design/scenes/ch29-not-likely

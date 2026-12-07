@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-he-keep-the-contact
+type: question
+work: references/homeland/work
+status: draft
+text: Will he keep a contact she has begged him to end?
+events:
+- scene_id: references/homeland/design/scenes/it-was-house
+  state: introduced
+- scene_id: references/homeland/design/scenes/fireball-at-his-own-feet
+  state: resolved

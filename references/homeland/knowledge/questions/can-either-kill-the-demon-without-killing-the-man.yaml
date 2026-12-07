@@ -1,0 +1,14 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-either-kill-the-demon-without-killing-the-man
+type: question
+work: references/homeland/work
+status: draft
+text: Can either of them kill the demon he says is in the other without killing the
+  man?
+events:
+- scene_id: references/homeland/design/scenes/ch25-child-killer
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch25-i-kill-drow
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch25-my-son
+  state: resolved

@@ -1,0 +1,15 @@
+# Relationship established in chapter 4.
+id: references/homeland/knowledge/relationships/malice-and-matron-baenre
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/malice
+- references/homeland/knowledge/bios/characters/matron-baenre
+claim: Baenre summons her, calls her matron of the ninth house, and Malice leaves reading a congratulations and a warning not to become too ambitious. The ninth house is that declaration, not a settled rank.
+confidence: observed
+stance: belief
+learned_in: references/homeland/design/scenes/ninth-house-and-the-warning
+sources:
+- references/homeland/source/chapter-04#p58-p68
+- references/homeland/design/scenes/ninth-house-and-the-warning

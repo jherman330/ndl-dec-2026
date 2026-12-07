@@ -1,0 +1,70 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch11-extension-of-his-rage
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch11-extension-of-his-rage
+status: draft
+beats:
+- id: references/homeland/design/beats/ch11-extension-of-his-rage#1
+  order: 1
+  paragraph_start: 1
+  paragraph_end: 3
+  beat_type: exposition
+  function: Define a drow blade as a present-tense weapon, not a legend.
+  participants:
+  - Zaknafein Do'Urden
+  action: He admires the work. Gray dwarves forged it, Menzoberranzan enchanted it, and Lloth's clerics blessed it. He contrasts that with showpiece swords and hammers and the kind of bard's tale that begins in the days of yore. A drow weapon is locked to killing for as long as it holds an edge.
+  information: The trade and the blessing are the narrator's, seen through the sword he has drawn. The chopped legend is the text's own broken quotation, not a second story.
+  emotional_change: Admiration stays practical. Nothing in the steel is nostalgia.
+  tension_change: The weapon's purpose is stated before the boy is in the room.
+  state_change: The sword is bare and classified as ready to kill.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch11-extension-of-his-rage#2
+  order: 2
+  paragraph_start: 4
+  paragraph_end: 5
+  beat_type: reflection
+  function: Make the same blade his answer to a life and to an unnamed problem.
+  participants:
+  - Zaknafein Do'Urden
+  action: He holds it before his eyes. In his hands it has become an extension of his rage and his answer to an existence he cannot accept. It may also be his answer to another problem that seems to have no resolution.
+  information: The second problem is not defined in these lines.
+  emotional_change: Craft pride narrows into personal necessity.
+  tension_change: A general weapon becomes a decision he has not spoken.
+  state_change: He is treating the sword as a solution, not only as a tool.
+  related_beats:
+  - references/homeland/design/beats/ch11-extension-of-his-rage#1
+  confidence: observed
+- id: references/homeland/design/beats/ch11-extension-of-his-rage#3
+  order: 3
+  paragraph_start: 6
+  paragraph_end: 9
+  beat_type: recognition
+  function: Judge the boy and refuse both hopeful endings.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  action: He enters the hall and watches Drizzt spin attacks at a dummy. The scimitars complement each other so well that he wonders if weapon-play will ever be play for the boy again, and whether this student will soon pass the master. He whispers the question of survival and of a drow warrior's heart, hopes the answer is no, and knows that either way the boy is doomed.
+  information: Drizzt does not hear the whisper. The doom is Zaknafein's conclusion, not a fact the scene proves.
+  emotional_change: Wonder at the skill sours into a hope he does not trust.
+  tension_change: Excellence makes the coming act harder, not optional.
+  state_change: He has framed Drizzt as doomed on both sides of the question.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch11-extension-of-his-rage#4
+  order: 4
+  paragraph_start: 10
+  paragraph_end: 10
+  beat_type: decision
+  function: Commit the body to the unnamed act.
+  participants:
+  - Zaknafein Do'Urden
+  action: He looks at the sword again, knows what he must do, draws its mate, and walks toward Drizzt.
+  information: What he must do remains off the page.
+  emotional_change: The whisper becomes a determined walk.
+  tension_change: The decision is in motion. The student is about to meet it as a bout.
+  state_change: Both weapons are drawn. The approach has started.
+  related_beats:
+  - references/homeland/design/beats/ch11-extension-of-his-rage#3
+  confidence: observed

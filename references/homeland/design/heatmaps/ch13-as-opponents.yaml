@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch13-as-opponents
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch13-as-opponents
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-13#p39-p45
+    rationale: One refusal. He walks, is followed, and walks again. The reader gets a single clear turn on the way into the cavern.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-13#p39-p45
+    rationale: Walking and a turn of the body. No blows. The melee has not started.
+  - dimension: dramatic_tension
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-13#p41-p45
+    rationale: A partnership is wanted and refused, and any meeting is declared a fight. A want is visibly opposed. The cost is still ahead.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-13#p41-p45
+    rationale: A snarl and a cold finality. The anger is controlled, and it is what ends the pursuit.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-13#p43-p45
+    rationale: He will not rejoin on a promise of reform, and he judges the offer of second rank to be false. An intention from the barracks holds and becomes a rule for the day.
+  - dimension: character_revelation
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-13#p42-p45
+    rationale: The friendly offer is one new reading of how Kelnozz approaches, and the cold refusal shows a boy who will not spend the wariness he paid for last year.
+  - dimension: worldbuilding
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-13#p44-p45
+    rationale: Second rank is called an honor. Almost no new rule, place, or history. The reader already knows the tunnel and the boy.
+  - dimension: mystery_and_intrigue
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-13#p39-p45
+    rationale: No puzzle. The deceit is remembered in the open. The reader is not asked to guess the answer.
+  - dimension: stakes
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-13#p39-p45
+    rationale: The partnership that would shape the melee, and the terms of a meeting. A concrete local cost. Not yet the championship.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: medium
+    locator: references/homeland/source/chapter-13#p39-p39
+    rationale: An overly friendly smile. It reads as falseness, not as a lighter beat the reader is meant to enjoy.
+  - dimension: narrative_progression
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-13#p45-p45
+    rationale: He enters the melee alone and has named one enemy. A small move. The fight that would make it matter has not happened.
+objective_metrics:
+  word_count: 244
+  dialogue_ratio_estimate: 0.7
+  beat_count: 2

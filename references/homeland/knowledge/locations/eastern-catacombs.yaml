@@ -1,0 +1,15 @@
+# Knowledge article. The eastern end, the tunnels, and the chasm under the driders.
+id: references/homeland/knowledge/locations/eastern-catacombs
+type: article
+work: references/homeland/work
+subtype: location
+title: Eastern catacombs
+status: draft
+facts:
+- statement: They cross to the eastern end, opposite the wall of the house. The house name on that wall is damaged in the source, and the reading that remains is Do'Urden, not a second house. Three tunnels, glowing scorpion statues, the smallest. An hour. She knows the catacombs. He loses the way back. A low arch opens on a ledge and a wide chasm. She levitates them to the floor. Mist hugs the stone. A masking spell hides the pair. The return path is already gone from his memory.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch16-behold-a-drider
+  sources:
+  - references/homeland/source/chapter-16#p67-p74
+  - references/homeland/design/scenes/ch16-behold-a-drider

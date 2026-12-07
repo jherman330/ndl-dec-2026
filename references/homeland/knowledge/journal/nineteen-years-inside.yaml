@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/nineteen-years-inside
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/nineteen-years-inside
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: In nineteen years he has never walked beyond the adamantite fence. The balcony was the outside. He leaves on foot behind Malice's disk. The guilty house is not named.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-09#p83-p89
+  domain: locations
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: His private forecast is a failed raid and a council that wants every noble to feel the weight of justice. That lesson is not told to Drizzt.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-09#p86
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She leads on a blue disk. Matron mothers rarely walk the city. Vierna and Dinin have gone with another group because of Academy duty. The march is northwest, toward the guilty house.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-09#p87-p90
+  domain: locations

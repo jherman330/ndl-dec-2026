@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 14 patrol. Presence, not quality.
+id: references/homeland/design/heatmaps/ch14-practice-patrols
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch14-practice-patrols
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-14#p1-p21
+    rationale: Three months of empty drills sit in the opening, then the day turns on a heat glow, a named monster, a scream, and a sprint. The reader gets one acceleration after a long idle, not a run of equal shocks.
+  - dimension: action_intensity
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-14#p5-p20
+    rationale: One takedown puts a student under crossed blades, and the rest is stealth, signals, and a sprint. The reader feels a brief clash and a stretch of movement without a fight yet.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-14#p10-p21
+    rationale: A missing child, a hearing hunter, and a point man who will not wait press the formation. The master's private willingness to spend him keeps the outcome costly even after the pursuit starts.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-14#p17-p21
+    rationale: Readiness is the long note. Revulsion and the anger in his lavender eyes are the change that throws him down the tunnel, so one feeling redirects the scene without owning all of it.
+  - dimension: character_development
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-14#p19-p21
+    rationale: He chooses the scream over the battle order, and Hatch'net chooses the lesson of a possible death. Both are shifts of intention. Neither rewrites who they are beyond this hunt.
+  - dimension: character_revelation
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-14#p19-p21
+    rationale: The sprint is one new reading of a student who will not wait for the order, and the master's private count of a useful death is a new reading of the lesson.
+  - dimension: worldbuilding
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-14#p3-p15
+    rationale: Class losses, the cave fisher, the silent code, and the hook horror's hearing and bone armor tell the reader how this patrol is allowed to fight. The rules serve the hunt rather than replacing it.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-14#p5-p12
+    rationale: The heat source and the kind of monster are opened and answered inside the scene. The reader is left with the scream, not with a secret that organizes the patrol.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-14#p10-p21
+    rationale: A child called a Baenre princess is in the tunnels, and the master is already counting Drizzt as expendable instruction. Life is close and not yet under a claw.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-14#p3-p3
+    rationale: The dagger in the bunk, called a natural cause, is one grim joke in a silent chapter opening. It lightens nothing that follows.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-14#p17-p21
+    rationale: Uneventful practice becomes a real hunt he will not run by the book. One Academy thread moves. The birth night and the house are still unopened.
+objective_metrics:
+  word_count: 1002
+  dialogue_ratio_estimate: 0.22
+  beat_count: 3

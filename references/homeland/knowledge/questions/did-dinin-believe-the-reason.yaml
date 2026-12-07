@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/did-dinin-believe-the-reason
+type: question
+work: references/homeland/work
+status: draft
+text: Did Dinin believe the reason, or only the fact that his brother did not flinch?
+events:
+- scene_id: references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+  state: partially_answered

@@ -32,6 +32,11 @@ scores:
   confidence: high
   locator: references/homeland/source/chapter-03#p100-p106
   rationale: Alton invents a survival that erases him. That is a new tactic, not yet a purpose.
+- dimension: character_revelation
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-03#p77-p92
+  rationale: Masoj is no longer the boy who happened to be holding a broom. He is a Hun'ett prince who has planned this murder because the master meant to keep him out of Sorcere. Alton becomes someone who will burn his own name to stay alive.
 - dimension: worldbuilding
   value: 6
   confidence: high

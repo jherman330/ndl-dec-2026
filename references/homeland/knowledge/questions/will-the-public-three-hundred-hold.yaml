@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-public-three-hundred-hold
+type: question
+work: references/homeland/work
+status: draft
+text: Will the public three hundred be the number anyone else is required to use?
+events:
+- scene_id: references/homeland/design/scenes/three-hundred-or-three-hundred-fifty
+  state: introduced

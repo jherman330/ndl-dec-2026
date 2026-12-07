@@ -1,0 +1,16 @@
+# Checkpoint for chapter-15 / analyze-scene.
+id: references/homeland/runs/0058-analyze-scene-chapter-15
+type: run
+work: references/homeland/work
+skill: analyze-scene
+target: references/homeland/source/chapter-15
+status: completed
+inputs:
+  - references/homeland/source/chapter-15
+outputs:
+  - references/homeland/design/scenes/ch15-dark-side-of-magic
+  - references/homeland/design/scenes/ch15-guenhwyvar
+  - references/homeland/design/scenes/ch15-panther-claws
+prompt: .cursor/skills/analyze-scene/SKILL.md
+git_commit: none
+next_action: Score the scenes.

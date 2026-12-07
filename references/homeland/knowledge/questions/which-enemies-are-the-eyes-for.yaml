@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/which-enemies-are-the-eyes-for
+type: question
+work: references/homeland/work
+status: draft
+text: Which enemies are the eyes in the Academy actually for?
+events:
+- scene_id: references/homeland/design/scenes/gelroos-hunett
+  state: introduced
+- scene_id: references/homeland/design/scenes/eyes-in-the-academy
+  state: partially_answered

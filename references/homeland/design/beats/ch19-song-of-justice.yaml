@@ -1,0 +1,55 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch19-song-of-justice
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch19-song-of-justice
+status: draft
+beats:
+- id: references/homeland/design/beats/ch19-song-of-justice#1
+  order: 1
+  paragraph_start: 58
+  paragraph_end: 59
+  beat_type: reflection
+  function: Stack the excitement on top of the required belief.
+  participants:
+  - Drizzt Do'Urden
+  action: The last two days agitate him. Palms sweat. His eyes dart, too alert. The loss of the cat does not cancel the excitement. This is the adventure he has wanted, the answer to the truth of his people. In that foreign world are the surface elves, the nightmare that is also the common bond. He will find the glory of battle and take the revenge. Before this, he fought from necessity, in gyms or against unthinking monsters near home. This time the cuts will be carried by deeper feeling, by the honor and the shared courage to strike the oppressors. He has to believe that.
+  information: The foreign world and the oppressors are the story he is requiring. The monsters near home are the contrast he uses.
+  emotional_change: Disappointment and excitement occupy the same days. The belief is a task.
+  tension_change: A drilled plan becomes a personal stake.
+  state_change: He has described the fight he needs the raid to be.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch19-song-of-justice#2
+  order: 2
+  paragraph_start: 60
+  paragraph_end: 63
+  beat_type: decision
+  function: Dismiss the question of hope.
+  participants:
+  - Drizzt Do'Urden
+  action: The night before, he lies on the cot and moves the scimitars through a slow dance above him. He tells the blades that this time their ring will sound in the song of justice. He sets them down and turns to sleep, teeth clenched, eyes shining. Belief or hope, the question came once and he dismissed it. A drow warrior has no room for doubts, for brooding, or for the possibility of disappointment.
+  information: The proclamations are his. The dismissal is narrated as complete inside the room he is willing to keep.
+  emotional_change: Marvel at the slow blades hardens into clenched determination.
+  tension_change: The rehearsal ends in a rule.
+  state_change: Doubt is refused a place. He seeks sleep on that refusal.
+  related_beats:
+  - references/homeland/design/beats/ch19-song-of-justice#1
+  confidence: observed
+- id: references/homeland/design/beats/ch19-song-of-justice#3
+  order: 3
+  paragraph_start: 64
+  paragraph_end: 64
+  beat_type: recognition
+  function: Let the leader hear the effort.
+  participants:
+  - Dinin Do'Urden
+  - Drizzt Do'Urden
+  action: From the shadows of the doorway, Dinin studies him. The whisper sounds like a younger brother trying to convince himself of his own words.
+  information: Drizzt does not see the watcher. The irony is Dinin's and the narration's.
+  emotional_change: The shining determination is re-heard as strain.
+  tension_change: A private vow gains a witness who does not enter.
+  state_change: Dinin holds a doubt Drizzt has forbidden himself.
+  related_beats:
+  - references/homeland/design/beats/ch19-song-of-justice#2
+  confidence: observed

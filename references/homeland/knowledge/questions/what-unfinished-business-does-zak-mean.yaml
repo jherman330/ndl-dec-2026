@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-unfinished-business-does-zak-mean
+type: question
+work: references/homeland/work
+status: draft
+text: What unfinished business does Zak mean before the chapel summons arrives?
+events:
+- scene_id: references/homeland/design/scenes/ch24-on-your-life
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch25-my-son
+  state: resolved

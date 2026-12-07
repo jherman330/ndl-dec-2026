@@ -1,0 +1,15 @@
+# Relationship. He will not draw. The play wins this contest. The master is still unnamed on the road.
+id: references/homeland/knowledge/relationships/drizzt-and-guenhwyvar-false-master
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/monsters/guenhwyvar
+claim: Drizzt kneels and leaves the remaining scimitar undrawn. He says Masoj sent the cat to kill him. The cat knocks him down in play. He demands to be led to the master he calls false. That meeting is not on this page. A damaged spelling of the master is not a new person. The sentence that stops on the urges is not finished.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch26-false-master
+sources:
+- references/homeland/source/chapter-26#p57-p75
+- references/homeland/design/scenes/ch26-false-master

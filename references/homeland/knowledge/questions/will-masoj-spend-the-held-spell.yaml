@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-masoj-spend-the-held-spell
+type: question
+work: references/homeland/work
+status: draft
+text: Will Masoj spend the spell he is holding once the cat is out of the way?
+events:
+- scene_id: references/homeland/design/scenes/ch22-summoning-stone
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  state: resolved

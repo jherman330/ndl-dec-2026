@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/orphans-of-house-freth
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/orphans-of-house-freth
+status: draft
+changes:
+- subject: references/homeland/knowledge/factions/house-freth
+  fact: Three young drow, two female and one male, are all that remain of House Freth. The eldest is a cleric just finished at the Academy. Baenre accepts them. They bear the name Baenre. Asked who attacked them, they shout together. Zak calls it rehearsed. The shouted spelling is damaged and is not recorded as its own house.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-09#p104-p111
+  domain: threads
+- subject: references/homeland/knowledge/bios/characters/matron-baenre
+  fact: She proclaims that the guilty house has angered the Spider Queen. Zak whispers that this is only because they failed. The gathering gives Malice room as ninth, one step from the council. That place is the declaration, not a new charter.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-09#p102-p104
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She answers Briza with sixteen high priestesses, and the line stops there. It is not repaired. She doubts Baenre will also take the soldiers. Too much power and Lloth would take exception, by her inference. Common soldiers from a near-erasure are normally bid out. She means to watch for the auction. No purchase is made.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-09#p115-p119
+  domain: knowledge
+- subject: references/homeland/knowledge/locations/menzoberranzan
+  fact: More than a thousand nobles wait. Baenre and the other seven ruling matrons are at their head. The three schools surround the compound.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-09#p101-p102
+  domain: locations

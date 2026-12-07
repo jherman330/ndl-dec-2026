@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-matron-mistress-notice
+type: question
+work: references/homeland/work
+status: draft
+text: Will the Matron Mistress notice the fraud before the search ends?
+events:
+- scene_id: references/homeland/design/scenes/seven-centuries-of-searching
+  state: introduced

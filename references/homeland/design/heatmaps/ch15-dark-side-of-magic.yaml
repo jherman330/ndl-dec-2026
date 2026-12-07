@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 15 tutelage. Presence, not quality.
+id: references/homeland/design/heatmaps/ch15-dark-side-of-magic
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch15-dark-side-of-magic
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-15#p1-p18
+    rationale: A barbed greeting moves, and then six months compress into skill, resistance, and an order. The reader crosses a half year without a second played scene, so the motion is a summary rather than successive turns.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-15#p4-p16
+    rationale: No blow lands. Weapons are an argument and a tingling sword in the hand. The reader is in a school, not a fight.
+  - dimension: dramatic_tension
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-15#p17-p18
+    rationale: Masoj wants a rival removed and is forbidden to hint at the war. A want is visibly opposed by his mother. The cost stays postponed, which keeps the pressure at a contest rather than a stroke.
+  - dimension: emotional_intensity
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-15#p3-p12
+    rationale: Embarrassment and a shrugged rivalry are recognizable and do not take the consequences. Zak's remembered contempt does more work than any feeling played in the room.
+  - dimension: character_development
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-15#p13-p18
+    rationale: Drizzt confirms the sword. Masoj confirms he will obey. The intentions are shown and not shifted. The rivalry is set in place for later.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-15#p17-p18
+    rationale: The best months of the Academy are reread as a scouting leash, and Masoj's unused chances to kill are a new reading of a tutor who already thinks the blow prudent.
+  - dimension: worldbuilding
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-15#p7-p15
+    rationale: Thirty years against ten, Narbondel, faerie fire, innate darkness and flame, and drow resistance to magic are the lesson's actual content. Teaching the world's magic order is most of what the half year gives the reader.
+  - dimension: mystery_and_intrigue
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-15#p17-p18
+    rationale: Drizzt feels a future conflict and does not know the house has planned one. The reader is handed the scouting order he is not allowed to hear. Withholding is half the scene, not all of it.
+  - dimension: stakes
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-15#p17-p18
+    rationale: His life is the prudent kill Masoj does not take, and the houses' war is the reason. Both are concrete and neither is this hour's stroke.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-15#p11-p12
+    rationale: The lesser-talent insult and his gracious silence are dry. They do not become a lighter beat the reader can rest on.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-15#p17-p18
+    rationale: Hun'ett's approach to Do'Urden acquires a scout inside the Academy year. One war thread moves into the school and is ordered not to fire.
+objective_metrics:
+  word_count: 872
+  dialogue_ratio_estimate: 0.35
+  beat_count: 3

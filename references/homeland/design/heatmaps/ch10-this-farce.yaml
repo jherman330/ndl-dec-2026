@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch10-this-farce
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch10-this-farce
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-10#p1-p24
+    rationale: A clearance, a family history, a decision, and a spell. The reader moves from an empty house to a disguised body walking, with the history as the dwell between those turns.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-10#p20-p24
+    rationale: The body changes under a spell and a chest walks. No blow lands. The reader feels preparation, not a fight.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-10#p13-p23
+    rationale: Innocence is to be stolen or the boy is to be given to Lloth, and the slave is already dead in the promise. The pressure is a plan the victim has not met yet.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-10#p16-p22
+    rationale: A growl, a grumble, and a private hate that is also desire. One feeling decides the day's shape, and the slave's happiness sits beside it uninformed.
+  - dimension: character_development
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-10#p16-p19
+    rationale: She refuses the sacrifice and aims the conversion at Zaknafein as well as at the boy. The reader sees an intention lock in, not a new nature.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-10#p6-p19
+    rationale: The farce was built for Zaknafein centuries ago, and converting the boy is also a way to distress him. The reader gets a new reading of why she keeps Drizzt and of what the day's murder is for.
+  - dimension: worldbuilding
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-10#p5-p23
+    rationale: Four centuries, a dead matron, a priestess-school training still unfinished, a walking chest, and a spell that counterfeits a drow. The reader learns the house's old unfinished cruelty in order to understand today's.
+  - dimension: mystery_and_intrigue
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-10#p4-p19
+    rationale: Whether he will break is the question they are building toward. The test once meant for Zaknafein stays undescribed. The reader holds a plot the practice room does not.
+  - dimension: stakes
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-10#p16-p23
+    rationale: A life is already assigned, and a boy's fitness for the house is the public reason. The cost is decided in the anteroom and not yet on a blade.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-10#p17-p21
+    rationale: A complaint that a male is too much trouble, and a comforting tone aimed at a corpse-to-be. The lightness is brief and sour. It makes the kindness worse.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-10#p13-p24
+    rationale: Judging his face at an execution becomes an operation that must finish before the Academy. The reader feels the house move from opinion to a staged murder.
+objective_metrics:
+  word_count: 560
+  dialogue_ratio_estimate: 0.62
+  beat_count: 4

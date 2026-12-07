@@ -1,0 +1,29 @@
+# Creature kind. Hook horrors on the practice patrol.
+id: references/homeland/knowledge/bios/monsters/hook-horror
+type: bio
+work: references/homeland/work
+name: Hook horror
+kind: monster
+monster_scope: kind
+status: draft
+motivation: The five at the bend are toying with a living child when he arrives.
+abilities:
+- They hear better than other Underdark creatures.
+- Bone has to be opened. The first cut has to reach flesh.
+limitations:
+- The shell is too stiff for the ridden one to twist free. Both points through a crack reach the brain.
+facts:
+- statement: The alert's clacking is hook horrors. They hear better than other Underdark creatures. Darkness and darts are set aside. The first cut has to reach flesh through bone. Broken wording in the takedown is not repaired.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-practice-patrols
+  sources:
+  - references/homeland/source/chapter-14#p5-p16
+  - references/homeland/design/scenes/ch14-practice-patrols
+- statement: Five hold the bend, two on the corridor and three in a cul-de-sac with a crying shape. Damaged wording on that shape is not a second child. A clawed foot is already raised. One dies with both points in the brain. Another ends the screams. Rage lets a charger impale itself. Dinin and Berg'inyon help drop the last. The cul-de-sac is clear. One student is dead against the sentries. That student is not named.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-steal-the-child
+  sources:
+  - references/homeland/source/chapter-14#p22-p45
+  - references/homeland/design/scenes/ch14-steal-the-child

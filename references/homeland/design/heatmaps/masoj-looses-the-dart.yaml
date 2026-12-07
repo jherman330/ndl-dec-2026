@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-03#p54-p54
   rationale: The watcher becomes the killer. Why he did it is still ahead.
+- dimension: character_revelation
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-03#p52-p54
+  rationale: The attendant the reader has been treating as the audience is the one who ends the master, and he is pleased. The appetite for the show made a turn possible. It did not make this reading available until the dart.
 - dimension: worldbuilding
   value: 3
   confidence: low

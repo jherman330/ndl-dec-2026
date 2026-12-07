@@ -7,3 +7,7 @@ text: How does the man who keeps that whip also keep this refusal?
 events:
 - scene_id: references/homeland/design/scenes/zaknafein-asks-the-city
   state: introduced
+- scene_id: references/homeland/design/scenes/ch11-to-lose-is-to-die
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch25-no-longer-alone
+  state: partially_answered

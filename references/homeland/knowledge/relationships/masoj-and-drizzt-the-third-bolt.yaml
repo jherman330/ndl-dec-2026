@@ -1,0 +1,15 @@
+# Relationship established in chapter 17. The third bolt, still a want. Later files are unchanged.
+id: references/homeland/knowledge/relationships/masoj-and-drizzt-the-third-bolt
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Weeks of patrol have put them in the same group. Masoj wants a third bolt between the shoulders. Dinin is watching, and the bolt stays a want. A damaged word in the snarl at the cat is not a new name. He whispers for SiNafay to give the kill order soon and wonders if he could win even now. The order is not given. Drizzt is not killed. The chapel, for Drizzt, still prices the drow flesh he has not yet met with the scimitars.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch17-another-enemy-defeated
+sources:
+- references/homeland/source/chapter-17#p102-p115
+- references/homeland/design/scenes/ch17-another-enemy-defeated

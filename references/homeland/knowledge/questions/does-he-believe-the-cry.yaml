@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-he-believe-the-cry
+type: question
+work: references/homeland/work
+status: draft
+text: Does he believe the cry, or only know the moment that requires it?
+events:
+- scene_id: references/homeland/design/scenes/cry-for-a-faerie
+  state: introduced

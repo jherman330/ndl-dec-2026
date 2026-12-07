@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/which-side-is-the-panther-on
+type: question
+work: references/homeland/work
+status: draft
+text: When the chapel's targets replace the scrags, which side is the panther on?
+events:
+- scene_id: references/homeland/design/scenes/ch17-another-enemy-defeated
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch19-i-do
+  state: partially_answered

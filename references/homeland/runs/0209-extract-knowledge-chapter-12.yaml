@@ -1,0 +1,40 @@
+# Checkpoint for Chapter 12 knowledge.
+id: references/homeland/runs/0209-extract-knowledge-chapter-12
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-12
+status: completed
+inputs:
+  - references/homeland/source/chapter-12
+  - references/homeland/design/scenes/ch12-tier-breche
+  - references/homeland/design/scenes/ch12-we-are-the-drow
+  - references/homeland/design/scenes/ch12-edge-leaving-my-hands
+  - references/homeland/design/scenes/ch12-only-one-victor
+  - references/homeland/design/scenes/ch12-it-is-our-way
+outputs:
+  - references/homeland/knowledge/bios/characters/kelnozz
+  - references/homeland/knowledge/bios/characters/berg-inyon
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/dinin
+  - references/homeland/knowledge/bios/characters/hatchnet
+  - references/homeland/knowledge/articles/grand-melee
+  - references/homeland/knowledge/factions/house-kenafin
+  - references/homeland/knowledge/factions/house-baenre
+  - references/homeland/knowledge/articles/surface-elves
+  - references/homeland/knowledge/articles/duergar
+  - references/homeland/knowledge/articles/lloth
+  - references/homeland/knowledge/articles/drow-innate-power
+  - references/homeland/knowledge/locations/tier-breche
+  - references/homeland/knowledge/locations/menzoberranzan
+  - references/homeland/knowledge/locations/narbondel
+  - references/homeland/knowledge/relationships/drizzt-and-kelnozz
+  - references/homeland/knowledge/relationships/drizzt-and-berg-inyon
+  - references/homeland/knowledge/journal/ch12-tier-breche
+  - references/homeland/knowledge/journal/ch12-we-are-the-drow
+  - references/homeland/knowledge/journal/ch12-edge-leaving-my-hands
+  - references/homeland/knowledge/journal/ch12-only-one-victor
+  - references/homeland/knowledge/journal/ch12-it-is-our-way
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

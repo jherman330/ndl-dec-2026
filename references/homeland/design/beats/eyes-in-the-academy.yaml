@@ -1,0 +1,57 @@
+# Beats for one scene.
+id: references/homeland/design/beats/eyes-in-the-academy
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/eyes-in-the-academy
+status: draft
+beats:
+- id: references/homeland/design/beats/eyes-in-the-academy#1
+  order: 1
+  paragraph_start: 57
+  paragraph_end: 66
+  beat_type: exposition
+  function: Convert a buffoon into a legal pretext.
+  participants:
+  - Masoj Hun'ett
+  - Matron SiNafay Hun'ett
+  action: He says Alton might harm Hun'ett. She counts the survival and nineteen years of the ruse as resource at least. He rubs the eyebrow that never grew back and grants the luck. She stops him so the next words will be understood. Alton gives her eyes where she needs them. A noble's claim, whispered into the proper ears, might let the council look away if one house took revenge. The great houses will not move for a kill almost twenty years old, nearly perfect, and an open charge would hit Hun'ett instead. A male, she says, does not grasp the hierarchy.
+  information: Nineteen years is her number in this conversation. The clean kill and the rebound of an open charge are her reading of the law.
+  emotional_change: Contempt is answered with a use.
+  tension_change: A liability is redescribed as a right of accusation.
+  state_change: The pretext is explained. The public charge is refused.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/eyes-in-the-academy#2
+  order: 2
+  paragraph_start: 67
+  paragraph_end: 75
+  beat_type: reveal
+  function: Show her why a lesser house is worth the risk.
+  participants:
+  - Matron SiNafay Hun'ett
+  - Masoj Hun'ett
+  action: He asks why lose people to destroy a lesser house. She says DeVir thought that way about Do'Urden. Lower houses must be watched with the higher. The great houses should watch Daermon N'a'shezbaernon, ninth, known as Do'Urden. She lists a master and a mistress in the Academy, three high priestesses with a fourth nearing, and the rarity of four. The legions are more than three hundred fifty, trained by Zaknafein, whose name Masoj already hears in Sorcere. She tells him to feel the weight of the mission. Another Do'Urden, the student Drizzt, will begin soon. The few who have seen him train say he will match Zaknafein. That should not be allowed.
+  information: The formal name, the priestess count, and the soldier figure are her briefing. The soldier figure is not reconciled here with any earlier count from Malice's mouth. The mission's adjective is damaged and paraphrased as weight.
+  emotional_change: His puzzlement becomes eagerness when the boy is named.
+  tension_change: A history lesson becomes a living fighter.
+  state_change: Do'Urden is the target. Drizzt is the new reason.
+  related_beats:
+  - references/homeland/design/beats/eyes-in-the-academy#1
+  confidence: inferred
+- id: references/homeland/design/beats/eyes-in-the-academy#3
+  order: 3
+  paragraph_start: 76
+  paragraph_end: 82
+  beat_type: decision
+  function: Defer the kill and keep a way to disown Alton.
+  participants:
+  - Masoj Hun'ett
+  - Matron SiNafay Hun'ett
+  action: He asks if he should kill the boy. Not yet. He is to learn every motive, and be ready if the time comes. He asks what happens if Alton strikes early and the city calls Hun'ett the perpetrator. She says an error committed in Gelroos's guise will be exposed. Alton becomes an unhoused rogue with an executioner on every side. Masoj is eased. She has known the risk since she accepted Alton. The gain, eliminating a growing Do'Urden, is the bait. Failure is not abstract. Earlier this night a lesser house struck a rival and, if rumor holds, failed. The morning will likely make an example. She has seen that justice. She is not allowed to remember the aggressors' names. None of their members survived.
+  information: The kill is explicitly postponed. The exposure plan is her safety. The night's raid is rumor plus her experience of the penalty.
+  emotional_change: Eagerness for a murder becomes a student's assignment. Her confidence includes the memory of erasures.
+  tension_change: A private plot is measured against a public doom.
+  state_change: Masoj has his orders. Alton is expendable. The morning's example is anticipated.
+  related_beats:
+  - references/homeland/design/beats/eyes-in-the-academy#2
+  confidence: observed

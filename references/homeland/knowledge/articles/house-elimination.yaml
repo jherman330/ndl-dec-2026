@@ -1,0 +1,117 @@
+# Knowledge article. House elimination.
+id: references/homeland/knowledge/articles/house-elimination
+type: article
+work: references/homeland/work
+subtype: culture
+title: House elimination
+status: draft
+facts:
+- statement: A house may rise by eliminating another. Every noble of the victim house must die quickly and quietly. One survivor who accuses the attacker dooms the attacker.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/march-on-house-devir
+  sources:
+  - references/homeland/source/chapter-02#p2
+  - references/homeland/design/scenes/march-on-house-devir
+- statement: A perfect raid is secretly applauded, including by the council of the eight ruling matrons, and then never discussed. Witnesses are expected not to name the attacker. Darkness globes perform the required show of secrecy.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/the-fence-comes-down
+  sources:
+  - references/homeland/source/chapter-02#p3
+  - references/homeland/source/chapter-02#p16-p17
+  - references/homeland/design/scenes/march-on-house-devir
+- statement: A false accusation is a crime on par with murder. An accusation thirty years old cannot be discussed as a punishment. A house that carried an elimination through to perfection deserves compliments. Baenre applies that rule to House DeVir, then the council agrees the day of the charge never happened.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p67
+  - references/homeland/source/chapter-18#p74
+  - references/homeland/source/chapter-18#p97
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: SiNafay says a survivor of the attacked family holds a right, and that House Hun'ett is bound to it. The noun of that right is broken across a line and is not repaired into a clean legal name.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p89-p91
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: The Faceless One withholds the attacking house because of the mirror and raises a spell that does not land. Alton stays alive and still does not have the name. The master's claim that everyone else is dead is not a death this scene shows.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/house-devir-is-no-more
+  sources:
+  - references/homeland/source/chapter-03#p46-p51
+  - references/homeland/design/scenes/house-devir-is-no-more
+- statement: Malice says every house knows of the attack, and that the open question is whether the evidence forces the council.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/the-baenre-disk
+  sources:
+  - references/homeland/source/chapter-04#p8
+  - references/homeland/design/scenes/the-baenre-disk
+- statement: By drow reckoning a fallen house is answered as if it never existed. Malice uses that answer for House DeVir.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ninth-house-and-the-warning
+  sources:
+  - references/homeland/source/chapter-04#p56-p57
+  - references/homeland/design/scenes/ninth-house-and-the-warning
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: Proof enough for a united council is the only safe accusation. A discovered botched raid is extinguished. A clean kill makes the accuser the likely victim. Public embarrassment turns the wheels of justice. Only Lloth's clerics are supposed to deal with the dead.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/no-cleric-at-my-call
+  sources:
+  - references/homeland/source/chapter-07#p16-p18
+  - references/homeland/design/scenes/no-cleric-at-my-call
+- statement: No witnesses may survive, or the ruling council answers. Onlookers are not witnesses. Only the defending nobles may accuse, and only if any are left.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/onlookers-not-witnesses
+  sources:
+  - references/homeland/source/chapter-09#p8-p12
+  - references/homeland/design/scenes/onlookers-not-witnesses
+- statement: An open charge for a kill almost twenty years old, and nearly perfect, would bring the great houses down on the accuser's house. Whispered into the proper ears, a survivor's claim might let the council look away if one house took revenge. SiNafay says a male does not grasp the hierarchy. A damaged letter in that verb is not a different claim.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/eyes-in-the-academy
+  sources:
+  - references/homeland/source/chapter-09#p62-p66
+  - references/homeland/design/scenes/eyes-in-the-academy
+- statement: Where the page is readable, the house the Academy destroys is Teken'duis. Earlier spellings are damaged and are not other houses. One son is shown killed. The house is left molten. She is not allowed to remember the names of earlier failed aggressors, and those names are not invented.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/drow-justice
+  sources:
+  - references/homeland/source/chapter-09#p81-p82
+  - references/homeland/source/chapter-09#p122
+  - references/homeland/source/chapter-09#p128-p131
+  - references/homeland/design/scenes/drow-justice
+
+# Appended from chapter 13. Existing claims above are unchanged.
+- statement: Masoj points at House DeVir's fall as perfectly executed, with no obvious trail, while he is withholding SiNafay's plan. He starts a sentence about nobles resting easier and stops. The next victim is not named. The war is not begun.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch13-you-will-not-harm-him
+  sources:
+  - references/homeland/source/chapter-13#p31-p34
+  - references/homeland/design/scenes/ch13-you-will-not-harm-him
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: Vierna boasts one of the finest eliminations, with no witness left alive. That boast is hers. In the city's eyes a perfect deed never happened. Drizzt says the house still ceased to exist. Dinin's last word is that it never happened. This scene does not replay the raid.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch14-it-never-happened
+  sources:
+  - references/homeland/source/chapter-14#p85-p126
+  - references/homeland/design/scenes/ch14-it-never-happened
+- statement: Briza says conspiracy without action is no crime. Exposure is closed. The climb Malice names has chosen no bodies. Ninth stays a declaration.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch17-ninth-house
+  sources:
+  - references/homeland/source/chapter-17#p61-p70
+  - references/homeland/design/scenes/ch17-ninth-house

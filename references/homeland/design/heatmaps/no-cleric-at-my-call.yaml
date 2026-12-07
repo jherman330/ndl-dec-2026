@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/no-cleric-at-my-call
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/no-cleric-at-my-call
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-07#p6-p18
+    rationale: An argument, a remembered disaster, and a long account of the city's silence. The reader advances through information more than through turns.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-07#p7-p13
+    rationale: They sit. The ice devil is a memory. The reader is in a briefing, with a figurine touched in a pocket.
+  - dimension: dramatic_tension
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-07#p10-p16
+    rationale: A want, the house's name, is opposed by the law and by the last summoning. The reader feels the pressure as a risk they have not started paying yet.
+  - dimension: emotional_intensity
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-07#p10-p14
+    rationale: Contempt, a flinch, and a private dread. One feeling colors the consent and does not run the scene.
+  - dimension: character_development
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-07#p6-p15
+    rationale: He is the same hunter, changing methods. The reader does not see a new intention, only a new tool.
+  - dimension: character_revelation
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-07#p6-p16
+    rationale: The method is new. The reading is the dependence. Alton has let sixteen years of contempt pass because Masoj is the only tie, and Masoj's hand is already on the cat.
+  - dimension: worldbuilding
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-07#p8-p18
+    rationale: Who owns the dead, what a clean raid may not be called, and what a botched raid costs. Teaching that law is most of what the scene does for the reader.
+  - dimension: mystery_and_intrigue
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-07#p15-p16
+    rationale: The perpetrating house is the withheld name. The scene exists to show why the city keeps it.
+  - dimension: stakes
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-07#p16-p18
+    rationale: A whip for an accuser, and another wrecked room if the rite fails. The cost is real and still prospective.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-07#p5-p9
+    rationale: A whisper about true masters, and the sarcastic offer of another devil. The lightness is thin and sour.
+  - dimension: narrative_progression
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-07#p18-p18
+    rationale: The search turns from devils to a surface book. One thread moves. The name does not.
+objective_metrics:
+  word_count: 826
+  dialogue_ratio_estimate: 0.22
+  beat_count: 3

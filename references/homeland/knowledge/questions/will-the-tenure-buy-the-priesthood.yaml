@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-tenure-buy-the-priesthood
+type: question
+work: references/homeland/work
+status: draft
+text: Will finishing the tenure actually buy the high priesthood?
+events:
+- scene_id: references/homeland/design/scenes/five-years-of-weaning
+  state: introduced
+- scene_id: references/homeland/design/scenes/a-child-of-his-loins
+  state: resolved

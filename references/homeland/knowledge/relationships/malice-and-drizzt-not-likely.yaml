@@ -1,0 +1,15 @@
+# Relationship. Not likely. She wants him dead. The spelling Dmzt is not normalized.
+id: references/homeland/knowledge/relationships/malice-and-drizzt-not-likely
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/malice
+- references/homeland/knowledge/bios/characters/drizzt
+claim: He answers Not likely and drops her title. He calls her rules and the spider she claims as a deity a lie, and he breaks the light globe from Zaknafein's pouch. She wants him dead. The one already out of the house is spelled Dmzt. That spelling is not normalized and is not a second person. No pursuit catches him in this scene. The garbled contii1ued is not restored.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch29-not-likely
+sources:
+- references/homeland/source/chapter-29#p74-p92
+- references/homeland/design/scenes/ch29-not-likely

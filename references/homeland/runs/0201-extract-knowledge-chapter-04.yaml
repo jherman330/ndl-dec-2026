@@ -1,0 +1,37 @@
+# Checkpoint for Chapter 4 knowledge.
+id: references/homeland/runs/0201-extract-knowledge-chapter-04
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-04
+status: completed
+inputs:
+  - references/homeland/source/chapter-04
+outputs:
+  - references/homeland/knowledge/bios/characters/gomph
+  - references/homeland/knowledge/bios/characters/triel
+  - references/homeland/knowledge/bios/monsters/methil
+  - references/homeland/knowledge/bios/characters/malice
+  - references/homeland/knowledge/bios/characters/matron-baenre
+  - references/homeland/knowledge/bios/characters/rizzen
+  - references/homeland/knowledge/bios/characters/zaknafein
+  - references/homeland/knowledge/bios/characters/briza
+  - references/homeland/knowledge/factions/house-baenre
+  - references/homeland/knowledge/factions/house-do-urden
+  - references/homeland/knowledge/factions/house-devir
+  - references/homeland/knowledge/articles/lloth
+  - references/homeland/knowledge/articles/house-elimination
+  - references/homeland/knowledge/locations/menzoberranzan
+  - references/homeland/knowledge/locations/narbondel
+  - references/homeland/knowledge/relationships/malice-and-matron-baenre
+  - references/homeland/knowledge/relationships/baenre-and-gomph
+  - references/homeland/knowledge/relationships/baenre-and-triel
+  - references/homeland/knowledge/relationships/baenre-and-methil
+  - references/homeland/knowledge/journal/the-baenre-disk
+  - references/homeland/knowledge/journal/the-road-to-house-baenre
+  - references/homeland/knowledge/journal/methil-in-the-chapel
+  - references/homeland/knowledge/journal/three-hundred-or-three-hundred-fifty
+  - references/homeland/knowledge/journal/ninth-house-and-the-warning
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

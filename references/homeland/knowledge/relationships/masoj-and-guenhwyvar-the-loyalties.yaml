@@ -1,0 +1,15 @@
+# Relationship established in chapter 17. The loyalties snarl. The hours file is unchanged.
+id: references/homeland/knowledge/relationships/masoj-and-guenhwyvar-the-loyalties
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/monsters/guenhwyvar
+claim: He calls the cat to his side after the peninsula. It manages a brush along Drizzt's leg as it obeys. He snarls that it learn its loyalties. A damaged word in that snarl is not a new name. He wants the cat guarding him from enemies and from friends. He throws the figurine down and orders the cat gone. The cat is dismissed, not killed. This chapter names that home the Astral Plane.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch17-another-enemy-defeated
+sources:
+- references/homeland/source/chapter-17#p102-p109
+- references/homeland/design/scenes/ch17-another-enemy-defeated

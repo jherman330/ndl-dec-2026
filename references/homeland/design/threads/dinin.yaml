@@ -1,0 +1,42 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/dinin
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Dinin becomes elderboy
+status: draft
+summary: He delays one death and then kills his brother for elderboy, and Zak stops his sword at the throat.
+setup_id: references/homeland/design/scenes/bargain-with-the-faceless-one
+payoff_id: references/homeland/design/scenes/ch24-on-your-life
+scene_ids:
+- references/homeland/design/scenes/bargain-with-the-faceless-one
+- references/homeland/design/scenes/dinin-kills-nalfein
+- references/homeland/design/scenes/cleanup-of-house-devir
+- references/homeland/design/scenes/ch13-eyeing-the-title
+- references/homeland/design/scenes/ch18-eyes-and-ears
+- references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+- references/homeland/design/scenes/ch24-on-your-life
+bio_ids:
+- references/homeland/knowledge/bios/characters/dinin
+steps:
+- scene_id: references/homeland/design/scenes/bargain-with-the-faceless-one
+  statement: He delays Alton DeVir's death until Narbondel nears its zenith and wants Alton to die without hope.
+  stance: intention
+- scene_id: references/homeland/design/scenes/dinin-kills-nalfein
+  statement: He kills Nalfein by turning him with a false alert, then names himself elderboy.
+  stance: fact
+- scene_id: references/homeland/design/scenes/cleanup-of-house-devir
+  statement: He tells Zaknafein that a DeVir soldier killed Nalfein.
+  stance: belief
+- scene_id: references/homeland/design/scenes/ch13-eyeing-the-title
+  statement: Pride in the compliments becomes wariness. He is elderboy because he eliminated Nalfein. The knife, the meld, and the chapel are not retold. He fears Drizzt is eyeing, perhaps, the title. The perhaps keeps that eyeing as his fear, not as Drizzt's declared intent.
+  stance: belief
+- scene_id: references/homeland/design/scenes/ch18-eyes-and-ears
+  statement: He has resigned from the Academy. Alton already knew. Vierna treats the resignations as one withdrawal. SiNafay agrees Do'Urden planted him in the patrol with Drizzt and Masoj.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+  statement: He calls the survival luck, returns the scimitars, and orders the two paralyzed gnomes finished. Svirfnebli do not make good slaves. The print Dillin is him, not a second brother. One gnome dies. For Belwar he prices the life at the hands and wants the screams. The scream does not come. He does not trust the motive. He does not slaughter Belwar.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch24-on-your-life
+  statement: On the corridor the victory does not buy him the conversation. Zak stops the sword before it clears, on his life. He says Malice will hear of it and leaves on the word hero. He is not killed.
+  stance: fact

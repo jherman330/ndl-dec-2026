@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch21-a-clean-blow
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch21-a-clean-blow
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-21#p86-p90
+    rationale: A stone on an edge, a lament, and a closed choice. The reader dwells with a decision that is already made.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-21#p86-p87
+    rationale: The rise from a motionless bed is the whetstone. A hand perfects an edge. There is no opponent in the room.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-21#p87-p90
+    rationale: The blow has to be clean of anger, and staying the sword would cost the last value he claims. The outcome presses even though the boy is absent.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-21#p86-p90
+    rationale: A heartfelt decision swallows the scrape, and the lament rings hollow. Feeling is the reason the stroke is required and the reason it hurts.
+  - dimension: character_development
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-21#p88-p90
+    rationale: He ends the mercy he has been regretting since the corridor. The boy is declared past reason, and the sword will not be stayed.
+  - dimension: character_revelation
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-21#p88-p90
+    rationale: The corridor left him unable to say whether the skipped mercy was for the boy or for himself. The empty room revises that pause. The lament fails, the boy is past reason, and this time the sword will not be stayed.
+  - dimension: worldbuilding
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-21#p87-p88
+    rationale: A clean edge and a private sanctuary. The reader already knows the weapon master. The room adds a standard for the blow, not a new law of the city.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-21#p89-p90
+    rationale: The drop from the untold DeVir story and the unmeasured goddess is a closed choice. How much of the decade is one memory stays faintly open, and it does not drive the scene.
+  - dimension: stakes
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-21#p88-p90
+    rationale: Drizzt's life, and the pretense that Zak's own life still has value, are the price of staying the sword. The cost is named as necessity.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-21#p86-p90
+    rationale: The drop from the muttered sarcasm is an empty room. Nothing in the lament plays.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-21#p88-p90
+    rationale: The gym now has two killings appointed. The reader leaves the chapter with the reunion armed from both sides.
+objective_metrics:
+  word_count: 202
+  dialogue_ratio_estimate: 0.2
+  beat_count: 2

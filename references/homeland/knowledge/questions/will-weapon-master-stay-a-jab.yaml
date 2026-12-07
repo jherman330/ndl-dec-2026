@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-weapon-master-stay-a-jab
+type: question
+work: references/homeland/work
+status: draft
+text: Will "weapon master" stay a jab, or a station Zak can lose?
+events:
+- scene_id: references/homeland/design/scenes/two-hands
+  state: introduced

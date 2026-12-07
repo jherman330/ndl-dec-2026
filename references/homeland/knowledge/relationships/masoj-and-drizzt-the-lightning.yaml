@@ -1,0 +1,16 @@
+# Relationship. The lightning lands, and the elemental stops the finish.
+id: references/homeland/knowledge/relationships/masoj-and-drizzt-the-lightning
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Invisible, he lets the elemental do the work, then spends a lightning bolt on Drizzt while the monster is nearly beaten. Drizzt survives. The stone hand pulls Masoj in, and the narration says Drizzt's enemy saved his life. Masoj explains the gate in order to deflect the suspicion that the bolt was aimed at Drizzt. The suspicion is his to name. Drizzt is not killed. A printed Masoi is not a second person.
+confidence: inferred
+stance: fact
+learned_in: references/homeland/design/scenes/ch22-enemy-saved-his-life
+sources:
+- references/homeland/source/chapter-22#p47-p51
+- references/homeland/source/chapter-22#p73-p87
+- references/homeland/design/scenes/ch22-enemy-saved-his-life

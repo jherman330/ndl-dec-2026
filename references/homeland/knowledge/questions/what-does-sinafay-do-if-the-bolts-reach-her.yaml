@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-sinafay-do-if-the-bolts-reach-her
+type: question
+work: references/homeland/work
+status: draft
+text: What does SiNafay do if those bolts reach her after all?
+events:
+- scene_id: references/homeland/design/scenes/ch15-guenhwyvar
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch15-panther-claws
+  state: partially_answered

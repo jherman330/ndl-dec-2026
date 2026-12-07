@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch28-your-lives
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch28-your-lives
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He will not betray House Do'Urden. He damns both houses and prices the exit at their lives, the figurine, his own absence from the battle, and the weapon master's absence. The sentence that names Zaknafein is cut off and is not finished. The laugh he gets has a trace of nervousness.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-28#p26-p38
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He stops Alton's wand and asks if Drizzt will betray his family. He then refuses every term. The cat is his, by his scream. Drizzt is dead, he says, and House Do'Urden's weapon master will follow him to the grave. Neither death is done in this paragraph. No spell is cast yet.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-28#p26-p39
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: He laughs that Drizzt is in no position to bargain and draws the slender wand Matron SiNafay gave him. Masoj cuts him short. Alton sneers that corpses do not fight. The sneer is not a body.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-28#p26-p38
+  domain: knowledge

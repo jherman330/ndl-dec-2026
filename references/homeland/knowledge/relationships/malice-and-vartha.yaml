@@ -1,0 +1,15 @@
+# Relationship established in chapter 10.
+id: references/homeland/knowledge/relationships/malice-and-vartha
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/malice
+- references/homeland/knowledge/bios/characters/vartha
+claim: Malice says Vartha was her mother, and that Vartha's death dropped the test that was to be used on Zaknafein. This chapter does not show that death. Nalfein and Briza became nobles then. Malice had not passed her first century.
+confidence: inferred
+stance: fact
+learned_in: references/homeland/design/scenes/ch10-this-farce
+sources:
+- references/homeland/source/chapter-10#p4-p12
+- references/homeland/design/scenes/ch10-this-farce

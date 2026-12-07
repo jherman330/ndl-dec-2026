@@ -1,0 +1,68 @@
+# Observed heatmap for Zak's verdict and the hidden day. Presence, not quality.
+id: references/homeland/design/heatmaps/ch17-two-hands-is-dead
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch17-two-hands-is-dead
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-17#p20-p32
+    rationale: The verdict and the dropped sword are one turn. The next day of hiding arrives inside the same paragraph and compresses. The reader does not get a second played scene.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-17#p27-p31
+    rationale: A sword is drawn, considered, and dropped. There is no opponent. The physical act is the collapse, not a fight.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-17#p26-p31
+    rationale: The meaningful act, in his mouth, would have been the boy's death, and he did not do it. That failure presses the passage. The next day avoids the meeting that might have answered it.
+  - dimension: emotional_intensity
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-17#p24-p32
+    rationale: The public bows give way to private grief, which is why feeling rises once the sisters are gone. Shame, the wish to have freed him by the edge, and Drizzt's belief that the light was a lie dominate the span.
+  - dimension: character_development
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-17#p28-p32
+    rationale: Zak decides Two-hands is dead and that his own life missed its one meaningful act. Drizzt files the mentor as a lie. The bond both of them were using is turned off, on false and partial evidence.
+  - dimension: character_revelation
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-17#p26-p32
+    rationale: The reader learns the killing he did not do, and hears Two-hands declared dead, while Drizzt files the mentor as a lie. The bond is sharply revised. The love is still the motive, so the man is not turned into his opposite.
+  - dimension: worldbuilding
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p28-p31
+    rationale: Two-hands, secondboy, and the hands over the face restate a relationship. Almost no new rule of the city is required.
+  - dimension: mystery_and_intrigue
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p20-p24
+    rationale: The reader knows the bow was ambiguous and Zak does not. That gap is one dramatic irony. It is not a secret the scene investigates.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-17#p27-p32
+    rationale: A life he did not take, and a soul he thinks the city now owns, are the personal cost. Identity is what he declares dead. The blade is on the floor, not in the boy.
+  - dimension: humor_and_levity
+    value: 0
+    confidence: high
+    locator: references/homeland/source/chapter-17#p26-p32
+    rationale: The shame and the clang have no irony the reader is invited to enjoy. The drider-food chuckle is already over.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-17#p28-p32
+    rationale: The reunion that could have answered the birth-night chapel does not happen, and both sides declare the other lost. The mentor thread turns into a double misreading the council will accidentally test.
+objective_metrics:
+  word_count: 445
+  dialogue_ratio_estimate: 0.35
+  beat_count: 2

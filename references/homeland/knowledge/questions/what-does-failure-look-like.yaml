@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-failure-look-like
+type: question
+work: references/homeland/work
+status: draft
+text: What does failure look like when one kill must also leave the advantage intact?
+events:
+- scene_id: references/homeland/design/scenes/ch17-protect-your-brother
+  state: introduced

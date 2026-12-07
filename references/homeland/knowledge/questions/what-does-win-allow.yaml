@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-win-allow
+type: question
+work: references/homeland/work
+status: draft
+text: What does win allow that he has not asked about?
+events:
+- scene_id: references/homeland/design/scenes/ch12-only-one-victor
+  state: introduced

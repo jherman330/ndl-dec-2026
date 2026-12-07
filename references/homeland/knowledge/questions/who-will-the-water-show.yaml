@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/who-will-the-water-show
+type: question
+work: references/homeland/work
+status: draft
+text: Who will the water show, if the guilty one can be learned from afar?
+events:
+- scene_id: references/homeland/design/scenes/ch25-the-scrying-bowl
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch25-so-now-we-know
+  state: resolved

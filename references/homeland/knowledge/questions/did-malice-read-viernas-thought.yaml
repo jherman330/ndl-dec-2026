@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/did-malice-read-viernas-thought
+type: question
+work: references/homeland/work
+status: draft
+text: Did Malice read the thought Vierna swallowed?
+events:
+- scene_id: references/homeland/design/scenes/purple-in-both-worlds
+  state: introduced

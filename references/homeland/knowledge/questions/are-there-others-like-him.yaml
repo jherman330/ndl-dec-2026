@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/are-there-others-like-him
+type: question
+work: references/homeland/work
+status: draft
+text: Are there others like him, or is the question only a comfort?
+events:
+- scene_id: references/homeland/design/scenes/ch29-for-zaknafein
+  state: introduced

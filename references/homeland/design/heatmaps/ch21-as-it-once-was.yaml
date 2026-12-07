@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch21-as-it-once-was
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch21-as-it-once-was
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-21#p41-p63
+    rationale: The haunting walk, the corner, the short answers, and the gym. One meeting, and the identical thoughts are the turn at the end.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-21#p43-p60
+    rationale: A bump, a caught arm, and a slap that tests a reflex he does not answer. The contact is social. No bout starts.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-21#p52-p63
+    rationale: Each wants the other cut down, and the friendliness opposes any honest word. The reader holds two intentions the speakers cannot see.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-21#p41-p63
+    rationale: The rise from Hun'ett's glee is the glade walking with him, then rage under a blank face. Grief and a secret satisfaction share the corner.
+  - dimension: character_development
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-21#p61-p63
+    rationale: He wonders about killing his greatest disappointment, and Zak's tone hides the same thought. Both intentions turn toward the gym. Neither is spoken.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-21#p60-p63
+    rationale: The courtesy sounds like the old gym. The reader hears the match neither man hears. Each is already wondering how it would feel to cut the other down.
+  - dimension: worldbuilding
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-21#p45-p50
+    rationale: The drop from the handmaiden and the cycles is a house name, first light, and a focused patrol. The reader gets logistics, not a new law.
+  - dimension: mystery_and_intrigue
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-21#p52-p62
+    rationale: He searches the chuckle for jealousy or blood hunger and guesses wrong in public. The narration then shows the matched thoughts the courtesy hides.
+  - dimension: stakes
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-21#p61-p63
+    rationale: A week out, then a room where each is already imagining the other's death. Lives are appointed and not yet at the blade.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-21#p51-p51
+    rationale: The heroes chuckle is one dry beat. Drizzt spends it looking for an insult, so the lightness fails inside the line.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-21#p60-p63
+    rationale: The look in the corridor becomes a date. The reader now has a reunion that both sides mean as an ending.
+objective_metrics:
+  word_count: 609
+  dialogue_ratio_estimate: 0.4
+  beat_count: 3

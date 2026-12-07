@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/when-does-the-command-arrive
+type: question
+work: references/homeland/work
+status: draft
+text: When does the command he is waiting on actually arrive?
+events:
+- scene_id: references/homeland/design/scenes/ch19-i-do
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch21-within-ten-days
+  state: resolved

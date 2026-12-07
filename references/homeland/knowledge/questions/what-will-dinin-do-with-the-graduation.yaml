@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-will-dinin-do-with-the-graduation
+type: question
+work: references/homeland/work
+status: draft
+text: What will Dinin do with a graduation that is wrong?
+events:
+- scene_id: references/homeland/design/scenes/ch20-sparkling-eyes
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch21-a-female-child
+  state: partially_answered

@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-the-cats-nose-stay-off-the-grudge
+type: question
+work: references/homeland/work
+status: draft
+text: Can the cat's nose be aimed at a rescue and kept off the wizard's grudge?
+events:
+- scene_id: references/homeland/design/scenes/ch23-the-gnomes-took-him
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch23-bring-me-more
+  state: partially_answered

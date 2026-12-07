@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/would-zaknafein-have-left
+type: question
+work: references/homeland/work
+status: draft
+text: Would Zaknafein have left if the sentence had been allowed to finish?
+events:
+- scene_id: references/homeland/design/scenes/ch28-your-lives
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch29-the-sword-belt
+  state: reinforced

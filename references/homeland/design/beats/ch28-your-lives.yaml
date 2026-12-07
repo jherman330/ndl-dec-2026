@@ -1,0 +1,77 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch28-your-lives
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch28-your-lives
+status: draft
+beats:
+- id: references/homeland/design/beats/ch28-your-lives#1
+  order: 1
+  paragraph_start: 26
+  paragraph_end: 28
+  beat_type: setup
+  function: Open a bargain the wand is already denying.
+  participants:
+  - Drizzt Do'Urden
+  - Alton DeVir
+  - Masoj Hun'ett
+  action: Drizzt offers to deal. Alton laughs that he is in no position to bargain and draws the slender wand Matron SiNafay gave him. Masoj cuts him short, says Drizzt might prove valuable against House Do'Urden, and asks if he will betray his family.
+  information: The wand's giver is Matron SiNafay, named in this chapter without a house on this sentence. The betrayal question is Masoj's, and it pauses the wand.
+  emotional_change: Alton's laugh is contempt. Masoj shifts from the kill to a use.
+  tension_change: A raised wand becomes a negotiation that can still fall back into the wand.
+  state_change: The deal is offered and not yet priced. The wand is out.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch28-your-lives#2
+  order: 2
+  paragraph_start: 29
+  paragraph_end: 31
+  beat_type: confrontation
+  function: Price the exit as their lives.
+  participants:
+  - Drizzt Do'Urden
+  - Masoj Hun'ett
+  - Alton DeVir
+  action: Drizzt snickers that he will hardly betray them. He damns both houses, as he says they surely will be damned, and calls his concerns personal. Masoj explains that a bargain needs something offered for the gain. Drizzt answers that he has their lives to give. They look at each other and laugh aloud, with a trace of nervousness in the chuckles.
+  information: He will not serve Hun'ett against Do'Urden. The lives are the whole currency he names in this beat. The nervousness is in the laugh, not in a confession.
+  emotional_change: His snicker stays light. Their laughter cannot stay only confident.
+  tension_change: A political offer becomes a threat wearing the shape of a trade.
+  state_change: The price on the table is Masoj's life and Alton's.
+  related_beats:
+  - references/homeland/design/beats/ch28-your-lives#1
+  confidence: observed
+- id: references/homeland/design/beats/ch28-your-lives#3
+  order: 3
+  paragraph_start: 32
+  paragraph_end: 38
+  beat_type: decision
+  function: Trade the figurine for two absences from the battle.
+  participants:
+  - Drizzt Do'Urden
+  - Masoj Hun'ett
+  - Alton DeVir
+  action: Undaunted, Drizzt tells Masoj to give him the figurine. Guenhwyvar never belonged to Masoj and will serve him no more. Masoj stops laughing. Before he can reply, Drizzt goes on. In return he will leave House Do'Urden and not take part in the battle. Alton sneers that corpses do not fight. Drizzt spits that he will take another Do'Urden with him, a weapon master, and starts the advantage Hun'ett would gain if both he and Zaknafein were gone. The sentence is cut off there.
+  information: The second Do'Urden is specified as a weapon master, and the name Zaknafein is begun. What he would have said after the name is not in the source and is not filled in. Alton's sneer treats Drizzt as already dead.
+  emotional_change: Masoj's laugh stops. Drizzt stays undaunted. Alton's sneer tries to bury the terms.
+  tension_change: A threat becomes a concrete ask, and the ask reaches Zaknafein.
+  state_change: The proposed terms are the figurine, Drizzt's withdrawal, and Zaknafein's withdrawal. They are not accepted.
+  related_beats:
+  - references/homeland/design/beats/ch28-your-lives#2
+  confidence: observed
+- id: references/homeland/design/beats/ch28-your-lives#4
+  order: 4
+  paragraph_start: 39
+  paragraph_end: 39
+  beat_type: reversal
+  function: End the bargain as a double death sentence.
+  participants:
+  - Masoj Hun'ett
+  - Drizzt Do'Urden
+  action: Masoj screams for silence. The cat is his. He needs no bargain from a pitiful Do'Urden. Drizzt is dead, he says, and House Do'Urden's weapon master will follow him to the grave.
+  information: The refusal keeps the cat and spends both the names Drizzt had offered to remove. No spell is cast in this paragraph.
+  emotional_change: Calculation breaks into a scream.
+  tension_change: A negotiation closes on an execution.
+  state_change: The deal is dead. Masoj has promised Drizzt's death and Zaknafein's after it.
+  related_beats:
+  - references/homeland/design/beats/ch28-your-lives#3
+  confidence: observed

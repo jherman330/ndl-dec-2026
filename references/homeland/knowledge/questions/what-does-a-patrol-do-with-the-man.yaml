@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-a-patrol-do-with-the-man
+type: question
+work: references/homeland/work
+status: draft
+text: What does a patrol do with the man who outlasted the lesson?
+events:
+- scene_id: references/homeland/design/scenes/ch20-a-thousand-suns
+  state: introduced

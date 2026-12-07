@@ -1,0 +1,15 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-payment-does-lloth-require
+type: question
+work: references/homeland/work
+status: draft
+text: What payment does Lloth require for a child who was allowed to live?
+events:
+- scene_id: references/homeland/design/scenes/ch27-lloth-knew
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch27-a-young-drow-must-die
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch27-in-the-boys-stead
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch27-final-prayers
+  state: partially_answered

@@ -1,0 +1,22 @@
+# Creature kind. One remembered summoning.
+id: references/homeland/knowledge/bios/monsters/ice-devil
+type: bio
+work: references/homeland/work
+name: Ice devil
+kind: monster
+monster_scope: kind
+status: draft
+motivation: Alton enlisted it for the name of the house. It did not give the name.
+abilities:
+- Freezes a room until it shows black to heat-sight.
+limitations:
+- The fight is a year-old memory. This chapter does not show the devil, and it does not show the devil destroyed.
+facts:
+- statement: A year before this night, an ice devil froze Alton's room, smashed the equipment, and would have killed them if Masoj's cat had not distracted it. The guilty house is not in that memory.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/no-cleric-at-my-call
+  sources:
+  - references/homeland/source/chapter-07#p10
+  - references/homeland/source/chapter-07#p18
+  - references/homeland/design/scenes/no-cleric-at-my-call

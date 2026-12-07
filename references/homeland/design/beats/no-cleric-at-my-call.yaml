@@ -1,0 +1,56 @@
+# Beats for one scene.
+id: references/homeland/design/beats/no-cleric-at-my-call
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/no-cleric-at-my-call
+status: draft
+beats:
+- id: references/homeland/design/beats/no-cleric-at-my-call#1
+  order: 1
+  paragraph_start: 1
+  paragraph_end: 9
+  beat_type: setup
+  function: Put the fear and the dependence in the room before the spell.
+  participants:
+  - Masoj Hun'ett
+  - Alton DeVir
+  action: Masoj doubts the attempt and will not look at the scarred face. Alton reminds him that he has studied more than a decade and still fears the nether world beside a master. Masoj whispers that he would not fear a true master. Alton lets it pass, as he has for sixteen years. They sit in a dark upper room with one candle. Masoj says the dead are for clerics. Alton says he has no cleric, and asks if a denizen of the Nine Hells is preferable.
+  information: Masoj is the only tie to the outside. His family is powerful. Alton has only Masoj. The face is scarred and, in the candlelight, grotesque. A few words in the passage are damaged. The paraphrase keeps the scar, the candle, and the refusal to be the cause of the frustration.
+  emotional_change: Contempt on one side, a sarcasm that is also loneliness on the other.
+  tension_change: The spell is not begun. The objection is.
+  state_change: They are committed to sitting down at the table.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/no-cleric-at-my-call#2
+  order: 2
+  paragraph_start: 10
+  paragraph_end: 18
+  beat_type: exposition
+  function: Teach the city's silence and the last method left.
+  participants:
+  - Alton DeVir
+  - Masoj Hun'ett
+  action: Masoj remembers the ice devil of a year ago, the room frozen until it showed black to heat-sight, the smashed equipment, and the cat that let them escape. He consents without conviction. Alton feels the shudder anyway. The narration then gives the sixteen years of roundabout questions, the rumors, the battle methods, and the absence of a name.
+  information: Proof enough for a united council is the only safe accusation. A discovered botched raid is extinguished. A clean kill, like DeVir's, makes the accuser the likely victim of the whip. He tried the lower planes first. The book is a surface wizard's work, outside the drow rule that only Lloth's clerics deal with the dead. He found it in the library and thinks he has translated enough.
+  emotional_change: The memory of the devil makes the consent a flinch.
+  tension_change: The reader is given the law that makes the spell necessary.
+  state_change: The method is chosen. The name is still absent.
+  related_beats:
+  - references/homeland/design/beats/no-cleric-at-my-call#1
+  confidence: observed
+- id: references/homeland/design/beats/no-cleric-at-my-call#3
+  order: 3
+  paragraph_start: 13
+  paragraph_end: 14
+  beat_type: decision
+  function: Start the attempt.
+  participants:
+  - Alton DeVir
+  - Masoj Hun'ett
+  action: He opens the book to the marked page, scans the incantation once more, and asks if Masoj is ready. Masoj's hand has already found the onyx cat, with the reminder that it is for need, and with the question of why need keeps arriving in Alton's company. Alton privately shares the fear. Spirits are less destructive than lower-plane beings and can be crueler.
+  information: The cat was acquired the day the identity was assumed. He has used it sparingly, unsure of the limits.
+  emotional_change: Bravado admits a private dread.
+  tension_change: The casting is the next breath.
+  state_change: The book is open. The student is not ready and is still there.
+  related_beats: []
+  confidence: observed

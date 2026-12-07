@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-drizzt-stay-caught
+type: question
+work: references/homeland/work
+status: draft
+text: Will Drizzt stay caught once the rally is over?
+events:
+- scene_id: references/homeland/design/scenes/ch12-we-are-the-drow
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch12-edge-leaving-my-hands
+  state: partially_answered

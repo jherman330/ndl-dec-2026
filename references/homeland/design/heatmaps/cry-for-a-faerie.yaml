@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-05#p33-p33
   rationale: The cry is conditioned. He does not choose a new belief on the page.
+- dimension: character_revelation
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-05#p32-p33
+  rationale: He does not adopt a new belief on the page. The reader learns that the hatred is a cry the whip has trained, and that the narration has already called the enemy fabricated.
 - dimension: worldbuilding
   value: 8
   confidence: high

@@ -1,0 +1,31 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/seven-centuries-of-searching
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/seven-centuries-of-searching
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: Sixteen years of the search have failed. He has just passed seventy and is called young. The narration's notion that a tenth of his life is behind him is not a comfort. He is not a real master. Masoj's title for him is Alton of No House Worth Mentioning. He reckons perhaps seven centuries left and growls vengeance. The guilty house is not named. A joke about the Matron Mistress is dropped and is not a person.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-07#p83-p92
+  domain: characters
+  before: The door wears Ginafae's face and a long wet tongue. He drops a fireball at his own feet. Both come out burned, Masoj naked and hairless. Neither dies.
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He is more than halfway through Sorcere. When he goes home to Hun'ett, Alton's tie to the outside goes with him. Discovery of the master's murder would leave Masoj a house and Alton the rogue.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-07#p84
+  - references/homeland/source/chapter-07#p89
+  domain: characters
+  before: He fires the two-handed crossbow that killed the Faceless One. The bolt cuts a line across Alton's shoulder. He wishes him good hunting and leaves him in the swarm. "You are a dead one" is not a death this scene shows. Watching the flames, he says he should have killed him in the web. That killing is not done.
+- subject: references/homeland/knowledge/locations/narbondel
+  fact: Alton watches Narbondel's heat-light while minutes become hours. The light does not name a house.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-07#p90
+  domain: locations

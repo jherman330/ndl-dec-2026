@@ -1,0 +1,36 @@
+# Checkpoint for Chapter 16 knowledge.
+id: references/homeland/runs/0213-extract-knowledge-chapter-16
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-16
+status: completed
+inputs:
+  - references/homeland/source/chapter-16
+  - references/homeland/design/scenes/ch16-ceremony-of-graduation
+  - references/homeland/design/scenes/ch16-sacrilege
+  - references/homeland/design/scenes/ch16-behold-a-drider
+  - references/homeland/design/scenes/ch16-goodbye-little-brother
+  - references/homeland/design/scenes/ch16-to-become-a-drider
+outputs:
+  - references/homeland/knowledge/bios/monsters/drider
+  - references/homeland/knowledge/bios/monsters/glabrezu
+  - references/homeland/knowledge/locations/eastern-catacombs
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/vierna
+  - references/homeland/knowledge/bios/characters/malice
+  - references/homeland/knowledge/factions/house-do-urden
+  - references/homeland/knowledge/articles/lloth
+  - references/homeland/knowledge/articles/drow-innate-power
+  - references/homeland/knowledge/locations/tier-breche
+  - references/homeland/knowledge/relationships/vierna-and-drizzt-sacrilege
+  - references/homeland/knowledge/relationships/vierna-and-drizzt-goodbye
+  - references/homeland/knowledge/relationships/malice-and-drizzt-the-drider
+  - references/homeland/knowledge/journal/ch16-ceremony-of-graduation
+  - references/homeland/knowledge/journal/ch16-sacrilege
+  - references/homeland/knowledge/journal/ch16-behold-a-drider
+  - references/homeland/knowledge/journal/ch16-goodbye-little-brother
+  - references/homeland/knowledge/journal/ch16-to-become-a-drider
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

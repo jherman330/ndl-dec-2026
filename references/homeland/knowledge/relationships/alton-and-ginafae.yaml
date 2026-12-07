@@ -1,0 +1,15 @@
+# Relationship established in chapter 3.
+id: references/homeland/knowledge/relationships/alton-and-ginafae
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/alton
+- references/homeland/knowledge/bios/characters/ginafae
+claim: He invokes Matron Ginafae. The Faceless One says she sees Lloth more clearly and that they all are dead. This scene does not show her dead, and it does not call Alton her son.
+confidence: observed
+stance: belief
+learned_in: references/homeland/design/scenes/house-devir-is-no-more
+sources:
+- references/homeland/source/chapter-03#p41-p46
+- references/homeland/design/scenes/house-devir-is-no-more

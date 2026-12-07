@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-did-zak-lose-from-his-face
+type: question
+work: references/homeland/work
+status: draft
+text: What did Zaknafein lose from his face when Drizzt asked why he stayed?
+events:
+- scene_id: references/homeland/design/scenes/ch29-the-sword-belt
+  state: introduced

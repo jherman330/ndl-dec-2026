@@ -1,0 +1,17 @@
+# Checkpoint for chapter-18 / score-scene.
+id: references/homeland/runs/0071-score-scene-chapter-18
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-18
+status: completed
+inputs:
+  - references/homeland/source/chapter-18
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/ch18-eyes-and-ears
+  - references/homeland/design/heatmaps/ch18-never-ask-me-again
+  - references/homeland/design/heatmaps/ch18-we-never-met
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

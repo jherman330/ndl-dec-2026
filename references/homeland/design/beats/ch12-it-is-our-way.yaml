@@ -1,0 +1,114 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch12-it-is-our-way
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch12-it-is-our-way
+status: draft
+beats:
+- id: references/homeland/design/beats/ch12-it-is-our-way#1
+  order: 1
+  paragraph_start: 63
+  paragraph_end: 67
+  beat_type: setup
+  function: Choose patience where the mounds make a narrow gate.
+  participants:
+  - Drizzt Do'Urden
+  - Kelnozz of House Kenafin
+  - Hatch'net
+  action: Catwalks give the masters their view. A dozen are up, eager for a measure of the class. At one hundred Kelnozz starts to move. Drizzt holds him in a narrow corridor between stalagmite mounds and signals, in the hand and face code, to let the others come and wear each other out. Kelnozz thinks the choice of partner was good.
+  information: The code is used, not taught. Patience is the tactic.
+  emotional_change: Kelnozz relaxes into confidence in the alliance.
+  tension_change: The start is a wait, not a charge. The wait is short.
+  state_change: They are set in one gap. The masters are placed to judge.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch12-it-is-our-way#2
+  order: 2
+  paragraph_start: 68
+  paragraph_end: 79
+  beat_type: gain
+  function: Win two basic fights and learn that the wand reveals the winner's position.
+  participants:
+  - Drizzt Do'Urden
+  - Kelnozz of House Kenafin
+  action: A tall student bursts in with a spear-shaped pole, butt then a killing thrust, executed strongly and, to Drizzt, almost too basic to trust. He decides it is not a feint, parries with both poles spinning against the thrust, and double-pokes the chest. Blue light marks the face from a master's wand. The student glares and falls where he stands. Drizzt moves them, because the light has given the position away. Around a blind corner Kelnozz chases a fleeing opponent and Drizzt faces sword and dirk, again basic. He opens the guard and double-pokes again. The wand repeats the sentence.
+  information: Defeat is a light and a fall, not a wound. Kelnozz, watching one stride, already believes he would lose a final between them.
+  emotional_change: Drizzt's confidence widens into a smile. Kelnozz's pride in the alliance gains a private limit.
+  tension_change: Two wins. Each light forces a move. Kelnozz has not yet lifted a weapon.
+  state_change: Two students are down by the rule. The pair is hunting a new gap.
+  related_beats:
+  - references/homeland/design/beats/ch12-it-is-our-way#1
+  confidence: observed
+- id: references/homeland/design/beats/ch12-it-is-our-way#3
+  order: 3
+  paragraph_start: 80
+  paragraph_end: 84
+  beat_type: confrontation
+  function: Show the penalty for ignoring the wand, and refuse Drizzt the role of helper.
+  participants:
+  - Drizzt Do'Urden
+  - Kelnozz of House Kenafin
+  action: The sword-and-dirk student chops anyway. Drizzt blocks and snaps the wrist, sending the pole to the floor. Lightning from the wand hits the attacker in the chest and throws him back against a mound. He groans, with a line of heat rising from the scorch. The master repeats that he is defeated and forbids Drizzt, who has started toward him, to give aid. Kelnozz returns, having lost his chase, laughs at the body, and repeats the rule into Drizzt's blank stare. He wants to find some fun. Drizzt thinks him cocky for someone who has not fought, shrugs, and follows.
+  information: The lightning is the master's, not a student's spell. Aid is disobedience.
+  emotional_change: Outrage in the loser. Drizzt's impulse to help is cut off. Kelnozz is amused.
+  tension_change: A clean sport becomes a punishment. The alliance continues over the body.
+  state_change: One student is scorched for continuing. Drizzt has been stopped from helping.
+  related_beats:
+  - references/homeland/design/beats/ch12-it-is-our-way#2
+  confidence: observed
+- id: references/homeland/design/beats/ch12-it-is-our-way#4
+  order: 4
+  paragraph_start: 85
+  paragraph_end: 95
+  beat_type: gain
+  function: Beat a noble pair and a hidden attacker with the two-handed teaching.
+  participants:
+  - Drizzt Do'Urden
+  - Kelnozz of House Kenafin
+  - Hatch'net
+  - Dinin Do'Urden
+  action: The next corner is three nobles of leading houses. Drizzt takes the two single-sword fighters. He starts defensive, lets them tire, and meets complementary angles with independent blades. The narration says Zaknafein once called him two-hands, and that he lives up to it. From the catwalk Hatch'net is more than a little impressed and Dinin swells with pride. When the two thrusts come in side by side, Drizzt deflects both and snaps low twice into the groin. They drop. He looks for an apology. The masters' lights mark the losers. Kelnozz cries for help. Drizzt rolls through a gap, comes up, and backhands a fourth student who was waiting to backstab, perfectly, without having known the drow was there. Hatch'net whistles and breathes that he is good.
+  information: The apology is attempted and not delivered as a speech. The instinct is stated as unconscious and accurate.
+  emotional_change: Frustration in the pair. Pride on the catwalk. Drizzt's surprise at his own aim.
+  tension_change: Numbers stop being the threat. The hidden blade fails.
+  state_change: Three more are down, plus the one Kelnozz was losing to is interrupted. Hatch'net has praised him aloud.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch12-it-is-our-way#5
+  order: 5
+  paragraph_start: 96
+  paragraph_end: 105
+  beat_type: confrontation
+  function: Meet House Baenre and correct the parry Zaknafein condemned.
+  participants:
+  - Drizzt Do'Urden
+  - Berg'inyon of House Baenre
+  - Hatch'net
+  - Dinin Do'Urden
+  action: He saves Kelnozz from a two-sword opponent who is the hardest yet. Hatch'net whispers the name Berg'inyon of House Baenre. Dinin feels the significance and hopes. They dance for minutes. Berg'inyon uses the double-thrust low, the routine most familiar to Drizzt. Drizzt performs the cross-down as the appropriate parry Zaknafein had pointedly proved, then kicks up between the hilts into the face. He cries that he knew the parry was wrong, already savoring a future session against Zaknafein. Hatch'net gasps the praise again. A globe of darkness does not keep Drizzt out. He wades in willing to fight blind and ends with a pole at the exposed neck. Berg'inyon concedes. Hatch'net dispels the dark. The Baenre sets his weapons down and takes the blue light. Drizzt grins and wonders if anyone here can defeat him.
+  information: The old proof of the parry is referenced, not replayed. The kick is the correction he wants to show later. Fighting blind here is a choice inside a globe, not a claim that his eyes fail in ordinary dark.
+  emotional_change: A long even fight becomes savor and then a widening grin.
+  tension_change: The best-named opponent is down. The grin is the exposed moment.
+  state_change: The son of House Baenre has conceded. Drizzt is standing and unlit.
+  related_beats:
+  - references/homeland/design/beats/ch12-it-is-our-way#4
+  confidence: observed
+- id: references/homeland/design/beats/ch12-it-is-our-way#6
+  order: 6
+  paragraph_start: 106
+  paragraph_end: 109
+  beat_type: betrayal
+  function: Let the ally collect the victory the swords will not give him.
+  participants:
+  - Kelnozz of House Kenafin
+  - Drizzt Do'Urden
+  - Hatch'net
+  - Dinin Do'Urden
+  action: An explosion on the back of the head drops Drizzt to his knees. He looks back in time to see Kelnozz walking away. Hatch'net chuckles, puts the light on Drizzt, and calls him a fool and a good fool while looking at Dinin. A stray space breaks the second phrase. Dinin crosses his arms, face bright with embarrassment and anger. Drizzt feels the stone against his cheek. His only thought is Zaknafein's sarcastic and accurate statement that this is their way.
+  information: The strike is Kelnozz's. The rank it buys is not announced in this scene. The line he remembers is the one Zaknafein spoke in the hall after the light pebble.
+  emotional_change: The grin is knocked into the past. Dinin's pride curdles. Hatch'net is amused.
+  tension_change: The melee's question is answered by a partner, not by the last sword.
+  state_change: Drizzt is down and lit. Kelnozz is leaving on his feet. The thought that remains is the mentor's sentence.
+  related_beats:
+  - references/homeland/design/beats/ch12-it-is-our-way#5
+  confidence: observed

@@ -1,0 +1,178 @@
+# Biography drawn from chapters 1, 2, and 18 through 21. Maya Do'Urden.
+id: references/homeland/knowledge/bios/characters/maya
+type: bio
+work: references/homeland/work
+name: Maya Do'Urden
+kind: character
+status: draft
+motivation: She keeps the count of what the house promised Lloth.
+abilities:
+- Cleric of the circle.
+- Meld with Nalfein.
+limitations: []
+facts:
+- statement: She is a daughter of Malice, placed with her sisters at the council.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/council-in-the-chapel
+  sources:
+  - references/homeland/source/chapter-01#p50
+  - references/homeland/design/scenes/council-in-the-chapel
+- statement: Her meld with Nalfein breaks. She tells the chapel he is dead and that the baby is no longer the third living son.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/the-knife-stayed
+  sources:
+  - references/homeland/source/chapter-02#p64-p66
+  - references/homeland/design/scenes/the-knife-stayed
+- statement: She watches the raid report with her sisters, impassive, hiding jealousy.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch21-a-female-child
+  sources:
+  - references/homeland/source/chapter-21#p1
+  - references/homeland/design/scenes/ch21-a-female-child
+- statement: She wonders if the child will still be given to Lloth. Vierna's hand test rejects blindness. Maya asks what he sees, softly, so Malice will not wake.
+  confidence: observed
+  stance: speculation
+  learned_in: references/homeland/design/scenes/the-eyes-of-the-child
+  sources:
+  - references/homeland/source/chapter-03#p29-p31
+  - references/homeland/design/scenes/the-eyes-of-the-child
+- statement: She is younger than Vierna. Vierna hopes that difference might have put the child on Maya, and fears Maya may be ordained first. That ordination is not shown.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/five-years-of-weaning
+  sources:
+  - references/homeland/source/chapter-03#p72
+  - references/homeland/source/chapter-05#p4
+  - references/homeland/design/scenes/five-years-of-weaning
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: She announces Malice in the training room.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/show-her
+  sources:
+  - references/homeland/source/chapter-08#p57
+  - references/homeland/design/scenes/show-her
+- statement: On the balcony she agrees the attackers are not doing well.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/onlookers-not-witnesses
+  sources:
+  - references/homeland/source/chapter-09#p7
+  - references/homeland/design/scenes/onlookers-not-witnesses
+- statement: She walks in the second rank of the morning procession, with Rizzen.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/nineteen-years-inside
+  sources:
+  - references/homeland/source/chapter-09#p88
+  - references/homeland/design/scenes/nineteen-years-inside
+# Appended from chapter 10. Existing claims above are unchanged.
+- statement: She has never heard of the deception. She concludes they will try it on Drizzt. She agrees he looked revolted through the execution they watched.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-this-farce
+  sources:
+  - references/homeland/source/chapter-10#p4-p19
+  - references/homeland/design/scenes/ch10-this-farce
+- statement: She names Byuchyuch her champion and promises a free commoner's place if he kills one inferior fighter. The place is not given.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch10-this-farce
+  sources:
+  - references/homeland/source/chapter-10#p20-p24
+  - references/homeland/design/scenes/ch10-this-farce
+- statement: She claims a youngest child's right of challenge Drizzt has never heard of, and gives him the boots, the chain, and the belt.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-finish-the-strike
+  sources:
+  - references/homeland/source/chapter-10#p25-p33
+  - references/homeland/design/scenes/ch10-finish-the-strike
+- statement: She knocks him down and demands a fight for her champion. She is skilled and stronger. His second blade only nicks her breast. The second murder is not commanded.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-never-strike-a-female
+  sources:
+  - references/homeland/source/chapter-10#p53-p60
+  - references/homeland/design/scenes/ch10-never-strike-a-female
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: Vierna counts her among the four high priestesses who come down if either brother strikes during a course of war. That coming down is not done.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch14-it-never-happened
+  sources:
+  - references/homeland/source/chapter-14#p111-p114
+  - references/homeland/design/scenes/ch14-it-never-happened
+- statement: She greets the prince, cites the highest honors, and chuckles that she is glad he avoided becoming drider food. His glare takes the smile. The sisters know Vierna's punishment and Malice's scolding. She asks why he could not enjoy the ceremony. The mistresses were too busy to note him, and shame would have hit the whole house. The bow pleases her.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch17-so-i-am-home
+  sources:
+  - references/homeland/source/chapter-17#p1-p19
+  - references/homeland/design/scenes/ch17-so-i-am-home
+- statement: She is in the chapel with Rizzen and Zak when the audience begins, among those he expected. She does not speak the climb.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch17-ninth-house
+  sources:
+  - references/homeland/source/chapter-17#p33-p47
+  - references/homeland/design/scenes/ch17-ninth-house
+
+# Appended from chapters 22 through 25. Existing claims above are unchanged.
+- statement: She is left in the plaza with the crowd.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch24-eight-drow-dead
+  sources:
+  - references/homeland/source/chapter-24#p1-p4
+  - references/homeland/design/scenes/ch24-eight-drow-dead
+- statement: At the summons she gasps when an untagged line says another house plans war. She takes scorn for the gasp. The speaker of that line is not her, and is not named.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch24-already-known
+  sources:
+  - references/homeland/source/chapter-24#p29-p36
+  - references/homeland/design/scenes/ch24-already-known
+- statement: She has seen no sign and has been at Malice's side these many weeks. She and Vierna are to bring the brothers. She is not the one who knows, by her own mouth.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-i-do-not-enjoy-being-embarrassed
+  sources:
+  - references/homeland/source/chapter-24#p47-p58
+  - references/homeland/design/scenes/ch24-i-do-not-enjoy-being-embarrassed
+- statement: Briza names her third in the succession, after Vierna, if the elders do not take the title. That list is Briza's claim. Maya is not in the corridor. The quotes are damaged.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-it-is-our-way
+  sources:
+  - references/homeland/source/chapter-24#p105-p108
+  - references/homeland/design/scenes/ch24-it-is-our-way
+- statement: She is dismissed with Vierna under an order of silence and does not see the scrying bowl charged.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch25-the-scrying-bowl
+  sources:
+  - references/homeland/source/chapter-25#p17-p20
+  - references/homeland/design/scenes/ch25-the-scrying-bowl
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: She holds the other sword when he wakes, ties him with Vierna, and bites back an amused chuckle as Malice and Briza enter the rite. The chuckle is not given words.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch27-final-prayers
+  sources:
+  - references/homeland/source/chapter-27#p4-p8
+  - references/homeland/source/chapter-27#p85-p86
+  - references/homeland/design/scenes/ch27-final-prayers
+- statement: She stands at Malice's side with Briza and Vierna when Drizzt enters. Zak is the one not there. She is not given a speech.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch29-where-is-zaknafein
+  sources:
+  - references/homeland/source/chapter-29#p21-p23
+  - references/homeland/design/scenes/ch29-where-is-zaknafein

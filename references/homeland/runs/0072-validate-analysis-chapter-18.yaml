@@ -1,0 +1,14 @@
+# Checkpoint for chapter-18 / validate-analysis.
+id: references/homeland/runs/0072-validate-analysis-chapter-18
+type: run
+work: references/homeland/work
+skill: validate-analysis
+target: references/homeland/source/chapter-18
+status: completed
+inputs:
+  - references/homeland/evaluations/chapter-18
+outputs:
+  - references/homeland/evaluations/chapter-18
+prompt: .cursor/skills/validate-analysis/SKILL.md
+git_commit: none
+next_action: Wait for the challenges before bios or the next chapter.

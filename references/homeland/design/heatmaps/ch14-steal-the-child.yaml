@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 14 cul-de-sac. Presence, not quality.
+id: references/homeland/design/heatmaps/ch14-steal-the-child
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch14-steal-the-child
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-14#p22-p45
+    rationale: Ledge, warning, leap, first kill, the child's death, the wall trap, and the second patrol arrive in succession. Tactical detail slows single paragraphs without stopping the turns.
+  - dimension: action_intensity
+    value: 10
+    confidence: high
+    locator: references/homeland/source/chapter-14#p27-p44
+    rationale: The cul-de-sac replaces the patrol's hand signals. Blows, the leap, and the impaled charge take the page, which is why action rises from the single takedown in the tunnel. Physical conflict dominates until the corridor is clear.
+  - dimension: dramatic_tension
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-14#p27-p42
+    rationale: A foot is raised over the child, then he is wounded with two monsters left and his blades stuck. The costly outcome presses even after help arrives, because the scream has already stopped.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-14#p29-p39
+    rationale: Fear for a helpless child overrules prudence, and rage replaces determination once the screams end. The reader is carried by that change, while the blows still occupy the eye.
+  - dimension: character_development
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-14#p36-p41
+    rationale: He stays on the first monster because she screams, and he keeps killing after she is dead. What he will spend himself for, and what he will do when that reason is gone, both shift in the cul-de-sac.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-14#p36-p45
+    rationale: The reader sees a fighter who will spend himself for a child and who keeps killing after that reason is gone. The fury outlasts the rescue.
+  - dimension: worldbuilding
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-14#p23-p40
+    rationale: Height, weight, beak, and a shell near the stone's temperature explain how the fight can be seen and won. The facts are in service of the blows, not a lesson of their own.
+  - dimension: mystery_and_intrigue
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-14#p24-p26
+    rationale: Who is crying and whether the patrol's noise will spoil the theft are short questions. The scene answers them with a child and a forced fight, and it does not withhold a larger secret.
+  - dimension: stakes
+    value: 10
+    confidence: high
+    locator: references/homeland/source/chapter-14#p27-p38
+    rationale: The child's life is immediate under the foot, his own life is immediate with his back to the wall, and a student dies in the corridor. The losses land inside the scene.
+  - dimension: humor_and_levity
+    value: 0
+    confidence: high
+    locator: references/homeland/source/chapter-14#p38-p42
+    rationale: The scream, the refusal, and the kills have no play, irony, or lightness. The reader is not offered a release.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-14#p38-p45
+    rationale: The rescue he ran for fails, and the victory the patrol will count is already a dead child plus one dead student. The hunt's thread turns hard without yet opening the house's history.
+objective_metrics:
+  word_count: 1127
+  dialogue_ratio_estimate: 0.04
+  beat_count: 4

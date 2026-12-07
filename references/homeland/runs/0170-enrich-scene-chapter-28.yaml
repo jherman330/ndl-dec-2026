@@ -1,0 +1,19 @@
+# Checkpoint for the Chapter 28 reader fields.
+id: references/homeland/runs/0170-enrich-scene-chapter-28
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-28
+status: completed
+inputs:
+  - references/homeland/source/chapter-28
+outputs:
+  - references/homeland/design/scenes/ch28-do-as-i-bid
+  - references/homeland/design/scenes/ch28-only-guenhwyvar
+  - references/homeland/design/scenes/ch28-your-lives
+  - references/homeland/design/scenes/ch28-the-broken-wand
+  - references/homeland/design/scenes/ch28-they-will-heal
+  - references/homeland/design/scenes/ch28-the-figurine-was-warm
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: none
+next_action: Stop at the enriched drafts.

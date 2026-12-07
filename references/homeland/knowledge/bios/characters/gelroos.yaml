@@ -1,0 +1,58 @@
+# Biography drawn from chapters 18 through 21. Gelroos Hun'ett.
+id: references/homeland/knowledge/bios/characters/gelroos
+type: bio
+work: references/homeland/work
+name: Gelroos Hun'ett
+kind: character
+status: draft
+motivation: He is the name SiNafay takes off the man in the chair.
+abilities: []
+limitations:
+- These chapters do not show him. His death is her declaration and is not recorded as a fact.
+facts:
+- statement: Baenre asks if the unmasked man is Gelroos. SiNafay says he is not, and that Alton assumed Gelroos Hun'ett's identity and position to hide from further Do'Urden attacks.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p77-p78
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: She also says Gelroos Hun'ett died the night House DeVir died. That death is not shown.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p78
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: A separate sentence calls the Faceless One Gelroos beside a damaged house token. That token is not repaired, and it is not used as proof that Malice knows this name.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-never-ask-me-again
+  sources:
+  - references/homeland/source/chapter-18#p32
+  - references/homeland/design/scenes/ch18-never-ask-me-again
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: SiNafay greets Gelroos from House Hun'ett. It has been seventy-five years and more. His chambers at the house remain empty. Alton almost repeats the name.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/gelroos-hunett
+  sources:
+  - references/homeland/source/chapter-09#p19-p22
+  - references/homeland/design/scenes/gelroos-hunett
+- statement: Masoj says he killed Gelroos Hun'ett with the crossbow on the night House DeVir fell. SiNafay says Gelroos was Masoj's brother. That death is not shown. She then tells Alton he remains the Faceless One, Gelroos Hun'ett.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/gelroos-hunett
+  sources:
+  - references/homeland/source/chapter-09#p32-p42
+  - references/homeland/design/scenes/gelroos-hunett
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: In the anteroom Malice calls the Faceless One a Hun'ett, Gelroos Hun'ett. Drizzt says once he may have been, and that the name was Alton DeVir. The next paragraph says Gelroos was to kill Alton on the night House DeVir fell, and it names no speaker. That killing is not shown. A clause after Dinin's Sorcere reply has no subject, and no person is supplied for it. Gelroos as the Faceless One is not a new discovery.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch29-two-less-wizards
+  sources:
+  - references/homeland/source/chapter-29#p43-p50
+  - references/homeland/design/scenes/ch29-two-less-wizards

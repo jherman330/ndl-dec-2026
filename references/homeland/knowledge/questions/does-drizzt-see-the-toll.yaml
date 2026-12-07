@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-drizzt-see-the-toll
+type: question
+work: references/homeland/work
+status: draft
+text: Does Drizzt see the toll as clearly as the wink asks him to?
+events:
+- scene_id: references/homeland/design/scenes/half-of-these-carts
+  state: introduced

@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-03#p4-p4
   rationale: The master edits the bargain toward safety. Alton only becomes ready.
+- dimension: character_revelation
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-03#p1-p4
+  rationale: The reader already knows this master was hired to kill Alton. What becomes available is that he will spend the family news to stay safe, and that the boy with the broom is here for the show.
 - dimension: worldbuilding
   value: 5
   confidence: medium

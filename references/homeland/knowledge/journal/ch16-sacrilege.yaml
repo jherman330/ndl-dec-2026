@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch16-sacrilege
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch16-sacrilege
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She thinks he prefers privacy. The open robe stays open. He pulls her arm away. She says the law lets a high priestess kill a male who refuses her. He does not know the woman. She says instruction is enough. The death is not done. Zaknafein and Matron Malice are an analogy, not a memory played here. She tells him there is still time. That invitation is cut off before a closed quote and is not completed. He damns the Spider Queen. The word she sneers is sacrilege. A damaged letter sits on it, and the word is still that word. She has had the similar experience, by her reply that she is a high priestess. Pleasure is refused. Cost is refused. She grabs the robe. The place has no name yet.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-16#p32-p59
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He would not be proud to speak the Spider Queen's will. He tells Vierna to kiss a spider and hopes the pincers take her tongue. He damns Lloth and says Lloth found damnation long ago. He screams that Lloth steals everything that makes them worth more than the stone. He calls the rite an evil union. The scream from the room is heard and unwitnessed. He asks the cost. That question ends the talking.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-16#p43-p59
+  domain: knowledge
+- subject: references/homeland/knowledge/articles/lloth
+  fact: She says the Spider Queen is their deity and that she speaks the will, and that Lloth brings power. He says Lloth steals what makes them worth more than the stone. The power claim and the theft claim are both spoken. Neither is settled by a sign in the passage.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-16#p43-p54
+  domain: knowledge

@@ -1,0 +1,78 @@
+# Biography drawn from chapters 1, 2, and 18. Matron Ginafae DeVir.
+id: references/homeland/knowledge/bios/characters/ginafae
+type: bio
+work: references/homeland/work
+name: Matron Ginafae DeVir
+kind: character
+status: draft
+motivation: She is trying to regain Lloth before another house strikes.
+abilities:
+- Matron of the fourth house.
+- Leads a circle of eight.
+limitations:
+- She has lost Lloth's favor, and her house learned it last.
+facts:
+- statement: It is general knowledge that she has fallen out of favor with Lloth and that a lower house will strike.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/house-devir-from-the-grove
+  sources:
+  - references/homeland/source/chapter-01#p46
+  - references/homeland/design/scenes/house-devir-from-the-grove
+- statement: She feels the mental attack and tells her circle they are under attack. She does not name the attacker in that line.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/two-circles-of-eight
+  sources:
+  - references/homeland/source/chapter-02#p11-p12
+  - references/homeland/design/scenes/two-circles-of-eight
+- statement: Zaknafein's whip takes her tongue as she begins a spell. The scenes do not show her dead.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/daylight-in-the-chapel
+  sources:
+  - references/homeland/source/chapter-02#p51
+  - references/homeland/design/scenes/daylight-in-the-chapel
+- statement: SiNafay says seven of the matrons now gathered sat beside her. Alton names himself her son. These chapters do not show her dead. Baenre's rule that House DeVir does not exist is the council's custom, not a death on the page.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p68
+  - references/homeland/source/chapter-18#p74
+  - references/homeland/source/chapter-18#p81
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: Alton invokes her. The Faceless One says she sees Lloth more clearly and that they all are dead. This scene does not show her dead.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/house-devir-is-no-more
+  sources:
+  - references/homeland/source/chapter-03#p41-p46
+  - references/homeland/design/scenes/house-devir-is-no-more
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: Green smoke takes her face. She does not know Alton and remembers no child so ugly. The titles he presses, matron of House DeVir, fourth house, high priestess of Lloth, wake her. She says she is not in Lloth's favor and demands release. She begins a house name. The page stops at "It was House-". Run-together lines are not repaired into extra speech. This scene does not show a death.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/it-was-house
+  sources:
+  - references/homeland/source/chapter-07#p44-p52
+  - references/homeland/design/scenes/it-was-house
+- statement: The yochlol is enraged that her torment was disturbed and calls her a fallen priestess of Lloth. The door later wears her face and a long wet tongue. She is an image, not a speaker with a finished house name.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/fireball-at-his-own-feet
+  sources:
+  - references/homeland/source/chapter-07#p55
+  - references/homeland/source/chapter-07#p60
+  - references/homeland/source/chapter-07#p73
+  - references/homeland/design/scenes/fireball-at-his-own-feet
+
+# Appended from chapter 11. Existing claims above are unchanged.
+- statement: Alton's later understanding is that she was the youngest ruling matron, with unlimited-seeming potential, until she spent Lloth-given power to hinder a drow ambush of a gnomish patrol outside the city. She wanted one death, a wizard son of the third house, the house he remembers as DeVir's next victim. That son and that house are not named. Lloth objected, by this account, because deep gnomes are the worst enemy in the Underdark. Out of favor, the house was doomed. This scene does not show her dead.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch11-twenty-years
+  sources:
+  - references/homeland/source/chapter-11#p78-p80
+  - references/homeland/design/scenes/ch11-twenty-years

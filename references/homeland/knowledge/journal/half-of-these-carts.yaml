@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/half-of-these-carts
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/half-of-these-carts
+status: draft
+changes:
+- subject: references/homeland/knowledge/articles/duergar
+  fact: Two duergar caravans have locked a narrow lane. The carts hold giant crab legs and other delicacies. She reads them as rivals selling the same goods to the same house. She forgives the insolence if half the carts reach the Do'Urden gate that night. The food is ordered, not received. They know the pay will be thin.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-09#p90-p100
+  domain: world
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He winks that they eat well tonight. She would not let the chance pass without a gain.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-09#p97
+  domain: knowledge

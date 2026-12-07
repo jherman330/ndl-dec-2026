@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch28-they-will-heal
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch28-they-will-heal
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He sneers that Guenhwyvar now belongs to no one and throws the figurine down. The closer of that line is a stray mark, not another word. He snaps his fingers and is gone from in front of Drizzt. Lightning misses a feint. On a ledge twenty feet up, a scimitar goes through his ribs. The dying gasp protests that the fingers are broken. He had never seen this rage. If he had, he would not have agreed to the assassination, and he would have told Matron SiNafay to go sit on a stalagmite. She is not on the ledge. The stroke is on the page.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-28#p58-p75
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Anger holds off despair. He growls that no DeVir remains to claim vengeance. He cuts empty air, feints the lightning, and climbs a wall he would have called unclimbable. The narration guesses that he must have discarded one scimitar. That discard is not shown. Guenhwyvar, to him, is lost. Energy bolts hit his head. He is beside Masoj anyway. He looks at the stomped hand, feels the pain, and says that perhaps the fingers will heal.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-28#p58-p75
+  domain: characters
+- subject: references/homeland/knowledge/articles/onyx-figurine
+  fact: Masoj throws it down with the sneer that the cat belongs to no one. The stray closer is not another word. The figurine is on the ground again.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-28#p58-p59
+  domain: abilities

@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch26-false-master
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch26-false-master
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: The wound is one and not serious. The pressure is the returned command. He names Masoj Hun'ett as the sender and does not know Alton is in the city with a wand. He kneels, does not draw, and the cat knocks him down in play. The narration counts two foes defeated and does not name the pair. He demands to be led to the master he calls false. The meeting is not on the page. A damaged spelling of that master is not a new person. The sentence that stops on the urges is not finished. The old question of where a drow can go is still unanswered.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-26#p57-p75
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: After the instant of terror the command hammers again. The cat tries to see him as an ally. The unfinished sentence is not given an ending. Emotions that broke the magic finish as play. The cat is his in spirit, by the narration, and still held by someone he will not leave it with.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-26#p57-p75
+  domain: characters

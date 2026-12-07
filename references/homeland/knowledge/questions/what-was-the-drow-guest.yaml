@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-was-the-drow-guest
+type: question
+work: references/homeland/work
+status: draft
+text: What was the drow guest in Blingdenstone, beyond the correction from slave to
+  guest?
+events:
+- scene_id: references/homeland/design/scenes/ch23-a-single-clean-blow
+  state: introduced

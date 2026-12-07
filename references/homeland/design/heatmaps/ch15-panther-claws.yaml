@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 15 bargain. Presence, not quality.
+id: references/homeland/design/heatmaps/ch15-panther-claws
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch15-panther-claws
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-15#p57-p83
+    rationale: Silence, the admission, the unnamed trait, and the patrol plan each move once. The minutes he spends failing to name Drizzt are the dwell. One clear bargain, then a steady placement.
+  - dimension: action_intensity
+    value: 0
+    confidence: high
+    locator: references/homeland/source/chapter-15#p57-p83
+    rationale: The bolts and the cat are over, which is why action drops out of the scene. Two wizards talk. No hand is raised.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-15#p57-p64
+    rationale: A report would likely kill Alton and, by Masoj's account, erase the war's basis. The want to tell and the want to keep the pretext oppose each other. Nothing in the room is about to strike.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-15#p65-p74
+    rationale: Alton's frustration at an unprotected Do'Urden and Masoj's clenched irritation at ease without scars carry the portrait. Feeling is why the silence matters, more than the posting that follows.
+  - dimension: character_development
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-15#p68-p75
+    rationale: Masoj separates the person from the house and is given, by the narration, the passion Drizzt did not surrender. That reading will steer the later kill. Alton's plan is corrected into an impulse. Both are shifts of aim.
+  - dimension: character_revelation
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-15#p68-p83
+    rationale: The narration names the passion Masoj cannot find, and the laugh spends the cat as a leash. The reader leaves with a new reading of why this fighter offends the house that trained him.
+  - dimension: worldbuilding
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-15#p64-p79
+    rationale: The war needs a living pretext, the grand melee has a nine-year mark, and indenture scatters graduates across dozens of patrols. Those facts change what the silence and the figurine are for.
+  - dimension: mystery_and_intrigue
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-15#p74-p81
+    rationale: The trait he cannot name is one open question, and the patrol he has already fixed is one planted use of the cat. The reader is told both. Neither is withheld for long.
+  - dimension: stakes
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-15#p64-p83
+    rationale: The houses' war keeps its excuse, and a future back is promised to the claws. The costs are real and scheduled, not present in the room.
+  - dimension: humor_and_levity
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-15#p80-p83
+    rationale: The coy question about a master's leftover favor and the exchange of scimitars for claws are one lighter register at the close. The laugh is a threat. It does not carry the bargain.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-15#p77-p83
+    rationale: The failed murder becomes a shared indenture. The Hun'ett thread moves from a forbidden scout to a patrol already arranged around the cat.
+objective_metrics:
+  word_count: 708
+  dialogue_ratio_estimate: 0.55
+  beat_count: 3

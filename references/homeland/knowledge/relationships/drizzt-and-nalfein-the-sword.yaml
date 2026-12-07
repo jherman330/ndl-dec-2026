@@ -1,0 +1,15 @@
+# Relationship established in chapter 14. The killer named to Drizzt. The earlier file that leaves the killer unnamed is unchanged.
+id: references/homeland/knowledge/relationships/drizzt-and-nalfein-the-sword
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/nalfein
+claim: All he has ever learned until this room is that another drow killed Nalfein. Vierna says Dinin put his sword into Nalfein's back on the night of the DeVir battle, and that the act is too old to punish. This scene does not show that death. Drizzt hears it with the sacrifice he was promised and the family annihilated, children included.
+confidence: inferred
+stance: fact
+learned_in: references/homeland/design/scenes/ch14-it-never-happened
+sources:
+- references/homeland/source/chapter-14#p98-p110
+- references/homeland/design/scenes/ch14-it-never-happened

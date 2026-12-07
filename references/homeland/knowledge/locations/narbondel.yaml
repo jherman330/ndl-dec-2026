@@ -1,0 +1,115 @@
+# Knowledge article. Narbondel.
+id: references/homeland/knowledge/locations/narbondel
+type: article
+work: references/homeland/work
+subtype: location
+title: Narbondel
+status: draft
+facts:
+- statement: The central pillar is the city's clock. The archmage lights its base each day, and the heat climbs until the pillar is dark again.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/view-from-tier-breche
+  sources:
+  - references/homeland/source/chapter-01#p17-p18
+  - references/homeland/design/scenes/view-from-tier-breche
+- statement: At the start of the night it is dark, and Dinin reads that as midnight.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/view-from-tier-breche
+  sources:
+  - references/homeland/source/chapter-01#p17-p18
+  - references/homeland/design/scenes/view-from-tier-breche
+- statement: The cleric will not promise the raiders more than half a cycle of Narbondel before the daylight fails. They wait a couple of hours.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch20-half-a-cycle
+  sources:
+  - references/homeland/source/chapter-20#p9-p11
+  - references/homeland/design/scenes/ch20-half-a-cycle
+- statement: Drizzt's next patrol leaves at Narbondel's first light.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch21-as-it-once-was
+  sources:
+  - references/homeland/source/chapter-21#p45
+  - references/homeland/design/scenes/ch21-as-it-once-was
+- statement: SiNafay's first-strike clock uses a damaged pillar name. It is not read as Narbondel. The clean deadline in the same scene is ten days for Drizzt's death.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch21-within-ten-days
+  sources:
+  - references/homeland/source/chapter-21#p29
+  - references/homeland/source/chapter-21#p39
+  - references/homeland/design/scenes/ch21-within-ten-days
+- statement: Four cycles of Narbondel are four days.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/the-baenre-disk
+  sources:
+  - references/homeland/source/chapter-04#p1
+  - references/homeland/design/scenes/the-baenre-disk
+- statement: Baenre says Gomph seems always at work on Narbondel.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/methil-in-the-chapel
+  sources:
+  - references/homeland/source/chapter-04#p33
+  - references/homeland/design/scenes/methil-in-the-chapel
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: Alton watches Narbondel's rising heat-light while minutes become hours. The light does not name the house that ended DeVir.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/seven-centuries-of-searching
+  sources:
+  - references/homeland/source/chapter-07#p90
+  - references/homeland/design/scenes/seven-centuries-of-searching
+
+# Appended from chapters 10 through 12. Existing claims above are unchanged.
+- statement: The errand that clears Zaknafein and Rizzen is timed to Narbondel's light.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-this-farce
+  sources:
+  - references/homeland/source/chapter-10#p1-p3
+  - references/homeland/design/scenes/ch10-this-farce
+- statement: On the morning of the departure Dinin says the heat is growing in Narbondel and they must not be late.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch11-this-is-the-world
+  sources:
+  - references/homeland/source/chapter-11#p71
+  - references/homeland/design/scenes/ch11-this-is-the-world
+- statement: Hatch'net gives the lore room for fifty cycles of Narbondel.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-we-are-the-drow
+  sources:
+  - references/homeland/source/chapter-12#p13-p18
+  - references/homeland/design/scenes/ch12-we-are-the-drow
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: On the second day the audience begins as Narbondel begins its cycle. Briza brings him in. A thousand punishments cross his mind. No punishment of that kind is given.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch17-ninth-house
+  sources:
+  - references/homeland/source/chapter-17#p33-p47
+  - references/homeland/design/scenes/ch17-ninth-house
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: The quiet hour names the heat-light Nar-bondel, a sliver, with most drow asleep. The hyphenated printing is this clock, not a second pillar.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch26-where-would-i-go
+  sources:
+  - references/homeland/source/chapter-26#p2-p3
+  - references/homeland/design/scenes/ch26-where-would-i-go
+- statement: Its light is general, and the drow day is beginning, when Drizzt comes back through the compound.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch29-the-sword-belt
+  sources:
+  - references/homeland/source/chapter-29#p5
+  - references/homeland/design/scenes/ch29-the-sword-belt

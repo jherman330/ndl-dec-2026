@@ -1,0 +1,24 @@
+# Checkpoint for chapter-11 / score-scene.
+id: references/homeland/runs/0043-score-scene-chapter-11
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-11
+status: completed
+inputs:
+  - references/homeland/source/chapter-11
+  - schemas/rubrics/fantasy.v1.yaml
+  - references/homeland/design/scenes/ch11-extension-of-his-rage
+  - references/homeland/design/scenes/ch11-claim-your-second-kill
+  - references/homeland/design/scenes/ch11-to-lose-is-to-die
+  - references/homeland/design/scenes/ch11-this-is-the-world
+  - references/homeland/design/scenes/ch11-twenty-years
+outputs:
+  - references/homeland/design/heatmaps/ch11-extension-of-his-rage
+  - references/homeland/design/heatmaps/ch11-claim-your-second-kill
+  - references/homeland/design/heatmaps/ch11-to-lose-is-to-die
+  - references/homeland/design/heatmaps/ch11-this-is-the-world
+  - references/homeland/design/heatmaps/ch11-twenty-years
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

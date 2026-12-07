@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch13-you-will-not-harm-him
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch13-you-will-not-harm-him
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-13#p20-p34
+    rationale: A chosen murder, a prohibition, an exposure threat, and a hint that stops. One bargain. The reader feels the revenge move and then get leashed.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-13#p20-p34
+    rationale: Talk at a table. A chin in a palm. The fireball and the acid are scars, not events in the scene.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-13#p24-p30
+    rationale: His death is promised and forbidden in the same conversation. Exposure and the council's punishments press on the man who wants to strike. The outcome is a delay, and the pressure does not leave with it.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-13#p24-p34
+    rationale: Anxiety, a snarl, and a hot glimmer that means patience. Feeling decides the wait. It does not overwhelm the bargaining.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-13#p26-p34
+    rationale: Alton yields the timing and not the revenge. The reader sees an intention checked by fear of having no allies.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-13#p24-p34
+    rationale: Drizzt is named the first pain for Malice, and Masoj's withheld plan is a new reading of who holds the rage and who is allowed to spend it.
+  - dimension: worldbuilding
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-13#p20-p32
+    rationale: A blasted Sorcere chamber, an acid-torn face, an adopted house, an imposter's punishment, and a traceless fall as the model for removing a great house. Several facts change what the watcher on the mushroom now is.
+  - dimension: mystery_and_intrigue
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-13#p31-p34
+    rationale: The rise from the barracks, where the blow was explained, is this refusal to explain. SiNafay's plan is withheld on purpose. The unfinished sentence is the scene's engine.
+  - dimension: stakes
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-13#p24-p30
+    rationale: Drizzt's life is selected as the first pain for Malice, and Alton's exposure is the price of taking it early. Station and survival are immediate even though the blow is deferred.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: low
+    locator: references/homeland/source/chapter-13#p32-p32
+    rationale: His pleasure in the intrigue is not a joke the reader is invited to share. Lightness is almost absent.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-13#p24-p34
+    rationale: The rage at the mushroom acquires a named first target and a leash. The reader feels the Hun'ett plot touch Drizzt without being shown the war.
+objective_metrics:
+  word_count: 556
+  dialogue_ratio_estimate: 0.72
+  beat_count: 4

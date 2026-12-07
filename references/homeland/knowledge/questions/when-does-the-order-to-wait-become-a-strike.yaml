@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/when-does-the-order-to-wait-become-a-strike
+type: question
+work: references/homeland/work
+status: draft
+text: When does the order to wait become an order to strike the boy?
+events:
+- scene_id: references/homeland/design/scenes/eyes-in-the-academy
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch13-you-will-not-harm-him
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch15-dark-side-of-magic
+  state: reinforced

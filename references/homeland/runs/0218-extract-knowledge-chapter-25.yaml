@@ -1,0 +1,43 @@
+# Checkpoint for Chapter 25 knowledge.
+id: references/homeland/runs/0218-extract-knowledge-chapter-25
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-25
+status: completed
+inputs:
+  - references/homeland/source/chapter-25
+  - references/homeland/design/scenes/ch25-not-forgiven
+  - references/homeland/design/scenes/ch25-the-scrying-bowl
+  - references/homeland/design/scenes/ch25-which-has-changed
+  - references/homeland/design/scenes/ch25-child-killer
+  - references/homeland/design/scenes/ch25-i-kill-drow
+  - references/homeland/design/scenes/ch25-so-now-we-know
+  - references/homeland/design/scenes/ch25-my-son
+  - references/homeland/design/scenes/ch25-no-longer-alone
+outputs:
+  - references/homeland/knowledge/articles/scrying-bowl
+  - references/homeland/knowledge/bios/monsters/yochlol
+  - references/homeland/knowledge/bios/characters/malice
+  - references/homeland/knowledge/bios/characters/briza
+  - references/homeland/knowledge/bios/characters/vierna
+  - references/homeland/knowledge/bios/characters/maya
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/zaknafein
+  - references/homeland/knowledge/factions/house-do-urden
+  - references/homeland/knowledge/articles/lloth
+  - references/homeland/knowledge/articles/surface-elves
+  - references/homeland/knowledge/relationships/malice-and-drizzt-decided-wrongly
+  - references/homeland/knowledge/relationships/zaknafein-and-drizzt-my-son
+  - references/homeland/knowledge/relationships/zaknafein-and-drizzt-no-longer-alone
+  - references/homeland/knowledge/journal/ch25-not-forgiven
+  - references/homeland/knowledge/journal/ch25-the-scrying-bowl
+  - references/homeland/knowledge/journal/ch25-which-has-changed
+  - references/homeland/knowledge/journal/ch25-child-killer
+  - references/homeland/knowledge/journal/ch25-i-kill-drow
+  - references/homeland/knowledge/journal/ch25-so-now-we-know
+  - references/homeland/knowledge/journal/ch25-my-son
+  - references/homeland/knowledge/journal/ch25-no-longer-alone
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

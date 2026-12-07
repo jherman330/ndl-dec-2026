@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch19-a-surface-raid
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch19-a-surface-raid
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He tells only the panther that he does not know the worth of the week's kills. Dinin was near enough to hear.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-19#p7-p10
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: A week ago Dinin put the cat at the point and ended Masoj's claim by answering that Masoj was his.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-19#p3-p5
+  domain: characters
+- subject: references/homeland/knowledge/articles/surface-raid
+  fact: The finest patrol leaves in a fortnight for a surface raid on the elves, two or three weeks by Dinin's count. A damaged name on the duration question is not given to Drizzt.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-19#p24-p30
+  domain: world
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He will go. He hopes the elves will excuse his people, and he already suspects the hope is a lie.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-19#p31
+  domain: characters

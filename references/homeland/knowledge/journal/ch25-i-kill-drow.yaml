@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch25-i-kill-drow
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch25-i-kill-drow
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He echoes enjoy and corrects it to satisfaction. He kills, he teaches others to kill, and he roars that it is to kill drow. Malice would not let him live if he did not serve her evil designs. She hates him and despises him for what he knows. He asks if Drizzt is blind to the evil or consumed by the frenzy they call life. No frenzy holds him. The lament is damaged where a pronoun should carry the next clause, and again where he refuses the world as his own and as his heart. Those gaps are not filled into a credo. What remains is that he lives as best he can, that he kills drow to serve Malice and to placate the rage in his soul, and that the children's screams bring the fury back tenfold. He pins Drizzt to a wall. The sword tip draws a droplet. He starts "Dinin said" and the line breaks off. It is not completed. He leaps back, overwhelmed, when the child is declared alive.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-25#p53-p69
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He cannot tell who is standing there. His retort, that the frenzy holds Zak, has little conviction. If Zak kills because he hates what the drow have become, the blame he can find is cowardice. At the sword point he gasps that the child lives. He swears he did not kill the elven child. Dinin was mistaken, fooled by him. He knocked the child down only to spare her, and covered her with the blood of her murdered mother to mask his own cowardice. The mother's death is his account in this room and is not staged here. He says he killed no elves that day. The only times he desired to kill were his own companions. The child is not recorded dead.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-25#p59-p69
+  domain: characters

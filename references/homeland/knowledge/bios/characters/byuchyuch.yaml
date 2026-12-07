@@ -1,0 +1,41 @@
+# Biography drawn from chapter 10. Byuchyuch, the goblin used in the farce.
+id: references/homeland/knowledge/bios/characters/byuchyuch
+type: bio
+work: references/homeland/work
+name: Byuchyuch
+kind: character
+status: draft
+motivation: After ten years indentured, he wants the commoner's place he is promised.
+abilities: []
+limitations:
+- The change is appearance only.
+- He is not a drow fighter.
+facts:
+- statement: A chest walks in on eight spider legs and he comes behind it. Malice calls him by name and casts a long spell. His features bulge, his skin darkens, and he looks like a male drow. One printed form of the name is split by a hyphen. That is the same slave. He is pleased and unaware.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-this-farce
+  sources:
+  - references/homeland/source/chapter-10#p20-p24
+  - references/homeland/design/scenes/ch10-this-farce
+- statement: Maya names him her champion and promises a free commoner's place if he kills one inferior fighter. After ten years indentured he is eager. The place is not given.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch10-this-farce
+  sources:
+  - references/homeland/source/chapter-10#p20-p24
+  - references/homeland/design/scenes/ch10-this-farce
+- statement: He realizes the bout is not a simple task, then believes again when Malice says the items will be his if he kills Drizzt. He cannot imagine losing. The clumsiness is real. Drizzt slaps the sword away and stops the point at the chest.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-finish-the-strike
+  sources:
+  - references/homeland/source/chapter-10#p34-p41
+  - references/homeland/design/scenes/ch10-finish-the-strike
+- statement: Briza freezes him, still aware and trying to dive. Further commands drive the blade between his ribs. She lets the holding spell go in time for him to see it. He is dead.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-finish-the-strike
+  sources:
+  - references/homeland/source/chapter-10#p42-p52
+  - references/homeland/design/scenes/ch10-finish-the-strike

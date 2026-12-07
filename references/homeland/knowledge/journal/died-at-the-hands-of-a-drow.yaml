@@ -1,0 +1,31 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/died-at-the-hands-of-a-drow
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/died-at-the-hands-of-a-drow
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/nalfein
+  fact: Zak says there were two brothers at the birth, Dinin and an older wizard, Nalfein, killed in battle the night Drizzt drew breath, at the hands of a drow. This scene does not show that death and does not name the killer. A broken "I . ." before a pause is not completed into a confession.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-08#p42-p48
+  domain: knowledge
+  before: Both brothers is said. The name is not given in this scene.
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: War with another city is his guess. Zak lets it stand and leaves. Dwarves, gnomes, conquerors, rogue monsters, and wicked surface elves are all refused. The raid, the house, and the brother's hand are not added.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-08#p44-p50
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He decides Malice omitted the story because she did not think it worth telling. He will let her or one of her subordinates destroy the innocent logic.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-08#p42
+  - references/homeland/source/chapter-08#p50
+  domain: knowledge
+  before: He sees innocence, a lack of malice, and the same unusual principles he holds. He thinks half the Academy would lose to Drizzt now. He sets four centuries against a life that has not reached a score of years. The cross-down stands until a better counter is found. He has trained the army of House Do'Urden, ten times that number at Melee-Magthere, Rizzen, the sisters, and both brothers. The other student who tried the counter is not named.

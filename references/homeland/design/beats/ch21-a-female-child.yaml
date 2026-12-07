@@ -1,0 +1,62 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch21-a-female-child
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch21-a-female-child
+status: draft
+beats:
+- id: references/homeland/design/beats/ch21-a-female-child#1
+  order: 1
+  paragraph_start: 1
+  paragraph_end: 15
+  beat_type: reveal
+  function: Install the false kill as the raid's best stroke.
+  participants:
+  - Matron Malice Do'Urden
+  - Dinin Do'Urden
+  - Drizzt Do'Urden
+  - Briza Do'Urden
+  - Zaknafein Do'Urden
+  action: Briza, Vierna, and Maya watch, impassive, hiding jealousy. Dinin answers in a voice thick with the pleasure. No drow died. They cut, slashed, bit, and ripped, and the recounting brings the lust back so hard he drools. Malice cuts in. She cares what the raid did for her house. Five, he says, all females. Her smile thrills him. The scowl returns for Drizzt. She does not doubt his weapons. She has come to suspect he carries too much of Zak's emotional makeup to be an asset in such work. Dinin's smile confuses her. He drapes an arm on his brother. Drizzt got only one, and it was a female child. One is not enough for her. From the shadows Zak listens, unable to shut the elderboy's words out. Of every evil he has met in the city, this disappointment is the worst. Drizzt has killed a child. Dinin insists on the manner. He hacked her apart and sent Lloth's fury into the twitching body. The Spider Queen must have treasured that kill above the rest. Malice repeats the count, and the scowl barely softens. Dinin adds the second. Shar Nadal of House Maevret stole a female from Drizzt's blade. Briza reasons that Lloth will favor Maevret. Dinin says no. Drizzt punished him, and the son of that house would not answer the challenge. The memory sticks. Drizzt wishes Shar Nadal had come back, so the rage could have gone further, and the wish itself brings guilt.
+  information: The hacking is Dinin's account of the glade. Zak receives it as fact. The house name and the thief's name are given here for the first time. Drizzt's wish and the guilt are inward.
+  emotional_change: Dinin's lust, Malice's thrill and then her suspicion, Zak's dismay, and Drizzt's guilt at his own leftover rage.
+  tension_change: A threat of a question becomes a tally the matron can almost refuse.
+  state_change: The child is on Drizzt's account. The stolen kill has been punished and does not enrich the other house.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch21-a-female-child#2
+  order: 2
+  paragraph_start: 16
+  paragraph_end: 16
+  beat_type: gain
+  function: Convert the tally into the goddess's favor and a promise against the unknown house.
+  participants:
+  - Matron Malice Do'Urden
+  - Dinin Do'Urden
+  - Drizzt Do'Urden
+  action: She beams. Both sons acted properly. The Spider Queen will look on the house with favor for this event and guide them to victory over the unknown house that seeks to destroy them.
+  information: The enemy is still unknown in her mouth. The favor is her expectation, not a sign shown in the hall.
+  emotional_change: Suspicion retires into satisfaction. Dinin has the thrill of her approval.
+  tension_change: The grading ends.
+  state_change: The raid is filed as piety, and the coming fight is filed as Lloth's to guide.
+  related_beats:
+  - references/homeland/design/beats/ch21-a-female-child#1
+  confidence: observed
+- id: references/homeland/design/beats/ch21-a-female-child#3
+  order: 3
+  paragraph_start: 17
+  paragraph_end: 21
+  beat_type: reflection
+  function: Measure the report against the mercy he did not give.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  - Dinin Do'Urden
+  action: Zak leaves with his eyes down, one hand rubbing the sword hilt. He remembers deceiving Drizzt with the light bomb, having him defenseless and beaten. He could have killed him then, mercifully, and released him from what life in the city was going to be. He pauses in the corridor and looks back. The brothers come out. Drizzt gives him one accusatory look and pointedly takes a side passage. The gaze cuts. Zak tells himself it has come to this. The youngest warrior, full of the hate that embodies the race, has learned to despise him for what he is. He thinks again of the training gym, the second when the boy's life hung on a poised sword. That would have been merciful. With the look still in him, he cannot decide whether the mercy would have been greater for Drizzt or for himself.
+  information: The light bomb and the poised sword are his memory of a chance he did not take. The chapter does not stage that hour. The look's cause is not explained to him.
+  emotional_change: Dismay deepens into a cut, then into a regret that includes his own pain.
+  tension_change: The hall's satisfaction empties into a corridor.
+  state_change: Zak believes the boy is lost to the hate, and that the boy hates him for being what he is.
+  related_beats:
+  - references/homeland/design/beats/ch21-a-female-child#1
+  confidence: observed

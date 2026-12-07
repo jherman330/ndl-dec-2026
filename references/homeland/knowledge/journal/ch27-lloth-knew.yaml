@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch27-lloth-knew
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch27-lloth-knew
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: When Malice says Drizzt has gone, his first fear is that the house drove the boy out or killed him. The mere disobedience lets him relax and call the boy spirited. He treats the meeting as a trial whose punishment is already decided. The crime she then names is that the elven child lives. He understands that both she and Lloth know. He nods. Dissent, he believes, would make Drizzt's case worse. The price is still unsaid. No killing of the boy is shown.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-27#p21-p41
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: Drizzt left against her command. She drops the sarcasm when she says the boy has displeased the Spider Queen. The crime is that the elven child lives. They are about to go to war, they are not in Lloth's favor, and the situation must be corrected. She does not name the price in this stretch. Briza's interruptions read as rehearsed.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-27#p21-p41
+  domain: knowledge
+- subject: references/homeland/knowledge/articles/lloth
+  fact: Malice says the boy has displeased the Spider Queen, and that the elven child lives. Zak takes Malice's knowledge and Lloth's as the same disaster. The goddess is not shown in the room. The correction is required and not yet specified.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-27#p33-p41
+  domain: knowledge

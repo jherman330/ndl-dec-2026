@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch24-i-do-not-enjoy-being-embarrassed
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch24-i-do-not-enjoy-being-embarrassed
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She smashes a shard and demands which person in the family keeps a secret from her. The daughters deny missing an obvious threat. She seizes on Briza's she, then accepts he. She wants Drizzt and Dinin brought when they return, and Rizzen and Zaknafein brought now. She says all the family must be present, then refuses soldiers, cousins, and a general war party. Her reason is the handmaiden. If someone outside the direct family knew, the answer would have been given. That narrowing is her reading. Asking a question whose answer sits inside her circle is the embarrassment she will not enjoy.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-24#p47-p63
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/briza
+  fact: She first says she, then corrects the guess to he. A son, Zaknafein, or Rizzen may hold it. She adds that Drizzt and Dinin have been out of the house and the city, in a patrol group that includes children of every powerful house that would dare the threat. She is to bring Rizzen and Zaknafein. Cousins and soldiers are her question, and Malice shuts it.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-24#p47-p63
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She calls the males too stupid to know a detail's importance. She and Maya are to bring the brothers when they return to Menzoberranzan. Her offer of a whole-clan war party is refused.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-24#p55-p63
+  domain: knowledge
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: The interrogation will be the direct family only. Rizzen, Zaknafein, Dinin, and Drizzt are ordered to the reckoning. Soldiers and cousins are excluded by Malice's reading of the handmaiden, not by evidence from the patrol. No name has been spoken.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-24#p55-p63
+  domain: threads

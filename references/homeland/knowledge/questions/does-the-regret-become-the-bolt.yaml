@@ -1,0 +1,12 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-the-regret-become-the-bolt
+type: question
+work: references/homeland/work
+status: draft
+text: Does the regret stay a sentence, or become the bolt he did not fire sixteen
+  years ago?
+events:
+- scene_id: references/homeland/design/scenes/fireball-at-his-own-feet
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch15-guenhwyvar
+  state: partially_answered

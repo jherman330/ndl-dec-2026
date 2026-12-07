@@ -1,0 +1,18 @@
+# Checkpoint for the Chapter 22 reader fields.
+id: references/homeland/runs/0140-enrich-scene-chapter-22
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-22
+status: completed
+inputs:
+  - references/homeland/source/chapter-22
+outputs:
+  - references/homeland/design/scenes/ch22-plucking-gems
+  - references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+  - references/homeland/design/scenes/ch22-might-we-parley
+  - references/homeland/design/scenes/ch22-summoning-stone
+  - references/homeland/design/scenes/ch22-enemy-saved-his-life
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: none
+next_action: Score the five scenes.

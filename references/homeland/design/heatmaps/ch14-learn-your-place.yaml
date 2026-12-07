@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 14 room standoff. Presence, not quality.
+id: references/homeland/design/heatmaps/ch14-learn-your-place
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch14-learn-your-place
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-14#p63-p76
+    rationale: Charge, blows, drawn steel, a private calculation, and Vierna's order each turn the room. The calculation is the dwell. The rest moves quickly.
+  - dimension: action_intensity
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-14#p64-p75
+    rationale: A smack, a caught punch, and weapons that come out and go away are a brief clash. The reader gets the threat of a duel more than the duel.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-14#p69-p76
+    rationale: Only one brother walks out if the attack comes, and Malice would not be merciful if she heard of it. The outcome stays immediate until Vierna spends the pause.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-14#p63-p73
+    rationale: His insistence and Dinin's threat are hot, then Dinin's fear of a future treachery cools the strike. Feeling decides whether the blades move.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-14#p70-p75
+    rationale: Drizzt will face his brother and will not strike first. Dinin discovers he may lose to the secondboy and takes the exit Vierna offers. Intentions shift inside the ranks they already have.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-14#p70-p75
+    rationale: The pause before the door is one new reading of an elderboy who is not sure he can win, and of a secondboy who will defend and will not start the blow.
+  - dimension: worldbuilding
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-14#p68-p76
+    rationale: Secondboy, elderboy, and a mistress entering a master's room restate rank the reader can already use. Little new rule is required for the standoff.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-14#p63-p67
+    rationale: The planted child is pressed again and still not confessed. The question waits outside the door she has not explained. It does not drive the blades.
+  - dimension: stakes
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-14#p71-p76
+    rationale: A brother's life is the immediate cost of the next move, and the matron's punishment is the cost of the move being reported. Both are personal and close.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-14#p63-p76
+    rationale: The laughter at the waif is gone, which is why levity falls once they are alone. Nothing in the room is played as wit. The relief is that a fight was avoided, not that anyone joked.
+  - dimension: narrative_progression
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-14#p74-p76
+    rationale: The public rebuke becomes a private standoff and is frozen. The patrol thread is held in place so a sister can open a different one.
+objective_metrics:
+  word_count: 337
+  dialogue_ratio_estimate: 0.45
+  beat_count: 3

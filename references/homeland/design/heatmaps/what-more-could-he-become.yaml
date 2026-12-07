@@ -32,6 +32,11 @@ scores:
   confidence: high
   locator: references/homeland/source/chapter-05#p29-p31
   rationale: She asks what he might become and then makes the question his fault. The opening and the shutting are both in the scene.
+- dimension: character_revelation
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-05#p28-p31
+  rationale: The private estimate no longer reads as protection. She can see the scars, ask what was lost, and assign the blasphemy to the child who inspired it. The question is a change in her. The transfer is what overturns the reader.
 - dimension: worldbuilding
   value: 4
   confidence: medium

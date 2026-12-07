@@ -1,0 +1,47 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch13-so-i-have-learned
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch13-so-i-have-learned
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Luck gives him Kelnozz first. The first combination wins. He wants the full jab into the ribs and does not take it. The reason beyond that desire and that restraint is not stated. He fights alone. In two hours five remain. After two more hours the final is Berg'inyon. He calls for an open fight and wins with a wire that was already set. The page does not show the setting. He answers, grimly, that he has learned. He is not shown hearing the warning aimed at Dinin.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-13#p46-p58
+  domain: characters
+  before: On the way down the tunnel he will not join Kelnozz again. He has not forgotten last year's blow. He says Kelnozz cannot win in the open. It is not a boast. If they meet, it will be as opponents. He walks off.
+- subject: references/homeland/knowledge/bios/characters/kelnozz
+  fact: He is the first opponent and the first taken down. He is not killed. The full thrust is held back.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-13#p46
+  domain: characters
+  before: He asks to join again, this time to the top of the class, and calls second rank highly honored. He says a repeat of the blow would be foolish because Drizzt is more careful. He does not follow. The knowledge that he will not settle for less than the win is Drizzt's, not a confession in the tunnel.
+- subject: references/homeland/knowledge/bios/characters/berg-inyon
+  fact: He is the other finalist. He rushes from behind, trips the wire, and takes the blue light with a pole at his throat. He is not killed. A cook line from the barracks is not a posting.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-13#p47-p59
+  domain: characters
+  before: He is the hardest opponent, a son of House Baenre. He concedes with a pole at the neck and takes the blue light. He is not killed.
+- subject: references/homeland/knowledge/bios/characters/hatchnet
+  fact: He names a Do'Urden the champion and tells Dinin that elderboys should beware secondboys with such skills. The warning is spoken to Dinin, not to Drizzt.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-13#p59
+  domain: knowledge
+  before: He is more than a little impressed, whistles that Drizzt is good, then chuckles, puts the light on Drizzt, and calls him a fool and a good fool.
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He mutters that Drizzt is still a fool for showing his position. The master's reminder takes his widening smile.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-13#p49-p59
+  domain: knowledge
+  before: Pride in the compliments becomes wariness. He is elderboy because he eliminated Nalfein. The knife, the meld, and the chapel are not retold. He fears Drizzt is eyeing, perhaps, the title. The perhaps keeps that eyeing as Dinin's fear, not as a declared intent. Beats that share the year's last sentence have no paragraph range, and none is invented.

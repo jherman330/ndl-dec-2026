@@ -1,0 +1,23 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch13-unscathed
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch13-unscathed
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He takes little pride in the second-year win. The scimitars become his only friends and the only things he dares trust. He wins the grand melee in the third year and the year after, despite many conspiracies, then wins the melee of students three years older. No blow of those fights is shown. He promises himself he will survive unscathed. As the battles take on brutal reality, he is caught in heated situations he cannot so easily brush away. Those situations are not narrated.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-13#p60-p70
+  domain: characters
+  before: Luck gives him Kelnozz first. The first combination wins. He wants the full jab into the ribs and does not take it. The reason beyond that desire and that restraint is not stated. He fights alone. In two hours five remain. After two more hours the final is Berg'inyon. He calls for an open fight and wins with a wire that was already set. The page does not show the setting. He answers, grimly, that he has learned. He is not shown hearing the warning aimed at Dinin.
+- subject: references/homeland/knowledge/locations/tier-breche
+  fact: A fighter spends ten years and begins at twenty. A wizard endures thirty in Sorcere and starts at twenty-five. A budding priestess spends fifty in Arach-Tinilith and starts at forty. The age of twenty is not applied to Drizzt as a stated birthday. Four years are single weapons, and the masters have little to add to Zaknafein. Two years are group tactics. Three put those tactics beside and against wizards and clerics. The last year is six months in Sorcere and six months under the priestesses. Prowess does not shorten the term. The narration calls the continuing precepts lies of hatred that keep the drow in controllable chaos.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-13#p63-p68
+  domain: world
+  before: He places Sorcere, Arach-Tinilith, and Melee-Magthere. The pyramid is his home for nine years. Twenty-five novice fighters is unusually large. A damaged Sorcere phrase prints sixth where the parallel on the page is six. That word is read as six months in the tenth year, not as a sixth school.

@@ -1,0 +1,12 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-will-the-academy-do-to-the-laugh
+type: question
+work: references/homeland/work
+status: draft
+text: What will the Academy's principles actually do to a student who laughs in the
+  training room?
+events:
+- scene_id: references/homeland/design/scenes/steal-that-smile
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch12-we-are-the-drow
+  state: partially_answered

@@ -1,0 +1,94 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch27-lloth-knew
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch27-lloth-knew
+status: draft
+beats:
+- id: references/homeland/design/beats/ch27-lloth-knew#1
+  order: 1
+  paragraph_start: 17
+  paragraph_end: 20
+  beat_type: levity
+  function: Mark the summons as a ridicule.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice
+  action: He offers a bow and pulls the nightshirt wide so the unfit dress is obvious. He wants her to know he feels ridiculed at this hour. She gives no greeting. She settles back, one hand on her sharp chin, eyes locked on him. He dares the question of why he was summoned, sarcasm still in the voice, and says he would rather return to sleep. They should not hand House Hun'ett a tired weapon master.
+  information: The nightshirt is his protest. Her silence is the answer to the bow. Hun'ett is the war he uses as a reason to be left alone.
+  emotional_change: Suspicion wears itself as mockery.
+  tension_change: The audience starts as an insult instead of a charge.
+  state_change: He is on display, and she has not yet said the cause.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch27-lloth-knew#2
+  order: 2
+  paragraph_start: 21
+  paragraph_end: 24
+  beat_type: reveal
+  function: Strike him with the boy's absence, then give the absence an innocent cause.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice
+  - Drizzt Do'Urden
+  action: Malice growls that Drizzt has gone. The news takes the teasing smile off his face. He straightens. She adds that the boy left the house against her commands. He relaxes, visibly. When she first said Drizzt was gone, he had thought she and her cohorts had driven the boy out or killed him.
+  information: The departure was against her command. His worse fear is a house killing or an expulsion. The command-breaking is a relief beside that fear.
+  emotional_change: Mockery vanishes, then relief returns when the news shrinks.
+  tension_change: A death-fear eases into a scolding.
+  state_change: He knows Drizzt left by choice. He does not know where.
+  related_beats:
+  - references/homeland/design/beats/ch27-lloth-knew#1
+  confidence: observed
+- id: references/homeland/design/beats/ch27-lloth-knew#3
+  order: 3
+  paragraph_start: 25
+  paragraph_end: 32
+  beat_type: confrontation
+  function: Play the rehearsed minor charge against a trial he thinks is finished.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice
+  - Briza
+  action: He calls the boy spirited and sure to return soon. Malice echoes the word, and the tone withholds approval. He says it again. There is no need for alarm or for extreme measures. He glares at Briza, knowing the matron called him for more than the news of a departure. Briza snarls a rehearsed interruption. The secondboy disobeyed. He answers with spirited once more, a minor indiscretion, and tries not to chuckle. Malice notes how often he seems to have those, and compares him to another spirited male of the house. He bows and takes the comparison as a compliment. He believes the punishment, if she means to punish him at all, is already decided, and that his conduct at this trial will hardly matter.
+  information: He hears Briza's line as rehearsed. He files the meeting as a trial. He thinks the outcome is fixed before he speaks.
+  emotional_change: Relief slides back into sarcasm, then into a cold practicality.
+  tension_change: The scolding feels staged, which makes it more dangerous.
+  state_change: He has stopped trying to win the charge of disobedience.
+  related_beats:
+  - references/homeland/design/beats/ch27-lloth-knew#2
+  confidence: observed
+- id: references/homeland/design/beats/ch27-lloth-knew#4
+  order: 4
+  paragraph_start: 33
+  paragraph_end: 38
+  beat_type: reversal
+  function: Replace the night outside with the living child.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice
+  - Drizzt Do'Urden
+  action: Malice growls, openly enraged and tired of the sarcasm, that the boy has displeased the Spider Queen. Even he was never foolish enough to do that. A dark cloud crosses his face. The meeting is serious. Drizzt's life could be at stake. She says he knows the crime, eases back, and enjoys having him concerned and defensive. She has found the vulnerable spot. It is her turn to tease. He protests that leaving the house is a minor error, a trifle Lloth would not notice. She tells him not to feign ignorance. He knows the elven child lives. He loses his breath. Malice knows. Lloth knows.
+  information: The Spider Queen's displeasure is the real charge. The crime is the survival of the elven child. His gasp treats Malice's knowledge and Lloth's as the same disaster.
+  emotional_change: Dismissive calm breaks into dread.
+  tension_change: A minor scolding becomes a divine bill.
+  state_change: The spared child is a known fact in the room, and he knows that he is known.
+  related_beats:
+  - references/homeland/design/beats/ch27-lloth-knew#3
+  confidence: observed
+- id: references/homeland/design/beats/ch27-lloth-knew#5
+  order: 5
+  paragraph_start: 39
+  paragraph_end: 41
+  beat_type: decision
+  function: Take the nod that the house must pay.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice
+  action: She continues calmly. They are about to go to war, they are not in Lloth's favor, and they must correct the situation. She looks at him directly and says he knows their ways and knows they must do this. He nods, trapped. Anything he does now to disagree would only make matters worse for Drizzt, if they can be worse.
+  information: She names a coming war and Lloth's disfavor, and she does not name the opponent in this stretch. The correction is required and not yet specified. His nod is a choice to keep dissent from making Drizzt's case worse.
+  emotional_change: The gasp settles into a trapped agreement.
+  tension_change: The argument ends because dissent would cost the son.
+  state_change: He has accepted that the house must answer Lloth. The price is still unsaid.
+  related_beats:
+  - references/homeland/design/beats/ch27-lloth-knew#4
+  confidence: observed

@@ -1,0 +1,18 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/which-of-zaks-two-teachings
+type: question
+work: references/homeland/work
+status: draft
+text: When the luck he has used runs out, which of Zak's two teachings will he keep,
+  the refusal or the kill-or-be-killed?
+events:
+- scene_id: references/homeland/design/scenes/ch25-no-longer-alone
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch26-where-would-i-go
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch26-false-master
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch29-never-again
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch29-not-likely
+  state: resolved

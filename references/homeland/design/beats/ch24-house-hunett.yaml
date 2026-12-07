@@ -1,0 +1,104 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch24-house-hunett
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch24-house-hunett
+status: draft
+beats:
+- id: references/homeland/design/beats/ch24-house-hunett#1
+  order: 1
+  paragraph_start: 138
+  paragraph_end: 145
+  beat_type: confrontation
+  function: Open the family interrogation on memory and the whip.
+  participants:
+  - Drizzt Do'Urden
+  - Matron Malice Do'Urden
+  - Dinin Do'Urden
+  - Briza Do'Urden
+  action: Malice growls in Drizzt's face that he knows something. One word of the demand is garbled and is not restored. He slumps back and glances at the gathered family. Dinin, grilled a moment ago, kneels with his chin in hand and tries to find an answer before the techniques worsen. He does not miss Briza's motions toward the snake whip. Malice slaps Drizzt and steps away. She snaps that one of them learned the enemy's identity out on patrol, some hint or sign. Dinin offers that they may have seen it and not known it for what it was. She screams silence. They may speak when they know the answer, and only then. She tells Briza to help Dinin find his memory. Dinin drops his head to his folded arms and arches his back. A damaged token opens the line about how any other posture would enrage her more. The token is not restored. Drizzt closes his eyes, recounts the patrols, and jerks at the crack and his brother's soft groan.
+  information: The interrogation is already in progress when the chapter returns to it. The hint, if it exists, was on patrol. The garbled tokens are refused as dialogue.
+  emotional_change: The demand lands as a slap and as his brother's groan.
+  tension_change: A family gathering becomes a whipping for memory.
+  state_change: Dinin is under the whip. Drizzt is searching the patrols.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch24-house-hunett#2
+  order: 2
+  paragraph_start: 146
+  paragraph_end: 152
+  beat_type: reveal
+  function: Turn the lightning into the name of a house.
+  participants:
+  - Drizzt Do'Urden
+  - Matron Malice Do'Urden
+  - Dinin Do'Urden
+  - Vierna Do'Urden
+  - Briza Do'Urden
+  - Zaknafein Do'Urden
+  action: Drizzt whispers Masoj, almost unconsciously. Malice holds up a hand and stops the whip, to Briza's dismay. He says it louder. Masoj Hun'ett, in the fight against the gnomes, tried to kill him. The family, particularly Malice and Dinin, lean in. He explains the elemental and spits the last word as a curse on Zaknafein, with an angry glare at the weapon master. Masoj struck him down with lightning. Vierna insists Masoj may have been shooting for the monster. Masoj insisted he killed the elemental, and the patrol's high priestess denied the claim. Drizzt says Masoj waited, did nothing until Drizzt began to gain the advantage, then loosed magic as much at him as at the elemental, hoping to destroy both. Malice whispers House Hun'ett. Briza says Fifth House, under Matron SiNafay. Malice says that is the enemy.
+  information: The high priestess denied Masoj the kill. Drizzt's reading is timing and aim, not a witnessed order from Hun'ett. Fifth House and SiNafay are Briza's identification.
+  emotional_change: A whisper under the whip becomes the room's forward lean, then the matron's quiet certainty.
+  tension_change: Pain pauses because a name has arrived.
+  state_change: House Hun'ett is the enemy the chapel came to find.
+  related_beats:
+  - references/homeland/design/beats/ch24-house-hunett#1
+  confidence: observed
+- id: references/homeland/design/beats/ch24-house-hunett#3
+  order: 3
+  paragraph_start: 153
+  paragraph_end: 160
+  beat_type: confrontation
+  function: Set jealousy and the cat beside the war reading.
+  participants:
+  - Drizzt Do'Urden
+  - Dinin Do'Urden
+  - Matron Malice Do'Urden
+  - Zaknafein Do'Urden
+  action: Dinin says perhaps not, and wonders as he speaks why he did not leave it alone. Disproving the theory invites more whipping. Malice hates the hesitation and commands him to explain. He says Masoj was angry at being excluded from the surface raid. They left him in the city to witness the triumphant return. One spelling of Dinin's name in that speech is capitalized in the middle and is not treated as another person. He fixes his eyes on his brother. Masoj has ever been jealous of Drizzt and of the glories, rightly or wrongly. Many are jealous and would see Drizzt dead. Drizzt shifts, knowing the last words as an open threat, and marks Zak's smug smile. Malice asks if he is certain and is interrupted. Dinin mentions the cat, Masoj's magical pet, which holds closer to Drizzt than to the wizard. Drizzt protests that Guenhwyvar walks the point beside him, a position Dinin ordered. Dinin retorts that Masoj does not like it. Drizzt thinks, and keeps silent, that perhaps that is why the cat was put there. He asks himself if he is seeing conspiracies in coincidence, or if the world is truly this full of schemes.
+  information: The surface-raid exclusion and the jealousy are Dinin's alternative. Guenhwyvar's point position was Dinin's order. Zak's smile is seen and not explained.
+  emotional_change: The name's relief is cut by a threat and by doubt.
+  tension_change: A settled house is pulled back into argument.
+  state_change: Hun'ett is still the leading name, and a personal motive is now in the room.
+  related_beats:
+  - references/homeland/design/beats/ch24-house-hunett#2
+  confidence: inferred
+- id: references/homeland/design/beats/ch24-house-hunett#4
+  order: 4
+  paragraph_start: 161
+  paragraph_end: 166
+  beat_type: decision
+  function: Take Drizzt's certainty as enough to count the enemy house.
+  participants:
+  - Drizzt Do'Urden
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  - Dinin Do'Urden
+  action: Malice asks again if he is certain. He asserts that Masoj tried to kill him. He does not know the reasons. He does not doubt the intent. Briza calls House Hun'ett a mighty foe. Malice says they must learn of them and dispatches the scouts. She will know the count of soldiers, of wizards, and particularly of clerics. Dinin begins an objection that they may be wrong, and that Hun'ett may not be the conspiring house. She screams that they are not wrong.
+  information: The reasons stay unknown by Drizzt's own account. The scouts' job is a count, with clerics first.
+  emotional_change: His assertion is met by a house that wants the war more than the doubt.
+  tension_change: A question of certainty becomes marching orders.
+  state_change: Scouts are sent against Hun'ett. Dinin's caution is shouted down.
+  related_beats:
+  - references/homeland/design/beats/ch24-house-hunett#3
+  confidence: observed
+- id: references/homeland/design/beats/ch24-house-hunett#5
+  order: 5
+  paragraph_start: 167
+  paragraph_end: 171
+  beat_type: payoff
+  function: Bind the tale to the handmaiden's riddle and start the communion.
+  participants:
+  - Drizzt Do'Urden
+  - Vierna Do'Urden
+  - Matron Malice Do'Urden
+  - Dinin Do'Urden
+  - Briza Do'Urden
+  action: Vierna reasons that the yochlol said one of them knows the enemy, and that all they have is Drizzt's tale of Masoj. Malice growls at Dinin that this is true unless he is hiding something. The threat is cold enough to steal the blood from his face. He shakes his head and slumps, with nothing to add. Malice tells Briza to prepare a communion and learn Matron SiNafay's standing with the Spider Queen. Drizzt watches the preparations at a frantic pace, each command a practiced defensive course. The precision does not amaze him. He would expect nothing less. The eager gleam in every eye does.
+  information: The communion is aimed at SiNafay's standing, not at a second request for the enemy's name. The reader has already seen Hun'ett assign the kill. The family has only the tale.
+  emotional_change: Dinin's blood leaves his face. Drizzt's incredulity settles on the gleam.
+  tension_change: A debate ends in frantic, eager preparation.
+  state_change: A communion is ordered. The house is on a war footing it is glad to hold.
+  related_beats:
+  - references/homeland/design/beats/ch24-house-hunett#4
+  confidence: observed

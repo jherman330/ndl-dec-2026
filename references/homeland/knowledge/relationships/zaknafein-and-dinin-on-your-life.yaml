@@ -1,0 +1,15 @@
+# Relationship. The corridor settles the elderboy before the sword clears.
+id: references/homeland/knowledge/relationships/zaknafein-and-dinin-on-your-life
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/zaknafein
+- references/homeland/knowledge/bios/characters/dinin
+claim: The patrol's victory does not buy Dinin a place in the talk. Zak orders him out, stops the sword with two slaps and a dagger at the throat, and sends him off on his life. He may return when he has the courage to challenge. Zak will tell Malice himself. Dinin is not killed. He leaves on the word hero.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch24-on-your-life
+sources:
+- references/homeland/source/chapter-24#p64-p77
+- references/homeland/design/scenes/ch24-on-your-life

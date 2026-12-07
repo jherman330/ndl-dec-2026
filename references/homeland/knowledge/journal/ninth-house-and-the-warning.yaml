@@ -1,0 +1,30 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ninth-house-and-the-warning
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ninth-house-and-the-warning
+status: draft
+changes:
+- subject: references/homeland/knowledge/factions/house-devir
+  fact: Asked about House DeVir, Malice answers as if no such house exists. By drow reckoning it is gone and was never there. That is the custom of the answer, not a death this scene shows.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-04#p56-p57
+  domain: threads
+  before: The master says the house is nothing and that everyone is dead except Alton, who was left alive to hear it. Those deaths are not shown. Fifty-fourth is mockery, not a house.
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: Baenre calls Malice matron of the ninth house and says ninth is one seat from the council. Malice answers that eighth would be the greater honor. The speech is a declaration. It is not a council act, and the rank stays unsettled.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-04#p58-p61
+  domain: threads
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She takes Baenre's pleasure as Lloth's. On the ride out she does not smile. She reads the summons as a cryptic congratulations and a reminder not to become too ambitious. A joined token gives the unshown remainder as two hours. The verb in the total-rule sentence is damaged and is not repaired.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-04#p61-p68
+  domain: knowledge
+  before: Malice declares Lloth content. That is her ruling, not a shown answer from the goddess.

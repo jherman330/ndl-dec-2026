@@ -1,0 +1,15 @@
+# Relationship established in chapter 18.
+id: references/homeland/knowledge/relationships/sinafay-and-baenre
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/sinafay-hunett
+- references/homeland/knowledge/bios/characters/matron-baenre
+claim: Baenre gives SiNafay the closed eyes she came for, and hopes the fight replaces SiNafay with Malice.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch18-we-never-met
+sources:
+- references/homeland/source/chapter-18#p94-p97
+- references/homeland/design/scenes/ch18-we-never-met

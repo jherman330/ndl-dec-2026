@@ -1,0 +1,30 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/fireball-at-his-own-feet
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/fireball-at-his-own-feet
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/monsters/yochlol
+  fact: The image becomes a yochlol, a handmaiden of Lloth. It is enraged that Ginafae's torment was disturbed. It says the Spider Queen is not merciful and has no tolerance for meddling males. The mouth pours spiders. Masoj's warning that to kill spiders is forbidden breaks off and is not completed.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-07#p54-p68
+  domain: world
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He fires the two-handed crossbow that killed the Faceless One. The bolt cuts a line across Alton's shoulder. He wishes him good hunting and leaves him in the swarm. "You are a dead one" is not a death this scene shows. Watching the flames, he says he should have killed him in the web. That killing is not done.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-07#p69-p80
+  domain: characters
+  before: He lowers the crossbow, with respect close to fear. The right to kill the witness remains a threat he has not used.
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: The door wears Ginafae's face and a long wet tongue. He drops a fireball at his own feet. Both come out burned, Masoj naked and hairless. Neither dies.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-07#p73-p78
+  domain: characters
+  before: He calls the scarred face a disguise for moving in the city and taking revenge. He still has no house he can use.

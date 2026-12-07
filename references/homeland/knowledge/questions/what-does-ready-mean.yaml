@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-ready-mean
+type: question
+work: references/homeland/work
+status: draft
+text: What does ready mean if the heart she asked about was never allowed to speak?
+events:
+- scene_id: references/homeland/design/scenes/a-feint-within-a-feint
+  state: introduced

@@ -1,0 +1,16 @@
+# Relationship established in chapter 13. The alliance is refused.
+id: references/homeland/knowledge/relationships/drizzt-and-kelnozz-opponents
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/kelnozz
+claim: Drizzt concludes the friendship has ended, and perhaps never existed. The perhaps is his conclusion, not a proof about the first bow. Kelnozz offers a second alliance to the top of the class and calls second rank highly honored. Drizzt says that if they meet it will be as opponents, and walks off. Kelnozz does not follow. The melee itself is a later scene.
+confidence: observed
+stance: belief
+learned_in: references/homeland/design/scenes/ch13-as-opponents
+sources:
+- references/homeland/source/chapter-13#p19
+- references/homeland/source/chapter-13#p39-p45
+- references/homeland/design/scenes/ch13-who-was-left-standing

@@ -1,0 +1,16 @@
+# Relationship established in chapter 9.
+id: references/homeland/knowledge/relationships/baenre-and-house-freth
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/factions/house-baenre
+- references/homeland/knowledge/factions/house-freth
+claim: Baenre accepts the three remaining Freth nobles. They bear the name Baenre. The eldest is a cleric just finished at the Academy. The soldiers are not taken in this scene.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/orphans-of-house-freth
+sources:
+- references/homeland/source/chapter-09#p110-p111
+- references/homeland/source/chapter-09#p117-p119
+- references/homeland/design/scenes/orphans-of-house-freth

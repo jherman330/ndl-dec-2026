@@ -1,0 +1,73 @@
+# Biography. Belwar Dissengulp, burrow-warden of the svirfneblin expedition.
+id: references/homeland/knowledge/bios/characters/belwar
+type: bio
+work: references/homeland/work
+name: Belwar Dissengulp
+kind: character
+status: draft
+motivation: He will spend the summoning stone, and a single clean blow, before he will torture or keep a slave.
+abilities:
+- Burrow-warden. He climbed over a dozen of his rank to lead the expedition.
+- The heavy pick.
+- The emerald summoning stone, chained at his neck.
+- The drow language, learned from a drow who was once in Blingdenstone.
+limitations:
+- He reads a dispatch where the page shows a kick. He is not given the spare.
+- The hands are cut off. He is ushered out alive. These scenes do not show him reach the city.
+facts:
+- statement: News of a rich vein reaches Blingdenstone, and he climbs over a dozen burrow-wardens of his rank to lead forty miners. The vein is reported twenty miles to the east, as the rockworm burrows. The same paragraph's danger line is forty miles. At the marked cavern he knows twenty thousand drow live fewer than five miles away. The twenty, the forty, and the five are not reconciled. A jammed "eastas" is not a second place.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-plucking-gems
+  sources:
+  - references/homeland/source/chapter-22#p2-p3
+  - references/homeland/design/scenes/ch22-plucking-gems
+- statement: Escape tunnels come before mining, cut to a gnome's height, with breaker walls against lightning and fireball. He keeps a third of the crew on guard and walks the work with a hand on the summoning stone.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-plucking-gems
+  sources:
+  - references/homeland/source/chapter-22#p4-p5
+  - references/homeland/design/scenes/ch22-plucking-gems
+- statement: He is next in line and reads the young drow as dispatching one of his finest fighters. He throws the emerald at Drizzt's feet. The reader has the kick. His sentence has a dispatch. This scene does not show him recognizing a spare.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch22-summoning-stone
+  sources:
+  - references/homeland/source/chapter-22#p42-p46
+  - references/homeland/design/scenes/ch22-summoning-stone
+- statement: His elemental, his strongest magic and only hope, is taking too long with the single drow in the main chamber. He wants it beside him and orders tight formations. Fury replaces the fear when the drow arrive. The heavy pick bites drow flesh. Formations dissolve.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  sources:
+  - references/homeland/source/chapter-22#p60-p63
+  - references/homeland/design/scenes/ch22-enemy-saved-his-life
+- statement: A slab in the wall slides away and his fist slams into the back of Drizzt's head. The narration names the fist. Drizzt does not receive the name in dialogue. The clerics have not been reached.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  sources:
+  - references/homeland/source/chapter-22#p94
+  - references/homeland/design/scenes/ch22-enemy-saved-his-life
+- statement: He tells the bound prisoner, in hesitant words, that Drizzt comes with them to Blingdenstone. The king will decide. If Drizzt causes no trouble, he will tell the king to let him go. If the king says to kill him, the death will come in a single clean blow. He declares that svirfnebli do not torture and that drow elves torture. A quote mark sits where the repetition of the promise begins. The promise is the discernible sentence. He does not believe the king will let Drizzt go. The clean blow is the next best thing. A digit in the restated offer is not a count.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch23-a-single-clean-blow
+  sources:
+  - references/homeland/source/chapter-23#p22-p46
+  - references/homeland/design/scenes/ch23-a-single-clean-blow
+- statement: He learned the language from a drow who was once in Blingdenstone. Drizzt reasons slave. He snaps guest, and that svirfnebli keep no slaves. He will not give his name, because he expects it to be used in dark magic. He lifts the pick and lowers it. Another gnome calls the name. He turns a wary eye. The name is overheard, not bestowed.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch23-a-single-clean-blow
+  sources:
+  - references/homeland/source/chapter-23#p34-p50
+  - references/homeland/design/scenes/ch23-a-single-clean-blow
+- statement: Clerical paralysis stops him. The life is bought with a story of reputation, and the price is the hands. He holds both arms straight out. He notes Drizzt looking away and asks himself if it was compassion. He does not scream. At the door he recognizes anguish and an apology behind the impassive face. He is ushered out alive. The clean blow he promised is not the stroke he receives. These scenes do not show him dead.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+  sources:
+  - references/homeland/source/chapter-23#p51-p81
+  - references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands

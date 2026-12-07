@@ -1,0 +1,18 @@
+# Checkpoint for the Chapter 11 reader fields.
+id: references/homeland/runs/0111-enrich-scene-chapter-11
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-11
+status: completed
+inputs:
+  - references/homeland/source/chapter-11
+outputs:
+  - references/homeland/design/scenes/ch11-extension-of-his-rage
+  - references/homeland/design/scenes/ch11-claim-your-second-kill
+  - references/homeland/design/scenes/ch11-to-lose-is-to-die
+  - references/homeland/design/scenes/ch11-this-is-the-world
+  - references/homeland/design/scenes/ch11-twenty-years
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: none
+next_action: Read the enrichment challenges before extracting knowledge.

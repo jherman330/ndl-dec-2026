@@ -1,0 +1,22 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/nalfein
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Nalfein dies in the raid
+status: draft
+summary: He favors the sacrifice so he will not have another rival, and Dinin's sword enters his spine.
+setup_id: references/homeland/design/scenes/council-in-the-chapel
+payoff_id: references/homeland/design/scenes/dinin-kills-nalfein
+scene_ids:
+- references/homeland/design/scenes/council-in-the-chapel
+- references/homeland/design/scenes/dinin-kills-nalfein
+bio_ids:
+- references/homeland/knowledge/bios/characters/nalfein
+steps:
+- scene_id: references/homeland/design/scenes/council-in-the-chapel
+  statement: He is elderboy and stands with Zaknafein in favoring the sacrifice, because he does not want another rival.
+  stance: intention
+- scene_id: references/homeland/design/scenes/dinin-kills-nalfein
+  statement: Dinin's sword enters his spine. The heat leaves his eyes.
+  stance: fact

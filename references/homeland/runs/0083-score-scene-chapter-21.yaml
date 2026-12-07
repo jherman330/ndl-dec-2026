@@ -1,0 +1,20 @@
+# Checkpoint for chapter-21 / score-scene.
+id: references/homeland/runs/0083-score-scene-chapter-21
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-21
+status: completed
+inputs:
+  - references/homeland/source/chapter-21
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/ch21-a-female-child
+  - references/homeland/design/heatmaps/ch21-within-ten-days
+  - references/homeland/design/heatmaps/ch21-as-it-once-was
+  - references/homeland/design/heatmaps/ch21-foolish-devir
+  - references/homeland/design/heatmaps/ch21-in-a-week
+  - references/homeland/design/heatmaps/ch21-a-clean-blow
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

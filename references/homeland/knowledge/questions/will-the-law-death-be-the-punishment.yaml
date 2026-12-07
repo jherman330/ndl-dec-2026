@@ -1,0 +1,14 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-law-death-be-the-punishment
+type: question
+work: references/homeland/work
+status: draft
+text: Will the death the law allows be the punishment, or only the threat that moves
+  him?
+events:
+- scene_id: references/homeland/design/scenes/ch16-sacrilege
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch16-goodbye-little-brother
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch16-to-become-a-drider
+  state: resolved

@@ -1,0 +1,30 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch11-this-is-the-world
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch11-this-is-the-world
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He looks back and concludes Zak will not come. He had thought them friends beyond the five years of teaching. The scene does not give his age. On the balcony the city is a place he cannot read. He follows Dinin over the rail. The narration calls the descent the first steps of the dark path.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-11#p68-p74
+  domain: characters
+  before: Curiosity replaces the wish to kill while he is blind. He asks if Zak enjoys killing drow. He cannot dispute the two futures. He walks away. He does not hear the whisper at the door.
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He comes early, laughs, calls Drizzt Secondboy, and says the Academy will teach him Menzoberranzan and who he and his people are. The question he answers was rhetorical.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-11#p71-p73
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He does not appear. No new message arrives. The bond Drizzt classes as finished is the one Zak does not answer.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-11#p68-p70
+  domain: characters
+  before: The burst is a light trick of Lloth's clerics. At the throat he believes one clean blow would be mercy, before the Academy's masters get the boy, and he throws the sword. He has no answer when asked if he enjoys killing drow. The narration says he has come to see that penchant as cowardice. Drizzt does not hear that sentence. Either way, he says, the Drizzt he knew will die. No death is done. The last whisper meets a closed door.

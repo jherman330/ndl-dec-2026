@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch12-it-is-our-way
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch12-it-is-our-way
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-12#p63-p109
+    rationale: Successive fights, a lightning stroke, a Baenre, a darkness, and a blow from behind. Little dwell. The reader is not returned to the week or the tunnel except as a thought on the stone.
+  - dimension: action_intensity
+    value: 10
+    confidence: high
+    locator: references/homeland/source/chapter-12#p68-p106
+    rationale: The rise from choosing poles is the cavern itself. Poles, pokes, lightning, a kick, and a strike from behind dominate. The masters talk from above and do not slow the bodies.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-12#p71-p109
+    rationale: A wand can end a student or burn one who will not fall. The last cost arrives unseen. An immediate outcome presses through the melee and lands after the grin.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-12#p101-p109
+    rationale: Confidence, a wish to apologize, a grin, then the stone and the mentor's sentence. Feeling changes the victory into recognition. It does not replace the fighting.
+  - dimension: character_development
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-12#p100-p109
+    rationale: He corrects a parry in order to show Zaknafein later, fights blind by choice, and is dropped into the sentence he did not want to carry in. The reader sees what he will remember, not a new ethic he announces.
+  - dimension: character_revelation
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-12#p100-p109
+    rationale: The grin and the mastery are overturned by the blow from the ally, and Zak's sentence is the reading the reader is left holding on the stone.
+  - dimension: worldbuilding
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-12#p63-p82
+    rationale: Catwalks, the hand code, blue light, and lightning for a refused fall. The rules are shown in use. Teaching them is not the main work. The fights are.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p83-p109
+    rationale: Who is left, and whether the partner will keep the bargain. The wink already planted it. The reveal is sudden and not a long withhold.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-12#p80-p109
+    rationale: Rank, a real lightning injury, and public humiliation. The poles are padded. The cost is still body and standing, short of a death the scene is willing to deal.
+  - dimension: humor_and_levity
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-12#p84-p107
+    rationale: A wish to find some fun, an unsaid apology after a low strike, and a chuckle that the fool is a good one. Several lighter beats sit inside the violence and do not carry it.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-12#p106-p109
+    rationale: Skill is proven and then disqualified by the partner. The reader feels Zaknafein's warning confirmed in a public place. The official rank is still unsaid.
+objective_metrics:
+  word_count: 1613
+  dialogue_ratio_estimate: 0.22
+  beat_count: 6

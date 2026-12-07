@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-a-blow-without-anger-still-the-mercy
+type: question
+work: references/homeland/work
+status: draft
+text: Is a blow without anger still the mercy he is calling it, once the lie about
+  the child is in the room?
+events:
+- scene_id: references/homeland/design/scenes/ch25-i-kill-drow
+  state: resolved

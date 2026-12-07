@@ -1,0 +1,64 @@
+# Biography drawn from chapters 12 and 13. Kelnozz of House Kenafin.
+id: references/homeland/knowledge/bios/characters/kelnozz
+type: bio
+work: references/homeland/work
+name: Kelnozz of House Kenafin
+kind: character
+status: draft
+motivation: He wants the win the melee's rule allows, including the win a partner's back can buy.
+abilities:
+- Sword and dirk, worn uncomfortably on the stair.
+limitations:
+- After one exchange he believes he would lose a final to Drizzt in the open.
+facts:
+- statement: He greets Drizzt from behind, names House Kenafin, and gives the house as fifteenth. The rank is his declaration, not a settled charter. He hears the shared surname, calls Drizzt a noble, and bows. The bow is for the surname.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch12-tier-breche
+  sources:
+  - references/homeland/source/chapter-12#p7-p11
+  - references/homeland/design/scenes/ch12-tier-breche
+- statement: Asked the rules of engagement, he says win. In the cavern he offers a team, winks, and says they should defeat the others and then decide the issue. No oath is spoken. The count is already near seventy-five when Drizzt accepts.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch12-only-one-victor
+  sources:
+  - references/homeland/source/chapter-12#p48-p62
+  - references/homeland/design/scenes/ch12-only-one-victor
+- statement: He thinks the choice of partner was good. Watching one stride, he already believes he would lose a final between them. He loses a chase, laughs at a scorched student, and wants to find some fun. He has not yet fought when he calls that fun.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch12-it-is-our-way
+  sources:
+  - references/homeland/source/chapter-12#p63-p84
+  - references/homeland/design/scenes/ch12-it-is-our-way
+- statement: He strikes the back of Drizzt's head and walks away. The rank that blow buys is not announced in the cavern.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-it-is-our-way
+  sources:
+  - references/homeland/source/chapter-12#p106-p109
+  - references/homeland/design/scenes/ch12-it-is-our-way
+
+# Appended from chapter 13. Existing claims above are unchanged.
+- statement: He expected the barracks visit. He had guessed the naivete when Drizzt asked about rules of engagement. He believes anger will not make this Do'Urden strike. That belief is not tested by a blow in the room. In the hand code he says he should have waited to rise above third, calls Drizzt the finest swordsman he has seen, and calls second the ceiling. He states Drizzt eighth and Berg'inyon of the ruling house tenth. Higher rank, he says, means more daggers at the back. The rule he snaps is to do whatever you can get away with. He holds the higher rank. A master fills the doorway. No punishment is shown.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch13-who-was-left-standing
+  sources:
+  - references/homeland/source/chapter-13#p1-p18
+  - references/homeland/design/scenes/ch13-who-was-left-standing
+- statement: He asks to join again, this time to the top of the class, and calls second rank highly honored. He says a repeat of the blow would be foolish. Drizzt says that if they meet it will be as opponents. Kelnozz does not follow. The limit on his ambition is Drizzt's knowledge, not a confession in the tunnel.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch13-as-opponents
+  sources:
+  - references/homeland/source/chapter-13#p39-p45
+  - references/homeland/design/scenes/ch13-as-opponents
+- statement: Luck gives Drizzt him as first opponent. The first combination takes him down. Drizzt holds the thrust he wants to drive into the ribs. Kelnozz is not killed.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch13-so-i-have-learned
+  sources:
+  - references/homeland/source/chapter-13#p46
+  - references/homeland/design/scenes/ch13-so-i-have-learned

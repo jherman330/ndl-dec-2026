@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-is-the-fire
+type: question
+work: references/homeland/work
+status: draft
+text: What is the fire, if the sky has already refused the briefing?
+events:
+- scene_id: references/homeland/design/scenes/ch20-under-the-stars
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch20-unlike-the-stories
+  state: resolved

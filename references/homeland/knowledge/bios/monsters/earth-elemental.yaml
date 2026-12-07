@@ -1,0 +1,58 @@
+# Creature kind. The earth elemental the summoning stone raises, and the one body this fight destroys.
+id: references/homeland/knowledge/bios/monsters/earth-elemental
+type: bio
+work: references/homeland/work
+name: Earth elemental
+kind: monster
+monster_scope: kind
+status: draft
+motivation: The body raised in the chamber fights the drow in front of it.
+abilities:
+- Living stone. This body rises fifteen feet tall and seven wide.
+- The ground it traverses becomes a gate between the Plane of Earth and the Material Plane, by Masoj's explanation.
+limitations:
+- Enchanted blades can chip it.
+- The body in this chamber is destroyed. The rubble stays on this plane and does not sink back.
+facts:
+- statement: Belwar throws the emerald and a monster of living stone rises, angry, fifteen feet tall and seven wide. Masoj screams the name elemental. Enchanted scimitars can chip it. It tries to crush Drizzt with its bulk. It dives and sinks into the stone with Guenhwyvar instead of slamming on the floor.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-summoning-stone
+  sources:
+  - references/homeland/source/chapter-22#p42-p59
+  - references/homeland/design/scenes/ch22-summoning-stone
+- statement: It erupts again. The panther comes off its shoulders as broken mist and breaks apart before the floor. Drizzt's flurry takes pieces of stone skin. A lightning bolt hits Drizzt, and the broken elemental slips back into the floor. A stone hand then grabs Masoj's leg. Drizzt splits the head. This rubble does not sink back into its plane. The elemental is destroyed. The narration says Drizzt's enemy saved his life.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  sources:
+  - references/homeland/source/chapter-22#p64-p82
+  - references/homeland/design/scenes/ch22-enemy-saved-his-life
+- statement: Masoj explains that elementals travel between planes, that the ground an earth elemental traverses becomes a gate between the Plane of Earth and the Material Plane, and that he is explaining in order to calm Drizzt and to deflect the suspicion that the lightning was aimed at Drizzt. The stone is tightening. The gate is closing.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  sources:
+  - references/homeland/source/chapter-22#p83-p87
+  - references/homeland/design/scenes/ch22-enemy-saved-his-life
+- statement: The patrol's high priestess carried a spell as a safeguard against earth elementals, especially for gnome tricks with the stone. Rubble at her feet is one eye and the nose. She sees the safeguard was not needed in that manner. Masoj says he destroyed the elemental. The cut tells her a blade made the wound. She lets the issue drop. His claim is not accepted.
+  confidence: observed
+  stance: contradicted
+  learned_in: references/homeland/design/scenes/ch23-the-gnomes-took-him
+  sources:
+  - references/homeland/source/chapter-23#p4-p13
+  - references/homeland/design/scenes/ch23-the-gnomes-took-him
+- statement: Briza's report gives the defeat to Drizzt, almost alone, with only minor help from a wizard, and says the patrol's high priestess named the kill his. The wizard is unnamed in the report. Malice has seen such a monster ravage a raiding party and kill a dozen warriors. One word in that memory is split by a line break and is not used.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-eight-drow-dead
+  sources:
+  - references/homeland/source/chapter-24#p5-p6
+  - references/homeland/design/scenes/ch24-eight-drow-dead
+- statement: Zaknafein claims a dozen earth elementals, and daemons, have fallen to his blade. The dozen is his boast, not a tally of bodies.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-the-gym-awaits
+  sources:
+  - references/homeland/source/chapter-24#p86-p93
+  - references/homeland/design/scenes/ch24-the-gym-awaits

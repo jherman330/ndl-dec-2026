@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-will-the-spies-see
+type: question
+work: references/homeland/work
+status: draft
+text: What will the spies be allowed to see?
+events:
+- scene_id: references/homeland/design/scenes/the-baenre-disk
+  state: introduced

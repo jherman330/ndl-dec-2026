@@ -1,0 +1,129 @@
+# Knowledge article. The onyx figurine of Guenhwyvar.
+id: references/homeland/knowledge/articles/onyx-figurine
+type: article
+work: references/homeland/work
+subtype: artifact
+title: Onyx figurine
+status: draft
+facts:
+- statement: When its magic permits, Masoj uses it to summon Guenhwyvar from the Astral Plane.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch19-a-surface-raid
+  sources:
+  - references/homeland/source/chapter-19#p5
+  - references/homeland/design/scenes/ch19-a-surface-raid
+- statement: He shows Alton the onyx figurine, calls it his unthinking magical slave and the thing Drizzt has come to trust, and says he knows the manner of the death. No command word or moment is given. A damaged article before the word smile is not repaired.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch19-i-do
+  sources:
+  - references/homeland/source/chapter-19#p45-p46
+  - references/homeland/design/scenes/ch19-i-do
+- statement: Dinin says the cat belongs to Masoj, so the cat stays off the surface raid.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch19-the-cat-stays
+  sources:
+  - references/homeland/source/chapter-19#p54
+  - references/homeland/design/scenes/ch19-the-cat-stays
+- statement: Masoj shows a small onyx hunting panther and says a denizen of the lower planes gave it for help he gave, and that the Faceless One took the credit. He declares it his. The text does not name the cat.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/get-the-acid
+  sources:
+  - references/homeland/source/chapter-03#p110-p112
+  - references/homeland/design/scenes/get-the-acid
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: Masoj's hand finds the onyx hunting cat on the day he sits for the summoning. He acquired it the day Alton assumed the Faceless One's identity. He has used it sparingly, unsure of the limits. It summons a panther. This chapter does not name the cat.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/no-cleric-at-my-call
+  sources:
+  - references/homeland/source/chapter-07#p13
+  - references/homeland/design/scenes/no-cleric-at-my-call
+
+# Appended from chapters 15 and 17. Existing claims above are unchanged.
+- statement: Masoj dismisses Guenhwyvar's body into the onyx statuette, back to its own plane, and the figurine calls the panther back. This scene names the cat. Earlier pages that withheld the name are not rewritten.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch15-guenhwyvar
+  sources:
+  - references/homeland/source/chapter-15#p37-p56
+  - references/homeland/design/scenes/ch15-guenhwyvar
+- statement: He produces the figurine as the reason Drizzt will accept a shared patrol. The acceptance is not shown in the room.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch15-panther-claws
+  sources:
+  - references/homeland/source/chapter-15#p76-p83
+  - references/homeland/design/scenes/ch15-panther-claws
+- statement: He throws the figurine down and orders the cat gone. The cat is dismissed, not killed. This chapter names that home the Astral Plane.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch17-another-enemy-defeated
+  sources:
+  - references/homeland/source/chapter-17#p102-p115
+  - references/homeland/design/scenes/ch17-another-enemy-defeated
+
+# Appended from chapters 22 and 23. Existing claims above are unchanged.
+- statement: Drizzt plucks the statuette from Masoj's pocket and finds no flaw. That inspection is not a stated return of the cat. Masoj demands it and drops it back into the pocket. He still holds it when he orders the clerics.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  sources:
+  - references/homeland/source/chapter-22#p88-p93
+  - references/homeland/design/scenes/ch22-enemy-saved-his-life
+- statement: Forced to call, he tosses the figurine and does not know whether the elemental destroyed the cat. Mist becomes the panther in seconds. The figurine still calls this cat. The cat is not a second panther.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch23-the-gnomes-took-him
+  sources:
+  - references/homeland/source/chapter-23#p14-p21
+  - references/homeland/design/scenes/ch23-the-gnomes-took-him
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: Masoj drops it and calls Guenhwyvar for the kill. Smoke becomes the panther. The order is to kill Drizzt. The kill is not done at the summoning.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch26-too-easy
+  sources:
+  - references/homeland/source/chapter-26#p21-p31
+  - references/homeland/design/scenes/ch26-too-easy
+- statement: The sight of Drizzt seconds from death produces a strength the creator of the figurine did not foresee. The narration calls that instant a life beyond the magic. The command returns after the terror. The cat is still held.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch26-beyond-the-magic
+  sources:
+  - references/homeland/source/chapter-26#p45-p46
+  - references/homeland/source/chapter-26#p57-p58
+  - references/homeland/design/scenes/ch26-beyond-the-magic
+- statement: Masoj throws it down to send the cat away. The cat dissipates into smoky nothingness and is gone from the stone. The figurine remains.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch28-only-guenhwyvar
+  sources:
+  - references/homeland/source/chapter-28#p17-p23
+  - references/homeland/design/scenes/ch28-only-guenhwyvar
+- statement: He throws it down again with the sneer that the cat belongs to no one. The closer of that line is a stray mark, not another word.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch28-they-will-heal
+  sources:
+  - references/homeland/source/chapter-28#p58-p59
+  - references/homeland/design/scenes/ch28-they-will-heal
+- statement: It lies where he and Masoj stood when the wand exploded. It is warm. He senses that its magic has diminished. He wants to call and does not, drops it into his pocket, and hopes. The call is not made. GuenhwyYar in the taxing sentence is not a second figurine.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch28-the-figurine-was-warm
+  sources:
+  - references/homeland/source/chapter-28#p81-p84
+  - references/homeland/design/scenes/ch28-the-figurine-was-warm
+- statement: A call from the pocket reaches the panther on the Astral Plane. The words are not given. The cat answers. The narration calls the summoner its new master.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch29-for-zaknafein
+  sources:
+  - references/homeland/source/chapter-29#p93-p94
+  - references/homeland/design/scenes/ch29-for-zaknafein

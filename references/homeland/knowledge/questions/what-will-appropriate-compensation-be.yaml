@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-will-appropriate-compensation-be
+type: question
+work: references/homeland/work
+status: draft
+text: What will appropriate compensation turn out to be?
+events:
+- scene_id: references/homeland/design/scenes/half-of-these-carts
+  state: introduced

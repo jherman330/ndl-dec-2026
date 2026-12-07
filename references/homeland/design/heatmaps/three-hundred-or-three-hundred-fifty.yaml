@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-04#p50-p51
   rationale: She learns she can be teased into a confession of the face. She corrects the number and not herself.
+- dimension: character_revelation
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-04#p44-p52
+  rationale: Baenre is withered, pregnant, and still the one who can tease a matron into a grimace. Malice's measure of power is that the daughters should already have finished a woman who should be dead. The number is corrected. The face is the confession.
 - dimension: worldbuilding
   value: 7
   confidence: high

@@ -1,0 +1,22 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/cave-fisher
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: The cave fisher dies on its line
+status: draft
+summary: The cord takes Drizzt's hands, and the fisher dies on the line.
+setup_id: references/homeland/design/scenes/ch26-line-of-the-angler
+payoff_id: references/homeland/design/scenes/ch26-beyond-the-magic
+scene_ids:
+- references/homeland/design/scenes/ch26-line-of-the-angler
+- references/homeland/design/scenes/ch26-beyond-the-magic
+bio_ids:
+- references/homeland/knowledge/bios/monsters/cave-fisher
+steps:
+- scene_id: references/homeland/design/scenes/ch26-line-of-the-angler
+  statement: The support at his back is the translucent cord of a cave fisher, the angler of the Underdark. Both hands stick. The scimitars stay sheathed while the fisher reels him toward the maw. A damaged cry of self-scolding is not restored to a word.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch26-beyond-the-magic
+  statement: Six remaining legs are rooted by the same substance as the filament. The monster's blood dissolves it. Drizzt stabs, loses one scimitar to the floor, and the cat's bite finishes the opening. The fisher shudders in death. A damaged spelling in the spin is not a second captive. A stray mark in the killing sentence is not dialogue.
+  stance: fact

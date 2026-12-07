@@ -1,0 +1,20 @@
+# Biography drawn from chapter 4. Triel Baenre.
+id: references/homeland/knowledge/bios/characters/triel
+type: bio
+work: references/homeland/work
+name: Triel Baenre
+kind: character
+status: draft
+motivation: The office is named. She does not appear.
+abilities:
+- Matron Mistress of the Academy, in the narration's account.
+limitations:
+- Her name does not come up in the audience.
+facts:
+- statement: The narration says everybody knew that Baenre's daughter Triel was Matron Mistress of the Academy, a station second only to matron mother of a family. Malice expects Baenre to work that fact into the talk. The name does not come up.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/methil-in-the-chapel
+  sources:
+  - references/homeland/source/chapter-04#p34
+  - references/homeland/design/scenes/methil-in-the-chapel

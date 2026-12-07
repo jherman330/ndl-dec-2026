@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-baenres-son-in-that-class-mean
+type: question
+work: references/homeland/work
+status: draft
+text: What does Baenre's son in that class mean for Drizzt?
+events:
+- scene_id: references/homeland/design/scenes/not-the-point
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch12-it-is-our-way
+  state: reinforced

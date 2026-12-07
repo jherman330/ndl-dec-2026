@@ -1,0 +1,22 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/the-parry-is-wrong
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/the-parry-is-wrong
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He abandons the downward cross, takes a slap inside the thigh, and says the parry is wrong because the tips finish too low. Zak puts him on his back. A sword tip draws a drop of blood at the throat. He says again that the parry is wrong. Split words in the fall are not extra facts.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-08#p6-p25
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: His phrase is that every move should bring an advantage or take away a disadvantage. A double thrust low means the opponent has already gained the advantage. Returning to an even stance is the gain. The narration says he has wounded and killed students for defiance. Those deaths are not shown.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-08#p7
+  - references/homeland/source/chapter-08#p13
+  domain: knowledge

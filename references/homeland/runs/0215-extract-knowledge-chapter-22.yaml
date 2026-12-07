@@ -1,0 +1,40 @@
+# Checkpoint for Chapter 22 knowledge.
+id: references/homeland/runs/0215-extract-knowledge-chapter-22
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-22
+status: completed
+inputs:
+  - references/homeland/source/chapter-22
+  - references/homeland/design/scenes/ch22-plucking-gems
+  - references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+  - references/homeland/design/scenes/ch22-might-we-parley
+  - references/homeland/design/scenes/ch22-summoning-stone
+  - references/homeland/design/scenes/ch22-enemy-saved-his-life
+outputs:
+  - references/homeland/knowledge/bios/characters/belwar
+  - references/homeland/knowledge/bios/monsters/earth-elemental
+  - references/homeland/knowledge/locations/blingdenstone
+  - references/homeland/knowledge/articles/summoning-stone
+  - references/homeland/knowledge/articles/deep-gnomes
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/dinin
+  - references/homeland/knowledge/bios/characters/masoj-hunett
+  - references/homeland/knowledge/bios/monsters/guenhwyvar
+  - references/homeland/knowledge/locations/menzoberranzan
+  - references/homeland/knowledge/articles/surface-elves
+  - references/homeland/knowledge/articles/drow-innate-power
+  - references/homeland/knowledge/articles/onyx-figurine
+  - references/homeland/knowledge/relationships/masoj-and-drizzt-not-the-cat
+  - references/homeland/knowledge/relationships/dinin-and-drizzt-forget-the-question
+  - references/homeland/knowledge/relationships/belwar-and-drizzt-the-dispatch
+  - references/homeland/knowledge/relationships/masoj-and-drizzt-the-lightning
+  - references/homeland/knowledge/journal/ch22-plucking-gems
+  - references/homeland/knowledge/journal/ch22-as-wicked-as-surface-elves
+  - references/homeland/knowledge/journal/ch22-might-we-parley
+  - references/homeland/knowledge/journal/ch22-summoning-stone
+  - references/homeland/knowledge/journal/ch22-enemy-saved-his-life
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

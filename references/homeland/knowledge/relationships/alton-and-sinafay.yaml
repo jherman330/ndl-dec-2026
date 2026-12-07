@@ -1,0 +1,16 @@
+# Relationship established in chapters 18 through 21.
+id: references/homeland/knowledge/relationships/alton-and-sinafay
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/alton
+- references/homeland/knowledge/bios/characters/sinafay-hunett
+claim: She orders the pawn home, forbids the old question, and keeps Drizzt for Masoj while promising Alton the high priestesses.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch21-foolish-devir
+sources:
+- references/homeland/source/chapter-18#p41-p52
+- references/homeland/source/chapter-21#p73-p75
+- references/homeland/design/scenes/ch21-foolish-devir

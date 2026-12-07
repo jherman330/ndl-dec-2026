@@ -1,0 +1,15 @@
+# Relationship established in chapter 4.
+id: references/homeland/knowledge/relationships/baenre-and-gomph
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/matron-baenre
+- references/homeland/knowledge/bios/characters/gomph
+claim: He is her son and her principal wizard, appointed Archmage of Menzoberranzan. She wishes she had him at her side more often. He is not in the chapel.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/methil-in-the-chapel
+sources:
+- references/homeland/source/chapter-04#p31-p34
+- references/homeland/design/scenes/methil-in-the-chapel

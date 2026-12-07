@@ -1,0 +1,19 @@
+# Checkpoint for Chapter 20 knowledge.
+id: references/homeland/runs/0182-extract-knowledge-chapter-20
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-20
+status: completed
+inputs:
+  - references/homeland/source/chapter-20
+outputs:
+  - references/homeland/knowledge/locations/the-surface
+  - references/homeland/knowledge/journal/ch20-half-a-cycle
+  - references/homeland/knowledge/journal/ch20-under-the-stars
+  - references/homeland/knowledge/journal/ch20-unlike-the-stories
+  - references/homeland/knowledge/journal/ch20-sparkling-eyes
+  - references/homeland/knowledge/journal/ch20-a-thousand-suns
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

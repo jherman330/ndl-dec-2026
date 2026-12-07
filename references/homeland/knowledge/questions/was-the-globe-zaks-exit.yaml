@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/was-the-globe-zaks-exit
+type: question
+work: references/homeland/work
+status: draft
+text: Was the globe Zak's prepared exit, or only an object Drizzt happened to be holding?
+events:
+- scene_id: references/homeland/design/scenes/ch29-not-likely
+  state: introduced

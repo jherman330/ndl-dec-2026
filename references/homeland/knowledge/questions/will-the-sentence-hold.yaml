@@ -1,0 +1,15 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-sentence-hold
+type: question
+work: references/homeland/work
+status: draft
+text: Will the sentence hold once the elves are actually in front of him?
+events:
+- scene_id: references/homeland/design/scenes/ch19-song-of-justice
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch20-half-a-cycle
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch20-unlike-the-stories
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch20-sparkling-eyes
+  state: resolved

@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch16-ceremony-of-graduation
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch16-ceremony-of-graduation
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: It is the last day. Sorcere was the best of the final year. Arach-Tinilith was the worst, endless praise of Lloth, and the word he cannot find there is love. He takes the females' path as selfish slavery toward the power of a high priestess. That wrongness is his judgment before the rite. Vierna promised graduation would show Lloth's true glory. He fears the promise might be kept. He shuts the door on purpose. He does not watch the rite end. The student's screams follow.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-16#p1-p31
+  domain: characters
+- subject: references/homeland/knowledge/bios/monsters/glabrezu
+  fact: The matron mistress summons it through the spider brazier. Red smoke is inhaled. A verb for that color is damaged and is not repaired. A goat-horned dog's head forms, and the denizen steps through. Instinct says attack and rescue. The teachers are chanting, so there is no support. A word for the incense is damaged and is not repaired. The swoon is what the page shows. What the glabrezu finishes after the door is not shown.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-16#p7-p31
+  domain: world
+- subject: references/homeland/knowledge/locations/tier-breche
+  fact: Highest honors in the ceremony go to the first graduate of Lloth's school. Fighters line the wall. The joining becomes general. He leaves it. The graduating student is not named, and her death is not shown.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-16#p7-p31
+  domain: locations
+- subject: references/homeland/knowledge/articles/lloth
+  fact: The six months were endless praise, and he cannot find love in that school. The ceremony's summons is the glory Vierna promised he would see. He leaves before he joins it.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-16#p1-p6
+  domain: knowledge

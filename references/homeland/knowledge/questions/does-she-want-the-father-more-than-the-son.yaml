@@ -1,0 +1,12 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-she-want-the-father-more-than-the-son
+type: question
+work: references/homeland/work
+status: draft
+text: Does her insistence that the boy is like Zaknafein mean she wants the father
+  more than the son?
+events:
+- scene_id: references/homeland/design/scenes/ch27-a-young-drow-must-die
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch27-in-the-boys-stead
+  state: resolved

@@ -1,0 +1,30 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch12-edge-leaving-my-hands
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch12-edge-leaving-my-hands
+status: draft
+changes:
+- subject: references/homeland/knowledge/articles/surface-elves
+  fact: Every day the hate runs at surface elves and at dwarves, gnomes, humans, halflings, and trading partners such as the duergar. The narration calls the outside horror a lie that, with a common heritage, keeps them from being one another's only enemies. Drizzt does not say that word. The belief is predicted, not yet claimed.
+  confidence: inferred
+  stance: speculation
+  sources:
+  - references/homeland/source/chapter-12#p34-p35
+  domain: world
+  before: Hatch'net calls the pale elves faeries, friends and kin who turned, slaughtered children and elders, and answered a request for peace with swords and arrows. That history is his lesson. The word lie is not on these paragraphs.
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: By the end of the first week he calls the life far better than the six years he served as page prince. Those six years are not added here to the five years of teaching. Late one night the scimitar feels heavier and the edge feels gone. He sheathes it. He is beginning to fear that acceptance is the shape of his future in Menzoberranzan. No punishment for practicing is shown.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-12#p36-p43
+  domain: characters
+  before: He recoils and shakes his head when asked where they come from. He sits silent, absorbs the rehearsed speech, and is caught with the others. He does not separate himself from the creed.
+- subject: references/homeland/knowledge/bios/characters/kelnozz
+  fact: He says the grand melee is barely ten cycles away, and that for the next nine years the blade will rarely leave Drizzt's hands.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-12#p38-p42
+  domain: knowledge

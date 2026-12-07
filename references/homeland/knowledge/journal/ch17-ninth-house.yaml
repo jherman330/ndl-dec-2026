@@ -1,0 +1,64 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch17-ninth-house
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch17-ninth-house
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: On the second day, as Narbondel begins its cycle, she says survival's subtle method is the recall. Staying at the Academy would separate the power. She has nothing incriminating on any one house. She hauls Drizzt up by the cloak, forgives the foolish thoughts this time, and drops him. Ninth, she laughs, and in a short time only seven houses will remain ahead of them. The number is ambition. The page has chosen no bodies for it. The ninth house stays that boast, not a settled rank. Lloth has shown favor, by her say, and no sign of it is staged in the hall. Dinin will lead and will strike only with her consent. A doubled mark damages the wording of the past disobedience that cold is covering. It is not a second event. Drizzt hears Nalfein in it. She knew, and she did nothing.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-17#p33-p87
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He reasons from ninth place, four high priestesses, two of them former mistresses of Arach-Tinilith, two former masters of Melee-Magthere, Drizzt's laurels, and nearly four hundred soldiers. That count is his claim and is not reconciled. The look at Zak leaves the two masters unnamed. His eyes light at the chance that he and Drizzt might be the assassins. Nothing pleases him more. The strike still waits on her consent.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-17#p48-p87
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He asks whether a discovered plot could be exposed, and whether reason could let the weaker house submit. Every eye hits him except Zak's on the second question. The offer is forgiven once and closed. He hides horror behind his hand when the past disobedience covers Nalfein. He is there to protect Dinin, as Dinin is there to protect him. One kill must leave the advantage intact.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-17#p61-p87
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He kneels as if he is elsewhere. He covers a smile. He dares to hope a bit of the old Drizzt remains, and that the Academy has not fully tainted him. The hope is hidden from the room. A war's chance to kill more drow is Drizzt's wonder, not Zak's answer.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-17#p48-p70
+  domain: knowledge
+  before: He has been behind them, pricing the decade the page carries and does not restore. The customary smile is gone. He caught portions, and most clearly the accord with Lloth. The ambiguity at the latch stays on the reader's side of that hearing. A finer blade, had it tasted Drizzt's blood, would have denied the world another soul. The wish stays a wish. He calls himself a coward who failed the one meaningful act. The secondboy lives. Two-hands is long dead. That death is his declaration, not a body. The sword clangs. A hope that he is the father is not upgraded.
+- subject: references/homeland/knowledge/bios/characters/briza
+  fact: She hopes the conspirator is not Baenre and pleads that they are not yet a threat there. Conspiracy without action is no crime, by her say. She finishes the thought of a strike if they learn the enemy and the opportunity presents, and she receives approval. The narration calls her a fine successor. That mark is the narration's.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-17#p61-p87
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She is angry that a hint is more than most houses hear before the blade. She tells the group the rumors are true. A great house, she concludes, needs them gone to protect its place. She is back from the Academy with Dinin.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-17#p33-p60
+  domain: knowledge
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: The threat is argued from ahead in rank, not behind. Usual family wars start from below. The patrol will include a member of at least four houses above them. Two Do'Urdens are the deterrent she names. Unfriendly eyes are watching for the time to strike. No enemy house is named. Ninth stays a declaration.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-17#p48-p87
+  domain: world
+- subject: references/homeland/knowledge/factions/house-baenre
+  fact: Baenre is the house Briza hopes it is not. Malice says they must hope Briza is right. More likely a weaker house above them. Baenre is the fear, not the finding.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-17#p61-p70
+  domain: knowledge

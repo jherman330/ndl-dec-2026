@@ -1,0 +1,37 @@
+# Creature kind. The body Lloth makes of those who anger her, by Vierna's lesson.
+id: references/homeland/knowledge/bios/monsters/drider
+type: bio
+work: references/homeland/work
+name: Drider
+kind: monster
+monster_scope: kind
+status: draft
+motivation: Vierna names this the fate of those who anger the Spider Queen.
+abilities:
+- A bow, and a second body that fights with axes.
+- Poison. The wounded leg goes numb and useless, and the cold travels.
+limitations:
+- While the masking holds, the one on the boulder cannot find them.
+- Gender cannot be told. It will leave no descendants.
+facts:
+- statement: From the waist up it is a bloated pale drow. Below, a spider's body on eight legs, and a bow. Vierna says this is the fate of those who anger the Spider Queen, names it drider, and signals that Lloth withholds mercy. The self-hatred is his inference, not her sentence. She has the disgust. The agreement is still his to withhold.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch16-behold-a-drider
+  sources:
+  - references/homeland/source/chapter-16#p75-p79
+  - references/homeland/design/scenes/ch16-behold-a-drider
+- statement: Once she sinks into the stone, an arrow takes his leg and the poison is named when the leg fails. A second drider meets him with axes. He rolls under that belly and drives a scimitar up. That one collapses, emptied. His arms go numb. The other descends, and he loses the eyelids. The sister is not back yet. The second drider's death is not shown.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch16-goodbye-little-brother
+  sources:
+  - references/homeland/source/chapter-16#p80-p92
+  - references/homeland/design/scenes/ch16-goodbye-little-brother
+- statement: Malice jerks his head toward the grotesque remains of the drider he killed. If he speaks ill of the goddess again, she will bring him back to become one. A killing would be too easy. The sentence is conditional. He is kept. The remains are the one he emptied, not a second death.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch16-to-become-a-drider
+  sources:
+  - references/homeland/source/chapter-16#p103-p106
+  - references/homeland/design/scenes/ch16-to-become-a-drider

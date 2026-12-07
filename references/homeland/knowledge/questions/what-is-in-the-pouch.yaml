@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-is-in-the-pouch
+type: question
+work: references/homeland/work
+status: draft
+text: What is in the pouch he has just put on?
+events:
+- scene_id: references/homeland/design/scenes/ch29-the-sword-belt
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch29-two-less-wizards
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch29-not-likely
+  state: resolved

@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/where-does-he-think-he-can-go
+type: question
+work: references/homeland/work
+status: draft
+text: If the city will not let him keep the promise, where does he think he can go?
+events:
+- scene_id: references/homeland/design/scenes/ch29-never-again
+  state: introduced

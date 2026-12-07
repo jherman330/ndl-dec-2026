@@ -1,0 +1,15 @@
+# Relationship established in chapter 10.
+id: references/homeland/knowledge/relationships/drizzt-and-byuchyuch
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/byuchyuch
+claim: Drizzt thinks the bout is sparring, stops the point, and says he cannot finish. Commands on the hand drive the blade into the heart. He does not choose the killing. Byuchyuch is dead.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch10-finish-the-strike
+sources:
+- references/homeland/source/chapter-10#p34-p52
+- references/homeland/design/scenes/ch10-finish-the-strike

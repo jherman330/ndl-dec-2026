@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch24-before-the-tenth-cycle
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch24-before-the-tenth-cycle
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/sinafay-hunett
+  fact: She roars that her son let Drizzt escape, and that he will learn not to disappoint her. The closing mark on that threat is damaged. She is forced to accept the reasoning. She knows she gave him a difficult mission. Drizzt is a powerful foe, and killing him without an obvious trail will not be easy. She asks why he deserves another chance. She cannot deny the obsession. She grants it. On his life, he is to strike the first blow against House Do'Urden and kill its secondboy. The kill is not done. The grant is what he leaves believing. The door has not yet closed on the next pair of hands.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-24#p113-p122
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: The protest spells him Masoi once. That spelling is not another person. He says he hit Drizzt squarely with a lightning bolt, that Drizzt never suspected the blow was aimed at him, and that he could not finish because the monster caught him in the gate to its own plane. A digit stands in that excuse where a pronoun would. The digit is not restored. He promises the weapon is readied and that Drizzt will be dead before the tenth cycle, as she commanded. The weapon is unnamed. He wants the heart ripped out and displayed as a trophy. He bows and sweeps out. He is not dead. Drizzt is not dead.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-24#p113-p122
+  domain: knowledge

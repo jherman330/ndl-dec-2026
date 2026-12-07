@@ -1,0 +1,20 @@
+# Checkpoint for the Chapter 29 reader fields.
+id: references/homeland/runs/0171-enrich-scene-chapter-29
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-29
+status: completed
+inputs:
+  - references/homeland/source/chapter-29
+outputs:
+  - references/homeland/design/scenes/ch29-never-again
+  - references/homeland/design/scenes/ch29-the-sword-belt
+  - references/homeland/design/scenes/ch29-where-is-zaknafein
+  - references/homeland/design/scenes/ch29-two-less-wizards
+  - references/homeland/design/scenes/ch29-you-killed-him
+  - references/homeland/design/scenes/ch29-not-likely
+  - references/homeland/design/scenes/ch29-for-zaknafein
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: none
+next_action: Stop at the enriched drafts.

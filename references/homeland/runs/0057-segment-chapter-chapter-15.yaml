@@ -1,0 +1,16 @@
+# Checkpoint for chapter-15 / segment-chapter.
+id: references/homeland/runs/0057-segment-chapter-chapter-15
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-15
+status: completed
+inputs:
+  - references/homeland/source/chapter-15
+outputs:
+  - references/homeland/design/scenes/ch15-dark-side-of-magic
+  - references/homeland/design/scenes/ch15-guenhwyvar
+  - references/homeland/design/scenes/ch15-panther-claws
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because chapters 14 through 17 were requested together.

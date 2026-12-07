@@ -1,0 +1,74 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch25-child-killer
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch25-child-killer
+status: draft
+beats:
+- id: references/homeland/design/beats/ch25-child-killer#1
+  order: 1
+  paragraph_start: 33
+  paragraph_end: 37
+  beat_type: confrontation
+  function: Turn a drill lunge into the charge of child-killing.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  action: Zak names the one who killed the earth elemental, derisive, and lunges simply with one blade. Drizzt bats it aside without thinking of the parry. Sudden fires erupt in Zak's eyes, as if the contact sundered the bonds that tempered him. He cries that Drizzt killed the girl child of the surface elves, an accusation and no compliment, and that he cut her apart to appease his own thirst for blood. The second attack is a vicious arcing swipe at the head. The words knock Drizzt off his guard emotionally. The protest spells him Dnzzt, and that spelling is not another person. Confusion wraps his heart like a mental whip. He is seasoned enough that the reflexes do not take the distraction. A scimitar catches the sword and turns it aside. Zak snarls murderer and asks if he enjoyed the dying child's screams, then comes in a furious whirl. Drizzt, enraged by what he takes as a hypocrite's accusations, matches the fury and screams to hear the anger of his own voice.
+  information: The girl child of the surface elves is Zak's charge. The elemental remains a taunt beside it. Drizzt's rage treats the charge as hypocrisy.
+  emotional_change: Drill coolness breaks into accusation and a matched scream.
+  tension_change: A measured lunge becomes a fight aimed at the heart.
+  state_change: The child's death is the stated subject. Both are fully in the attack.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch25-child-killer#2
+  order: 2
+  paragraph_start: 38
+  paragraph_end: 40
+  beat_type: pursuit
+  function: Lose the exchange in a blur that draws blood from both.
+  participants:
+  - Drizzt Do'Urden
+  - Zaknafein Do'Urden
+  action: Any watcher would have found no breath in the next blurring moments. The narration says the Underdark has never witnessed so vicious a fight, each master attacking the demon possessing the other and himself. Adamantite sparks and nicks. Droplets of blood spatter both. Neither feels pain, and neither knows whether he injured the other. A doubled comma in that sentence is left as damage. Drizzt's two-blade sidelong swipe drives Zak's swords wide. Zak turns a complete circle and slams back into the thrusting scimitars hard enough to knock Drizzt from his feet. Drizzt rolls and comes up to meet the charge.
+  information: The demon is the narration's figure for what each attacks in the other and in himself. The blood is real and unlocated. Neither can say who landed it.
+  emotional_change: Fury passes beyond the point of feeling the hits.
+  tension_change: A furious whirl becomes a knockdown and a recovery.
+  state_change: Drizzt is down and up again, with Zak charging.
+  related_beats:
+  - references/homeland/design/beats/ch25-child-killer#1
+  confidence: inferred
+- id: references/homeland/design/beats/ch25-child-killer#3
+  order: 3
+  paragraph_start: 41
+  paragraph_end: 45
+  beat_type: reversal
+  function: Spend a saved answer on the move Zak thinks he still owns.
+  participants:
+  - Drizzt Do'Urden
+  - Zaknafein Do'Urden
+  action: A thought comes over Drizzt. He comes up high, too high, and Zak drives him back on his heels. He knows what is coming and invites it. Zak keeps the weapons high through several combined maneuvers, then uses the move that defeated Drizzt in the past, the double-thrust low, expecting at best equal footing. A line-broken word in that passage is read only inside the sentence. Drizzt makes the cross-down parry he has to make. Zak tenses, waiting for the eager improvement, and growls child killer to goad him. Zak does not know the solution has been found. All the anger Drizzt has ever known, and all the disappointments of his young life, gather in the foot. He kicks between the hilts, between the eyes, and blows out every ounce of rage in a single blow.
+  information: The double-thrust low is a move that used to beat him. The kick is the new answer, placed while Zak is still goading.
+  emotional_change: The goad is answered by a rage that has found a target between the eyes.
+  tension_change: Zak's expected sequence is the trap.
+  state_change: The kick has landed. The old defeat is the thing Drizzt just used.
+  related_beats:
+  - references/homeland/design/beats/ch25-child-killer#2
+  confidence: inferred
+- id: references/homeland/design/beats/ch25-child-killer#4
+  order: 4
+  paragraph_start: 46
+  paragraph_end: 52
+  beat_type: confrontation
+  function: Trade killing blows and leave enjoyment as the question still standing.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  action: Zak's nose crunches flat. His eyes loll upward. Blood explodes over his hollow cheeks. He knows he is falling, and that the young warrior will be on him with an advantage he cannot hope to overcome. He hears Drizzt snarl as if from far away, asking what of Zaknafein Do'Urden, saying he has heard of the weapon master's exploits and of how he enjoys killing. The voice comes closer as Zak stalks back on the rebound of his rage. Drizzt spits that murder comes easily to Zaknafein, the murder of clerics and of other drow, and asks if he enjoys it all. Each scimitar ends the question with a blow meant to kill Zak and the demon in them both. Zak is fully back, hating himself and Drizzt equally. At the last moment the swords cross, lightning fast, and throw the arms wide. His own kick, weaker from the floor and accurate, searches for the groin. Drizzt sucks in his breath, twirls away, and forces composure when he sees Zak still dazed and rising. He manages to ask again whether Zak enjoys it all.
+  information: Drizzt's charge against Zak is the murder of clerics and of other drow, plus enjoyment. Zak's fall and recovery are inside his own perception as well as Drizzt's attack.
+  emotional_change: Zak's fall becomes an equal hate. Drizzt's killing intent is checked into the same question, asked twice.
+  tension_change: A won moment is answered from the floor, and the fight pauses on a word.
+  state_change: Both are upright. The child's name has been replaced, for this breath, by the question of enjoyment.
+  related_beats:
+  - references/homeland/design/beats/ch25-child-killer#3
+  confidence: observed

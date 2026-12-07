@@ -1,0 +1,73 @@
+# Beats for one scene.
+id: references/homeland/design/beats/no-more-a-servant
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/no-more-a-servant
+status: draft
+beats:
+- id: references/homeland/design/beats/no-more-a-servant#1
+  order: 1
+  paragraph_start: 1
+  paragraph_end: 7
+  beat_type: reflection
+  function: Show a boy for whom sixteen years is not an event.
+  participants:
+  - Drizzt Do'Urden
+  - Matron Malice Do'Urden
+  action: He answers the summons with his eyes on his feet. She names sixteen years. He cannot find the importance, and he draws on the stone while she talks.
+  information: The anteroom is dark. Heat in the floor is how the drawing exists. A line about his toes is damaged in the source and is paraphrased here as the sight of his own feet.
+  emotional_change: Resignation, with a private flick of mockery he will not spend on Briza.
+  tension_change: The ceremony he does not understand sits under a whip he does know.
+  state_change: The day is declared important. He has not accepted the declaration.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/no-more-a-servant#2
+  order: 2
+  paragraph_start: 8
+  paragraph_end: 8
+  beat_type: levity
+  function: Let the forbidden joke stay on the floor.
+  participants:
+  - Drizzt Do'Urden
+  - Briza Do'Urden
+  action: He nearly finishes a round-shouldered figure of Briza being bitten from behind by a huge viper.
+  information: The drawing is infrared and brief. He holds no plan of revenge. Fear of striking a female is the trained limit.
+  emotional_change: The sigh becomes a private picture.
+  tension_change: The joke is invisible to her and still dangerous.
+  state_change: The insult exists only as cooling heat.
+  related_beats:
+  - references/homeland/design/beats/no-more-a-servant#1
+  confidence: observed
+- id: references/homeland/design/beats/no-more-a-servant#3
+  order: 3
+  paragraph_start: 9
+  paragraph_end: 15
+  beat_type: reveal
+  function: Give the rank and show that his body refuses it.
+  participants:
+  - Matron Malice Do'Urden
+  - Drizzt Do'Urden
+  action: She orders him to look at her. He climbs the spider pattern on her robes with his eyes, expecting the whip. Her face is cool. She tells him the page prince years are over and he is secondboy. His gaze falls again.
+  information: Spiders are above a page prince. Briza is behind him with the snake-headed whip. Her face shows heat when the rage comes, and so does the hand.
+  emotional_change: Caution becomes terror when the second command is a scream.
+  tension_change: The promotion is the moment the old habit becomes an offense.
+  state_change: The rank is spoken. He is still physically a servant.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/no-more-a-servant#4
+  order: 4
+  paragraph_start: 16
+  paragraph_end: 21
+  beat_type: confrontation
+  function: Enforce the new rank on his body.
+  participants:
+  - Matron Malice Do'Urden
+  - Drizzt Do'Urden
+  action: He does not dodge. The blow puts him on the floor with a bruised face, and he keeps his eyes on hers through the fall. She hauls him up by the throat, forbids the servant act as a disgrace, and promises needles in his purple eyes.
+  information: In the six years since Vierna relinquished him to the family's service, he has learned the tone of her threats. A word in the sentence about her enjoyment is broken in the source. The sense, paraphrased, is that he believes she would enjoy the needles. He does not blink.
+  emotional_change: Terror settles into a cold reading of her.
+  tension_change: The blow is over. The threat remains an inch from his face.
+  state_change: He is on his feet as secondboy, under a promise of blinding.
+  related_beats:
+  - references/homeland/design/beats/no-more-a-servant#3
+  confidence: observed

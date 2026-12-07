@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-compelled-kill-remain-his
+type: question
+work: references/homeland/work
+status: draft
+text: Will the compelled kill remain his, now that the house has given it a title?
+events:
+- scene_id: references/homeland/design/scenes/ch10-never-strike-a-female
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch11-claim-your-second-kill
+  state: reinforced

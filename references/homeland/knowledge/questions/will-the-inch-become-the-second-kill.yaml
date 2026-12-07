@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-inch-become-the-second-kill
+type: question
+work: references/homeland/work
+status: draft
+text: Will the inch become the second kill?
+events:
+- scene_id: references/homeland/design/scenes/ch11-claim-your-second-kill
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch11-to-lose-is-to-die
+  state: resolved

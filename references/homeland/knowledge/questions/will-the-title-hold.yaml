@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-title-hold
+type: question
+work: references/homeland/work
+status: draft
+text: Will the title hold the next time he is angry, or only while the fist is curled?
+events:
+- scene_id: references/homeland/design/scenes/your-home
+  state: introduced

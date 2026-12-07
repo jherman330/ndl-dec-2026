@@ -1,0 +1,19 @@
+# Checkpoint for chapter-17 / segment-chapter.
+id: references/homeland/runs/0065-segment-chapter-chapter-17
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-17
+status: completed
+inputs:
+  - references/homeland/source/chapter-17
+outputs:
+  - references/homeland/design/scenes/ch17-so-i-am-home
+  - references/homeland/design/scenes/ch17-two-hands-is-dead
+  - references/homeland/design/scenes/ch17-ninth-house
+  - references/homeland/design/scenes/ch17-protect-your-brother
+  - references/homeland/design/scenes/ch17-another-enemy-defeated
+  - references/homeland/design/scenes/ch17-claws-and-fangs
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because chapters 14 through 17 were requested together.

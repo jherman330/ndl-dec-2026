@@ -1,0 +1,21 @@
+# Checkpoint for Chapter 18 knowledge.
+id: references/homeland/runs/0180-extract-knowledge-chapter-18
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-18
+status: completed
+inputs:
+  - references/homeland/source/chapter-18
+outputs:
+  - references/homeland/knowledge/bios/characters/sinafay-hunett
+  - references/homeland/knowledge/bios/characters/matron-baenre
+  - references/homeland/knowledge/bios/characters/gelroos
+  - references/homeland/knowledge/factions/house-hunett
+  - references/homeland/knowledge/articles/nalfeins-staff
+  - references/homeland/knowledge/journal/ch18-eyes-and-ears
+  - references/homeland/knowledge/journal/ch18-never-ask-me-again
+  - references/homeland/knowledge/journal/ch18-we-never-met
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

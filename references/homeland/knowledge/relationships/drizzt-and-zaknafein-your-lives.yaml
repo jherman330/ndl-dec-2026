@@ -1,0 +1,15 @@
+# Relationship. The terms include Zak. The sentence that names him is cut off. Neither death is done here.
+id: references/homeland/knowledge/relationships/drizzt-and-zaknafein-your-lives
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/zaknafein
+claim: Drizzt will leave House Do'Urden, stay out of the battle, and take another Do'Urden with him, a weapon master. The sentence that names Zaknafein is cut off and is not finished. Masoj says Drizzt is dead and that House Do'Urden's weapon master will follow him to the grave. Neither death is done in this scene.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch28-your-lives
+sources:
+- references/homeland/source/chapter-28#p32-p39
+- references/homeland/design/scenes/ch28-your-lives

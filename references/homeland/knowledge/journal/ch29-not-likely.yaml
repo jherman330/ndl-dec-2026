@@ -1,0 +1,42 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch29-not-likely
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch29-not-likely
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: She takes the smile as acceptance. He answers Not likely. She hears it as doubt of his skill. He tells her she underestimates him and drops the title matron. He calls her designs, her people, her rules, and the spider she claims as a deity a lie. He strikes before Briza's whip, pulls a tiny ceramic globe from Zaknafein's pouch, cries a true god that is not named, and breaks the ball. The pebble's light blinds them. He damns the Spider Queen as well. The verb after his courage is the garbled contii1ued and is not restored. The one already out of the house is spelled Dmzt. That spelling is not normalized and is not a second person.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-29#p74-p92
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She misunderstands the smile and then Not likely. The narration says she thinks he will fail where Zaknafein failed. His refusal of the title is on the page before she hears it as a refusal. The light takes the throne over. She orders him taken and wants him dead. The others have hardly recovered. The death is not done.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-29#p74-p92
+  domain: knowledge
+- subject: references/homeland/knowledge/articles/daylight-pellet
+  fact: The circular object in Zaknafein's pouch is a tiny ceramic globe. A pebble inside, carrying a light-emanating dweomer, erupts when the ball breaks on the stone. He shuts his own eyes. Vierna's counterspell returns the gloom. This scene does not say the globe is one of the spheres already carried against DeVir.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-29#p87-p90
+  domain: abilities
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She gets a counterspell off and returns the anteroom to its customary gloom. The pursuit is not hers to finish in this scene.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-29#p87-p90
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/briza
+  fact: She demands the title matron and holds, because the room is ignoring her. She calls him an insolent slug and raises the snake whip. He strikes first. The whip does not land.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-29#p79-p87
+  domain: knowledge

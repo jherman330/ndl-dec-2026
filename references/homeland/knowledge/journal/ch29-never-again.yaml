@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch29-never-again
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch29-never-again
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He walks back to Masoj Hun'ett's body. The necessity he grants himself does not lift the guilt of having killed another drow. He asks whether he is trapped, as Zaknafein was trapped, in a cycle of violence. He vows to the corpse that he will never again kill a drow elf. He judges that he will not survive long in Menzoberranzan if he keeps the promise. The phrase beside the mounds is the damaged vast draw city, and it is not read as drow.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-29#p1-p4
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: The body is what Drizzt walks back to, and the vow is spoken to the corpse. The stroke was the scimitar in the previous chapter. This scene shows the body.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-29#p1-p3
+  domain: characters

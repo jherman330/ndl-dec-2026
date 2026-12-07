@@ -1,0 +1,15 @@
+# Relationship established in chapter 11. The walk to the Academy. The later raid file is unchanged.
+id: references/homeland/knowledge/relationships/dinin-leads-drizzt
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/dinin
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Dinin comes early, calls him Secondboy, laughs, and says the Academy will teach him Menzoberranzan and who he and his people are. The question about the city was rhetorical. They leave the balcony by a magical descent. The scene does not name a new spell.
+confidence: inferred
+stance: belief
+learned_in: references/homeland/design/scenes/ch11-this-is-the-world
+sources:
+- references/homeland/source/chapter-11#p71-p74
+- references/homeland/design/scenes/ch11-this-is-the-world

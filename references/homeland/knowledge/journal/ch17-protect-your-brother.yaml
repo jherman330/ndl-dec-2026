@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch17-protect-your-brother
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch17-protect-your-brother
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He leaves first, with a spring. The cause is Drizzt's naivete, the continued misconception of the common weal. Another war would please him if it meant more clerics of the Spider Queen to kill, and that pleasure is set aside as this exit's cause. The reader's cause is the hope. He is gone before they can speak.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-17#p88-p89
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He reads the strides as a desire to kill. He has not chosen whether to follow when Malice steps in front of him. The blocked door locks the error. Alone, failure to bring Dinin through the patrol is priced at the drider he has already seen. He already understands before she spells it. The body is not a new creature.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-17#p88-p94
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: The mission is on his shoulders. She will tolerate no failure. Protect the brother, or she gives him to Lloth for judgment, and he would find no enjoyment in life as a drider. The sentence is conditional on the patrol. It is a second offense beside the goddess, heard in so many days.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-17#p90-p94
+  domain: characters

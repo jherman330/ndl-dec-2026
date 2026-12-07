@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch21-within-ten-days
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch21-within-ten-days
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-21#p22-p40
+    rationale: The secret, the deadline, the name, and the fenced extra kill. One order, delivered without dwell once Alton is out.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-21#p22-p39
+    rationale: A dismissal, a bow, a turn at the door. The death is scheduled in speech.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-21#p28-p39
+    rationale: Drizzt must die before Malice learns the displeasure, and Dinin's nearness is the obstacle she allows only as interference. The deadline presses the whole talk.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-21#p23-p39
+    rationale: The drop from Zak's cut is her glee and his checked eagerness. One recognizable pleasure, then a threat that cools it.
+  - dimension: character_development
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-21#p34-p40
+    rationale: He asks for the brother and is reduced to the assigned son. The reader sees obedience tightened, not a change of desire.
+  - dimension: character_revelation
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-21#p34-p40
+    rationale: The hunger is already known. The new reading is the order's shape. Drizzt is the target, Dinin is only a circumstance, and the method stays in Masoj's mouth.
+  - dimension: worldbuilding
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-21#p26-p29
+    rationale: A handmaiden brings the loss of favor, and Narbondel's cycles time a war the goddess will not reveal. Two facts that make the secret usable.
+  - dimension: mystery_and_intrigue
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-21#p26-p40
+    rationale: She has no details of the displeasure, and he will not say the method. Withholding, on both sides, is what the order leaves the reader holding.
+  - dimension: stakes
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-21#p28-p39
+    rationale: A named life inside ten days, an optional second life, and a house that can be crushed if the secret leaks. Station and survival are dated.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-21#p23-p31
+    rationale: Evil glee and sweet music are her pleasure in the error. The reader is not given a joke.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-21#p29-p39
+    rationale: The council's silence becomes a first strike with a name and a clock. The war phase acquires its opening murder.
+objective_metrics:
+  word_count: 569
+  dialogue_ratio_estimate: 0.65
+  beat_count: 3

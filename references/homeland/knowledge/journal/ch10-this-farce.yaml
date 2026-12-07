@@ -1,0 +1,36 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch10-this-farce
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch10-this-farce
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: Zaknafein and Rizzen are at the Academy with a message for Vierna and will not return for many hours. She refuses to give Drizzt to Lloth. She will bear no more children and wants every member if the house is to rise. The daughters do not hear that a converted Drizzt would also distress Zaknafein. A damaged house-name on the execution they watched is not a second house.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-10#p1-p19
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/vartha
+  fact: Malice says the test was planned for Zaknafein until Matron Vartha, her mother, died nearly four centuries ago. Duties kept them from trying it on him, so Drizzt is the one they will use. This scene does not show Vartha's death.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-10#p4-p12
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/byuchyuch
+  fact: After ten years indentured, his appearance only is changed into a male drow. Maya promises a commoner's place if he kills one inferior fighter. He is led out pleased and unaware. The place is not given.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-10#p20-p24
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He is away from the house. The test that was to have been his is spent on Drizzt. A hope that he is the father is not in this room and is not upgraded.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-10#p1-p12
+  domain: locations
+  before: He says, coldly, that this is drow justice, and he offers no consolation. He wants the brutality to stay for the rest of the boy's life.

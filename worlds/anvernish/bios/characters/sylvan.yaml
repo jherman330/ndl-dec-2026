@@ -1,0 +1,33 @@
+# Author statements for book one. Not approved canon. No scene is cut yet, so claims have no learned_in.
+id: worlds/anvernish/bios/characters/sylvan
+type: bio
+work: works/anvernish/work
+name: Sylvan
+kind: character
+status: draft
+motivation: Nature is order. The clean order would free her peer from the demon. She is ashamed that she helped store him instead.
+abilities:
+  - She is a single-thread master of nature, from the days when she fought beside the multi-weavers.
+  - She can open a weave to end a pain she judges past saving.
+limitations:
+  - She is reserved, because nature distrusts mankind. She is not mean.
+  - The reader does not know, at the start, that she helped imprison the hero.
+facts:
+  - statement: She is a nature spirit and a single-dimensional master. She likes order. She fought side by side with the multidimensional masters.
+    confidence: inferred
+    stance: fact
+  - statement: Her peer, a multi-weaver, was taken by a demon. The world thinks the demon was banished. She helped imprison the possessed man. He has suffered in that prison for hundreds of years.
+    confidence: inferred
+    stance: fact
+  - statement: Freeing him would have been the order. The prison was a bandaid. She watches it decay, unsure what to do, and she bears the shame.
+    confidence: inferred
+    stance: belief
+  - statement: She recognizes the multi-weaver in Kaelen. She is scared, and she is hopeful, and she stays to watch him.
+    confidence: inferred
+    stance: fact
+  - statement: When the displacer has left Kimmy past saving, Sylvan opens a weave to end the pain. She will not store a second person in a half-life. Kaelen tears the health weave wide instead.
+    confidence: inferred
+    stance: fact
+  - statement: Kaelen learns the truth and stops liking her. They can still collaborate and argue the philosophy. The nod on the cliff is not for her. Her peer spends his life on Kaelen and Kimmy's bond.
+    confidence: inferred
+    stance: fact

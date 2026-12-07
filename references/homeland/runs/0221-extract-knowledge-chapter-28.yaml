@@ -1,0 +1,42 @@
+# Checkpoint for Chapter 28 knowledge.
+id: references/homeland/runs/0221-extract-knowledge-chapter-28
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-28
+status: completed
+inputs:
+  - references/homeland/source/chapter-28
+  - references/homeland/design/scenes/ch28-do-as-i-bid
+  - references/homeland/design/scenes/ch28-only-guenhwyvar
+  - references/homeland/design/scenes/ch28-your-lives
+  - references/homeland/design/scenes/ch28-the-broken-wand
+  - references/homeland/design/scenes/ch28-they-will-heal
+  - references/homeland/design/scenes/ch28-the-figurine-was-warm
+outputs:
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/zaknafein
+  - references/homeland/knowledge/bios/characters/masoj-hunett
+  - references/homeland/knowledge/bios/characters/alton
+  - references/homeland/knowledge/bios/characters/sinafay-hunett
+  - references/homeland/knowledge/bios/characters/faceless-one
+  - references/homeland/knowledge/bios/monsters/guenhwyvar
+  - references/homeland/knowledge/articles/onyx-figurine
+  - references/homeland/knowledge/factions/house-hunett
+  - references/homeland/knowledge/factions/house-devir
+  - references/homeland/knowledge/locations/menzoberranzan
+  - references/homeland/knowledge/relationships/drizzt-and-guenhwyvar-only-guenhwyvar
+  - references/homeland/knowledge/relationships/drizzt-and-zaknafein-your-lives
+  - references/homeland/knowledge/relationships/drizzt-and-masoj-the-ribs
+  - references/homeland/knowledge/relationships/drizzt-and-alton-the-pieces
+  - references/homeland/knowledge/relationships/drizzt-and-guenhwyvar-the-warm-figurine
+  - references/homeland/knowledge/relationships/alton-and-drizzt-lone-survivor
+  - references/homeland/knowledge/journal/ch28-do-as-i-bid
+  - references/homeland/knowledge/journal/ch28-only-guenhwyvar
+  - references/homeland/knowledge/journal/ch28-your-lives
+  - references/homeland/knowledge/journal/ch28-the-broken-wand
+  - references/homeland/knowledge/journal/ch28-they-will-heal
+  - references/homeland/knowledge/journal/ch28-the-figurine-was-warm
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

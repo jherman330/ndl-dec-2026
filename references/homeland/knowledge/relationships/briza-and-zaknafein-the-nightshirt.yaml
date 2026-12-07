@@ -1,0 +1,15 @@
+# Relationship. The whip comes up in the bedroom and goes down on his warning.
+id: references/homeland/knowledge/relationships/briza-and-zaknafein-the-nightshirt
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/briza
+- references/homeland/knowledge/bios/characters/zaknafein
+claim: Briza wakes him with the snake whip. Vierna holds one sword and Maya the other. He asks for belt and weapons. She says he will not need them, more at her sisters than at him. His warning about Malice's intentions makes her lower the whip. He goes unarmed. The charge is not yet named.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch27-untroubled-dreams
+sources:
+- references/homeland/source/chapter-27#p4-p16
+- references/homeland/design/scenes/ch27-untroubled-dreams

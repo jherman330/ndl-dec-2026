@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/how-many-more-bodies-will-the-cat-bring
+type: question
+work: references/homeland/work
+status: draft
+text: How many more bodies will the cat be ordered to bring before the patrol is willing
+  to leave?
+events:
+- scene_id: references/homeland/design/scenes/ch23-bring-me-more
+  state: introduced

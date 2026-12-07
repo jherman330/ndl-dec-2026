@@ -1,0 +1,30 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/purple-in-both-worlds
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/purple-in-both-worlds
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Malice finds the body sound. The eyes are purple in candlelight as well as in the heat. She has never heard of such eyes. Vierna sees lavender. The same eyes are called violet, purple, and lavender.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-03#p57-p67
+  domain: characters
+  before: Less than an hour old, his eyes already track. The infrared glow is red tinted blue, a violet hue.
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: Malice warns her, on her life, that the child is her brother, refuses Briza, and gives her Drizzt to wean as a page prince. The task can aid her or destroy her. Vierna counts at least ten years. A retort about her mother's lovers stays unsaid.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-03#p68-p76
+  domain: characters
+- subject: references/homeland/knowledge/articles/lloth
+  fact: Only a high priestess may touch the holy items. Briza fetches the sacred candle. Thinking gossip about a high priestess is a killing offense, true or not. No such execution is shown.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-03#p63
+  - references/homeland/source/chapter-03#p70
+  domain: world

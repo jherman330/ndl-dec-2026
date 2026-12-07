@@ -1,0 +1,55 @@
+# Checkpoint for chapters 3 through 8 journal domains and before-states.
+id: references/homeland/runs/0302-extract-knowledge-chapters-03-08
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-03
+status: completed
+inputs:
+- references/homeland/source/chapter-03
+- references/homeland/source/chapter-04
+- references/homeland/source/chapter-05
+- references/homeland/source/chapter-06
+- references/homeland/source/chapter-07
+- references/homeland/source/chapter-08
+outputs:
+- references/homeland/knowledge/journal/alton-is-summoned
+- references/homeland/knowledge/journal/alton-charges-the-mirror
+- references/homeland/knowledge/journal/the-eyes-of-the-child
+- references/homeland/knowledge/journal/house-devir-is-no-more
+- references/homeland/knowledge/journal/masoj-looses-the-dart
+- references/homeland/knowledge/journal/purple-in-both-worlds
+- references/homeland/knowledge/journal/the-hunett-bargain
+- references/homeland/knowledge/journal/get-the-acid
+- references/homeland/knowledge/journal/the-baenre-disk
+- references/homeland/knowledge/journal/the-road-to-house-baenre
+- references/homeland/knowledge/journal/methil-in-the-chapel
+- references/homeland/knowledge/journal/three-hundred-or-three-hundred-fifty
+- references/homeland/knowledge/journal/ninth-house-and-the-warning
+- references/homeland/knowledge/journal/five-years-of-weaning
+- references/homeland/knowledge/journal/will-yourself-up
+- references/homeland/knowledge/journal/a-little-inspiration
+- references/homeland/knowledge/journal/what-more-could-he-become
+- references/homeland/knowledge/journal/cry-for-a-faerie
+- references/homeland/knowledge/journal/no-more-a-servant
+- references/homeland/knowledge/journal/a-child-of-his-loins
+- references/homeland/knowledge/journal/greetings-zaknafein
+- references/homeland/knowledge/journal/two-hands
+- references/homeland/knowledge/journal/your-home
+- references/homeland/knowledge/journal/this-one-is-different
+- references/homeland/knowledge/journal/no-cleric-at-my-call
+- references/homeland/knowledge/journal/a-translation
+- references/homeland/knowledge/journal/it-was-house
+- references/homeland/knowledge/journal/fireball-at-his-own-feet
+- references/homeland/knowledge/journal/seven-centuries-of-searching
+- references/homeland/knowledge/journal/the-parry-is-wrong
+- references/homeland/knowledge/journal/we-think-alike
+- references/homeland/knowledge/journal/died-at-the-hands-of-a-drow
+- references/homeland/knowledge/journal/steal-that-smile
+- references/homeland/knowledge/journal/show-her
+- references/homeland/knowledge/journal/a-feint-within-a-feint
+- references/homeland/knowledge/journal/not-the-point
+- references/homeland/knowledge/journal/speak-less
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: 608edeb
+next_action: Rebuild the question files from the scene objects in chapters 3 through 8.

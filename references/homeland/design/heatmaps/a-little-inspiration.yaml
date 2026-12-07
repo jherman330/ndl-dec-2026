@@ -32,6 +32,11 @@ scores:
   confidence: high
   locator: references/homeland/source/chapter-05#p26-p26
   rationale: She takes up the method she just rejected. That is a small surrender, not a new nature.
+- dimension: character_revelation
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-05#p21-p26
+  rationale: One new reading of Vierna becomes available. Winning the argument with Briza does not mean a different lesson. The snap is enough to put Briza's method in the hand that sent her out.
 - dimension: worldbuilding
   value: 4
   confidence: medium

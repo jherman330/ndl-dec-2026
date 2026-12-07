@@ -1,0 +1,15 @@
+# Relationship. The scimitar is through his ribs. The gasp is called dying.
+id: references/homeland/knowledge/relationships/drizzt-and-masoj-the-ribs
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/masoj-hunett
+claim: A scimitar goes through Masoj's ribs. The dying gasp protests that the fingers are broken. Drizzt says perhaps they will heal. The narration's guess that he must have discarded a scimitar on the climb stays a guess. The stray closer on no one is not another word.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch28-they-will-heal
+sources:
+- references/homeland/source/chapter-28#p58-p75
+- references/homeland/design/scenes/ch28-they-will-heal

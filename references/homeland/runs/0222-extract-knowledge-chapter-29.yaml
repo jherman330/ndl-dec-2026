@@ -1,0 +1,51 @@
+# Checkpoint for Chapter 29 knowledge.
+id: references/homeland/runs/0222-extract-knowledge-chapter-29
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-29
+status: completed
+inputs:
+  - references/homeland/source/chapter-29
+  - references/homeland/design/scenes/ch29-never-again
+  - references/homeland/design/scenes/ch29-the-sword-belt
+  - references/homeland/design/scenes/ch29-where-is-zaknafein
+  - references/homeland/design/scenes/ch29-two-less-wizards
+  - references/homeland/design/scenes/ch29-you-killed-him
+  - references/homeland/design/scenes/ch29-not-likely
+  - references/homeland/design/scenes/ch29-for-zaknafein
+outputs:
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/zaknafein
+  - references/homeland/knowledge/bios/characters/malice
+  - references/homeland/knowledge/bios/characters/briza
+  - references/homeland/knowledge/bios/characters/vierna
+  - references/homeland/knowledge/bios/characters/maya
+  - references/homeland/knowledge/bios/characters/dinin
+  - references/homeland/knowledge/bios/characters/rizzen
+  - references/homeland/knowledge/bios/characters/masoj-hunett
+  - references/homeland/knowledge/bios/characters/alton
+  - references/homeland/knowledge/bios/characters/sinafay-hunett
+  - references/homeland/knowledge/bios/characters/gelroos
+  - references/homeland/knowledge/bios/characters/faceless-one
+  - references/homeland/knowledge/bios/monsters/guenhwyvar
+  - references/homeland/knowledge/articles/lloth
+  - references/homeland/knowledge/articles/daylight-pellet
+  - references/homeland/knowledge/articles/onyx-figurine
+  - references/homeland/knowledge/factions/house-do-urden
+  - references/homeland/knowledge/factions/house-hunett
+  - references/homeland/knowledge/locations/menzoberranzan
+  - references/homeland/knowledge/locations/narbondel
+  - references/homeland/knowledge/relationships/malice-and-drizzt-you-killed-him
+  - references/homeland/knowledge/relationships/malice-and-drizzt-not-likely
+  - references/homeland/knowledge/relationships/drizzt-and-guenhwyvar-for-zaknafein
+  - references/homeland/knowledge/journal/ch29-never-again
+  - references/homeland/knowledge/journal/ch29-the-sword-belt
+  - references/homeland/knowledge/journal/ch29-where-is-zaknafein
+  - references/homeland/knowledge/journal/ch29-two-less-wizards
+  - references/homeland/knowledge/journal/ch29-you-killed-him
+  - references/homeland/knowledge/journal/ch29-not-likely
+  - references/homeland/knowledge/journal/ch29-for-zaknafein
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

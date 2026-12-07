@@ -1,0 +1,23 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/what-more-could-he-become
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/what-more-could-he-become
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: The next day he holds the full twenty feet on the first try and does not look down to smile. Whip lines show on his back where skin was stripped. A letter in the carving's printed name is damaged and is not repaired into a new object.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-05#p27-p28
+  domain: characters
+  before: He rises onto a toe, smiles, and falls because the elation broke the hold. He goes on. A later drop is nearly ten feet. He does not cry out.
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She asks aloud how much is lost, and what someone like Drizzt might become. Heard aloud, the question is blasphemy against the high priesthood she wants. She puts the guilt on him and takes the whip out to beat him for inspiring it. That blow is chosen, not yet shown.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-05#p29-p31
+  domain: knowledge
+  before: She stops the tired child. He snaps that he will do it. She likes the determination and not the tone, and she draws her own whip.

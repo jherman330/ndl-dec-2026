@@ -1,0 +1,73 @@
+# Knowledge article. Deep gnomes, from Alton's account of Ginafae's lost favor.
+id: references/homeland/knowledge/articles/deep-gnomes
+type: article
+work: references/homeland/work
+subtype: culture
+title: Deep gnomes
+status: draft
+facts:
+- statement: Alton's account is that Ginafae spent Lloth-given power to hinder a drow ambush of a gnomish patrol outside the city, because she wanted one death in that party. Lloth objected, by this account, because deep gnomes are the worst enemy in the Underdark. The wizard son and the third house are not named. This scene does not show the patrol.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch11-twenty-years
+  sources:
+  - references/homeland/source/chapter-11#p78-p80
+  - references/homeland/design/scenes/ch11-twenty-years
+
+# Appended from chapters 22 through 25. Existing claims above are unchanged. The svirfnebli on this expedition are the same deep gnomes.
+- statement: The narration follows the svirfnebli through the tunnels and withholds both kind and evil. It gives them haughty fighting, craft in weapons and armor, a stone-sense beyond the evil gray dwarves, and the work of plucking gems. Blingdenstone is their city. A rich vein is reported twenty miles to the east, as the rockworm burrows. Forty miles is the danger line in that paragraph. Fewer than five miles is the drow city at the cavern, and twenty thousand drow are the most hated and feared enemy. Those figures are not reconciled. A jammed eastas is not a place.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-plucking-gems
+  sources:
+  - references/homeland/source/chapter-22#p1-p5
+  - references/homeland/design/scenes/ch22-plucking-gems
+- statement: The first guards are chest-high to a drow, hairless, skin akin to the stone, and at home in the dark by infravision.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-might-we-parley
+  sources:
+  - references/homeland/source/chapter-22#p28-p30
+  - references/homeland/design/scenes/ch22-might-we-parley
+- statement: Dinin calls them wicked and powerful, almost as wicked as surface elves. That ranking is his. Drizzt's question kept the wickedness conditional on an If the paragraph does not finish.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+  sources:
+  - references/homeland/source/chapter-22#p6-p13
+  - references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+- statement: In the melee the narration says deep gnomes hate the drow above all others, and that nothing a dark elf enjoys more than slicing a svirfnebli into littler pieces. That line is the narrator's summary, not a speech. Illusions answer faerie fire. Escape tunnels take the living. No chamber tally is given.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  sources:
+  - references/homeland/source/chapter-22#p60-p63
+  - references/homeland/design/scenes/ch22-enemy-saved-his-life
+- statement: Belwar says svirfnebli do not torture and that drow elves torture, and that svirfnebli keep no slaves. A drow was once a guest in Blingdenstone and is not named.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch23-a-single-clean-blow
+  sources:
+  - references/homeland/source/chapter-23#p28-p40
+  - references/homeland/design/scenes/ch23-a-single-clean-blow
+- statement: One paralyzed gnome is killed under a knife whose fun, by the high priestess, is that the victim can see it. Belwar lives and loses his hands. He does not scream. Dinin says svirfnebli do not make good slaves. That is a reason, not a trial.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+  sources:
+  - references/homeland/source/chapter-23#p58-p81
+  - references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+- statement: Guenhwyvar drops one dead gnome in the chamber. The order to bring more is given, and the next body is not shown.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch23-bring-me-more
+  sources:
+  - references/homeland/source/chapter-23#p93-p97
+  - references/homeland/design/scenes/ch23-bring-me-more
+- statement: Briza's report says nearly two score gnomes died, and eight drow. That tally is the report, with damaged closing marks, and is not a staging of each body. It is not reconciled with the one corpse on the floor.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-eight-drow-dead
+  sources:
+  - references/homeland/source/chapter-24#p1-p4
+  - references/homeland/design/scenes/ch24-eight-drow-dead

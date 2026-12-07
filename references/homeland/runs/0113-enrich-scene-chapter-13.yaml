@@ -1,0 +1,19 @@
+# Checkpoint for the Chapter 13 reader fields.
+id: references/homeland/runs/0113-enrich-scene-chapter-13
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-13
+status: completed
+inputs:
+  - references/homeland/source/chapter-13
+outputs:
+  - references/homeland/design/scenes/ch13-who-was-left-standing
+  - references/homeland/design/scenes/ch13-you-will-not-harm-him
+  - references/homeland/design/scenes/ch13-eyeing-the-title
+  - references/homeland/design/scenes/ch13-as-opponents
+  - references/homeland/design/scenes/ch13-so-i-have-learned
+  - references/homeland/design/scenes/ch13-unscathed
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: none
+next_action: Read the enrichment challenges before extracting knowledge.

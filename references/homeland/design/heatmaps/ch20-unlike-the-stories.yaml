@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch20-unlike-the-stories
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch20-unlike-the-stories
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-20#p25-p31
+    rationale: The wood, the glade, and the silence. One recognition, and the line moves on without a second turn.
+  - dimension: action_intensity
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-20#p26-p30
+    rationale: Stealth across leaves, weapons up at a squirrel, a fan around the camp. Physical care, and no stroke yet.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-20#p28-p31
+    rationale: A score of dancers is being surrounded while he cannot speak. The want to stop them is opposed by his own mouth.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-20#p29-p31
+    rationale: Joy, innocence, and a friendship he has no city for, locked into a dry tongue. The feeling is the scene.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-20#p31-p31
+    rationale: Wanting them to wait is new. The reader sees the want produce no act, which is itself a turn in what he is willing to be.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-20#p29-p31
+    rationale: The dance gives the reader the people the tales withheld. The new reading of him is the silence. He sees they are not the wretches, and the mouth that could spend that recognition does not move.
+  - dimension: worldbuilding
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-20#p25-p28
+    rationale: Trees likened to mushroom groves, a silent people startled by crickets, and stealth past the most alert race. Two or three facts that reset the hunt.
+  - dimension: mystery_and_intrigue
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-20#p29-p31
+    rationale: The drop from weakness-or-truth is a camp shown in full. The reader is not withheld from the dancers. The only secret is whether his breath will be misread.
+  - dimension: stakes
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-20#p28-p31
+    rationale: Children are in the dance, and the ring is already moving. Lives are immediate even though the bows have not sounded.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-20#p25-p26
+    rationale: The mushroom-grove assurance is a grim comfort against squirrels. It lightens nothing for long.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-20#p29-p31
+    rationale: The hated foe is now a specific festival, and he has failed to halt the line. The raid's target and his place in it are both set.
+objective_metrics:
+  word_count: 443
+  dialogue_ratio_estimate: 0.08
+  beat_count: 3

@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-proved-value-still-mean
+type: question
+work: references/homeland/work
+status: draft
+text: What does proved value still mean after she has already answered?
+events:
+- scene_id: references/homeland/design/scenes/house-do-urden
+  state: introduced

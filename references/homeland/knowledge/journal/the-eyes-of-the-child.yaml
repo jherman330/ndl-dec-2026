@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/the-eyes-of-the-child
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/the-eyes-of-the-child
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Less than an hour old, his eyes already track. The infrared glow is red tinted blue, a violet hue.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-03#p27-p28
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Blindness is rejected because he follows Vierna's hand. A deficiency would mean death. That death is not carried out.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-03#p29-p30
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/maya
+  fact: She asks what he sees, softly, so Malice will not wake in the chair by the spider idol. The question is hunger.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-03#p31
+  domain: characters

@@ -1,0 +1,42 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch15-dark-side-of-magic
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch15-dark-side-of-magic
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He is the appointed tutor, in his thirtieth and final year. He calls the wizardly arts the dark side of magic and weapon prowess useless beside them. The rank sentence is damaged. What it supports is wizards under the clerics and above the rest. The punctuation is not repaired into a different order. He sees ways to eliminate Drizzt and judges them prudent. He obeys SiNafay. The killing is not done.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-15#p1-p18
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He has one year left because a fighter spends ten. The six months are the best of his Academy stay. He learns innate darkness and flame, then cantrips and lesser spells, and he keeps his distance. Resistance is the weakness Zak named. A perfect spell can fail on a drow. The sword does not. He does not hear the leash. A damaged letter in a later sword sentence is not this scene.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-15#p1-p16
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/sinafay-hunett
+  fact: She secretly set the one-on-one posting. It is scouting for an expected war, and the conflict is to stay unhinted. Her instructions are explicit and unbending. He is not fool enough to disobey. Drizzt does not hear this.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-15#p17-p18
+  domain: knowledge
+- subject: references/homeland/knowledge/articles/drow-innate-power
+  fact: Innate darkness and flame come easily. Cantrips and lesser spells follow. A perfect spell may fail on a drow, and the sword does not. No spell is named beyond that.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-15#p13-p16
+  domain: abilities
+- subject: references/homeland/knowledge/factions/house-hunett
+  fact: The tutelage is a scout inside the lessons. The war with Do'Urden is expected and not to be shown early. Drizzt is alive because of the order.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-15#p17-p18
+  domain: threads

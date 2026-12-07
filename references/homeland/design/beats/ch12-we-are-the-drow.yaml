@@ -1,0 +1,55 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch12-we-are-the-drow
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch12-we-are-the-drow
+status: draft
+beats:
+- id: references/homeland/design/beats/ch12-we-are-the-drow#1
+  order: 1
+  paragraph_start: 13
+  paragraph_end: 18
+  beat_type: confrontation
+  function: Establish the room's law before the history.
+  participants:
+  - Hatch'net
+  action: They may sit or stand. A whip takes one of two whisperers off his feet, and the room comes to order faster than Drizzt can believe. Hatch'net names himself master of Lore, gives them the room for fifty cycles of Narbondel, and forbids weapons. He paces until every eye follows, then snaps that they are drow and asks if they understand, if they know where they come from. Menzoberranzan and the other caverns were not always home. Once they walked the surface. He spins and puts that question into Drizzt's face. Drizzt recoils and shakes his head.
+  information: The whip is demonstration, not the lesson's subject. Fifty cycles is the term of this segment.
+  emotional_change: Disorder becomes fear-ordered attention. Drizzt recoils from the personal question.
+  tension_change: A classroom threat becomes a history aimed at one novice.
+  state_change: Weapons are banned. Drizzt has confessed ignorance of the surface.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch12-we-are-the-drow#2
+  order: 2
+  paragraph_start: 19
+  paragraph_end: 25
+  beat_type: exposition
+  function: Make the surface and the faeries into a horror the class will answer.
+  participants:
+  - Hatch'net
+  action: He calls the surface awful. Each day, as Narbondel's glow begins to rise, a great ball of fire rises into open sky, a light greater than the priestesses' punishing spells. He acts the grimace. The students gasp. Even at night, he says, the terrors remain as dots of light, and sometimes a lesser silvery ball, damage the blessed dark. A printed run-on is read as that marring. He repeats that they once walked the surface, longer ago than the lines of the houses, beside the pale elves, the faeries. One student cries that it cannot be true. Hatch'net considers a beating for the unasked interruption and chooses participation instead. A damaged break splits "unasked" from "for." He insists they thought the faeries friends and kin, and could not know, in their innocence, that those people were deceit and evil who would turn, slaughter children and elders, and pursue them across the surface. Peace was asked and answered with swords and arrows.
+  information: The denial is allowed because it deepens the web. The card does not call the speech a lie. That word is not on these paragraphs.
+  emotional_change: Gasps, then a cry of disbelief, then the pursuit narrated as lament.
+  tension_change: A beating is weighed and declined. The class is pulled further in.
+  state_change: The faerie kinship and the exile have been taught as history.
+  related_beats:
+  - references/homeland/design/beats/ch12-we-are-the-drow#1
+  confidence: inferred
+- id: references/homeland/design/beats/ch12-we-are-the-drow#3
+  order: 3
+  paragraph_start: 26
+  paragraph_end: 33
+  beat_type: payoff
+  function: Turn the exile into Lloth's gift and the class's destiny.
+  participants:
+  - Hatch'net
+  - Drizzt Do'Urden
+  action: His face twists into a widening malicious smile. They found the goddess. An anonymous cry praises Lloth. He lets the slip go, knowing every accent helps. He gives the rescue, the fight, the guidance of the forematrons into the Underdark, and the magic to pay the enemies back. A fist rises. They are the drow, never again downtrodden, rulers of what they desire, conquerors of lands they choose. Someone asks about the surface. He laughs, leaves it to the faeries and the open fire, and claims the Underdark, the world's core underfoot, the heat in the stones. Drizzt sits silent and absorbs the rehearsed speech. He is caught, with the others, in the variations and the rallying cries. Hatch'net's two centuries and his prestige are noted, and the matrons' understanding of that tongue.
+  information: The speech is called often-rehearsed and talented. Drizzt's catching is stated, not resisted.
+  emotional_change: Lament becomes praise and then a rally. Drizzt is inside it.
+  tension_change: The horror story resolves into belonging. The scene ends on the power of the teller.
+  state_change: The class has a creed. Drizzt has not separated himself from it.
+  related_beats:
+  - references/homeland/design/beats/ch12-we-are-the-drow#2
+  confidence: observed

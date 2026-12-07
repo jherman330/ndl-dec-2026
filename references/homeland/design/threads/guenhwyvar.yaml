@@ -1,0 +1,54 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/guenhwyvar
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Guenhwyvar chooses a master
+status: draft
+summary: Masoj calls the panther off and dismisses it into the figurine, and it runs to a new master and goes into the tunnel first.
+setup_id: references/homeland/design/scenes/ch15-guenhwyvar
+payoff_id: references/homeland/design/scenes/ch29-for-zaknafein
+scene_ids:
+- references/homeland/design/scenes/ch15-guenhwyvar
+- references/homeland/design/scenes/ch19-a-surface-raid
+- references/homeland/design/scenes/ch19-the-cat-stays
+- references/homeland/design/scenes/ch22-summoning-stone
+- references/homeland/design/scenes/ch23-the-gnomes-took-him
+- references/homeland/design/scenes/ch26-too-easy
+- references/homeland/design/scenes/ch26-beyond-the-magic
+- references/homeland/design/scenes/ch28-do-as-i-bid
+- references/homeland/design/scenes/ch28-only-guenhwyvar
+- references/homeland/design/scenes/ch29-for-zaknafein
+bio_ids:
+- references/homeland/knowledge/bios/monsters/guenhwyvar
+steps:
+- scene_id: references/homeland/design/scenes/ch15-guenhwyvar
+  statement: A huge black panther knocks Alton flat and pins him, then pauses to consider Drizzt. Masoj calls Guenhwyvar off, names it his pet, and dismisses the body into an onyx statuette, back to its own plane. The figurine calls the cat back. They play and spar for hours. Drizzt senses a strength and dignity that belie the enchantment. This is not a second panther.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch19-a-surface-raid
+  statement: A week before, Dinin put Guenhwyvar at the patrol's point. Masoj said the cat was his. Dinin answered that Masoj was his.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch19-the-cat-stays
+  statement: On the surface raid the cat stays in the city. Dinin says the cat belongs to Masoj, and that a point guard is unnecessary once they can surround and close.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch22-summoning-stone
+  statement: The cat is at Masoj's side when he vanishes, then rakes the elemental and sinks into the stone with it. Whether the cat survives is not answered in the chamber.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch23-the-gnomes-took-him
+  statement: Called again, the mist becomes the body in seconds. The cat survived the stone. Masoj did not know that before the call. Ordered to find Drizzt, the cat bounds down the tunnel.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch26-too-easy
+  statement: Masoj orders the kill. The cat hears the intent, resists, and the magic pulls it onto Drizzt's scent. An extra word in the companion phrase is not a rank. A damaged phrase around the resistance is not repaired. The kill is not done on the summoning ground.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch26-beyond-the-magic
+  statement: The sight of Drizzt seconds from death gives a strength the creator of the figurine did not foresee. The narration calls that instant a life beyond the magic. The cat and Drizzt kill the cave fisher. The cat then retreats, ears flat and teeth bared. A stray mark in the killing sentence is not dialogue.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch28-do-as-i-bid
+  statement: Fresh blood is on the fur at the maw. Whose blood is not named. Ordered again to kill, the cat lies at Drizzt's feet. The second command fails.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch28-only-guenhwyvar
+  statement: Masoj throws the figurine down and orders it gone. It looks to Drizzt, takes the nod, and dissipates. Drizzt says the only owner is Guenhwyvar. The cat walks the planar tunnel toward the Astral Plane, hesitates, and looks back. The sentence between the paragraphs is not glued shut.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch29-for-zaknafein
+  statement: On the Astral Plane the cat stands despite its pains and runs to a familiar voice. The narration calls the summoner its new master. The words of the call are not given. A short while later it is beside him on the last look, and it goes into the tunnel first. The cat is alive.
+  stance: fact

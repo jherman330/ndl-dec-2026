@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch26-where-would-i-go
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch26-where-would-i-go
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Matron Malice confined the family against a Hun'ett assassination. He leaves anyway. In the quiet hour he takes the tunnels he knows from patrol. The partnership he pictures with Zaknafein finishes as the two of them cutting through drow. He does not want that life. The Underdark would make a lone drow a target, and the surface sun would burn his eyes before surface elves came. Nowhere in the Realms, by his reasoning, would a dark-skinned elf be accepted. The only choice he can name is to kill drow. The fatherhood already spoken is not a new discovery. A sentence after the predator-hush is damaged and is not a picture of the corners.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-26#p1-p14
+  domain: knowledge
+- subject: references/homeland/knowledge/locations/narbondel
+  fact: The quiet hour names the heat-light Nar-bondel, a sliver, with most drow asleep. The hyphenated printing is this clock, not a second pillar.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-26#p2-p3
+  domain: locations
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: He is outside the house against the confinement. The fear she named is House Hun'ett. A stray mark on the walk adds no second house.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-26#p1-p3
+  domain: threads

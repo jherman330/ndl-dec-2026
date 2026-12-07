@@ -1,0 +1,91 @@
+# Beats for one scene.
+id: references/homeland/design/beats/fireball-at-his-own-feet
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/fireball-at-his-own-feet
+status: draft
+beats:
+- id: references/homeland/design/beats/fireball-at-his-own-feet#1
+  order: 1
+  paragraph_start: 53
+  paragraph_end: 64
+  beat_type: reveal
+  function: Replace the mother with the handmaiden.
+  participants:
+  - the yochlol
+  - Alton DeVir
+  - Masoj Hun'ett
+  action: The voice asks if Alton would count it an enemy. The image becomes something he still recognizes from the basic tenets, a yochlol. It is enraged that Ginafae's torment was disturbed. Masoj slides under the table. Alton's protest that he was not aiming at the Abyss is answered with contempt. Males who meddle are outside the Spider Queen's mercy. The face swells. He goes to the wall with his arms up.
+  information: He has never studied the religion past what males are taught, and he knows this creature anyway. Masoj's silent agreement that Alton does not think is a private joke, kept out of the way.
+  emotional_change: The blood leaves Alton's face. Masoj's doubt becomes a quieter fear.
+  tension_change: A missed name becomes an immediate sentence.
+  state_change: The spirit contact is a divine confrontation.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/fireball-at-his-own-feet#2
+  order: 2
+  paragraph_start: 65
+  paragraph_end: 72
+  beat_type: confrontation
+  function: Fill the room with spiders and split the two men.
+  participants:
+  - the yochlol
+  - Alton DeVir
+  - Masoj Hun'ett
+  action: The mouth pours out a hail that he first takes for stones. One clings to his robe and climbs. They are spiders. Masoj rolls clear. Alton slaps and stamps. Masoj screams not to kill them. Alton throws the clerics' law away. Masoj produces the two-handed crossbow, decides the tiny targets make it excessive, and fires anyway. The bolt cuts a deep line across Alton's shoulder. The explanation is that a spider was there. Alton's scowl does not accept it. Masoj points out that the host is on Alton's side of the room, wishes him good hunting, and goes for the door.
+  information: The crossbow is the one that killed the Faceless One. The shot is explained as pest-killing. The farewell leaves Alton in the swarm.
+  emotional_change: Revulsion and fury. Masoj's fear turns into a cold exit.
+  tension_change: The theological threat becomes a physical one, and one of the two is leaving.
+  state_change: Alton is alone with the spiders. Masoj is at the door.
+  related_beats:
+  - references/homeland/design/beats/fireball-at-his-own-feet#1
+  confidence: observed
+- id: references/homeland/design/beats/fireball-at-his-own-feet#3
+  order: 3
+  paragraph_start: 73
+  paragraph_end: 75
+  beat_type: reversal
+  function: Make the exit wear his mother's face.
+  participants:
+  - Matron Ginafae
+  - Masoj Hun'ett
+  - Alton DeVir
+  action: The door's surface becomes Ginafae, smiling too widely. A long wet tongue licks Masoj's face. He spins back and sees Alton trying to cast while the spiders climb. He tells Alton he is a dead one.
+  information: The image is at the handle as his fingers close on it. The lick is the contact.
+  emotional_change: The exit-joke dies in disgust.
+  tension_change: The door is no longer a door.
+  state_change: Both are still inside.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/fireball-at-his-own-feet#4
+  order: 4
+  paragraph_start: 76
+  paragraph_end: 78
+  beat_type: decision
+  function: Choose the fire over the crawl.
+  participants:
+  - Alton DeVir
+  - Masoj Hun'ett
+  action: Alton finishes a spell he would once have laughed at and drops a fireball at his own feet. Masoj stumbles out naked and hairless. Alton follows, diving, stripping the burning robe, and patting out the last flames.
+  information: In all his study he would not have believed he could complete that casting under the revulsion. The fire is preferable to the handmaiden's death.
+  emotional_change: Concentration under horror, then the blunt fact of being alive and burned.
+  tension_change: The room is sacrificed. The bodies get out.
+  state_change: The summoning chamber is an inferno behind them. They are in the outer room, stripped by the fire.
+  related_beats:
+  - references/homeland/design/beats/fireball-at-his-own-feet#2
+  confidence: observed
+- id: references/homeland/design/beats/fireball-at-his-own-feet#5
+  order: 5
+  paragraph_start: 79
+  paragraph_end: 80
+  beat_type: payoff
+  function: Remember the shot that was not taken.
+  participants:
+  - Masoj Hun'ett
+  action: Watching Alton beat out the flames, Masoj says the single lament that owns the moment. He should have killed him when he had him in the web.
+  information: A spelling of the name is damaged in this paragraph. The speaker is Masoj. The web is the night the Faceless One died.
+  emotional_change: Survival tastes like regret.
+  tension_change: The handmaiden is behind them. The partnership's old murder is in front of them.
+  state_change: The night's disaster has a one-sentence moral, and it is not repentance.
+  related_beats: []
+  confidence: observed

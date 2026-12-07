@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch18-we-never-met
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch18-we-never-met
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-18#p53-p97
+    rationale: Charge, custom, unmasking, the request, and the erased day. The ceremony dwells, and the turns still arrive in order.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-18#p71-p76
+    rationale: The drop from the table and the floor is a hood drawn back and a clamor stopped before it becomes a brawl. The reader watches a rite, not a fight.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-18#p64-p96
+    rationale: A false accusation ranks with murder, and a war is being licensed in the same hour. The outcome stays costly until the nods.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-18#p75-p94
+    rationale: His rage and despair, the room's amusement, and Baenre's drier hope all sit on the decision to look away.
+  - dimension: character_development
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-18#p80-p95
+    rationale: He speaks the hidden name. She binds her house. Baenre chooses a war she expects SiNafay to lose, for the sake of her own son. Intentions shift in public and in private.
+  - dimension: character_revelation
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-18#p94-p97
+    rationale: The chuckle sounds like permission for Hun'ett. The private forecast revises it. Baenre expects Malice to take the seat, and she hopes the young Do'Urden male falls. The nod does not mean the hope SiNafay came to collect.
+  - dimension: worldbuilding
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-18#p53-p74
+    rationale: The spider table, the guest chair, the rank of a false charge, and the rule that a perfect crime is complimented. The reader is taught the machine that can erase a meeting.
+  - dimension: mystery_and_intrigue
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-18#p94-p96
+    rationale: The drop from the forbidden question is an answered hearing. Who he is and whether they will punish the old raid are settled. Baenre's hope for the outcome is the question that remains.
+  - dimension: stakes
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-18#p67-p96
+    rationale: Reputation, a house war, a council seat, and a young fighter's life are all in the arithmetic. The cost is station and survival, one step short of the battle itself.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-18#p83-p94
+    rationale: Whispers of amusement, a compliment for a male, and a chuckle like a cough. The lightness is sour and never carries the rite.
+  - dimension: narrative_progression
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-18#p88-p97
+    rationale: The war is permitted by a meeting that officially did not happen. The reader enters the phase where Hun'ett may strike and the council will not have been there.
+objective_metrics:
+  word_count: 1370
+  dialogue_ratio_estimate: 0.4
+  beat_count: 5

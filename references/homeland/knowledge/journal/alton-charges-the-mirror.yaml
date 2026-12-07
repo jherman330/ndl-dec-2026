@@ -1,0 +1,30 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/alton-charges-the-mirror
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/alton-charges-the-mirror
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: The doors explode. He gets into the next room burned. The courtyard door is held, and he still sees by heat.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-03#p9-p19
+  domain: locations
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: He is fifty-five and has never seen a mirror. He charges one and hits stone. The glass shatters.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-03#p22-p26
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/faceless-one
+  fact: He calls the shot a misfire, orders the mess swept, and is still coming.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-03#p9-p12
+  domain: characters
+  before: >-
+    He prepares a spell that will kill Alton before the family news. He knows that breaks Dinin's final instructions. The stake is printed "To much" and is not repaired.

@@ -1,0 +1,12 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-will-zak-do-when-the-boy-tells-him
+type: question
+work: references/homeland/work
+status: draft
+text: What will Zaknafein do when the account comes from the boy rather than from
+  the chapel?
+events:
+- scene_id: references/homeland/design/scenes/ch10-never-strike-a-female
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch10-do-not-send-him
+  state: partially_answered

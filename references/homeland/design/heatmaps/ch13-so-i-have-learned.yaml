@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch13-so-i-have-learned
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch13-so-i-have-learned
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-13#p46-p59
+    rationale: A first fall, hours compressed, an open call, a rush, a wire, and a warning. The middle is summary. The final still turns three times in a short space.
+  - dimension: action_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-13#p46-p58
+    rationale: The rise from the tunnel argument is the cavern. A combination, a stalk, a roll, and a throat. Much of the field is skipped. What is shown is physical, and it decides the day.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-13#p49-p58
+    rationale: He appears to give the advantage away, and the rush from behind is the expected punishment. The wire reverses it. A costly outcome presses and then changes owner.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-13#p46-p59
+    rationale: He holds back a thrust he wants to make cruel. The championship line is grim, and the smile on the catwalk is stolen. Feeling matters and does not dominate the tactic.
+  - dimension: character_development
+    value: 8
+    confidence: medium
+    locator: references/homeland/source/chapter-13#p56-p59
+    rationale: He answers "more than swordplay" with a wire and says he has learned. Hatch'net turns the win into a threat Dinin must hear. The reader sees a practice change and a brother's danger become public.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-13#p57-p59
+    rationale: 'The line "So I have learned" is a new reading of how much of their way he will use, and the warning on the catwalk makes the championship a danger to the elderboy.'
+  - dimension: worldbuilding
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-13#p47-p57
+    rationale: Reputation as a target, and a wire as a legal melee tool. Little new doctrine. The reader is watching a rematch of a place already taught.
+  - dimension: mystery_and_intrigue
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-13#p53-p57
+    rationale: The catwalk expects a quick end. The wire is a reveal to the rusher, not a question the scene hunts. The reader is ahead of Berg'inyon only for a moment.
+  - dimension: stakes
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-13#p58-p59
+    rationale: The championship is taken, and the elderboy is warned in the same breath. Station inside the house becomes the cost attached to the win.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-13#p52-p52
+    rationale: Still a fool, one dry mutter. It does not lighten the wire or the warning.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-13#p46-p59
+    rationale: The rise from a refusal in the tunnel is the result. He becomes champion, and the secondboy is now a fact a master says aloud. The reader feels the skill thread and the house thread meet.
+objective_metrics:
+  word_count: 446
+  dialogue_ratio_estimate: 0.28
+  beat_count: 4

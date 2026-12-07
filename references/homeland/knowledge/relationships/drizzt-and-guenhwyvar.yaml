@@ -1,0 +1,16 @@
+# Relationship established in chapter 19.
+id: references/homeland/knowledge/relationships/drizzt-and-guenhwyvar
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/monsters/guenhwyvar
+claim: Guenhwyvar is the listener he trusts. The cat stays off the raid because the figurine belongs to Masoj.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch19-the-cat-stays
+sources:
+- references/homeland/source/chapter-19#p3
+- references/homeland/source/chapter-19#p54
+- references/homeland/design/scenes/ch19-the-cat-stays

@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-house-hunt-him-into-the-wilds
+type: question
+work: references/homeland/work
+status: draft
+text: Does the house treat the broken light as blasphemy enough to hunt him into the
+  wilds?
+events:
+- scene_id: references/homeland/design/scenes/ch29-not-likely
+  state: introduced

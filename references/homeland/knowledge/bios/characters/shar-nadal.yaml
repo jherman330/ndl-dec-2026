@@ -1,0 +1,19 @@
+# Biography drawn from chapter 21. Shar Nadal.
+id: references/homeland/knowledge/bios/characters/shar-nadal
+type: bio
+work: references/homeland/work
+name: Shar Nadal
+kind: character
+status: draft
+motivation: He is present only in Dinin's tally.
+abilities: []
+limitations:
+- The glade does not name him. A later memory uses a damaged name and is not joined to this one.
+facts:
+- statement: Dinin says Shar Nadal of House Maevret stole a female from Drizzt's blade, that Drizzt punished him, and that this son would not answer the challenge. The raid scene does not show that exchange.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch21-a-female-child
+  sources:
+  - references/homeland/source/chapter-21#p12-p14
+  - references/homeland/design/scenes/ch21-a-female-child

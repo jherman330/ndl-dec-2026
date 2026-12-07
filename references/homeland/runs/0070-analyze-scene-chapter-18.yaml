@@ -1,0 +1,16 @@
+# Checkpoint for chapter-18 / analyze-scene.
+id: references/homeland/runs/0070-analyze-scene-chapter-18
+type: run
+work: references/homeland/work
+skill: analyze-scene
+target: references/homeland/source/chapter-18
+status: completed
+inputs:
+  - references/homeland/source/chapter-18
+outputs:
+  - references/homeland/design/scenes/ch18-eyes-and-ears
+  - references/homeland/design/scenes/ch18-never-ask-me-again
+  - references/homeland/design/scenes/ch18-we-never-met
+prompt: .cursor/skills/analyze-scene/SKILL.md
+git_commit: none
+next_action: Score the scenes.

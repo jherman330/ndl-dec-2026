@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/the-parry-is-wrong
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/the-parry-is-wrong
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-08#p1-p25
+    rationale: Argument, charge, counter, and the prick. The reader gets successive turns and almost no pause once the blades are picked up.
+  - dimension: action_intensity
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-08#p1-p23
+    rationale: The bout dominates. Low thrusts, a charge, a heel, and a sword at the throat are what the reader is here to follow.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-08#p15-p24
+    rationale: He does not know if the second rush is a lesson or a true attack, and Zak has killed students for defiance. The outcome presses until the drop of blood.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p4-p25
+    rationale: Disgust, anger, and a refusal that will not soften. Feeling is clear and shares the scene with the footwork.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-08#p25-p25
+    rationale: He keeps the claim with a blade on his throat. The reader sees a stubbornness that the loss does not revise.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-08#p7-p25
+    rationale: The stubbornness is the act. The new reading is that Zak has wounded and killed students for this kind of defiance, and that this student will repeat the sentence with a drop of blood at his throat.
+  - dimension: worldbuilding
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p8-p13
+    rationale: Two named moves and the completed advantage rule. The reader learns a doctrine in the middle of using it.
+  - dimension: mystery_and_intrigue
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-08#p16-p18
+    rationale: Lesson or true attack is a brief uncertainty. The scene answers it by stopping at a prick.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-08#p18-p23
+    rationale: Thigh, knee, throat, and the memory that defiance has been fatal. The cost is bodily and immediate, and he lives.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p20-p20
+    rationale: One smug smile at the ring of metal, lost in the same exchange. The reader is not given a joke.
+  - dimension: narrative_progression
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p14-p25
+    rationale: A training argument is staged. The posting and the years do not move. The reader learns how they fight, not a new phase.
+objective_metrics:
+  word_count: 888
+  dialogue_ratio_estimate: 0.28
+  beat_count: 3

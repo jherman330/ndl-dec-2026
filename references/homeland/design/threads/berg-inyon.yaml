@@ -1,0 +1,26 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/berg-inyon
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Berg'inyon yields and then leads
+status: draft
+summary: He concedes the first melee, and he leads half the ninth-year patrol before he laughs over a body that is not his house.
+setup_id: references/homeland/design/scenes/ch12-it-is-our-way
+payoff_id: references/homeland/design/scenes/ch14-of-no-consequence
+scene_ids:
+- references/homeland/design/scenes/ch12-it-is-our-way
+- references/homeland/design/scenes/ch14-practice-patrols
+- references/homeland/design/scenes/ch14-of-no-consequence
+bio_ids:
+- references/homeland/knowledge/bios/characters/berg-inyon
+steps:
+- scene_id: references/homeland/design/scenes/ch12-it-is-our-way
+  statement: Hatch'net whispers the name Berg'inyon of House Baenre. He is the hardest opponent of the first melee, and the card calls him a son of the house. These scenes do not identify him with the unnamed Baenre son Malice mentioned before the Academy. He uses the double-thrust low. Drizzt kicks up between the hilts. A globe of darkness does not keep Drizzt out. Berg'inyon concedes with a pole at the exposed neck, sets the weapons down, and takes the blue light.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch14-practice-patrols
+  statement: He leads the other half of the ninth-year class under Dinin.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch14-of-no-consequence
+  statement: He checks the body, is relieved, and laughs. It is not his house and not a princess. One student names House Barrison'del'armgo. That name is the guess. The emblem Hatch'net shows is a lesser house, and the house is not named. Berg'inyon is not the student who died.
+  stance: fact

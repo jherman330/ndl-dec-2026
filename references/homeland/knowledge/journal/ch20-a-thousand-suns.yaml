@@ -1,0 +1,22 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch20-a-thousand-suns
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch20-a-thousand-suns
+status: draft
+changes:
+- subject: references/homeland/knowledge/articles/lloth
+  fact: Only the cleric knew the second purpose. The matrons wanted the party to witness the surface's ultimate horror. Drizzt's unspoken answer is that the horror was the raiders.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-20#p66-p67
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He calls the dawn beautiful, stays in the burn, and wishes a thousand such suns on the chapels. The wish is not spoken. He leads them back down.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-20#p70
+  - references/homeland/source/chapter-20#p80-p81
+  domain: characters

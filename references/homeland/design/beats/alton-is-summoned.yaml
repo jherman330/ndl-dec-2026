@@ -1,0 +1,54 @@
+# Beats for one scene.
+id: references/homeland/design/beats/alton-is-summoned
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/alton-is-summoned
+status: draft
+beats:
+- id: references/homeland/design/beats/alton-is-summoned#1
+  order: 1
+  paragraph_start: 1
+  paragraph_end: 2
+  beat_type: setup
+  function: Frame the murder as a show.
+  participants:
+  - Masoj Hun'ett
+  - Alton DeVir
+  action: Masoj watches Alton enter and sweeps closer to the door.
+  information: Masoj is only a cleaning attendant. He expects fireworks.
+  emotional_change: A flicker of sympathy becomes appetite.
+  tension_change: The closed door is a promise of violence.
+  state_change: Masoj is placed to see the exit.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/alton-is-summoned#2
+  order: 2
+  paragraph_start: 4
+  paragraph_end: 4
+  beat_type: decision
+  function: Show the assassin editing the order.
+  participants:
+  - the Faceless One
+  action: He keeps his back turned and chooses a clean kill.
+  information: The spell will land before Alton learns his family's fate. That violates Dinin's final instruction. The source prints the stake as "to much."
+  emotional_change: Duty to the bargain loses to caution.
+  tension_change: The meeting becomes an execution.
+  state_change: The taunt is postponed, perhaps dropped.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/alton-is-summoned#3
+  order: 3
+  paragraph_start: 5
+  paragraph_end: 8
+  beat_type: recognition
+  function: Let the victim read the room.
+  participants:
+  - Alton DeVir
+  action: He drops the hope of congratulations, hears the chant, and braces.
+  information: Masters rarely congratulate. The motto is be prepared.
+  emotional_change: Fear of failure becomes fear of murder.
+  tension_change: He is no longer a passive student.
+  state_change: His body is set for the spell.
+  related_beats:
+  - references/homeland/design/beats/alton-is-summoned#2
+  confidence: observed

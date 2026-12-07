@@ -1,0 +1,79 @@
+# Biography drawn from chapters 19 and 20. Master Hatch'net.
+id: references/homeland/knowledge/bios/characters/hatchnet
+type: bio
+work: references/homeland/work
+name: Master Hatch'net
+kind: character
+status: draft
+motivation: He keeps the raiders inside the tale of the vile elves.
+abilities:
+- Master of Lore.
+limitations: []
+facts:
+- statement: For the week before the raid he spins the tales of the vile elves over and over at the Melee-Magthere table. Drizzt forces himself to need those tales.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch19-the-cat-stays
+  sources:
+  - references/homeland/source/chapter-19#p47
+  - references/homeland/design/scenes/ch19-the-cat-stays
+- statement: He gives the public reason Masoj is absent. Sorcere has decreed that no wizards travel to the surface. A cleric of Arach-Tinilith will go instead.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch19-the-cat-stays
+  sources:
+  - references/homeland/source/chapter-19#p52
+  - references/homeland/design/scenes/ch19-the-cat-stays
+
+# Appended from chapters 12 and 13. Existing claims above are unchanged.
+- statement: He names himself master of Lore, gives the novices the oval room for fifty cycles of Narbondel, and forbids weapons. A whip drops one of two whisperers. He has held the post more than two centuries, and the matrons understand the value of that tongue. These paragraphs do not call the speech a lie.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-we-are-the-drow
+  sources:
+  - references/homeland/source/chapter-12#p13-p33
+  - references/homeland/design/scenes/ch12-we-are-the-drow
+- statement: He teaches that the caverns were not always home, that a ball of fire burns the surface, and that the drow once walked there beside pale elves he calls faeries. He weighs a beating for the cry that it cannot be true and chooses to pull the class further in. Lloth, in the speech, guided the forematrons into the Underdark. The surface is left to the faeries. Drizzt is caught with the others.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch12-we-are-the-drow
+  sources:
+  - references/homeland/source/chapter-12#p19-p33
+  - references/homeland/design/scenes/ch12-we-are-the-drow
+- statement: On the fiftieth morning he ends the segment. He says the class must have an order, and thus the grand melee, and that there can be only one victor.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-only-one-victor
+  sources:
+  - references/homeland/source/chapter-12#p44-p52
+  - references/homeland/design/scenes/ch12-only-one-victor
+- statement: From the catwalk he is more than a little impressed. He whispers the name Berg'inyon of House Baenre, whistles that Drizzt is good, then chuckles, puts the blue light on Drizzt, and calls him a fool and a good fool.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch12-it-is-our-way
+  sources:
+  - references/homeland/source/chapter-12#p85-p109
+  - references/homeland/design/scenes/ch12-it-is-our-way
+- statement: He reads the open call as giving the advantage away. He names a Do'Urden the champion, puts the blue light on the Baenre, and tells Dinin that elderboys should beware secondboys with such skills. The warning is spoken to Dinin, not to Drizzt.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch13-so-i-have-learned
+  sources:
+  - references/homeland/source/chapter-13#p49-p59
+  - references/homeland/design/scenes/ch13-so-i-have-learned
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: Practice patrols meet real monsters, by his warning. He scolds the messenger, signals hook horrors, and is impressed when Drizzt solves the echo. Broken wording in the takedown is not repaired. He hates losing the point man and is already counting what the class would remember if that death looked stupid. A doubled letter on Drizzt's name is not another student. The class has lost three. Those deaths are not shown. One cave fisher got away.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch14-practice-patrols
+  sources:
+  - references/homeland/source/chapter-14#p1-p21
+  - references/homeland/design/scenes/ch14-practice-patrols
+- statement: He empties a neck purse, shows a lesser emblem, tosses the purse, pockets the contents, and calls the child a lost waif of no consequence. He praises the class and excepts Drizzt. The dead student is put on Drizzt's hands. He says they all meant to save the child. He does not confirm the staging. The plant stays Drizzt's conclusion.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-of-no-consequence
+  sources:
+  - references/homeland/source/chapter-14#p46-p62
+  - references/homeland/design/scenes/ch14-of-no-consequence

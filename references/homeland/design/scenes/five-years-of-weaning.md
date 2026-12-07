@@ -10,80 +10,37 @@ sequence_id: null
 order: 1
 chapter_id: references/homeland/source/chapter-05
 source_spans:
-  - chapter_id: references/homeland/source/chapter-05
-    paragraph_start: 1
-    paragraph_end: 5
+- chapter_id: references/homeland/source/chapter-05
+  paragraph_start: 1
+  paragraph_end: 5
 word_count: 355
+description: The opening is a summary, not a day. It exists to make the later lesson feel like one hour inside a method.
+narrative_intent: Define weaning as indoctrination, and show Vierna's resentment settling into a timetable.
 pov: Vierna Do'Urden
-participants:
-  - Vierna Do'Urden
-  - Drizzt Do'Urden
-location: The chapel of House Do'Urden
-temporal_context: The five years after the birth, up to the approach of his tenth birthday
-purpose: Define weaning as indoctrination, and show Vierna's resentment settling into a timetable.
-objectives:
-  - Vierna wants the child trained and her own ordination still ahead of her.
-  - The house wants a male who knows he is inferior.
-conflict: The chore competes with the studies that would have made her a high priestess sooner.
-obstacles:
-  - A male child who sees almost no men
-  - Five years still left on the duty
-stakes: Malice's judgment of the work, which Vierna believes will decide whether she gets her due.
-outcome: The terms are set. He will become page prince around ten, serving the house equally, if the weaning has not disappointed the matron.
-state_changes:
-  - Five years of chapel upbringing have passed.
-  - Drizzt can follow commands. They are on the silent code, and he also cleans.
-plot_progression: The assignment from the birth night becomes a childhood. No single event happens yet.
-character_development: Vierna talks herself out of envy toward Maya. The resignation is practical.
-worldbuilding:
-  - Weaning is grilling in the precepts of a chaotic society
-  - Male inferiority is a repeated lesson
-  - At communal worship he stands silent with his eyes on the floor
-  - The chapel is about a fifth the size of Baenre's hall and can hold the house with a hundred seats left
-  - Page prince is the office at about ten
-entry_hook: Five years are summarized as devotion of almost every waking moment.
-exit_hook: She decides she will finish the tenure and be rewarded if the work holds.
-foreshadowing:
-  - The silent code and the cleaning are the setting of the levitation lesson.
-payoffs:
-  - Malice's ten-year threat is halfway spent.
-reader:
-  knows_at_start: Vierna was ordered to wean Drizzt under threat of ruin.
-  knows_at_end: Half the term is gone, the lessons are rank and chapel work, and she still wants the priesthood more than the child.
-  wonders: What the boy is like when a scene finally stays on one day.
-  feels: A dull pressure.
-  questions: Whether he has resisted any of it.
-  expectations: A weaning chapter will show a lesson. This opening only describes the years.
-  continues_because: A specific command is about to be given.
-  confidence: inferred
-beats:
-  - id: references/homeland/design/scenes/five-years-of-weaning#1
-    order: 1
-    beat_type: exposition
-    function: Name the upbringing as doctrine.
-    participants:
-      - Vierna Do'Urden
-      - Drizzt Do'Urden
-    action: The narration covers language, motor skills, and the precepts, especially male inferiority and silence at worship.
-    information: He meets no males except at communal rites. The chapel is the whole of this part of his life.
-    emotional_change: None between them. The tone is institutional.
-    tension_change: A long duty replaces the birth-night crisis.
-    state_change: Five years are gone. He is old enough to obey.
-    related_beats: []
-    confidence: observed
-  - id: references/homeland/design/scenes/five-years-of-weaning#2
-    order: 2
-    beat_type: reflection
-    function: Keep the teacher's ambition in the frame.
-    participants:
-      - Vierna Do'Urden
-    action: She wishes Maya had been given the child, fears Maya may be ordained first, and puts the fear aside.
-    information: About five years remain. Success with Drizzt should earn Vierna her due from Malice.
-    emotional_change: Envy is suppressed by calculation.
-    tension_change: The deadline is personal.
-    state_change: She recommits to finishing.
-    related_beats: []
-    confidence: observed
+scene_objective: Spend five years of doctrine and leave Vierna still short of the ordination.
+reader_knowledge:
+- The first five years are indoctrination. Drizzt learns motor and language skills and the precepts that hold the society together, especially that a male is inferior. Almost all of this life is in the family chapel. He meets no males except at communal rites, and even then he stays silent at Vierna's side with his eyes on the floor.
+- Once he can follow commands, she teaches the silent code and sets him to cleaning the chapel. The room is about a fifth the size of the great hall in House Baenre and can hold House Do'Urden with a hundred seats to spare.
+- She wishes Maya had been given the child and fears Maya may be ordained first. About five years remain. On or around his tenth birthday he becomes page prince and serves the whole house. If the work does not disappoint Malice, Vierna expects her due.
+reader_questions:
+- question_id: references/homeland/knowledge/questions/what-life-has-the-spared-boy
+  text: What life has the spared boy actually been given?
+  state: partially_answered
+- question_id: references/homeland/knowledge/questions/can-vierna-last-the-ten-years
+  text: Can Vierna last the ten years without the task being called a failure?
+  state: partially_answered
+- question_id: references/homeland/knowledge/questions/will-the-tenure-buy-the-priesthood
+  text: Will finishing the tenure actually buy the high priesthood?
+  state: introduced
+- question_id: references/homeland/knowledge/questions/what-does-the-child-understand
+  text: What does the child understand of a doctrine he has only been trained to obey?
+  state: introduced
+reader_emotion: A long duty reduced to a timetable, with the teacher's envy still showing through it.
+reader_emotion_entering: The weight of a long duty.
+reader_emotion_leaving: A timetable, the envy still showing.
+reader_emotion_transition: Five years of doctrine compress into a count of years left, and the envy about Maya stays inside the count.
+transition: The method is in place, so the next scene can spend one hour of it on a single climb.
+beats_id: references/homeland/design/beats/five-years-of-weaning
 ---
 
 The opening is a summary, not a day. It exists to make the later lesson feel like one hour inside a method.

@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 16 sentence. Presence, not quality.
+id: references/homeland/design/heatmaps/ch16-to-become-a-drider
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch16-to-become-a-drider
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-16#p93-p106
+    rationale: The haul, the punch, the correction of the name, and the sentence at the corpse are few turns and they do not linger. A short scene with a clear end.
+  - dimension: action_intensity
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-16#p93-p105
+    rationale: The driders are dead or no longer the fight, which is why action falls. He is slammed to the wall, punched, and has his head turned. The blows are discipline, not a battle.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-16#p103-p106
+    rationale: They cannot lose him, and the next ill word is priced at the body on the floor. The outcome is no longer this minute's death. It is a transformation she can still impose.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-16#p99-p105
+    rationale: Relief at the word mother dies in the punch, and her cold is set beside the poison. Feeling reverses inside a few lines and then stays on the corpse.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-16#p101-p106
+    rationale: Malice chooses to keep him and chooses a worse fate than death for the next offense. He loses the name mother and gains a sentence. The change is in the terms, not in a new allegiance.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-16#p99-p106
+    rationale: The punch overturns the flicker that mother means rescue. What replaces it is a reading the reader can use. Malice keeps the fighter, prices the next word at the corpse, and calls Vierna's killing mercy.
+  - dimension: worldbuilding
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-16#p104-p106
+    rationale: The drider sentence worse than killing, and the title Matron Malice, are the rules this rescue exists to state. One doctrine, applied to him, with the exhibit already dead.
+  - dimension: mystery_and_intrigue
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-16#p97-p106
+    rationale: How they arrived in time is not opened. The sentence is spoken in full. The reader is not left a secret inside the threat.
+  - dimension: stakes
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-16#p104-p106
+    rationale: Life has just been spared, and identity as a drider is the immediate future cost of his mouth. The corpse makes the cost visible. It is not happening in this breath.
+  - dimension: humor_and_levity
+    value: 0
+    confidence: high
+    locator: references/homeland/source/chapter-16#p99-p106
+    rationale: The punch, the title, and the corpse have no lightness. Mercy is her disappointed word for Vierna, not a joke.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-16#p104-p106
+    rationale: The blackout's attempted death becomes a standing sentence, and the house keeps him because the loss is unaffordable. The graduation's break now has terms for whatever he says next.
+objective_metrics:
+  word_count: 280
+  dialogue_ratio_estimate: 0.45
+  beat_count: 2

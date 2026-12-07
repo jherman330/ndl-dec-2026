@@ -1,0 +1,31 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/masoj-looses-the-dart
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/masoj-looses-the-dart
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/faceless-one
+  fact: The convulsions are the poison, not a spell. He falls dead with a dart in his back.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-03#p52-p53
+  domain: characters
+  before: He agrees Alton should know the attacking house, then refuses the name because of the mirror and raises his hands. The cast does not finish in this scene.
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: Masoj shot him with the master's two-handed crossbow. He praises the weapon and fits another dart.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-03#p54
+  domain: characters
+  before: Masoj is a cleaning attendant. He shifts his sweeping so he can watch Alton enter, and he expects a show.
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: Alton is alive and still the target of the second dart.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-03#p53-p54
+  domain: characters
+  before: Webbing pins him. He claims fourth house and Matron Ginafae.

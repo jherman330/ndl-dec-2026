@@ -3,7 +3,7 @@
   "title": "Relationship",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "type", "work", "status", "endpoints", "claim"],
+    "required": ["id", "type", "work", "status", "endpoints", "claim", "stance"],
   "properties": {
     "id": { "type": "string" },
     "type": { "const": "relationship" },
@@ -12,6 +12,8 @@
     "endpoints": { "type": "array", "minItems": 2, "items": { "type": "string" } },
     "claim": { "type": "string" },
     "confidence": { "enum": ["observed", "inferred"] },
+    "stance": { "enum": ["fact", "belief", "intention", "speculation", "contradicted"] },
+    "learned_in": { "type": "string" },
     "sources": { "type": "array", "items": { "type": "string" } }
   }
 }

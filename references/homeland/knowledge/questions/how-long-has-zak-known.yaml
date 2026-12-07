@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/how-long-has-zak-known
+type: question
+work: references/homeland/work
+status: draft
+text: How long has Zak known the suspicion Drizzt only now hears confirmed?
+events:
+- scene_id: references/homeland/design/scenes/ch25-my-son
+  state: introduced

@@ -1,0 +1,71 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch12-edge-leaving-my-hands
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch12-edge-leaving-my-hands
+status: draft
+beats:
+- id: references/homeland/design/beats/ch12-edge-leaving-my-hands#1
+  order: 1
+  paragraph_start: 34
+  paragraph_end: 35
+  beat_type: exposition
+  function: Turn one speech into a daily climate and name it a lie.
+  participants:
+  - Drizzt Do'Urden
+  - Hatch'net
+  action: Every day the hate runs, not only at surface elves. Dwarves, gnomes, humans, halflings, other surface peoples, and even trading partners such as the duergar take a place in the rant. Drizzt understands the weapon ban. He leaves each lesson with hands clenched for a scimitar he is not wearing. Fights among students are common. Control holds because of what the narration calls the master's lie about the outside and the bond of a common heritage. Damaged type splits the word for the students. That heritage, they will soon believe, gives them enough enemies beyond each other.
+  information: The promise that they will soon believe it is a prediction. The lie is the narrator's label, not a conclusion Drizzt speaks.
+  emotional_change: The rally becomes rage with nowhere official to go.
+  tension_change: Classmates are the available enemies, held back by a story.
+  state_change: The oration is a routine. The ban's bodily effect is visible.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch12-edge-leaving-my-hands#2
+  order: 2
+  paragraph_start: 36
+  paragraph_end: 37
+  beat_type: reflection
+  function: Set exhaustion and a comparison with the page years beside the one disappointment.
+  participants:
+  - Drizzt Do'Urden
+  action: Long hours leave little mingling. Barracks are shared, but service, meals, and cleaning leave barely enough rest. By the end of the first week they are on the edge of exhaustion, which he realizes only stirs Hatch'net's lessons further. A damaged break splits "lessons." He accepts the life stoically and calls it far better than the six years he served his mother and sisters as page prince. The great disappointment is that he longs for the practice sessions.
+  information: Six years is this page's span for the page-work. It is not added here to the five years of teaching.
+  emotional_change: Stoic acceptance, then a specific longing.
+  tension_change: The week is survivable. The missing practice is the part that hurts.
+  state_change: He has ranked the Academy above the page years and still found a lack.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch12-edge-leaving-my-hands#3
+  order: 3
+  paragraph_start: 38
+  paragraph_end: 42
+  beat_type: loss
+  function: Let the scimitar feel wrong, and defer the cure.
+  participants:
+  - Drizzt Do'Urden
+  - Kelnozz of House Kenafin
+  action: Late one night he sits on the bedroll and holds a scimitar before his shining eyes, remembering battle-play with Zaknafein. Kelnozz, in the next bunk, says the lesson is in two hours and tells him to rest. Drizzt says the edge is leaving his hands and the blade feels heavier, unbalanced. Kelnozz says the grand melee is barely ten cycles away, that the dulled edge will be regained there, and that for the next nine years the blade will rarely leave his hands.
+  information: The night is inside the fifty cycles, not the morning they end. Ten cycles is Kelnozz's count.
+  emotional_change: Memory of play meets a practical reassurance that does not restore the weight.
+  tension_change: The private worry is answered with a date, not with practice.
+  state_change: The complaint has been spoken. The scimitar is still wrong in his hand.
+  related_beats:
+  - references/homeland/design/beats/ch12-edge-leaving-my-hands#2
+  confidence: observed
+- id: references/homeland/design/beats/ch12-edge-leaving-my-hands#4
+  order: 4
+  paragraph_start: 43
+  paragraph_end: 43
+  beat_type: decision
+  function: Accept the night because he believes he has no choice.
+  participants:
+  - Drizzt Do'Urden
+  action: He slides the scimitar into the scabbard and reclines. As with so much of his life so far, and, he is beginning to fear, so much of his future in Menzoberranzan, he has no choice but to accept the circumstances.
+  information: The fear is his. The scene does not show a punishment waiting if he practiced.
+  emotional_change: Longing settles into a feared habit of acceptance.
+  tension_change: The night ends. The pressure becomes a pattern he expects to repeat.
+  state_change: He is lying down. The blade is sheathed. No practice has happened.
+  related_beats:
+  - references/homeland/design/beats/ch12-edge-leaving-my-hands#3
+  confidence: observed

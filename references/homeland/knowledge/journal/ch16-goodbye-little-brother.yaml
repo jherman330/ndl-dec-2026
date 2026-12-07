@@ -1,0 +1,29 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch16-goodbye-little-brother
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch16-goodbye-little-brother
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She signals that she is merciful, sinks into the stone, and the last call is goodbye, this fate better than he deserves. The abandonment is spoken as mercy and as a penalty. Once she is gone the drider can aim. She is still in the stone when he loses the eyelids.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-16#p80-p82
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Poison is named when the wounded leg goes numb. He kills the axe-drider under the belly. His arms go numb. The other descends, and he cannot fight it. He loses the eyelids. He is not shown dead. The climb back to the ledge is not reached.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-16#p83-p92
+  domain: characters
+- subject: references/homeland/knowledge/bios/monsters/drider
+  fact: Two meet him, bow and axes. One dies, emptied. The other is still descending when the eyelids close. That second death is not shown.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-16#p80-p92
+  domain: world
+  before: She tells him to look well. This is the fate of those who anger the Spider Queen. The bow has no target while the masking holds. Gender is impossible to tell. It will leave no descendants.

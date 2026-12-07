@@ -1,0 +1,19 @@
+# Checkpoint for chapter-06 / analyze-scene.
+id: references/homeland/runs/0022-analyze-scene-chapter-06
+type: run
+work: references/homeland/work
+skill: analyze-scene
+target: references/homeland/source/chapter-06
+status: completed
+inputs:
+  - references/homeland/source/chapter-06
+outputs:
+  - references/homeland/design/scenes/no-more-a-servant
+  - references/homeland/design/scenes/a-child-of-his-loins
+  - references/homeland/design/scenes/greetings-zaknafein
+  - references/homeland/design/scenes/two-hands
+  - references/homeland/design/scenes/your-home
+  - references/homeland/design/scenes/this-one-is-different
+prompt: .cursor/skills/analyze-scene/SKILL.md
+git_commit: none
+next_action: Score the scenes.

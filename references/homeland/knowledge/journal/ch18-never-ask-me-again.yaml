@@ -1,0 +1,45 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch18-never-ask-me-again
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch18-never-ask-me-again
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/sinafay-hunett
+  fact: She already knew the resignations. Masoj patrols with Drizzt, and Dinin has been planted in the group.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-18#p19
+  - references/homeland/source/chapter-18#p28
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: The plan to name another house is closed. He is ordered to resign and return to House Hun'ett.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-18#p33-p41
+  domain: characters
+  before: The man in the chambers is Alton. Vierna still thinks she is speaking to the Faceless One. He agrees, and he does not strike her.
+- subject: references/homeland/knowledge/bios/characters/sinafay-hunett
+  fact: She intends a feigned-anger meeting with Malice and means to refuse Hun'ett as an informant. The meeting has not happened.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-18#p43
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: He asks about the old permission. The verb is damaged and is not repaired. She does not answer, and the question is forbidden. He sees that he is a pawn.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-18#p48-p52
+  domain: knowledge
+- subject: references/homeland/knowledge/factions/house-hunett
+  fact: The sentences that say Do'Urden does not know its enemy, and that Malice knows the Faceless One as Gelroos, use a damaged house token. It is not repaired into Hun'ett.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-18#p30
+  - references/homeland/source/chapter-18#p32
+  domain: knowledge

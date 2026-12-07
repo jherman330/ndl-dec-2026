@@ -1,0 +1,60 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch14-practice-patrols
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch14-practice-patrols
+status: draft
+beats:
+- id: references/homeland/design/beats/ch14-practice-patrols#1
+  order: 1
+  paragraph_start: 1
+  paragraph_end: 4
+  beat_type: exposition
+  function: Set the last year, the dead classmates, and the empty drills.
+  participants:
+  - Drizzt Do'Urden
+  - Master Hatch'net
+  - Berg'inyon Baenre
+  - Dinin Do'Urden
+  action: The ninth-years move through tight tunnels and huge caverns with edged weapons. Hatch'net has warned that practice patrols meet real monsters. Drizzt leads ten students and the master. The class has lost three. Nearby, Berg'inyon leads the other half under Dinin. In three months they have seen one cave fisher, and it got away.
+  information: Fighters of this year are trusted outside the city. The doubled letter on Drizzt's name is damage, not another student.
+  emotional_change: Quiet readiness, with the boredom of drills that never land a blow.
+  tension_change: The landscape stays dangerous and the patrol stays untested.
+  state_change: The reader has the class count, the paired patrol, and the lack of real contact.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch14-practice-patrols#2
+  order: 2
+  paragraph_start: 5
+  paragraph_end: 16
+  beat_type: reveal
+  function: Replace the drill with an alert and a named monster.
+  participants:
+  - Drizzt Do'Urden
+  - Master Hatch'net
+  - a student messenger
+  action: Drizzt trusts a heat glow, drops the intruder under crossed blades, and releases him as a student. Hatch'net scolds the trespass. The messenger reports a missing princess of House Baenre and monsters in the tunnels. Clacking answers the question of kind. Hatch'net signals hook horrors and shifts to the silent code. Drizzt passes it on. Darkness and darts are set aside. The sword comes out. They move, and Drizzt solves the echo well enough that the master is impressed.
+  information: Hook horrors hear better than other Underdark creatures. The first strike has to reach flesh through bone. The takedown's broken words are paraphrased.
+  emotional_change: Routine attention tightens into sweat-palmed readiness.
+  tension_change: A practice walk becomes a hunt that must stay silent.
+  state_change: The patrol is committed to hook horrors and a Baenre child.
+  related_beats:
+  - references/homeland/design/beats/ch14-practice-patrols#1
+  confidence: inferred
+- id: references/homeland/design/beats/ch14-practice-patrols#3
+  order: 3
+  paragraph_start: 17
+  paragraph_end: 21
+  beat_type: decision
+  function: Let the scream pull the point man out of the formation.
+  participants:
+  - Drizzt Do'Urden
+  - Master Hatch'net
+  action: A child's wail freezes them. Hatch'net signals the princess. He starts a battle order. Drizzt does not wait. Revulsion and then anger in his lavender eyes send him sprinting with the scimitars leading. Hatch'net organizes pursuit, hating the thought of losing him and also counting the class's memory if the best of them dies stupidly.
+  information: The master treats the breach as both a danger and a teaching chance.
+  emotional_change: Drizzt's control splits into revulsion and anger. Hatch'net's pride cools into calculation.
+  tension_change: The hunt loses its careful front.
+  state_change: Drizzt is ahead of the patrol and outside the order. The master is following.
+  related_beats:
+  - references/homeland/design/beats/ch14-practice-patrols#2
+  confidence: observed

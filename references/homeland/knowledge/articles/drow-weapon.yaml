@@ -1,0 +1,31 @@
+# Knowledge article. A drow blade as Zaknafein classifies it.
+id: references/homeland/knowledge/articles/drow-weapon
+type: article
+work: references/homeland/work
+subtype: other
+title: Drow weapon
+status: draft
+facts:
+- statement: Gray dwarves forged the sword he has drawn. It was traded to Menzoberranzan and blessed by Lloth's clerics. He sets it against showpiece swords and hammers. A chopped bard's tale is the text's broken quotation, not a second story. A drow weapon stays locked to killing for as long as it holds an edge.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch11-extension-of-his-rage
+  sources:
+  - references/homeland/source/chapter-11#p1-p3
+  - references/homeland/design/scenes/ch11-extension-of-his-rage
+- statement: In his hands the sword is an extension of his rage and his answer to a life he cannot accept. Another problem it might answer is not named in these lines.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch11-extension-of-his-rage
+  sources:
+  - references/homeland/source/chapter-11#p4-p5
+  - references/homeland/design/scenes/ch11-extension-of-his-rage
+- statement: The burst he throws is a light trick of Lloth's clerics, a ceramic ball of the kind that has aided him before. A damaged join prints the ball and the word one as a single token and is not a second object. He had shut his eyes. He has turned such light on clerics and high priestesses, by his own strained account.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch11-to-lose-is-to-die
+  sources:
+  - references/homeland/source/chapter-11#p31-p40
+  - references/homeland/source/chapter-11#p41-p50
+  - references/homeland/source/chapter-11#p56-p64
+  - references/homeland/design/scenes/ch11-claim-your-second-kill

@@ -1,0 +1,20 @@
+# Checkpoint for chapter-06 / score-scene.
+id: references/homeland/runs/0023-score-scene-chapter-06
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-06
+status: completed
+inputs:
+  - references/homeland/source/chapter-06
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/no-more-a-servant
+  - references/homeland/design/heatmaps/a-child-of-his-loins
+  - references/homeland/design/heatmaps/greetings-zaknafein
+  - references/homeland/design/heatmaps/two-hands
+  - references/homeland/design/heatmaps/your-home
+  - references/homeland/design/heatmaps/this-one-is-different
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

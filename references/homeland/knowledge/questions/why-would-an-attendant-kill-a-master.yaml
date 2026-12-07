@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/why-would-an-attendant-kill-a-master
+type: question
+work: references/homeland/work
+status: draft
+text: Why would an attendant kill a master of Sorcere?
+events:
+- scene_id: references/homeland/design/scenes/masoj-looses-the-dart
+  state: introduced
+- scene_id: references/homeland/design/scenes/the-hunett-bargain
+  state: resolved

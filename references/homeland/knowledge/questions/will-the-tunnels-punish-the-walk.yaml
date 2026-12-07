@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-tunnels-punish-the-walk
+type: question
+work: references/homeland/work
+status: draft
+text: Will the tunnels he trusts punish the walk before he answers himself?
+events:
+- scene_id: references/homeland/design/scenes/ch26-where-would-i-go
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch26-line-of-the-angler
+  state: partially_answered

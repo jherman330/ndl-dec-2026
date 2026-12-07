@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 17 lake. Presence, not quality.
+id: references/homeland/design/heatmaps/ch17-another-enemy-defeated
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch17-another-enemy-defeated
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-17#p95-p115
+    rationale: The peninsula, the blinding bolt, the dismissal, the fire, and the resignation follow in order. The last movement slows into memory. The day still turns more than once.
+  - dimension: action_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-17#p95-p109
+    rationale: The chapel threat cuts to a lake and the scrags, which is why action rises off a scene of talk. The planned kill, the cat's leap, and a third scrag dominate the opening. Command and reflection take the bank back before the scene ends.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-17#p97-p109
+    rationale: The second scrag is expected and answered. The live opposition is Masoj's withheld bolt and the order he does not yet have. A want is opposed. The outcome is managed.
+  - dimension: emotional_intensity
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-17#p101-p115
+    rationale: Affection for the cat is one clear feeling, and the lethargy after the torch is the change. Neither owns the fight. The chapel sits under the pleasure and cools it.
+  - dimension: character_development
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p113-p115
+    rationale: He likes necessary kills and already knows the blades will turn on drow. That is a confirmed intention, not a new one. Masoj's doubt that he could win is a shift of confidence, still private.
+  - dimension: character_revelation
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-17#p105-p109
+    rationale: The wish to put a bolt in Drizzt's back is already known. The new reading is the leash. Dinin's eyes hold the bolt, and the wizard is no longer sure he would win.
+  - dimension: worldbuilding
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-17#p95-p112
+    rationale: Scrags, regeneration, fire, the Astral Plane as the cat's home, and the slaves and goblins at the salvage are the patrol's working facts. They change how a finished troll and a dismissed panther are understood.
+  - dimension: mystery_and_intrigue
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p105-p109
+    rationale: When SiNafay will give the order, and whether he can still win, are one planted threat. Dinin's watching is shown. The enemy house is not discovered.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-17#p105-p115
+    rationale: The trolls die inside a plan. The standing cost is the bolt at his back and the drow flesh he expects the scimitars to meet. Life is close and, this day, handled.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p112-p112
+    rationale: Another day, another enemy, is weary irony. It does not lift the bank. The scolding of the cat is not a joke.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-17#p103-p115
+    rationale: The designed patrol is real, the cat is a working partner under Masoj's command, and the kill is requested and not given. The war's instrument has started without finding its house.
+objective_metrics:
+  word_count: 794
+  dialogue_ratio_estimate: 0.2
+  beat_count: 3

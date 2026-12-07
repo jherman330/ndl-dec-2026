@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/who-else-has-heard-the-child-lived
+type: question
+work: references/homeland/work
+status: draft
+text: Who else, besides the two women at the bowl, has heard that the child lived?
+events:
+- scene_id: references/homeland/design/scenes/ch25-i-kill-drow
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch25-so-now-we-know
+  state: partially_answered

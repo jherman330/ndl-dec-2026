@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-any-of-this-be-said-again
+type: question
+work: references/homeland/work
+status: draft
+text: Will any of this be said again where the boy can answer?
+events:
+- scene_id: references/homeland/design/scenes/ch11-to-lose-is-to-die
+  state: introduced

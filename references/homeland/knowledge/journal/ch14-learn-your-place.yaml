@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch14-learn-your-place
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch14-learn-your-place
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Alone with Dinin he calls the child a plant sacrificed for the drill. That charge is still his. He catches the punch and says Dinin knew all along. Dinin does not answer yes. The curse on the Academy is corrupted and is not restored. He starts one against the family. He draws, says he will not attack, and says only one of them leaves if Dinin does.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-14#p63-p71
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He answers with rank in the Academy and in the family. He weighs the end of a rival. Malice would accept punishment of an impertinent younger brother. The two hook horrors are a victory he thinks would hard-press Zaknafein. He does not strike. The door opens first.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-14#p63-p73
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She speaks from the doorway, a mistress of Arach-Tinilith, and orders the weapons away. House Do'Urden cannot afford the infighting. She will keep the stupidity from Malice, who would show no mercy. The reason for the visit is still unsaid. Both comply.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-14#p74-p76
+  domain: characters
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: She says the house cannot afford the brothers' infighting. Malice is unwarned. The weapons are put away.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-14#p74-p76
+  domain: threads

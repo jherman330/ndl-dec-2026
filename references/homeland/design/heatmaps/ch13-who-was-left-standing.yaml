@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch13-who-was-left-standing
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch13-who-was-left-standing
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-13#p1-p19
+    rationale: An accusation, a code, a rule, a doorway, and a private conclusion. One argument with a steady forward motion. The reader gets the standing and the end of the bond.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-13#p1-p19
+    rationale: Voices and glowing fingers. No blow. They roll over and fake sleep. The melee is already finished.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-13#p4-p18
+    rationale: A master may hear, a Baenre sleeps yards away, and rank is described as a back full of daggers. A want for an honorable reason is opposed by the standing.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-13#p12-p19
+    rationale: Anger rather than jealousy, then the colder discovery that the friendship may never have been real. Feeling revises the stair and the bunk.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-13#p10-p19
+    rationale: He lets the dagger lesson pass and does change his belief about the bond. The reader sees a relationship reclassified, not a new fighter.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-13#p15-p19
+    rationale: The rule that you do whatever you can get away with, and the conclusion that they were never friends, give a new reading of the bow and of the ally who bought third.
+  - dimension: worldbuilding
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-13#p5-p10
+    rationale: Heat-sight, the hand code's glow, and the practical meaning of a higher rank. One cluster of facts changes how an argument in the dark works.
+  - dimension: mystery_and_intrigue
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-13#p5-p17
+    rationale: He asks why and is answered. The standing is new information delivered plainly. Withholding does not drive the scene.
+  - dimension: stakes
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-13#p9-p17
+    rationale: Eighth against third, the envy that comes with climbing, and a lost bond. Concrete and personal. Not a life in the room.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-13#p11-p15
+    rationale: A cook's job for a Baenre, and a shrug about who was left standing. Bitter and brief. The joke is the insult.
+  - dimension: narrative_progression
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-13#p5-p19
+    rationale: The melee's result is spoken and the alliance is buried. One thread, the partnership, ends. The year's larger shape has not started.
+objective_metrics:
+  word_count: 637
+  dialogue_ratio_estimate: 0.68
+  beat_count: 5

@@ -1,0 +1,21 @@
+# Checkpoint for Chapter 21 knowledge.
+id: references/homeland/runs/0183-extract-knowledge-chapter-21
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-21
+status: completed
+inputs:
+  - references/homeland/source/chapter-21
+outputs:
+  - references/homeland/knowledge/bios/characters/shar-nadal
+  - references/homeland/knowledge/factions/house-maevret
+  - references/homeland/knowledge/journal/ch21-a-female-child
+  - references/homeland/knowledge/journal/ch21-within-ten-days
+  - references/homeland/knowledge/journal/ch21-as-it-once-was
+  - references/homeland/knowledge/journal/ch21-foolish-devir
+  - references/homeland/knowledge/journal/ch21-in-a-week
+  - references/homeland/knowledge/journal/ch21-a-clean-blow
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

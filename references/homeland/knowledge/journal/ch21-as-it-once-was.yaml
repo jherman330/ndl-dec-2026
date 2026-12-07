@@ -1,0 +1,29 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch21-as-it-once-was
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch21-as-it-once-was
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: The glade follows him through the halls under the clean formal name. The killer's name in the memory is damaged and is not joined to Shar Nadal.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-21#p41-p42
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: The patrol leaves at Narbondel's first light for the eastern tunnels, a week at the longest. He does not believe Zak's welcome. The house token in that welcome is damaged and is not repaired.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-21#p45-p58
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: They agree to the gym, as it once was, in a week. Each hides a thought of cutting the other down. Neither hears the match.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-21#p60-p63
+  domain: characters
+  before: He takes the child-killing as fact. He remembers a mercy he did not give, and this chapter does not show that hour. He reads Drizzt's look as hate.

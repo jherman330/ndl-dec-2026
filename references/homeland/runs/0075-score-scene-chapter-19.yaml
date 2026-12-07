@@ -1,0 +1,18 @@
+# Checkpoint for chapter-19 / score-scene.
+id: references/homeland/runs/0075-score-scene-chapter-19
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-19
+status: completed
+inputs:
+  - references/homeland/source/chapter-19
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/ch19-a-surface-raid
+  - references/homeland/design/heatmaps/ch19-i-do
+  - references/homeland/design/heatmaps/ch19-the-cat-stays
+  - references/homeland/design/heatmaps/ch19-song-of-justice
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

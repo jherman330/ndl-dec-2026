@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-holding-the-thrust-back-cost
+type: question
+work: references/homeland/work
+status: draft
+text: What does holding the thrust back cost, if the championship still reads as a
+  threat?
+events:
+- scene_id: references/homeland/design/scenes/ch13-so-i-have-learned
+  state: introduced

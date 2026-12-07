@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-drizzt-become-the-life-the-prayer-asks
+type: question
+work: references/homeland/work
+status: draft
+text: Can Drizzt, already walking toward Masoj, become the life this prayer asks for?
+events:
+- scene_id: references/homeland/design/scenes/ch27-final-prayers
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch28-your-lives
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch29-for-zaknafein
+  state: partially_answered

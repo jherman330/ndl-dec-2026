@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/why-did-vierna-come-unannounced
+type: question
+work: references/homeland/work
+status: draft
+text: Why did a mistress of Arach-Tinilith come to Melee-Magthere unannounced?
+events:
+- scene_id: references/homeland/design/scenes/ch14-learn-your-place
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch14-it-never-happened
+  state: partially_answered

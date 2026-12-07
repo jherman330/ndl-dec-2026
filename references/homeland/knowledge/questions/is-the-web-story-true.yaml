@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-web-story-true
+type: question
+work: references/homeland/work
+status: draft
+text: Is the story of the web true, or only the rumor she has to ride through?
+events:
+- scene_id: references/homeland/design/scenes/the-road-to-house-baenre
+  state: introduced

@@ -1,0 +1,29 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/this-one-is-different
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/this-one-is-different
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: The rack is opened to him. The verb of the instruction is damaged and is not repaired. A halberd more than twice his height spins him to the floor. He does not hear the purpose Zak names after the door shuts.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-06#p98-p105
+  domain: abilities
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He will train this one, as he trained a thousand, for the Academy and for Menzoberranzan, to be a killer. The thousand is his accounting, not a census. A sword through a living heart revolts him. He has not resisted that way in four centuries.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-06#p104-p105
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He decides the boy is different and does not know whether to thank his own blood or the wean-mother. Sleep returns the screams of the children of House DeVir under swords of soldiers he trained. He cries that this one is different. He has to believe it. The dream is not a death this scene shows.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-06#p107-p112
+  domain: knowledge
+  before: He whispers that the difference is what he would hope for from a child of his blood. He does not say it to her. The hope is not a named father.

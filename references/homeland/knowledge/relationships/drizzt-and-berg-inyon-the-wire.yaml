@@ -1,0 +1,15 @@
+# Relationship established in chapter 13. The second-year final. The first concession file is unchanged.
+id: references/homeland/knowledge/relationships/drizzt-and-berg-inyon-the-wire
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/berg-inyon
+claim: Drizzt calls him into the open to settle the final with honor. Berg'inyon rushes from behind, trips a wire that was already set, and falls. The page does not show the setting. Drizzt puts the pole at the throat and says he has learned. Hatch'net puts the blue light on the Baenre and names a Do'Urden the champion. Berg'inyon is not killed.
+confidence: inferred
+stance: fact
+learned_in: references/homeland/design/scenes/ch13-so-i-have-learned
+sources:
+- references/homeland/source/chapter-13#p49-p59
+- references/homeland/design/scenes/ch13-so-i-have-learned

@@ -1,0 +1,43 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch23-bring-me-more
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch23-bring-me-more
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: The foot-chase failed in the tiny passageways. A line-break prints passage-ways. A handless victim sent back to Blingdenstone is one thing. Healthy escapees are another. He wants them caught. He agrees the day is won, though the losses have been great, and adds that they may find more fun with the wizard's pet. The line's closing mark is damaged. He and the others do not see the drama between Masoj and Drizzt. They wait and laugh. The narration calls it perverted drow humor, laughter when tears are needed.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-23#p82-p99
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He sends Guenhwyvar to learn how fast a frightened gnome can run, and he watches Drizzt squirm. He commands the cat to return and bring more. He screams Return and kicks the cat. He missed his chance to kill the young Do'Urden and will have to be careful explaining the mistake to his unforgiving mother. The mother is not named in this chapter. He decides to worry about that encounter later. For now he has the satisfaction of watching Drizzt suffer.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-23#p84-p99
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: The cat returns dragging a dead gnome and drops the body. That corpse is shown. The order is for more, and the next body is not yet in the room. In the cat's eyes Drizzt sees a sadness as profound as his own. At the tunnel the cat looks back almost apologetically and is kicked. In the wizard's hands the narration calls Guenhwyvar no more than a murderer. That judgment is the narration's, not a speech Masoj makes.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-23#p93-p99
+  domain: characters
+  before: "The cat leads the drow charge and then stands protectively beside Drizzt. The cat is alive."
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He tries vainly to call the task complete. His heart drops at the corpse. He holds the panther as a hunter and Masoj's use of it as a toy for the joy of killing. He cannot call the hunt off. He is the audience of the suffering.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-23#p84-p99
+  domain: knowledge
+- subject: references/homeland/knowledge/articles/deep-gnomes
+  fact: One gnome is dead by the cat and on the floor. Further bodies are ordered and not shown. Healthy escapees are still ahead of the foot patrol. Belwar's mutilation was, to Dinin, an acceptable message. The living unhurt escapees are not.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-23#p82-p97
+  domain: world

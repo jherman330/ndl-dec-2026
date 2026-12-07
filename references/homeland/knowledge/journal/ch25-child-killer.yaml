@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch25-child-killer
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch25-child-killer
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: A measured lunge becomes the charge that Drizzt killed the girl child of the surface elves and cut her apart to appease a thirst for blood. He calls Drizzt murderer and asks if he enjoyed the dying child's screams. The charge is his. This scene does not show the child's death. He goads with child killer and does not know the kick has been found. The nose crunches. He falls and comes back hating himself and Drizzt equally. From the floor he kicks for the groin. He is rising, still dazed, when the question of enjoyment is asked again. He is not dead.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-25#p33-p52
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: The words hit him like a mental whip. The protest spells him Dnzzt again. That spelling is not another person. His reflexes still catch the sword. Enraged at what he takes for a hypocrite, he matches the fury. He invites the old double-thrust low and kicks between the hilts, between the eyes. He has heard of the weapon master's exploits, of how Zak enjoys killing, and he asks if Zak enjoys the murder of clerics and of other drow. The blows are meant to kill Zak and the demon in them both. He twists away from the answering kick and asks again whether Zak enjoys it all. Neither knows if he injured the other. A double comma in that sentence is left as damage, not as a second wound.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-25#p33-p52
+  domain: knowledge

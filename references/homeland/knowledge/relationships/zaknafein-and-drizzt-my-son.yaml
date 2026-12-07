@@ -1,0 +1,15 @@
+# Relationship. My son is spoken in the gym. The scene title is not the statement.
+id: references/homeland/knowledge/relationships/zaknafein-and-drizzt-my-son
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/zaknafein
+- references/homeland/knowledge/bios/characters/drizzt
+claim: The words that hit Zak are the confession that the child lived. The matrons' sentence is not given to him. He drops the swords, holds Drizzt, and says my son. Drizzt nearly faints. The admission is what he always suspected. A hope that Zak is the father, carried from earlier chapters, is stated here. The scene title is not that statement.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch25-my-son
+sources:
+- references/homeland/source/chapter-25#p77-p82
+- references/homeland/design/scenes/ch25-my-son

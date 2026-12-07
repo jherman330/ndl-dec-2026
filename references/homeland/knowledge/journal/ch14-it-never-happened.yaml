@@ -1,0 +1,58 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch14-it-never-happened
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch14-it-never-happened
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She warns of rumors of vengeance, which she presumes come from the elimination of House DeVir. Little is known. She boasts one of the finest eliminations, with no witness left alive. That boast is hers. On the night of the battle Dinin became elderboy by putting his sword into Nalfein's back. She knows because they were melded. The act is too old to punish. She calls Drizzt's life a debt. This scene does not show that death. If either brother strikes the other while the house is on a course of war, the four high priestesses come down on him. She leaves.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-14#p77-p126
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He thanks Drizzt for the attack on the night of the birth, when House DeVir ceased to exist. He laughs and calls him the child. His last word is that it never happened. Drizzt understands that Dinin wants him dead and would use the females if given the chance. That want is Drizzt's reading.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-14#p85-p126
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He had hoped the family stood above such battles. He learns the elimination, the chapel, and the sword as facts the city is required to forget. He was to be the third living son, customarily sacrificed to Lloth, and he was promised. Sacrifice, murder, and a family annihilated, children included, hit him together. He keeps the charge against the Spider Queen unsaid. A hope that Zaknafein is his father is not in this room and is not upgraded.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-14#p85-p126
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: The answer to where he was is the chapel of House DeVir's clerics. The name on the next line is corrupted. The weapon master already placed is the one the line is about, not a second person. Drizzt had assumed those killings were necessity and self-defense. This scene does not replay the chapel.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-14#p85-p97
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/nalfein
+  fact: Vierna says Dinin put his sword into Nalfein's back on the night of the DeVir battle, and that the act is too old to punish. This scene does not show that death.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-14#p98-p110
+  domain: characters
+- subject: references/homeland/knowledge/articles/house-elimination
+  fact: In the city's eyes a perfect deed never happened. Drizzt says the house still ceased to exist. Dinin's last word repeats the blank page. The public story is unchanged by the telling.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-14#p85-p126
+  domain: world
+  before: Lights mark a raid of minor houses. No witnesses may survive, or the ruling council answers. Drizzt is corrected from witness to onlooker. Only the defending nobles may accuse, and only if any are left. No house is named.
+- subject: references/homeland/knowledge/articles/lloth
+  fact: Vierna says third living sons are customarily sacrificed to Lloth, and that Drizzt was promised. The sacrifice is not carried out. He does not say the charge against the Spider Queen.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-14#p98-p126
+  domain: world
+  before: He gives her as the rescuer who guided the forematrons and gave the magic to pay the enemies back. An anonymous cry praises her. He lets the slip go. No sign from the goddess is shown.

@@ -1,0 +1,18 @@
+# Checkpoint for the enrichment challenges on chapters 1 and 2.
+id: references/homeland/runs/0087-validate-analysis-chapter-01-02-enrich
+type: run
+work: references/homeland/work
+skill: validate-analysis
+target: references/homeland/source/chapter-01
+status: completed
+inputs:
+  - references/homeland/design/scenes/dinin-rides-to-the-academy
+  - references/homeland/design/scenes/council-in-the-chapel
+  - references/homeland/design/scenes/dinin-kills-nalfein
+  - references/homeland/design/scenes/the-knife-stayed
+outputs:
+  - references/homeland/evaluations/chapter-01-enrich
+  - references/homeland/evaluations/chapter-02-enrich
+prompt: .cursor/skills/validate-analysis/SKILL.md
+git_commit: none
+next_action: Decide the open questions before extracting knowledge.

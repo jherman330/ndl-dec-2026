@@ -1,0 +1,22 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/rizzen
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Rizzen is corrected under the whip
+status: draft
+summary: He fears Briza will not keep him if Malice dies, and under the whip he does not deny the correction.
+setup_id: references/homeland/design/scenes/the-baenre-disk
+payoff_id: references/homeland/design/scenes/ch24-it-is-our-way
+scene_ids:
+- references/homeland/design/scenes/the-baenre-disk
+- references/homeland/design/scenes/ch24-it-is-our-way
+bio_ids:
+- references/homeland/knowledge/bios/characters/rizzen
+steps:
+- scene_id: references/homeland/design/scenes/the-baenre-disk
+  statement: If Malice is killed, he fears Briza will not want him. He is not Briza's father and is not as old as she is. Malice knows the fear is for himself.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch24-it-is-our-way
+  statement: He is unarmed under Briza's whip. Patron is meaningless, by her say. He claims four children. She corrects him to three. A daughter spelled Viema is called Zaknafein's in that correction. The count is not a family tree and does not name Drizzt as Zaknafein's. He does not deny it. Drizzt, listening, had always suspected Rizzen was not his father. The non-denial is what lands for the son. He warns that a dagger will expedite the throne. The whip takes his next words. He is not killed.
+  stance: belief

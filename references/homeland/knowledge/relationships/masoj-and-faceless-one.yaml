@@ -1,0 +1,16 @@
+# Relationship established in chapter 3.
+id: references/homeland/knowledge/relationships/masoj-and-faceless-one
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/characters/faceless-one
+claim: Masoj kills him with his own two-handed crossbow. The dart is poisoned. Masoj had planned the kill for many weeks because the master meant to keep him out of Sorcere.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/masoj-looses-the-dart
+sources:
+- references/homeland/source/chapter-03#p52-p54
+- references/homeland/source/chapter-03#p85-p89
+- references/homeland/design/scenes/masoj-looses-the-dart

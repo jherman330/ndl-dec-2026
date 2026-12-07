@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/a-child-of-his-loins
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/a-child-of-his-loins
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-06#p22-p28
+    rationale: One report, one whisper, one entrance. The reader moves with the walk and gets a single turn at the door.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-06#p24-p28
+    rationale: They walk and enter. After the slap, the reader is in talk and footsteps.
+  - dimension: dramatic_tension
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-06#p23-p26
+    rationale: The drop from the needle threat is the change. That threat is over. What presses here is whether his hope will be visible in a room where only Malice sits.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-06#p25-p25
+    rationale: The hope is one private feeling, and it changes the walk. The reader holds it because he will not say it.
+  - dimension: character_development
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-06#p23-p25
+    rationale: Zak tries to stay professional and fails. The reader gets a want that will govern how he looks at the boy.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-06#p23-p25
+    rationale: Vierna's report gives the unnatural gaze and the early levitation. Zak's whisper makes a new reading available. The difference is what he would hope for from a child of his blood, and he will not say the hope in the room.
+  - dimension: worldbuilding
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-06#p23-p26
+    rationale: A new high priestess, a formal room with one chair, and the age of five on the levitation. Enough to reset the terms of the meeting.
+  - dimension: mystery_and_intrigue
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-06#p24-p25
+    rationale: She cannot name the difference. He names a cause he only hopes. The reader is left with a kinship the room has not heard.
+  - dimension: stakes
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-06#p25-p28
+    rationale: A personal stake, his claim on the child, with no immediate price. The ceremony can still go either way.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-06#p22-p28
+    rationale: No play. The reader is in a reverent approach and a private hope.
+  - dimension: narrative_progression
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-06#p27-p28
+    rationale: The weapon master arrives for the boy. One thread, the posting, reaches the room and has not been decided.
+objective_metrics:
+  word_count: 284
+  dialogue_ratio_estimate: 0.42
+  beat_count: 3

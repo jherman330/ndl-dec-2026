@@ -1,0 +1,15 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/how-long-can-a-false-kill-stand
+type: question
+work: references/homeland/work
+status: draft
+text: How long can a false kill stand as the house's best stroke?
+events:
+- scene_id: references/homeland/design/scenes/ch21-a-female-child
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch25-child-killer
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch25-i-kill-drow
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch25-so-now-we-know
+  state: resolved

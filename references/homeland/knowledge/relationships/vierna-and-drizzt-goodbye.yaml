@@ -1,0 +1,15 @@
+# Relationship established in chapter 16. The goodbye in the stone. The sacrilege file is unchanged.
+id: references/homeland/knowledge/relationships/vierna-and-drizzt-goodbye
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/vierna
+- references/homeland/knowledge/bios/characters/drizzt
+claim: She signals that she is merciful, sinks into the stone, and the last call is goodbye, this fate better than he deserves. The masking does not keep the arrow off him once she is gone. He kills one drider and loses the eyelids under the other. She is still in the stone. His death is not shown.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch16-goodbye-little-brother
+sources:
+- references/homeland/source/chapter-16#p80-p92
+- references/homeland/design/scenes/ch16-goodbye-little-brother

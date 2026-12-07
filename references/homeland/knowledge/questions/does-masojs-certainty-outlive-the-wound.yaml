@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-masojs-certainty-outlive-the-wound
+type: question
+work: references/homeland/work
+status: draft
+text: Does Masoj's last certainty about the fingers outlive the wound that kills him?
+events:
+- scene_id: references/homeland/design/scenes/ch28-they-will-heal
+  state: resolved

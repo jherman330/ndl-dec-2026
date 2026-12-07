@@ -1,0 +1,16 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-the-son-do-with-the-trade
+type: question
+work: references/homeland/work
+status: draft
+text: When Drizzt learns the price, what does the son do with a trade he would have
+  made himself?
+events:
+- scene_id: references/homeland/design/scenes/ch27-in-the-boys-stead
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch28-your-lives
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch29-you-killed-him
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch29-for-zaknafein
+  state: resolved

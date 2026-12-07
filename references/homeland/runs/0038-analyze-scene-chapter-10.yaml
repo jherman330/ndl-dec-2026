@@ -1,0 +1,21 @@
+# Checkpoint for chapter-10 / analyze-scene.
+id: references/homeland/runs/0038-analyze-scene-chapter-10
+type: run
+work: references/homeland/work
+skill: analyze-scene
+target: references/homeland/source/chapter-10
+status: completed
+inputs:
+  - references/homeland/source/chapter-10
+  - references/homeland/design/scenes/ch10-this-farce
+  - references/homeland/design/scenes/ch10-finish-the-strike
+  - references/homeland/design/scenes/ch10-never-strike-a-female
+  - references/homeland/design/scenes/ch10-do-not-send-him
+outputs:
+  - references/homeland/design/scenes/ch10-this-farce
+  - references/homeland/design/scenes/ch10-finish-the-strike
+  - references/homeland/design/scenes/ch10-never-strike-a-female
+  - references/homeland/design/scenes/ch10-do-not-send-him
+prompt: .cursor/skills/analyze-scene/SKILL.md
+git_commit: none
+next_action: Score the scenes.

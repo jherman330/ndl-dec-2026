@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-will-he-do-with-the-rage
+type: question
+work: references/homeland/work
+status: draft
+text: What will he do with a rage that now has a house and still has no act?
+events:
+- scene_id: references/homeland/design/scenes/ch11-twenty-years
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch13-you-will-not-harm-him
+  state: partially_answered

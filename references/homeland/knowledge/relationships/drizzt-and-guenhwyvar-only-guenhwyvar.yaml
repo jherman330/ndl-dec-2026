@@ -1,0 +1,15 @@
+# Relationship. The owner he names is the cat. The sentence home is not glued shut.
+id: references/homeland/knowledge/relationships/drizzt-and-guenhwyvar-only-guenhwyvar
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/monsters/guenhwyvar
+claim: Masoj throws the onyx figurine down and orders the cat gone. Guenhwyvar looks to Drizzt, who nods, and only then goes. Drizzt says Masoj does not own it. The owner he names is Guenhwyvar alone. The cat walks a planar tunnel toward the Astral Plane, hesitates, and looks back at Menzoberranzan. The sentence between those paragraphs is not glued shut.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch28-only-guenhwyvar
+sources:
+- references/homeland/source/chapter-28#p17-p25
+- references/homeland/design/scenes/ch28-only-guenhwyvar

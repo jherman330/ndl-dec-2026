@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/how-long-can-a-counted-corpse-stay-alive
+type: question
+work: references/homeland/work
+status: draft
+text: How long can a counted corpse stay alive under their feet?
+events:
+- scene_id: references/homeland/design/scenes/ch20-sparkling-eyes
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch20-a-thousand-suns
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch21-a-female-child
+  state: reinforced

@@ -1,0 +1,19 @@
+# Checkpoint for the Chapter 21 reader fields.
+id: references/homeland/runs/0133-enrich-scene-chapter-21
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-21
+status: completed
+inputs:
+  - references/homeland/source/chapter-21
+outputs:
+  - references/homeland/design/scenes/ch21-a-female-child
+  - references/homeland/design/scenes/ch21-within-ten-days
+  - references/homeland/design/scenes/ch21-as-it-once-was
+  - references/homeland/design/scenes/ch21-foolish-devir
+  - references/homeland/design/scenes/ch21-in-a-week
+  - references/homeland/design/scenes/ch21-a-clean-blow
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: none
+next_action: Read the enrichment challenges before extracting knowledge.

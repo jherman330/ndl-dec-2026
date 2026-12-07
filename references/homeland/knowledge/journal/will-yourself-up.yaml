@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/will-yourself-up
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/will-yourself-up
+status: draft
+changes:
+- subject: references/homeland/knowledge/articles/drow-innate-power
+  fact: The house emblem heightens innate magic. Most nobles can levitate about once a day. Do'Urden nobles can do it repeatedly. The text calls the target both a sculpture of a naked drow female and a gargoyle, and does not reconcile the two labels.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-05#p6-p10
+  domain: abilities
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He rises onto a toe, smiles, and falls because the elation broke the hold. He goes on. A later drop is nearly ten feet. He does not cry out.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-05#p12-p17
+  domain: abilities
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: She would not normally try this on a male younger than ten. She thinks his mind as sharp as any in the house, including the females, and she does not say so. She calls him a foolish male and reaches for the whip.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-05#p11-p17
+  domain: knowledge

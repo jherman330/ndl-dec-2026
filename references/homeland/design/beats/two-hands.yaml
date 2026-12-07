@@ -1,0 +1,78 @@
+# Beats for one scene.
+id: references/homeland/design/beats/two-hands
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/two-hands
+status: draft
+beats:
+- id: references/homeland/design/beats/two-hands#1
+  order: 1
+  paragraph_start: 38
+  paragraph_end: 41
+  beat_type: exposition
+  function: Set the profession as a quarrel before it is a test.
+  participants:
+  - Matron Malice Do'Urden
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  action: Malice lets the anger go, a rare event, and limits Zak to basics. Nalfein's replacement belongs in Sorcere. Rizzen will handle the magic, and she notes the limit of his knowledge. Zak asks if she is sure. She cites intelligence, with a glare, Vierna's report, and the house's need, snarling at the memory of Baenre's archmage son.
+  information: Sixteen years have not blurred that meeting. Drizzt has never been told a profession or the name Sorcere.
+  emotional_change: Her rage slips. The snarl returns on Baenre, not on the boy.
+  tension_change: A punishment moment becomes a posting.
+  state_change: The wizard plan is spoken aloud.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/two-hands#2
+  order: 2
+  paragraph_start: 42
+  paragraph_end: 51
+  beat_type: setup
+  function: Turn the quarrel into a visible trial.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  - Matron Malice Do'Urden
+  action: Zak flips a coin and asks to see. She agrees, unsurprised that he wants her wrong. One coin, then two, then four. The arms move and the rest of the body does not. He tells her this one is a fighter and belongs in Melee-Magthere.
+  information: Any drow might catch two. The ease is what he wants her to see. She answers that she has seen wizards do as much, and the narration gives their old bond as proclaimed husband, lover since, spared more than a dozen times for sensual skill, and still a source of trouble because he despises the Spider Queen. He is also the finest weapon master in the city, which she cannot ignore.
+  emotional_change: Drizzt's confusion becomes pleasure in the game. Her pleasure in being proved wrong does not appear yet.
+  tension_change: Each clean catch makes the Sorcere plan harder to say.
+  state_change: The test is public. She has not conceded.
+  related_beats:
+  - references/homeland/design/beats/two-hands#1
+  confidence: observed
+- id: references/homeland/design/beats/two-hands#3
+  order: 3
+  paragraph_start: 52
+  paragraph_end: 64
+  beat_type: payoff
+  function: Let the hands decide the school.
+  participants:
+  - Drizzt Do'Urden
+  - Zaknafein Do'Urden
+  - Matron Malice Do'Urden
+  action: Six coins land three and three. She lets him continue. He builds two stacks of five, warms them so the boy can see their heat, and says to catch them all or land in Sorcere, which is not where he belongs. Drizzt spins a full circle. The fists look empty until they open. Five and five. Zak says he needed a dozen tries for ten coins. She asks how many the boy could do. He asks how many they could stack. She concedes. The secondboy is a fighter.
+  information: Drizzt still only half knows the stake. He can read the intensity. Zak is out of coins. The phrase two-hands is said three times.
+  emotional_change: Concentration becomes a child's confident smile. She is impressed against her preference and laughs.
+  tension_change: The trial ends in a concession she speaks aloud.
+  state_change: He will be trained as a fighter.
+  related_beats:
+  - references/homeland/design/beats/two-hands#2
+  confidence: observed
+- id: references/homeland/design/beats/two-hands#4
+  order: 4
+  paragraph_start: 65
+  paragraph_end: 68
+  beat_type: reversal
+  function: Give her the last word and let the patron feel it.
+  participants:
+  - Matron Malice Do'Urden
+  - Zaknafein Do'Urden
+  - Rizzen
+  action: As Zak turns back to the boy, she says that perhaps this one will soon be weapon master. The sarcasm stops him. She asks, wryly, whether they could expect anything less, and the narration says she takes the upper hand without shame. Rizzen shifts. He knows, and so does everyone, down to the slaves, that Drizzt is not his child.
+  information: The father is not named. The paragraph states a negative, that Rizzen is not the father. Zak's earlier hope is a different sentence in a different span.
+  emotional_change: Zak's triumph snags. Rizzen's feeling is discomfort.
+  tension_change: A won argument is answered by a threat to Zak's station and by a public secret.
+  state_change: The posting stands. The sarcasm has named a succession. Rizzen has been marked as outside the boy's parentage.
+  related_beats:
+  - references/homeland/design/beats/two-hands#3
+  confidence: observed

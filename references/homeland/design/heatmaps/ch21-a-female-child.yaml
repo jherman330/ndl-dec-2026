@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch21-a-female-child
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch21-a-female-child
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-21#p1-p21
+    rationale: The tally, the manner, the favor, and the corridor. The boast moves, and Zak's memory gives the exit its dwell.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-21#p2-p17
+    rationale: The slaughter is a recounting. A hand on a hilt is the only present motion. The reader hears lust, not blows.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-21#p1-p16
+    rationale: Malice's question is a threat, and one kill may fail her until the manner and the punished thief are added. The house's favor hangs on a story.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-21#p9-p21
+    rationale: Dinin's drooling pride, Zak's worst disappointment, and a look that cuts. Feeling, misaimed, takes the corridor.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-21#p17-p21
+    rationale: Malice retires her suspicion. Zak's care turns into regret that he did not kill the boy, and into a belief that the boy hates what Zak is.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-21#p17-p21
+    rationale: The reader already knows the child is alive. What is new is Zak taking the hacked-child story as the end of the boy, and filing the accusatory look as hate for what he is. The bond is revised on a lie.
+  - dimension: worldbuilding
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-21#p4-p16
+    rationale: Females count, a child's manner can please the goddess above the rest, and a refused challenge keeps the favor at home. The grading rules are the news.
+  - dimension: mystery_and_intrigue
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-21#p15-p19
+    rationale: The reader knows the kill is false. The hall does not. The open question is what the stare means, and Zak answers it wrongly.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-21#p5-p21
+    rationale: The house's standing with Lloth, and the boy's soul as Zak measures it, are in the tally. A life he thinks already spent is the grief.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-21#p2-p10
+    rationale: The glee of the recount is ugly appetite. It does not give the reader a lighter beat.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-21#p16-p21
+    rationale: The lie is now the house's piety, and the weapon master has lost the boy in his own account. The raid's aftermath changes both.
+objective_metrics:
+  word_count: 647
+  dialogue_ratio_estimate: 0.5
+  beat_count: 3

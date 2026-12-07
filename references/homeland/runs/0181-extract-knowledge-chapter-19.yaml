@@ -1,0 +1,22 @@
+# Checkpoint for Chapter 19 knowledge.
+id: references/homeland/runs/0181-extract-knowledge-chapter-19
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-19
+status: completed
+inputs:
+  - references/homeland/source/chapter-19
+outputs:
+  - references/homeland/knowledge/bios/characters/masoj-hunett
+  - references/homeland/knowledge/bios/characters/hatchnet
+  - references/homeland/knowledge/bios/monsters/guenhwyvar
+  - references/homeland/knowledge/articles/onyx-figurine
+  - references/homeland/knowledge/articles/surface-raid
+  - references/homeland/knowledge/journal/ch19-a-surface-raid
+  - references/homeland/knowledge/journal/ch19-i-do
+  - references/homeland/knowledge/journal/ch19-the-cat-stays
+  - references/homeland/knowledge/journal/ch19-song-of-justice
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

@@ -23,10 +23,13 @@
     "claim": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["statement", "confidence"],
+      "required": ["statement", "confidence", "stance"],
       "properties": {
         "statement": { "type": "string" },
         "confidence": { "enum": ["observed", "inferred"] },
+        "stance": { "enum": ["fact", "belief", "intention", "speculation", "contradicted"] },
+        "learned_in": { "type": "string" },
+        "true_in": { "type": "string" },
         "sources": { "type": "array", "items": { "type": "string" } }
       }
     }

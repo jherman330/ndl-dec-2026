@@ -1,0 +1,20 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-drizzt-treat-the-miners-as-invaders
+type: question
+work: references/homeland/work
+status: draft
+text: Will Drizzt treat the miners as the invaders Dinin has named, or as another
+  surface tragedy?
+events:
+- scene_id: references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch22-might-we-parley
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch22-summoning-stone
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch23-a-single-clean-blow
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch23-bring-me-more
+  state: resolved

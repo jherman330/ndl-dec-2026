@@ -1,0 +1,12 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-the-figurine-mean-the-cat-lives
+type: question
+work: references/homeland/work
+status: draft
+text: Does the undamaged figurine mean Guenhwyvar still lives, or only that the object
+  is whole?
+events:
+- scene_id: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch23-the-gnomes-took-him
+  state: resolved

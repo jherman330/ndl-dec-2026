@@ -1,0 +1,19 @@
+# Biography drawn from chapter 10. Matron Vartha, Malice's mother.
+id: references/homeland/knowledge/bios/characters/vartha
+type: bio
+work: references/homeland/work
+name: Matron Vartha
+kind: character
+status: draft
+motivation: The page gives her only as the matron whose death dropped a test.
+abilities: []
+limitations:
+- This chapter does not show her death. It is Malice's account of why the test was never used on Zaknafein.
+facts:
+- statement: Malice says the same deception was to be done to Zaknafein until Matron Vartha's death broke the plan. Vartha was Malice's mother. The plan was nearly four centuries ago. Malice had not passed her first century and was still in training at the priestess school. The school name is printed with a broken mark and is not repaired into a second school. Nalfein and Briza became nobles when Vartha died. Malice calls that time unpleasant. Briza answers that they survived. Duties kept them from attempting the test on Zaknafein.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch10-this-farce
+  sources:
+  - references/homeland/source/chapter-10#p4-p12
+  - references/homeland/design/scenes/ch10-this-farce

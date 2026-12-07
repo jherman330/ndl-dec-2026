@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch26-too-easy
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch26-too-easy
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He has failed before to destroy the secondboy of House Do'Urden. Matron SiNafay will be displeased if he fails again. He sees Drizzt leave alone, counts no witnesses, and calls it too easy. The count misses Alton. He drops the onyx figurine, calls Guenhwyvar, and orders the kill. An extra word in the companion phrase is not a rank.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-26#p20-p31
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: The cat hears the intent before the order, goes rigid, resists, and then the magic outweighs the hold. It passes the enchanted statues and finds Drizzt's scent. A damaged phrase around the resistance is not repaired. The kill is not done.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-26#p23-p32
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: He slumps behind the stalagmite mound. The wand Matron SiNafay gave him when he set out after Masoj will not, in his mind, be spent on this death. He keeps it for the remainder of House Do'Urden. He will not see Drizzt die.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-26#p33-p35
+  domain: knowledge

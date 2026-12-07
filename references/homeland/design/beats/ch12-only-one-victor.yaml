@@ -1,0 +1,61 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch12-only-one-victor
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch12-only-one-victor
+status: draft
+beats:
+- id: references/homeland/design/beats/ch12-only-one-victor#1
+  order: 1
+  paragraph_start: 44
+  paragraph_end: 47
+  beat_type: setup
+  function: Replace steel with poles and give Dinin one private line.
+  participants:
+  - Hatch'net
+  - Dinin Do'Urden
+  - Drizzt Do'Urden
+  action: On the fiftieth morning Hatch'net ends the segment. Dinin brings the suspended box and moves through the room. Hatch'net tells them to choose the pole that matches their weapon. Drizzt's eyes go to two slightly curving poles about three and a half feet long. Their weight and balance are close to the scimitars. Dinin whispers the pride of the formal house and moves along. Drizzt twirls them again. It is time to measure Zaknafein's sessions.
+  information: The whisper is for him alone. The scene does not show the other students' choices.
+  emotional_change: The end of lore becomes a private test of the old lessons.
+  tension_change: Real blades are set aside. The measurement is about to be public.
+  state_change: He is armed with two mock scimitars. Dinin has spoken and gone on.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch12-only-one-victor#2
+  order: 2
+  paragraph_start: 48
+  paragraph_end: 52
+  beat_type: exposition
+  function: State the prize and take them out of the city.
+  participants:
+  - Hatch'net
+  - Dinin Do'Urden
+  - Drizzt Do'Urden
+  - Kelnozz of House Kenafin
+  action: Hatch'net says the class must have an order, and thus the grand melee, and that there can be only one victor. He and Dinin herd them out of the chamber and out of Melee-Magthere, down the tunnel between the two guardian spider statues at the back of Tier Breche. For every student this is the first time out of Menzoberranzan. Drizzt asks Kelnozz the rules. If a master calls you out, you are out. He asks the rules of engagement. Kelnozz looks incredulous and says win.
+  information: The exit from the city is total for the class, not a secret of Drizzt's.
+  emotional_change: Ceremony, then the shock of a rule that is only the outcome.
+  tension_change: An order will be produced by elimination. He does not yet know how dirty that is allowed to be.
+  state_change: They are beyond the statues. The stated rules are a master's call and victory.
+  related_beats:
+  - references/homeland/design/beats/ch12-only-one-victor#1
+  confidence: observed
+- id: references/homeland/design/beats/ch12-only-one-victor#3
+  order: 3
+  paragraph_start: 53
+  paragraph_end: 62
+  beat_type: alliance
+  function: Trade his preference for single combat for a partner, under the count.
+  participants:
+  - Drizzt Do'Urden
+  - Kelnozz of House Kenafin
+  - Hatch'net
+  action: They reach the cavern. Hatch'net tells them to choose strategies and starting points. The melee begins at one hundred. Twenty-five students scatter or pause. Drizzt wants a narrow corridor and one-against-one. Kelnozz grabs him and offers a team. Drizzt is unsure of Kelnozz's worth and of the customs. Kelnozz presses that others are forming teams, some in threes, and that together they might have a chance. Drizzt repeats that there can be only one victor. Kelnozz winks and says they should defeat the others and then decide the issue, asking who better than Drizzt if not himself. The count is already near seventy-five. Drizzt claps his shoulder and leads him in.
+  information: The prudence is Drizzt's reading of the reason. The wink is Kelnozz's. No oath is spoken.
+  emotional_change: Uncertainty gives way to a rushed agreement.
+  tension_change: A solo plan becomes a bargain with a postponed betrayal built into the wording.
+  state_change: They are allies entering the maze. The single prize is unchanged.
+  related_beats:
+  - references/homeland/design/beats/ch12-only-one-victor#2
+  confidence: observed

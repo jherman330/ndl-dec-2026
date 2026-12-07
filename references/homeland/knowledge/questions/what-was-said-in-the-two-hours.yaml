@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-was-said-in-the-two-hours
+type: question
+work: references/homeland/work
+status: draft
+text: What was said in the two hours the chapter does not show?
+events:
+- scene_id: references/homeland/design/scenes/ninth-house-and-the-warning
+  state: introduced

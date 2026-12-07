@@ -1,0 +1,18 @@
+# Checkpoint for chapter-12 / segment-chapter.
+id: references/homeland/runs/0045-segment-chapter-chapter-12
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-12
+status: completed
+inputs:
+  - references/homeland/source/chapter-12
+outputs:
+  - references/homeland/design/scenes/ch12-tier-breche
+  - references/homeland/design/scenes/ch12-we-are-the-drow
+  - references/homeland/design/scenes/ch12-edge-leaving-my-hands
+  - references/homeland/design/scenes/ch12-only-one-victor
+  - references/homeland/design/scenes/ch12-it-is-our-way
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because chapters 10 through 13 were requested together.

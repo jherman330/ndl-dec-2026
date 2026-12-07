@@ -1,0 +1,16 @@
+# Knowledge article. Ceremonial spider dagger.
+id: references/homeland/knowledge/articles/ceremonial-spider-dagger
+type: article
+work: references/homeland/work
+subtype: artifact
+title: Ceremonial spider dagger
+status: draft
+facts:
+- statement: The hilt is a spider with barbed legs angled as blades. Briza will not strike until the child is named. She does not strike.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/the-knife-stayed
+  sources:
+  - references/homeland/source/chapter-02#p52
+  - references/homeland/source/chapter-02#p72
+  - references/homeland/design/scenes/dinin-kills-nalfein

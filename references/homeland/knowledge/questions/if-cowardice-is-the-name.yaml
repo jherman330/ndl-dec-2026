@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/if-cowardice-is-the-name
+type: question
+work: references/homeland/work
+status: draft
+text: If cowardice is the name Drizzt gives both of them, which cowardice is he about
+  to refuse?
+events:
+- scene_id: references/homeland/design/scenes/ch25-i-kill-drow
+  state: introduced

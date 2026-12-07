@@ -1,0 +1,15 @@
+# Relationship. The kill order is spoken. The kill is not done in this scene.
+id: references/homeland/knowledge/relationships/masoj-and-guenhwyvar-the-kill
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/monsters/guenhwyvar
+claim: Masoj calls Guenhwyvar and orders the cat to kill Drizzt. The cat hears the intent before the plain order, resists, and then the magic pulls it onto the scent. An extra word in the companion phrase is not a rank. A damaged phrase around the resistance is not repaired. The kill is not done in this scene.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch26-too-easy
+sources:
+- references/homeland/source/chapter-26#p21-p32
+- references/homeland/design/scenes/ch26-too-easy

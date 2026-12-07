@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-a-forbidden-name-stay-forbidden
+type: question
+work: references/homeland/work
+status: draft
+text: Will a forbidden name stay forbidden once he is alone with it?
+events:
+- scene_id: references/homeland/design/scenes/house-do-urden
+  state: introduced
+- scene_id: references/homeland/design/scenes/eyes-in-the-academy
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch11-twenty-years
+  state: reinforced

@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-did-the-wizards-minor-help-do
+type: question
+work: references/homeland/work
+status: draft
+text: What did the wizard's minor help actually do during the elemental?
+events:
+- scene_id: references/homeland/design/scenes/ch24-eight-drow-dead
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch24-house-hunett
+  state: resolved

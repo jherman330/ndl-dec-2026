@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/was-the-mercy-for-himself
+type: question
+work: references/homeland/work
+status: draft
+text: Was the mercy he skipped for Drizzt, or for himself?
+events:
+- scene_id: references/homeland/design/scenes/ch21-a-female-child
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch21-as-it-once-was
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch21-a-clean-blow
+  state: partially_answered

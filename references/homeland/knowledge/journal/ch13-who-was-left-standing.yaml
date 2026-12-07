@@ -1,0 +1,30 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch13-who-was-left-standing
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch13-who-was-left-standing
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/kelnozz
+  fact: He expected the visit. He believes anger will not make this Do'Urden strike. That belief is not tested by a blow in the room. In the hand code he says he should have waited so a few more wins might have lifted him above third. He calls Drizzt the finest swordsman he has seen, and second the ceiling. He states Drizzt eighth and Berg'inyon of the ruling house tenth. Higher rank, he says, means more daggers aimed at the back. The rule he snaps is to do whatever you can get away with. He holds the higher rank.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-13#p1-p18
+  domain: characters
+  before: After one exchange he believes he would lose a final between them. He strikes from behind and walks away.
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He refuses to consider that kind of treachery in the Academy. He calls Berg'inyon the finest he saw and says he could beat Kelnozz with any weapon. A master fills the doorway. No punishment is shown. Afterward he concludes the friendship has ended, and perhaps they were never friends. The perhaps is his conclusion, not a proof about the first bow.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-13#p10-p19
+  domain: characters
+  before: His independent blades match what Zaknafein called two-hands. He uses the cross-down Zak had proved wrong, then the kick, and he wants that correction for a later session. He chooses to fight inside a globe of darkness. That choice is not a claim that his eyes fail in ordinary dark. Berg'inyon concedes. Drizzt grins. Kelnozz strikes the back of the head. The rank that blow buys is not announced. Drizzt's only thought is Zak's line that this is their way.
+- subject: references/homeland/knowledge/articles/drow-innate-power
+  fact: The warmth of Kelnozz's fingers in the hand code is clear to Drizzt's heat-sensing eyes. A shrug blurs in infrared.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-13#p5-p13
+  domain: abilities

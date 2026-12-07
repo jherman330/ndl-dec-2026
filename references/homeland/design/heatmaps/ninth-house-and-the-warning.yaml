@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-04#p61-p68
   rationale: She decides Lloth shares the pleasure, then leaves carrying the limit. The ambition is checked, not removed.
+- dimension: character_revelation
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-04#p58-p68
+  rationale: The reader learns that Malice will take another matron's pleasure as the goddess's, and that Baenre's congratulations are also a leash. The decision is hers. The leash is the new reading of the woman who gave it.
 - dimension: worldbuilding
   value: 7
   confidence: high

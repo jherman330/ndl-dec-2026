@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch25-my-son
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch25-my-son
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: The words that hit him are the confession in the gym, that the child lived and that the only desire to kill that day was for his companions. They hit harder than the boot. The matrons' sentence in the other room is not given to him. He throws his swords to the ends of the room and buries Drizzt in a hug. A line break splits the word for his tears. He says Drizzt has survived the Academy, where all the others died. The cause of those deaths is not given. He says my son. The scene title is not the statement. The words in the gym are. A hope that he is the father, carried from earlier chapters, is stated here.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-25#p77-p82
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He returns the embrace tentatively and still does not guess the depth of the elation. My son nearly makes him faint. The admission is what he always suspected, and the heavier knowledge is that he is not the only one in his dark world angered by the ways of the drow. He is not alone. The father is the man who just said the words, not a title on the scene.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-25#p77-p82
+  domain: characters

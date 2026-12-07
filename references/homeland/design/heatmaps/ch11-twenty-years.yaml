@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch11-twenty-years
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch11-twenty-years
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-11#p75-p81
+    rationale: A watcher, then a history. The dramatic turn is small. The reader receives information more than a sequence of decisions.
+  - dimension: action_intensity
+    value: 0
+    confidence: high
+    locator: references/homeland/source/chapter-11#p75-p81
+    rationale: He sits and remembers. No exertion, chase, or violence on the page. The slaughter is already over.
+  - dimension: dramatic_tension
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-11#p77-p81
+    rationale: Revenge has a house and no act. A want is opposed by the fact that he is only watching. The pressure is present and not immediate.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-11#p80-p81
+    rationale: The history is cold so the last certainty can be hot. Undiminished rage is the feeling that justifies the week of sitting.
+  - dimension: character_development
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-11#p78-p81
+    rationale: He is explained and not turned. The reader learns a motive that is the same motive he sat down with.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-11#p78-p81
+    rationale: Ginafae's use of Lloth's power against a gnomish patrol is one new reading of why the house fell, and the undiminished rage is the reading of the man still sitting outside.
+  - dimension: worldbuilding
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-11#p77-p81
+    rationale: The rise from a balcony's colors is this cause. A formal name, a youngest matron, a gnomish patrol, a third house's wizard, Lloth's objection, and an adopted matron's answer. Teaching why the house fell is the scene's main work.
+  - dimension: mystery_and_intrigue
+    value: 7
+    confidence: medium
+    locator: references/homeland/source/chapter-11#p79-p81
+    rationale: The reader learns the cause and the source of the name. Which wizard, and what he will do next, stay open. Revelation carries the page more than a new puzzle.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-11#p77-p81
+    rationale: A whole house is the loss already taken, and the rage promises more. Nothing on this page is gained or killed. The cost is remembered and aimed.
+  - dimension: humor_and_levity
+    value: 0
+    confidence: high
+    locator: references/homeland/source/chapter-11#p75-p81
+    rationale: No lightness. The reader is not offered irony that softens the week of watching.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-11#p75-p81
+    rationale: The departure gains a witness who already knows the house is guilty. One revenge thread is located. The story does not yet enter that war.
+objective_metrics:
+  word_count: 303
+  dialogue_ratio_estimate: 0.0
+  beat_count: 4

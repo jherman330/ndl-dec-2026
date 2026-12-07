@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/if-the-magic-broke-why-prey
+type: question
+work: references/homeland/work
+status: draft
+text: If the magic broke for the rescue, why is the cat treating him as prey now?
+events:
+- scene_id: references/homeland/design/scenes/ch26-beyond-the-magic
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch26-false-master
+  state: resolved

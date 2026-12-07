@@ -1,0 +1,39 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/not-the-point
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/not-the-point
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: Malice says Vierna is already a mistress in Arach-Tinilith. Zak keeps the thought that it is a laurel.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-08#p91-p92
+  domain: characters
+  before: She has been ordained a high priestess. She calls Drizzt as intelligent as any male child she has known, says he could levitate at five, and says the floor-gaze took weeks of punishment.
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: Dinin will leave soon. Two children will serve as masters at once, favors owed and favors called in. She laughs that Drizzt would more likely protect the other two. She says they are ninth and boast more power than a handful, and that no attack will come from behind. The ninth house is that boast, not a settled rank. Sarcasm is priced at Zak's tongue. The tongue is not taken.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-08#p93-p105
+  domain: threads
+  before: She says he is ready for the Academy. She has seen the body. Zak does not answer.
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: Three of the first eight houses will have at least four children in the Academy over two decades. Baenre's own son starts in Drizzt's class. The son is not named. Zak names DeVir as a house that failed to watch the lesser houses. His disagreement with her point stays unspoken.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-08#p99-p106
+  domain: threads
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He holds that Dinin is still twice the fighter and ten times the heartless killer. He says the climb is all to their gain. She knows that is not the point. He does not say what the point is.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-08#p98
+  - references/homeland/source/chapter-08#p104-p106
+  domain: knowledge
+  before: The hatred on the student's face sickens him. He decides the ugliness was required so she would not hear the attitudes she would not approve.

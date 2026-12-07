@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-melee-give-the-edge-back
+type: question
+work: references/homeland/work
+status: draft
+text: Will the melee give the edge back, or only a place to spend the rage?
+events:
+- scene_id: references/homeland/design/scenes/ch12-edge-leaving-my-hands
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch12-only-one-victor
+  state: reinforced

@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-ten-days-run-out
+type: question
+work: references/homeland/work
+status: draft
+text: Will the ten days run out before Malice learns the favor is gone?
+events:
+- scene_id: references/homeland/design/scenes/ch21-within-ten-days
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch25-not-forgiven
+  state: resolved

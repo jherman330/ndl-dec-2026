@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/died-at-the-hands-of-a-drow
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/died-at-the-hands-of-a-drow
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-08#p41-p50
+    rationale: A revelation, a string of wrong guesses, and an exit. The reader gets one clean turn and a refusal to add a second.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-08#p50-p50
+    rationale: He walks to his chamber. The reader is in questions, not in blows.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-08#p44-p50
+    rationale: The rise from a mild request for trust is the innocence he is about to spend or save. Each guess is opposed, and the exit is the pressure's answer.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-08#p44-p48
+    rationale: A child's eagerness for a frightening story, then the theft of that eagerness, and a face Zak can hardly watch. Feeling is the scene.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-08#p45-p50
+    rationale: Drizzt's map of enemies cracks. Zak chooses not to finish the crack. The reader sees a decision about what the boy is allowed to know.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-08#p42-p50
+    rationale: The reader already knows the hand. What becomes available is the boy's map, monsters and surface elves, and Zak's choice to bury him in a drow and an uncorrected guess. Mercy here is the sentence he does not finish.
+  - dimension: worldbuilding
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p44-p47
+    rationale: The monsters a noble child expects. The reader already knows the city. This shows the lies that child was given.
+  - dimension: mystery_and_intrigue
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-08#p48-p50
+    rationale: The rise from a single word, "both," is the withheld hand. A drow killed Nalfein. Which drow, and which war, stay open for Drizzt and closed for the reader.
+  - dimension: stakes
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p45-p50
+    rationale: The innocence is the concrete thing that can be lost. Zak treats a fuller truth as the blow that would take it.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-08#p44-p50
+    rationale: The bedtime thrill dies in the first answer. The reader is not left a joke.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-08#p43-p48
+    rationale: The birth night enters his knowledge. The reader watches the raid's private half become a story with the worst clause removed.
+objective_metrics:
+  word_count: 285
+  dialogue_ratio_estimate: 0.4
+  beat_count: 3

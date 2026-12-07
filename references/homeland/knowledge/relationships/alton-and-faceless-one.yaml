@@ -1,0 +1,16 @@
+# Relationship established in chapter 18.
+id: references/homeland/knowledge/relationships/alton-and-faceless-one
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/alton
+- references/homeland/knowledge/bios/characters/faceless-one
+claim: The man Vierna hires as the Faceless One is Alton DeVir. The council hears the name and is told the words are true.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch18-we-never-met
+sources:
+- references/homeland/source/chapter-18#p1
+- references/homeland/source/chapter-18#p80-p82
+- references/homeland/design/scenes/ch18-eyes-and-ears

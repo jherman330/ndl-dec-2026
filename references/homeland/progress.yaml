@@ -1,0 +1,323 @@
+# Generated from the files on disk by reverse-engineer-book. Do not hand-edit.
+id: references/homeland/progress
+type: progress
+work: references/homeland/work
+status: draft
+passes:
+- order: 1
+  name: outline
+  scope: book
+  skill: null
+  proof: source/outline.yaml lists the chapters
+- order: 2
+  name: segment
+  scope: chapter
+  skill: segment-chapter
+  proof: scene cards exist for the chapter
+- order: 3
+  name: analyze
+  scope: chapter
+  skill: analyze-scene
+  proof: each scene has a description, a narrative intent, and a beat file
+- order: 4
+  name: enrich
+  scope: chapter
+  skill: enrich-scene
+  proof: each scene has reader knowledge
+- order: 5
+  name: score
+  scope: chapter
+  skill: score-scene
+  proof: each scene has an observed heatmap
+- order: 6
+  name: challenge
+  scope: chapter
+  skill: validate-analysis
+  proof: evaluations/chapter-NN.md exists
+- order: 7
+  name: knowledge
+  scope: chapter
+  skill: extract-knowledge
+  proof: each scene has a journal file
+- order: 8
+  name: journeys
+  scope: book
+  skill: draw-journeys
+  proof: arc threads exist for the people who change
+- order: 9
+  name: technique
+  scope: book
+  skill: null
+  proof: no skill exists
+- order: 10
+  name: acts
+  scope: book
+  skill: null
+  proof: no skill exists
+chapters:
+- chapter_id: references/homeland/source/chapter-01
+  book_order: 1
+  title: Chapter 1 / Menzoberranzan
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-02
+  book_order: 2
+  title: Chapter 2 / The Fall of House DeVir
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-03
+  book_order: 3
+  title: Chapter 3 / The Eyes of the Child
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-04
+  book_order: 4
+  title: Chapter 4 / Tbe First House
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-05
+  book_order: 5
+  title: Chapter 5 / Weaning
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-06
+  book_order: 6
+  title: Chapter 6 / "Two-Hands"
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-07
+  book_order: 7
+  title: Chapter 7 / Dark Secrets
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-08
+  book_order: 8
+  title: Chapter 8 / Kindred
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-09
+  book_order: 9
+  title: Chapter 9 / Families
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-10
+  book_order: 10
+  title: Chapter 10 / The Stain of Blood
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-11
+  book_order: 11
+  title: Chapter 11 / Grim Preference
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-12
+  book_order: 12
+  title: Chapter 12 / This Enemy,"They"
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-13
+  book_order: 13
+  title: Chapter 13 / The Price of Winning
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-14
+  book_order: 14
+  title: Chapter 14 / Proper Respect
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-15
+  book_order: 15
+  title: Chapter 15 / On The DarkSide
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-16
+  book_order: 16
+  title: Chapter 16 / Sacrilege
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-17
+  book_order: 17
+  title: Chapter 17 / Homecoming
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-18
+  book_order: 18
+  title: Chapter 18 / The Black Room
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-19
+  book_order: 19
+  title: Chapter 19 / Promises of Glory
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-20
+  book_order: 20
+  title: Chapter 20 / That Foreign World
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-21
+  book_order: 21
+  title: Chapter 21 / May It Please The Goddess
+  segment: done
+  analyze: done
+  enrich: done
+  score: done
+  challenge: done
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-22
+  book_order: 22
+  title: Chapter 22 / Gnomes,Wicked Gnomes
+  segment: done
+  analyze: done
+  enrich: done
+  score: missing
+  challenge: missing
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-23
+  book_order: 23
+  title: Chapter 23 / A Single Clean Blow
+  segment: done
+  analyze: done
+  enrich: done
+  score: missing
+  challenge: missing
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-24
+  book_order: 24
+  title: Chapter 24 / To Know Our Enemies
+  segment: done
+  analyze: done
+  enrich: done
+  score: missing
+  challenge: missing
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-25
+  book_order: 25
+  title: Chapter 25 / The Weapon Masters
+  segment: done
+  analyze: done
+  enrich: done
+  score: missing
+  challenge: missing
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-26
+  book_order: 26
+  title: Chapter 26 / Angler Of The Underdark
+  segment: done
+  analyze: done
+  enrich: done
+  score: missing
+  challenge: missing
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-27
+  book_order: 27
+  title: Chapter 27 / Untroubled Dreams
+  segment: done
+  analyze: done
+  enrich: done
+  score: missing
+  challenge: missing
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-28
+  book_order: 28
+  title: Chapter 28 / Rightful Owner
+  segment: done
+  analyze: done
+  enrich: done
+  score: missing
+  challenge: missing
+  knowledge: done
+- chapter_id: references/homeland/source/chapter-29
+  book_order: 29
+  title: Chapter 29 / Alone
+  segment: done
+  analyze: done
+  enrich: done
+  score: missing
+  challenge: missing
+  knowledge: done
+book:
+  journeys: done
+  technique: unbuilt
+  acts: unbuilt
+next_action: 'Journeys are drawn. Chapter pass still open: score-scene, then validate-analysis, for chapters 22, 23, 24, 25, 26, 27, 28, 29. Technique notes and acts are unbuilt. Run one pass only, then rewrite this file. Do not start a deferred pass.'

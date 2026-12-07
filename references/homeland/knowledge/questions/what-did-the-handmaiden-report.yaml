@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-did-the-handmaiden-report
+type: question
+work: references/homeland/work
+status: draft
+text: What did the handmaiden actually report, if the matron has no details?
+events:
+- scene_id: references/homeland/design/scenes/ch21-within-ten-days
+  state: introduced

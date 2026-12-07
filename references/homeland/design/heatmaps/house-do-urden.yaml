@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/house-do-urden
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/house-do-urden
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-09#p45-p56
+    rationale: Plea, interruption, name, leash, exit. The reader gets the answer quickly once he risks the crime of speaking over her.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-09#p43-p56
+    rationale: Talk and a departure. The reader is in a favor, not a blow.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-09#p50-p55
+    rationale: Interrupting her can mean death, and the name arrives with a ban on using it. The reader feels both costs in the same minute.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-09#p46-p54
+    rationale: The haunted question, the beggar's offer to die after the answer, and his disbelief. Feeling is why she bothers to say the house.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-09#p52-p55
+    rationale: He will die for the name and then must not act. She keeps him because the obsession is useful. The reader sees the intention caged.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-09#p52-p55
+    rationale: The name he has wanted arrives as a leash, and her mercy reads as a use for the obsession. One new reading of each, and the reprisal he came for is off the table.
+  - dimension: worldbuilding
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p48-p54
+    rationale: A priestess may be asked to query the dead, and a house far down the list is a surprising victor. The reader is not being taught a new system.
+  - dimension: mystery_and_intrigue
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-09#p53-p53
+    rationale: The drop from the unmasking is the change. That scene withheld who he was. This one says the house. The old question is answered, and the leash is plain.
+  - dimension: stakes
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-09#p50-p55
+    rationale: Death for the interruption, and a vengeance he is forbidden to spend. Identity as a son of Hun'ett is the new stake.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-09#p43-p56
+    rationale: No play. The reader is in a plea.
+  - dimension: narrative_progression
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-09#p53-p56
+    rationale: The search has a target and a prohibition. The reader enters the phase where Do'Urden is hunted by someone who may not strike.
+objective_metrics:
+  word_count: 354
+  dialogue_ratio_estimate: 0.5
+  beat_count: 3

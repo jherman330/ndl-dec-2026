@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-he-raid-without-the-listener
+type: question
+work: references/homeland/work
+status: draft
+text: Can he do the raid without the one listener he trusts?
+events:
+- scene_id: references/homeland/design/scenes/ch19-the-cat-stays
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch20-sparkling-eyes
+  state: resolved

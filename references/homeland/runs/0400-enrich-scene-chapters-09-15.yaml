@@ -1,0 +1,55 @@
+# Checkpoint for chapters 9 through 15.
+id: references/homeland/runs/0400-enrich-scene-chapters-09-15
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-09
+status: completed
+inputs:
+- references/homeland/source/chapter-09
+- references/homeland/source/chapter-10
+- references/homeland/source/chapter-11
+- references/homeland/source/chapter-12
+- references/homeland/source/chapter-13
+- references/homeland/source/chapter-14
+- references/homeland/source/chapter-15
+outputs:
+- references/homeland/design/scenes/onlookers-not-witnesses
+- references/homeland/design/scenes/gelroos-hunett
+- references/homeland/design/scenes/house-do-urden
+- references/homeland/design/scenes/eyes-in-the-academy
+- references/homeland/design/scenes/nineteen-years-inside
+- references/homeland/design/scenes/half-of-these-carts
+- references/homeland/design/scenes/orphans-of-house-freth
+- references/homeland/design/scenes/drow-justice
+- references/homeland/design/scenes/ch10-this-farce
+- references/homeland/design/scenes/ch10-finish-the-strike
+- references/homeland/design/scenes/ch10-never-strike-a-female
+- references/homeland/design/scenes/ch10-do-not-send-him
+- references/homeland/design/scenes/ch11-extension-of-his-rage
+- references/homeland/design/scenes/ch11-claim-your-second-kill
+- references/homeland/design/scenes/ch11-to-lose-is-to-die
+- references/homeland/design/scenes/ch11-this-is-the-world
+- references/homeland/design/scenes/ch11-twenty-years
+- references/homeland/design/scenes/ch12-tier-breche
+- references/homeland/design/scenes/ch12-we-are-the-drow
+- references/homeland/design/scenes/ch12-edge-leaving-my-hands
+- references/homeland/design/scenes/ch12-only-one-victor
+- references/homeland/design/scenes/ch12-it-is-our-way
+- references/homeland/design/scenes/ch13-who-was-left-standing
+- references/homeland/design/scenes/ch13-you-will-not-harm-him
+- references/homeland/design/scenes/ch13-eyeing-the-title
+- references/homeland/design/scenes/ch13-as-opponents
+- references/homeland/design/scenes/ch13-so-i-have-learned
+- references/homeland/design/scenes/ch13-unscathed
+- references/homeland/design/scenes/ch14-practice-patrols
+- references/homeland/design/scenes/ch14-steal-the-child
+- references/homeland/design/scenes/ch14-of-no-consequence
+- references/homeland/design/scenes/ch14-learn-your-place
+- references/homeland/design/scenes/ch14-it-never-happened
+- references/homeland/design/scenes/ch15-dark-side-of-magic
+- references/homeland/design/scenes/ch15-guenhwyvar
+- references/homeland/design/scenes/ch15-panther-claws
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: 608edeb
+next_action: Score character revelation for chapters 9 through 15.

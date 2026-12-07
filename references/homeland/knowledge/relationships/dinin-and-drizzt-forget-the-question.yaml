@@ -1,0 +1,15 @@
+# Relationship. The parley is asked and then ordered forgotten.
+id: references/homeland/knowledge/relationships/dinin-and-drizzt-forget-the-question
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/dinin
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Drizzt's hands ask to send the gnomes away without a fight. Dinin grabs the cloak, whispers that he will forget the question, and assigns him the opening blow against the gnome leader. The parley is closed. The attack is ordered.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch22-might-we-parley
+sources:
+- references/homeland/source/chapter-22#p32-p36
+- references/homeland/design/scenes/ch22-might-we-parley

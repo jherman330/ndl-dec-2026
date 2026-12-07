@@ -1,0 +1,17 @@
+# Relationship established in chapter 12.
+id: references/homeland/knowledge/relationships/drizzt-and-kelnozz
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/kelnozz
+claim: Kelnozz bows for the surname. They enter the melee as allies, with the wink that they will decide the issue after the others fall. No oath is spoken. Kelnozz strikes the back of the head and walks away. The rank that blow buys is not announced in the cavern.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch12-it-is-our-way
+sources:
+- references/homeland/source/chapter-12#p7-p11
+- references/homeland/source/chapter-12#p53-p62
+- references/homeland/source/chapter-12#p106-p109
+- references/homeland/design/scenes/ch12-only-one-victor

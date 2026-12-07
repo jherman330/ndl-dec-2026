@@ -1,0 +1,32 @@
+# Checkpoint for Chapter 7 knowledge.
+id: references/homeland/runs/0204-extract-knowledge-chapter-07
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-07
+status: completed
+inputs:
+  - references/homeland/source/chapter-07
+outputs:
+  - references/homeland/knowledge/bios/characters/alton
+  - references/homeland/knowledge/bios/characters/masoj-hunett
+  - references/homeland/knowledge/bios/characters/ginafae
+  - references/homeland/knowledge/bios/characters/faceless-one
+  - references/homeland/knowledge/bios/monsters/yochlol
+  - references/homeland/knowledge/bios/monsters/ice-devil
+  - references/homeland/knowledge/articles/surface-spellbook
+  - references/homeland/knowledge/articles/house-elimination
+  - references/homeland/knowledge/articles/lloth
+  - references/homeland/knowledge/articles/onyx-figurine
+  - references/homeland/knowledge/factions/house-devir
+  - references/homeland/knowledge/locations/narbondel
+  - references/homeland/knowledge/locations/menzoberranzan
+  - references/homeland/knowledge/locations/tier-breche
+  - references/homeland/knowledge/journal/no-cleric-at-my-call
+  - references/homeland/knowledge/journal/a-translation
+  - references/homeland/knowledge/journal/it-was-house
+  - references/homeland/knowledge/journal/fireball-at-his-own-feet
+  - references/homeland/knowledge/journal/seven-centuries-of-searching
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

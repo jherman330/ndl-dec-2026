@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/how-much-of-the-peace-was-watched
+type: question
+work: references/homeland/work
+status: draft
+text: How much of the peace in the gym was already watched?
+events:
+- scene_id: references/homeland/design/scenes/ch27-untroubled-dreams
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch27-a-young-drow-must-die
+  state: resolved

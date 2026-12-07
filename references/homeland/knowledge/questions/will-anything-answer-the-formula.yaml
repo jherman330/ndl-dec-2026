@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-anything-answer-the-formula
+type: question
+work: references/homeland/work
+status: draft
+text: Will anything answer a formula neither of them trusts?
+events:
+- scene_id: references/homeland/design/scenes/a-translation
+  state: introduced
+- scene_id: references/homeland/design/scenes/it-was-house
+  state: partially_answered

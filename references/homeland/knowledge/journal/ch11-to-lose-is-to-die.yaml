@@ -1,0 +1,31 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch11-to-lose-is-to-die
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch11-to-lose-is-to-die
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: The burst is a light trick of Lloth's clerics. At the throat he believes one clean blow would be mercy, before the Academy's masters get the boy, and he throws the sword. He has no answer when asked if he enjoys killing drow. The narration says he has come to see that penchant as cowardice. Drizzt does not hear that sentence. Either way, he says, the Drizzt he knew will die. No death is done. The last whisper meets a closed door.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-11#p41-p67
+  domain: characters
+  before: He defines the title as the feeling of murder. He offers the pleasure of killing a high priestess and the screams of dying children. This scene does not say which children. He tells Drizzt to claim a second kill in the belly. A lazy thrust loses one sword. A ceramic ball of the kind that has aided him before is in his hand and unused. The preferable outcome he dreads is not named here.
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Curiosity replaces the wish to kill while he is blind. He asks if Zak enjoys killing drow. He cannot dispute the two futures. He walks away. He does not hear the whisper at the door.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-11#p51-p67
+  domain: characters
+  before: He has claimed the title and been refused it. A damaged break in the pretender line is the refusal, not a second sentence. He damns Zak and comes on to defeat the taunts, not to kill. He stops the other scimitar an inch from the throat.
+- subject: references/homeland/knowledge/articles/drow-weapon
+  fact: Zak calls the burst their way and says he has turned such light on clerics and high priestesses. The smile is strained.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-11#p56-p64
+  domain: abilities
+  before: The bare sword was forged by gray dwarves, traded to the city, and blessed by Lloth's clerics. A drow blade stays locked to killing while it holds an edge. In his hands it is an extension of his rage. A second problem is not named. A chopped legend is not a second story.

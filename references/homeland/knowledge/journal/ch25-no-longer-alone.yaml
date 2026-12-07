@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch25-no-longer-alone
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch25-no-longer-alone
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: Drizzt asks why he stayed. He looks incredulous and asks where he would go. A digit stands in that question where a pronoun would. It is not restored. No one, not even a drow weapon master, would survive long in the caverns. Two further openings are garbled, one before the monsters and other races that hunger for dark-elf blood, and one before the surface as a painful inferno every day. Those tokens, Tho and Th, are not expanded into a route out of the city. What remains is the refusal of the caverns and of the surface, and the claim that he is trapped, as Drizzt is trapped. He offers that Malice will find a place for the talents, whatever the heart desires. When Drizzt says he will not kill drow, he assures him that in Menzoberranzan he will. He will kill or be killed. The next assurance is missing its closing mark and is not patched. There is no other way. He does not lament killing dark elves. He perceives their deaths as salvation, except for the children. He promises he has never caused those cries. He wonders if the children are born evil or bent by the world. The question stays open. The agreement about the demon Lloth is spoken on lines whose quotation is broken. The breaks are not rewritten. He chuckles that she is a vicious queen and that he would sacrifice everything for a chance at her ugly face. He laughs that so would Drizzt. The narration calls him the newfound father. That word follows the claim in the gym.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-25#p83-p102
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He had feared the closed exits. He finds no solution from his newfound father. Perhaps there are no answers. He asks if the place in the house is a life of assassinations, and cannot keep the rage out. He declares he will not kill drow. The words pursue him. He agrees about the ways of the demon Lloth on a line whose quotation is broken. He finds his smile, flips the lone scimitar, lets it spin over twice, and catches it. He cries true enough, and that no longer would he be alone. The other scimitar is still across the room. The matrons already hold him as the cause Lloth must be paid for. He does not hear that verdict.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-25#p83-p102
+  domain: knowledge
+- subject: references/homeland/knowledge/articles/lloth
+  fact: Both of them would face her. Zak would sacrifice everything for a chance at her ugly face, and he says so would Drizzt. The broken quotes around that agreement are not patched. She is not shown. The children stay outside the salvation he claims for adult drow.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-25#p93-p102
+  domain: knowledge

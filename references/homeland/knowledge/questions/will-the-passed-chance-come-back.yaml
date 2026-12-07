@@ -1,0 +1,14 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-passed-chance-come-back
+type: question
+work: references/homeland/work
+status: draft
+text: Will the passed chance to blast Drizzt come back once the fighting separates
+  him from the line?
+events:
+- scene_id: references/homeland/design/scenes/ch22-might-we-parley
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch22-summoning-stone
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  state: resolved

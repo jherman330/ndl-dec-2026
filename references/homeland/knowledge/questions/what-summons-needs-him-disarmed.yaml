@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-summons-needs-him-disarmed
+type: question
+work: references/homeland/work
+status: draft
+text: What summons needs the weapon master disarmed and in a nightshirt?
+events:
+- scene_id: references/homeland/design/scenes/ch27-untroubled-dreams
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch27-lloth-knew
+  state: partially_answered

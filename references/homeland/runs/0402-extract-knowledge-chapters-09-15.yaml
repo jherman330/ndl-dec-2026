@@ -1,0 +1,55 @@
+# Checkpoint for chapters 9 through 15. Question files were left unwritten.
+id: references/homeland/runs/0402-extract-knowledge-chapters-09-15
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-09
+status: completed
+inputs:
+- references/homeland/source/chapter-09
+- references/homeland/source/chapter-10
+- references/homeland/source/chapter-11
+- references/homeland/source/chapter-12
+- references/homeland/source/chapter-13
+- references/homeland/source/chapter-14
+- references/homeland/source/chapter-15
+outputs:
+- references/homeland/knowledge/journal/onlookers-not-witnesses
+- references/homeland/knowledge/journal/gelroos-hunett
+- references/homeland/knowledge/journal/house-do-urden
+- references/homeland/knowledge/journal/eyes-in-the-academy
+- references/homeland/knowledge/journal/nineteen-years-inside
+- references/homeland/knowledge/journal/half-of-these-carts
+- references/homeland/knowledge/journal/orphans-of-house-freth
+- references/homeland/knowledge/journal/drow-justice
+- references/homeland/knowledge/journal/ch10-this-farce
+- references/homeland/knowledge/journal/ch10-finish-the-strike
+- references/homeland/knowledge/journal/ch10-never-strike-a-female
+- references/homeland/knowledge/journal/ch10-do-not-send-him
+- references/homeland/knowledge/journal/ch11-extension-of-his-rage
+- references/homeland/knowledge/journal/ch11-claim-your-second-kill
+- references/homeland/knowledge/journal/ch11-to-lose-is-to-die
+- references/homeland/knowledge/journal/ch11-this-is-the-world
+- references/homeland/knowledge/journal/ch11-twenty-years
+- references/homeland/knowledge/journal/ch12-tier-breche
+- references/homeland/knowledge/journal/ch12-we-are-the-drow
+- references/homeland/knowledge/journal/ch12-edge-leaving-my-hands
+- references/homeland/knowledge/journal/ch12-only-one-victor
+- references/homeland/knowledge/journal/ch12-it-is-our-way
+- references/homeland/knowledge/journal/ch13-who-was-left-standing
+- references/homeland/knowledge/journal/ch13-you-will-not-harm-him
+- references/homeland/knowledge/journal/ch13-eyeing-the-title
+- references/homeland/knowledge/journal/ch13-as-opponents
+- references/homeland/knowledge/journal/ch13-so-i-have-learned
+- references/homeland/knowledge/journal/ch13-unscathed
+- references/homeland/knowledge/journal/ch14-practice-patrols
+- references/homeland/knowledge/journal/ch14-steal-the-child
+- references/homeland/knowledge/journal/ch14-of-no-consequence
+- references/homeland/knowledge/journal/ch14-learn-your-place
+- references/homeland/knowledge/journal/ch14-it-never-happened
+- references/homeland/knowledge/journal/ch15-dark-side-of-magic
+- references/homeland/knowledge/journal/ch15-guenhwyvar
+- references/homeland/knowledge/journal/ch15-panther-claws
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: 608edeb
+next_action: Write question files and events for the ids introduced in chapters 9 through 15.

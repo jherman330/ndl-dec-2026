@@ -1,0 +1,41 @@
+# Checkpoint for Chapter 26 knowledge.
+id: references/homeland/runs/0219-extract-knowledge-chapter-26
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-26
+status: completed
+inputs:
+  - references/homeland/source/chapter-26
+  - references/homeland/design/scenes/ch26-where-would-i-go
+  - references/homeland/design/scenes/ch26-line-of-the-angler
+  - references/homeland/design/scenes/ch26-too-easy
+  - references/homeland/design/scenes/ch26-death-might-be-preferable
+  - references/homeland/design/scenes/ch26-beyond-the-magic
+  - references/homeland/design/scenes/ch26-false-master
+outputs:
+  - references/homeland/knowledge/bios/monsters/cave-fisher
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/zaknafein
+  - references/homeland/knowledge/bios/characters/masoj-hunett
+  - references/homeland/knowledge/bios/characters/alton
+  - references/homeland/knowledge/bios/characters/sinafay-hunett
+  - references/homeland/knowledge/bios/monsters/guenhwyvar
+  - references/homeland/knowledge/articles/onyx-figurine
+  - references/homeland/knowledge/factions/house-do-urden
+  - references/homeland/knowledge/locations/menzoberranzan
+  - references/homeland/knowledge/locations/narbondel
+  - references/homeland/knowledge/relationships/drizzt-and-zaknafein-killing-drow
+  - references/homeland/knowledge/relationships/masoj-and-guenhwyvar-the-kill
+  - references/homeland/knowledge/relationships/guenhwyvar-and-drizzt-beyond-the-magic
+  - references/homeland/knowledge/relationships/drizzt-and-guenhwyvar-false-master
+  - references/homeland/knowledge/relationships/alton-and-drizzt-the-wand-saved
+  - references/homeland/knowledge/journal/ch26-where-would-i-go
+  - references/homeland/knowledge/journal/ch26-line-of-the-angler
+  - references/homeland/knowledge/journal/ch26-too-easy
+  - references/homeland/knowledge/journal/ch26-death-might-be-preferable
+  - references/homeland/knowledge/journal/ch26-beyond-the-magic
+  - references/homeland/knowledge/journal/ch26-false-master
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

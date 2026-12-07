@@ -1,0 +1,28 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch23-a-single-clean-blow
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch23-a-single-clean-blow
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He wakes sitting, hands bound, among gnomes who have taken flight. He is surprised the leader speaks his language. He is told he comes to Blingdenstone. He laughs at the clean blow and tells Belwar to torture now. He believes the sincerity and rates the promise as a mercy far greater than Belwar would have received from Dinin's patrol. He reasons slave and is snapped back with guest. He asks the name. He pretends not to hear it when another gnome calls Belwar. The narration says he heard the name of the gnome who showed him mercy and will never forget it. He is still bound when the patrol closes. A digit in the restated offer is not a count.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-23#p22-p50
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/belwar
+  fact: The king will decide. No trouble, and he will tell the king to let Drizzt go. He does not believe that letting-go, any more than Drizzt does. If the king says kill, the death is a single clean blow, repeated as the next best thing. Svirfnebli do not torture. Drow elves torture. Svirfnebli keep no slaves. The drow who taught him the language was a guest, and is not named. He will not give the name for dark magic. He lifts the pick and lowers it. The retreat is barked down the other tunnel. No decision about the prisoner is finished.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-23#p22-p50
+  domain: knowledge
+- subject: references/homeland/knowledge/locations/blingdenstone
+  fact: It is the destination named to the prisoner, and the place where a king decides and where a drow was once a guest. The king is not shown. The guest is not named.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-23#p27-p40
+  domain: locations

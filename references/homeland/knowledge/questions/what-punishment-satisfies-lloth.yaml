@@ -1,0 +1,14 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-punishment-satisfies-lloth
+type: question
+work: references/homeland/work
+status: draft
+text: What punishment satisfies Lloth without spending the fighter they just called
+  a promise?
+events:
+- scene_id: references/homeland/design/scenes/ch25-so-now-we-know
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch27-a-young-drow-must-die
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch27-in-the-boys-stead
+  state: resolved

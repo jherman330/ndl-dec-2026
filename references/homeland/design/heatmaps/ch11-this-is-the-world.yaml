@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch11-this-is-the-world
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch11-this-is-the-world
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-11#p68-p74
+    rationale: One departure. Look back, a balcony, a descent. The reader gets a single clear motion after the hall's successive turns.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-11#p71-p74
+    rationale: The drop from the blind fight is a walk and a magical step off a rail. No violence. The body is only leaving.
+  - dimension: dramatic_tension
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-11#p68-p74
+    rationale: He wants a farewell or another attack, and the door stays shut. Lateness opposes the lingering. A want is opposed without a blow.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-11#p69-p74
+    rationale: The friendship is named as finished, and the city's beauty presses his ignorance. One recognizable grief changes the descent into resignation.
+  - dimension: character_development
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-11#p70-p74
+    rationale: The drop from the hall, where he rewrote their way and Zaknafein refused the kill, is this shrug. The bond is already broken. What changes is that he follows. The reader sees resignation, not a new self.
+  - dimension: character_revelation
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-11#p68-p74
+    rationale: "One new reading of the resignation: he follows, and the knowledge Dinin offers is the knowledge he is afraid of. The city stays unread."
+  - dimension: worldbuilding
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-11#p71-p74
+    rationale: Narbondel's heat, the city's unread colors, Secondboy, and a magical descent. A few facts change the morning from a private loss into a place.
+  - dimension: mystery_and_intrigue
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-11#p72-p74
+    rationale: What the place is, and whether the promised knowledge is the doom he already fears. One question is pressed by an answer he did not ask for.
+  - dimension: stakes
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-11#p72-p74
+    rationale: The drop from a sword at the throat is this first step. What can be lost is the farewell and a city he does not know. Life is not on the rail.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-11#p73-p73
+    rationale: One laugh and a light "do not worry." It is a distinct lighter beat, and it unsettles rather than relieves.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-11#p68-p74
+    rationale: He leaves the house for the first day. The reader feels the training years become a journey, still short of the school itself.
+objective_metrics:
+  word_count: 275
+  dialogue_ratio_estimate: 0.35
+  beat_count: 4

@@ -1,0 +1,15 @@
+# Relationship. The missed kill is cashed as the cat's errand.
+id: references/homeland/knowledge/relationships/masoj-and-guenhwyvar-bring-me-more
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/monsters/guenhwyvar
+claim: He sends the panther after the gnomes who got away, takes one corpse back, and orders more. He kicks the cat while watching Drizzt suffer. He missed the chance to kill the young Do'Urden. The mother he must explain that miss to is not named in this chapter. The next body is not shown.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch23-bring-me-more
+sources:
+- references/homeland/source/chapter-23#p84-p99
+- references/homeland/design/scenes/ch23-bring-me-more

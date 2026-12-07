@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 16 ceremony. Presence, not quality.
+id: references/homeland/design/heatmaps/ch16-ceremony-of-graduation
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch16-ceremony-of-graduation
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-16#p1-p31
+    rationale: Six months sit in the opening, then the hall accelerates through smoke, the summons, the demon, and the flight. The reader gets a compressed school and one rite that does not pause for him.
+  - dimension: action_intensity
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-16#p20-p30
+    rationale: The whip, the creature stepping through, and his stumble to the door are physical. Nobody fights him. The body is in the rite and in the exit, not in a clash.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-16#p16-p30
+    rationale: The smoke is taking his balance, a glabrezu is in the room, and a hand is on his leg while the hall joins. An immediate unwanted outcome presses until the door shuts, and the screams say it continues without him.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-16#p24-p31
+    rationale: Embarrassment, the swoon, and a wrongness he hates more than the lost reflexes carry him out. Feeling is why he can move when the haze wants him to stay.
+  - dimension: character_development
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-16#p29-p31
+    rationale: Stoicism through the school stops at a door he closes before he has the argument. What he will not stay for has changed, even though the sentence is still unsaid.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-16#p24-p31
+    rationale: The reader gets one new reading of Drizzt. The wrongness is not ignorance of desire. The smoke and the mistress can pull him, and he still shuts the door. Who he is does not flip.
+  - dimension: worldbuilding
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-16#p7-p22
+    rationale: The brazier, the order of the hall, the smoke, the whip, and the glabrezu's body are the ceremony teaching itself by being performed. The world's holiest day is the scene's main exhibit.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-16#p4-p12
+    rationale: Whether the day will make him see as his kin see is the fear he carries in. The summons answers the glory with a demon. A secret does not organize the hall.
+  - dimension: stakes
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-16#p23-p31
+    rationale: His mind under the incense and the student's ordeal are immediate. Leaving may be insolence, though the price is not spoken until the corridor. Identity is what the smoke is trying to loosen.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-16#p9-p13
+    rationale: Wobbling classmates and his own muttered surprise are not played for laughter. The reader is not given a lighter beat inside the swoon.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-16#p30-p31
+    rationale: The graduation he was promised as understanding becomes the day he walks out of. His relation to the public rite turns. The house's sentence has not been given.
+objective_metrics:
+  word_count: 1325
+  dialogue_ratio_estimate: 0.15
+  beat_count: 3

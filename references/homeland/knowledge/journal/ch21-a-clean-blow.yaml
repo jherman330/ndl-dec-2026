@@ -1,0 +1,22 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch21-a-clean-blow
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch21-a-clean-blow
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He wants the edge clean and the deed without malice or anger. He dates the missed mercy at a decade.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-21#p86-p88
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Zak has decided Drizzt is past reason, a drow warrior in the wicked sense. He cannot stay the sword. He has to kill Drizzt. That death is not shown.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-21#p89-p90
+  domain: characters
+  before: Drizzt has decided to kill him in a week, at the gym. That death is not shown.

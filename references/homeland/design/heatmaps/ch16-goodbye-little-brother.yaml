@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 16 abandonment. Presence, not quality.
+id: references/homeland/design/heatmaps/ch16-goodbye-little-brother
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch16-goodbye-little-brother
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-16#p80-p92
+    rationale: The viewing ends when she enters the stone, which is why the page accelerates. Goodbye, arrow, poison, the second body, the kill, and the blackout follow with little dwell.
+  - dimension: action_intensity
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-16#p82-p92
+    rationale: The masked visit becomes a poisoned fight, which is why action rises off the walk. Arrows, axes, and the upward kill dominate after one line of farewell. The opening betrayal is short, so the fight does not have every sentence, and it has the scene.
+  - dimension: dramatic_tension
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-16#p82-p92
+    rationale: The leg is already useless, a second drider blocks the ledge, and the arms go numb as the survivor descends. A death is the outcome pressing through the last paragraphs.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-16#p81-p85
+    rationale: The empty wall is the shock, and stubbornness keeps him cutting after the poison starts. Feeling drives the refusal to stop. The blows still hold the eye.
+  - dimension: character_development
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-16#p85-p92
+    rationale: He fights a lost position to the blackout. The will does not change its creed. Survival is the intention, and it fails in the limbs before it fails in him.
+  - dimension: character_revelation
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-16#p80-p81
+    rationale: Mercy, as she uses the word, is abandonment to the driders. The softer reading from the passage, that she might still return him to the rite, does not survive the stone.
+  - dimension: worldbuilding
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-16#p81-p91
+    rationale: The lesson has been given, which is why the world's rules thin into the fight. Stone-walking, a numbing poison, and axes are what the ambush needs. They are not a second doctrine.
+  - dimension: mystery_and_intrigue
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-16#p81-p92
+    rationale: Her goodbye states the intent before the first arrow. The reader is not carrying a secret. The question is only whether the body lasts.
+  - dimension: stakes
+    value: 10
+    confidence: high
+    locator: references/homeland/source/chapter-16#p83-p92
+    rationale: Poison is in him, the ledge is blocked, and consciousness fails with the second drider on him. Life is immediate and not yet resolved by a rescue.
+  - dimension: humor_and_levity
+    value: 0
+    confidence: high
+    locator: references/homeland/source/chapter-16#p80-p92
+    rationale: Mercy is a lie she tells in the silent code, not a joke. Nothing in the chasm lightens.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-16#p81-p92
+    rationale: The warning springs into an attempted killing. The sacrilege thread reaches a blackout and waits for whoever still wants him alive.
+objective_metrics:
+  word_count: 426
+  dialogue_ratio_estimate: 0.08
+  beat_count: 2

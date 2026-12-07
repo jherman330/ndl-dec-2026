@@ -1,0 +1,37 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/no-cleric-at-my-call
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/no-cleric-at-my-call
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: Masoj is his only tie to the outside, and the only one of them with a powerful family. For sixteen years he has let the contempt pass. He has no cleric. He has a surface wizard's tome from the Sorcere library and believes he has translated enough to try a spirit. The incantation is not spoken in this scene.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-07#p4-p18
+  domain: characters
+  before: He chooses the acid and names revenge. He calls Masoj his young student. The acid is ordered and has not been brought. The page does not show a burn, and it does not say the acid is for his face.
+- subject: references/homeland/knowledge/articles/onyx-figurine
+  fact: Masoj's hand is on the onyx hunting cat from the day the Faceless One's identity was assumed. He has used it sparingly, unsure of the limits. This chapter does not name the cat.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-07#p13
+  domain: abilities
+  before: Masoj claims a small onyx hunting panther, payment from a lower-planar being, and says the master took the credit. The text does not name the cat. He declares the figurine his.
+- subject: references/homeland/knowledge/articles/house-elimination
+  fact: A clean raid such as House DeVir's leaves an accuser more exposed than the killers. A discovered botched raid is extinguished. Public embarrassment turns the wheels of justice. No house is named.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-07#p15-p17
+  domain: world
+- subject: references/homeland/knowledge/bios/monsters/ice-devil
+  fact: A year ago an ice devil froze the room until it showed black to heat-sight and smashed the equipment. Masoj's cat distracted it. That fight is remembered, not fought here.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-07#p10
+  domain: characters

@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-academy-the-ruin-or-the-only-road
+type: question
+work: references/homeland/work
+status: draft
+text: Is the Academy the ruin he fears, or the only road the house will allow?
+events:
+- scene_id: references/homeland/design/scenes/ch10-do-not-send-him
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch11-this-is-the-world
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch13-unscathed
+  state: partially_answered

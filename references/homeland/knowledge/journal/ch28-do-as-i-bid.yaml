@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch28-do-as-i-bid
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch28-do-as-i-bid
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He has waited an hour or two for the corpse. The cat's maw is wet with fresh blood, and he asks if Drizzt is dead. Drizzt is alive. Ordered again to kill, the cat lies at Drizzt's feet. Masoj thinks of one spell at ten feet and has little wish to try it. He blurts the question that admits House Hun'ett and House Do'Urden are to battle. The word after the statue is split and is not restored. The word for the end of his waiting is also split and is not restored.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-28#p1-p10
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He takes a tinge of pleasure in Masoj's dread. His weapons stay sheathed. He says the houses are to battle, that he knows much and cares little, and that he cannot guess Hun'ett's reason. He is not dead.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-28#p4-p10
+  domain: characters
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: Fresh blood is on the fur at the maw. The scene does not name whose. Ordered to kill Drizzt now, the cat stares blankly and lies at his feet. The second command fails.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-28#p1-p6
+  domain: characters
+- subject: references/homeland/knowledge/factions/house-hunett
+  fact: Masoj's blurt confirms a battle with House Do'Urden. Drizzt cannot guess the reason, and the reason stays unguessed. The battle is spoken, not joined.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-28#p8-p10
+  domain: threads

@@ -1,0 +1,50 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/sinafay-hunett
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: SiNafay orders the first blow
+status: draft
+summary: She ends Alton's life under his own name and keeps him as the Faceless One, and she sends him to finish the deed she will not trust to Masoj.
+setup_id: references/homeland/design/scenes/gelroos-hunett
+payoff_id: references/homeland/design/scenes/ch24-finish-the-deed
+scene_ids:
+- references/homeland/design/scenes/gelroos-hunett
+- references/homeland/design/scenes/house-do-urden
+- references/homeland/design/scenes/eyes-in-the-academy
+- references/homeland/design/scenes/ch18-never-ask-me-again
+- references/homeland/design/scenes/ch18-we-never-met
+- references/homeland/design/scenes/ch18-we-never-met
+- references/homeland/design/scenes/ch21-within-ten-days
+- references/homeland/design/scenes/ch24-before-the-tenth-cycle
+- references/homeland/design/scenes/ch24-finish-the-deed
+bio_ids:
+- references/homeland/knowledge/bios/characters/sinafay-hunett
+steps:
+- scene_id: references/homeland/design/scenes/gelroos-hunett
+  statement: She smiles. By her account an enemy is dead and a master has been forged. She says Alton's life as Alton DeVir ended with the house and that he remains the Faceless One, Gelroos Hun'ett, eyes on her son and her enemies.
+  stance: intention
+- scene_id: references/homeland/design/scenes/house-do-urden
+  statement: He asks her, a high priestess, to ask the nether world which house destroyed his family. The rite is not shown. She says she already knows, then says House Do'Urden. She forbids any action, forgives the insolence once, and calls him a son of Hun'ett. The better part of two decades of the ruse is her proof he will obey.
+  stance: intention
+- scene_id: references/homeland/design/scenes/eyes-in-the-academy
+  statement: She briefs Daermon N'a'shezbaernon, ninth, known as Do'Urden, with a master and a mistress, three high priestesses and a fourth nearing, and legions of more than three hundred fifty trained by Zaknafein. Those figures are hers. Drizzt begins soon and, by report, will match Zaknafein. Masoj is not to kill him yet. If Alton strikes early, she will expose the imposter. The gain she names is eliminating a growing Do'Urden. It is not done. She is not allowed to remember the names of failed aggressor houses.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch18-never-ask-me-again
+  statement: She calls the Academy posting of Dinin and Vierna a cover for Malice's spies. She closes Alton's plan to name another house, even Baenre, and orders him to resign and return to House Hun'ett.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch18-we-never-met
+  statement: She charges House Do'Urden before the eight. The formal name she speaks first is damaged and is not repaired. She knows a false accusation ranks with murder.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch18-we-never-met
+  statement: She does not want a sentence. She asks the council to close its eyes. Alton is Hun'ett now, and she says the house is bound to the survivor's claim.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch21-within-ten-days
+  statement: The clock on her first strike uses a damaged pillar name and is not read as Narbondel. In a separate sentence she orders that Drizzt die within ten days, before Do'Urden can link the loss to Hun'ett. Dinin may be killed only if he gets in the way.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch24-before-the-tenth-cycle
+  statement: She roars that Masoj let Drizzt escape. The closing mark on the threat is damaged. She accepts the gate as the reason the bolt did not finish. Killing him without an obvious trail will not be easy. She grants another chance. On his life, Masoj is to strike the first blow against House Do'Urden and kill the secondboy. The heart as a trophy is his obsession, and she cannot deny it. The kill is not done. Gelroos is not restated.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch24-finish-the-deed
+  statement: Behind the closed door she signals so Masoj will not hear. She is not certain she should have allowed the second opportunity. She would no more give Masoj a second chance than she gave Alton. Alton is to follow, keep Masoj safe, and finish the deed, on his life. The grant Masoj carries is privately not a trust. The kill is not done.
+  stance: intention

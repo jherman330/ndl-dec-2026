@@ -1,0 +1,36 @@
+# Author statements for book one. Spelling is unresolved. Not approved canon. No scene is cut yet, so claims have no learned_in.
+id: worlds/anvernish/bios/characters/kaelen
+type: bio
+work: works/anvernish/work
+name: Kaelen
+kind: character
+status: draft
+motivation: He will not spend a life to keep a pattern clean. He wants to understand the weaves he can already see.
+abilities:
+  - Time. His first weave is a glimpse about half a second ahead, a literal look at what is about to happen.
+  - He can see a health weave that is not his and tear it wide.
+limitations:
+  - He can see weaves and he cannot see that Kimmy wants him.
+  - The spoken spelling is unresolved. Kaelen, Kaelin, Kaylin, and Kalyn have all been used.
+facts:
+  - statement: As a child he carries Kimmy. Time opens in a panic and he dodges the place the monsters are about to be. She notices.
+    confidence: inferred
+    stance: fact
+  - statement: He and Kimmy serve on the city watch. In their first fight together she respects the way he moves before the blow.
+    confidence: inferred
+    stance: fact
+  - statement: She tries to bed him the way she would any conquest. He resists. He does not see that she is interested.
+    confidence: inferred
+    stance: fact
+  - statement: A displacer-type beast nearly kills Kimmy. Sylvan opens a weave to end the pain. He misreads it, sees the health weave, and tears it wide. Vitality floods Kimmy and her strength begins to iterate.
+    confidence: inferred
+    stance: fact
+  - statement: He helps Kimmy when muscle, then ligament, then bone fails. The mending weaves are not permanent.
+    confidence: inferred
+    stance: fact
+  - statement: He learns that the demon is the multi-weaver hero of the old art, and that Sylvan helped imprison that man. He stops liking her. They can still work together.
+    confidence: inferred
+    stance: fact
+  - statement: On the cliff the demon's residue is bound to the mountain and killed. The man comes free and kills the demon. The man gives Kaelen one nod, acknowledging the multi-weaver, and pours a fading life into the bond Kaelen formed with Kimmy. Kimmy comes back.
+    confidence: inferred
+    stance: fact

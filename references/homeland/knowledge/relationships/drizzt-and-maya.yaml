@@ -1,0 +1,15 @@
+# Relationship established in chapter 10.
+id: references/homeland/knowledge/relationships/drizzt-and-maya
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/maya
+claim: She knocks him down and demands a fight for her champion. Malice warns that Maya will kill him if he does not fight. He fights defensively and only nicks her breast, hoping they will not compel a second murder. That second murder is not commanded. The nick is what the whip then punishes.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/ch10-never-strike-a-female
+sources:
+- references/homeland/source/chapter-10#p53-p60
+- references/homeland/design/scenes/ch10-never-strike-a-female

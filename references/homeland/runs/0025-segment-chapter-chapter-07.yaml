@@ -1,0 +1,18 @@
+# Checkpoint for chapter-07 / segment-chapter.
+id: references/homeland/runs/0025-segment-chapter-chapter-07
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-07
+status: completed
+inputs:
+  - references/homeland/source/chapter-07
+outputs:
+  - references/homeland/design/scenes/no-cleric-at-my-call
+  - references/homeland/design/scenes/a-translation
+  - references/homeland/design/scenes/it-was-house
+  - references/homeland/design/scenes/fireball-at-his-own-feet
+  - references/homeland/design/scenes/seven-centuries-of-searching
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because chapters 6 through 9 were requested together.

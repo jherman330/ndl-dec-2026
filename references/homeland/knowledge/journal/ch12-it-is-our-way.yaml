@@ -1,0 +1,56 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch12-it-is-our-way
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch12-it-is-our-way
+status: draft
+changes:
+- subject: references/homeland/knowledge/articles/grand-melee
+  fact: A blue light and a fall mean defeat. Continuing after the call draws the master's lightning. Aid is forbidden. The hand code is used and not taught.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-12#p63-p84
+  domain: world
+  before: On the fiftieth morning the lore segment ends. There can be only one victor. If a master calls you out, you are out. The rule of engagement Kelnozz gives is win. For every student this is the first time out of Menzoberranzan. They pass the two guardian spider statues at the back of Tier Breche.
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: His independent blades match what Zaknafein called two-hands. He uses the cross-down Zak had proved wrong, then the kick, and he wants that correction for a later session. He chooses to fight inside a globe of darkness. That choice is not a claim that his eyes fail in ordinary dark. Berg'inyon concedes. Drizzt grins. Kelnozz strikes the back of the head. The rank that blow buys is not announced. Drizzt's only thought is Zak's line that this is their way.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-12#p85-p109
+  domain: characters
+  before: Two slightly curved poles, about three and a half feet, are close to the scimitars in weight and balance. Dinin whispers the formal house and moves on. Drizzt wants one-against-one. With the count near seventy-five he accepts a team. No oath is spoken. The single prize is unchanged.
+- subject: references/homeland/knowledge/bios/characters/kelnozz
+  fact: After one exchange he believes he would lose a final between them. He strikes from behind and walks away.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-12#p68-p79
+  - references/homeland/source/chapter-12#p106-p109
+  domain: characters
+  before: He winks and says they will defeat the others and then decide the issue. The wink is his. The postponed contest is already in the wording.
+- subject: references/homeland/knowledge/bios/characters/berg-inyon
+  fact: He is the hardest opponent, a son of House Baenre. He concedes with a pole at the neck and takes the blue light. He is not killed.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-12#p96-p105
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He swells with pride on the catwalk. After the blow his face is bright with embarrassment and anger.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-12#p85-p95
+  - references/homeland/source/chapter-12#p106-p109
+  domain: characters
+  before: He stands among the masters. The scene does not date the appointment. Drizzt pretends not to see him, as warned.
+- subject: references/homeland/knowledge/bios/characters/hatchnet
+  fact: He is more than a little impressed, whistles that Drizzt is good, then chuckles, puts the light on Drizzt, and calls him a fool and a good fool.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-12#p85-p109
+  domain: knowledge
+  before: He is master of Lore. The room is theirs for fifty cycles of Narbondel, and weapons are forbidden. He teaches that the caverns were not always home, that the drow once walked the surface beside pale elves he calls faeries, and that Lloth guided the forematrons into the Underdark. These paragraphs do not call the speech a lie. He has held the post more than two centuries.

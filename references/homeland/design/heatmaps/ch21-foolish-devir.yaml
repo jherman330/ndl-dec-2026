@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch21-foolish-devir
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch21-foolish-devir
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-21#p64-p75
+    rationale: A plea, a known failure, and a redirected promise. One refusal, delivered without a second plot turn.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-21#p64-p74
+    rationale: The bungled attempt is talk. Nobody in the room is armed or struck.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-21#p67-p72
+    rationale: He wants the right to kill Drizzt. She opposes it with the exposure a victory would have cost, and the tone turns threatening.
+  - dimension: emotional_intensity
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-21#p64-p74
+    rationale: A whimper, a rare pity, a growl, and a disappointment that the priestesses only partly soothe. One feeling is corrected and remains.
+  - dimension: character_development
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-21#p73-p75
+    rationale: The drop from the gym, where both men turn toward a killing, is a refusal. Alton is moved off Drizzt onto priestesses he already wanted. The reader sees a leash, not a new nature.
+  - dimension: character_revelation
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-21#p65-p75
+    rationale: Pity from SiNafay is rare and does not revise her. Alton is leashed onto priestesses he can already want. The reader gets a tighter hold, not a new person.
+  - dimension: worldbuilding
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-21#p70-p74
+    rationale: An unsanctioned kill by an impostor would draw the city's wrath and waste the greater claim. One political fact, inside a personal bargain.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-21#p69-p74
+    rationale: The bungled day is summarized and not shown, and the two of them disagree about the winner. One past question is pressed and left split.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-21#p70-p75
+    rationale: A premature lunge could unmask him and spend the attack. The priestesses are the station-sized revenge she is keeping.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-21#p65-p68
+    rationale: Foolish DeVir, and the smile at his gawk. The pity is almost warm and does not become play.
+  - dimension: narrative_progression
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-21#p73-p75
+    rationale: The sons stay with Masoj. Alton's vengeance is postponed to the women of the house. One assignment thread is sorted.
+objective_metrics:
+  word_count: 277
+  dialogue_ratio_estimate: 0.75
+  beat_count: 2

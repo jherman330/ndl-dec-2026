@@ -1,0 +1,43 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/the-road-to-house-baenre
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/the-road-to-house-baenre
+status: draft
+changes:
+- subject: references/homeland/knowledge/factions/house-baenre
+  fact: Twenty female soldiers form a diamond around Malice. The four points wear high priestess robes. She takes them for Baenre's daughters, since only a noble's daughter can hold that rank.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-04#p20-p21
+  domain: characters
+  before: Four days after DeVir's fall, a blue disk with the Baenre standard waits at the Do'Urden gate. One disk means one passenger.
+- subject: references/homeland/knowledge/locations/menzoberranzan
+  fact: Only Baenre soldiers wear a house insignia in the open. Slaves and commoners clear the street.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-04#p22
+  domain: world
+- subject: references/homeland/knowledge/factions/house-baenre
+  fact: The compound is twenty stalagmites and thirty stalactites. The fence is a web, and anything that touches it sticks until the matron wills it free. The gate opens in a spiral. Malice is inside, trying to look unimpressed.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-04#p24-p28
+  domain: locations
+- subject: references/homeland/knowledge/factions/house-baenre
+  fact: Some say the web was a gift from Lloth and that the strands are as thick as an arm.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-04#p26
+  domain: world
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She hopes to know power of that kind before she dies.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-04#p23
+  domain: characters

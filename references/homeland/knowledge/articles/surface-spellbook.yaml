@@ -1,0 +1,29 @@
+# Knowledge article. The surface tome Alton uses.
+id: references/homeland/knowledge/articles/surface-spellbook
+type: article
+work: references/homeland/work
+subtype: artifact
+title: Surface spellbook
+status: draft
+facts:
+- statement: Alton found a surface wizard's tome in the Sorcere library and believes he has translated enough to reach the dead. Drow rule, as he states it, leaves the dead to Lloth's clerics.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/no-cleric-at-my-call
+  sources:
+  - references/homeland/source/chapter-07#p18
+  - references/homeland/design/scenes/no-cleric-at-my-call
+- statement: The incantation syllables are broken on the page and are not repaired into a spell. A line is spoken through. Nothing answers.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/a-translation
+  sources:
+  - references/homeland/source/chapter-07#p22-p32
+  - references/homeland/design/scenes/a-translation
+- statement: He claims the private book of a surface archmage, by the notes of an orc thief who sold it to drow agents, the wizard already dead. Masoj does not grant the theft. Who translated the book is asked and not answered.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/a-translation
+  sources:
+  - references/homeland/source/chapter-07#p27-p30
+  - references/homeland/design/scenes/a-translation

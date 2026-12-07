@@ -1,0 +1,17 @@
+# Relationship established in chapters 18 through 21.
+id: references/homeland/knowledge/relationships/sinafay-and-malice
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/sinafay-hunett
+- references/homeland/knowledge/bios/characters/malice
+claim: SiNafay intends a feigned refusal and a war Malice has not been told about. Baenre licenses the fight by agreeing the day never happened.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch21-within-ten-days
+sources:
+- references/homeland/source/chapter-18#p43
+- references/homeland/source/chapter-18#p97
+- references/homeland/source/chapter-21#p28
+- references/homeland/design/scenes/ch21-within-ten-days

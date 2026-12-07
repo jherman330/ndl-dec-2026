@@ -1,0 +1,15 @@
+# Relationship. The wand is saved for the rest of the house. This death is not his to see.
+id: references/homeland/knowledge/relationships/alton-and-drizzt-the-wand-saved
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/alton
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Alton watches from behind a stalagmite mound. Matron SiNafay gave him a wand when he set out after Masoj. He is disappointed the cat will do the killing and he will not see it. He keeps the wand for the remainder of House Do'Urden. Drizzt does not know he is there.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch26-too-easy
+sources:
+- references/homeland/source/chapter-26#p33-p35
+- references/homeland/design/scenes/ch26-too-easy

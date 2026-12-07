@@ -1,0 +1,23 @@
+# Knowledge article. Nalfein's staff.
+id: references/homeland/knowledge/articles/nalfeins-staff
+type: article
+work: references/homeland/work
+subtype: artifact
+title: Nalfein's staff
+status: draft
+facts:
+- statement: Vierna says House Do'Urden holds a wizard's staff and has no wizard worthy to wield it. The staff was Nalfein's. It is promised to the Faceless One if he names the house that plots against Do'Urden. It is not handed over. Her clause that Nalfein died in the victory is not a death this chapter shows.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch18-eyes-and-ears
+  sources:
+  - references/homeland/source/chapter-18#p13-p16
+  - references/homeland/design/scenes/ch18-eyes-and-ears
+- statement: Alton wants that staff and wants to turn it on Malice. SiNafay closes the plan.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch18-never-ask-me-again
+  sources:
+  - references/homeland/source/chapter-18#p33
+  - references/homeland/source/chapter-18#p41
+  - references/homeland/design/scenes/ch18-never-ask-me-again

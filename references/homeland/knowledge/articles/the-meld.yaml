@@ -1,0 +1,33 @@
+# Knowledge article. The meld.
+id: references/homeland/knowledge/articles/the-meld
+type: article
+work: references/homeland/work
+subtype: magic
+title: The meld
+status: draft
+facts:
+- statement: Priestesses chant and touch a soldier's forehead, pairing Malice with Rizzen, Briza with Zaknafein, Maya with Nalfein, and Vierna with Dinin.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/the-report-and-the-meld
+  sources:
+  - references/homeland/source/chapter-01#p76
+  - references/homeland/design/scenes/the-report-and-the-meld
+- statement: Through it Vierna knows when Dinin is in position and later feels his elation. Maya knows when Nalfein dies. Zak hopes Briza feels his anxiety at the chapel door.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/the-knife-stayed
+  sources:
+  - references/homeland/source/chapter-02#p9
+  - references/homeland/source/chapter-02#p35
+  - references/homeland/source/chapter-02#p64-p65
+  - references/homeland/design/scenes/two-circles-of-eight
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: Vierna says she knows the sword in Nalfein's back because she and Dinin were melded. The act is too old to punish. This scene does not replay the meld or the death.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-it-never-happened
+  sources:
+  - references/homeland/source/chapter-14#p98-p110
+  - references/homeland/design/scenes/ch14-it-never-happened

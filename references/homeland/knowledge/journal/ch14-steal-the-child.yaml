@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch14-steal-the-child
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch14-steal-the-child
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He means to steal the child, not to fight. The patrol's noise forces the shout. He rides one horror down and drives both points through a crack into the brain. A claw opens his back to blood. He watches another end the screams. Rage braces both blades and lets the charger impale itself. The kills bring no relief. Damaged wording on the crying shape is not a second child.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-14#p22-p45
+  domain: characters
+- subject: references/homeland/knowledge/bios/monsters/hook-horror
+  fact: Five hold the bend. The child is dead. The monsters in the cul-de-sac are dead. One student is dead against the sentries. That student is not named.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-14#p22-p45
+  domain: world
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He and Berg'inyon come off the same ledge and help drop the last horror. The second patrol was close enough to use the ledge Drizzt used.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-14#p39-p45
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/berg-inyon
+  fact: He comes off the ledge with Dinin and helps drop the last hook horror. He is not the student who died on the sentries.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-14#p39-p45
+  domain: characters

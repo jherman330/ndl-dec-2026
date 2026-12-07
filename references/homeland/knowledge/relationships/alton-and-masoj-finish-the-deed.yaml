@@ -1,0 +1,16 @@
+# Relationship. The second chance is a door. Alton is the one who finishes.
+id: references/homeland/knowledge/relationships/alton-and-masoj-finish-the-deed
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/alton
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/characters/drizzt
+claim: SiNafay would no more give Masoj a second chance than she gave Alton. Masoj is not told. Alton is to follow him, keep him safe, and finish the deed of killing Drizzt, on his life. He beams. The kill is not done. Gelroos is not restated.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch24-finish-the-deed
+sources:
+- references/homeland/source/chapter-24#p123-p137
+- references/homeland/design/scenes/ch24-finish-the-deed

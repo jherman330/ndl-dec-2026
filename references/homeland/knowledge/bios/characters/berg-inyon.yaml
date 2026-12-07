@@ -1,0 +1,59 @@
+# Biography drawn from chapters 12 and 13. Berg'inyon of House Baenre.
+id: references/homeland/knowledge/bios/characters/berg-inyon
+type: bio
+work: references/homeland/work
+name: Berg'inyon of House Baenre
+kind: character
+status: draft
+motivation: He fights the melee as a son of House Baenre and does not concede until a pole is at his neck.
+abilities:
+- Two swords. The double-thrust low is the routine Drizzt knows best.
+limitations:
+- These scenes do not show him dead. A blue light is defeat, not a killing.
+facts:
+- statement: Hatch'net whispers the name Berg'inyon of House Baenre. He is the hardest opponent of the first melee, and the card calls him a son of the house. These scenes do not identify him with the unnamed Baenre son Malice mentioned before the Academy. He uses the double-thrust low. Drizzt kicks up between the hilts. A globe of darkness does not keep Drizzt out. Berg'inyon concedes with a pole at the exposed neck, sets the weapons down, and takes the blue light.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-it-is-our-way
+  sources:
+  - references/homeland/source/chapter-12#p96-p105
+  - references/homeland/design/scenes/ch12-it-is-our-way
+
+# Appended from chapter 13. Existing claims above are unchanged.
+- statement: Kelnozz, quieter because the Baenre bunk is yards away, consigns him to cooking in a low house. That is an insult, not a posted assignment. Kelnozz states him tenth. That place is the standing Kelnozz cites, not a house rank.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch13-who-was-left-standing
+  sources:
+  - references/homeland/source/chapter-13#p5-p13
+  - references/homeland/design/scenes/ch13-who-was-left-standing
+- statement: He is the other finalist of the second-year melee. Drizzt calls him into the open. He rushes from behind, trips a wire that was already set, and falls. The page does not show the setting. A pole at the throat, and he takes the blue light. He is not killed. Hatch'net names the other fighter the champion.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch13-so-i-have-learned
+  sources:
+  - references/homeland/source/chapter-13#p47-p59
+  - references/homeland/design/scenes/ch13-so-i-have-learned
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: He leads the other half of the ninth-year class under Dinin.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-practice-patrols
+  sources:
+  - references/homeland/source/chapter-14#p1-p4
+  - references/homeland/design/scenes/ch14-practice-patrols
+- statement: He comes off the same ledge with Dinin and helps drop the last hook horror.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-steal-the-child
+  sources:
+  - references/homeland/source/chapter-14#p39-p45
+  - references/homeland/design/scenes/ch14-steal-the-child
+- statement: He checks the body, is relieved, and laughs. It is not his house and not a princess. One student names House Barrison'del'armgo. That name is the guess. The emblem Hatch'net shows is a lesser house, and the house is not named. Berg'inyon is not the student who died.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-of-no-consequence
+  sources:
+  - references/homeland/source/chapter-14#p46-p55
+  - references/homeland/design/scenes/ch14-of-no-consequence

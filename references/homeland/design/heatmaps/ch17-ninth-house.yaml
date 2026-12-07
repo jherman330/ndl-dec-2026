@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 17 council. Presence, not quality.
+id: references/homeland/design/heatmaps/ch17-ninth-house
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch17-ninth-house
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-17#p33-p87
+    rationale: Summons, rank, the haul to his feet, and the patrol plan are distinct turns inside one kneeling. Argument dwells between them. The reader is in a council, not a chase.
+  - dimension: action_intensity
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-17#p69-p69
+    rationale: She heaves him up by the cloak and drops him. That is the only force. The rest is speech from the floor.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-17#p63-p82
+    rationale: An unnamed higher house, a blasphemous question, and a kill that must wait on her consent all oppose someone's want. The outcome presses as preparation, not as a blade already falling.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-17#p69-p86
+    rationale: Her fury opens into appetite, his horror at the Nalfein reference hides behind a hand, and Dinin's pleasure is leashed and fed. Several feelings share a long scene. None of them is the whole council.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-17#p68-p80
+    rationale: He still reaches for a peace the room calls foolish, and that reach revives Zak's hope. Dinin's assassination wish is bounded. Aims shift. Natures do not get replaced.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-17#p68-p81
+    rationale: The boy Zak just buried asks for a peace without battle, and the weapon master has to hide a smile. The same audience lets the reader see Malice cover an old disobedience and do nothing. Neither nature is overturned.
+  - dimension: worldbuilding
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-17#p51-p70
+    rationale: The side passage had grief, not a system, which is why the chapel's rules are a jump. Ninth rank, wars that usually start from below, conspiracy without action, and the formal house name change what the rumor is for.
+  - dimension: mystery_and_intrigue
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-17#p47-p62
+    rationale: Which house above them is frightened is the question the preparations serve. She has no name. The withholding organizes the patrol and does not organize every speech.
+  - dimension: stakes
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-17#p56-p83
+    rationale: The house may be removed by a greater rival, and the answer they prefer is a climb that leaves seven houses ahead. His foolishness is forgiven once. Station and a licensed death are both in the room.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p54-p69
+    rationale: Dinin's laugh at the rank and Zak's covered amusement are brief releases inside a kneeling. They do not lighten the dream of houses removed.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-17#p71-p87
+    rationale: A rumor becomes a recalled family and a patrol designed as a net, with the strike waiting on consent. The house enters its war preparation. The enemy is still unnamed.
+objective_metrics:
+  word_count: 1436
+  dialogue_ratio_estimate: 0.55
+  beat_count: 4

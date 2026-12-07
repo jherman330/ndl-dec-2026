@@ -1,0 +1,32 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/it-was-house
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/it-was-house
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/ginafae
+  fact: The smoke takes the face Alton knows as Matron Ginafae. She does not know him and remembers no child so ugly. The titles he presses wake her. She says she is not in Lloth's favor and demands release. She begins a house name. The page stops at "It was House-". The rest is not deciphered and is not filled in. Run-together spirit lines are not repaired into extra speech.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-07#p44-p52
+  domain: characters
+  before: Her tongue is taken as she starts a spell. Death is not shown.
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: A spelling on the page reads Masoi. The person is Masoj. His whisper in that stretch is damaged and is not repaired.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-07#p40
+  - references/homeland/source/chapter-07#p48
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: He calls the scarred face a disguise for moving in the city and taking revenge. He still has no house he can use.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-07#p40
+  - references/homeland/source/chapter-07#p49-p52
+  domain: knowledge
+  before: Masoj is his only tie to the outside, and the only one of them with a powerful family. For sixteen years he has let the contempt pass. He has no cleric. He has a surface wizard's tome from the Sorcere library and believes he has translated enough to try a spirit. The incantation is not spoken in this scene.

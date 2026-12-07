@@ -1,0 +1,30 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch11-extension-of-his-rage
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch11-extension-of-his-rage
+status: draft
+changes:
+- subject: references/homeland/knowledge/articles/drow-weapon
+  fact: The bare sword was forged by gray dwarves, traded to the city, and blessed by Lloth's clerics. A drow blade stays locked to killing while it holds an edge. In his hands it is an extension of his rage. A second problem is not named. A chopped legend is not a second story.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-11#p1-p5
+  domain: abilities
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He hopes Drizzt does not have a drow warrior's heart, and he concludes that either answer dooms the boy. The scene does not prove the doom. He draws the sister blade and walks toward Drizzt. The act he knows he must do stays unnamed.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-11#p6-p10
+  domain: characters
+  before: He asks for two more years and claims Drizzt is already better than half the Academy. She does not deny the skill and still says he goes. Drizzt has told him the farce. Zak calls the lessons treachery. He leaves with no plan he can say. In the corridor the screams of House DeVir's dying children return. They never reached the Academy. He thinks they may have been better off dead. The raid is not replayed.
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He does not hear the whisper. He is spinning attacks at a dummy. Zak wonders whether weapon-play will ever be play for him again.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-11#p6-p9
+  domain: characters
+  before: The account of the farce reached Zak from Drizzt, not from a confession in this room. The card does not invent a second version of the fight. The departure stands.

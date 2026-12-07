@@ -1,0 +1,61 @@
+# Knowledge article. The surface elves as the taught enemy.
+id: references/homeland/knowledge/articles/surface-elves
+type: article
+work: references/homeland/work
+subtype: culture
+title: Surface elves
+status: draft
+facts:
+- statement: From the first understood words, drow children are taught that surface elves explain whatever is wrong. Female supremacy stays the point the whip accents. The narration calls that enemy fabricated, and calls the trained hatred rarely rational.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/cry-for-a-faerie
+  sources:
+  - references/homeland/source/chapter-05#p32-p33
+  - references/homeland/design/scenes/cry-for-a-faerie
+- statement: When the fangs of Vierna's whip cut his back, Drizzt calls for a faerie's death.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/cry-for-a-faerie
+  sources:
+  - references/homeland/source/chapter-05#p33
+  - references/homeland/design/scenes/cry-for-a-faerie
+
+# Appended from chapter 12. Existing claims above are unchanged.
+- statement: Hatch'net teaches that the drow once walked the surface beside the pale elves, the faeries, thought them friends and kin, and were answered with slaughter and with swords and arrows when peace was asked. He leaves the surface to the faeries and the open fire. These paragraphs do not call the speech a lie.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch12-we-are-the-drow
+  sources:
+  - references/homeland/source/chapter-12#p19-p33
+  - references/homeland/design/scenes/ch12-we-are-the-drow
+- statement: Every day the hate runs at surface elves and at other surface peoples. The narration calls the outside horror a lie that, with a common heritage, keeps the students from being one another's only enemies. Drizzt does not say that word. The promise that they will soon believe it is a prediction, not a belief he has claimed.
+  confidence: inferred
+  stance: speculation
+  learned_in: references/homeland/design/scenes/ch12-edge-leaving-my-hands
+  sources:
+  - references/homeland/source/chapter-12#p34-p35
+  - references/homeland/design/scenes/ch12-edge-leaving-my-hands
+
+# Appended from chapters 22 and 25. Existing claims above are unchanged.
+- statement: Drizzt asks if the deep gnomes are as wicked as surface elves. Dinin hears a comparison of degree and answers Almost. The sarcasm, and the surface raid inside the question, do not land on him. The wickedness of the gnomes stays conditional on an If.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+  sources:
+  - references/homeland/source/chapter-22#p6-p13
+  - references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+- statement: Zak charges that Drizzt killed the girl child of the surface elves and cut her apart. This scene does not show that death.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch25-child-killer
+  sources:
+  - references/homeland/source/chapter-25#p33-p37
+  - references/homeland/design/scenes/ch25-child-killer
+- statement: At the sword point Drizzt swears the child lives, that he knocked her down only to spare her, and that he killed no elves that day. The mother's murder is his account and is not staged here.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch25-i-kill-drow
+  sources:
+  - references/homeland/source/chapter-25#p64-p69
+  - references/homeland/design/scenes/ch25-i-kill-drow

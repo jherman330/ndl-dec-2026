@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch29-where-is-zaknafein
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch29-where-is-zaknafein
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Dread presses the idea that Malice or the others harmed Zak. The notion seems illogical. The verb of that pressing is split as it i nagged and is not rejoined. The anteroom holds Malice, Briza, Vierna, Maya, Rizzen, and Dinin. Zak is the one not there. He says the business outside is completed and unnamed. He asks for Zak twice. He believes none of the personal mission. Zak would not have left without his weapons. A truth hovers, and he will not let it in. The chapter does not name that truth. No body is shown.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-29#p18-p39
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She is not scolding about the night outside. War makes him vulnerable, and the house cannot lose him. She stays Briza's whip because they need tact while Hun'ett is still to be defeated, with punishment available after. She says the weapon master is on a personal mission for the good of the house. That sentence is what Drizzt refuses.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-29#p24-p39
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/briza
+  fact: She shouts him back to Malice's question, snake whip on her belt, then recoils from his glare. The narration says she feels the same bitter chill Zaknafein cast over her earlier in the night. That earlier casting is not in this chapter. Malice stays the whip when it comes out the second time.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-29#p24-p39
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He is the one not in the anteroom. The mission is her sentence. The belt he left is why Drizzt does not believe it. His death is not shown. The chill Briza remembers is not staged here.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-29#p21-p39
+  domain: knowledge

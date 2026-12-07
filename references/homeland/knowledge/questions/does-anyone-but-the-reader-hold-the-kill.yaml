@@ -1,0 +1,12 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-anyone-but-the-reader-hold-the-kill
+type: question
+work: references/homeland/work
+status: draft
+text: Does anyone but the reader and the wizard hold the intention to kill Drizzt
+  with his own hand?
+events:
+- scene_id: references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch26-too-easy
+  state: resolved

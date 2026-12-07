@@ -1,0 +1,73 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch18-never-ask-me-again
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch18-never-ask-me-again
+status: draft
+beats:
+- id: references/homeland/design/beats/ch18-never-ask-me-again#1
+  order: 1
+  paragraph_start: 18
+  paragraph_end: 32
+  beat_type: reveal
+  function: Show SiNafay the hire, and show Alton that the Academy posting was a cover.
+  participants:
+  - Alton DeVir
+  - Matron SiNafay Hun'ett
+  action: She sits, disdainful of the scorched room. The resignations are old news. Vierna's visit is the new fact. SiNafay asks if Vierna suspects. He says the opposite. Do'Urden wants the spy it once used to assassinate him. She laughs from the belly at the irony. He had heard that the brother and sister were sent only to oversee the younger brother's schooling. She calls that an excellent cover, names them Malice's spies, and compliments the ambition. They suspect trouble now. Masoj is on patrol with Drizzt, and Dinin has been planted in the group. Alton thinks Masoj is in danger. She says no. Do'Urden does not know Hun'ett is the threat, or it would not have come to him. Malice knows the Faceless One as Gelroos of that house, and would not have approached a Hun'ett if she suspected the house. His terror is for the wrong identity. She laughs again.
+  information: Two of the house's spellings in this stretch are damaged and paraphrased as Hun'ett. The patrol with Masoj and the planted elder brother are her account.
+  emotional_change: His excitement meets her prior knowledge, then her laugh, then a flash of terror that she mocks.
+  tension_change: A report becomes proof that Do'Urden is still blind.
+  state_change: Hun'ett knows it has been asked to spy on itself.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch18-never-ask-me-again#2
+  order: 2
+  paragraph_start: 33
+  paragraph_end: 45
+  beat_type: decision
+  function: Refuse the clever implication and choose resignation.
+  participants:
+  - Alton DeVir
+  - Matron SiNafay Hun'ett
+  action: He wants to name another house, even Baenre, take the staff, and turn it on Malice at the right moment. She corrects the bare name to Matron Malice. Open enmity is not a license for a male's disrespect. She asks if he could hold the lie in front of Malice herself, not a lesser priestess, and what Malice would do to his body if the lie failed. He says he will take the risk. She asks what Hun'ett gains when the biggest lie, his true identity, comes out. He cannot refute her. She tells him to resign and return to House Hun'ett, inside her protection. He objects that the resignation itself implicates the house. She calls it the safest road. She will meet Malice in feigned anger, demand that Hun'ett be left out, and refuse permission to use one of her family as an informant. She smiles at the encounter. Anger and fear alone could imply a greater house, even a conspiracy. He has stopped hearing her. The phrase about not granting permission this time is the part he keeps.
+  information: The staff plan is closed. The complaint to Malice is planned and not yet performed.
+  emotional_change: Ambition goes crestfallen. Her pleasure in the scene she intends is separate from his dread.
+  tension_change: A bold deception is replaced by a retreat that still picks a fight.
+  state_change: He is ordered home. The false-house story will not be told.
+  related_beats:
+  - references/homeland/design/beats/ch18-never-ask-me-again#1
+  confidence: observed
+- id: references/homeland/design/beats/ch18-never-ask-me-again#3
+  order: 3
+  paragraph_start: 46
+  paragraph_end: 51
+  beat_type: confrontation
+  function: Punish the question that treats old politics as a personal wound.
+  participants:
+  - Alton DeVir
+  - Matron SiNafay Hun'ett
+  action: He asks, barely audible, whether Malice came to her. Thirty years ago, did she permit Gelroos Hun'ett to be the agent who finished House DeVir? Her smile vanishes. She throws the table, hauls him up by the robes, and tells him never to confuse personal feelings with politics, and never to ask her that again. She throws him to the floor and does not release the glare. One joined word in the question is paraphrased as the permission to become that agent.
+  information: The answer is not given. The violence is the ban.
+  emotional_change: A daring smallness meets open threat.
+  tension_change: The strategy talk becomes a hand on his robe.
+  state_change: The thirty-year question is forbidden.
+  related_beats:
+  - references/homeland/design/beats/ch18-never-ask-me-again#2
+  confidence: inferred
+- id: references/homeland/design/beats/ch18-never-ask-me-again#4
+  order: 4
+  paragraph_start: 52
+  paragraph_end: 52
+  beat_type: recognition
+  function: Let him see the rank she has always given him.
+  participants:
+  - Alton DeVir
+  action: He has known he was a pawn, the link she needs. The grudge against Do'Urden sometimes makes him forget the place. Looking up at her from the floor, he sees that he overstepped.
+  information: The recognition is his. She does not soften it.
+  emotional_change: The threat settles into a clear view of his rank.
+  tension_change: The assault is over. The lesson remains.
+  state_change: He is on the floor, and the evening's ambition is sized to a pawn.
+  related_beats:
+  - references/homeland/design/beats/ch18-never-ask-me-again#3
+  confidence: observed

@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/orphans-of-house-freth
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/orphans-of-house-freth
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-09#p101-p119
+    rationale: Arrival, accusation, adoption, and a private count of the leftovers. The reader gets one ceremony and a pause before the fire.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-09#p106-p106
+    rationale: A slap on the head. The destruction has not started. The reader is in a crowd.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-09#p103-p118
+    rationale: A house is already sentenced, and the living are being sorted. Zak's whisper opposes the piety while Briza is listening.
+  - dimension: emotional_intensity
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p112-p118
+    rationale: Disgruntled whispers, her caution about Lloth, and her appetite for troops. Feeling is present and shares the scene with the procedure.
+  - dimension: character_development
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p104-p107
+    rationale: Zak gets the true sentence in under a joke. Drizzt lets the smile stop a protest. A small confirmation of how they stand.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-09#p103-p111
+    rationale: Zak's two whispers give one new reading of the piety, and Baenre's adoption shows the verdict as a distribution. The reader hears the true sentence and watches it change nothing.
+  - dimension: worldbuilding
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-09#p102-p119
+    rationale: A thousand nobles, eight ruling matrons, the schools as a ring, the adoption of nobles, and the auction of common soldiers. The reader learns how a failed house is processed. The guilty name's earlier spelling is unstable and is not treated as a second house.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p104-p105
+    rationale: The whisper that the goddess is angry only because they failed is the interesting clause, and the ceremony talks over it. One idea is planted.
+  - dimension: stakes
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-09#p108-p118
+    rationale: A house condemned, three nobles absorbed, and Baenre's size against Lloth's possible exception. Station and survival are on the table before the fire starts.
+  - dimension: humor_and_levity
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-09#p105-p107
+    rationale: Rehearsed, then the slap that pretends Drizzt was the one talking. One distinct lighter beat inside the condemnation.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-09#p104-p111
+    rationale: The night's raid has a victim, a culprit, and a matron who gained clerics. The reader reaches the sentence and not yet the stroke.
+objective_metrics:
+  word_count: 472
+  dialogue_ratio_estimate: 0.35
+  beat_count: 3

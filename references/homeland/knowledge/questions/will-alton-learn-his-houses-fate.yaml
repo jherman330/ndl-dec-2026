@@ -9,3 +9,21 @@ events:
   state: introduced
 - scene_id: references/homeland/design/scenes/the-report-and-the-meld
   state: reinforced
+- scene_id: references/homeland/design/scenes/alton-is-summoned
+  state: reinforced
+- scene_id: references/homeland/design/scenes/house-devir-is-no-more
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/the-hunett-bargain
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/get-the-acid
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/no-cleric-at-my-call
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/it-was-house
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/seven-centuries-of-searching
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/gelroos-hunett
+  state: reinforced
+- scene_id: references/homeland/design/scenes/house-do-urden
+  state: resolved

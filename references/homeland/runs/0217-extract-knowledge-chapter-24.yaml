@@ -1,0 +1,57 @@
+# Checkpoint for Chapter 24 knowledge.
+id: references/homeland/runs/0217-extract-knowledge-chapter-24
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-24
+status: completed
+inputs:
+  - references/homeland/source/chapter-24
+  - references/homeland/design/scenes/ch24-eight-drow-dead
+  - references/homeland/design/scenes/ch24-already-known
+  - references/homeland/design/scenes/ch24-i-do-not-enjoy-being-embarrassed
+  - references/homeland/design/scenes/ch24-on-your-life
+  - references/homeland/design/scenes/ch24-the-gym-awaits
+  - references/homeland/design/scenes/ch24-it-is-our-way
+  - references/homeland/design/scenes/ch24-before-the-tenth-cycle
+  - references/homeland/design/scenes/ch24-finish-the-deed
+  - references/homeland/design/scenes/ch24-house-hunett
+outputs:
+  - references/homeland/knowledge/bios/characters/briza
+  - references/homeland/knowledge/bios/characters/malice
+  - references/homeland/knowledge/bios/characters/vierna
+  - references/homeland/knowledge/bios/characters/maya
+  - references/homeland/knowledge/bios/characters/zaknafein
+  - references/homeland/knowledge/bios/characters/dinin
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/rizzen
+  - references/homeland/knowledge/bios/characters/nalfein
+  - references/homeland/knowledge/bios/characters/sinafay-hunett
+  - references/homeland/knowledge/bios/characters/masoj-hunett
+  - references/homeland/knowledge/bios/characters/alton
+  - references/homeland/knowledge/bios/monsters/yochlol
+  - references/homeland/knowledge/bios/monsters/earth-elemental
+  - references/homeland/knowledge/factions/house-do-urden
+  - references/homeland/knowledge/factions/house-hunett
+  - references/homeland/knowledge/articles/lloth
+  - references/homeland/knowledge/articles/deep-gnomes
+  - references/homeland/knowledge/locations/menzoberranzan
+  - references/homeland/knowledge/relationships/zaknafein-and-dinin-on-your-life
+  - references/homeland/knowledge/relationships/zaknafein-and-drizzt-the-gym
+  - references/homeland/knowledge/relationships/briza-and-rizzen-it-is-our-way
+  - references/homeland/knowledge/relationships/rizzen-and-drizzt-the-non-denial
+  - references/homeland/knowledge/relationships/sinafay-and-masoj-the-tenth-cycle
+  - references/homeland/knowledge/relationships/alton-and-masoj-finish-the-deed
+  - references/homeland/knowledge/relationships/hunett-and-do-urden-the-enemy
+  - references/homeland/knowledge/journal/ch24-eight-drow-dead
+  - references/homeland/knowledge/journal/ch24-already-known
+  - references/homeland/knowledge/journal/ch24-i-do-not-enjoy-being-embarrassed
+  - references/homeland/knowledge/journal/ch24-on-your-life
+  - references/homeland/knowledge/journal/ch24-the-gym-awaits
+  - references/homeland/knowledge/journal/ch24-it-is-our-way
+  - references/homeland/knowledge/journal/ch24-before-the-tenth-cycle
+  - references/homeland/knowledge/journal/ch24-finish-the-deed
+  - references/homeland/knowledge/journal/ch24-house-hunett
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

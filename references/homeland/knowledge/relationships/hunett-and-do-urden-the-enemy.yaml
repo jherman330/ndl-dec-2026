@@ -1,0 +1,15 @@
+# Relationship. The chapel names the enemy. The rank is not a charter.
+id: references/homeland/knowledge/relationships/hunett-and-do-urden-the-enemy
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/factions/house-hunett
+- references/homeland/knowledge/factions/house-do-urden
+claim: Malice says House Hun'ett is the enemy, on Drizzt's tale that Masoj's lightning was meant for him. Briza calls it the Fifth House under Matron SiNafay. That rank is her identification, not a settled charter. Scouts are sent to count the house. A communion is ordered on SiNafay's standing. The battle is not joined. Gelroos is not restated.
+confidence: inferred
+stance: belief
+learned_in: references/homeland/design/scenes/ch24-house-hunett
+sources:
+- references/homeland/source/chapter-24#p146-p171
+- references/homeland/design/scenes/ch24-house-hunett

@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch28-the-broken-wand
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch28-the-broken-wand
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He draws both scimitars. He has not fought a wizard before, let alone two. Guenhwyvar's return breaks Masoj's spell. The man he barrels into is an image. The real Masoj, thirty feet behind it, hits him with missiles of energy. A fall reopens the shoulder. The bolts tear his side and a leg. He judges the wounds not serious. The blast knocks him down. He is not dead.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-28#p40-p57
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: The cat takes a lightning bolt in the chest and still knocks him off the mound. He is face down in his own blood, between the melted holes that were his eyes. The wand has snapped. He fits the pieces, protests that the glowing ends cannot do what they are doing, and the wand explodes as the cat leaps. A ball of fire goes into the night. Whether he is dead is not settled by the blast alone. The pieces are not yet on the page.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-28#p42-p57
+  domain: characters
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: The cat returns in smoke without a new command spoken here, takes the bolt, and slams Alton off the mound. It leaps as the broken wand explodes. Whether the cat is inside the fire is not stated.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-28#p42-p57
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: His cast breaks when the cat returns. The image takes the charge. The missiles find Drizzt. He waits with a dagger and a smile, and the reason for the smile is not given. The blast knocks him down. He is not dead in this scene.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-28#p42-p57
+  domain: characters

@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/how-much-of-the-lightning-must-masoj-explain
+type: question
+work: references/homeland/work
+status: draft
+text: How much of the lightning and the gate will Masoj still have to explain, now
+  that a blade's cut has been noticed and dropped?
+events:
+- scene_id: references/homeland/design/scenes/ch23-the-gnomes-took-him
+  state: introduced

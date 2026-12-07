@@ -1,0 +1,15 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/did-the-goddess-notice-the-spared-child
+type: question
+work: references/homeland/work
+status: draft
+text: Did the goddess notice the spared child at all?
+events:
+- scene_id: references/homeland/design/scenes/ch25-not-forgiven
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch25-so-now-we-know
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch27-lloth-knew
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch29-you-killed-him
+  state: resolved

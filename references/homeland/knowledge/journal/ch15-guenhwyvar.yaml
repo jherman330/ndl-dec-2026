@@ -1,0 +1,44 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch15-guenhwyvar
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch15-guenhwyvar
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: The master Drizzt knows as the Faceless One is Alton in this room. Gelroos is not restated. Praise becomes two lightning bolts. Drizzt dives before the first discharge and comes up armed and unhit. Alton decides the revenge will wait no longer on SiNafay and is about to speak the truth. The truth is not said. A damaged letter in the sword sentence stays the tact already on the page, and no second claim is taken from it.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-15#p19-p36
+  domain: characters
+  before: Eighth after the grand melee is, he says, a fine achievement. He promises Drizzt will never live to claim the prowess and names him the first target so the death will hurt Matron Malice. This scene's color for the eyes is purple. He has waited two decades, a round figure in his mouth, not a count of Drizzt's age. The acid-torn chin is a result. The application is not on the page. He asks for the plan and does not strike. The death is not done.
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: A huge black panther knocks Alton flat and pins him, then pauses to consider Drizzt. Masoj calls the cat off, names it his pet, and dismisses the body into an onyx statuette, back to its own plane. The figurine calls Guenhwyvar back. They play and spar for hours. This is not a second panther.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-15#p37-p56
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He knows the lesson is a lie and cannot find the motives. He lets the question go because he wants the cat. By the end he has put the meeting behind him. The closing word for the master is corrupted. The person he is done thinking about is the Faceless One. That word is not repaired.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-15#p37-p56
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He stops the attack the scout was forbidden to allow, covers it as a display of an obsessed wizard's weakness, and spends the rest of the scene on the cat. He is grateful the cat can smooth what Alton did.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-15#p37-p56
+  domain: characters
+- subject: references/homeland/knowledge/articles/onyx-figurine
+  fact: The onyx statuette dismisses Guenhwyvar back to its own plane and calls the panther back. This scene names the cat. The earlier pages that withheld the name are not rewritten.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-15#p37-p56
+  domain: abilities
+  before: Masoj's hand is on the onyx hunting cat from the day the Faceless One's identity was assumed. He has used it sparingly, unsure of the limits. This chapter does not name the cat.

@@ -1,0 +1,22 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/your-home
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/your-home
+status: draft
+changes:
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: The training hall is the southernmost room. Zak locks the way they entered. The east door leads toward the balcony. The south door is his chamber. The other door is the tactics room, by invitation only, and that day is years off. He says the hall is home.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-06#p69-p72
+  domain: locations
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He says Zak pulled him from his mother. He wakes about twenty minutes later and does not remember a blow. Zak names it as a parry he failed. A modifier on the later fist is damaged and is not repaired. Drizzt growls "Secondboy," then concedes that secondboys can be children.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-06#p74-p97
+  domain: characters
+  before: He has never been told a profession or the name Sorcere until this room. He catches ten coins on the attempt the room is watching. Zak says he needed a dozen tries for ten.

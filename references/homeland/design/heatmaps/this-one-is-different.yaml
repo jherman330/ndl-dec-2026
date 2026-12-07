@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/this-one-is-different
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/this-one-is-different
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-06#p101-p112
+    rationale: The rack is a wonder, the chamber is a question, and the dream is a jerk awake. The reader gets one turn after a dwell on the smile.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-06#p103-p110
+    rationale: He swings a halberd and falls. The violence that matters is remembered, the DeVir children, and it is not happening in the room.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-06#p104-p112
+    rationale: A want, to believe the boy can be trained and still be different, is opposed by the memory of what training produced. The pressure is private and unfinished.
+  - dimension: emotional_intensity
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-06#p104-p112
+    rationale: Delight, revulsion, and the sweat of the dream. The reader’s attention stays on what the smile costs him, through the last line.
+  - dimension: character_development
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-06#p108-p112
+    rationale: He decides the boy is different and that he has to believe it. The reader sees the next years of teaching pledged against the dream.
+  - dimension: character_revelation
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-06#p104-p112
+    rationale: The chuckle opens the duty. He will train the smile into a killer, a sword through a living heart revolts him, and the dream returns the DeVir children under swords he trained. The belief that this one is different is a plea, not a proof.
+  - dimension: worldbuilding
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-06#p99-p106
+    rationale: A house rack and a shaded globe. The thousand students and the four centuries deepen a duty the reader has already watched him hate.
+  - dimension: mystery_and_intrigue
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-06#p106-p108
+    rationale: Are all drow children like this, and is the cause his blood or the wean-mother. The scene asks both and answers neither.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-06#p104-p110
+    rationale: A killer’s training against a smile, with the dead children as the evidence that the training works. The cost is enormous and not in this hour.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-06#p103-p104
+    rationale: One chuckle at a fall, and it turns at once. The reader is not left with the joke.
+  - dimension: narrative_progression
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-06#p104-p112
+    rationale: The training is accepted and indicted in the same hour. The reader enters the moral problem that the coin test did not have.
+objective_metrics:
+  word_count: 648
+  dialogue_ratio_estimate: 0.18
+  beat_count: 4

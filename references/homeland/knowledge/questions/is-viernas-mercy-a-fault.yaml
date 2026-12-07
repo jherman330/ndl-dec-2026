@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-viernas-mercy-a-fault
+type: question
+work: references/homeland/work
+status: draft
+text: Is Vierna's mercy a fault Malice means to punish, or a method she will simply
+  replace?
+events:
+- scene_id: references/homeland/design/scenes/ch16-to-become-a-drider
+  state: partially_answered

@@ -1,0 +1,21 @@
+# Biography drawn from chapter 4. Gomph Baenre.
+id: references/homeland/knowledge/bios/characters/gomph
+type: bio
+work: references/homeland/work
+name: Gomph Baenre
+kind: character
+status: draft
+motivation: He is the wizard Baenre wishes she had at her side more often.
+abilities:
+- Archmage of Menzoberranzan.
+- Principal wizard of House Baenre.
+limitations:
+- He is often away on Narbondel or other tasks. He is not in the chapel.
+facts:
+- statement: Baenre credits him with the chapel image that shifts between a spider and a drow woman. She calls him her principal wizard. He has been appointed Archmage of Menzoberranzan and seems always at work on Narbondel. Malice already knew that Baenre's son was the city's chief wizard.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/methil-in-the-chapel
+  sources:
+  - references/homeland/source/chapter-04#p31-p34
+  - references/homeland/design/scenes/methil-in-the-chapel

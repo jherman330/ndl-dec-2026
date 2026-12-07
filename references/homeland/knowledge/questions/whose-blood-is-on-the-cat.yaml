@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/whose-blood-is-on-the-cat
+type: question
+work: references/homeland/work
+status: draft
+text: Whose blood is on the cat?
+events:
+- scene_id: references/homeland/design/scenes/ch28-do-as-i-bid
+  state: introduced

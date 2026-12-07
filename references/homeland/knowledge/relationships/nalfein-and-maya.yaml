@@ -1,0 +1,16 @@
+# Relationship established in chapters 1 and 2.
+id: references/homeland/knowledge/relationships/nalfein-and-maya
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/nalfein
+- references/homeland/knowledge/bios/characters/maya
+claim: The meld ties her to him until it breaks at his death, which is how she knows.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/the-knife-stayed
+sources:
+- references/homeland/source/chapter-01#p76
+- references/homeland/source/chapter-02#p64
+- references/homeland/design/scenes/the-report-and-the-meld

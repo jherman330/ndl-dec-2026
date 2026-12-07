@@ -1,0 +1,22 @@
+# Checkpoint for chapter-09 / score-scene.
+id: references/homeland/runs/0035-score-scene-chapter-09
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-09
+status: completed
+inputs:
+  - references/homeland/source/chapter-09
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/onlookers-not-witnesses
+  - references/homeland/design/heatmaps/gelroos-hunett
+  - references/homeland/design/heatmaps/house-do-urden
+  - references/homeland/design/heatmaps/eyes-in-the-academy
+  - references/homeland/design/heatmaps/nineteen-years-inside
+  - references/homeland/design/heatmaps/half-of-these-carts
+  - references/homeland/design/heatmaps/orphans-of-house-freth
+  - references/homeland/design/heatmaps/drow-justice
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

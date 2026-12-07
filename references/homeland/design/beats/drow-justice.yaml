@@ -1,0 +1,57 @@
+# Beats for one scene.
+id: references/homeland/design/beats/drow-justice
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/drow-justice
+status: draft
+beats:
+- id: references/homeland/design/beats/drow-justice#1
+  order: 1
+  paragraph_start: 120
+  paragraph_end: 125
+  beat_type: confrontation
+  function: Loose the schools and the gates.
+  participants:
+  - Matron Baenre
+  - Drizzt Do'Urden
+  action: She tells the house they have broken the laws, been caught, and brought the doom, whether they fight or not. Her hand sets the Academy moving. Eight braziers roar. High priestesses open gates. Drizzt watches, hoping for a glimpse of Dinin or Vierna. Many-armed things step through, and even the nearest priestesses back away. At Baenre's signal they descend. Wards burst and barely matter. Sorcere hammers the top of the house. Melee-Magthere covers the windows. The doors break. Lightning and thunder follow.
+  information: The creatures accept the work gladly. The gate is called feeble. Damaged bits of the proclamation and of his staring are paraphrased.
+  emotional_change: Mesmerized attention. The crowd's pleasure is still available.
+  tension_change: A sentence becomes a siege.
+  state_change: The assault is general. The house has not yet screamed in his hearing.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/drow-justice#2
+  order: 2
+  paragraph_start: 126
+  paragraph_end: 129
+  beat_type: reversal
+  function: Replace awe with the screams and one body.
+  participants:
+  - Drizzt Do'Urden
+  - Zaknafein Do'Urden
+  action: Zak's smile goes. Drizzt is awed. The first screams are so agonized that they take whatever macabre pleasure he had. He spins Zak toward him and begs an explanation. A son flees a ten-armed monster onto a high balcony. A dozen quarrels hit him at once. Three lightning bolts lift him and drop him. As the scorched body tips outward, a clawed hand pulls it back in to be devoured.
+  information: The pleasure is specified as macabre and as already failing. The corpse does not get to fall.
+  emotional_change: Awe breaks. The need for an explanation is physical. He grabs the shoulder.
+  tension_change: A spectacle becomes a particular death.
+  state_change: He has seen a named kind of end, a son of the house, and has asked for a meaning.
+  related_beats:
+  - references/homeland/design/beats/drow-justice#1
+  confidence: observed
+- id: references/homeland/design/beats/drow-justice#3
+  order: 3
+  paragraph_start: 130
+  paragraph_end: 132
+  beat_type: payoff
+  function: Name the hour and take him home blind to the city.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  action: Zak says, coldly, that this is drow justice. He offers no consolation. He wants the brutality to stay for the rest of the boy's life. The siege runs more than an hour. The creatures are sent back through the braziers. The Academy marches to Tier Breche. The house is molten stone, glowing and lifeless. Drizzt watches it all, horrified and too afraid of the consequences to run. On the return he does not notice the artistry he stared at that morning.
+  information: The label is Zak's, and it is withheld as comfort on purpose. The hour's length is stated.
+  emotional_change: A plea meets coldness. Horror stays, and so does the fear of leaving.
+  tension_change: The fight ends. The walk home is empty of the wonder that brought him out.
+  state_change: Teken'duis is gone. He has stayed and seen it.
+  related_beats:
+  - references/homeland/design/beats/drow-justice#2
+  confidence: observed

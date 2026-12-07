@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/gelroos-hunett
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/gelroos-hunett
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-09#p15-p42
+    rationale: Greeting, spell, confession, counter-confession, adoption. The reader gets a chain of turns, with her size and the whip as the dwell.
+  - dimension: action_intensity
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-09#p25-p34
+    rationale: A spell and a whip drawn, no blow. The reader is in an interrogation.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-09#p23-p41
+    rationale: The wrong name, a detection, and the whip. The reader feels a death sentence occupying the room until she rewrites it as a job.
+  - dimension: emotional_intensity
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-09#p22-p42
+    rationale: Sickness, doom, a son's damned bones, and a breath he can barely take. Feeling tracks each reversal.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-09#p34-p42
+    rationale: Masoj claims the murder and waits to hear if that was the lesson. Alton's life is redefined for him. The reader sees a use replace a man.
+  - dimension: character_revelation
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-09#p34-p42
+    rationale: Masoj's crossbow becomes a brother's murder, and the mother's smile files that murder as the correct lesson. The reader has to rebuild both of them around that approval.
+  - dimension: worldbuilding
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-09#p17-p37
+    rationale: Her size, the poison whip, fifth house, and the brother who would have barred Sorcere. Enough new structure to make the adoption make sense.
+  - dimension: mystery_and_intrigue
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-09#p19-p35
+    rationale: Who is wearing Gelroos, and who killed him. The scene withholds both until the spell and the crossbow speech, and the reader is driven by that wait.
+  - dimension: stakes
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-09#p28-p42
+    rationale: His life and the fraud are immediate. Identity is rewritten in the same breath that spares him.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p37-p38
+    rationale: He damns his brother's bones, and she smiles at a useful murder. The lightness is bitter and brief.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-09#p34-p42
+    rationale: The mask gets a true name and a new owner. The reader leaves the private fraud and enters Hun'ett's service.
+objective_metrics:
+  word_count: 807
+  dialogue_ratio_estimate: 0.4
+  beat_count: 3

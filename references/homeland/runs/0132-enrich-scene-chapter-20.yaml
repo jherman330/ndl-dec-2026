@@ -1,0 +1,18 @@
+# Checkpoint for the Chapter 20 reader fields.
+id: references/homeland/runs/0132-enrich-scene-chapter-20
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-20
+status: completed
+inputs:
+  - references/homeland/source/chapter-20
+outputs:
+  - references/homeland/design/scenes/ch20-half-a-cycle
+  - references/homeland/design/scenes/ch20-under-the-stars
+  - references/homeland/design/scenes/ch20-unlike-the-stories
+  - references/homeland/design/scenes/ch20-sparkling-eyes
+  - references/homeland/design/scenes/ch20-a-thousand-suns
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: none
+next_action: Read the enrichment challenges before extracting knowledge.

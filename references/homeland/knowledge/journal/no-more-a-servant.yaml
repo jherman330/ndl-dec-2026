@@ -1,0 +1,29 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/no-more-a-servant
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/no-more-a-servant
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Malice names sixteen years. He holds no plan of revenge against Briza. Fear of striking a female is the trained limit. A line about his feet is broken and is not repaired.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-06#p1-p8
+  domain: characters
+  before: When the fangs of Vierna's whip cut his back, he calls for a faerie's death. The narration adds that this hatred is rarely rational.
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She says the page prince years are over and he is secondboy. The rest of that privilege sentence is cut off and is not filled in. His gaze falls. She strikes him to the floor, forbids the servant act, and promises needles in his purple eyes.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-06#p14-p20
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He keeps his eyes on hers through the fall and does not blink. In the six years since Vierna put him into general service, he believes she would enjoy the needles. A word in that enjoyment sentence is broken and is not repaired.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-06#p16-p21
+  domain: knowledge

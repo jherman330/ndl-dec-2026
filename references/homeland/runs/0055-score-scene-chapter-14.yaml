@@ -1,0 +1,19 @@
+# Checkpoint for chapter-14 / score-scene.
+id: references/homeland/runs/0055-score-scene-chapter-14
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-14
+status: completed
+inputs:
+  - references/homeland/source/chapter-14
+  - schemas/rubrics/fantasy.v1.yaml
+outputs:
+  - references/homeland/design/heatmaps/ch14-practice-patrols
+  - references/homeland/design/heatmaps/ch14-steal-the-child
+  - references/homeland/design/heatmaps/ch14-of-no-consequence
+  - references/homeland/design/heatmaps/ch14-learn-your-place
+  - references/homeland/design/heatmaps/ch14-it-never-happened
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

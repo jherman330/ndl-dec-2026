@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch22-summoning-stone
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch22-summoning-stone
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He drops a globe of darkness, dives between the guards, and meets about a dozen gnomes. One chops a pick at his shoulder. He could kill with the other scimitar. Doubts and memories send a kick to the belly instead. The gnome sprawls and is alive. He stays with the waking floor while the patrol roars past. He fights the elemental and believes he is alone. He shouts the cat's name in elation and, hearing Masoj, cries for the wizard to do something.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-22#p37-p59
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/belwar
+  fact: He reads the moment as the young drow dispatching one of his finest and spends the emerald. The reader has the kick. His sentence has a dispatch. He does not recognize a spare.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-22#p42-p46
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/monsters/earth-elemental
+  fact: Living stone rises, fifteen feet tall and seven wide. Enchanted blades can chip it. Living gnomes flee and drow pursue. Cat and monster sink into the stone. Whether the cat survives is not answered.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-22#p42-p59
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He screams Elemental, with the cat at his side and a spellbook in his hands, mumbles, and vanishes from Drizzt's sight. He is still in the same spot, invisible, holding his next spell, hoping the elemental will destroy Drizzt, and he decides to let the gnomish power do that work. He will not launch magic, at Drizzt or at the elemental, with the cat in the way. No blast is cast yet.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-22#p46-p59
+  domain: knowledge

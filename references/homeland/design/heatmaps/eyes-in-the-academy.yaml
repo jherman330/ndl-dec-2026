@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/eyes-in-the-academy
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/eyes-in-the-academy
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-09#p57-p82
+    rationale: A walk, a policy, an assignment, and a memory of erased houses. The reader advances through a briefing with one refusal, the kill postponed.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-09#p57-p80
+    rationale: They walk and talk. The raid she remembers is not this scene's fight.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-09#p75-p82
+    rationale: A want to remove Do'Urden is opposed by the cost of being seen to try. The morning's failed house is the pressure she puts on her own plan.
+  - dimension: emotional_intensity
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p74-p79
+    rationale: His eagerness to kill, then her cool disposal of Alton. One feeling each, and the briefing stays colder than the plea she just left.
+  - dimension: character_development
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p76-p79
+    rationale: He accepts "not yet." She confirms a risk she had already chosen. The reader sees orders, not a new nature.
+  - dimension: character_revelation
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-09#p62-p79
+    rationale: The briefing gives a new reading of SiNafay's patience, of Masoj as a student of the boy rather than his killer, and of Alton as a mask she can drop. The reader leaves holding the plan.
+  - dimension: worldbuilding
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-09#p64-p75
+    rationale: The rise from a scene that only named a house is this map. Whispered accusation, the formal house name, priestesses, her soldier figure, and the erasure of failed aggressors. Teaching that structure is the scene's main work. Her "more than three hundred fifty" is kept as her figure.
+  - dimension: mystery_and_intrigue
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p66-p77
+    rationale: When the strike comes, and whether the council will look away. The reader is given a plan and denied the hour.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-09#p78-p82
+    rationale: A covert war, an expendable imposter, and a boy to be studied. Failure, in her memory, erases a house so thoroughly the name is forbidden.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p58-p60
+    rationale: A resourceful buffoon, and an eyebrow that will not grow. Thin, and gone once the hierarchy starts.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-09#p68-p77
+    rationale: Hun'ett's policy and Masoj's assignment put Drizzt on a list. The reader enters a second house's plot against the training.
+objective_metrics:
+  word_count: 892
+  dialogue_ratio_estimate: 0.48
+  beat_count: 3

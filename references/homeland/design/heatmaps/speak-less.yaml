@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/speak-less
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/speak-less
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-08#p107-p109
+    rationale: Three lines. The reader is stopped by a sentence that does not finish.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-08#p107-p109
+    rationale: A glance and a shake of the head. The fight is already over.
+  - dimension: dramatic_tension
+    value: 4
+    confidence: low
+    locator: references/homeland/source/chapter-08#p108-p109
+    rationale: A vile look opposes the advice. The pressure is real and too short to build.
+  - dimension: emotional_intensity
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p108-p108
+    rationale: Disgust is the one feeling the file completes. It changes the moment and has no answer.
+  - dimension: character_development
+    value: 3
+    confidence: low
+    locator: references/homeland/source/chapter-08#p109-p109
+    rationale: A repair seems to start. The reader cannot see what they have become, because the predicate is missing.
+  - dimension: character_revelation
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p107-p109
+    rationale: The missing predicate withholds the name. What the reader does get is the vile glance. The advice about the jaw lands on a look that does not forgive it.
+  - dimension: worldbuilding
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-08#p107-p109
+    rationale: The drop from the Academy map is the change. These lines teach nothing about the world. They are a jaw and a fragment.
+  - dimension: mystery_and_intrigue
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p109-p109
+    rationale: The unfinished sentence is the open question. Withholding here is damage in the file, and it still leaves the reader without the predicate.
+  - dimension: stakes
+    value: 3
+    confidence: low
+    locator: references/homeland/source/chapter-08#p107-p108
+    rationale: The drop from tongue and station is the change. A jaw and a look are personal and small on the page, because the consequence is not written out.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-08#p107-p109
+    rationale: No play.
+  - dimension: narrative_progression
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-08#p109-p109
+    rationale: The drop from the political phase is the change. The plot does not advance. A relationship beat starts and the file ends.
+objective_metrics:
+  word_count: 33
+  dialogue_ratio_estimate: 0.45
+  beat_count: 1

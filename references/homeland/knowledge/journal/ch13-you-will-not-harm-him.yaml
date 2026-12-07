@@ -1,0 +1,38 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch13-you-will-not-harm-him
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch13-you-will-not-harm-him
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: Eighth after the grand melee is, he says, a fine achievement. He promises Drizzt will never live to claim the prowess and names him the first target so the death will hurt Matron Malice. This scene's color for the eyes is purple. He has waited two decades, a round figure in his mouth, not a count of Drizzt's age. The acid-torn chin is a result. The application is not on the page. He asks for the plan and does not strike. The death is not done.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-13#p20-p30
+  domain: characters
+  before: He has sat against the mushroom every day for a week. The brothers do not see him. He names Daermon N'a'shezbaernon, which he calls the Ninth House, as the house that murdered his matron and the rest of House DeVir except himself. The ninth is that naming, not a new charter. Twenty years is this page's figure. SiNafay ended the search. The rage has not diminished. No plan is chosen. This scene does not show those deaths.
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He has seen Drizzt and heard of the weapons. He will be careful. He forbids the harm and the approach. The untagged line is read as his. SiNafay put the handling on his shoulders. He withholds the plan. He says Do'Urden's growing power threatens the great houses, points at DeVir's trail-less fall, and stops before a next victim is named. A letter-short printing of the house is still Hun'ett. Imposter is the threat, not a completed disguise. Gelroos is not restated.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-13#p20-p34
+  domain: characters
+  before: He asks if he should kill the boy. Not yet. He is to learn the motive of every move and be ready. The eyebrow that never grew back is still missing.
+- subject: references/homeland/knowledge/bios/characters/sinafay-hunett
+  fact: Masoj says her plans will bring the revenge Alton desires, and that she did not forbid the telling. He also holds that she would have told Alton herself if she wanted him to know. The plan is not said. Disobedience would let her expose Alton and take every punishment the ruling council allows. That exposure is not carried out.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-13#p28-p34
+  domain: knowledge
+  before: He names her, his adopted matron, as the one who ended the quest. What she kept back is not said on this page. Gelroos is not restated.
+- subject: references/homeland/knowledge/locations/tier-breche
+  fact: They are in the highest chamber of Alton's quarters. Younger students of Sorcere are repairing the blasted room. Scorch remains from Alton's fireball, which is not replayed.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-13#p20-p24
+  domain: locations

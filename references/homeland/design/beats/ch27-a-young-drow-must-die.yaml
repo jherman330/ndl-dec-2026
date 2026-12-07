@@ -1,0 +1,96 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch27-a-young-drow-must-die
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch27-a-young-drow-must-die
+status: draft
+beats:
+- id: references/homeland/design/beats/ch27-a-young-drow-must-die#1
+  order: 1
+  paragraph_start: 42
+  paragraph_end: 45
+  beat_type: setup
+  function: Take the punishment out of his hands.
+  participants:
+  - Briza
+  - Zaknafein Do'Urden
+  - Matron Malice
+  action: Briza says the secondboy must be punished. He hears another rehearsed interruption and wonders how many times she and Malice practiced the encounter. He asks whether he is the one to punish the boy, and refuses to whip him. That is not his place. Malice says the punishment is none of his concern.
+  information: The whip he refuses is the one he would have been asked to use on Drizzt. She separates him from the sentence before she tells him why he was woken.
+  emotional_change: Trapped agreement hardens into a refusal of one role.
+  tension_change: The practiced script moves past him.
+  state_change: He will not be the one who whips Drizzt. The punishment remains hers to name.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch27-a-young-drow-must-die#2
+  order: 2
+  paragraph_start: 46
+  paragraph_end: 49
+  beat_type: reveal
+  function: Show him the gym was the evidence.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice
+  - Briza
+  - Drizzt Do'Urden
+  action: He asks why his sleep was disturbed, trying to detach himself from the boy's predicament, more for Drizzt's sake than his own. She says she thought he would wish to know. She adds that he and Drizzt became close that day in the gym, father and son. He realizes she saw. Probably Briza saw as well. His head drops as he understands that he unwittingly played a part in the predicament.
+  information: The gym meeting is the reason he was summoned. His conclusion is that the closeness was watched, and that his own conduct there helped condemn the boy.
+  emotional_change: Detachment collapses into guilt.
+  tension_change: A private fatherhood becomes evidence in the trial.
+  state_change: He knows the day's meeting was seen. He counts himself among the causes.
+  related_beats:
+  - references/homeland/design/beats/ch27-a-young-drow-must-die#1
+  confidence: observed
+- id: references/homeland/design/beats/ch27-a-young-drow-must-die#3
+  order: 3
+  paragraph_start: 50
+  paragraph_end: 54
+  beat_type: confrontation
+  function: Price the living child at a death, and refuse the boy's value.
+  participants:
+  - Matron Malice
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  action: She rolls the sentence out with dramatic clarity. An elven child lives, and a young drow must die. The refusal leaves him before he knows he is speaking. He tries an escape. Drizzt was young and did not understand. She screams that the boy knew exactly what he was doing, does not regret it, and is so like Zaknafein. He reasons that the boy can learn. He himself has not been a burden. She has profited by his presence. Drizzt is no less skilled and can be valuable. She corrects him. Dangerous. She is not pleased by the thought of the two of them standing together.
+  information: The exchange rate is one spared child for one young drow. His likeness to the boy is her accusation. His offered worth is returned as a threat to her.
+  emotional_change: Guilt flares into protest, then meets a wall.
+  tension_change: A sentence becomes a bargain she will not take.
+  state_change: Youth, ignorance, and skill have all failed as defenses. The pair of them is what she will not allow.
+  related_beats:
+  - references/homeland/design/beats/ch27-a-young-drow-must-die#2
+  confidence: observed
+- id: references/homeland/design/beats/ch27-a-young-drow-must-die#4
+  order: 4
+  paragraph_start: 55
+  paragraph_end: 61
+  beat_type: confrontation
+  function: Spend the war, the plea, and his age, and stop the whip with a look.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice
+  - Briza
+  action: He warns that the boy's death will aid House Hun'ett, grabbing at anything that might defeat her intent. She answers that the Spider Queen demands the death, and must be appeased if Daermon N'a'shezbaernon is to have any hope against Hun'ett. He begs her not to kill the boy. She muses on sympathy, says it does not become a drow warrior, and asks if he has lost his fighting will. He says he is old, and he uses her name. Briza protests the address. The look he puts on her is cold enough that she lowers the snake whip before she has begun to use it. He says he will grow older still if Drizzt is put to death.
+  information: The house name in her answer is Daermon N'a'shezbaernon. Hun'ett is both his argument and her reason. The whip is checked by his look, not by her mercy. The familiar address is what Briza moves to punish.
+  emotional_change: Bargaining thins into a plea, then into a cold that protects only the moment.
+  tension_change: The whip rises and drops without touching the sentence.
+  state_change: He has begged. The death is still demanded. Briza's whip is down.
+  related_beats:
+  - references/homeland/design/beats/ch27-a-young-drow-must-die#3
+  confidence: observed
+- id: references/homeland/design/beats/ch27-a-young-drow-must-die#5
+  order: 5
+  paragraph_start: 62
+  paragraph_end: 63
+  beat_type: recognition
+  function: Hear the regret as a lie and the war as the deadline.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice
+  action: She agrees that she does not desire the death either. He recognizes the lie. She does not care about Drizzt, or about anything else, beyond the Spider Queen's favor. She sees no alternative. Drizzt has angered Lloth, who must be appeased before their war.
+  information: The narration states the limit of her care after he names the lie. The deadline is the war. No other payment is left in the talk.
+  emotional_change: The plea ends in a clear sight of her motive.
+  tension_change: A shared reluctance is exposed as tactic.
+  state_change: The boy's death is the only appeasement still on the table.
+  related_beats:
+  - references/homeland/design/beats/ch27-a-young-drow-must-die#4
+  confidence: observed

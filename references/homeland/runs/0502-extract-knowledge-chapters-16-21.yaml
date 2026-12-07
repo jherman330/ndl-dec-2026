@@ -1,0 +1,47 @@
+# Checkpoint for chapters 16 through 21 journal domains and before-states.
+id: references/homeland/runs/0502-extract-knowledge-chapters-16-21
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-16
+status: completed
+inputs:
+  - references/homeland/source/chapter-16
+  - references/homeland/source/chapter-17
+  - references/homeland/source/chapter-18
+  - references/homeland/source/chapter-19
+  - references/homeland/source/chapter-20
+  - references/homeland/source/chapter-21
+outputs:
+  - references/homeland/knowledge/journal/ch16-ceremony-of-graduation
+  - references/homeland/knowledge/journal/ch16-sacrilege
+  - references/homeland/knowledge/journal/ch16-behold-a-drider
+  - references/homeland/knowledge/journal/ch16-goodbye-little-brother
+  - references/homeland/knowledge/journal/ch16-to-become-a-drider
+  - references/homeland/knowledge/journal/ch17-so-i-am-home
+  - references/homeland/knowledge/journal/ch17-two-hands-is-dead
+  - references/homeland/knowledge/journal/ch17-ninth-house
+  - references/homeland/knowledge/journal/ch17-protect-your-brother
+  - references/homeland/knowledge/journal/ch17-another-enemy-defeated
+  - references/homeland/knowledge/journal/ch17-claws-and-fangs
+  - references/homeland/knowledge/journal/ch18-eyes-and-ears
+  - references/homeland/knowledge/journal/ch18-never-ask-me-again
+  - references/homeland/knowledge/journal/ch18-we-never-met
+  - references/homeland/knowledge/journal/ch19-a-surface-raid
+  - references/homeland/knowledge/journal/ch19-i-do
+  - references/homeland/knowledge/journal/ch19-the-cat-stays
+  - references/homeland/knowledge/journal/ch19-song-of-justice
+  - references/homeland/knowledge/journal/ch20-half-a-cycle
+  - references/homeland/knowledge/journal/ch20-under-the-stars
+  - references/homeland/knowledge/journal/ch20-unlike-the-stories
+  - references/homeland/knowledge/journal/ch20-sparkling-eyes
+  - references/homeland/knowledge/journal/ch20-a-thousand-suns
+  - references/homeland/knowledge/journal/ch21-a-female-child
+  - references/homeland/knowledge/journal/ch21-within-ten-days
+  - references/homeland/knowledge/journal/ch21-as-it-once-was
+  - references/homeland/knowledge/journal/ch21-foolish-devir
+  - references/homeland/knowledge/journal/ch21-in-a-week
+  - references/homeland/knowledge/journal/ch21-a-clean-blow
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: 608edeb
+next_action: Enrich chapter 22 with the same fields.

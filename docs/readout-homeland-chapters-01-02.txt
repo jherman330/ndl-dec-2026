@@ -1,0 +1,849 @@
+Homeland readout: Chapters 1 and 2
+Each scene has a description and a narrative intent.
+The beats for that scene follow it. They are stored in a separate file.
+
+========================================================================
+Chapter 1 / Menzoberranzan
+========================================================================
+
+------------------------------------------------------------------------
+Scene 1. dinin-rides-to-the-academy
+Paragraphs 1-11  |  719 words
+------------------------------------------------------------------------
+
+Description
+The chapter spends its first movement on a body in motion and a rule of seeing. The battle is only a phrase. The lesson is how a drow crosses a guarded dark.
+
+Narrative intent
+Bring the reader into the Underdark on a secret errand and spend the threshold fear before any plot is explained.
+
+Beats
+1. pursuit — Establish motion that is also evasion.
+   Who: Dinin Do'Urden
+   What happens: Dinin rides a lizard along floor, wall, and ceiling so his route cannot be followed by heat.
+   Information: The mount and the armor are practical, not ornamental.
+   Emotion: The opening has no feeling yet. The need not to be tracked supplies the pressure.
+   Tension: Pressure rises from concealment to a stated refusal to be tracked.
+   State: He is committed to an indirect route.
+
+2. exposition — Teach drow sight while the ride continues.
+   Who: Dinin Do'Urden
+   What happens: He rides without a light.
+   Information: Infravision makes heat read as color, so the Underdark is not blank.
+   Emotion: None. The paragraph is instructional.
+   Tension: The danger stays implied.
+   State: None.
+
+3. reveal — Turn a travelogue into an errand.
+   Who: Dinin Do'Urden
+   What happens: He stays outside the city alone.
+   Information: Solo travel is normally too dangerous. Tonight no unfriendly drow may see him.
+   Emotion: Caution becomes purpose.
+   Tension: The scene acquires a secret.
+   State: The ride is now a clandestine approach.
+
+4. arrival — Spend a threshold before the city is shown.
+   Who: Dinin Do'Urden
+   What happens: He dismounts, fixes the lizard with the house insignia, and walks between the spider statues.
+   Information: The insignia is a spider marked DN, for Daermon N'a'shezbaernon. The Academy spiders can kill even a drow.
+   Emotion: Nervousness, then a decision to ignore it.
+   Tension: The threat becomes immediate, then he is through.
+   State: He stands on the floor of Tier Breche. The lizard stays behind.
+
+
+------------------------------------------------------------------------
+Scene 2. view-from-tier-breche
+Paragraphs 12-18  |  575 words
+------------------------------------------------------------------------
+
+Description
+The technique is a withheld turn. The city is taught at length, and the only dramatic event inside the lesson is a smile and a clock.
+
+Narrative intent
+Teach the city as a sight, then start the clock on the killing.
+
+Beats
+1. exposition — Deliver the city and the Academy as one held view.
+   Who: Dinin Do'Urden
+   What happens: Dinin pauses and looks across the cavern.
+   Information: Three schools, heat-color, magic-glow, and faerie fire are three different ways the city is visible.
+   Emotion: Wariness opens into wonder.
+   Tension: The stealth pressure drops while the view holds.
+   State: None physical. The reader now has a map.
+
+2. exposition — Put a rank on the wonder.
+   Who: Dinin Do'Urden
+   What happens: He picks out House Baenre and the candlelit windows.
+   Information: Baenre is first house, ancient, and almost entirely lit. Candles are a clerical or wizardly nuisance.
+   Emotion: Wonder narrows into assessment.
+   Tension: Little change. Rank replaces scenery.
+   State: None.
+
+3. reveal — Poison the awe.
+   Who: Dinin Do'Urden
+   What happens: He smiles at the thought of soldiers who will fall tonight.
+   Information: The population line is corrupted in the source, but the intent of the sentence is a city of soldiers.
+   Emotion: Wonder becomes malice.
+   Tension: The vista becomes a promise of deaths.
+   State: Dinin is emotionally aligned with the attack.
+
+4. setup — Start the clock.
+   Who: Dinin Do'Urden
+   What happens: He reads the dark pillar as midnight.
+   Information: The archmage relights Narbondel each day. Heat climbs the stone and is the only calendar.
+   Emotion: Malice becomes punctuality.
+   Tension: An open night becomes an appointed hour.
+   State: The attack is now on a clock.
+
+
+------------------------------------------------------------------------
+Scene 3. bargain-with-the-faceless-one
+Paragraphs 19-33  |  522 words
+------------------------------------------------------------------------
+
+Description
+Dialogue does the structural work. Each exchange either lowers the wizard or sharpens the death. The world is taught only as the currency of the bargain.
+
+Narrative intent
+Convert the secret errand into a contract, and let Dinin make the cruelty more personal.
+
+Beats
+1. arrival — Open the conspiracy with a password.
+   Who: Dinin Do'Urden, the Faceless One
+   What happens: Dinin creeps to Sorcere and answers the whisper as a master.
+   Information: Only a master may be out in Tier Breche while Narbondel is black.
+   Emotion: Purpose becomes the edge of fear.
+   Tension: The empty alley becomes a contact.
+   State: The meeting has begun.
+
+2. confrontation — Test rank before business.
+   Who: Dinin Do'Urden, the Faceless One
+   What happens: The wizard asks for payment. Dinin treats the question as doubt of Matron Malice.
+   Information: Malice is matron mother of the tenth house.
+   Emotion: Dinin's fear flips into temper, then composure.
+   Tension: The wizard yields and kneels.
+   State: The wizard is put back in the lower place.
+
+3. reveal — Show the price of the salve.
+   Who: Dinin Do'Urden, the Faceless One, Alton DeVir
+   What happens: Dinin promises the salve when Alton is dead.
+   Information: An experiment erased the wizard's face. Malice's potions are the bait.
+   Emotion: No pity on Dinin's side. The wizard's fear was already in place.
+   Tension: The bargain becomes a death for a body.
+   State: Payment is conditional on murder.
+
+4. decision — Let the messenger worsen the order.
+   Who: Dinin Do'Urden, the Faceless One, Alton DeVir
+   What happens: Dinin delays the kill until Narbondel nears its zenith and insists Alton die without hope.
+   Information: Malice wanted Alton dead as the battle started. Dinin finds that too clean.
+   Emotion: Duty becomes relish.
+   Tension: A timed murder gains an extra cruelty and a discrepancy.
+   State: The plan Dinin will have to report is no longer the plan he was given.
+
+
+------------------------------------------------------------------------
+Scene 4. crossing-to-the-mushroom-grove
+Paragraphs 34-43  |  598 words
+------------------------------------------------------------------------
+
+Description
+The crossing is a social lesson with a slapstick payoff. The darkness globe is small action used to measure status, not to win a battle.
+
+Narrative intent
+Move Dinin across the social map of the city and let a petty insult prove how rank feels.
+
+Beats
+1. pursuit — Change entrances and show the labor under the city.
+   Who: Dinin Do'Urden
+   What happens: He rides in from the east, past Donigarten's slaves and rothe, toward the mushroom grove.
+   Information: The produce quarter is where a Do'Urden can re-enter unseen by drow families.
+   Emotion: The relish of the bargain settles into urgency.
+   Tension: Exposure is relocated from the Academy to the city floor.
+   State: He is inside the cavern on a different route.
+
+2. exposition — Teach noble rank as something other bodies can read.
+   Who: Dinin Do'Urden
+   What happens: Four bugbears make way too slowly.
+   Information: Haircut and cloak pattern identify a noble. About a thousand of twenty thousand drow are nobles.
+   Emotion: Urgency snags on insult.
+   Tension: A travel beat becomes social danger.
+   State: None yet.
+
+3. confrontation — Let pride spend a small violence.
+   Who: Dinin Do'Urden
+   What happens: He charges and drops a globe of darkness on the fleeing bugbears.
+   Information: The globe blocks infravision and ordinary sight.
+   Emotion: Anger spends itself in satisfaction.
+   Tension: A short spike, then release. He knows the noise was unwise.
+   State: The bugbears are blinded and stumbling. Dinin is more visible than the mission allows.
+
+4. recognition — Name the rule he is about to break.
+   Who: Dinin Do'Urden
+   What happens: He takes a more careful route and remembers Malice's ban on the grove.
+   Information: Tenth house may roam the cavern. The grove is the exception. The higher rule is not getting caught.
+   Emotion: Satisfaction cools into calculation.
+   Tension: The petty fight is over. The real exposure is ahead.
+   State: He proceeds toward the banned quarter.
+
+
+------------------------------------------------------------------------
+Scene 5. house-devir-from-the-grove
+Paragraphs 44-49  |  382 words
+------------------------------------------------------------------------
+
+Description
+This is a reconnaissance scene used as a dossier. The only action is looking. The turn is a man practicing a rank he does not have yet.
+
+Narrative intent
+Show the victim house as already doomed, and let Dinin rehearse the rank he wants.
+
+Beats
+1. arrival — Put the target in view without approaching.
+   Who: Dinin Do'Urden
+   What happens: He studies the five pillars, the gargoyles, and the shrieker ring.
+   Information: This is House DeVir, fourth house. Malice will handle the wards.
+   Emotion: Disobedience becomes hunter's attention.
+   Tension: Distance keeps him safe and keeps the house on display.
+   State: The target is identified in the geography.
+
+2. reveal — Explain why a lesser house may strike.
+   Who: Dinin Do'Urden
+   What happens: He reads the parapets as nervous and late.
+   Information: Matron Ginafae has lost Lloth's favor and was the last to know. DeVir has nearly four hundred soldiers and not enough time to fortify.
+   Emotion: Attention becomes expectation.
+   Tension: The hush is the city's shared knowledge that a house will fall.
+   State: DeVir is established as already selected.
+
+3. gain — Let the watcher spend the victory early.
+   Who: Dinin Do'Urden
+   What happens: He recites his sisters, his wizard brother, Zaknafein, and three hundred soldiers, then says ninth house aloud.
+   Information: The chapter has called Do'Urden tenth. Ninth is Dinin's line, not a completed fact.
+   Emotion: Assessment becomes pleasure.
+   Tension: The danger remains. His feeling resolves toward triumph.
+   State: No rank has changed. His intention is spoken.
+
+
+------------------------------------------------------------------------
+Scene 6. council-in-the-chapel
+Paragraphs 50-59  |  420 words
+------------------------------------------------------------------------
+
+Description
+The cut across the city is the chapter's largest structural move. Authority is demonstrated by who is allowed to finish a sentence.
+
+Narrative intent
+Show who may speak in the house, and bind the birth to the assault.
+
+Beats
+1. exposition — Seat the house by rank and body.
+   Who: Matron Malice Do'Urden, Briza Do'Urden, Maya Do'Urden, Vierna Do'Urden
+   What happens: The narration arrives on Malice in labor, with her daughters placed around her.
+   Information: Briza is a new high priestess and physically unlike her sisters. The council is already planning the night.
+   Emotion: The reader's intimacy with Dinin breaks into a colder room.
+   Tension: A watcher's excitement is replaced by institutional pressure.
+   State: The scene's center moves from scout to matron.
+
+2. confrontation — Show how a male is corrected.
+   Who: Briza Do'Urden, Rizzen, Matron Malice Do'Urden
+   What happens: Rizzen hopes Dinin will advise on timing. Briza snaps the schedule and looks to her mother.
+   Information: They move before Narbondel's morning glow no matter what Dinin reports, because the child comes tonight.
+   Emotion: Rizzen's anxiety is answered with contempt.
+   Tension: A practical question becomes a rank offense.
+   State: The timetable is detached from the scout.
+
+3. reveal — Make the birth a weapon.
+   Who: Briza Do'Urden, Zaknafein, Nalfein Do'Urden
+   What happens: They name the child a boy and a sacrifice.
+   Information: He would be the third living son. Zak and Nalfein are pleased. Nalfein does not want another rival beside Dinin.
+   Emotion: Disappointment from Briza, satisfaction from the fighters.
+   Tension: The unseen child becomes a cost.
+   State: The sacrifice is spoken into the plan.
+
+4. confrontation — Close the argument with a weapon that does not have to strike.
+   Who: Rizzen, Briza Do'Urden, Matron Malice Do'Urden
+   What happens: Rizzen asks whether the birth will distract Malice. Briza reaches for the whip. Malice stops her and sends him to the fighting.
+   Information: Females keep the important part of the battle. The whip is a living snake-headed thing.
+   Emotion: Rizzen's concern collapses into submission.
+   Tension: A near-punishment, then a colder order.
+   State: Rizzen is dismissed. Command is settled.
+
+
+------------------------------------------------------------------------
+Scene 7. dinin-returns-to-house-do-urden
+Paragraphs 60-67  |  664 words
+------------------------------------------------------------------------
+
+Description
+Coming home is staged as another gate. The interesting beat is not the news. It is which face in the room is allowed to reassure him.
+
+Narrative intent
+Bring the scout home through a house that feels smaller than the one he hopes to become, and test how far a male may push the door.
+
+Beats
+1. reflection — Shrink the house after the greater ones.
+   Who: Dinin Do'Urden
+   What happens: He looks at the famous gate and finds the compound plain.
+   Information: Do'Urden is built into the wall. It is defensible and not grand.
+   Emotion: Triumph sours into disappointment.
+   Tension: External danger drops. Status anxiety rises.
+   State: He is at his own gate.
+
+2. arrival — Show access as a privilege of the body.
+   Who: Dinin Do'Urden
+   What happens: He ignores the soldier, crosses the court, and levitates to the noble balcony.
+   Information: There is no stair. Slaves and common soldiers are meant to stay below. The courtyard already suspects his mission.
+   Emotion: Disappointment is covered by haste.
+   Tension: Many eyes, no challenge yet.
+   State: He is on the noble level.
+
+3. exposition — Make the chapel's darkness a rule.
+   Who: Dinin Do'Urden
+   What happens: He pauses so his eyes can return to infravision before a lightless room.
+   Information: Clerical rooms of the Spider Queen are not places of light. The corridor's faerie fire is deliberately dim.
+   Emotion: Haste becomes a practiced pause.
+   Tension: The door is a small ritual of readiness.
+   State: His sight is shifted for the hall.
+
+4. confrontation — Let him push a male's limit and survive it.
+   Who: Dinin Do'Urden, Briza Do'Urden, Maya Do'Urden, Vierna Do'Urden, Matron Malice Do'Urden
+   What happens: He shoves past the guards. The sisters' whips stir. Malice is pleased.
+   Information: Females are stronger here and trained to punish. Briza is the quickest. Malice values obedience without hesitation.
+   Emotion: Bravado meets real fear, then comfort.
+   Tension: Punishment is imminent, then withdrawn by the matron's expression.
+   State: He is allowed to stand before Malice.
+
+
+------------------------------------------------------------------------
+Scene 8. the-report-and-the-meld
+Paragraphs 68-77  |  234 words
+------------------------------------------------------------------------
+
+Description
+The report is short on purpose. The reader is ahead of the room, which is the pressure. Ritual then spends that pressure into motion.
+
+Narrative intent
+Pay off the errand and make Dinin's private change a live danger.
+
+Beats
+1. payoff — Deliver the reconnaissance.
+   Who: Dinin Do'Urden, Matron Malice Do'Urden
+   What happens: He reports DeVir huddled, Alton at Sorcere, and a quiet meeting.
+   Information: Malice checks that the contract was accepted.
+   Emotion: Readiness, with a chuckle he should not have spent.
+   Tension: The errand feels complete for a moment.
+   State: The council has the tactical facts.
+
+2. reversal — Turn his own improvement of the plan into a threat.
+   Who: Dinin Do'Urden
+   What happens: He remembers the delay and the priestesses' mind-reading, then says only that Alton dies tonight.
+   Information: The reader knows this sentence hides the zenith timing.
+   Emotion: Relish collapses into hurry.
+   Tension: A successful report becomes a narrow escape.
+   State: The discrepancy remains, but it is no longer on his tongue.
+
+3. setup — Convert counsel into deployment.
+   Who: Matron Malice Do'Urden, Dinin Do'Urden, Briza Do'Urden, Zaknafein, Nalfein Do'Urden, Rizzen
+   What happens: Briza accepts the answer. The males kneel to the four females for the meld. Malice sends them out through a contraction.
+   Information: Each male is tuned to one priestess. The pain does not postpone the order.
+   Emotion: Dinin's fear eases. Malice's pain is visible and unused as a reason to wait.
+   Tension: Personal danger drops. The battle tension starts.
+   State: The force is ritually loosed.
+
+
+------------------------------------------------------------------------
+Scene 9. zaknafein-leaves-the-balcony
+Paragraphs 78-93  |  780 words
+------------------------------------------------------------------------
+
+Description
+The chapter closes by changing protagonists without announcing it. Dinin's rank hunger is replaced by a fighter whose joy is the same clergy his house serves.
+
+Narrative intent
+Hand the chapter from ambition to a weapon master who hates the priestesses on his own side.
+
+Beats
+1. exposition — Launch the army and reveal Zak's restraint.
+   Who: Zaknafein, Briza Do'Urden
+   What happens: They watch the brigades leave. Zak wants a dagger in Briza's spine and does not use it.
+   Information: Dinin's force, including a hundred goblin slaves, has already gone. Briza expects Baenre to notice a tenth house that struck DeVir.
+   Emotion: Public ambition beside a private murderous calm.
+   Tension: The march lowers the planning tension and raises the chance of Zak breaking.
+   State: Two brigades are on their paths. Zak's hand stays put.
+
+2. exposition — Define how a male killer is allowed to matter.
+   Who: Zaknafein, Briza Do'Urden
+   What happens: Briza asks if he has the articles and treats him carefully once Malice is absent.
+   Information: He is a commoner permitted the name, sometimes a patron, and feared as a swordsman. The house's trump is two priestesses plus his blade.
+   Emotion: Briza's contempt is mixed with fear.
+   Tension: Respect is shown as caution, not warmth.
+   State: None.
+
+3. setup — Plant tools and a pleasure.
+   Who: Zaknafein, Briza Do'Urden
+   What happens: He shows a black hood and ceramic spheres. Both smile about Ginafae and about killing drow clerics.
+   Information: The articles are for Ginafae. Zak's pleasure is killing drow, especially Lloth's clerics.
+   Emotion: Shared nastiness, with different targets underneath.
+   Tension: The raid gains a personal appetite.
+   State: The tools are confirmed present. Their function is still hidden.
+
+4. exposition — Make stealth physical and unpleasant.
+   Who: Zaknafein, Briza Do'Urden
+   What happens: Briza chills him with a wand until he reads as stone to infravision.
+   Information: Uniform cold defeats heat-sight. He experiences it as a rehearsal of death.
+   Emotion: Pleasure is interrupted by revulsion.
+   Tension: Preparation is vulnerable and slow.
+   State: Zak is thermally camouflaged.
+
+5. reveal — Give him the clerics as a gift from Malice.
+   Who: Zaknafein
+   What happens: He waits through the summoning and thinks about the clerics left to him.
+   Information: The second spell takes time. He considers the assignment thoughtful.
+   Emotion: Revulsion returns to anticipation.
+   Tension: Waiting, aimed at a slaughter.
+   State: His role is specific.
+
+6. departure — End on motion and a divided motive.
+   Who: Zaknafein, Briza Do'Urden
+   What happens: An air elemental arrives. He leaps into it. Briza wishes him good fighting. He agrees, thinking he would as happily kill her house's clerics.
+   Information: The elemental is a living current from another plane. His sword is adamantite and edged with killing magic.
+   Emotion: Her salute is sincere on her terms and ironic on his.
+   Tension: The chapter releases him into the city and keeps the hatred coiled.
+   State: Zak is airborne and unseen. The raid is in motion.
+
+
+========================================================================
+Chapter 2 / The Fall of House DeVir
+========================================================================
+
+------------------------------------------------------------------------
+Scene 1. march-on-house-devir
+Paragraphs 1-7  |  554 words
+------------------------------------------------------------------------
+
+Description
+The battle starts as a legal lesson. The first violence is aimed at mushrooms, so the rule about surviving nobles is in place before a drow is killed.
+
+Narrative intent
+Start the raid and teach the rule that makes a house war legal.
+
+Beats
+1. pursuit — Show rank as a body of troops.
+   Who: Dinin Do'Urden
+   What happens: Dinin marches with sixty soldiers and a hundred reluctant slaves. The street makes way.
+   Information: This is a house going to war, not a secret errand.
+   Emotion: Private relish becomes public satisfaction.
+   Tension: Exposure replaces stealth.
+   State: The strike force is visible.
+
+2. exposition — State the rule that governs the rest of the chapter.
+   Who: Dinin Do'Urden
+   What happens: The narration explains what a successful elimination requires.
+   Information: All nobles must die quickly. One survivor's accusation destroys the attacker. A clean raid is applauded in secret by the eight ruling matrons.
+   Emotion: None. The feeling is institutional.
+   Tension: The march gains a fail condition.
+   State: None physical.
+
+3. arrival — Bring the army to the target by an indirect road.
+   Who: Dinin Do'Urden
+   What happens: After half an hour he reaches the grove again. Slaves take the fence because flight is impossible.
+   Information: Every exit from the city is magically held. Recaptured slaves are punished worse than this battle.
+   Emotion: Slave dread under drow eagerness.
+   Tension: The target is in front of them.
+   State: The force is deployed on the mushroom fence.
+
+4. setup — Open the attack without a sound.
+   Who: Dinin Do'Urden
+   What happens: He flashes a heated sheet three times, twirls it, and the brigade shoots the shriekers inside a silence spell.
+   Information: Nalfein's and Rizzen's brigades are the ones signaled. Every fifth mushroom is a shrieker. The darts can silence even a dragon's roar.
+   Emotion: Procedure becomes cockiness.
+   Tension: The first shot is fired and the house is not yet alerted.
+   State: The alarm ring is systematically silenced.
+
+
+------------------------------------------------------------------------
+Scene 2. two-circles-of-eight
+Paragraphs 8-12  |  286 words
+------------------------------------------------------------------------
+
+Description
+The technique is a matched cut. One circle casts, the other stumbles, and the reader holds both rooms for less than three hundred words.
+
+Narrative intent
+Fire the clerical attack and let the victim feel it.
+
+Beats
+1. exposition — Place the attack's power in the chapel, not the street.
+   Who: Matron Malice Do'Urden, Briza Do'Urden, Vierna Do'Urden
+   What happens: Eight Do'Urden clerics ring the idol. Malice sits angled for birth. Briza holds her hand.
+   Information: The circle is calling on Lloth for the struggle.
+   Emotion: The march's swagger cools into ritual.
+   Tension: A second front opens.
+   State: The clerics are gathered and linked.
+
+2. setup — Tie the spell to the scout.
+   Who: Vierna Do'Urden, Dinin Do'Urden
+   What happens: When Vierna feels that Dinin is in position, the circle sends the first mental wave.
+   Information: The meld is a tactical trigger, not only a blessing.
+   Emotion: Chant becomes attack.
+   Tension: The waiting army is now a signal.
+   State: The offensive spell is loosed.
+
+3. reveal — Give the victim the recognition the attacker already has.
+   Who: Matron Ginafae
+   What happens: Ginafae stutters, feels the chill, and tells her circle they are under attack.
+   Information: She has prayed for forgiveness every night since losing Lloth's favor. About twenty houses might dare this.
+   Emotion: Anxiety becomes certainty and pain.
+   Tension: The unseen wave becomes a named emergency.
+   State: DeVir's clerics know the night has turned.
+
+
+------------------------------------------------------------------------
+Scene 3. the-fence-comes-down
+Paragraphs 13-20  |  448 words
+------------------------------------------------------------------------
+
+Description
+Cruelty is played as comedy for the attackers, then corrected by a rule. The city may watch, and it may not be given a name.
+
+Narrative intent
+Spend the slaves, hide the house from the city, and mark the attack as easy only if the clerics stay down.
+
+Beats
+1. confrontation — Spend the fodder and release the drow.
+   Who: Dinin Do'Urden
+   What happens: Slaves cut the fence and die on glyphs while the drow laugh. The warriors charge before Dinin finishes the command, then halt for one last task.
+   Information: The slaves exist to trigger traps. Secrecy is discarded once the fence is open.
+   Emotion: Sarcasm and battle-lust.
+   Tension: A quiet penetration becomes a clash.
+   State: The courtyard is invaded and DeVir soldiers have met the slaves.
+
+2. setup — Hide the battle in the approved way.
+   Who: Dinin Do'Urden
+   What happens: Sixty darkness globes blot out the perimeter.
+   Information: Witnesses are expected and will not identify the attacker. Custom still requires the attempt.
+   Emotion: Glee is put inside a rule.
+   Tension: The fight is concealed rather than stopped.
+   State: House DeVir is a dark blot on the city.
+
+3. payoff — Hand the entry to the other commanders.
+   Who: Dinin Do'Urden, Rizzen
+   What happens: Rizzen praises him and reports that Nalfein is in through the back. Dinin calls it easy if the clerics are held. Rizzen answers with trust in Malice and goes in.
+   Information: Three groups are now placed. The clerics are the remaining variable.
+   Emotion: Cockiness meets a father's brief approval.
+   Tension: The entry is going well and is still conditional.
+   State: Rizzen's troops are inside the fence.
+
+
+------------------------------------------------------------------------
+Scene 4. zaknafein-drops-to-the-terrace
+Paragraphs 21-35  |  653 words
+------------------------------------------------------------------------
+
+Description
+Zak is staged as a specialist. The chapter shows a battle he refuses to join, then makes him wait on a woman in labor.
+
+Narrative intent
+Put Zak at the chapel door before Malice's spell arrives.
+
+Beats
+1. exposition — Show the battle turning from a vantage the fighters lack.
+   Who: Zaknafein
+   What happens: He watches Dinin's troops beaten at the doors, Nalfein's lightning and acid, then Do'Urden's strikes becoming faster and truer.
+   Information: He can see through the darkness and hear through the silence. The fight is inside the pillars within minutes.
+   Emotion: Comfortable watching becomes readiness.
+   Tension: A bad start reverses into a blessed assault.
+   State: The battle has left the courtyards.
+
+2. confrontation — Introduce him as a killer the house has not heard of.
+   Who: Zaknafein
+   What happens: He drops to the terrace and kills three guards before they can sort out his gray shape.
+   Information: Whip and sword finish them in one movement. They do not know his name.
+   Emotion: Waiting becomes the pleasure of craft.
+   Tension: A short, one-sided clash.
+   State: The terrace is clear and he is inside.
+
+3. pursuit — Keep him aimed at the clerics while the house falls around him.
+   Who: Zaknafein
+   What happens: He ignores the soldiers and follows a unified chant.
+   Information: The lowest level of every structure is already lost, and two pillars are taken.
+   Emotion: Craft narrows to concentration.
+   Tension: The general noise drops out of his attention.
+   State: He is at a spider-carved corridor and the chapel doors.
+
+4. confrontation — Prove the door by its guardian.
+   Who: Zaknafein
+   What happens: A giant spider rushes him. He kills it, hides the body, and hides with it.
+   Information: He treats the spider as confirmation, not as a detour.
+   Emotion: A brief struggle, then satisfaction.
+   Tension: Noise he hopes nobody heard.
+   State: The guardian is dead and he is concealed.
+
+5. setup — Hand the timing back to the matron.
+   Who: Zaknafein, Matron Malice Do'Urden
+   What happens: He hears the defense stiffen and asks Briza, through the meld, that Malice not be late.
+   Information: DeVir is finally holding this floor.
+   Emotion: Confidence becomes impatience.
+   Tension: His position is perfect and perishable.
+   State: The raid is waiting on the birth.
+
+
+------------------------------------------------------------------------
+Scene 5. the-birth-spell
+Paragraphs 36-47  |  488 words
+------------------------------------------------------------------------
+
+Description
+The chapter's largest stroke is not a sword. Pain is counted down like a fuse, and the child's first moment is an explosion.
+
+Narrative intent
+Turn the birth into the blow that opens the chapel.
+
+Beats
+1. reversal — Let the winning spell falter.
+   Who: Matron Malice Do'Urden, Briza Do'Urden
+   What happens: A lesser DeVir priestess is already dead at Ginafae's feet, then Malice loses the chant and the circle weakens.
+   Information: Lloth is favoring Do'Urden's prayers. The birth is the reason the momentum stops.
+   Emotion: Dominance becomes strain.
+   Tension: A sure clerical win becomes even.
+   State: One enemy priestess is dead. The assault is stalling.
+
+2. setup — Aim the body at the spell.
+   Who: Briza Do'Urden, Matron Malice Do'Urden
+   What happens: Briza reads the contractions and feeds her mother a deadly incantation.
+   Information: This use of birth is legendary, not practiced. Timing is the whole risk.
+   Emotion: Calculation, then fear of the last rune.
+   Tension: The stall becomes a countdown.
+   State: The final words are in Malice's mouth.
+
+3. confrontation — Make the birth the attack.
+   Who: Matron Malice Do'Urden
+   What happens: She repeats the spell, bites through her lip, and screams the end as the child comes.
+   Information: Her daughters see her as a blur of heat. The release knocks even her own clerics down.
+   Emotion: Agony becomes exultation.
+   Tension: The countdown breaks into a blast.
+   State: The child is born. The spell is spent.
+
+4. payoff — Show the result in the other chapel.
+   Who: Matron Ginafae
+   What happens: The dweomer shatters the idol, ruins the doors, and throws Ginafae's circle to the floor.
+   Information: The blow is carried on Malice's exultation, not on a second cast.
+   Emotion: The attackers' fury lands as the victims' collapse.
+   Tension: The clerical contest is over.
+   State: The chapel is open and the idol is destroyed.
+
+
+------------------------------------------------------------------------
+Scene 6. daylight-in-the-chapel
+Paragraphs 48-51  |  223 words
+------------------------------------------------------------------------
+
+Description
+The payoff is technical. A tool planted on the balcony becomes daylight, and the matron is defeated by a whip rather than by an argument.
+
+Narrative intent
+Finish the clerics in the blindness Malice made possible.
+
+Beats
+1. arrival — Turn the blast into an entrance.
+   Who: Zaknafein
+   What happens: He laughs at the kick, steps in, and counts seven living clerics.
+   Information: Their robes are tattered and they are trying to stand. He pulls the hood down.
+   Emotion: Impatience becomes grim amusement.
+   Tension: The waiting ends inside the room.
+   State: He is among them and they are not ready.
+
+2. confrontation — Replace heat-sight with pain.
+   Who: Zaknafein
+   What happens: He breaks the daylight pellet and kills by the sound of their cries.
+   Information: Eyes tuned to heat cannot bear the radiance. The whip crack is his only explanation.
+   Emotion: Amusement becomes pleasure each time the sword bites.
+   Tension: Their pain guides him. One of them is still dangerous.
+   State: The room is lit and the systematic killing is underway.
+
+3. payoff — Stop the one spell that could answer.
+   Who: Zaknafein, Matron Ginafae
+   What happens: Hearing a spell, he takes Ginafae's tongue with the whip.
+   Information: He does not need his eyes to aim.
+   Emotion: Pleasure stays. The threat is cut off mid-word.
+   Tension: The last clerical danger in the room is specifically ended.
+   State: Ginafae cannot speak.
+
+
+------------------------------------------------------------------------
+Scene 7. dinin-kills-nalfein
+Paragraphs 52-61  |  334 words
+------------------------------------------------------------------------
+
+Description
+The knife and the sword are one device. The chapter holds the sacrifice in the air so the brother can die first.
+
+Narrative intent
+Raise the sacrificial knife, then remove the brother who makes the baby the third son.
+
+Beats
+1. setup — Suspend the sacrifice on a missing name.
+   Who: Briza Do'Urden, Matron Malice Do'Urden
+   What happens: Briza admires the spider dagger, holds it over the child's chest, and orders Malice to name him.
+   Information: Lloth will not accept an unnamed child. Malice has spent herself on the spell.
+   Emotion: Ritual hunger against a mother's incoherence.
+   Tension: The killing blow is poised.
+   State: The ritual is legally blocked by the missing name.
+
+2. reveal — Show the brothers claiming a victory that is not finished.
+   Who: Dinin Do'Urden, Nalfein Do'Urden
+   What happens: Dinin says the end is near and that Zak's work is believed done. Nalfein adds that two score of DeVir soldiers have changed sides, and he calls Do'Urden the ninth house.
+   Information: Commoners will not die for a house. The ninth-house line is their speech.
+   Emotion: Shared triumph.
+   Tension: The raid feels won. The reader still sees the knife.
+   State: None in the house rank. The boast is spoken.
+
+3. betrayal — Make the elder brother turn the wrong way.
+   Who: Dinin Do'Urden, Nalfein Do'Urden
+   What happens: Dinin cries an alert. Nalfein spins, and Dinin's sword goes into his spine. Dinin watches the heat leave his eyes.
+   Information: The danger was never in front of him.
+   Emotion: Triumph becomes Dinin's private elation and Nalfein's death.
+   Tension: A false alarm becomes a completed murder.
+   State: Nalfein is dead.
+
+4. gain — Let him spend the title immediately.
+   Who: Dinin Do'Urden
+   What happens: He drops the body and names himself elderboy, mocking Nalfein's line about being too quick to notice.
+   Information: The source prints his taunt with a damaged first word. The claim itself is clear.
+   Emotion: Elation settles into a joke.
+   Tension: His personal threat is over. The chapel's knife is not.
+   State: He claims elderboy.
+
+
+------------------------------------------------------------------------
+Scene 8. the-knife-stayed
+Paragraphs 62-75  |  388 words
+------------------------------------------------------------------------
+
+Description
+The reprieve is a counting argument. Mercy is not the feeling. The goddess is treated as a creditor who might already have been paid.
+
+Narrative intent
+Name the child, then refuse the sacrifice the house promised.
+
+Beats
+1. reveal — Give the child the name the ritual demanded.
+   Who: Matron Malice Do'Urden, Drizzt Do'Urden
+   What happens: Malice names him Drizzt.
+   Information: The name arrives before she understands Briza's urgency.
+   Emotion: Incoherence flickers into a word.
+   Tension: The legal block is removed. The knife can fall.
+   State: The child has a name.
+
+2. reversal — Let the meld bring the murder into the chapel.
+   Who: Maya Do'Urden, Briza Do'Urden, Vierna Do'Urden
+   What happens: Maya says Nalfein is dead and the baby is no longer the third living son. Vierna has felt Dinin's elation and keeps a finger to her lips. Briza argues that a battlefield death is not a sacrifice.
+   Information: The meld's break means death. Vierna's guess is not spoken aloud.
+   Emotion: Ritual certainty splits into doubt, suspicion, and insistence.
+   Tension: The falling knife becomes a theological argument.
+   State: The chapel knows Nalfein is dead. Dinin is not accused.
+
+3. decision — Let the matron overrule the priestess.
+   Who: Matron Malice Do'Urden, Briza Do'Urden
+   What happens: Briza starts again. Malice commands her to stop, declares Lloth content, and welcomes the boy. Briza calls him just a male and walks away.
+   Information: Malice is propped up and clear enough to command.
+   Emotion: Briza's hunger sours into disgust. Malice is grimly pleased.
+   Tension: The death stroke is canceled.
+   State: Drizzt is accepted into the house.
+
+4. reflection — Put a life span under the reprieve.
+   Who: Matron Malice Do'Urden
+   What happens: She jokes about doing better next time, doubts there will be one, and sleeps.
+   Information: She is near five hundred. Briza was born when Malice was one hundred. Five other children followed in almost four centuries. Drizzt was a surprise.
+   Emotion: Command softens into exhaustion and ambition.
+   Tension: The chapel crisis ends.
+   State: Malice is asleep. The boy is alive.
+
+
+------------------------------------------------------------------------
+Scene 9. cleanup-of-house-devir
+Paragraphs 76-85  |  565 words
+------------------------------------------------------------------------
+
+Description
+The raid's aftermath is told through a man who will not look at it. The children's deaths are heard, not staged as heroism.
+
+Narrative intent
+Show the victory as corpse-magic and child-killing, and let Zak hear a lie he does not believe.
+
+Beats
+1. exposition — Turn victory into evidence removal.
+   Who: Zaknafein
+   What happens: He walks through while clerics heal their own and animate the rest. The zombie line lengthens. He shudders and turns away.
+   Information: The tenth house has taken the fourth. Bodies must leave the scene. Some will be raised and put back to work.
+   Emotion: The chapel's pleasure is gone.
+   Tension: Battle noise fades into a procession he hates.
+   State: The dead are being made to walk.
+
+2. loss — Spend the noble children as the last legal requirement.
+   Who: Zaknafein
+   What happens: A cleric's detection spell finds a cubby. Soldiers tear it open and kill the children. Zak runs.
+   Information: They are nobles, so they cannot be taken alive.
+   Emotion: Distaste becomes flight.
+   Tension: The screams hold him, then he is past them.
+   State: Those children are dead. He is running.
+
+3. reveal — Put the murder in front of the one man likely to doubt it.
+   Who: Zaknafein, Rizzen, Dinin Do'Urden
+   What happens: Rizzen reports Nalfein's death. Zak looks at Dinin. Dinin says he killed the DeVir who did it, and he smiles.
+   Information: Zak remembers that the brothers were behind their own lines, and that most surviving DeVir soldiers had already switched sides.
+   Emotion: Flight becomes suspicion.
+   Tension: A family announcement becomes an unbelievable alibi.
+   State: Zak does not believe Dinin. He does not accuse him.
+
+4. departure — Refuse the praise and the patron.
+   Who: Zaknafein, Rizzen
+   What happens: Rizzen praises the prayer room. Zak glares and leaves the darkness.
+   Information: Rizzen is one patron in a line. Malice can return him to the common ranks or kill him. Zak owes him no respect.
+   Emotion: Suspicion widens into contempt.
+   Tension: The conversation is closed by walking away.
+   State: Zak is outside the blot.
+
+
+------------------------------------------------------------------------
+Scene 10. zaknafein-asks-the-city
+Paragraphs 86-95  |  527 words
+------------------------------------------------------------------------
+
+Description
+The chapter ends on a man who won and will not join the procession. The yell is the opposite of Dinin's twirled signal.
+
+Narrative intent
+Let the winning army go home, then let Zak say he does not belong to it.
+
+Beats
+1. exposition — Count the profit of the raid.
+   Who: Zaknafein
+   What happens: He watches patron, son, soldiers, clerics, and two dozen zombies leave. He understands the new recruits will pass every test.
+   Information: Almost all the fodder slaves died. Captured slaves replaced them twice over. Fifty or more common DeVir troops joined. They will be interrogated, renamed, and hidden until the fall is an old story. The source line is damaged around the number fifty.
+   Emotion: Amazement, without pride.
+   Tension: The battle is departing.
+   State: The army is on the road home. He is not in it.
+
+2. reflection — Choose speech over the prudent silence.
+   Who: Zaknafein
+   What happens: He sits alone in a dell and cannot keep the objection in.
+   Information: Witnesses may include the same drow who enjoyed watching DeVir fall. The plea is aimed past any god he knows.
+   Emotion: Containment breaks.
+   Tension: A private pause becomes a risk.
+   State: He is about to speak in the open quarter.
+
+3. reveal — State the refusal as identity.
+   Who: Zaknafein
+   What happens: He whispers the old disclaimer. The source text of the speech is corrupted, so the wording is not clean. The discernible claims are that he asks what place this is, that he wishes he could leave or stand against his kin, and that he is called Zaknafein Do'Urden and is not a drow by choice or by deed.
+   Information: He invites them to discover him and punish the shoulders already burdened by the city.
+   Emotion: The private rage becomes a confession.
+   Tension: Saying it is the danger.
+   State: The refusal has been spoken.
+
+4. confrontation — Address the city and receive nothing.
+   Who: Zaknafein
+   What happens: He stands and yells, asking Menzoberranzan what hell it is. Nothing answers. He shakes off the last of the magical chill and pats the whip.
+   Information: The whip is the instrument that took a matron mother's tongue. That fact is his comfort.
+   Emotion: The plea ends in bleak satisfaction.
+   Tension: The expected punishment does not come.
+   State: He is unanswered and still armed.

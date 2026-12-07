@@ -1,0 +1,62 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch24-i-do-not-enjoy-being-embarrassed
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch24-i-do-not-enjoy-being-embarrassed
+status: draft
+beats:
+- id: references/homeland/design/beats/ch24-i-do-not-enjoy-being-embarrassed#1
+  order: 1
+  paragraph_start: 47
+  paragraph_end: 54
+  beat_type: confrontation
+  function: Spend the shattered bowl on the women in the room.
+  participants:
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  - Vierna Do'Urden
+  - Maya Do'Urden
+  action: Malice throws a large piece of onyx against a wall and cries that the answer is already known, then asks known to whom, and who in the family keeps the secret. Briza tries to calm her. Perhaps the one who knows does not know that she knows, or the information is new and has not been brought yet. Malice seizes on she. All of them are here. She asks if any daughter is stupid enough to miss an obvious threat. Vierna and Maya cry no, terrified as the wrath rises past control. Each says she has seen no sign. Maya adds that she has been at Malice's side these many weeks. Malice asks if she herself is being accused of missing something. Briza shouts over the commotion, settles her for the moment, and takes the full attention.
+  information: Briza's first guess is a woman who may not know what she knows. No daughter admits a sighting.
+  emotional_change: Rage hunts a target and is briefly settled on the eldest daughter.
+  tension_change: A divine riddle becomes an accusation inside the circle.
+  state_change: The daughters are cleared in their own mouths and still not safe.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch24-i-do-not-enjoy-being-embarrassed#2
+  order: 2
+  paragraph_start: 55
+  paragraph_end: 58
+  beat_type: decision
+  function: Move the secret onto the males and order them fetched.
+  participants:
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  - Vierna Do'Urden
+  - Maya Do'Urden
+  action: Briza reasons that the knower is he. One of the sons, or Zaknafein, or Rizzen. Vierna agrees that males are too stupid to understand a minor detail. Briza adds that Drizzt and Dinin have been out of the house and out of the city, and that their patrol holds children of every powerful house that would dare the threat. The fires in Malice's eyes stay, and she relaxes at the reasoning. Vierna and Maya are to bring the brothers when they return to Menzoberranzan. Briza is to bring Rizzen and Zaknafein. All the family must be present, so they may learn what they may learn.
+  information: The patrol is named as the place a hint would hide, because it mixes the children of rival houses. The four males are the list.
+  emotional_change: Fury cools into a directed satisfaction.
+  tension_change: A shouting match becomes a summons.
+  state_change: Rizzen, Zaknafein, Dinin, and Drizzt are ordered to the reckoning.
+  related_beats:
+  - references/homeland/design/beats/ch24-i-do-not-enjoy-being-embarrassed#1
+  confidence: observed
+- id: references/homeland/design/beats/ch24-i-do-not-enjoy-being-embarrassed#3
+  order: 3
+  paragraph_start: 59
+  paragraph_end: 63
+  beat_type: decision
+  function: Keep the embarrassment inside the direct family.
+  participants:
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  - Vierna Do'Urden
+  action: Briza asks about cousins and soldiers. Someone beyond the immediate family might know. Vierna, edged with excitement, offers to bring them too, a gathering of the whole clan, a general war party. Malice says no. She does not believe they are involved. The handmaiden would have told the answer if one of the direct family did not know it. The embarrassment is to ask a question whose answer should be known to her, because someone inside the family circle knows. A line break splits a word in that admission and is not used. She grits her teeth on the rest. She does not enjoy being embarrassed.
+  information: Soldiers and cousins are excluded by her reading of the handmaiden, not by evidence from the patrol.
+  emotional_change: The excitement of a war party is cut down to shame.
+  tension_change: A widening hunt snaps shut.
+  state_change: The interrogation will be the direct family only.
+  related_beats:
+  - references/homeland/design/beats/ch24-i-do-not-enjoy-being-embarrassed#2
+  confidence: inferred

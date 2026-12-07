@@ -1,0 +1,16 @@
+# Relationship established in chapters 1 and 2.
+id: references/homeland/knowledge/relationships/malice-and-zaknafein
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/malice
+- references/homeland/knowledge/bios/characters/zaknafein
+claim: He is a former patron kept as weapon master. She leaves House DeVir's clerics to him.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/zaknafein-leaves-the-balcony
+sources:
+- references/homeland/source/chapter-01#p80
+- references/homeland/source/chapter-01#p86
+- references/homeland/design/scenes/zaknafein-leaves-the-balcony

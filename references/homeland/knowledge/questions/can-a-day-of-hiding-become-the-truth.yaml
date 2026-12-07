@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-a-day-of-hiding-become-the-truth
+type: question
+work: references/homeland/work
+status: draft
+text: Can a day of hiding become the truth of the boy Zak thinks he lost?
+events:
+- scene_id: references/homeland/design/scenes/ch17-two-hands-is-dead
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch17-ninth-house
+  state: partially_answered

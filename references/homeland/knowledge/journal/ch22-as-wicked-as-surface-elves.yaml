@@ -1,0 +1,35 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch22-as-wicked-as-surface-elves
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He calls the gnomes wicked and powerful. Drizzt asks if they are as wicked as surface elves. Dinin hears a comparison of degree, answers Almost, and points to female clerics, one of them a high priestess. The priestess is not named. The rumors of activity stand as confirmed.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-22#p6-p9
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: Fear of a repeat of the surface tragedy cuts the excitement, not fear of the gnomes or of being hurt. He tells himself the home is being invaded. The paragraph ends on If. He thinks of leading the patrol astray or of warning the gnomes, then calls the notion absurd against two score at his back. He takes the point of the celebrated patrol. He does not hear Masoj's mutter. What he acts on is jealousy and the pain of being left behind on the surface raid.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-22#p10-p19
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He calls Guenhwyvar to Drizzt's side and scowls. One paragraph joins his mutter, that he shall not use the cat to kill Drizzt and that he wants the pleasure himself, to Drizzt's wonder about the scowl. The mutter is not given an answer. The scene does not show Drizzt hearing those words. When Masoj moves down the line, the intention remains his.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-22#p14-p19
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: The panther is called to the point. The surface raid and the time at home have kept them apart for the interval printed as mere than a month, read as more than a month, not as a second number. The greeting is a thump and a heavy pat. After Masoj leaves the line, Drizzt headlocks the cat.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-22#p14-p19
+  domain: characters

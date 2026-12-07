@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-do-the-real-battles-look-like
+type: question
+work: references/homeland/work
+status: draft
+text: What do the real battles look like, once the summary stops sheltering him?
+events:
+- scene_id: references/homeland/design/scenes/ch13-unscathed
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch14-practice-patrols
+  state: partially_answered

@@ -1,0 +1,17 @@
+# Relationship established in chapters 5 and 6.
+id: references/homeland/knowledge/relationships/briza-and-drizzt
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/briza
+- references/homeland/knowledge/bios/characters/drizzt
+claim: She calls the whip inspiration and is refused the lesson. He holds no plan of revenge, and fear of striking a female is the trained limit. At the cloak she fumbles the whip and does not strike.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/a-little-inspiration
+sources:
+- references/homeland/source/chapter-05#p18-p24
+- references/homeland/source/chapter-06#p8
+- references/homeland/source/chapter-06#p32-p36
+- references/homeland/design/scenes/a-little-inspiration

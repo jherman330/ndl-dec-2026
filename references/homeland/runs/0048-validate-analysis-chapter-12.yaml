@@ -1,0 +1,24 @@
+# Checkpoint for chapter-12 / validate-analysis.
+id: references/homeland/runs/0048-validate-analysis-chapter-12
+type: run
+work: references/homeland/work
+skill: validate-analysis
+target: references/homeland/source/chapter-12
+status: completed
+inputs:
+  - references/homeland/evaluations/chapter-12
+  - references/homeland/design/scenes/ch12-tier-breche
+  - references/homeland/design/heatmaps/ch12-tier-breche
+  - references/homeland/design/scenes/ch12-we-are-the-drow
+  - references/homeland/design/heatmaps/ch12-we-are-the-drow
+  - references/homeland/design/scenes/ch12-edge-leaving-my-hands
+  - references/homeland/design/heatmaps/ch12-edge-leaving-my-hands
+  - references/homeland/design/scenes/ch12-only-one-victor
+  - references/homeland/design/heatmaps/ch12-only-one-victor
+  - references/homeland/design/scenes/ch12-it-is-our-way
+  - references/homeland/design/heatmaps/ch12-it-is-our-way
+outputs:
+  - references/homeland/evaluations/chapter-12
+prompt: .cursor/skills/validate-analysis/SKILL.md
+git_commit: none
+next_action: The next chapter was continued in the same sitting because chapters 10 through 13 were requested together.

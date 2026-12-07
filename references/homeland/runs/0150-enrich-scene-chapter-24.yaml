@@ -1,0 +1,22 @@
+# Checkpoint for the Chapter 24 reader fields.
+id: references/homeland/runs/0150-enrich-scene-chapter-24
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-24
+status: completed
+inputs:
+  - references/homeland/source/chapter-24
+outputs:
+  - references/homeland/design/scenes/ch24-eight-drow-dead
+  - references/homeland/design/scenes/ch24-already-known
+  - references/homeland/design/scenes/ch24-i-do-not-enjoy-being-embarrassed
+  - references/homeland/design/scenes/ch24-on-your-life
+  - references/homeland/design/scenes/ch24-the-gym-awaits
+  - references/homeland/design/scenes/ch24-it-is-our-way
+  - references/homeland/design/scenes/ch24-before-the-tenth-cycle
+  - references/homeland/design/scenes/ch24-finish-the-deed
+  - references/homeland/design/scenes/ch24-house-hunett
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: none
+next_action: Score the nine scenes.

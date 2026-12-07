@@ -1,0 +1,43 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch28-the-figurine-was-warm
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch28-the-figurine-was-warm
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: Pieces of Alton DeVir lie at the bottom among smoldering robes. Drizzt asks the Faceless One if he has found peace and speaks the hate to the scattered corpse. The Academy assault, explained at the time as a test, is memory and is not replayed. The question is not answered. The body is on the page.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-28#p76-p79
+  domain: characters
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: No sign of the cat remains. In that sentence the name is spelled GuenhwyYar, and one word is only the letters hmt. Those are not a second name and not a word. What remains is that nothing of the cat is there to find. Survival is not shown.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-28#p80
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: The glow on the mound is a beacon, and he takes it as the end of stealth. He finds the other scimitar. He tells himself there is no hope, and his steps hurry. The figurine is warm and its magic feels diminished. He wants to call and does not. He moans the name, spelled Guenhwyvar in that line, calls the cat his friend, and pockets the figurine. He can only hope the cat survived.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-28#p76-p84
+  domain: knowledge
+- subject: references/homeland/knowledge/articles/onyx-figurine
+  fact: It lies in plain sight where he and Masoj stood when the wand exploded. It is warm. He senses that its magic has diminished. He drops it into his pocket and does not call.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-28#p81-p84
+  domain: abilities
+- subject: references/homeland/knowledge/locations/menzoberranzan
+  fact: The back of the mound glows with leftover heat, a beacon for the waking city. Rubble from the wand has already struck the cavern's eastern wall and ceiling. Stealth, by his judgment, is over.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-28#p52-p57
+  - references/homeland/source/chapter-28#p76-p77
+  domain: locations

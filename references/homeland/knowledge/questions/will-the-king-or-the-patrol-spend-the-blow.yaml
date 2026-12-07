@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-king-or-the-patrol-spend-the-blow
+type: question
+work: references/homeland/work
+status: draft
+text: Will the king, or the arriving patrol, be the one who spends the clean blow?
+events:
+- scene_id: references/homeland/design/scenes/ch23-a-single-clean-blow
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+  state: resolved

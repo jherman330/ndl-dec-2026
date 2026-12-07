@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-first-walk-a-freedom-or-a-sentence
+type: question
+work: references/homeland/work
+status: draft
+text: Is the first walk past the fence a freedom or the start of a sentence?
+events:
+- scene_id: references/homeland/design/scenes/nineteen-years-inside
+  state: introduced

@@ -1,0 +1,15 @@
+# Relationship established in chapter 15. The bolts. The earlier death-order file is unchanged.
+id: references/homeland/knowledge/relationships/alton-and-drizzt-the-bolts
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/alton
+- references/homeland/knowledge/bios/characters/drizzt
+claim: The master Drizzt knows as the Faceless One looses two lightning bolts. Drizzt dives before the first discharge and comes up armed and unhit. A damaged letter in the sword sentence is not a second claim. Alton decides the revenge will wait no longer on SiNafay and is about to speak the truth. The name and the motive are not said. Gelroos is not restated. Drizzt is not killed.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch15-guenhwyvar
+sources:
+- references/homeland/source/chapter-15#p19-p36
+- references/homeland/design/scenes/ch15-guenhwyvar

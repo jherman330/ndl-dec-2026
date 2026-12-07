@@ -1,0 +1,10 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/if-she-will-not-let-him-whip-the-boy
+type: question
+work: references/homeland/work
+status: draft
+text: If she will not let him whip the boy and will not hear the pleas, what was he
+  summoned to do?
+events:
+- scene_id: references/homeland/design/scenes/ch27-a-young-drow-must-die
+  state: introduced

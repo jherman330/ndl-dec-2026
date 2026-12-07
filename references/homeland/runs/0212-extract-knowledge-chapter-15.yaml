@@ -1,0 +1,35 @@
+# Checkpoint for Chapter 15 knowledge.
+id: references/homeland/runs/0212-extract-knowledge-chapter-15
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-15
+status: completed
+inputs:
+  - references/homeland/source/chapter-15
+  - references/homeland/design/scenes/ch15-dark-side-of-magic
+  - references/homeland/design/scenes/ch15-guenhwyvar
+  - references/homeland/design/scenes/ch15-panther-claws
+outputs:
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/masoj-hunett
+  - references/homeland/knowledge/bios/characters/alton
+  - references/homeland/knowledge/bios/characters/sinafay-hunett
+  - references/homeland/knowledge/bios/monsters/guenhwyvar
+  - references/homeland/knowledge/factions/house-hunett
+  - references/homeland/knowledge/articles/drow-innate-power
+  - references/homeland/knowledge/articles/onyx-figurine
+  - references/homeland/knowledge/articles/grand-melee
+  - references/homeland/knowledge/locations/tier-breche
+  - references/homeland/knowledge/relationships/masoj-and-drizzt-the-tutelage
+  - references/homeland/knowledge/relationships/sinafay-and-masoj-the-posting
+  - references/homeland/knowledge/relationships/alton-and-drizzt-the-bolts
+  - references/homeland/knowledge/relationships/drizzt-and-guenhwyvar-the-hours
+  - references/homeland/knowledge/relationships/masoj-and-alton-the-silence
+  - references/homeland/knowledge/relationships/hunett-and-do-urden-the-pretext
+  - references/homeland/knowledge/journal/ch15-dark-side-of-magic
+  - references/homeland/knowledge/journal/ch15-guenhwyvar
+  - references/homeland/knowledge/journal/ch15-panther-claws
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

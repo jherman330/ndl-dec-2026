@@ -1,0 +1,15 @@
+# Relationship. The whip states the succession. The count is not a family tree.
+id: references/homeland/knowledge/relationships/briza-and-rizzen-it-is-our-way
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/briza
+- references/homeland/knowledge/bios/characters/rizzen
+claim: Patron is meaningless. He lends seed to the matron. He says he sired four. She says three. A daughter spelled Viema is called Zaknafein's in that correction. The arithmetic is not a family tree, and the lines do not name Drizzt as Zaknafein's. She will take Malice's title when age weakens her, or Vierna will, or Maya. It is their way and the word of Lloth. He says a dagger will expedite it. The whip answers. He is not killed. The closing quotes are damaged and are not patched.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch24-it-is-our-way
+sources:
+- references/homeland/source/chapter-24#p98-p112
+- references/homeland/design/scenes/ch24-it-is-our-way

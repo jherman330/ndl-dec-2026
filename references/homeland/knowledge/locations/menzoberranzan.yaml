@@ -1,0 +1,183 @@
+# Knowledge article. Menzoberranzan.
+id: references/homeland/knowledge/locations/menzoberranzan
+type: article
+work: references/homeland/work
+subtype: location
+title: Menzoberranzan
+status: draft
+facts:
+- statement: It is a cavern city of drow. Tier Breche is the high point. The finest houses stand in a mushroom grove. Donigarten holds rothe and slave herders.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/view-from-tier-breche
+  sources:
+  - references/homeland/source/chapter-01#p12-p13
+  - references/homeland/source/chapter-01#p34
+  - references/homeland/design/scenes/crossing-to-the-mushroom-grove
+- statement: Nobles are the children of the recognized families. Bugbears can read a house from hair and cloak. The vista's population sentence is corrupted and is not a count.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/crossing-to-the-mushroom-grove
+  sources:
+  - references/homeland/source/chapter-01#p37-p38
+  - references/homeland/design/scenes/crossing-to-the-mushroom-grove
+- statement: Eight ruling matrons sit in council. Baenre says the years have been quiet since a conflict whose other name is damaged and is not repaired. The readable end of that name is Freth.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch18-we-never-met
+  sources:
+  - references/homeland/source/chapter-18#p57-p59
+  - references/homeland/design/scenes/ch18-we-never-met
+- statement: While the city praises the surface raid, SiNafay holds a report that Do'Urden has lost the Spider Queen's favor, and she does not mean for Malice to hear it soon.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch21-within-ten-days
+  sources:
+  - references/homeland/source/chapter-21#p25-p28
+  - references/homeland/design/scenes/ch21-within-ten-days
+- statement: Only Baenre soldiers wear a house insignia in the open.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/the-road-to-house-baenre
+  sources:
+  - references/homeland/source/chapter-04#p22
+  - references/homeland/design/scenes/the-road-to-house-baenre
+- statement: A noble daughter past her fifth century normally founds her own house. Children born while a daughter still lives under Baenre are commoners, not nobles.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/three-hundred-or-three-hundred-fifty
+  sources:
+  - references/homeland/source/chapter-04#p55
+  - references/homeland/design/scenes/three-hundred-or-three-hundred-fifty
+- statement: Baenre says ninth is one position from a seat on the ruling council. That is her count of the distance, not a settled rank for House Do'Urden.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ninth-house-and-the-warning
+  sources:
+  - references/homeland/source/chapter-04#p60
+  - references/homeland/design/scenes/ninth-house-and-the-warning
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: The narration calls the city a collection of houses. A commoner might latch onto one. A rogue noble will not be accepted. Public embarrassment turns the wheels of justice.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/no-cleric-at-my-call
+  sources:
+  - references/homeland/source/chapter-07#p17
+  - references/homeland/source/chapter-07#p89
+  - references/homeland/design/scenes/seven-centuries-of-searching
+- statement: Slaves of lesser races get out of the way of a matron's disk. Commoners go silent. The guilty house, still unnamed on the road, lies to the northwest.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/nineteen-years-inside
+  sources:
+  - references/homeland/source/chapter-09#p89-p90
+  - references/homeland/design/scenes/nineteen-years-inside
+- statement: More than a thousand nobles gather, with Baenre and the other seven ruling matrons at their head.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/orphans-of-house-freth
+  sources:
+  - references/homeland/source/chapter-09#p101-p102
+  - references/homeland/design/scenes/orphans-of-house-freth
+
+# Appended from chapters 11 and 12. Existing claims above are unchanged.
+- statement: On the balcony Drizzt whispers what the city is and realizes how little he knows beyond the house. Dinin answers a rhetorical question. This is the world, he says, and the Academy will teach it. The descent to the compound floor is the narration's first steps of the dark path.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch11-this-is-the-world
+  sources:
+  - references/homeland/source/chapter-11#p71-p74
+  - references/homeland/design/scenes/ch11-this-is-the-world
+- statement: For every student in this novice class, the tunnel past the spider statues is the first time out of the city.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-only-one-victor
+  sources:
+  - references/homeland/source/chapter-12#p48-p52
+  - references/homeland/design/scenes/ch12-only-one-victor
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: Ninth-year fighters are trusted in the tunnels outside the city. A child's scream comes from a bend the patrol has not yet turned.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-practice-patrols
+  sources:
+  - references/homeland/source/chapter-14#p1-p21
+  - references/homeland/design/scenes/ch14-practice-patrols
+- statement: He is graduated and back inside his own gate. Soldiers stare. Under the balcony he calls the place home and has to ask what the word means after the lair. The entryway is as unfamiliar as his first Academy day. The separation is carried as ten years on a corrupted line and is not restored.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch17-so-i-am-home
+  sources:
+  - references/homeland/source/chapter-17#p1-p8
+  - references/homeland/design/scenes/ch17-so-i-am-home
+- statement: From the balcony the patrol is a watch with no result. The city has not answered either of the outcomes held in one hope.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch17-claws-and-fangs
+  sources:
+  - references/homeland/source/chapter-17#p116-p120
+  - references/homeland/design/scenes/ch17-claws-and-fangs
+
+# Appended from chapters 22 through 24. Existing claims above are unchanged.
+- statement: Belwar knows twenty thousand drow live fewer than five miles from the gnome cavern. That five is not reconciled with twenty miles or with forty.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-plucking-gems
+  sources:
+  - references/homeland/source/chapter-22#p2-p3
+  - references/homeland/design/scenes/ch22-plucking-gems
+- statement: Three full patrol groups mill on the open eastern field, a region with few stalagmites.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+  sources:
+  - references/homeland/source/chapter-22#p6-p9
+  - references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+- statement: A saying in the city is that no one is as alone as the point of a drow patrol. Drizzt has come to understand it.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-might-we-parley
+  sources:
+  - references/homeland/source/chapter-22#p20-p21
+  - references/homeland/design/scenes/ch22-might-we-parley
+- statement: The battle has been endlessly recounted throughout the city before the brothers reach their corridor.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch24-on-your-life
+  sources:
+  - references/homeland/source/chapter-24#p64-p67
+  - references/homeland/design/scenes/ch24-on-your-life
+- statement: The central plaza still holds a crowd, and Vierna and Maya are left there, while the first report reaches the balcony. The enemy house is not named in the city on this page.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch24-eight-drow-dead
+  sources:
+  - references/homeland/source/chapter-24#p1-p4
+  - references/homeland/design/scenes/ch24-eight-drow-dead
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: In the quiet hour the city seems to him a predator's crouched hush. The sentence that follows is damaged and is not a picture of the corners. He leaves by tunnels he knows from patrol. A dark-skinned elf, by his reasoning, would be accepted nowhere in the Realms.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch26-where-would-i-go
+  sources:
+  - references/homeland/source/chapter-26#p2-p14
+  - references/homeland/design/scenes/ch26-where-would-i-go
+- statement: The wand's ball of fire roars into the night. Rubble strikes the cavern's eastern wall and ceiling. The mound's leftover heat is a beacon for the waking city. He takes the glow as the end of stealth.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch28-the-figurine-was-warm
+  sources:
+  - references/homeland/source/chapter-28#p52-p57
+  - references/homeland/source/chapter-28#p76-p77
+  - references/homeland/design/scenes/ch28-the-figurine-was-warm
+- statement: He judges he will not survive long here if he keeps the vow never again to kill a drow. The phrase beside the mounds is the damaged vast draw city and is not read as a repaired name. The drow day, inside the eternal darkness, is the more dangerous hour, by the narration. He looks down for the last time and leaves the city for the untamed Underdark.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch29-never-again
+  sources:
+  - references/homeland/source/chapter-29#p1-p5
+  - references/homeland/source/chapter-29#p95-p100
+  - references/homeland/design/scenes/ch29-never-again

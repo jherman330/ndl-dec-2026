@@ -1,0 +1,15 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-he-train-the-killer-and-keep-the-smile
+type: question
+work: references/homeland/work
+status: draft
+text: Can he train the boy to kill and still keep the smile he just called innocence?
+events:
+- scene_id: references/homeland/design/scenes/this-one-is-different
+  state: introduced
+- scene_id: references/homeland/design/scenes/we-think-alike
+  state: reinforced
+- scene_id: references/homeland/design/scenes/steal-that-smile
+  state: reinforced
+- scene_id: references/homeland/design/scenes/a-feint-within-a-feint
+  state: partially_answered

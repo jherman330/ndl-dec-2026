@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/which-houses-are-fighting
+type: question
+work: references/homeland/work
+status: draft
+text: Which houses are fighting, and will any defending noble survive to accuse?
+events:
+- scene_id: references/homeland/design/scenes/onlookers-not-witnesses
+  state: introduced
+- scene_id: references/homeland/design/scenes/nineteen-years-inside
+  state: reinforced
+- scene_id: references/homeland/design/scenes/orphans-of-house-freth
+  state: resolved

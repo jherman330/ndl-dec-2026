@@ -1,0 +1,22 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch19-song-of-justice
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch19-song-of-justice
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He requires this fight to be glory, honor, and revenge, and he tells the scimitars their ring will sound in the song of justice. He dismisses doubt in order to sleep.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-19#p58-p63
+  domain: characters
+  before: He will go. He hopes the elves will excuse his people, and he already suspects the hope is a lie.
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: From the doorway he hears the vow as a younger brother convincing himself. Drizzt does not see him.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-19#p64
+  domain: knowledge

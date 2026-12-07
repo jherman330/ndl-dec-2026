@@ -1,0 +1,36 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch29-for-zaknafein
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch29-for-zaknafein
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/monsters/guenhwyvar
+  fact: On the silent winds of the Astral Plane a call reaches the panther. It stands despite its pains, recognizes a familiar voice, and runs to answer. The narration calls the summoner its new master. The words of the call are not given. A short while later the cat is beside him, and its ease is a companion of like spirit. The cat is alive. The hope in the pocket is no longer only a hope.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-29#p93-p100
+  domain: characters
+  before: "No sign of the cat remains. In that sentence the name is spelled GuenhwyYar, and one word is only the letters hmt. Those are not a second name and not a word. What remains is that nothing of the cat is there to find. Survival is not shown."
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He comes out of a little tunnel with Guenhwyvar, crosses the Academy courtyard, and looks down on Menzoberranzan for the last time. He grants the people as his by skin and heritage and refuses them as kin. He names Zaknafein a doomed soul and says he leaves as Zak could not. That name is his saying. It is not a body. The goodbye calls Zak father and asks him to take heart about a meeting in a life after this one. The father address is not a new discovery of the kinship spoken in the gym. The narration's word for the cry is split, and a quote mark before the taking-heart clause is stray. Those marks are not cleaned into a new speech. He steps into the tunnel behind the cat and leaves the city. Beyond the guarded borders they will be unprotected, and by his estimation better off.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-29#p95-p100
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He is not on the courtyard. Drizzt names him a doomed soul, a lesson, and a price exacted by Malice's promises, and the goodbye calls him father. The address matches the kinship already spoken. It does not show the body or the stroke. The split word and the stray quote are not a new speech.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-29#p95-p100
+  domain: knowledge
+- subject: references/homeland/knowledge/locations/menzoberranzan
+  fact: The last look is stated as the last. He leaves the city behind him and steps into the untamed Underdark. The house is behind the light he broke.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-29#p95-p100
+  domain: locations

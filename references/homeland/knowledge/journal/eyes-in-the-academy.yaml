@@ -1,0 +1,48 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/eyes-in-the-academy
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/eyes-in-the-academy
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/sinafay-hunett
+  fact: Nineteen years of the ruse is her figure here. An open charge for a kill almost twenty years old would bring the great houses down on Hun'ett. Whispered into the proper ears, the claim might let the council look away. She says a male does not grasp the hierarchy. A damaged letter in that verb is not a different claim. "Fun weight" is not a fact about the mission.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-09#p58-p66
+  - references/homeland/source/chapter-09#p74
+  domain: knowledge
+  before: She counts the better part of two decades of the ruse as proof he will obey. She takes Masoj away.
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: She calls it Daermon N'a'shezbaernon, ninth, known as Do'Urden. That is one house. She lists a master and a mistress, three high priestesses with a fourth nearing, and legions of more than three hundred fifty, trained by Zaknafein. The soldier figure is hers and is not a new census. Another Do'Urden, the student Drizzt, begins soon. Those who have seen him train say he will match Zaknafein.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-09#p68-p75
+  domain: threads
+  before: Malice says three hundred soldiers. Baenre offers three hundred fifty, the troops taken from DeVir. Malice repeats three hundred, and Baenre accepts that figure. No city population is counted from this exchange.
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: He asks if he should kill the boy. Not yet. He is to learn the motive of every move and be ready. The eyebrow that never grew back is still missing.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-09#p59
+  - references/homeland/source/chapter-09#p76-p77
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: If he strikes early while wearing Gelroos, Hun'ett will expose him as an imposter. He would be an unhoused rogue with an executioner on every side. That exposure is her plan, not an event this scene shows.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-09#p78-p80
+  domain: characters
+  before: He cannot believe a house so far back defeated DeVir. She forbids any action, forgives the insolence once, and tells him he is a son of Hun'ett. The scene does not show him planning a blow.
+- subject: references/homeland/knowledge/articles/house-elimination
+  fact: Earlier this night a lesser house struck a rival and, if rumor holds, failed. She has seen that justice and is not allowed to remember the aggressors' names. None of their members survived, by her memory. Those names are not invented.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-09#p81-p82
+  domain: world
+  before: Lights mark a raid of minor houses. No witnesses may survive, or the ruling council answers. Drizzt is corrected from witness to onlooker. Only the defending nobles may accuse, and only if any are left. No house is named.

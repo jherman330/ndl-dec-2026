@@ -1,0 +1,37 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch12-we-are-the-drow
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch12-we-are-the-drow
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/hatchnet
+  fact: He is master of Lore. The room is theirs for fifty cycles of Narbondel, and weapons are forbidden. He teaches that the caverns were not always home, that the drow once walked the surface beside pale elves he calls faeries, and that Lloth guided the forematrons into the Underdark. These paragraphs do not call the speech a lie. He has held the post more than two centuries.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-12#p13-p33
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He recoils and shakes his head when asked where they come from. He sits silent, absorbs the rehearsed speech, and is caught with the others. He does not separate himself from the creed.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-12#p13-p18
+  - references/homeland/source/chapter-12#p26-p33
+  domain: characters
+  before: He climbs in the noble outfit with a dagger in one boot from Dinin. He dismisses the duel with Zak and the questions it forced. He decides this day has no place for them. He answers Kelnozz with Malice's formula, the formal name and the ninth rank. The ninth is the formula, not a new charter. At home he hardly thinks of himself as a noble.
+- subject: references/homeland/knowledge/articles/surface-elves
+  fact: Hatch'net calls the pale elves faeries, friends and kin who turned, slaughtered children and elders, and answered a request for peace with swords and arrows. That history is his lesson. The word lie is not on these paragraphs.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-12#p19-p25
+  domain: world
+- subject: references/homeland/knowledge/articles/lloth
+  fact: He gives her as the rescuer who guided the forematrons and gave the magic to pay the enemies back. An anonymous cry praises her. He lets the slip go. No sign from the goddess is shown.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-12#p26-p33
+  domain: knowledge

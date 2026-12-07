@@ -1,0 +1,153 @@
+# Knowledge article. Drow innate power.
+id: references/homeland/knowledge/articles/drow-innate-power
+type: article
+work: references/homeland/work
+subtype: magic
+title: Drow innate power
+status: draft
+facts:
+- statement: Drow see heat as color. A darkness globe blocks infravision and ordinary sight. Nobles levitate, which is why the family balcony has no stair.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/dinin-rides-to-the-academy
+  sources:
+  - references/homeland/source/chapter-01#p4
+  - references/homeland/source/chapter-01#p41
+  - references/homeland/source/chapter-01#p63
+  - references/homeland/design/scenes/dinin-returns-to-house-do-urden
+- statement: The hand code is treated as a full language.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/bargain-with-the-faceless-one
+  sources:
+  - references/homeland/source/chapter-01#p23
+  - references/homeland/design/scenes/bargain-with-the-faceless-one
+- statement: On the surface they see the first shading of dawn that a surface dweller would miss, and the sun's rays hit their eyes like fire.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch20-a-thousand-suns
+  sources:
+  - references/homeland/source/chapter-20#p69
+  - references/homeland/source/chapter-20#p75
+  - references/homeland/design/scenes/ch20-a-thousand-suns
+- statement: The Faceless One sees by light after decades of candles. Alton, at fifty-five, still sees by heat and has never seen a mirror.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/alton-charges-the-mirror
+  sources:
+  - references/homeland/source/chapter-03#p21-p22
+  - references/homeland/design/scenes/alton-charges-the-mirror
+- statement: The house emblem heightens innate magic. Most nobles can levitate about once a day. Do'Urden nobles can do it repeatedly. Levitation is harder than faerie fire or a globe of darkness. Until the lesson, the coin was only a raw sensation to Drizzt.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/will-yourself-up
+  sources:
+  - references/homeland/source/chapter-05#p10-p12
+  - references/homeland/design/scenes/will-yourself-up
+- statement: Whip lines on bare skin show in infrared as warm trails where the skin was stripped.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/what-more-could-he-become
+  sources:
+  - references/homeland/source/chapter-05#p28
+  - references/homeland/design/scenes/what-more-could-he-become
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: In the inspection fight, faerie fire outlines Drizzt, he drops a darkness globe, and Zak levitates to sweep at face height.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/a-feint-within-a-feint
+  sources:
+  - references/homeland/source/chapter-08#p73-p80
+  - references/homeland/design/scenes/a-feint-within-a-feint
+- statement: SiNafay walks from the dark corridor into candlelight without a flinch.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/gelroos-hunett
+  sources:
+  - references/homeland/source/chapter-09#p16
+  - references/homeland/design/scenes/gelroos-hunett
+
+# Appended from chapters 11 through 13. Existing claims above are unchanged.
+- statement: Drizzt follows Dinin over the balcony in a magical descent to the compound floor. The scene does not name the house emblem or a new spell.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch11-this-is-the-world
+  sources:
+  - references/homeland/source/chapter-11#p74
+  - references/homeland/design/scenes/ch11-this-is-the-world
+- statement: He chooses to fight inside a globe of darkness. That choice is not a claim that his eyes fail in ordinary dark. The master's wand, its blue light, and its lightning are the master's, not a student's innate spell.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch12-it-is-our-way
+  sources:
+  - references/homeland/source/chapter-12#p80-p105
+  - references/homeland/design/scenes/ch12-it-is-our-way
+- statement: The warmth of Kelnozz's fingers in the silent hand code is clear to Drizzt's heat-sensing eyes. A shrug blurs in infrared. The code is used and not taught on the page.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch13-who-was-left-standing
+  sources:
+  - references/homeland/source/chapter-13#p5-p13
+  - references/homeland/design/scenes/ch13-who-was-left-standing
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: On the patrol, darkness and darts are set aside because hook horrors hear better than other Underdark creatures. The silent code is used. The code is not taught on this page.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch14-practice-patrols
+  sources:
+  - references/homeland/source/chapter-14#p5-p16
+  - references/homeland/design/scenes/ch14-practice-patrols
+- statement: Innate darkness and flame come easily in the half year. Cantrips and lesser spells follow. A perfect spell may fail on a drow. The sword does not. No further spell is named.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch15-dark-side-of-magic
+  sources:
+  - references/homeland/source/chapter-15#p13-p16
+  - references/homeland/design/scenes/ch15-dark-side-of-magic
+- statement: Vierna levitates them to the chasm floor and a masking spell hides the pair. The spells are hers. He loses the way back.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch16-behold-a-drider
+  sources:
+  - references/homeland/source/chapter-16#p67-p74
+  - references/homeland/design/scenes/ch16-behold-a-drider
+- statement: He holds that Briza reads minds, and he kills a thought before she can have it. This scene does not show her catch one. The damaged tag on her indiscretion line is not repaired. The line is hers.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch17-so-i-am-home
+  sources:
+  - references/homeland/source/chapter-17#p12-p19
+  - references/homeland/design/scenes/ch17-so-i-am-home
+
+# Appended from chapters 22 and 23. Existing claims above are unchanged.
+- statement: A magically heated sheet, leather on one side and bright to infravision on the other, carries the hammer and the ready-signal. Hand-sign asks the parley and assigns the opening. The code is used and not taught on the page.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-might-we-parley
+  sources:
+  - references/homeland/source/chapter-22#p22-p36
+  - references/homeland/design/scenes/ch22-might-we-parley
+- statement: Drizzt drops a globe of darkness on the guards. The power is used and not taught on the page.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-summoning-stone
+  sources:
+  - references/homeland/source/chapter-22#p37-p38
+  - references/homeland/design/scenes/ch22-summoning-stone
+- statement: Purple faerie fire outlines the gnomes for the melee. The power is used and not taught on the page.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-enemy-saved-his-life
+  sources:
+  - references/homeland/source/chapter-22#p60-p63
+  - references/homeland/design/scenes/ch22-enemy-saved-his-life
+- statement: The patrol's high priestess has a spell that turns a traced square of stone to mud and releases an earth elemental's hold. She carried it as a safeguard. Detection finds the secret door. Paralysis leaves the gnomes able to see the knife, and she calls that the fun. The spells are used. Their words are not taught.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch23-the-gnomes-took-him
+  sources:
+  - references/homeland/source/chapter-23#p4-p13
+  - references/homeland/source/chapter-23#p58-p60
+  - references/homeland/design/scenes/ch23-the-gnomes-took-him

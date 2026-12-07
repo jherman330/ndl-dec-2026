@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-waits-in-the-eastern-tunnels
+type: question
+work: references/homeland/work
+status: draft
+text: What waits in the eastern tunnels during the week they just set?
+events:
+- scene_id: references/homeland/design/scenes/ch21-as-it-once-was
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch22-plucking-gems
+  state: resolved

@@ -1,0 +1,74 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch11-to-lose-is-to-die
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch11-to-lose-is-to-die
+status: draft
+beats:
+- id: references/homeland/design/beats/ch11-to-lose-is-to-die#1
+  order: 1
+  paragraph_start: 41
+  paragraph_end: 50
+  beat_type: reversal
+  function: Take the won fight away with light and a whip.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  action: The ball bursts. Zaknafein had shut his eyes. Drizzt reels, burned and blind. Fighting by ear, Zaknafein whips the ankles and drops him, then stalks him while dreading every step and believing the course is correct. Drizzt blocks a skull-splitting chop and a second angle. Curiosity overtakes the wish to kill. A series of attacks that would have passed many sighted defenses still meets a scimitar.
+  information: The light is beyond anything Drizzt has imagined. Zaknafein has already divorced himself from vision. A damaged print splits that word.
+  emotional_change: Victory becomes agony and the sense of being hunted. Zaknafein's dread mixes with curiosity.
+  tension_change: The inch at the throat is gone. A blind man on the floor is the new target.
+  state_change: Drizzt is down and fighting without sight. Zaknafein is no longer committed only to the kill.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch11-to-lose-is-to-die#2
+  order: 2
+  paragraph_start: 51
+  paragraph_end: 55
+  beat_type: decision
+  function: Put the merciful blow in reach and refuse it.
+  participants:
+  - Drizzt Do'Urden
+  - Zaknafein Do'Urden
+  action: Drizzt yells treachery. The print drops the opening mark the first time, and the second time the word arrives broken and lower. Residual pain costs him his feet and one scimitar, then the other. He asks if Zaknafein so hates to lose. Zaknafein shouts that to lose is to die, that a thousand wins cannot buy another loss, and sets the sword at the throat. It would be one clean blow. He believes he should do it before the Academy's masters get the boy. He sends the sword spinning away, grabs the shirt, and hauls Drizzt up.
+  information: The motive of mercy is stated here, at the throat, not in the earlier paragraph about a preferable outcome.
+  emotional_change: Pain and accusation. Zaknafein's resolve reaches the blow and fails.
+  tension_change: Death is one stroke away, then the weapon is gone.
+  state_change: Both of Drizzt's scimitars are on the floor. Zaknafein's sword is across the room. They are on their feet, face to face.
+  related_beats:
+  - references/homeland/design/beats/ch11-to-lose-is-to-die#1
+  confidence: observed
+- id: references/homeland/design/beats/ch11-to-lose-is-to-die#3
+  order: 3
+  paragraph_start: 56
+  paragraph_end: 64
+  beat_type: recognition
+  function: Make the trick and the enjoyment of killing into a verdict on the people.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  action: They cannot see each other well until the pebble's dweomer fades. A damaged word opens the sentence that says they then look at each other in a different light. Zaknafein calls the burst a trick of Lloth's clerics and smiles, strained, about having turned such light on clerics and high priestesses. Drizzt says treachery a third time. Zaknafein says it is our way and that he will learn. Drizzt says it is Zaknafein's way, and asks if he enjoys killing drow. Zaknafein has no answer. The charge hurts because it rings true, and because he has come to see that penchant as a cowardly response to frustrations he cannot answer. Drizzt says Zaknafein would have killed him. Zaknafein says he did not, and that Drizzt now lives to take a dagger in the back for being blind to their world, or to become one of them. Either way the Drizzt he knew will die.
+  information: The cowardice is Zaknafein's own later view, given by the narrator. Drizzt does not hear that sentence.
+  emotional_change: The strained smile fails. Drizzt's rage drains the blood from his face while his heart still rages. He cannot find words to dispute the two futures.
+  tension_change: The physical threat is over. The future is the threat that remains.
+  state_change: The trick has been explained. The friendship's terms have been rejected. No death has occurred.
+  related_beats:
+  - references/homeland/design/beats/ch11-to-lose-is-to-die#2
+  confidence: observed
+- id: references/homeland/design/beats/ch11-to-lose-is-to-die#4
+  order: 4
+  paragraph_start: 65
+  paragraph_end: 67
+  beat_type: departure
+  function: End the lesson with a warning and a closed door.
+  participants:
+  - Drizzt Do'Urden
+  - Zaknafein Do'Urden
+  action: Drizzt walks away, glare held for many steps. Zaknafein cries after him to go bask in his prowess and to remember that such skills have consequences. The print frays the last marks. Zaknafein retreats to his private chamber. The door's sound spins him around. He whispers the same dismissal, and that the Academy will teach Drizzt who he really is.
+  information: The chamber is the private room already established as his. This scene does not re-explain the locks.
+  emotional_change: Anger leaves the room. What remains in the chamber is lament.
+  tension_change: The fight is over. Finality is a door.
+  state_change: They are separated. The last word is Zaknafein's whisper, not a farewell Drizzt hears.
+  related_beats:
+  - references/homeland/design/beats/ch11-to-lose-is-to-die#3
+  confidence: inferred

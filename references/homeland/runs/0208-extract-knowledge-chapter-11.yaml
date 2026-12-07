@@ -1,0 +1,43 @@
+# Checkpoint for Chapter 11 knowledge.
+id: references/homeland/runs/0208-extract-knowledge-chapter-11
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-11
+status: completed
+inputs:
+  - references/homeland/source/chapter-11
+  - references/homeland/design/scenes/ch11-extension-of-his-rage
+  - references/homeland/design/scenes/ch11-claim-your-second-kill
+  - references/homeland/design/scenes/ch11-to-lose-is-to-die
+  - references/homeland/design/scenes/ch11-this-is-the-world
+  - references/homeland/design/scenes/ch11-twenty-years
+outputs:
+  - references/homeland/knowledge/bios/characters/drizzt
+  - references/homeland/knowledge/bios/characters/zaknafein
+  - references/homeland/knowledge/bios/characters/dinin
+  - references/homeland/knowledge/bios/characters/alton
+  - references/homeland/knowledge/bios/characters/ginafae
+  - references/homeland/knowledge/bios/characters/sinafay-hunett
+  - references/homeland/knowledge/articles/drow-weapon
+  - references/homeland/knowledge/articles/deep-gnomes
+  - references/homeland/knowledge/articles/duergar
+  - references/homeland/knowledge/articles/lloth
+  - references/homeland/knowledge/articles/drow-innate-power
+  - references/homeland/knowledge/factions/house-do-urden
+  - references/homeland/knowledge/factions/house-devir
+  - references/homeland/knowledge/locations/menzoberranzan
+  - references/homeland/knowledge/locations/narbondel
+  - references/homeland/knowledge/relationships/drizzt-and-zaknafein-the-farewell
+  - references/homeland/knowledge/relationships/drizzt-and-zaknafein-no-farewell
+  - references/homeland/knowledge/relationships/dinin-leads-drizzt
+  - references/homeland/knowledge/relationships/alton-and-house-do-urden
+  - references/homeland/knowledge/relationships/alton-recounts-ginafae
+  - references/homeland/knowledge/journal/ch11-extension-of-his-rage
+  - references/homeland/knowledge/journal/ch11-claim-your-second-kill
+  - references/homeland/knowledge/journal/ch11-to-lose-is-to-die
+  - references/homeland/knowledge/journal/ch11-this-is-the-world
+  - references/homeland/knowledge/journal/ch11-twenty-years
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: none
+next_action: Leave threads unwritten.

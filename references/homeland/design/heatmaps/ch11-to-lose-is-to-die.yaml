@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch11-to-lose-is-to-die
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch11-to-lose-is-to-die
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-11#p41-p67
+    rationale: Light, a blind fight, a throat, a thrown sword, an accusation, and a door. The face-to-face slows the middle. The reader still gets a new turn each time the weapon changes hands.
+  - dimension: action_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-11#p41-p55
+    rationale: Blind parries and a whip at the ankles dominate the first half. The talk after the sword is thrown is not exertion. Violence carries the scene and then stops on purpose.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-11#p52-p64
+    rationale: One clean blow is the merciful death he believes he should deal, and then the two Academy dooms replace it. The costly outcome changes shape and does not leave.
+  - dimension: emotional_intensity
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-11#p58-p67
+    rationale: He cannot answer the charge that he enjoys the killing, and the boy leaves with the blood gone from his face. Feeling decides the thrown sword and dominates the closed room.
+  - dimension: character_development
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-11#p54-p67
+    rationale: He chooses not to be the killer, after believing he should. Drizzt revises their way into one man's way and walks out of the friendship. The reader sees both futures altered.
+  - dimension: character_revelation
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-11#p54-p67
+    rationale: The thrown sword, the cowardice he now grants his own killings, and the two futures that both kill the boy the reader knew overturn the friendship and the mercy at once.
+  - dimension: worldbuilding
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-11#p57-p59
+    rationale: One fact, the clerics' ready light and his use of it on priestesses. It explains the trick. It does not teach a wider world.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-11#p54-p64
+    rationale: The throat's motive is said. Which of the two dooms will arrive stays open and is not hunted. Withholding no longer drives the scene.
+  - dimension: stakes
+    value: 10
+    confidence: high
+    locator: references/homeland/source/chapter-11#p54-p64
+    rationale: Life is on the sword point, and then identity. The Drizzt he knew is said to die either way. The reader feels an irreversible cost even after the weapon is thrown.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-11#p57-p57
+    rationale: A strained smile about turning light on priestesses. One bitter beat, offered to ease an anger it does not ease.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-11#p63-p67
+    rationale: The mentorship ends without a death. The reader feels the private training close and the Academy left as the thing that will finish him.
+objective_metrics:
+  word_count: 857
+  dialogue_ratio_estimate: 0.38
+  beat_count: 4

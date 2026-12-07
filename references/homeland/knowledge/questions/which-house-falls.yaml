@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/which-house-falls
+type: question
+work: references/homeland/work
+status: draft
+text: Which house falls if the fight she was granted actually starts?
+events:
+- scene_id: references/homeland/design/scenes/ch18-we-never-met
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch21-within-ten-days
+  state: reinforced

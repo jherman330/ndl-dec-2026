@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-dinin-treat-the-reminder-as-a-clock
+type: question
+work: references/homeland/work
+status: draft
+text: Will Dinin treat the reminder as advice, or as a clock?
+events:
+- scene_id: references/homeland/design/scenes/ch13-so-i-have-learned
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch14-learn-your-place
+  state: reinforced

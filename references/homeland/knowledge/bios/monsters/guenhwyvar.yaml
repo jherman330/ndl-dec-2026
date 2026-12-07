@@ -1,0 +1,146 @@
+# Biography drawn from chapter 19. Guenhwyvar.
+id: references/homeland/knowledge/bios/monsters/guenhwyvar
+type: bio
+work: references/homeland/work
+name: Guenhwyvar
+kind: monster
+monster_scope: individual
+status: draft
+motivation: The cat is the listener Drizzt invited.
+abilities:
+- Masoj summons the panther from the Astral Plane when the figurine's magic permits.
+limitations:
+- The figurine belongs to Masoj. Dinin keeps the cat off the surface raid.
+facts:
+- statement: Drizzt calls Guenhwyvar his finest friend and speaks the doubt only to the cat. Dinin is near enough to hear.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch19-a-surface-raid
+  sources:
+  - references/homeland/source/chapter-19#p1-p10
+  - references/homeland/design/scenes/ch19-a-surface-raid
+- statement: A week before, Dinin put Guenhwyvar at the patrol's point. Masoj said the cat was his. Dinin answered that Masoj was his.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch19-a-surface-raid
+  sources:
+  - references/homeland/source/chapter-19#p3-p5
+  - references/homeland/design/scenes/ch19-a-surface-raid
+- statement: On the surface raid the cat stays in the city. Dinin says the cat belongs to Masoj, and that a point guard is unnecessary once they can surround and close.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch19-the-cat-stays
+  sources:
+  - references/homeland/source/chapter-19#p54-p56
+  - references/homeland/design/scenes/ch19-the-cat-stays
+
+# Appended from chapters 15 and 17. Existing claims above are unchanged. This is the same panther.
+- statement: A huge black panther knocks Alton flat and pins him, then pauses to consider Drizzt. Masoj calls Guenhwyvar off, names it his pet, and dismisses the body into an onyx statuette, back to its own plane. The figurine calls the cat back. They play and spar for hours. Drizzt senses a strength and dignity that belie the enchantment. This is not a second panther.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch15-guenhwyvar
+  sources:
+  - references/homeland/source/chapter-15#p37-p56
+  - references/homeland/design/scenes/ch15-guenhwyvar
+- statement: On the peninsula the cat was placed, crosses in one stride, and tears the life from the scrag. It manages a brush along Drizzt's leg as it obeys. Masoj snarls that it learn its loyalties. A damaged word in that snarl is not a new name. He throws the figurine down and orders the cat gone. The cat is not killed. This chapter names that home the Astral Plane.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch17-another-enemy-defeated
+  sources:
+  - references/homeland/source/chapter-17#p95-p115
+  - references/homeland/design/scenes/ch17-another-enemy-defeated
+
+# Appended from chapters 22 through 25. Existing claims above are unchanged. This is the same panther.
+- statement: Masoj calls the panther to Drizzt's side on the eastern field. The absence is the surface raid and the time at home, printed as mere than a month and read as more than a month, not a second number. After the wizard moves down the line, Drizzt headlocks the cat. The mutter about using the cat to kill Drizzt is not shown as heard, and the cat is not the weapon in that intention.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+  sources:
+  - references/homeland/source/chapter-22#p14-p19
+  - references/homeland/design/scenes/ch22-as-wicked-as-surface-elves
+- statement: The cat is at Masoj's side when he vanishes, then rakes the elemental and sinks into the stone with it. Whether the cat survives is not answered in the chamber.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch22-summoning-stone
+  sources:
+  - references/homeland/source/chapter-22#p46-p59
+  - references/homeland/design/scenes/ch22-summoning-stone
+- statement: Called again, the mist becomes the body in seconds. The cat survived the stone. Masoj did not know that before the call. Ordered to find Drizzt, the cat bounds down the tunnel.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch23-the-gnomes-took-him
+  sources:
+  - references/homeland/source/chapter-23#p14-p21
+  - references/homeland/design/scenes/ch23-the-gnomes-took-him
+- statement: The cat leads the drow charge and then stands protectively beside Drizzt. The cat is alive.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+  sources:
+  - references/homeland/source/chapter-23#p51-p57
+  - references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands
+- statement: The cat drags one dead gnome into the chamber and drops it. The order is to bring more. The next body is not shown. Drizzt sees a sadness and an apology. Masoj kicks the cat back into the tunnel. In the wizard's hands the narration calls the cat a murderer. That judgment is the narration's.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch23-bring-me-more
+  sources:
+  - references/homeland/source/chapter-23#p93-p99
+  - references/homeland/design/scenes/ch23-bring-me-more
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged. This is the same panther. GuenhwyYar is not a second name.
+- statement: Masoj orders the kill. The cat hears the intent, resists, and the magic pulls it onto Drizzt's scent. An extra word in the companion phrase is not a rank. A damaged phrase around the resistance is not repaired. The kill is not done on the summoning ground.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch26-too-easy
+  sources:
+  - references/homeland/source/chapter-26#p23-p32
+  - references/homeland/design/scenes/ch26-too-easy
+- statement: The sight of Drizzt seconds from death gives a strength the creator of the figurine did not foresee. The narration calls that instant a life beyond the magic. The cat and Drizzt kill the cave fisher. The cat then retreats, ears flat and teeth bared. A stray mark in the killing sentence is not dialogue.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch26-beyond-the-magic
+  sources:
+  - references/homeland/source/chapter-26#p45-p56
+  - references/homeland/design/scenes/ch26-beyond-the-magic
+- statement: The command hammers again after the terror. The wound is one and not serious. The sentence that stops on the urges is not finished. A damaged spelling of the master is not a new person. The cat knocks him down in play. It is his in spirit, by the narration, and still held by someone he will not leave it with.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch26-false-master
+  sources:
+  - references/homeland/source/chapter-26#p57-p75
+  - references/homeland/design/scenes/ch26-false-master
+- statement: Fresh blood is on the fur at the maw. Whose blood is not named. Ordered again to kill, the cat lies at Drizzt's feet. The second command fails.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch28-do-as-i-bid
+  sources:
+  - references/homeland/source/chapter-28#p1-p6
+  - references/homeland/design/scenes/ch28-do-as-i-bid
+- statement: Masoj throws the figurine down and orders it gone. It looks to Drizzt, takes the nod, and dissipates. Drizzt says the only owner is Guenhwyvar. The cat walks the planar tunnel toward the Astral Plane, hesitates, and looks back. The sentence between the paragraphs is not glued shut.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch28-only-guenhwyvar
+  sources:
+  - references/homeland/source/chapter-28#p17-p25
+  - references/homeland/design/scenes/ch28-only-guenhwyvar
+- statement: The cat returns in smoke, takes a lightning bolt in the chest, and knocks Alton off the mound. It leaps as the broken wand explodes. Whether it is inside the fire is not stated.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch28-the-broken-wand
+  sources:
+  - references/homeland/source/chapter-28#p42-p57
+  - references/homeland/design/scenes/ch28-the-broken-wand
+- statement: No sign remains in the rubble. The sentence spells the name GuenhwyYar and contains the letters hmt. Those are not a second cat and not a word. Drizzt hopes the cat survived and does not call. Survival is not shown in the rubble.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch28-the-figurine-was-warm
+  sources:
+  - references/homeland/source/chapter-28#p80-p84
+  - references/homeland/design/scenes/ch28-the-figurine-was-warm
+- statement: On the Astral Plane the cat stands despite its pains and runs to a familiar voice. The narration calls the summoner its new master. The words of the call are not given. A short while later it is beside him on the last look, and it goes into the tunnel first. The cat is alive.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch29-for-zaknafein
+  sources:
+  - references/homeland/source/chapter-29#p93-p100
+  - references/homeland/design/scenes/ch29-for-zaknafein

@@ -30,6 +30,7 @@ SCHEMA_FOR_TYPE = {
     "evaluation": "evaluation.schema.json",
     "approval": "approval.schema.json",
     "run": "run.schema.json",
+    "progress": "progress.schema.json",
 }
 
 ROOTS = ("references", "works", "worlds", "patterns")

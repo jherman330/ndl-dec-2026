@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-next-melee-test-the-fight
+type: question
+work: references/homeland/work
+status: draft
+text: Will the next melee let him test the fight Kelnozz claims he already won?
+events:
+- scene_id: references/homeland/design/scenes/ch13-who-was-left-standing
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch13-as-opponents
+  state: reinforced

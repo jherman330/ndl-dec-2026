@@ -1,0 +1,16 @@
+# Relationship established in chapter 10.
+id: references/homeland/knowledge/relationships/malice-and-byuchyuch
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/malice
+- references/homeland/knowledge/bios/characters/byuchyuch
+claim: She changes his appearance only, so the practice room will take him for a male drow, and she tells him the noble items are his if he kills Drizzt. The commoner's place is Maya's promise. He dies under the compelled blade. The place is not given.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch10-finish-the-strike
+sources:
+- references/homeland/source/chapter-10#p20-p24
+- references/homeland/source/chapter-10#p34-p41
+- references/homeland/design/scenes/ch10-finish-the-strike

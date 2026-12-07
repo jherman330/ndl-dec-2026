@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/half-of-these-carts
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/half-of-these-carts
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-09#p90-p100
+    rationale: Jam, whip, bargain, bow. The reader gets one clean transaction and is moving again.
+  - dimension: action_intensity
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p91-p91
+    rationale: The whip clears a few bodies. A brief clash, then a negotiation.
+  - dimension: dramatic_tension
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-09#p94-p100
+    rationale: They have delayed a matron. The want for the lane is opposed by a price they can see coming.
+  - dimension: emotional_intensity
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p97-p100
+    rationale: Their hatred of the dealing, swallowed. The feeling is resigned. Zak's pleasure is a wink, not a storm.
+  - dimension: character_development
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-09#p96-p97
+    rationale: She does what he predicts she will do. The reader sees a method confirmed, not a person changed.
+  - dimension: character_revelation
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p93-p97
+    rationale: The gracious toll is a small new reading of how she travels, and the wink shows Zak making sure the boy sees it. The method matches what the reader already expects of her.
+  - dimension: worldbuilding
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p90-p100
+    rationale: Gray dwarves, rival caravans, and the risk of trading in the city. One custom, the toll inside a pardon.
+  - dimension: mystery_and_intrigue
+    value: 2
+    confidence: high
+    locator: references/homeland/source/chapter-09#p97-p98
+    rationale: Zak tells the reader the gain before she finishes the sentence. Little is withheld.
+  - dimension: stakes
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-09#p98-p100
+    rationale: Half the carts, and a thin compensation. A concrete local cost, paid to get out of the lane.
+  - dimension: humor_and_levity
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-09#p97-p97
+    rationale: The rise from the humorless march is this wink. One lighter beat, the dinner inside the forgiveness, carries the exit for the reader.
+  - dimension: narrative_progression
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p98-p100
+    rationale: A delivery is promised. The justice march is delayed, not redirected. The reader is still on the way.
+objective_metrics:
+  word_count: 362
+  dialogue_ratio_estimate: 0.4
+  beat_count: 2

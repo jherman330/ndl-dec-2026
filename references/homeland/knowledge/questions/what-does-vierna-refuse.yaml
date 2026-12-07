@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-vierna-refuse
+type: question
+work: references/homeland/work
+status: draft
+text: What does Vierna refuse when she calls his words lies?
+events:
+- scene_id: references/homeland/design/scenes/ch27-final-prayers
+  state: introduced

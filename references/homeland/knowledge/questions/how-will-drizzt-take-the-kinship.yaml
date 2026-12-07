@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/how-will-drizzt-take-the-kinship
+type: question
+work: references/homeland/work
+status: draft
+text: How will Drizzt take the kinship after a knockout he was not let in on?
+events:
+- scene_id: references/homeland/design/scenes/a-feint-within-a-feint
+  state: introduced
+- scene_id: references/homeland/design/scenes/speak-less
+  state: partially_answered

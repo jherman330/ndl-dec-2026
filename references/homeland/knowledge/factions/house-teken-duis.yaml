@@ -1,0 +1,22 @@
+# Knowledge article. The house the siege destroys, where the page is readable.
+id: references/homeland/knowledge/factions/house-teken-duis
+type: article
+work: references/homeland/work
+subtype: faction
+title: House Teken'duis
+status: draft
+facts:
+- statement: Where the page is readable, the house under the siege is Teken'duis. Spellings earlier in the gathering are damaged and are not other houses. Baenre says the house has broken the laws and brought the doom. The broken proclamation is not extra speech.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/drow-justice
+  sources:
+  - references/homeland/source/chapter-09#p120-p122
+  - references/homeland/design/scenes/drow-justice
+- statement: Eight braziers roar. High priestesses open gates. Many-armed creatures step through, and even the nearest priestesses back away. Sorcere hammers the top of the house. Melee-Magthere covers the windows. The doors break. A son of the house flees a ten-armed monster onto a high balcony, is struck by a dozen quarrels and three lightning bolts, and is pulled back inside to be devoured. He is not named. The siege runs more than an hour. The creatures are sent back. The house is molten stone.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/drow-justice
+  sources:
+  - references/homeland/source/chapter-09#p121-p131
+  - references/homeland/design/scenes/drow-justice

@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/nineteen-years-inside
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/nineteen-years-inside
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-09#p83-p89
+    rationale: A waking, a march, a street of wonders. The reader moves with the procession and does not get a turn beyond the gate itself.
+  - dimension: action_intensity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p88-p89
+    rationale: A walk through a scrambling city. Exertion is the crowd getting out of the way, not a clash.
+  - dimension: dramatic_tension
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p86-p89
+    rationale: The first outing is also a summons. The pressure is a destination he has not been told in words.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-09#p84-p89
+    rationale: Sleep vanishes. Nineteen years of the fence make the street a feeling. Wonder is the note the procession does not share.
+  - dimension: character_development
+    value: 4
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p84-p86
+    rationale: He wants the outside. Zak already knows what the outside is for. The reader sees eagerness, not a change of belief.
+  - dimension: character_revelation
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-09#p84-p89
+    rationale: Nineteen years behind the fence is one new reading of the wonder. Zak already knows the outing is a sentence, which the boy does not.
+  - dimension: worldbuilding
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-09#p88-p89
+    rationale: The disk, the rank order, slaves of other races, and silent commoners. One street's etiquette, after the briefing's heavier map.
+  - dimension: mystery_and_intrigue
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p85-p86
+    rationale: He asks if the lesson is canceled and is told they shall see. A small withholding. Zak's thought gives the reader the answer.
+  - dimension: stakes
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-09#p86-p86
+    rationale: A justice he is about to witness, still ahead of him. The personal cost is the end of never having left.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-09#p83-p89
+    rationale: No play. The reader is in a first gate and a hurry. The lighter toll is the next lane.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-09#p84-p88
+    rationale: He leaves the compound for the first time, at nineteen. The reader moves him from spectator on a rail to a body in the street.
+objective_metrics:
+  word_count: 318
+  dialogue_ratio_estimate: 0.22
+  beat_count: 2

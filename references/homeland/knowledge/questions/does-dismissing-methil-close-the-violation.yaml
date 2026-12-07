@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-dismissing-methil-close-the-violation
+type: question
+work: references/homeland/work
+status: draft
+text: Does dismissing Methil close the violation, or only hide the witness?
+events:
+- scene_id: references/homeland/design/scenes/methil-in-the-chapel
+  state: introduced

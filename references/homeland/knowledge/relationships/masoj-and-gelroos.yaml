@@ -1,0 +1,15 @@
+# Relationship established in chapter 9.
+id: references/homeland/knowledge/relationships/masoj-and-gelroos
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/characters/gelroos
+claim: Masoj says he killed Gelroos Hun'ett with the two-handed crossbow on the night House DeVir fell, and that the battle with Alton was the excuse. SiNafay says Gelroos was his brother. He damns the bones. Four years of service, and the brother would have barred Sorcere for Melee-Magthere. That death is not shown in this scene.
+confidence: observed
+stance: belief
+learned_in: references/homeland/design/scenes/gelroos-hunett
+sources:
+- references/homeland/source/chapter-09#p34-p37
+- references/homeland/design/scenes/gelroos-hunett

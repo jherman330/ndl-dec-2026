@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-disfavor-thought-stay-uncaught
+type: question
+work: references/homeland/work
+status: draft
+text: Will the thought about Lloth's disfavor stay uncaught until the patrol?
+events:
+- scene_id: references/homeland/design/scenes/ch17-so-i-am-home
+  state: introduced

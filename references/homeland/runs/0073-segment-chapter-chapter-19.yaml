@@ -1,0 +1,17 @@
+# Checkpoint for chapter-19 / segment-chapter.
+id: references/homeland/runs/0073-segment-chapter-chapter-19
+type: run
+work: references/homeland/work
+skill: segment-chapter
+target: references/homeland/source/chapter-19
+status: completed
+inputs:
+  - references/homeland/source/chapter-19
+outputs:
+  - references/homeland/design/scenes/ch19-a-surface-raid
+  - references/homeland/design/scenes/ch19-i-do
+  - references/homeland/design/scenes/ch19-the-cat-stays
+  - references/homeland/design/scenes/ch19-song-of-justice
+prompt: .cursor/skills/segment-chapter/SKILL.md
+git_commit: none
+next_action: Analysis was continued in the same sitting because chapters 18 through 21 were requested together.

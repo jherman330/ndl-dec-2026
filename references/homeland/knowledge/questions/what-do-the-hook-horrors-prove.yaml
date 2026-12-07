@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-do-the-hook-horrors-prove
+type: question
+work: references/homeland/work
+status: draft
+text: What does Zak think the hook horrors prove?
+events:
+- scene_id: references/homeland/design/scenes/ch25-which-has-changed
+  state: introduced

@@ -1,0 +1,15 @@
+# Relationship established in chapter 10.
+id: references/homeland/knowledge/relationships/maya-and-byuchyuch
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/maya
+- references/homeland/knowledge/bios/characters/byuchyuch
+claim: She names him her champion and promises a free commoner's place if he kills one inferior fighter. He is eager after ten years indentured. The place is not given. He is dead before a second fight begins.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch10-finish-the-strike
+sources:
+- references/homeland/source/chapter-10#p20-p24
+- references/homeland/design/scenes/ch10-finish-the-strike

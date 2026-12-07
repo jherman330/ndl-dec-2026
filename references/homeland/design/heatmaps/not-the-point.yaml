@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/not-the-point
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/not-the-point
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-08#p91-p106
+    rationale: A briefing and one warning. The reader gets a steady disclosure and a single clash of definitions.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-08#p91-p106
+    rationale: The drop from the knockout is the change. They talk over an unconscious boy. The reader is in strategy.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-08#p100-p105
+    rationale: Sarcasm is priced at his tongue, and DeVir is the example she may not want. A want to warn her is opposed by the smile.
+  - dimension: emotional_intensity
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p98-p106
+    rationale: A bitten objection and a known, unspoken refusal. One feeling changes his silence and does not dominate the inventory.
+  - dimension: character_development
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p102-p106
+    rationale: He speaks DeVir's lesson and then stops. The reader sees the limit of what he will risk, not a new allegiance.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-08#p102-p106
+    rationale: The limit is the act. The new reading is that she already knows the feeling and has decided it is not the point, and that a tongue is the price of the next sentence.
+  - dimension: worldbuilding
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-08#p91-p103
+    rationale: The rise from a fight that only reused known magic is this map. Arach-Tinilith, favors, the first eight, Baenre's son, and her account of ninth house. Teaching the placement is the scene's work.
+  - dimension: mystery_and_intrigue
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p95-p98
+    rationale: Favors owed, and a motive beyond the laugh about protection. One political question is pressed and only partly answered.
+  - dimension: stakes
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-08#p99-p105
+    rationale: The house's climb, his tongue, and the error DeVir made. The cost is station and speech, not the sword that just dropped.
+  - dimension: humor_and_levity
+    value: 3
+    confidence: medium
+    locator: references/homeland/source/chapter-08#p97-p100
+    rationale: Her laugh that Drizzt would protect the other two, and his sarcasm. Brief, and she prices it.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-08#p93-p99
+    rationale: The Academy becomes a listening post, and Baenre's son is a classmate. The reader enters the political phase of the training.
+objective_metrics:
+  word_count: 333
+  dialogue_ratio_estimate: 0.55
+  beat_count: 2

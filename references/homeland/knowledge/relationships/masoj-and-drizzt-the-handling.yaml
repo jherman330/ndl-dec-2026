@@ -1,0 +1,15 @@
+# Relationship established in chapter 13. The handling, before the later order to kill. That later file is unchanged.
+id: references/homeland/knowledge/relationships/masoj-and-drizzt-the-handling
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Masoj has seen him and heard of the weapons. He adds that the prowess could be first, that Drizzt will claim it one day, and that he himself will be careful. SiNafay has put the handling of Drizzt on Masoj's shoulders. He will execute her will. The will is not quoted, and this scene does not show a killing.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch13-you-will-not-harm-him
+sources:
+- references/homeland/source/chapter-13#p20-p27
+- references/homeland/design/scenes/ch13-you-will-not-harm-him

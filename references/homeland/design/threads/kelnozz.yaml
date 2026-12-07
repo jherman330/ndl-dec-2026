@@ -1,0 +1,34 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/kelnozz
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Kelnozz loses the ally's place
+status: draft
+summary: He offers a team and then strikes from behind, and Drizzt puts him on the floor without killing him.
+setup_id: references/homeland/design/scenes/ch12-only-one-victor
+payoff_id: references/homeland/design/scenes/ch13-so-i-have-learned
+scene_ids:
+- references/homeland/design/scenes/ch12-only-one-victor
+- references/homeland/design/scenes/ch12-it-is-our-way
+- references/homeland/design/scenes/ch13-who-was-left-standing
+- references/homeland/design/scenes/ch13-as-opponents
+- references/homeland/design/scenes/ch13-so-i-have-learned
+bio_ids:
+- references/homeland/knowledge/bios/characters/kelnozz
+steps:
+- scene_id: references/homeland/design/scenes/ch12-only-one-victor
+  statement: Asked the rules of engagement, he says win. In the cavern he offers a team, winks, and says they should defeat the others and then decide the issue. No oath is spoken. The count is already near seventy-five when Drizzt accepts.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch12-it-is-our-way
+  statement: He strikes the back of Drizzt's head and walks away. The rank that blow buys is not announced in the cavern.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch13-who-was-left-standing
+  statement: He expected the barracks visit. He had guessed the naivete when Drizzt asked about rules of engagement. He believes anger will not make this Do'Urden strike. That belief is not tested by a blow in the room. In the hand code he says he should have waited to rise above third, calls Drizzt the finest swordsman he has seen, and calls second the ceiling. He states Drizzt eighth and Berg'inyon of the ruling house tenth. Higher rank, he says, means more daggers at the back. The rule he snaps is to do whatever you can get away with. He holds the higher rank. A master fills the doorway. No punishment is shown.
+  stance: belief
+- scene_id: references/homeland/design/scenes/ch13-as-opponents
+  statement: He asks to join again, this time to the top of the class, and calls second rank highly honored. He says a repeat of the blow would be foolish. Drizzt says that if they meet it will be as opponents. Kelnozz does not follow. The limit on his ambition is Drizzt's knowledge, not a confession in the tunnel.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch13-so-i-have-learned
+  statement: Luck gives Drizzt him as first opponent. The first combination takes him down. Drizzt holds the thrust he wants to drive into the ribs. Kelnozz is not killed.
+  stance: fact

@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-goodbye-an-execution
+type: question
+work: references/homeland/work
+status: draft
+text: Is the goodbye an execution, or a lesson with someone still watching?
+events:
+- scene_id: references/homeland/design/scenes/ch16-goodbye-little-brother
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch16-to-become-a-drider
+  state: resolved

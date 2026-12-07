@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch20-under-the-stars
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch20-under-the-stars
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-20#p12-p24
+    rationale: The body thins, the cave, the sky, the song, and the burden. Successive changes, with the question given room at the end.
+  - dimension: action_intensity
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-20#p14-p19
+    rationale: The drop from a week of chimneys is a magical narrowing and a walk into the night. Movement without an opponent.
+  - dimension: dramatic_tension
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-20#p20-p24
+    rationale: Their nerves and his ease oppose each other, and one fire is already chosen. He cannot tell whether comfort is the trap.
+  - dimension: emotional_intensity
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-20#p20-p24
+    rationale: The rise from a repeated reminder of evil is the lift of the starlight and the burden that follows. Feeling takes the open sky.
+  - dimension: character_development
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-20#p22-p24
+    rationale: The rehearsed vile world fails on contact. He files the failure as a question about his own heart and does not answer it.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-20#p20-p24
+    rationale: One new reading arrives with the sky. His heart lifts under the stars the masters called a warning, and he cannot tell whether the comfort is weakness or truth.
+  - dimension: worldbuilding
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-20#p13-p21
+    rationale: The orb, the shadow-body, a moonless night that is still bright, and the elves' calling. The reader learns how a drow enters this world and how the song is known.
+  - dimension: mystery_and_intrigue
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-20#p22-p24
+    rationale: Weakness or truth of heart is the open question, and the fire in the valley is the next unknown. The scene is driven by what he will not decide.
+  - dimension: stakes
+    value: 6
+    confidence: medium
+    locator: references/homeland/source/chapter-20#p22-p24
+    rationale: If the ease is weakness, the justice he practiced is already failing. The cost is identity, and no blade has been asked yet.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-20#p20-p23
+    rationale: Wonder and anxiety. The nudge that clears his eyes is not a joke.
+  - dimension: narrative_progression
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-20#p19-p24
+    rationale: The raid is no longer a plan in a barrack. He is under the sky, and the first feeling contradicts the briefing.
+objective_metrics:
+  word_count: 589
+  dialogue_ratio_estimate: 0.2
+  beat_count: 3

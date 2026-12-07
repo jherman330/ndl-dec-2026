@@ -1,0 +1,16 @@
+# Relationship established in chapters 19 through 21.
+id: references/homeland/knowledge/relationships/masoj-and-drizzt
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/masoj-hunett
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Masoj holds the figurine Drizzt trusts and is ordered to kill him within ten days. The death is not shown, and the manner is not said.
+confidence: observed
+stance: intention
+learned_in: references/homeland/design/scenes/ch21-within-ten-days
+sources:
+- references/homeland/source/chapter-19#p45
+- references/homeland/source/chapter-21#p32-p40
+- references/homeland/design/scenes/ch21-within-ten-days

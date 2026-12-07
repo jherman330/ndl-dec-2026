@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-a-house-win-a-war-without-favor
+type: question
+work: references/homeland/work
+status: draft
+text: Can a house win a war it has just been told it may not survive?
+events:
+- scene_id: references/homeland/design/scenes/ch25-not-forgiven
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch29-two-less-wizards
+  state: partially_answered

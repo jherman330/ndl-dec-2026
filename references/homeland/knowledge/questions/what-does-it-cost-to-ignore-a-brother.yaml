@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-it-cost-to-ignore-a-brother
+type: question
+work: references/homeland/work
+status: draft
+text: What does it cost to ignore a brother who is now a master?
+events:
+- scene_id: references/homeland/design/scenes/ch12-tier-breche
+  state: introduced

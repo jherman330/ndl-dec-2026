@@ -1,0 +1,15 @@
+# Relationship. The accusation and the altar story. The page does not show the body or the stroke.
+id: references/homeland/knowledge/relationships/malice-and-drizzt-you-killed-him
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/malice
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Drizzt whispers that she killed Zak. She returns that he killed Zak, that his insolence demanded repayment to the Spider Queen, and that Zaknafein went willingly to the altar for Drizzt's sake. The page does not show the body or the stroke. She names him weapon master of House Do'Urden. That station is an offer, not a settled rank. A damaged opening mark on the elven-child line is not repaired.
+confidence: observed
+stance: belief
+learned_in: references/homeland/design/scenes/ch29-you-killed-him
+sources:
+- references/homeland/source/chapter-29#p57-p73
+- references/homeland/design/scenes/ch29-you-killed-him

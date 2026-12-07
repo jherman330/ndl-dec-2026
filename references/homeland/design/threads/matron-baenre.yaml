@@ -1,0 +1,34 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/matron-baenre
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Baenre settles the old charge
+status: draft
+summary: She sends the illithid out of the chapel, and she closes the council by saying they never met.
+setup_id: references/homeland/design/scenes/methil-in-the-chapel
+payoff_id: references/homeland/design/scenes/ch18-we-never-met
+scene_ids:
+- references/homeland/design/scenes/methil-in-the-chapel
+- references/homeland/design/scenes/orphans-of-house-freth
+- references/homeland/design/scenes/drow-justice
+- references/homeland/design/scenes/ch18-we-never-met
+- references/homeland/design/scenes/ch18-we-never-met
+bio_ids:
+- references/homeland/knowledge/bios/characters/matron-baenre
+steps:
+- scene_id: references/homeland/design/scenes/methil-in-the-chapel
+  statement: She credits Gomph, names Methil, answers a thought Malice has not spoken, and sends the illithid out. She says she did not realize the thought was still unspoken.
+  stance: fact
+- scene_id: references/homeland/design/scenes/orphans-of-house-freth
+  statement: She and the other seven ruling matrons head more than a thousand nobles. She proclaims that the guilty house has angered the Spider Queen. Zak says that is only because they failed. She accepts the three Freth orphans. They bear the name Baenre. The eldest is a cleric just finished at the Academy.
+  stance: fact
+- scene_id: references/homeland/design/scenes/drow-justice
+  statement: She tells the house they have broken the laws and brought the doom whether they fight or not. A broken proclamation is not extra speech. Her hand sets the Academy moving.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch18-we-never-met
+  statement: She has another matron test the unmasked man. He says he is Alton DeVir, son of Ginafae, a student of Sorcere on the night House Do'Urden attacked, and the matron assures Baenre that he speaks the truth. She compliments his survival, for a male, and refuses a punishment so old.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch18-we-never-met
+  statement: She declares the matter settled and says it is good that they never met this day. Every matron at the table nods.
+  stance: fact

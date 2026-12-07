@@ -1,0 +1,30 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/faceless-one
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: The Faceless One dies in the bargain
+status: draft
+summary: He agrees to kill Alton for a salve, and a dart from his own crossbow kills him.
+setup_id: references/homeland/design/scenes/bargain-with-the-faceless-one
+payoff_id: references/homeland/design/scenes/masoj-looses-the-dart
+scene_ids:
+- references/homeland/design/scenes/bargain-with-the-faceless-one
+- references/homeland/design/scenes/bargain-with-the-faceless-one
+- references/homeland/design/scenes/alton-is-summoned
+- references/homeland/design/scenes/masoj-looses-the-dart
+bio_ids:
+- references/homeland/knowledge/bios/characters/faceless-one
+steps:
+- scene_id: references/homeland/design/scenes/bargain-with-the-faceless-one
+  statement: Malice offered him a salve for a face an experiment destroyed. He agrees to kill Alton DeVir for it.
+  stance: fact
+- scene_id: references/homeland/design/scenes/bargain-with-the-faceless-one
+  statement: He accepts Dinin's crueler hour.
+  stance: intention
+- scene_id: references/homeland/design/scenes/alton-is-summoned
+  statement: He keeps his back turned and prepares a spell that will kill Alton before the student can learn his family's fate. He knows that breaks Dinin's final instructions. The sentence that names the stake is printed "To much" and is not repaired.
+  stance: intention
+- scene_id: references/homeland/design/scenes/masoj-looses-the-dart
+  statement: A poisoned dart from his own two-handed crossbow takes him in the back. He falls and expires. Masoj is the shooter.
+  stance: fact

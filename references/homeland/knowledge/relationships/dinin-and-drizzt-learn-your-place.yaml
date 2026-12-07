@@ -1,0 +1,15 @@
+# Relationship established in chapter 14. The tongue and the undrawn duel. Earlier files are unchanged.
+id: references/homeland/knowledge/relationships/dinin-and-drizzt-learn-your-place
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/dinin
+- references/homeland/knowledge/bios/characters/drizzt
+claim: Alone, Drizzt calls the child a plant and says Dinin knew all along. Dinin answers with rank in the Academy and the family and does not say yes. Both draw. Drizzt will not attack, and only one leaves if Dinin does. Dinin weighs the end of a rival and does not strike. The Academy curse is corrupted and is not restored. The plant stays the charge, not a fact. Malice is unwarned.
+confidence: inferred
+stance: intention
+learned_in: references/homeland/design/scenes/ch14-learn-your-place
+sources:
+- references/homeland/source/chapter-14#p63-p76
+- references/homeland/design/scenes/ch14-learn-your-place

@@ -1,0 +1,278 @@
+# Knowledge article. Lloth.
+id: references/homeland/knowledge/articles/lloth
+type: article
+work: references/homeland/work
+subtype: culture
+title: Lloth
+status: draft
+facts:
+- statement: She is the Spider Queen, and the narration calls her the true source of a house's strength. Losing her favor is treated as an invitation to attack.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/house-devir-from-the-grove
+  sources:
+  - references/homeland/source/chapter-01#p46
+  - references/homeland/design/scenes/house-devir-from-the-grove
+- statement: The clerical rooms are kept dark for her rites. A third living son can be offered to her to aid a victory. The knife does not complete that offer.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/the-knife-stayed
+  sources:
+  - references/homeland/source/chapter-01#p55
+  - references/homeland/source/chapter-01#p64
+  - references/homeland/source/chapter-02#p52
+  - references/homeland/source/chapter-02#p72
+  - references/homeland/design/scenes/council-in-the-chapel
+- statement: A handmaiden of the Spider Queen is SiNafay's source for the claim that House Do'Urden has lost Lloth's favor. SiNafay does not know the details. Malice, in the same stretch of days, expects the opposite favor from the raid. Neither claim is a sign the scenes show.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch21-within-ten-days
+  sources:
+  - references/homeland/source/chapter-21#p16
+  - references/homeland/source/chapter-21#p24-p26
+  - references/homeland/design/scenes/ch21-a-female-child
+- statement: The matrons bid the raiding party to witness the surface's ultimate horror so they can warn their kindred. The cleric names the sun that horror. Drizzt's private wish aims the same fire at the chapels.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch20-a-thousand-suns
+  sources:
+  - references/homeland/source/chapter-20#p66
+  - references/homeland/source/chapter-20#p80
+  - references/homeland/design/scenes/ch20-a-thousand-suns
+- statement: Only a high priestess may touch the holy items. Briza fetches the sacred candle. Thinking gossip about a high priestess is a killing offense, true or not. No such execution is shown.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/purple-in-both-worlds
+  sources:
+  - references/homeland/source/chapter-03#p63
+  - references/homeland/source/chapter-03#p70
+  - references/homeland/design/scenes/purple-in-both-worlds
+- statement: Reading a high priestess's thoughts is a crime of the highest order. Baenre answers one of Malice's unspoken thoughts and does not say what was taken.
+  confidence: observed
+  stance: fact
+  learned_in: references/homeland/design/scenes/methil-in-the-chapel
+  sources:
+  - references/homeland/source/chapter-04#p39-p40
+  - references/homeland/design/scenes/methil-in-the-chapel
+- statement: Malice takes Baenre's pleasure as Lloth's. Baenre says Lloth would not want the council's rule to become total, that conquest is not the way, and that the goddess is pleased when houses pounce on any that fall out of favor. The verb in the total-rule sentence is damaged and is not repaired. No sign from the goddess is shown.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ninth-house-and-the-warning
+  sources:
+  - references/homeland/source/chapter-04#p61-p66
+  - references/homeland/design/scenes/ninth-house-and-the-warning
+- statement: Vierna calls a question about what Drizzt might become blasphemy against a future high priestess of Lloth the Merciless.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/what-more-could-he-become
+  sources:
+  - references/homeland/source/chapter-05#p30
+  - references/homeland/design/scenes/what-more-could-he-become
+
+# Appended from chapters 7 through 9. Existing claims above are unchanged.
+- statement: Alton states the drow rule that only her clerics deal with the dead.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/no-cleric-at-my-call
+  sources:
+  - references/homeland/source/chapter-07#p18
+  - references/homeland/design/scenes/no-cleric-at-my-call
+- statement: Ginafae's spirit says she is not in Lloth's favor.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/it-was-house
+  sources:
+  - references/homeland/source/chapter-07#p48
+  - references/homeland/design/scenes/it-was-house
+- statement: The yochlol says the Spider Queen is not merciful and has no tolerance for meddling males. Masoj's clause that killing spiders is forbidden breaks off and is not completed.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/fireball-at-his-own-feet
+  sources:
+  - references/homeland/source/chapter-07#p64
+  - references/homeland/source/chapter-07#p67
+  - references/homeland/design/scenes/fireball-at-his-own-feet
+- statement: Baenre proclaims that the guilty house has angered the Spider Queen. Zak whispers that this is only because they failed. Malice infers that too much power in Baenre's hands would make Lloth take exception. No sign from the goddess is shown.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/orphans-of-house-freth
+  sources:
+  - references/homeland/source/chapter-09#p103-p104
+  - references/homeland/source/chapter-09#p118
+  - references/homeland/design/scenes/orphans-of-house-freth
+
+# Appended from chapters 10 through 13. Existing claims above are unchanged.
+- statement: Briza would give Drizzt to Lloth. Malice refuses. She will bear no more children.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch10-this-farce
+  sources:
+  - references/homeland/source/chapter-10#p13-p19
+  - references/homeland/design/scenes/ch10-this-farce
+- statement: If Zaknafein interferes, she says his heart will be given to Lloth. That giving is not done.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch10-do-not-send-him
+  sources:
+  - references/homeland/source/chapter-10#p79
+  - references/homeland/design/scenes/ch10-do-not-send-him
+- statement: Lloth's clerics blessed the drow blade Zak draws. A chopped legend beside that blessing is not a second story.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch11-extension-of-his-rage
+  sources:
+  - references/homeland/source/chapter-11#p1-p3
+  - references/homeland/design/scenes/ch11-extension-of-his-rage
+- statement: The burst he throws is a light trick of Lloth's clerics. He says he has turned such light on clerics and high priestesses. No sign from the goddess is shown.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch11-to-lose-is-to-die
+  sources:
+  - references/homeland/source/chapter-11#p56-p64
+  - references/homeland/design/scenes/ch11-to-lose-is-to-die
+- statement: Alton's account is that Lloth objected when Ginafae spent her power to hinder an ambush of deep gnomes, and that the house was then doomed. No sign from the goddess is shown.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch11-twenty-years
+  sources:
+  - references/homeland/source/chapter-11#p78-p80
+  - references/homeland/design/scenes/ch11-twenty-years
+- statement: Hatch'net gives Lloth as the rescuer who guided the forematrons into the Underdark and gave the magic to pay the enemies back. An anonymous cry praises her. He lets the slip go. These paragraphs do not call the speech a lie. No sign from the goddess is shown.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch12-we-are-the-drow
+  sources:
+  - references/homeland/source/chapter-12#p26-p33
+  - references/homeland/design/scenes/ch12-we-are-the-drow
+- statement: The narration calls the precepts the Spider Queen holds dear lies of hatred that keep the drow in controllable chaos. That label is the narrator's. Drizzt's promise to survive unscathed is already unreliable, and the heated situations are not narrated.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch13-unscathed
+  sources:
+  - references/homeland/source/chapter-13#p63-p70
+  - references/homeland/design/scenes/ch13-unscathed
+
+# Appended from chapters 14 through 17. Existing claims above are unchanged.
+- statement: Vierna says third living sons are customarily sacrificed to Lloth, and that Drizzt was promised. The sacrifice is not carried out. He keeps the charge against the Spider Queen unsaid.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch14-it-never-happened
+  sources:
+  - references/homeland/source/chapter-14#p98-p126
+  - references/homeland/design/scenes/ch14-it-never-happened
+- statement: The graduation ceremony gives highest honors to the first graduate of her school. The matron mistress summons a glabrezu. Red smoke is inhaled. A verb for that color is damaged and is not repaired. A word for the incense is damaged and is not repaired. He cannot find love in the six months of praise. He shuts the door. What the denizen finishes is not shown.
+  confidence: inferred
+  stance: fact
+  learned_in: references/homeland/design/scenes/ch16-ceremony-of-graduation
+  sources:
+  - references/homeland/source/chapter-16#p1-p31
+  - references/homeland/design/scenes/ch16-ceremony-of-graduation
+- statement: He damns the Spider Queen in the passage. She says Lloth brings power. He says Lloth steals what makes them worth more than the stone. Sacrilege keeps a damaged letter and is still that word. There is still time is cut off before a closed quote and is not completed.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch16-sacrilege
+  sources:
+  - references/homeland/source/chapter-16#p32-p54
+  - references/homeland/design/scenes/ch16-sacrilege
+- statement: Vierna names the drider the fate of those who anger the Spider Queen and signals that Lloth withholds mercy. The goddess is not shown speaking.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch16-behold-a-drider
+  sources:
+  - references/homeland/source/chapter-16#p75-p79
+  - references/homeland/design/scenes/ch16-behold-a-drider
+- statement: Malice says that if he speaks ill again she will bring him back to become a drider. A killing would be too easy. That sentence is her intention. He is not transformed.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch16-to-become-a-drider
+  sources:
+  - references/homeland/source/chapter-16#p103-p106
+  - references/homeland/design/scenes/ch16-to-become-a-drider
+- statement: In the chapel she says Lloth has shown favor, which is why two Do'Urdens go. No sign of that favor is staged.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch17-ninth-house
+  sources:
+  - references/homeland/source/chapter-17#p71-p80
+  - references/homeland/design/scenes/ch17-ninth-house
+
+# Appended from chapters 22 through 25. Existing claims above are unchanged.
+- statement: If the favor is real, Malice hopes the Spider Queen may name the house that threatens them. No sign is staged on the balcony. The house is unnamed.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch24-eight-drow-dead
+  sources:
+  - references/homeland/source/chapter-24#p7-p12
+  - references/homeland/design/scenes/ch24-eight-drow-dead
+- statement: The handmaiden says Daermon N'a'shezbaernon has pleased Lloth, and that she will favor House Do'Urden more than the enemies when battle rings out, then perhaps. Malice flinches. Lloth never promises, by that acceptance. The Spider Queen does not give an answer already known. Malice refuses to beg a rescue and promises pain from powers already given. The goddess is not shown apart from the handmaiden.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-already-known
+  sources:
+  - references/homeland/source/chapter-24#p23-p46
+  - references/homeland/design/scenes/ch24-already-known
+- statement: Briza calls daughter-succession their way and the word of Lloth. The goddess does not speak. The closing quotes are damaged.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch24-it-is-our-way
+  sources:
+  - references/homeland/source/chapter-24#p105-p108
+  - references/homeland/design/scenes/ch24-it-is-our-way
+- statement: One pleasing act does not dispel a displeasure from the recent past. The act is not named. The handmaiden says, one final time, that the Spider Queen does not reply to questions whose answers are already known. A stray mark on the blast and a sentence split after House are one departure.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch25-not-forgiven
+  sources:
+  - references/homeland/source/chapter-25#p1-p8
+  - references/homeland/design/scenes/ch25-not-forgiven
+- statement: Over the bowl, Briza says Drizzt angered the Spider Queen. Mercy is refused because it would further invoke displeasure. Lloth must be appeased before the war. That judgment is the matrons'. The goddess is not shown answering it.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch25-so-now-we-know
+  sources:
+  - references/homeland/source/chapter-25#p70-p76
+  - references/homeland/design/scenes/ch25-so-now-we-know
+- statement: Zak would sacrifice everything for a chance at her ugly face, and he says so would Drizzt. The quotation on that agreement is broken and is not rewritten. The children stay outside the salvation he claims for other drow. She is not faced.
+  confidence: inferred
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch25-no-longer-alone
+  sources:
+  - references/homeland/source/chapter-25#p93-p102
+  - references/homeland/design/scenes/ch25-no-longer-alone
+
+# Appended from chapters 26 through 29. Existing claims above are unchanged.
+- statement: Malice says the boy has displeased the Spider Queen and that the elven child lives. The house is not in her favor and must correct the situation. She is not shown in the room. The price is not yet the death.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch27-lloth-knew
+  sources:
+  - references/homeland/source/chapter-27#p33-p41
+  - references/homeland/design/scenes/ch27-lloth-knew
+- statement: She demands a young drow's death if Daermon N'a'shezbaernon is to have hope against Hun'ett, by Malice's say. That death is not done. The formal name is the house already on file.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch27-a-young-drow-must-die
+  sources:
+  - references/homeland/source/chapter-27#p55-p63
+  - references/homeland/design/scenes/ch27-a-young-drow-must-die
+- statement: The chant offers hopes of appeasement. Heat and the braziers mean to Zak that contact with a darker plane has been made. He sets the chant aside after the words Take this. The rest of that prayer is outside his attention. The dagger hovers. The stroke is not on the page.
+  confidence: observed
+  stance: intention
+  learned_in: references/homeland/design/scenes/ch27-final-prayers
+  sources:
+  - references/homeland/source/chapter-27#p85-p91
+  - references/homeland/design/scenes/ch27-final-prayers
+- statement: Malice says Lloth has forgiven Drizzt's insolence and that the Spider Queen demanded restitution for the deception of the living elven child. That account is hers. The page does not show the goddess or the stroke.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch29-you-killed-him
+  sources:
+  - references/homeland/source/chapter-29#p57-p73
+  - references/homeland/design/scenes/ch29-you-killed-him
+- statement: Drizzt calls the spider she claims as a deity a lie as great as her rules, and he damns the Spider Queen when the light breaks. A true god is cried and not named.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch29-not-likely
+  sources:
+  - references/homeland/source/chapter-29#p79-p90
+  - references/homeland/design/scenes/ch29-not-likely

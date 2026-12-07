@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/has-the-cat-already-paused
+type: question
+work: references/homeland/work
+status: draft
+text: Has the cat already paused for him in a way the figurine can still cancel?
+events:
+- scene_id: references/homeland/design/scenes/ch15-guenhwyvar
+  state: introduced

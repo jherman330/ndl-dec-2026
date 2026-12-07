@@ -1,0 +1,38 @@
+# Arc drawn from the bio by draw-journeys. Statements are copied.
+id: references/homeland/design/threads/briza
+type: thread
+work: references/homeland/work
+thread_kind: arc
+title: Briza is stayed twice
+status: draft
+summary: She is newly ordained and ready with the knife, and at the end the whip does not land.
+setup_id: references/homeland/design/scenes/council-in-the-chapel
+payoff_id: references/homeland/design/scenes/ch29-not-likely
+scene_ids:
+- references/homeland/design/scenes/council-in-the-chapel
+- references/homeland/design/scenes/council-in-the-chapel
+- references/homeland/design/scenes/the-knife-stayed
+- references/homeland/design/scenes/ch10-never-strike-a-female
+- references/homeland/design/scenes/ch25-the-scrying-bowl
+- references/homeland/design/scenes/ch29-not-likely
+bio_ids:
+- references/homeland/knowledge/bios/characters/briza
+steps:
+- scene_id: references/homeland/design/scenes/council-in-the-chapel
+  statement: She is the eldest daughter and a newly ordained high priestess.
+  stance: fact
+- scene_id: references/homeland/design/scenes/council-in-the-chapel
+  statement: She expects a boy, the third living son, and moves to sacrifice him.
+  stance: intention
+- scene_id: references/homeland/design/scenes/the-knife-stayed
+  statement: After Nalfein's death she still wants the knife to fall, and Malice overrules her.
+  stance: intention
+- scene_id: references/homeland/design/scenes/ch10-never-strike-a-female
+  statement: After the nick on Maya, her six heads beat Drizzt unconscious through the new armor while she screams that he must never strike a drow female.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch25-the-scrying-bowl
+  statement: She names the scrying bowl, sets it with trembling hands, and brings the onyx chalice. She sits to watch. The chant is Malice's and is not translated.
+  stance: fact
+- scene_id: references/homeland/design/scenes/ch29-not-likely
+  statement: She demands the title matron and holds because the room is ignoring her. She calls him an insolent slug and raises the snake whip. He strikes first with the globe. The whip does not land.
+  stance: intention

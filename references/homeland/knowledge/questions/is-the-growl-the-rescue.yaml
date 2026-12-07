@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-growl-the-rescue
+type: question
+work: references/homeland/work
+status: draft
+text: Is the growl the rescue, or the kill Masoj ordered?
+events:
+- scene_id: references/homeland/design/scenes/ch26-death-might-be-preferable
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch26-beyond-the-magic
+  state: resolved

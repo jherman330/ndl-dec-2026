@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-the-poisoned-body-be-brought-back
+type: question
+work: references/homeland/work
+status: draft
+text: Can a body this full of poison be worth bringing back?
+events:
+- scene_id: references/homeland/design/scenes/ch16-goodbye-little-brother
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch16-to-become-a-drider
+  state: resolved

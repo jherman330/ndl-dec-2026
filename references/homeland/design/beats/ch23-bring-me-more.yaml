@@ -1,0 +1,83 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch23-bring-me-more
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch23-bring-me-more
+status: draft
+beats:
+- id: references/homeland/design/beats/ch23-bring-me-more#1
+  order: 1
+  paragraph_start: 82
+  paragraph_end: 83
+  beat_type: reversal
+  function: Turn the escaped healthy gnomes into a new order to catch.
+  participants:
+  - Dinin Do'Urden
+  - drow warriors
+  action: Even as Belwar is leaving, the dark elves who chased the fleeing gnomes return from the other tunnel. One complains they could not catch them in these tiny passageways. The line breaks the word as "passage-ways." Dinin growls a damn. Sending a handless gnome victim back to Blingdenstone is one thing. Letting healthy members of the expedition escape is another. He wants them caught.
+  information: Some gnomes got away through tunnels the drow could not run. Belwar's mutilation was an acceptable message. Living, unhurt escapees are not. The chase on foot has failed.
+  emotional_change: The satisfaction of the hands is broken by the complaint.
+  tension_change: A finished chamber opens into a hunt that has already missed.
+  state_change: Dinin has a new order. The pursuers are back empty-handed. Belwar is already going.
+  related_beats:
+  - references/homeland/design/beats/ch23-cut-off-the-gnomes-hands#6
+  confidence: observed
+- id: references/homeland/design/beats/ch23-bring-me-more#2
+  order: 2
+  paragraph_start: 84
+  paragraph_end: 92
+  beat_type: pursuit
+  function: Aim the cat at the pleasure and make Drizzt argue a finished task.
+  participants:
+  - Masoj Hun'ett
+  - Guenhwyvar
+  - Drizzt Do'Urden
+  - Dinin Do'Urden
+  action: Masoj proclaims Guenhwyvar can catch them, calls the cat to his side, and eyes Drizzt all the while. Drizzt's heart races as the wizard pats the cat. Masoj tells his pet there is hunting left to be done, and watches Drizzt squirm, knowing Drizzt does not approve of the cat in such tactics. Drizzt asks Dinin if they are gone, voice on the edge of desperation. Dinin replies calmly that they are running all the way back to Blingdenstone, if the patrol lets them. Drizzt asks if they will return. Dinin's sour scowl reflects the absurdity and answers "Would you?" Drizzt says the task is complete, trying vainly to find a way out of Masoj's ignoble designs for the panther. Dinin agrees they have won the day, though their own losses have been great, and that they may find still more fun with the wizard's pet. The closing mark on that line is damaged. The fun is the discernible offer. Masoj echoes "Fun" pointedly at Drizzt and sends Guenhwyvar into the tunnels to learn how fast a frightened gnome can run.
+  information: Masoj knows the disapproval and uses the hunt as a thing to watch Drizzt suffer. Dinin treats return as absurd and the day as won, with losses, and still wants the pet's fun. The cat is sent. No kill has happened yet in this beat.
+  emotional_change: A racing heart and a desperate question meet a calm absurdity, then the pointed echo of fun.
+  tension_change: A failed foot-chase becomes a hunt Drizzt cannot argue down.
+  state_change: Guenhwyvar is in the tunnels on Masoj's order. The task Drizzt called complete is still open for sport.
+  related_beats:
+  - references/homeland/design/beats/ch23-bring-me-more#1
+  - references/homeland/design/beats/ch22-as-wicked-as-surface-elves#4
+  confidence: observed
+- id: references/homeland/design/beats/ch23-bring-me-more#3
+  order: 3
+  paragraph_start: 93
+  paragraph_end: 97
+  beat_type: loss
+  function: Bring the corpse in and have both the hunter and the swordsman recognize the use.
+  participants:
+  - Guenhwyvar
+  - Masoj Hun'ett
+  - Drizzt Do'Urden
+  action: Only a few minutes later Guenhwyvar comes back dragging a dead gnome in its mouth. Masoj commands "Return!" as the cat drops the body at his feet, and "Bring me more!" Drizzt's heart drops at the flop on the stone. He looks into the cat's eyes and sees a sadness as profound as his own. The panther is a hunter, honorable in its own way as Drizzt is. To Masoj, Guenhwyvar is a toy and nothing more, an instrument for perverted pleasures, killing for no reason other than the master's joy of killing. In the wizard's hands the cat is no more than a murderer. Guenhwyvar pauses at the entrance to the small tunnel and looks to Drizzt almost apologetically.
+  information: One gnome is dead by the cat and on the floor. The order is for more. The sadness and the apology are what Drizzt sees in the animal. The murderer sentence is the narration's judgment of the wizard's use, not a speech Masoj makes. The cat has not left again yet. It is paused at the entrance.
+  emotional_change: The hunt's result lands as a shared sadness and an apology the cat is given room to look.
+  tension_change: A sent hunter returns with proof, and the proof is immediately insufficient.
+  state_change: A dead gnome lies at Masoj's feet. Guenhwyvar is ordered back in and has not yet gone. Drizzt has the cat's look.
+  related_beats:
+  - references/homeland/design/beats/ch23-bring-me-more#2
+  confidence: observed
+- id: references/homeland/design/beats/ch23-bring-me-more#4
+  order: 4
+  paragraph_start: 98
+  paragraph_end: 99
+  beat_type: payoff
+  function: Spend the missed murder as the kick, and leave the patrol laughing at the wrong drama.
+  participants:
+  - Masoj Hun'ett
+  - Guenhwyvar
+  - Drizzt Do'Urden
+  - Dinin Do'Urden
+  - the drow patrol
+  action: Masoj screams "Return!" and kicks the cat in the rear. He too turns an eye back on Drizzt, a vindictive eye. He missed his chance to kill the young Do'Urden. He will have to be careful how he explains such a mistake to his unforgiving mother. The mother is not named. He decides to worry about that encounter later. For now he has the satisfaction of watching Drizzt suffer. Dinin and the others are oblivious to the drama between Masoj and Drizzt. They are too engaged in the wait for Guenhwyvar's return, too engaged in speculating on the terror the gnomes will cast back at such a perfect killer, and too caught in the macabre humor of the moment, the perverted drow humor that brings laughter when tears are needed.
+  information: The kill Masoj missed is still unpaid with his mother, and he postpones it. The suffering is the substitute he takes now. The patrol does not see that exchange. They are waiting for another return and laughing. The chapter ends with the cat ordered back and the next body not yet in the room. Tears are what the narration says the moment needed.
+  emotional_change: The apology is kicked. Masoj's miss settles into satisfaction. The patrol's mood is laughter.
+  tension_change: A private vengeance is cashed as cruelty, while the group takes the same hunt as humor.
+  state_change: Guenhwyvar is sent again. Masoj's account with his mother is deferred. Drizzt is the audience of the suffering. The patrol is waiting and laughing.
+  related_beats:
+  - references/homeland/design/beats/ch23-bring-me-more#3
+  - references/homeland/design/beats/ch22-enemy-saved-his-life#4
+  confidence: observed

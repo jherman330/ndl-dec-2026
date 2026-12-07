@@ -1,0 +1,22 @@
+# Knowledge article. House Kenafin.
+id: references/homeland/knowledge/factions/house-kenafin
+type: article
+work: references/homeland/work
+subtype: faction
+title: House Kenafin
+status: draft
+facts:
+- statement: Kelnozz names House Kenafin and gives it as the fifteenth house. That rank is his declaration on the stair, not a settled charter. He bows to Drizzt because the surname Do'Urden is the one he was taught to honor.
+  confidence: observed
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch12-tier-breche
+  sources:
+  - references/homeland/source/chapter-12#p7-p11
+  - references/homeland/design/scenes/ch12-tier-breche
+- statement: In the barracks he calls himself Kelnozz of Kenafin and claims third in the class. That place is the standing he states, not a house rank.
+  confidence: inferred
+  stance: belief
+  learned_in: references/homeland/design/scenes/ch13-who-was-left-standing
+  sources:
+  - references/homeland/source/chapter-13#p10-p13
+  - references/homeland/design/scenes/ch13-who-was-left-standing

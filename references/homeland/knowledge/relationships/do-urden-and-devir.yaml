@@ -1,0 +1,16 @@
+# Relationship established in chapters 1 and 2.
+id: references/homeland/knowledge/relationships/do-urden-and-devir
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/factions/house-do-urden
+- references/homeland/knowledge/factions/house-devir
+claim: Do'Urden attacks DeVir on the night of the birth, while DeVir is out of Lloth's favor.
+confidence: observed
+stance: fact
+learned_in: references/homeland/design/scenes/march-on-house-devir
+sources:
+- references/homeland/source/chapter-01#p46
+- references/homeland/source/chapter-02#p1-p4
+- references/homeland/design/scenes/house-devir-from-the-grove

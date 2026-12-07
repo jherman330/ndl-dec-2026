@@ -1,0 +1,15 @@
+# Relationship established in chapter 8.
+id: references/homeland/knowledge/relationships/drizzt-and-nalfein
+type: relationship
+work: references/homeland/work
+status: draft
+endpoints:
+- references/homeland/knowledge/bios/characters/drizzt
+- references/homeland/knowledge/bios/characters/nalfein
+claim: Zak tells Drizzt he had an older brother, Nalfein, a wizard killed in battle the night Drizzt drew breath, at the hands of a drow. The death is not shown. The killer is not named. A guess of war with another city is left standing.
+confidence: observed
+stance: belief
+learned_in: references/homeland/design/scenes/died-at-the-hands-of-a-drow
+sources:
+- references/homeland/source/chapter-08#p43-p50
+- references/homeland/design/scenes/died-at-the-hands-of-a-drow

@@ -1,0 +1,71 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch12-tier-breche
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch12-tier-breche
+status: draft
+beats:
+- id: references/homeland/design/beats/ch12-tier-breche#1
+  order: 1
+  paragraph_start: 1
+  paragraph_end: 5
+  beat_type: arrival
+  function: Bring him onto Tier Breche under guard and under the three structures.
+  participants:
+  - Drizzt Do'Urden
+  action: He climbs in the noble outfit, dagger in one boot from Dinin, passes between the pillars and two impassive last-year guards, and is caught by the three buildings rather than by the three dozen other students. He places Sorcere, Arach-Tinilith, and Melee-Magthere, and understands the pyramid as his home for nine years. His companions are the novice fighters. Twenty-five is unusually large. Several novices are nobles. He wonders how Zaknafein's sessions compare with the fights those nobles have had with their own weapon masters.
+  information: The six-month placements are stated as the shape of the tenth year. The Sorcere phrase is printed damaged, with "sixth" where the parallel later in the same page is "six." The card reads the damaged word as six and does not treat it as a fraction or a sixth school.
+  emotional_change: Awe at the architecture. Then the private measurement against other houses.
+  tension_change: The city becomes a campus with a term of years.
+  state_change: He is inside the Academy grounds and has identified his school.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch12-tier-breche#2
+  order: 2
+  paragraph_start: 6
+  paragraph_end: 6
+  beat_type: decision
+  function: Refuse the last duel a place on this day.
+  participants:
+  - Drizzt Do'Urden
+  action: Those comparisons lead him back to the unpleasant duel with Zaknafein. He dismisses the memories and, more pointedly, the questions Zaknafein's observations forced on him. He decides there is no place for such doubts on this occasion. Melee-Magthere is the greatest test and lesson of his young life.
+  information: The scene does not replay the light or the throat.
+  emotional_change: Disturbance is pushed down on purpose.
+  tension_change: A private fear is deferred, not answered.
+  state_change: He enters the day having chosen not to carry the hall's argument.
+  related_beats:
+  - references/homeland/design/beats/ch12-tier-breche#1
+  confidence: observed
+- id: references/homeland/design/beats/ch12-tier-breche#3
+  order: 3
+  paragraph_start: 7
+  paragraph_end: 11
+  beat_type: alliance
+  function: Give him a novice who treats the surname as rank.
+  participants:
+  - Kelnozz of House Kenafin
+  - Drizzt Do'Urden
+  action: Kelnozz greets him from behind, wearing sword and dirk uncomfortably and looking more nervous than Drizzt, which comforts him. Kelnozz names House Kenafin, fifteenth house. Drizzt answers with the formula Malice taught, including the formal name and the ninth rank. Kelnozz hears the shared surname, calls him a noble, and bows. Drizzt starts to like the place. At home he hardly thinks of himself as a noble. The liking is dispelled as soon as the masters come out.
+  information: Fifteenth and ninth are the ranks exchanged. The bow is for the surname, not for anything he has done.
+  emotional_change: Nervousness eases into a brief pride, then loses its object.
+  tension_change: A peer's honor arrives and is immediately framed as fragile.
+  state_change: He has an acquaintance in the class and has performed the house's introduction.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch12-tier-breche#4
+  order: 4
+  paragraph_start: 12
+  paragraph_end: 12
+  beat_type: arrival
+  function: Hide the brother and drive the class indoors.
+  participants:
+  - Drizzt Do'Urden
+  - Dinin Do'Urden
+  action: He sees Dinin among the masters and pretends, as warned, not to notice and not to expect special treatment. Whips snap. Masters shout the consequences of tarrying. He rushes inside with the others. They are herded through side corridors into an oval room.
+  information: Dinin's status here is master, shown by his place among them. The scene does not date his appointment.
+  emotional_change: The brief liking of the bow is gone. Obedience replaces it.
+  tension_change: The compound becomes a place where delay is punished.
+  state_change: The novices are inside Melee-Magthere. The brother has been publicly ignored.
+  related_beats:
+  - references/homeland/design/beats/ch12-tier-breche#3
+  confidence: observed

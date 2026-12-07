@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-the-years-of-joy-survive-inspection
+type: question
+work: references/homeland/work
+status: draft
+text: Can the years of joy survive the first person who comes to inspect them?
+events:
+- scene_id: references/homeland/design/scenes/steal-that-smile
+  state: introduced
+- scene_id: references/homeland/design/scenes/show-her
+  state: partially_answered

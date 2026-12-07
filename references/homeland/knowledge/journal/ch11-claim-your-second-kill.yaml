@@ -1,0 +1,24 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch11-claim-your-second-kill
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch11-claim-your-second-kill
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He defines the title as the feeling of murder. He offers the pleasure of killing a high priestess and the screams of dying children. This scene does not say which children. He tells Drizzt to claim a second kill in the belly. A lazy thrust loses one sword. A ceramic ball of the kind that has aided him before is in his hand and unused. The preferable outcome he dreads is not named here.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-11#p18-p40
+  domain: characters
+  before: He hopes Drizzt does not have a drow warrior's heart, and he concludes that either answer dooms the boy. The scene does not prove the doom. He draws the sister blade and walks toward Drizzt. The act he knows he must do stays unnamed.
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He has claimed the title and been refused it. A damaged break in the pretender line is the refusal, not a second sentence. He damns Zak and comes on to defeat the taunts, not to kill. He stops the other scimitar an inch from the throat.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-11#p11-p30
+  - references/homeland/source/chapter-11#p31-p40
+  domain: characters
+  before: He does not hear the whisper. He is spinning attacks at a dummy. Zak wonders whether weapon-play will ever be play for him again.

@@ -1,0 +1,68 @@
+# Observed heatmap for the Chapter 17 private warning. Presence, not quality.
+id: references/homeland/design/heatmaps/ch17-protect-your-brother
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch17-protect-your-brother
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-17#p88-p94
+    rationale: One exit, one misread, and one sentence. The scene is short and does not dwell past the drider she is glad to name.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-17#p88-p94
+    rationale: He walks out. She steps in front. No blow. The spring is mood, not a struggle.
+  - dimension: dramatic_tension
+    value: 8
+    confidence: high
+    locator: references/homeland/source/chapter-17#p90-p94
+    rationale: Failure to protect Dinin is priced at Lloth's judgment before he can leave the chapel. The costly body is immediate as a promise, and the misread of Zak is locked by the same block.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-17#p88-p94
+    rationale: His hope and Drizzt's suspicion occupy the same steps, then her voice shrinks him. Feeling splits the exit and then yields to the threat.
+  - dimension: character_development
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p89-p92
+    rationale: The suspicion of Zak hardens on a wrong cause. Her terms for him gain a second offense. Neither becomes a different person in the minute.
+  - dimension: character_revelation
+    value: 5
+    confidence: high
+    locator: references/homeland/source/chapter-17#p88-p89
+    rationale: The reader already has the hope in the spring. The new reading is Drizzt locking the opposite cause onto those same strides, and the door making the error stick.
+  - dimension: worldbuilding
+    value: 3
+    confidence: high
+    locator: references/homeland/source/chapter-17#p92-p94
+    rationale: The rank lecture is over, which is why the world's rules drop. The drider and Lloth's judgment are repeated, not taught. The common weal is a phrase for his misunderstanding, not a new custom.
+  - dimension: mystery_and_intrigue
+    value: 4
+    confidence: high
+    locator: references/homeland/source/chapter-17#p88-p89
+    rationale: Why he hurried is open to Drizzt and closed to the reader. The irony is one beat. The threat that follows has no secret.
+  - dimension: stakes
+    value: 9
+    confidence: high
+    locator: references/homeland/source/chapter-17#p92-p94
+    rationale: Dinin's life is the duty, and Drizzt's body is the price of bungling it. Identity as a drider is named again, close enough that she enjoys the specification.
+  - dimension: humor_and_levity
+    value: 1
+    confidence: medium
+    locator: references/homeland/source/chapter-17#p88-p89
+    rationale: The spring can be misread as eagerness. It is not a joke. The chapel's small laughs are finished.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-17#p90-p94
+    rationale: The group plan becomes a personal penalty, and the mentor leaves with the wrong meaning attached. One thread tightens. The patrol itself has not begun.
+objective_metrics:
+  word_count: 206
+  dialogue_ratio_estimate: 0.35
+  beat_count: 2

@@ -1,0 +1,68 @@
+# Observed heatmap. Presence, not quality.
+id: references/homeland/design/heatmaps/ch19-i-do
+type: heatmap
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch19-i-do
+intent: observed
+rubric: fantasy.v1
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-19#p32-p46
+    rationale: Envy, the ban, the scolding, and the figurine. One refusal, then a button that reopens the threat.
+  - dimension: action_intensity
+    value: 1
+    confidence: high
+    locator: references/homeland/source/chapter-19#p35-p45
+    rationale: A window, a whirl, a toss of stone. The reader is in a conversation. No hunt and no blow.
+  - dimension: dramatic_tension
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-19#p36-p46
+    rationale: Alton wants two deaths at a safe distance. The ban and the missing command oppose him, and the smile says the death is merely postponed.
+  - dimension: emotional_intensity
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-19#p33-p46
+    rationale: Forlorn refusal, accusation, and then the pleasure of the toss. One feeling replaces the sulk.
+  - dimension: character_development
+    value: 5
+    confidence: medium
+    locator: references/homeland/source/chapter-19#p43-p46
+    rationale: He will not move before his matron, and he already knows the death he wants. The reader sees a held intention, not a change of loyalty.
+  - dimension: character_revelation
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-19#p43-p46
+    rationale: The hunger to kill the brothers is already known. The new reading is the weapon. The figurine of the cat Drizzt trusts is the death Masoj says he already understands, and the matron's order is still the gate.
+  - dimension: worldbuilding
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-19#p34-p41
+    rationale: Two decades without a surface raid, a ban on wizards under open sky, and a fireball that outgrew itself. The rule is the scene's news.
+  - dimension: mystery_and_intrigue
+    value: 7
+    confidence: high
+    locator: references/homeland/source/chapter-19#p39-p46
+    rationale: Was the old fireball a convenient murder, and how does the figurine kill? He shows the stone and withholds the stroke.
+  - dimension: stakes
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-19#p36-p43
+    rationale: Two named lives are the hunger, and there is still no order. The reader holds a threat that cannot be spent tonight.
+  - dimension: humor_and_levity
+    value: 2
+    confidence: medium
+    locator: references/homeland/source/chapter-19#p32-p42
+    rationale: The drop from the corridor's sarcasm is envy and a scolding. The toss is pleased, and it is not a joke.
+  - dimension: narrative_progression
+    value: 6
+    confidence: high
+    locator: references/homeland/source/chapter-19#p33-p46
+    rationale: The wizard is off the journey the last scene announced, and the panther is marked as his instrument. One thread splits.
+objective_metrics:
+  word_count: 467
+  dialogue_ratio_estimate: 0.7
+  beat_count: 3

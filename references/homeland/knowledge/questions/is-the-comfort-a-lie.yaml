@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/is-the-comfort-a-lie
+type: question
+work: references/homeland/work
+status: draft
+text: Is the comfort a lie his senses are accepting?
+events:
+- scene_id: references/homeland/design/scenes/ch20-under-the-stars
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch20-unlike-the-stories
+  state: resolved

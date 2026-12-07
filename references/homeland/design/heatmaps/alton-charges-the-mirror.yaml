@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-03#p23-p25
   rationale: He gambles. Panic does not become a new intention.
+- dimension: character_revelation
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-03#p20-p26
+  rationale: One new reading of Alton becomes available. He will talk a candlelit wall into a gate. The master is the man whose decades of light have cost him the heat-sight the student still has.
 - dimension: worldbuilding
   value: 5
   confidence: medium

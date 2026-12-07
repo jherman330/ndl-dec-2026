@@ -1,0 +1,19 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/which-of-the-two-dooms
+type: question
+work: references/homeland/work
+status: draft
+text: Which of the two dooms will the Academy deliver?
+events:
+- scene_id: references/homeland/design/scenes/ch11-to-lose-is-to-die
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch11-this-is-the-world
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch12-tier-breche
+  state: reinforced
+- scene_id: references/homeland/design/scenes/ch12-it-is-our-way
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch13-who-was-left-standing
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/ch13-eyeing-the-title
+  state: reinforced

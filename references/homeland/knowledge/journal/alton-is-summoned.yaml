@@ -1,0 +1,29 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/alton-is-summoned
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/alton-is-summoned
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/masoj-hunett
+  fact: Masoj is a cleaning attendant. He shifts his sweeping so he can watch Alton enter, and he expects a show.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-03#p1-p2
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/faceless-one
+  fact: He prepares a spell that will kill Alton before the family news. He knows that breaks Dinin's final instructions. The stake is printed "To much" and is not repaired.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-03#p4
+  domain: characters
+  before: The Faceless One has agreed to kill Alton for the salve.
+- subject: references/homeland/knowledge/bios/characters/alton
+  fact: He gives up the hope that the summons is a graduation courtesy, hears the chant, and braces.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-03#p5-p8
+  domain: knowledge

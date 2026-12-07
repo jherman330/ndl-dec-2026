@@ -1,0 +1,58 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch15-dark-side-of-magic
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch15-dark-side-of-magic
+status: draft
+beats:
+- id: references/homeland/design/beats/ch15-dark-side-of-magic#1
+  order: 1
+  paragraph_start: 1
+  paragraph_end: 12
+  beat_type: exposition
+  function: Open the tutelage on insult and on the sword's answer.
+  participants:
+  - Drizzt Do'Urden
+  - Masoj Hun'ett
+  action: The student mage knows him before the name is finished and calls weapon prowess useless here. He names the wizardly arts the dark side of magic, a test of mind and heart, and the true power of the people. Drizzt takes it. He already counts will and calculation as a fighter's tools, learned against Zaknafein's list of wizard weaknesses. Masoj promises marvels. Drizzt asks his name, sounding more impressed than he is. Wizards rank under the clerics and above the rest. Masoj Hun'ett is in his thirtieth and final year. Drizzt has one year left because a fighter spends ten. Masoj calls that a lesser talent. Drizzt lets it pass. He wants the phase over and the Academy done.
+  information: The dark side is Masoj's name for the arts, not a place. Narbondel and faerie fire are the public work of wizards. The rank sentence's damaged punctuation is paraphrased.
+  emotional_change: Embarrassment, held down by tact.
+  tension_change: A greeting becomes a standing contest of schools.
+  state_change: The tutor and the student are paired, with a year and a difference of decades between their trainings.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch15-dark-side-of-magic#2
+  order: 2
+  paragraph_start: 13
+  paragraph_end: 16
+  beat_type: exposition
+  function: Compress the six months into skill, resistance, and toys.
+  participants:
+  - Drizzt Do'Urden
+  - Masoj Hun'ett
+  action: The six months are the best of his Academy stay. He does not come to care for Masoj, who keeps scoring fighters as inferior and seems to be setting a future conflict. Drizzt shrugs through it and learns. Innate darkness and flame come easily. Cantrips and lesser spells follow. Resistance is the weakness Zak named. A perfect spell may fail on a drow, and the sword does not. Drizzt appreciates the training he was given. He still enjoys the tower's wands, staves, and an enchanted sword that tingles in the hand.
+  information: The half year is summary, not a played day. His proficiency is real and does not convert him.
+  emotional_change: Guarded pleasure in the objects, under a rivalry he will not feed.
+  tension_change: The contest stays verbal while the lessons accumulate.
+  state_change: He can work minor magic and has seen drow magic fail on drow.
+  related_beats:
+  - references/homeland/design/beats/ch15-dark-side-of-magic#1
+  confidence: observed
+- id: references/homeland/design/beats/ch15-dark-side-of-magic#3
+  order: 3
+  paragraph_start: 17
+  paragraph_end: 18
+  beat_type: setup
+  function: Reveal the tutelage as a Hun'ett scout with orders not to strike.
+  participants:
+  - Masoj Hun'ett
+  - Matron SiNafay Hun'ett
+  - Drizzt Do'Urden
+  action: Masoj studies every move for a weakness if Hun'ett and Do'Urden fall into the expected conflict. Several times he sees a way to eliminate Drizzt and feels it would be prudent. SiNafay's instructions are explicit and unbending. She secretly arranged the common one-on-one posting and told him it is scouting only. He must not hint at the planned conflict. He is not fool enough to disobey.
+  information: The war is expected and not to be shown early. Drizzt does not hear this.
+  emotional_change: Masoj's prudence stays leashed by fear of his mother.
+  tension_change: A school rivalry becomes a postponed assassination.
+  state_change: Hun'ett is watching from inside the lessons. Drizzt is alive because of an order.
+  related_beats:
+  - references/homeland/design/beats/ch15-dark-side-of-magic#2
+  confidence: observed

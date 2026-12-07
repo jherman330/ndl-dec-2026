@@ -1,0 +1,31 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch10-do-not-send-him
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch10-do-not-send-him
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He asks for two more years and claims Drizzt is already better than half the Academy. She does not deny the skill and still says he goes. Drizzt has told him the farce. Zak calls the lessons treachery. He leaves with no plan he can say. In the corridor the screams of House DeVir's dying children return. They never reached the Academy. He thinks they may have been better off dead. The raid is not replayed.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-10#p67-p80
+  domain: characters
+  before: He is away from the house. The test that was to have been his is spent on Drizzt. A hope that he is the father is not in this room and is not upgraded.
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She says Drizzt is her son, not his sire's. The sire is not named. A hope that Zak is the father is not upgraded. If he interferes, she will stop turning her eyes away and his heart will be given to Lloth. That giving is not done.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-10#p77-p79
+  domain: characters
+  before: She reads the intention to drop the weapons and warns that Maya will kill him if he does not fight. She hardly watches the blades. She never doubted he could beat his sister. The title is her receipt for the blood.
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: The account of the farce reached Zak from Drizzt, not from a confession in this room. The card does not invent a second version of the fight. The departure stands.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-10#p74-p76
+  domain: knowledge
+  before: He fights defensively, as Zaknafein's prime student, and only nicks Maya's breast. He is hoping they will not compel a second murder. The stained scimitar becomes a fanged viper. The venom blinds him. An hour later he wakes tended. The healing spells are not shown. Malice calls him a drow warrior and leaves the blood on the blade. The armor will be replaced. That replacement is not shown.

@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-does-the-waking-city-do
+type: question
+work: references/homeland/work
+status: draft
+text: What does the waking city do with the beacon he just made?
+events:
+- scene_id: references/homeland/design/scenes/ch28-the-figurine-was-warm
+  state: introduced
+- scene_id: references/homeland/design/scenes/ch29-where-is-zaknafein
+  state: partially_answered

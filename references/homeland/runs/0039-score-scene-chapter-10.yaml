@@ -1,0 +1,22 @@
+# Checkpoint for chapter-10 / score-scene.
+id: references/homeland/runs/0039-score-scene-chapter-10
+type: run
+work: references/homeland/work
+skill: score-scene
+target: references/homeland/source/chapter-10
+status: completed
+inputs:
+  - references/homeland/source/chapter-10
+  - schemas/rubrics/fantasy.v1.yaml
+  - references/homeland/design/scenes/ch10-this-farce
+  - references/homeland/design/scenes/ch10-finish-the-strike
+  - references/homeland/design/scenes/ch10-never-strike-a-female
+  - references/homeland/design/scenes/ch10-do-not-send-him
+outputs:
+  - references/homeland/design/heatmaps/ch10-this-farce
+  - references/homeland/design/heatmaps/ch10-finish-the-strike
+  - references/homeland/design/heatmaps/ch10-never-strike-a-female
+  - references/homeland/design/heatmaps/ch10-do-not-send-him
+prompt: .cursor/skills/score-scene/SKILL.md
+git_commit: none
+next_action: Challenge the sample without editing it.

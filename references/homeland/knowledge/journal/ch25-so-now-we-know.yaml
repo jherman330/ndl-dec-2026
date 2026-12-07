@@ -1,0 +1,42 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/ch25-so-now-we-know
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/ch25-so-now-we-know
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/briza
+  fact: She stares into the scrying bowl. She has watched the conclusion of the battle and heard every word. She says it was Drizzt who angered the Spider Queen. She laments the promise and wishes he had learned his place and his values. She gets as far as perhaps. She says no to mercy. She had hoped Drizzt could be used in the future, as Malice has used Zaknafein all these years. Zaknafein is growing older. She says he decided wrongly. That sentence is hers, over the bowl. It is not given to Zak.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-25#p70-p76
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: She says Briza suspected him all along, as she herself did, though both hoped differently. The closing of that reply is damaged and is not patched. She snaps the word mercy and asks if Briza would show a mercy that would further invoke the Spider Queen's displeasure. She reminds her they are about to fight a war and Lloth must be appeased. The brother brought his fate upon himself. His actions were his own to decide. The punishment is not carried out in this room. The hope of using him as she has used Zak is closed for the war.
+  confidence: inferred
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-25#p70-p76
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: In their account he is the one who angered Lloth. The suspicion is older than the scrying. The hope was that the suspicion was wrong. Mercy is refused because the war requires appeasement. He is not in the chapel. He does not hear the verdict. He is not shown punished.
+  confidence: inferred
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-25#p70-p76
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He is in the gym, not at the bowl. The words that can reach him are the confession just spoken there. The matrons' sentence is not brought into his hearing. Briza's hope names the use Malice has made of him, and that he is growing older. That use is her comparison. He does not hear it.
+  confidence: inferred
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-25#p70-p76
+  domain: characters
+- subject: references/homeland/knowledge/articles/scrying-bowl
+  fact: The bowl has the end of the fight and every word of it. The verdict is spoken over the water. It does not travel back to the gym.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-25#p70-p72
+  domain: abilities
