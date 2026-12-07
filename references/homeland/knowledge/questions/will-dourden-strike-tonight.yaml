@@ -1,0 +1,15 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-dourden-strike-tonight
+type: question
+work: references/homeland/work
+status: draft
+text: Will Do'Urden strike tonight?
+events:
+- scene_id: references/homeland/design/scenes/house-devir-from-the-grove
+  state: introduced
+- scene_id: references/homeland/design/scenes/council-in-the-chapel
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/zaknafein-leaves-the-balcony
+  state: reinforced
+- scene_id: references/homeland/design/scenes/march-on-house-devir
+  state: resolved

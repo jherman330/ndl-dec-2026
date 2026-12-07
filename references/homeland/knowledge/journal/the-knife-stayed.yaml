@@ -1,0 +1,30 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/the-knife-stayed
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/the-knife-stayed
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: He is named Drizzt and the sacrifice is stopped.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-02#p62-p72
+  domain: characters
+  before: The child is born and not yet named.
+- subject: references/homeland/knowledge/bios/characters/malice
+  fact: Malice declares Lloth content. That is her ruling, not a shown answer from
+    the goddess.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-02#p72
+  domain: knowledge
+- subject: references/homeland/knowledge/bios/characters/vierna
+  fact: Vierna suspects Dinin and does not say so.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-02#p65
+  domain: knowledge

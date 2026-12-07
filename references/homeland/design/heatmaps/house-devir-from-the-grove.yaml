@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-01#p49-p49
   rationale: He rehearses a rank. The ambition was already there. Saying it aloud sharpens it without turning him.
+- dimension: character_revelation
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p49-p49
+  rationale: Ninth house, said aloud, lets the reader hear how far the ambition goes. Looking at DeVir had only implied it.
 - dimension: worldbuilding
   value: 8
   confidence: high

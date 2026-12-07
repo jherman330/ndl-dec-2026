@@ -1,0 +1,14 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/view-from-tier-breche
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/view-from-tier-breche
+status: draft
+changes:
+- domain: knowledge
+  subject: references/homeland/knowledge/locations/narbondel
+  fact: Dinin reads the dark pillar as midnight, the appointed hour.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-01#p17-p18

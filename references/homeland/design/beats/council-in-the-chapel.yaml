@@ -1,0 +1,78 @@
+# Beats for one scene.
+id: references/homeland/design/beats/council-in-the-chapel
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/council-in-the-chapel
+status: draft
+beats:
+- id: references/homeland/design/beats/council-in-the-chapel#1
+  order: 1
+  paragraph_start: 50
+  paragraph_end: 50
+  beat_type: exposition
+  function: Seat the house by rank and body.
+  participants:
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  - Maya Do'Urden
+  - Vierna Do'Urden
+  action: The narration arrives on Malice in labor, with her daughters placed around her.
+  information: Briza is a new high priestess and physically unlike her sisters. The council is already planning the night.
+  emotional_change: The reader's intimacy with Dinin breaks into a colder room.
+  tension_change: A watcher's excitement is replaced by institutional pressure.
+  state_change: The scene's center moves from scout to matron.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/council-in-the-chapel#2
+  order: 2
+  paragraph_start: 51
+  paragraph_end: 53
+  beat_type: confrontation
+  function: Show how a male is corrected.
+  participants:
+  - Briza Do'Urden
+  - Rizzen
+  - Matron Malice Do'Urden
+  action: Rizzen hopes Dinin will advise on timing. Briza snaps the schedule and looks to her mother.
+  information: They move before Narbondel's morning glow no matter what Dinin reports, because the child comes tonight.
+  emotional_change: Rizzen's anxiety is answered with contempt.
+  tension_change: A practical question becomes a rank offense.
+  state_change: The timetable is detached from the scout.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/council-in-the-chapel#3
+  order: 3
+  paragraph_start: 54
+  paragraph_end: 55
+  beat_type: reveal
+  function: Make the birth a weapon.
+  participants:
+  - Briza Do'Urden
+  - Zaknafein
+  - Nalfein Do'Urden
+  action: They name the child a boy and a sacrifice.
+  information: He would be the third living son. Zak and Nalfein are pleased. Nalfein does not want another rival beside Dinin.
+  emotional_change: Disappointment from Briza, satisfaction from the fighters.
+  tension_change: The unseen child becomes a cost.
+  state_change: The sacrifice is spoken into the plan.
+  related_beats:
+  - references/homeland/design/beats/council-in-the-chapel#2
+  confidence: observed
+- id: references/homeland/design/beats/council-in-the-chapel#4
+  order: 4
+  paragraph_start: 56
+  paragraph_end: 59
+  beat_type: confrontation
+  function: Close the argument with a weapon that does not have to strike.
+  participants:
+  - Rizzen
+  - Briza Do'Urden
+  - Matron Malice Do'Urden
+  action: Rizzen asks whether the birth will distract Malice. Briza reaches for the whip. Malice stops her and sends him to the fighting.
+  information: Females keep the important part of the battle. The whip is a living snake-headed thing.
+  emotional_change: Rizzen's concern collapses into submission.
+  tension_change: A near-punishment, then a colder order.
+  state_change: Rizzen is dismissed. Command is settled.
+  related_beats:
+  - references/homeland/design/beats/council-in-the-chapel#2
+  confidence: observed

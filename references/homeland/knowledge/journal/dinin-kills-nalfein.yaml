@@ -1,0 +1,22 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/dinin-kills-nalfein
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/dinin-kills-nalfein
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/nalfein
+  fact: Nalfein is dead. The chapel has not yet been told.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-02#p59-p61
+  domain: characters
+- subject: references/homeland/knowledge/bios/characters/dinin
+  fact: Dinin calls himself elderboy.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-02#p61
+  domain: characters
+  before: He says ninth house aloud. That rank is a wish.

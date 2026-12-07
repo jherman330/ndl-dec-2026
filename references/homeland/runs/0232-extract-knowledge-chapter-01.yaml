@@ -1,0 +1,40 @@
+# Checkpoint for Chapter 1 questions and journal domains.
+id: references/homeland/runs/0232-extract-knowledge-chapter-01
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-01
+status: completed
+inputs:
+  - references/homeland/source/chapter-01
+outputs:
+  - references/homeland/knowledge/questions/what-battle-requires-the-academy
+  - references/homeland/knowledge/questions/will-the-spiders-let-him-through
+  - references/homeland/knowledge/questions/which-soldiers-is-the-smile-for
+  - references/homeland/knowledge/questions/what-was-appointed-for-midnight
+  - references/homeland/knowledge/questions/will-alton-learn-his-houses-fate
+  - references/homeland/knowledge/questions/will-dinins-delay-survive-malice
+  - references/homeland/knowledge/questions/will-anyone-place-him-at-the-grove
+  - references/homeland/knowledge/questions/what-house-must-he-not-be-seen-near
+  - references/homeland/knowledge/questions/will-dourden-strike-tonight
+  - references/homeland/knowledge/questions/does-the-city-know-which-house
+  - references/homeland/knowledge/questions/will-the-child-be-sacrificed
+  - references/homeland/knowledge/questions/can-malice-give-birth-and-attack
+  - references/homeland/knowledge/questions/how-far-can-a-male-challenge
+  - references/homeland/knowledge/questions/will-the-sisters-strike-before-he-speaks
+  - references/homeland/knowledge/questions/what-does-malice-want-with-the-report
+  - references/homeland/knowledge/questions/what-will-the-meld-take
+  - references/homeland/knowledge/questions/will-the-chill-hide-zak
+  - references/homeland/knowledge/questions/how-long-can-zak-serve-priestesses
+  - references/homeland/knowledge/journal/dinin-rides-to-the-academy
+  - references/homeland/knowledge/journal/view-from-tier-breche
+  - references/homeland/knowledge/journal/bargain-with-the-faceless-one
+  - references/homeland/knowledge/journal/crossing-to-the-mushroom-grove
+  - references/homeland/knowledge/journal/house-devir-from-the-grove
+  - references/homeland/knowledge/journal/council-in-the-chapel
+  - references/homeland/knowledge/journal/dinin-returns-to-house-do-urden
+  - references/homeland/knowledge/journal/the-report-and-the-meld
+  - references/homeland/knowledge/journal/zaknafein-leaves-the-balcony
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: 8005f67
+next_action: Enrich Chapter 2 with the same fields.

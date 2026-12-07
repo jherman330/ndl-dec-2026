@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-life-has-the-spared-boy
+type: question
+work: references/homeland/work
+status: draft
+text: What life has the spared boy actually been given?
+events:
+- scene_id: references/homeland/design/scenes/the-knife-stayed
+  state: introduced

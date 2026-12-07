@@ -1,0 +1,16 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/march-on-house-devir
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/march-on-house-devir
+status: draft
+changes:
+- subject: references/homeland/knowledge/factions/house-devir
+  fact: The shrieker line is silenced and the army is at the fence.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-02#p6-p7
+  domain: threads
+  before: The brigades have left for the grove, including Dinin's strike force and
+    goblin slaves.

@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-anyone-place-him-at-the-grove
+type: question
+work: references/homeland/work
+status: draft
+text: Will anyone place him at the grove?
+events:
+- scene_id: references/homeland/design/scenes/crossing-to-the-mushroom-grove
+  state: introduced
+- scene_id: references/homeland/design/scenes/the-fence-comes-down
+  state: partially_answered

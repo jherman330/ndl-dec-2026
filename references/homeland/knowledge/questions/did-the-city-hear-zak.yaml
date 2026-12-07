@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/did-the-city-hear-zak
+type: question
+work: references/homeland/work
+status: draft
+text: Did anyone in the city hear him, or only the reader?
+events:
+- scene_id: references/homeland/design/scenes/zaknafein-asks-the-city
+  state: introduced

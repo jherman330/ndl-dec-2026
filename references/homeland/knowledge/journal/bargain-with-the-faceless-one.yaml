@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/bargain-with-the-faceless-one
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/bargain-with-the-faceless-one
+status: draft
+changes:
+- domain: characters
+  subject: references/homeland/knowledge/bios/characters/faceless-one
+  fact: The Faceless One has agreed to kill Alton for the salve.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-01#p28-p29
+- domain: characters
+  subject: references/homeland/knowledge/bios/characters/dinin
+  fact: Dinin intends the killing later than Malice ordered, at Narbondel's zenith, and without hope.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-01#p30-p33

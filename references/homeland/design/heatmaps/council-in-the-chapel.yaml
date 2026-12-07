@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-01#p55-p59
   rationale: Nalfein's rivalry and Briza's brutality become commitments the reader can use. Malice herself does not change.
+- dimension: character_revelation
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-01#p54-p58
+  rationale: The reader learns this house will spend a son, and that a male's question ends at the whip. The people do not become new. The reader's picture of them does.
 - dimension: worldbuilding
   value: 7
   confidence: high

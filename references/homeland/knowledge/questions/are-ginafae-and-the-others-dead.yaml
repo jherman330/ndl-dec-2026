@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/are-ginafae-and-the-others-dead
+type: question
+work: references/homeland/work
+status: draft
+text: Are Ginafae and the others dead, or only down?
+events:
+- scene_id: references/homeland/design/scenes/the-birth-spell
+  state: introduced
+- scene_id: references/homeland/design/scenes/daylight-in-the-chapel
+  state: partially_answered

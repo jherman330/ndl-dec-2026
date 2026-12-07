@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-street-attack-arrive-in-time
+type: question
+work: references/homeland/work
+status: draft
+text: Will the street attack arrive while this wave is still on them?
+events:
+- scene_id: references/homeland/design/scenes/two-circles-of-eight
+  state: introduced
+- scene_id: references/homeland/design/scenes/the-birth-spell
+  state: resolved

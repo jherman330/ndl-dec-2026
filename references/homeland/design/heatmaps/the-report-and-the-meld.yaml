@@ -32,6 +32,11 @@ scores:
   confidence: high
   locator: references/homeland/source/chapter-01#p72-p73
   rationale: He gives up the relish and chooses concealment. That is a shift in what he will risk.
+- dimension: character_revelation
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p72-p73
+  rationale: The hurried second sentence shows a son who knows the priestesses may read the thought and will bury it. That cunning was not in the bargain's grin.
 - dimension: worldbuilding
   value: 6
   confidence: high

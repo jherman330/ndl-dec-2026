@@ -1,0 +1,14 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/two-circles-of-eight
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/two-circles-of-eight
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/ginafae
+  fact: Ginafae knows her circle is under mental attack.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-02#p12
+  domain: knowledge

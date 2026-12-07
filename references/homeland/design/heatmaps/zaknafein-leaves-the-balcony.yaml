@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-01#p79-p92
   rationale: Zak does not change his mind or his loyalty. A stable hatred is displayed. The score stays under a true shift.
+- dimension: character_revelation
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-01#p82-p92
+  rationale: The reader discovers that the house's champion would as happily kill its own clerics. He does not change. The chapter's picture of him does.
 - dimension: worldbuilding
   value: 7
   confidence: high

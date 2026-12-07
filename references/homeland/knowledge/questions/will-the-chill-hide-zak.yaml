@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-chill-hide-zak
+type: question
+work: references/homeland/work
+status: draft
+text: Will the chill and the air current get him to those clerics unseen?
+events:
+- scene_id: references/homeland/design/scenes/zaknafein-leaves-the-balcony
+  state: introduced
+- scene_id: references/homeland/design/scenes/zaknafein-drops-to-the-terrace
+  state: partially_answered

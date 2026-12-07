@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-chapel-learn-who-killed-nalfein
+type: question
+work: references/homeland/work
+status: draft
+text: Will the chapel learn who killed Nalfein?
+events:
+- scene_id: references/homeland/design/scenes/dinin-kills-nalfein
+  state: introduced
+- scene_id: references/homeland/design/scenes/the-knife-stayed
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/cleanup-of-house-devir
+  state: reinforced

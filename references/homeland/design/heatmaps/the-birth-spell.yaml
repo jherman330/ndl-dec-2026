@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-02#p40-p46
   rationale: Malice turns pain into a weapon by will. Briza's calculation is a role she already holds.
+- dimension: character_revelation
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p38-p46
+  rationale: The reader learns Malice will spend the birth itself as the blow, and that Briza is timing a legend. The will is a change in the moment. The weapon is a new reading of the mother.
 - dimension: worldbuilding
   value: 7
   confidence: high

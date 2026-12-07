@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/how-long-can-zak-serve-priestesses
+type: question
+work: references/homeland/work
+status: draft
+text: How long can he keep serving priestesses he wants dead?
+events:
+- scene_id: references/homeland/design/scenes/zaknafein-leaves-the-balcony
+  state: introduced
+- scene_id: references/homeland/design/scenes/cleanup-of-house-devir
+  state: reinforced
+- scene_id: references/homeland/design/scenes/zaknafein-asks-the-city
+  state: reinforced

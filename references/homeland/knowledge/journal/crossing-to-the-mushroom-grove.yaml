@@ -1,0 +1,15 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/crossing-to-the-mushroom-grove
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/crossing-to-the-mushroom-grove
+status: draft
+changes:
+- domain: locations
+  subject: references/homeland/knowledge/bios/characters/dinin
+  before: Dinin is on the floor of Tier Breche. The lizard is fixed at the arch.
+  fact: He is approaching the mushroom grove against Malice's order not to be caught there.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-01#p42-p43

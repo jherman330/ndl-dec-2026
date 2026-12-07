@@ -1,0 +1,25 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/daylight-in-the-chapel
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/daylight-in-the-chapel
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/ginafae
+  fact: Her tongue is taken as she starts a spell. Death is not shown.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-02#p51
+  domain: characters
+  before: Ginafae knows her circle is under mental attack.
+- subject: references/homeland/knowledge/factions/house-devir
+  fact: Zak counts seven living clerics after the blast and then kills by their cries.
+    The count of survivors is not closed.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-02#p48-p50
+  domain: knowledge
+  before: A lesser priestess is already dead at Ginafae's feet. The idol and the doors
+    are then broken, and her circle is thrown down.

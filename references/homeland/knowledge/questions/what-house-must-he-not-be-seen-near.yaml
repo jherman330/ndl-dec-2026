@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-house-must-he-not-be-seen-near
+type: question
+work: references/homeland/work
+status: draft
+text: What house is he not supposed to be seen near?
+events:
+- scene_id: references/homeland/design/scenes/crossing-to-the-mushroom-grove
+  state: introduced
+- scene_id: references/homeland/design/scenes/house-devir-from-the-grove
+  state: resolved

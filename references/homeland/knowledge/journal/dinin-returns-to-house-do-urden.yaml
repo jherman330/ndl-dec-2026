@@ -1,0 +1,15 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/dinin-returns-to-house-do-urden
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/dinin-returns-to-house-do-urden
+status: draft
+changes:
+- domain: locations
+  subject: references/homeland/knowledge/bios/characters/dinin
+  before: He is approaching the mushroom grove against Malice's order not to be caught there.
+  fact: Dinin is inside the audience hall. Malice has not let the sisters punish the entrance.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-01#p65-p67

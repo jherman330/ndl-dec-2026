@@ -32,6 +32,11 @@ scores:
   confidence: high
   locator: references/homeland/source/chapter-02#p72-p74
   rationale: Malice chooses to keep the boy. Vierna chooses silence about Dinin. Both are decisions, not new natures.
+- dimension: character_revelation
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-02#p64-p72
+  rationale: The reader learns the knife was a count of living sons, that Vierna felt the elation and kept it, and that Malice will call the goddess content. The silence is a decision. The count is news.
 - dimension: worldbuilding
   value: 6
   confidence: high

@@ -1,0 +1,16 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/the-fence-comes-down
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/the-fence-comes-down
+status: draft
+changes:
+- subject: references/homeland/knowledge/factions/house-devir
+  fact: The fence is open, the perimeter is dark to the city, and Nalfein is in through
+    the back.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-02#p15-p18
+  domain: locations
+  before: The shrieker line is silenced and the army is at the fence.

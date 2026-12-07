@@ -1,0 +1,15 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/zaknafein-drops-to-the-terrace
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/zaknafein-drops-to-the-terrace
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: Zak is hidden beside the dead chapel spider and is waiting on Malice.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-02#p33-p35
+  domain: locations
+  before: Zak is in the air, cooled to stone-gray, and assigned the DeVir clerics.

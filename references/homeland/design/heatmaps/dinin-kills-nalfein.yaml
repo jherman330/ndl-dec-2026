@@ -32,6 +32,11 @@ scores:
   confidence: high
   locator: references/homeland/source/chapter-02#p58-p61
   rationale: The chapel showed Zak's existing skill. Here Dinin becomes his brother's killer and claims elderboy. What he will be in the house has turned.
+- dimension: character_revelation
+  value: 8
+  confidence: high
+  locator: references/homeland/source/chapter-02#p58-p61
+  rationale: The feint shows the reader a secondboy who will spend his brother for the rank he already liked saying aloud. The act also changes what he is. The reading and the change arrive together.
 - dimension: worldbuilding
   value: 4
   confidence: medium

@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-malice-give-birth-and-attack
+type: question
+work: references/homeland/work
+status: draft
+text: Can Malice give birth and carry the attack in the same hour?
+events:
+- scene_id: references/homeland/design/scenes/council-in-the-chapel
+  state: introduced
+- scene_id: references/homeland/design/scenes/the-report-and-the-meld
+  state: reinforced
+- scene_id: references/homeland/design/scenes/the-birth-spell
+  state: resolved

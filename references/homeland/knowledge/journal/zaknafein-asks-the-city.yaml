@@ -1,0 +1,24 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/zaknafein-asks-the-city
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/zaknafein-asks-the-city
+status: draft
+changes:
+- subject: references/homeland/knowledge/factions/house-do-urden
+  fact: The column has left DeVir longer than it arrived, with captured slaves and
+    DeVir commoners who joined.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-02#p86-p88
+  domain: threads
+  before: The brigades have left for the grove, including Dinin's strike force and
+    goblin slaves.
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: He has yelled to the city and received no answer.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-02#p94-p95
+  domain: characters

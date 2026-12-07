@@ -32,6 +32,11 @@ scores:
   confidence: high
   locator: references/homeland/source/chapter-02#p50-p50
   rationale: The pleasure matches the man who wanted the clerics. He does not turn.
+- dimension: character_revelation
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-02#p50-p51
+  rationale: The smile under the hood and the tongue taken on a crack confirm the pleasure the balcony only promised. He does not become someone else. The reader watches the promise kept.
 - dimension: worldbuilding
   value: 5
   confidence: medium

@@ -1,0 +1,22 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/the-report-and-the-meld
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/the-report-and-the-meld
+status: draft
+changes:
+- domain: abilities
+  subject: references/homeland/knowledge/articles/the-meld
+  fact: The four meld pairs are made, and Malice sends the force out.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-01#p75-p77
+- domain: knowledge
+  subject: references/homeland/knowledge/bios/characters/malice
+  before: Dinin intends the killing later than Malice ordered, at Narbondel's zenith, and without hope.
+  fact: The room has accepted a report that hides the changed hour.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-01#p72-p74

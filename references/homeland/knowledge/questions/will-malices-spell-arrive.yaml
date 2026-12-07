@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-malices-spell-arrive
+type: question
+work: references/homeland/work
+status: draft
+text: Will Malice's spell arrive before this floor is held against him?
+events:
+- scene_id: references/homeland/design/scenes/zaknafein-drops-to-the-terrace
+  state: introduced
+- scene_id: references/homeland/design/scenes/the-birth-spell
+  state: resolved

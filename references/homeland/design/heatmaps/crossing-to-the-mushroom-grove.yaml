@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-01#p42-p43
   rationale: The cautious rider of the opening chooses display. Rank envy has shifted his tactics.
+- dimension: character_revelation
+  value: 6
+  confidence: high
+  locator: references/homeland/source/chapter-01#p39-p43
+  rationale: The charge shows a noble who will risk the errand for respect, and who ranks not getting caught above his mother's order. The reader had him as a cautious rider.
 - dimension: worldbuilding
   value: 7
   confidence: high

@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/can-they-kill-every-devir-noble
+type: question
+work: references/homeland/work
+status: draft
+text: Can they kill every DeVir noble before one escapes to accuse them?
+events:
+- scene_id: references/homeland/design/scenes/march-on-house-devir
+  state: introduced
+- scene_id: references/homeland/design/scenes/cleanup-of-house-devir
+  state: partially_answered

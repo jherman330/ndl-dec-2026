@@ -1,0 +1,72 @@
+# Beats for one scene.
+id: references/homeland/design/beats/dinin-kills-nalfein
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/dinin-kills-nalfein
+status: draft
+beats:
+- id: references/homeland/design/beats/dinin-kills-nalfein#1
+  order: 1
+  paragraph_start: 52
+  paragraph_end: 54
+  beat_type: setup
+  function: Suspend the sacrifice on a missing name.
+  participants:
+  - Briza Do'Urden
+  - Matron Malice Do'Urden
+  action: Briza admires the spider dagger, holds it over the child's chest, and orders Malice to name him.
+  information: Lloth will not accept an unnamed child. Malice has spent herself on the spell.
+  emotional_change: Ritual hunger against a mother's incoherence.
+  tension_change: The killing blow is poised.
+  state_change: The ritual is legally blocked by the missing name.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/dinin-kills-nalfein#2
+  order: 2
+  paragraph_start: 55
+  paragraph_end: 57
+  beat_type: reveal
+  function: Show the brothers claiming a victory that is not finished.
+  participants:
+  - Dinin Do'Urden
+  - Nalfein Do'Urden
+  action: Dinin says the end is near and that Zak's work is believed done. Nalfein adds that two score of DeVir soldiers have changed sides, and he calls Do'Urden the ninth house.
+  information: Commoners will not die for a house. The ninth-house line is their speech.
+  emotional_change: Shared triumph.
+  tension_change: The raid feels won. The reader still sees the knife.
+  state_change: None in the house rank. The boast is spoken.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/dinin-kills-nalfein#3
+  order: 3
+  paragraph_start: 58
+  paragraph_end: 59
+  beat_type: betrayal
+  function: Make the elder brother turn the wrong way.
+  participants:
+  - Dinin Do'Urden
+  - Nalfein Do'Urden
+  action: Dinin cries an alert. Nalfein spins, and Dinin's sword goes into his spine. Dinin watches the heat leave his eyes.
+  information: The danger was never in front of him.
+  emotional_change: Triumph becomes Dinin's private elation and Nalfein's death.
+  tension_change: A false alarm becomes a completed murder.
+  state_change: Nalfein is dead.
+  related_beats:
+  - references/homeland/design/beats/dinin-kills-nalfein#2
+  confidence: observed
+- id: references/homeland/design/beats/dinin-kills-nalfein#4
+  order: 4
+  paragraph_start: 60
+  paragraph_end: 61
+  beat_type: gain
+  function: Let him spend the title immediately.
+  participants:
+  - Dinin Do'Urden
+  action: He drops the body and names himself elderboy, mocking Nalfein's line about being too quick to notice.
+  information: The source prints his taunt with a damaged first word. The claim itself is clear.
+  emotional_change: Elation settles into a joke.
+  tension_change: His personal threat is over. The chapel's knife is not.
+  state_change: He claims elderboy.
+  related_beats:
+  - references/homeland/design/beats/dinin-kills-nalfein#3
+  confidence: observed

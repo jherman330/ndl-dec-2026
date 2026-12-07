@@ -1,0 +1,50 @@
+# Checkpoint for Chapter 2.
+id: references/homeland/runs/0235-extract-knowledge-chapter-02
+type: run
+work: references/homeland/work
+skill: extract-knowledge
+target: references/homeland/source/chapter-02
+status: completed
+inputs:
+- references/homeland/source/chapter-02
+outputs:
+- references/homeland/knowledge/questions/are-ginafae-and-the-others-dead
+- references/homeland/knowledge/questions/are-the-clerics-held
+- references/homeland/knowledge/questions/can-ginafaes-circle-hold
+- references/homeland/knowledge/questions/can-malice-give-birth-and-attack
+- references/homeland/knowledge/questions/can-they-kill-every-devir-noble
+- references/homeland/knowledge/questions/did-the-city-hear-zak
+- references/homeland/knowledge/questions/does-briza-receive-his-anxiety
+- references/homeland/knowledge/questions/does-the-city-know-which-house
+- references/homeland/knowledge/questions/how-does-the-whip-sit-with-the-refusal
+- references/homeland/knowledge/questions/how-far-can-a-male-challenge
+- references/homeland/knowledge/questions/how-long-can-zak-serve-priestesses
+- references/homeland/knowledge/questions/is-lloth-content
+- references/homeland/knowledge/questions/what-becomes-of-the-child
+- references/homeland/knowledge/questions/what-does-zak-do-with-the-victory
+- references/homeland/knowledge/questions/what-life-has-the-spared-boy
+- references/homeland/knowledge/questions/what-will-the-meld-take
+- references/homeland/knowledge/questions/will-a-witness-name-do-urden
+- references/homeland/knowledge/questions/will-anyone-place-him-at-the-grove
+- references/homeland/knowledge/questions/will-dourden-strike-tonight
+- references/homeland/knowledge/questions/will-malices-spell-arrive
+- references/homeland/knowledge/questions/will-the-chapel-learn-who-killed-nalfein
+- references/homeland/knowledge/questions/will-the-child-be-sacrificed
+- references/homeland/knowledge/questions/will-the-chill-hide-zak
+- references/homeland/knowledge/questions/will-the-fence-keep-the-city-quiet
+- references/homeland/knowledge/questions/will-the-street-attack-arrive-in-time
+- references/homeland/knowledge/questions/will-vierna-or-maya-expose-dinin
+- references/homeland/knowledge/questions/will-zak-accuse-dinin
+- references/homeland/knowledge/journal/march-on-house-devir
+- references/homeland/knowledge/journal/two-circles-of-eight
+- references/homeland/knowledge/journal/the-fence-comes-down
+- references/homeland/knowledge/journal/zaknafein-drops-to-the-terrace
+- references/homeland/knowledge/journal/the-birth-spell
+- references/homeland/knowledge/journal/daylight-in-the-chapel
+- references/homeland/knowledge/journal/dinin-kills-nalfein
+- references/homeland/knowledge/journal/the-knife-stayed
+- references/homeland/knowledge/journal/cleanup-of-house-devir
+- references/homeland/knowledge/journal/zaknafein-asks-the-city
+prompt: .cursor/skills/extract-knowledge/SKILL.md
+git_commit: 8005f67
+next_action: Enrich Chapter 3 with the same fields.

@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/does-the-city-know-which-house
+type: question
+work: references/homeland/work
+status: draft
+text: Does the city already know which house will do it?
+events:
+- scene_id: references/homeland/design/scenes/house-devir-from-the-grove
+  state: introduced
+- scene_id: references/homeland/design/scenes/the-fence-comes-down
+  state: partially_answered

@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-child-be-sacrificed
+type: question
+work: references/homeland/work
+status: draft
+text: Will the child actually be sacrificed?
+events:
+- scene_id: references/homeland/design/scenes/council-in-the-chapel
+  state: introduced
+- scene_id: references/homeland/design/scenes/daylight-in-the-chapel
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/the-knife-stayed
+  state: resolved

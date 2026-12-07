@@ -1,0 +1,23 @@
+# Checkpoint for Chapter 2.
+id: references/homeland/runs/0233-enrich-scene-chapter-02
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-02
+status: completed
+inputs:
+- references/homeland/source/chapter-02
+outputs:
+- references/homeland/design/scenes/march-on-house-devir
+- references/homeland/design/scenes/two-circles-of-eight
+- references/homeland/design/scenes/the-fence-comes-down
+- references/homeland/design/scenes/zaknafein-drops-to-the-terrace
+- references/homeland/design/scenes/the-birth-spell
+- references/homeland/design/scenes/daylight-in-the-chapel
+- references/homeland/design/scenes/dinin-kills-nalfein
+- references/homeland/design/scenes/the-knife-stayed
+- references/homeland/design/scenes/cleanup-of-house-devir
+- references/homeland/design/scenes/zaknafein-asks-the-city
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: 8005f67
+next_action: Score character revelation for Chapter 2.

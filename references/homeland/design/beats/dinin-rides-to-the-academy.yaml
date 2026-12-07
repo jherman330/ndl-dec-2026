@@ -1,0 +1,69 @@
+# Beats for one scene.
+id: references/homeland/design/beats/dinin-rides-to-the-academy
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/dinin-rides-to-the-academy
+status: draft
+beats:
+- id: references/homeland/design/beats/dinin-rides-to-the-academy#1
+  order: 1
+  paragraph_start: 1
+  paragraph_end: 3
+  beat_type: pursuit
+  function: Establish motion that is also evasion.
+  participants:
+  - Dinin Do'Urden
+  action: Dinin rides a lizard along floor, wall, and ceiling so his route cannot be followed by heat.
+  information: The mount and the armor are practical, not ornamental.
+  emotional_change: The opening has no feeling yet. The need not to be tracked supplies the pressure.
+  tension_change: Pressure rises from concealment to a stated refusal to be tracked.
+  state_change: He is committed to an indirect route.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/dinin-rides-to-the-academy#2
+  order: 2
+  paragraph_start: 4
+  paragraph_end: 4
+  beat_type: exposition
+  function: Teach drow sight while the ride continues.
+  participants:
+  - Dinin Do'Urden
+  action: He rides without a light.
+  information: Infravision makes heat read as color, so the Underdark is not blank.
+  emotional_change: None. The paragraph is instructional.
+  tension_change: The danger stays implied.
+  state_change: None.
+  related_beats:
+  - references/homeland/design/beats/dinin-rides-to-the-academy#1
+  confidence: observed
+- id: references/homeland/design/beats/dinin-rides-to-the-academy#3
+  order: 3
+  paragraph_start: 5
+  paragraph_end: 5
+  beat_type: reveal
+  function: Turn a travelogue into an errand.
+  participants:
+  - Dinin Do'Urden
+  action: He stays outside the city alone.
+  information: Solo travel is normally too dangerous. Tonight no unfriendly drow may see him.
+  emotional_change: Caution becomes purpose.
+  tension_change: The scene acquires a secret.
+  state_change: The ride is now a clandestine approach.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/dinin-rides-to-the-academy#4
+  order: 4
+  paragraph_start: 6
+  paragraph_end: 11
+  beat_type: arrival
+  function: Spend a threshold before the city is shown.
+  participants:
+  - Dinin Do'Urden
+  action: He dismounts, fixes the lizard with the house insignia, and walks between the spider statues.
+  information: The insignia is a spider marked DN, for Daermon N'a'shezbaernon. The Academy spiders can kill even a drow.
+  emotional_change: Nervousness, then a decision to ignore it.
+  tension_change: The threat becomes immediate, then he is through.
+  state_change: He stands on the floor of Tier Breche. The lizard stays behind.
+  related_beats:
+  - references/homeland/design/beats/dinin-rides-to-the-academy#3
+  confidence: observed

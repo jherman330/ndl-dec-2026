@@ -32,6 +32,11 @@ scores:
   confidence: high
   locator: references/homeland/source/chapter-01#p30-p33
   rationale: He stops being a courier and edits his mother's cruelty. The intention he will act on has shifted.
+- dimension: character_revelation
+  value: 7
+  confidence: high
+  locator: references/homeland/source/chapter-01#p30-p33
+  rationale: The reader learns he will improve on his mother's cruelty, and that the Faceless One is trapped by the salve. The delay is a new intention. The hopeless death is a new reading of the son.
 - dimension: worldbuilding
   value: 6
   confidence: medium

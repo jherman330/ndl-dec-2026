@@ -32,6 +32,11 @@ scores:
   confidence: high
   locator: references/homeland/source/chapter-02#p6-p6
   rationale: The twirled signal confirms his cockiness. It does not change his aim.
+- dimension: character_revelation
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p2-p3
+  rationale: The reader learns the city's rule for a perfect raid, and that this son enjoys being the one the street now scurries from. He was already that soldier.
 - dimension: worldbuilding
   value: 8
   confidence: high

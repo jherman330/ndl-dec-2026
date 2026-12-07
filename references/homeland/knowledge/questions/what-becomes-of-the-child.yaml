@@ -1,0 +1,13 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-becomes-of-the-child
+type: question
+work: references/homeland/work
+status: draft
+text: What becomes of the child in the same moment?
+events:
+- scene_id: references/homeland/design/scenes/the-birth-spell
+  state: introduced
+- scene_id: references/homeland/design/scenes/daylight-in-the-chapel
+  state: partially_answered
+- scene_id: references/homeland/design/scenes/the-knife-stayed
+  state: resolved

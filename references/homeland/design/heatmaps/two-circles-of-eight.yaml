@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-02#p12-p12
   rationale: She understands the night. She does not yet choose a new course.
+- dimension: character_revelation
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p12-p12
+  rationale: The reader learns Ginafae already knew the house was exposed, and that the blow has a name. She does not change course. The reader's view of the prayer does.
 - dimension: worldbuilding
   value: 6
   confidence: high

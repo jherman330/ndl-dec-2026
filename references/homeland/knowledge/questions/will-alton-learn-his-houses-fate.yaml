@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-alton-learn-his-houses-fate
+type: question
+work: references/homeland/work
+status: draft
+text: Will Alton learn his house's fate before he dies?
+events:
+- scene_id: references/homeland/design/scenes/bargain-with-the-faceless-one
+  state: introduced
+- scene_id: references/homeland/design/scenes/the-report-and-the-meld
+  state: reinforced

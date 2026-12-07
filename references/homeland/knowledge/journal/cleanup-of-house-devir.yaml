@@ -1,0 +1,25 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/cleanup-of-house-devir
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/cleanup-of-house-devir
+status: draft
+changes:
+- subject: references/homeland/knowledge/factions/house-devir
+  fact: Noble children found in the cubby are killed. Bodies are being animated to
+    leave.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-02#p76-p80
+  domain: threads
+  before: Zak counts seven living clerics after the blast and then kills by their
+    cries. The count of survivors is not closed.
+- subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: Zak has heard Dinin's story and does not believe it.
+  confidence: observed
+  stance: belief
+  sources:
+  - references/homeland/source/chapter-02#p82-p83
+  domain: knowledge
+  before: Zak is hidden beside the dead chapel spider and is waiting on Malice.

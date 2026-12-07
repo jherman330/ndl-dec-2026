@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/how-does-the-whip-sit-with-the-refusal
+type: question
+work: references/homeland/work
+status: draft
+text: How does the man who keeps that whip also keep this refusal?
+events:
+- scene_id: references/homeland/design/scenes/zaknafein-asks-the-city
+  state: introduced

@@ -1,0 +1,22 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/zaknafein-leaves-the-balcony
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/zaknafein-leaves-the-balcony
+status: draft
+changes:
+- domain: threads
+  subject: references/homeland/knowledge/factions/house-do-urden
+  before: The attack is set for this night regardless of Dinin's report.
+  fact: The brigades have left for the grove, including Dinin's strike force and goblin slaves.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-01#p78
+- domain: locations
+  subject: references/homeland/knowledge/bios/characters/zaknafein
+  fact: Zak is in the air, cooled to stone-gray, and assigned the DeVir clerics.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-01#p85-p90

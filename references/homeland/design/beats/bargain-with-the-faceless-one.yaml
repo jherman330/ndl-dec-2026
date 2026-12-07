@@ -1,0 +1,75 @@
+# Beats for one scene.
+id: references/homeland/design/beats/bargain-with-the-faceless-one
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/bargain-with-the-faceless-one
+status: draft
+beats:
+- id: references/homeland/design/beats/bargain-with-the-faceless-one#1
+  order: 1
+  paragraph_start: 19
+  paragraph_end: 22
+  beat_type: arrival
+  function: Open the conspiracy with a password.
+  participants:
+  - Dinin Do'Urden
+  - the Faceless One
+  action: Dinin creeps to Sorcere and answers the whisper as a master.
+  information: Only a master may be out in Tier Breche while Narbondel is black.
+  emotional_change: Purpose becomes the edge of fear.
+  tension_change: The empty alley becomes a contact.
+  state_change: The meeting has begun.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/bargain-with-the-faceless-one#2
+  order: 2
+  paragraph_start: 23
+  paragraph_end: 26
+  beat_type: confrontation
+  function: Test rank before business.
+  participants:
+  - Dinin Do'Urden
+  - the Faceless One
+  action: The wizard asks for payment. Dinin treats the question as doubt of Matron Malice.
+  information: Malice is matron mother of the tenth house.
+  emotional_change: Dinin's fear flips into temper, then composure.
+  tension_change: The wizard yields and kneels.
+  state_change: The wizard is put back in the lower place.
+  related_beats:
+  - references/homeland/design/beats/bargain-with-the-faceless-one#1
+  confidence: observed
+- id: references/homeland/design/beats/bargain-with-the-faceless-one#3
+  order: 3
+  paragraph_start: 27
+  paragraph_end: 29
+  beat_type: reveal
+  function: Show the price of the salve.
+  participants:
+  - Dinin Do'Urden
+  - the Faceless One
+  - Alton DeVir
+  action: Dinin promises the salve when Alton is dead.
+  information: An experiment erased the wizard's face. Malice's potions are the bait.
+  emotional_change: No pity on Dinin's side. The wizard's fear was already in place.
+  tension_change: The bargain becomes a death for a body.
+  state_change: Payment is conditional on murder.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/bargain-with-the-faceless-one#4
+  order: 4
+  paragraph_start: 30
+  paragraph_end: 33
+  beat_type: decision
+  function: Let the messenger worsen the order.
+  participants:
+  - Dinin Do'Urden
+  - the Faceless One
+  - Alton DeVir
+  action: Dinin delays the kill until Narbondel nears its zenith and insists Alton die without hope.
+  information: Malice wanted Alton dead as the battle started. Dinin finds that too clean.
+  emotional_change: Duty becomes relish.
+  tension_change: A timed murder gains an extra cruelty and a discrepancy.
+  state_change: The plan Dinin will have to report is no longer the plan he was given.
+  related_beats:
+  - references/homeland/design/beats/bargain-with-the-faceless-one#3
+  confidence: observed

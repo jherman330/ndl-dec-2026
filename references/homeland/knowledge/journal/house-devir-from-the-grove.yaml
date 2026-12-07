@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/house-devir-from-the-grove
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/house-devir-from-the-grove
+status: draft
+changes:
+- domain: knowledge
+  subject: references/homeland/knowledge/factions/house-devir
+  fact: Dinin has identified House DeVir as the house out of Lloth's favor.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-01#p44-p46
+- domain: characters
+  subject: references/homeland/knowledge/bios/characters/dinin
+  fact: He says ninth house aloud. That rank is a wish.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-01#p49

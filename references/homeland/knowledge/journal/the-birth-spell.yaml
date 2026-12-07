@@ -1,0 +1,26 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/the-birth-spell
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/the-birth-spell
+status: draft
+changes:
+- subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: The child is born and not yet named.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-02#p43-p46
+  domain: characters
+  before: The unborn child is spoken of as a boy and as a sacrifice. He is not yet
+    born.
+- subject: references/homeland/knowledge/factions/house-devir
+  fact: A lesser priestess is already dead at Ginafae's feet. The idol and the doors
+    are then broken, and her circle is thrown down.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-02#p36
+  - references/homeland/source/chapter-02#p47
+  domain: world
+  before: Ginafae knows her circle is under mental attack.

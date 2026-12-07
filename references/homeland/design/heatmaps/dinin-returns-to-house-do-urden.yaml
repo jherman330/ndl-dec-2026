@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-01#p65-p67
   rationale: He tests a male's limit and learns, again, that his safety is his mother's mood.
+- dimension: character_revelation
+  value: 5
+  confidence: medium
+  locator: references/homeland/source/chapter-01#p65-p67
+  rationale: The unpunished entrance shows the reader that his safety is Malice's pleasure. The whip scene had only threatened that rule.
 - dimension: worldbuilding
   value: 7
   confidence: high

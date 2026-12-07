@@ -1,0 +1,22 @@
+# Checkpoint for Chapter 1 emotional intent and question states.
+id: references/homeland/runs/0230-enrich-scene-chapter-01
+type: run
+work: references/homeland/work
+skill: enrich-scene
+target: references/homeland/source/chapter-01
+status: completed
+inputs:
+  - references/homeland/source/chapter-01
+outputs:
+  - references/homeland/design/scenes/dinin-rides-to-the-academy
+  - references/homeland/design/scenes/view-from-tier-breche
+  - references/homeland/design/scenes/bargain-with-the-faceless-one
+  - references/homeland/design/scenes/crossing-to-the-mushroom-grove
+  - references/homeland/design/scenes/house-devir-from-the-grove
+  - references/homeland/design/scenes/council-in-the-chapel
+  - references/homeland/design/scenes/dinin-returns-to-house-do-urden
+  - references/homeland/design/scenes/the-report-and-the-meld
+  - references/homeland/design/scenes/zaknafein-leaves-the-balcony
+prompt: .cursor/skills/enrich-scene/SKILL.md
+git_commit: 8005f67
+next_action: Score character revelation for Chapter 1.

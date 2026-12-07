@@ -1,0 +1,14 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/dinin-rides-to-the-academy
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/dinin-rides-to-the-academy
+status: draft
+changes:
+- domain: locations
+  subject: references/homeland/knowledge/bios/characters/dinin
+  fact: Dinin is on the floor of Tier Breche. The lizard is fixed at the arch.
+  confidence: observed
+  stance: fact
+  sources:
+  - references/homeland/source/chapter-01#p9-p11

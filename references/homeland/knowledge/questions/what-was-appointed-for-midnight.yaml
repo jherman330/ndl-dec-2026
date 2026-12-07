@@ -1,0 +1,11 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/what-was-appointed-for-midnight
+type: question
+work: references/homeland/work
+status: draft
+text: What was appointed for this midnight?
+events:
+- scene_id: references/homeland/design/scenes/view-from-tier-breche
+  state: introduced
+- scene_id: references/homeland/design/scenes/bargain-with-the-faceless-one
+  state: resolved

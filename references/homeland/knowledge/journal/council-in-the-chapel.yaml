@@ -1,0 +1,21 @@
+# World state after this scene.
+id: references/homeland/knowledge/journal/council-in-the-chapel
+type: world-state
+work: references/homeland/work
+after: references/homeland/design/scenes/council-in-the-chapel
+status: draft
+changes:
+- domain: threads
+  subject: references/homeland/knowledge/bios/characters/malice
+  fact: The attack is set for this night regardless of Dinin's report.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-01#p52-p53
+- domain: characters
+  subject: references/homeland/knowledge/bios/characters/drizzt
+  fact: The unborn child is spoken of as a boy and as a sacrifice. He is not yet born.
+  confidence: observed
+  stance: intention
+  sources:
+  - references/homeland/source/chapter-01#p54-p55

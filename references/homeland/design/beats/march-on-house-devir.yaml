@@ -1,0 +1,68 @@
+# Beats for one scene.
+id: references/homeland/design/beats/march-on-house-devir
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/march-on-house-devir
+status: draft
+beats:
+- id: references/homeland/design/beats/march-on-house-devir#1
+  order: 1
+  paragraph_start: 1
+  paragraph_end: 1
+  beat_type: pursuit
+  function: Show rank as a body of troops.
+  participants:
+  - Dinin Do'Urden
+  action: Dinin marches with sixty soldiers and a hundred reluctant slaves. The street makes way.
+  information: This is a house going to war, not a secret errand.
+  emotional_change: Private relish becomes public satisfaction.
+  tension_change: Exposure replaces stealth.
+  state_change: The strike force is visible.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/march-on-house-devir#2
+  order: 2
+  paragraph_start: 2
+  paragraph_end: 3
+  beat_type: exposition
+  function: State the rule that governs the rest of the chapter.
+  participants:
+  - Dinin Do'Urden
+  action: The narration explains what a successful elimination requires.
+  information: All nobles must die quickly. One survivor's accusation destroys the attacker. A clean raid is applauded in secret by the eight ruling matrons.
+  emotional_change: None. The feeling is institutional.
+  tension_change: The march gains a fail condition.
+  state_change: None physical.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/march-on-house-devir#3
+  order: 3
+  paragraph_start: 4
+  paragraph_end: 5
+  beat_type: arrival
+  function: Bring the army to the target by an indirect road.
+  participants:
+  - Dinin Do'Urden
+  action: After half an hour he reaches the grove again. Slaves take the fence because flight is impossible.
+  information: Every exit from the city is magically held. Recaptured slaves are punished worse than this battle.
+  emotional_change: Slave dread under drow eagerness.
+  tension_change: The target is in front of them.
+  state_change: The force is deployed on the mushroom fence.
+  related_beats:
+  - references/homeland/design/beats/march-on-house-devir#1
+  confidence: observed
+- id: references/homeland/design/beats/march-on-house-devir#4
+  order: 4
+  paragraph_start: 6
+  paragraph_end: 7
+  beat_type: setup
+  function: Open the attack without a sound.
+  participants:
+  - Dinin Do'Urden
+  action: He flashes a heated sheet three times, twirls it, and the brigade shoots the shriekers inside a silence spell.
+  information: Nalfein's and Rizzen's brigades are the ones signaled. Every fifth mushroom is a shrieker. The darts can silence even a dragon's roar.
+  emotional_change: Procedure becomes cockiness.
+  tension_change: The first shot is fired and the house is not yet alerted.
+  state_change: The alarm ring is systematically silenced.
+  related_beats: []
+  confidence: observed

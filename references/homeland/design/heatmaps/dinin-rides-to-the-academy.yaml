@@ -32,6 +32,11 @@ scores:
   confidence: medium
   locator: references/homeland/source/chapter-01#p10-p11
   rationale: He chooses not to indulge fear. That is a small confirmation of duty, not a change in who he is.
+- dimension: character_revelation
+  value: 5
+  confidence: high
+  locator: references/homeland/source/chapter-01#p5-p11
+  rationale: The reader meets a noble son on a secret battle errand who can set the spiders aside. He does not become someone new. The reader learns who is riding.
 - dimension: worldbuilding
   value: 8
   confidence: high

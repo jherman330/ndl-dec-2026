@@ -32,6 +32,11 @@ scores:
   confidence: high
   locator: references/homeland/source/chapter-02#p29-p30
   rationale: He ignores the war for the chant. That selection matches the task he was given.
+- dimension: character_revelation
+  value: 4
+  confidence: medium
+  locator: references/homeland/source/chapter-02#p24-p25
+  rationale: The gray blur shows the reader why the chill was cast, and the two guards learn who he is by dying. His aim was already the clerics.
 - dimension: worldbuilding
   value: 5
   confidence: medium

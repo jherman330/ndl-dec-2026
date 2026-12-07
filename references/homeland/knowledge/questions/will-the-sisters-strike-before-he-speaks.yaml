@@ -1,0 +1,9 @@
+# Reader question tracked across scenes.
+id: references/homeland/knowledge/questions/will-the-sisters-strike-before-he-speaks
+type: question
+work: references/homeland/work
+status: draft
+text: Will the sisters strike before he can speak?
+events:
+- scene_id: references/homeland/design/scenes/dinin-returns-to-house-do-urden
+  state: resolved
