@@ -4,7 +4,7 @@ I have weighted the more recent discussions more heavily. Where an earlier idea 
 
 I would treat this as **NDL Canon Bootstrap v0.1**. Give it to Cursor as source material for populating the knowledge base, rather than asking Cursor to treat every statement as approved canon.
 
-A later riff, 7 December 2026, is at the end of this file. It is informal. Where it disagrees with the bootstrap, with `worlds/anvernish/magic-system.md`, or with the draft bios in `worlds/anvernish/bios/` and the arcs in `works/anvernish/design/threads/`, the riff is the newer talk. It has not been codified into those artifacts. The climax order is canon in `worlds/anvernish/climax.md`. Where that file and this riff disagree, the note at the top of the climax file says which decision stands.
+A later riff, 7 December 2026, is at the end of this file. It is informal. Where it disagrees with the bootstrap, with `worlds/anvernish/magic-system.md`, or with the draft bios in `worlds/anvernish/bios/` and the arcs in `works/anvernish/design/threads/`, the riff is the newer talk. It has not been codified into those artifacts. The climax order is canon in `worlds/anvernish/climax.md`. Where that file and this riff disagree, the note at the top of the climax file says which decision stands. When a scene gets more specific, test it in `works/anvernish/design/scene-test.md`. The plot is settled. A new scene earns length by building what the mountain spends.
 
 # Narrative Knowledge Base
 ## Kaelen and Kimmy — Canon Bootstrap v0.1
@@ -1187,18 +1187,7 @@ The city's name, government, size, geography, and institutions remain unresolved
 
 ## 27. The Tavern
 
-A tavern confrontation appeared in earlier story development.
-
-It provides an opportunity to demonstrate:
-
-- The protagonists' relationship.
-- Kimmy's confidence.
-- Kaelen's unusual abilities.
-- Humor.
-- Practical combat.
-- The contrast between their emerging capabilities and ordinary opponents.
-
-The exact participants, outcome, and placement within the novel remain open.
+Superseded by the 7 December riff and by spine point 2, the watch. Kimmy holds the room. The captain tells her to take four. She names three, says she has four, and does not explain. His chair is empty. He is already at the horses. It is not a fight, and it does not show the magic. The three names she calls are not settled.
 
 ## 28. Sylvan's Mountain Forest
 
@@ -1403,13 +1392,7 @@ He begins discovering that his magical abilities do not conform to ordinary expe
 
 ## 38. Tavern Confrontation
 
-A confrontation provides an opportunity to demonstrate the protagonists' competence and relationship.
-
-This may serve as an early reader reward following the introduction of their abilities.
-
-The encounter should be more than an isolated fight.
-
-It can establish personality, tactics, social consequences, and the practical differences between their capabilities.
+Superseded. See section 27. The watch comes before any demonstration of magic. The panther is the first time the power has to be understood.
 
 ## 39. The Panther Encounter
 
@@ -2072,11 +2055,13 @@ The school is a few callbacks. Early, he is booted, and the page does not say wh
 
 He takes the watch because it will have him, and she is already there.
 
+The watch, on the page, is a tavern. She owns it. Loud, brash, boastful, and the troops love her because she has earned the boast. He sits in a corner, head down, sipping, watching. The reader is not told that the watching is sight. A messenger. Trouble at an outpost. The captain: take four and ride. She calls three names and heads for the door. He says he said four. She says she has four, boss, and does not stop to explain. The chair is empty. Outside, by the horses, he says it took her long enough. She knew he would be the fourth. He knew she would count him. The banter is the partnership they already have. It is not a courtship. The captain's name, and the three names, are not settled. Frank, Tim, and Tyler were recovered from an older pass and do not belong in this wood. The ride is travel and her command. It does not teach a weave. That job is the cause of the panther, not a warmup fight.
+
 Time is his first dimension. Weave-sight is not a dimension he earns. He has it from the start.
 
-Soon after the panther, the dragon temple. Power is the dragon, and it is his second dimension. He picks it up there. First his hits land harder. Then he can cast, short and then long, like bolts. What Power does beyond that is still to come.
+Soon after the panther, Sylvan has seen that he is a multi-weaver. She knows the old temple ground and she walks them through that country. She does not name it as an errand and she does not tell him to take Power. He senses a weave he has never felt and follows it. When they look up, she is no longer with them. She did not vanish by magic. She slipped off while he was following the weave, and they are left asking where she went. The weave leads them to the entrance. The temple is dilapidated, overgrown, down low. They investigate. He reaches out. He can see the Power weave, and he can manipulate it a little. That is enough to wake the lizards. Power is the dragon, and it is his second dimension. First his hits land harder. Then he can cast, short and then long, like bolts. What Power does beyond that is still to come.
 
-The three dragon-lizards are essential. They come in through that same temple, when he touches the Power weave. The staff comes later, from the tree in Sylvan's grotto. That scene is below.
+The three dragon-lizards are essential. They wake in that temple, cranky, saying some version of what the hell. They are interested in him because they are the dragon's attention, and the dragon would want a look at a multi-weaver. They have not seen one in a long time. The staff comes later, from the tree in Sylvan's grotto. That scene is below.
 
 On the cliff a dying master gives him one nod. The nod means he is starting to do what the school buried. It does not mean he was finished on day one. He built a bond with Kimmy and could not see that he was inside it.
 
@@ -2124,13 +2109,17 @@ Three names for the outer demon, not chosen. They should sound like the shell, n
 
 Kaelen and Kimmy learn about the demon through Sylvan. In that stretch she is revealed as someone who helped imprison it. They do not yet learn that a man is inside.
 
-From there the book pushes because the demon hunts them, or because they know it has to be opposed. The particular reason it comes after these two is still open. There are many ways to tie that, and one of them will. What is already true is enough to build on. A new multi-weaver is in the world. The prison has been decaying under Sylvan's watch. The demon's control is a weave. Sylvan is the master of one thread and still could not finish this. Kimmy's staff can bite the shell. Kaelen is the one who can see how a weave across dimensions is built, so he is the one who can oppose that thing. That split is the solvable part.
+Locked. The cage is failing and has not failed. The demon is not sparing Kaelen. When the fight has gone far enough, the prison yanks him back, or it thrashes and weakens him until he retreats. That is why a winner flees. He laughs because he won. He leaves because the leash still holds. The reader does not get that explanation in the middle. They see a demon pursue them, beat them, and run. It can look like mercy, or like sickness. Hints stay small. A stagger. A fraying at the edge of him. Something worn. Sylvan does not say there is a man inside, and she does not have to explain the yank. On the mountain the leash is gone, which is why that fight can end in a death. The man, when he tears free, is already dying from the years the demon wore him. That failing is his. It is not a plan to take Kaelen's body.
 
-Once in the middle they go to attack him. He beats them horrifically. He is only partly loose, or something else cuts the fight short, and he does not finish the job. The reason he stops is still open. What is set is the shape. He is not driven off. He is still strong enough to smack them around, he laughs, and he tears off into the distance. They are left licking their wounds, knowing they are not ready. He does not beat Kimmy's weave all the way out of her here. That threat belongs to the cliff, where he says he will and then does.
+Kaelen confronts it because the cage is failing and he can see the knot. Sylvan is the master of one thread and still could not finish this. Kimmy's staff can bite the shell. He is the one who can see how a weave across dimensions is built.
+
+Once in the middle they go to attack him. He beats them horrifically. He could finish them. The cage yanks him, or it thrashes him weak, and he retreats. He smacks them around, he laughs, and he tears off into the distance. They do not know why a winner would flee. They are left knowing they are not ready. The wound is that knowledge. If that was only part of him, and he still wrecked them, what they brought is the wrong size. Hitting him harder will not be the way. A bruise or a frayed thread can show. The requirement is that they come off the field as people who lost, looking for a different kind of answer. He does not beat Kimmy's weave all the way out of her here. That threat belongs to the cliff, where he says he will and then does.
+
+After that wreck, Sylvan gives them a reprieve. A valley she can hold: a waterfall, a lake, a place that feels protected. They rest there and they heal. The safety is hers. What they do with it is theirs. This is where Kaelen and Kimmy finally connect, physically, for the first time. The meditation was an accident and a joke. This is a choice. She has been trying to bed him like a conquest. Here she is with him, and he stops resisting. He can love her and still not see the thread. The master is the one who will see that structure. The valley is the human fact the cliff spends. They have time together after it, so the mountain is not the morning after.
 
 ## The ending of book one
 
-The order is canon in `worlds/anvernish/climax.md`. Short form: the demon incapacitates Kaelen for the fight and Kaelen still binds the shell to the mountain, with Sylvan. The binding holds the demon there and does not kill it. Kimmy stands between them. The demon beats the weave out of her. Her staff cracks the parasitic weave. The demon kills her. The man tears free, destroys the demon's spirit, gives Kaelen one nod, and pours what he has left into the bond. He does not know whether that saves Kaelen or brings Kimmy back. He dies. She breathes. Sylvan survives, damaged. Kaelen can still end the book not liking her. The nod is for him.
+The order is canon in `worlds/anvernish/climax.md`. Short form: they lure the demon to the site of the original cage. The demon incapacitates Kaelen. Kimmy knocks a thread loose. He puts a bandaid on it, tying it to that ground, and does not think it will hold. The snag holds him there and does not kill him. He half panics and half rages. Kimmy's hits, Sylvan's hits, the bandaid, and the cage together let the man break free. The demon kills her in that rage. The man destroys the demon's spirit, gives Kaelen one nod, and pours what he has left into the bond. He does not know whether that saves Kaelen or brings Kimmy back. He dies. She breathes. Sylvan survives, damaged. Kaelen can still end the book not liking her. The nod is for him.
 
 ## The two gods
 
@@ -2169,6 +2158,16 @@ A staff tumbles out of the tree, a piece from its heart. It falls and clangs on 
 That staff is her weapon from then on. About six feet. About forty pounds. Gold inlaid, because it will carry power later. Right now it is a heavy-hitting staff. She can wield it because she is that strong. It is super durable, close to indestructible. Whether it can change length is not a decision.
 
 The staff is the opposite of the demon. It comes from a tree of vitality in a nature where order is everything. The demon is chaos wrapped around the man, a thing that defies that order. The wood should bite him the way ice bites a thing of fire. Before the cliff, they fight some other monster of that kind, and the staff hits it harder than the weight alone explains. The reason can stay unnamed. On the cliff the demon can call Yigoryl by name and rage at it, because he knows the staff is his opposite. That recognition is the reveal. It is not a new power appearing for the first time on the last page.
+
+## Peoples
+
+Humans are the common people. Kaelen, Kimmy, the watch, the school, and the imprisoned master are human. Magic is a human craft as well as a rare art. Most weavers are single-thread specialists.
+
+Dwarves are in the world as the people of metal, stone, and structural craft. Their weaving is the practical kind already in the magic notes: reinforcement, flaw-finding, metalwork. They are not a second cast. Book one can pass one in a shop or a wall and move on.
+
+Elves are optional. The wood already has Sylvan, Yigoryl, sprites, and treants. An elf people can exist later as long-lived single-thread weavers. They are not required for this book, and they are not the source of threadweaving.
+
+Giants are monsters, not a nation. A giant is a body carrying a crude persistent weave, size as force or vitality or mass held too large and too simply. They are the fun of a huge fight, and they are a thing Kaelen can read. The weave is dense, old, and clumsy next to Kimmy's. A giant is not the chaos the staff is built to hate. The staff hits a giant hard because it is heavy and she is strong. The extra bite stays for the aberrant thing fought before the cliff.
 
 ## Still open
 

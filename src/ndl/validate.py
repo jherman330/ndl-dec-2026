@@ -26,6 +26,7 @@ SCHEMA_FOR_TYPE = {
     "article": "article.schema.json",
     "relationship": "relationship.schema.json",
     "thread": "thread.schema.json",
+    "spine": "spine.schema.json",
     "pattern": "pattern.schema.json",
     "evaluation": "evaluation.schema.json",
     "approval": "approval.schema.json",
@@ -81,6 +82,8 @@ def validate_repo(root: Path | None = None) -> list[str]:
             errors.extend(_heatmap_errors(_rel(path, root), loaded))
         if doc_type == "outline":
             errors.extend(_outline_errors(_rel(path, root), loaded))
+        if doc_type == "spine":
+            errors.extend(_spine_errors(_rel(path, root), loaded))
     errors.extend(_reference_errors(documents))
     errors.extend(_coverage_errors(documents))
     return errors
@@ -140,6 +143,17 @@ def _heatmap_errors(label: str, doc: dict) -> list[str]:
         missing = ", ".join(sorted(set(RUBRIC_DIMENSIONS) - seen))
         errors.append(f"{label}: approved heatmap is missing {missing}")
     return errors
+
+
+def _spine_errors(label: str, doc: dict) -> list[str]:
+    points = doc.get("points")
+    if not isinstance(points, list):
+        return []
+    orders = [point.get("order") for point in points if isinstance(point, dict)]
+    expected = list(range(1, len(orders) + 1))
+    if orders != expected:
+        return [f"{label}: points must be ordered 1 through {len(orders)}"]
+    return []
 
 
 def _outline_errors(label: str, doc: dict) -> list[str]:

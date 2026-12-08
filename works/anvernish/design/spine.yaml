@@ -1,0 +1,168 @@
+# Spine of one book. Each point is the card. Not beats.
+id: works/anvernish/design/spine
+type: spine
+work: works/anvernish/work
+title: Book One
+status: draft
+summary: The points in the order they happen. Each point says what happens, what it serves, what the reader learns, what the reader wonders, and the narrative intent. Not pacing, and not a scene quota. The longer scenes stay in the riff and in worlds/anvernish/climax. A new scene still has to pass the scene test.
+points:
+  - order: 1
+    title: Cold open
+    statement: A powerful figure moves through the wood. No name. Trunk to trunk is only an image. She watches unicorns, sprites, an owlbear, a treant, waterfalls, mountains, and trees. The prison is not in this walk.
+    serves: Open the book on wonder, and make the later cracks land on a life the reader has already walked through.
+    narrative_intent: Withhold the name. Let the reader ask who this is, whether they are good, and how powerful they are, while the wild world arrives as what she passes.
+    reader_knowledge:
+      - A very powerful figure is at home in a living wood full of wonders.
+      - Nothing is explained.
+    reader_questions:
+      - Who is this?
+      - Are they good or bad?
+      - How powerful are they?
+  - order: 2
+    title: The watch
+    statement: Kimmy owns a tavern full of troops. Loud, boastful, and they love her because she has earned it. Kaelen sits in a corner with his head down. A messenger brings trouble at an outpost. The captain tells her to take four and ride. She names three and starts for the door. He says he said four. She says she has four, and does not explain. His chair is empty. Outside he is already at the horses. Took you long enough. She counted him without looking. The page does not say what he was seeing. The school is not told in this room.
+    serves: Start the life the ending will spend. The room is the swagger the demon will call a brute. The empty chair is the bond already working. The order is the cause that puts them on the road to the panther.
+    narrative_intent: Who they are before what they are. Withhold the weave. The banter is the watch, not a courtship. The valley is still the first time they choose each other.
+    reader_knowledge:
+      - She commands the watch, and the troops love her for it.
+      - He is the fourth she does not have to fetch. The partnership is already easy.
+      - He was watching more closely than the room knew. What he sees is not named.
+      - They have a job at an outpost.
+    reader_questions:
+      - What was he looking at with his head down?
+      - What is wrong at the outpost?
+      - Does she want him, and can he see it?
+  - order: 3
+    title: The panther
+    statement: The panther almost kills Kimmy. This is where they meet Sylvan. She opens a weave to end Kimmy's pain. He opens that vitality weave. It awakens Kimmy's inner weave. She comes back stronger and more rugged.
+    serves: Put his refusal to spend a life against her order, and start the body the demon will later beat apart.
+    narrative_intent: The figure from the wood is a person who would end a ruined life. His act saves Kimmy and wakes something Sylvan did not offer.
+    reader_knowledge:
+      - Sylvan is the figure from the cold open.
+      - She would have let Kimmy die to end the pain.
+      - Kimmy now has an inner weave, and she did not have it before the panther.
+    reader_questions:
+      - Why would Sylvan spend her?
+      - What exactly woke in Kimmy?
+      - Can they trust the woman who was about to end her?
+  - order: 4
+    title: The temple
+    statement: Soon after the panther, Sylvan walks them through the old temple country and does not make it an errand. He senses a weave he has never felt and follows it. She has slipped off. Not a magical vanish. They notice she is gone. The weave leads to a dilapidated entrance, overgrown, down low. He touches Power a little. The lizards wake, annoyed and interested. Hits land harder, then the bolts.
+    serves: Give him his second dimension by his own sight, and wake the dragon's attention without a quest.
+    narrative_intent: She supplies the country. He finds the door. The lizards are the sign that a multi-weaver has not been seen in a long time.
+    reader_knowledge:
+      - Power is his second dimension. Time was the first. Weave-sight was already his.
+      - The lizards woke because he touched that weave.
+      - Sylvan left them to follow it. She did not hand him the power.
+    reader_questions:
+      - Where did she go, and did she mean them to find this?
+      - What are the lizards, really?
+      - What can Power do besides a harder hit and a bolt?
+  - order: 5
+    title: The body
+    statement: Kimmy meditates, and that is weaving. He sees a bright weave and the gaps in it. Muscle is thick. Ligament, bone, and core are thin. She trusts him and weaves the piece he names. The lasting weave stays until a real hit shreds it. The second weave spends a lot to get a little back, and only when she is empty.
+    serves: Build the body the cliff will destroy, and the trust that lets her be taught.
+    narrative_intent: Mastery here is construction, one missing piece at a time. The joke in the room is hers. The discipline is his gift to her.
+    reader_knowledge:
+      - Her old strength was the muscle she could feel.
+      - A real body-weave has to reinforce what the muscle pulls against.
+      - A costly spend can buy a little strength. It cannot replace the deep weave.
+    reader_questions:
+      - Will the body hold when something hits her for real?
+      - Will he notice that she wants him, or only the weave?
+  - order: 6
+    title: The prison
+    statement: Sylvan tells them the cage is failing, and that she helped imprison the demon. The world was told the demon was banished. She does not say a man is inside. Kaelen may see a second weave that looks worn. He does not know it is a person.
+    serves: Send them toward the demon with a fact they can work with, and a shame that looks too large for the fact.
+    narrative_intent: The confession is the lesser truth. The reader should feel she is guilty of more than she has said, and should not be told what.
+    reader_knowledge:
+      - She helped lock the demon away.
+      - The cage is failing and has not failed.
+      - Something in the demon looks worn, sick, or frail.
+    reader_questions:
+      - Why does her shame seem bigger than imprisoning a demon?
+      - Why does the demon want Kaelen, and why will it not kill him?
+      - What is fraying inside it?
+  - order: 7
+    title: The rout
+    statement: They go at the demon. He beats them. He could finish them. The cage yanks him back, or it thrashes him until he is weak enough to retreat. He laughs and tears off. They do not know why a winner would flee. What they brought is the wrong size. Hitting him harder will not be the way.
+    serves: Take the old plan away. The next answer has to be a different kind of thing, not a bigger hit.
+    narrative_intent: The rescue is not mercy. The wound is the knowledge. They come off the field as people who lost.
+    reader_knowledge:
+      - A piece of the demon was enough to wreck them.
+      - He left a fight he was winning.
+      - A harder swing will not be the win.
+    reader_questions:
+      - Why did he flee?
+      - Was that mercy, sickness, or a leash?
+      - What kind of answer is even possible?
+  - order: 8
+    title: Yigoryl
+    statement: She brings them to her home. Yigoryl, the mythic tree of all life, recognizes the vitality in Kimmy. It cracks. A staff falls from its heart, heavy, gold inlaid, and clangs on the stone. Sylvan's face is horror. Kaelen cannot keep it. It sings to Kimmy.
+    serves: Put the weapon in her hands as a cost to the tree and to Sylvan, before it is ever used on the demon.
+    narrative_intent: The wonder is Kimmy's. The grief is Sylvan's. The same minute holds both, so the gift does not feel like a prize.
+    reader_knowledge:
+      - The staff is a piece of Yigoryl's heart.
+      - Sylvan did not want the tree to give it up.
+      - Kimmy can wield what Kaelen cannot lift.
+    reader_questions:
+      - Why did the tree choose her?
+      - What is Sylvan afraid the staff will do?
+      - Will it be enough against the thing that just wrecked them?
+  - order: 9
+    title: The valley
+    statement: After the wreck, the valley she holds. A waterfall, a lake, a place that feels protected. They rest and heal. This is the first time they choose each other, physically. The meditation was an accident. This is a choice. He can be with her and still not see the thread.
+    serves: Make the bond a fact the cliff can spend. The mountain is not the morning after.
+    narrative_intent: Safety is hers. The night is theirs. The reader has to have them together before the book can take her.
+    reader_knowledge:
+      - They have stopped the conquest and the refusal. They chose this.
+      - The place is her country, not a new spell invented for the night.
+      - He loves her without seeing the structure of the bond.
+    reader_questions:
+      - Will this hold once they leave the valley?
+      - Does he understand what he is inside, or only that he wants her?
+  - order: 10
+    title: The bite
+    statement: They fight some other monster of the demon's kind. The staff hits harder than its weight explains. Nobody names the reason. The weave keeps deepening around this stretch.
+    serves: Plant the staff's hatred of aberrant weaving before the cage, so the cliff is the second use.
+    narrative_intent: The reader feels the extra bite and is not handed the explanation. Yigoryl's name is for the demon to spit later.
+    reader_knowledge:
+      - The staff does more than hit hard, against this kind of thing.
+      - They do not yet know why.
+    reader_questions:
+      - Why does the wood bite that creature?
+      - Will it bite the demon the same way?
+  - order: 11
+    title: The cage
+    statement: They lure the demon to the site of the original prison. The shape of the place is open. The automatic leash is gone. He knocks Kaelen nearly out, knocks Sylvan aside, and beats the weave out of Kimmy. She knocks a thread loose. He ties it to that ground and does not think it will hold. The old cage catches, like a coat on a nail. The demon half panics and half rages. Her hits, Sylvan's hits, the bandaid, and the cage split the coat. Kimmy dies in that rage. The man breaks free, kills the demon, gives Kaelen one nod, and pours what is left into the bond without knowing whether she will breathe. She does.
+    serves: Open the coat by four jobs the book already taught, then let the breath be the ending.
+    narrative_intent: The snag is desperation, not a plan. The man is the power they have been fighting, finally out. The kill is the spectacle. The breath is the end. The nod is for Kaelen, and it does not pardon Sylvan.
+    reader_knowledge:
+      - A man was inside the demon, and he was dying because the demon wore him.
+      - The prison was a bandaid on a person, which is why her shame was too large.
+      - The bond is a thread a master can see and spend himself into.
+      - Kimmy died, and she came back. His death stays.
+    reader_questions:
+      - Will the bandaid hold?
+      - Is she actually dead?
+      - Will she breathe?
+hinges:
+  - Yigoryl and the valley can swap. They should not be the same hour. The tree is the cost. The night is the life.
+  - The body-work can show its first gap any time after the panther. It does not have to wait for the rout.
+gaps:
+  - between: cold open and the watch
+    statement: A cut. Nothing has to happen on the road between them.
+  - between: the watch and the panther
+    statement: The ride is the job. Travel and her command. It does not show a weave. The trouble puts them where the panther is. The school can flicker as a memory on that road, and the page still does not say why he was booted. He has had Time, about half a second, since childhood. One unremarked early move can show it. It does not teach it.
+  - between: panther and temple
+    statement: A little air, not a journey. Both are power. Hers lands first. He should see her alive and already changing before he is handed Power. Then the quiet walk, and she slips off. Not the same day as the kill, and not the long stretch.
+  - between: temple and prison
+    statement: Long. They are with her and do not yet know what she locked up. Days here earn the confession. The body starts here. The lizards and the first uses of Power live here.
+  - between: prison and the rout
+    statement: Short. They learn, and they go.
+  - between: the rout and Yigoryl
+    statement: Short. They are wrecked, and she brings them home.
+  - between: Yigoryl and the valley
+    statement: Not the same hour, and not a long road. The tree is the cost. The night is the life.
+  - between: valley and cage
+    statement: Long. The bond is lived and the weave becomes something the cliff can destroy. The biting monster sits in this stretch. Fill this only with a scene the ending can spend.
