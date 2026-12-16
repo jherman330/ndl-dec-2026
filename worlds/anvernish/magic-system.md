@@ -19,6 +19,8 @@ Two weaves are canon. The people here can meditate, and Kimmy does. Meditation i
 
 Power is the dragon. It is Kaelen's second dimension. Time is his first. He has weave-sight from the start. What Power does beyond that is still to come.
 
+A later recovery of this same system was checked against this file. Distance is the part that was missing. It is the one thread of the woman from the order, in `worlds/anvernish/bios/characters/distance-weaver`. The rest of that recovery was already in the sections below, or it is an older telling. Fortune is not his first affinity. The panther is him opening Sylvan's vitality weave. The dragon is Power. The last scene stays in `worlds/anvernish/climax.md`.
+
 I recovered considerably more detail about the magic system from our earlier discussions, going back to August 2025, with significant refinements in January, June, July, August, October and November 2026.
 
 One thing that stands out is that your magic system has a much stronger identity than simply accessing multiple dimensions.
@@ -86,6 +88,8 @@ Examples previously discussed include:
 | Fortune | Probability, possibility, favorable outcomes | Previously established; current role requires confirmation |
 | Continuity | Persistence, stability, structural integrity | Earlier established concept |
 | Power | The dragon. Kaelen's second dimension. What it does beyond that is still to come | Established as his second affinity |
+| Nature | Living systems, and the bonds of a living wood | Sylvan's one thread |
+| Distance | Separation, a miss, a jump, and at the far end a portal | The order woman's one thread |
 | Perception | Sensory information and awareness | Proposed |
 | Entropy | Deterioration, disorder, decay | Proposed |
 | Motion | Movement and velocity | Proposed |
@@ -212,6 +216,21 @@ This creates opportunities for magical innovation.
 
 A weaver can improve an existing technique rather than simply learn a stronger version of the same spell.
 
+## Names for the work
+
+These names were recovered from the October story bible. They were proposed, and they were not formally approved. They fit the scenes already locked, so they can be used until a better set replaces them.
+
+| Name | The work |
+|---|---|
+| Channeling | Drawing on a dimension for an effect that happens now |
+| Weaving | Arranging threads into a structure |
+| Multidimensional weaving | Combining threads from different dimensions |
+| Binding | A structure that remains after the weaver stops working it |
+| Unweaving | Taking an existing weave apart |
+| Reknitting | Repairing a weave that has frayed |
+
+Kimmy's body is a binding she can reknit. The cage is a binding. The demon's last rage is an unweaving of her body.
+
 ---
 
 # 6. The Underlying Architecture of Reality
@@ -268,6 +287,19 @@ A multidimensional weaver's advantage is not necessarily superior knowledge of e
 The advantage is the ability to recognize and exploit relationships between dimensions.
 
 This allows specialists to remain credible, valuable, and occasionally superior within their domains.
+
+## Distance
+
+Distance is one thread, practiced by one woman of the order that watches multi-weavers. The order is `worlds/anvernish/order`. She is not a multi-weaver.
+
+The same principle deepens:
+
+- She shimmers, and a blow misses.
+- She displaces a short way.
+- She jumps from one place to another.
+- A portal is the far end.
+
+A portal does not carry the group to the cage. That journey stays the lure.
 
 ---
 

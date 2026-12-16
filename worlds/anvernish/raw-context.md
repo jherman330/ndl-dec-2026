@@ -4,7 +4,7 @@ I have weighted the more recent discussions more heavily. Where an earlier idea 
 
 I would treat this as **NDL Canon Bootstrap v0.1**. Give it to Cursor as source material for populating the knowledge base, rather than asking Cursor to treat every statement as approved canon.
 
-A later riff, 7 December 2026, is at the end of this file. It is informal. Where it disagrees with the bootstrap, with `worlds/anvernish/magic-system.md`, or with the draft bios in `worlds/anvernish/bios/` and the arcs in `works/anvernish/design/threads/`, the riff is the newer talk. It has not been codified into those artifacts. The climax order is canon in `worlds/anvernish/climax.md`. Where that file and this riff disagree, the note at the top of the climax file says which decision stands. When a scene gets more specific, test it in `works/anvernish/design/scene-test.md`. The plot is settled. A new scene earns length by building what the mountain spends.
+A later riff, 7 December 2026, is at the end of this file. It is informal. Where it disagrees with the bootstrap, with `worlds/anvernish/magic-system.md`, or with the draft bios in `worlds/anvernish/bios/` and the arcs in `works/anvernish/design/threads/`, the riff is the newer talk. It has not been codified into those artifacts. The climax order is canon in `worlds/anvernish/climax.md`. Where that file and this riff disagree, the note at the top of the climax file says which decision stands. When a scene gets more specific, test it in `works/anvernish/design/scene-test.md`. The plot is settled. A new scene earns length by building what the mountain spends. Places, peoples, and the blanks for names are in `worlds/anvernish/world.md`.
 
 # Narrative Knowledge Base
 ## Kaelen and Kimmy — Canon Bootstrap v0.1
@@ -1142,7 +1142,7 @@ The story takes place in an original fantasy world containing:
 
 The world contains remnants of older civilizations or traditions whose magical knowledge exceeds what is commonly understood in the present.
 
-The exact geography, political structure, technological level, cultures, and history remain largely unresolved.
+The exact geography, political structure, technological level, cultures, and history remain largely unresolved. The working list of places, with the names left blank, is `worlds/anvernish/world.md`. Where this bootstrap disagrees with that file about the temple, the mountain, or the peoples, the world file is the later one.
 
 Do not automatically import conventional fantasy races, political systems, or religious structures.
 
@@ -2043,7 +2043,9 @@ Book one starts with them already grown. The school and the childhood dodge are 
 
 Four journeys: Kaelen, Kimmy, Sylvan, the imprisoned master.
 
-Two more named people are enough. One schoolmaster, single-weave, who teaches that multi-weaving is finished and dangerous. That same person can be one of the ones who helped lock the prison, so there is no separate conspirator. One watch officer. The troops can stay a crowd. No second living multi-weaver. The imprisoned master is the old one. A free elder still teaching would shrink the reveal.
+One schoolmaster, single-weave, who teaches that multi-weaving is finished and dangerous. That same person can be one of the ones who helped lock the prison, so there is no separate conspirator. One watch officer. The troops can stay a crowd. No second living multi-weaver. The imprisoned master is the old one. A free elder still teaching would shrink the reveal.
+
+An ancient order of weavers has watched multi-weavers for hundreds of years, sometimes helping and sometimes hindering, and does not trust them. One woman of that order weaves distance. She is filed with the bios. She joins the group and is not another multi-weaver.
 
 ## Kaelen
 
@@ -2169,6 +2171,12 @@ Elves are optional. The wood already has Sylvan, Yigoryl, sprites, and treants. 
 
 Giants are monsters, not a nation. A giant is a body carrying a crude persistent weave, size as force or vitality or mass held too large and too simply. They are the fun of a huge fight, and they are a thing Kaelen can read. The weave is dense, old, and clumsy next to Kimmy's. A giant is not the chaos the staff is built to hate. The staff hits a giant hard because it is heavy and she is strong. The extra bite stays for the aberrant thing fought before the cliff.
 
+## The order
+
+Ancient, and full of weavers. For hundreds of years they have watched the occasional multi-weaver. Sometimes they helped. Sometimes they hindered. They do not trust them. The order has no name yet. The file is `worlds/anvernish/order`.
+
+One woman from it is in the book. No name yet. Her thread is distance. She shimmers and is hard to hit, the same kind of miss as the panther. Then a short displacement. Then a jump from place to place. A portal is the far end of that same thread. She carries a magic bow. She is silent and deadly. She joins the group and sometimes leaves on her own schedule. She is watching Kaelen. Her loyalties are unsettled. She is one thread, so Kaelen stays the living multi-weaver. A portal is the far end of her thread. It is not the way they reach the cage. She is not on the spine, and she is not yet the unnamed person in that fight. The bio is `worlds/anvernish/bios/characters/distance-weaver`.
+
 ## Still open
 
-Personal name of the imprisoned master. Which of Bulk, Seam, or Oath, if any, is the outer demon. Final spelling of Kaelen and Kimmy. Whether the schoolmaster is the other jailer, or only the voice of the school. Whether Rind, Husk, and Pit share one mind. What the rare boon actually is, sight or hearing or something as small. Geography, culture, and the watch officer's name. Which earlier monster the staff bites harder than it should. None of that gets invented here.
+Personal name of the imprisoned master. Which of Bulk, Seam, or Oath, if any, is the outer demon. Final spelling of Kaelen and Kimmy. Whether the schoolmaster is the other jailer, or only the voice of the school. Whether Rind, Husk, and Pit share one mind. What the rare boon actually is, sight or hearing or something as small. Geography, culture, and the watch officer's name. Which earlier monster the staff bites harder than it should. The order's name. The distance weaver's name. When she joins, and whether she is the unnamed person at the cage. None of that gets invented here.
