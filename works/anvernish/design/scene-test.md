@@ -41,7 +41,7 @@ If a scene does none of those, keep it short or cut it. The road to the mountain
 
 ## What not to do on the way down
 
-Do not give a power its first real use on the page where it saves them. The staff's extra bite is shown before the cliff. The man inside the demon stays hidden until he tears free.
+Do not give a power its first real use on the page where it saves them. The staff's extra bite is shown before the cliff. The man inside the demon stays hidden until the cage fight, when the coat frays and he starts to break out. That is when they realize he is alive.
 
 Do not rescue them from the rout. He wins and he leaves. The cage yanks him back, or it thrashes him until he is weak enough to retreat. The page does not explain why. It can look like mercy or sickness. He was not saving Kaelen for a new body. On the mountain the leash is gone.
 

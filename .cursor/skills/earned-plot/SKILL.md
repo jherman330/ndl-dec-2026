@@ -31,7 +31,7 @@ For Anvernish, read only the piece under test, plus `works/anvernish/design/spin
 
 The fall into the temple failed. Nothing of theirs led to that door. The fix used two causes already true: she knows that country, and he can sense a weave.
 
-A mountain that wakes and takes their side would fail. The fix used the old cage, the ground whose leash had already yanked the demon once. Kaelen tying a loose thread, and not believing it will hold, follows from weave-sight and from desperation. That is a bandaid, not a plan delivered by the author.
+The old cage is the ground they return to. Whether the mountain speaks or helps is still open. A mountain that had never been in the story, arriving to finish the fight, would fail. Kaelen tying a loose thread, and not believing it will hold, follows from weave-sight and from desperation. That is a bandaid, not a plan delivered by the author.
 
 Four pressures can open the coat if each one does a different job already shown. Kimmy's hits damage that kind of weave. Sylvan can fight this thing. The bandaid keeps him from leaving, which is the lesson of the rout. The cage grabs because that ground has grabbed before. A pile of people hitting until the plot is solved is the machine. Different jobs are a plot.
 

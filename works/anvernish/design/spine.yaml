@@ -20,17 +20,18 @@ points:
       - How powerful are they?
   - order: 2
     title: The watch
-    statement: Kimmy owns a tavern full of troops. Loud, boastful, and they love her because she has earned it. Kaelen sits in a corner with his head down. A messenger brings trouble at an outpost. The captain tells her to take four and ride. She names three and starts for the door. He says he said four. She says she has four, and does not explain. His chair is empty. Outside he is already at the horses. Took you long enough. She counted him without looking. The page does not say what he was seeing. The school is not told in this room.
+    statement: Kimmy owns a tavern full of troops. Loud, boastful, and they love her because she has earned it. Kaelen sits in a corner with his head down. A messenger brings trouble at an outpost. Creatures are coming out of the wood and hitting the settlement. Nobody knows why. The captain tells her to take four and ride. She names three and starts for the door. He says he said four. She says she has four, and does not explain. His chair is empty. Outside he is already at the horses. Took you long enough. She counted him without looking. The page does not say what he was seeing. The school is not told in this room.
     serves: Start the life the ending will spend. The room is the swagger the demon will call a brute. The empty chair is the bond already working. The order is the cause that puts them on the road to the panther.
     narrative_intent: Who they are before what they are. Withhold the weave. The banter is the watch, not a courtship. The valley is still the first time they choose each other.
     reader_knowledge:
       - She commands the watch, and the troops love her for it.
       - He is the fourth she does not have to fetch. The partnership is already easy.
       - He was watching more closely than the room knew. What he sees is not named.
-      - They have a job at an outpost.
+      - They have a job at an outpost. Creatures are coming out of the wood.
+      - Nobody knows what is driving the attacks.
     reader_questions:
       - What was he looking at with his head down?
-      - What is wrong at the outpost?
+      - What is driving the creatures out of the wood?
       - Does she want him, and can he see it?
   - order: 3
     title: The panther
@@ -47,7 +48,7 @@ points:
       - Can they trust the woman who was about to end her?
   - order: 4
     title: The temple
-    statement: Soon after the panther, Sylvan walks them through the old temple country and does not make it an errand. He senses a weave he has never felt and follows it. She has slipped off. Not a magical vanish. They notice she is gone. The weave leads to a dilapidated entrance, overgrown, down low. He touches Power a little. The lizards wake, annoyed and interested. Hits land harder, then the bolts.
+    statement: Soon after the panther, Sylvan walks them through the old temple country. Why she brings them there is open. He senses a weave he has never felt and follows it. She has slipped off. Not a magical vanish. They notice she is gone. The weave leads to a dilapidated entrance, overgrown, down low. He touches Power a little. The lizards wake, annoyed and interested. Hits land harder, then the bolts.
     serves: Give him his second dimension by his own sight, and wake the dragon's attention without a quest.
     narrative_intent: She supplies the country. He finds the door. The lizards are the sign that a multi-weaver has not been seen in a long time.
     reader_knowledge:
@@ -72,15 +73,16 @@ points:
       - Will he notice that she wants him, or only the weave?
   - order: 6
     title: The prison
-    statement: Sylvan tells them the cage is failing, and that she helped imprison the demon. The world was told the demon was banished. She does not say a man is inside. Kaelen may see a second weave that looks worn. He does not know it is a person.
-    serves: Send them toward the demon with a fact they can work with, and a shame that looks too large for the fact.
-    narrative_intent: The confession is the lesser truth. The reader should feel she is guilty of more than she has said, and should not be told what.
+    statement: What they have been fighting has a name. The cage is failing, and life has been fleeing it. Sylvan tells them she helped imprison the demon. She believes the demon consumed the man. She once hoped something of her friend remained, then accepted that he was gone and only the demon was left. The world was told the demon was banished. She does not say a man is inside, because she does not think one remains. Kaelen may see a second weave that looks worn. He does not know it is a person.
+    serves: Send them toward the demon with a fact they can work with. Her shame is the prison. The worse truth, that the man still exists, waits for the battle.
+    narrative_intent: The confession is what she believes. The reader should feel the prison cost her, and should not yet know the man is still in there.
     reader_knowledge:
       - She helped lock the demon away.
       - The cage is failing and has not failed.
+      - The creatures have been fleeing that failing cage.
       - Something in the demon looks worn, sick, or frail.
     reader_questions:
-      - Why does her shame seem bigger than imprisoning a demon?
+      - What did the prison cost her?
       - Why does the demon want Kaelen, and why will it not kill him?
       - What is fraying inside it?
   - order: 7
@@ -134,16 +136,19 @@ points:
       - Will it bite the demon the same way?
   - order: 11
     title: The cage
-    statement: They lure the demon to the site of the original prison. The shape of the place is open. The automatic leash is gone. He knocks Kaelen nearly out, knocks Sylvan aside, and beats the weave out of Kimmy. She knocks a thread loose. He ties it to that ground and does not think it will hold. The old cage catches, like a coat on a nail. The demon half panics and half rages. Her hits, Sylvan's hits, the bandaid, and the cage split the coat. Kimmy dies in that rage. The man breaks free, kills the demon, gives Kaelen one nod, and pours what is left into the bond without knowing whether she will breathe. She does.
-    serves: Open the coat by four jobs the book already taught, then let the breath be the ending.
-    narrative_intent: The snag is desperation, not a plan. The man is the power they have been fighting, finally out. The kill is the spectacle. The breath is the end. The nod is for Kaelen, and it does not pardon Sylvan.
+    statement: They lure the demon to the site of the original prison. The shape of the place is open. The automatic leash is gone. He knocks Kaelen nearly out, knocks Sylvan aside, and beats the weave out of Kimmy. She and the others pound him. The coat frays. The human starts to break out. They realize he is still alive. Sylvan learns it here. She had believed the demon consumed him. She is outraged and ashamed. Kaelen initiates the bind and ties the fray to that ground. He does not think it will hold. The old cage catches. Sylvan lets the emotion amplify her power and attacks with ferocity, helping free the human. He stumbles out, coughing black liquid. They do not imprison the demon again. He kills the bound demon, a goo, a husk, a venom-like thing. He gives Kaelen one nod and pours what is left into the bond without knowing whether she will breathe. Kimmy dies in the rage. She breathes. His death stays.
+    serves: Let the fight reveal the man, hold the demon on the old ground, and end him. The breath is still the ending.
+    narrative_intent: The recognition is the turn. A person is alive inside the thing they have been fighting. The bind is desperation, not a new prison. The kill is the weaver's. The breath is the end. The nod is for Kaelen, and it does not pardon Sylvan.
     reader_knowledge:
-      - A man was inside the demon, and he was dying because the demon wore him.
-      - The prison was a bandaid on a person, which is why her shame was too large.
+      - A man was inside the demon, and he is still alive.
+      - Sylvan had believed the demon consumed him. She learns otherwise here, and she is outraged and ashamed.
+      - He was dying because the demon wore him.
+      - They bound the demon so it could be killed. They did not lock it away again.
       - The bond is a thread a master can see and spend himself into.
       - Kimmy died, and she came back. His death stays.
     reader_questions:
-      - Will the bandaid hold?
+      - Is the man in there still himself?
+      - Will the bind hold long enough?
       - Is she actually dead?
       - Will she breathe?
 hinges:
@@ -153,7 +158,7 @@ gaps:
   - between: cold open and the watch
     statement: A cut. Nothing has to happen on the road between them.
   - between: the watch and the panther
-    statement: The ride is the job. Travel and her command. It does not show a weave. The trouble puts them where the panther is. The school can flicker as a memory on that road, and the page still does not say why he was booted. He has had Time, about half a second, since childhood. One unremarked early move can show it. It does not teach it.
+    statement: The ride is the job. Travel and her command. It does not show a weave. Life is out of place on that road. Creatures are leaving the deep wood, and the panther is one of them. The page does not say what they are fleeing. The trouble puts them where the panther is. The school can flicker as a memory on that road, and the page still does not say why he was booted. He has had Time, about half a second, since childhood. One unremarked early move can show it. It does not teach it.
   - between: panther and temple
     statement: A little air, not a journey. Both are power. Hers lands first. He should see her alive and already changing before he is handed Power. Then the quiet walk, and she slips off. Not the same day as the kill, and not the long stretch.
   - between: temple and prison

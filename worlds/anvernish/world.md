@@ -29,6 +29,8 @@ Magic, the order, and the last fight stay in their own files: `worlds/anvernish/
 
 The world was told the demon was banished. The school teaches that multi-weaving is finished, and dangerous. Ordinary magic is a craft. Most weavers hold one thread and use it for work: healing, building, metal, stone, the watch.
 
+The demon is breaking free slowly. Life notices the disturbance in the weave and flees. Creatures leave the deep wood and come toward the settlements. Nobody understands the flight at first. How the failing cage disturbs the weave is still open. The cold open does not show this. The prison is not on that walk.
+
 ## Peoples
 
 Humans are the common people. Kaelen, Kimmy, the watch, the school, and the imprisoned master are human. The distance weaver has no people named yet.
@@ -43,7 +45,7 @@ Giants are monsters, not a nation. A giant is a body held too big by a crude, pe
 
 Sylvan's country is the wood, the tree, the valley, and the old cage. The tree and the valley can change order. They are not the same hour. The temple country is ground she knows and walks them through. It is not the grotto, and they do not fall into it.
 
-The demon is fought twice, in two places. The first time, the cage can still yank him or thrash him weak, so that field is not the cage site. The second time they lure him onto the old ground, and the automatic leash is gone. The shape of that ground is still open. It can be a rock in a great cave, a height, or ground near a volcano. Pick one when the scene is written. The ground does not wake and choose a side.
+The demon is fought twice, in two places. The first time, the cage can still yank him or thrash him weak, so that field is not the cage site. The second time they lure him onto the old ground, and the automatic leash is gone. The shape of that ground is still open. It can be a rock in a great cave, a height, or ground near a volcano. Pick one when the scene is written. Whether the mountain speaks or helps is open.
 
 ## Places
 
@@ -75,19 +77,19 @@ A school of one-thread weaving. Kaelen was thrown out. The page does not say why
 
 **Name:**
 
-A messenger brings trouble here. The captain sends Kimmy with four. The ride is the job that puts them where the panther is. It is not a second war, and it does not teach a weave.
+A messenger brings trouble here. Creatures from the wood are hitting the settlement, and nobody knows why. The captain sends Kimmy with four. The ride is the job that puts them where the panther is. It is not a second war, and it does not teach a weave.
 
 ### The wood
 
 **Name:**
 
-Sylvan's country, seen before she is named. Old, alive, and large. The first walk shows unicorns, sprites, an owlbear, a treant, waterfalls, mountains, and trees. The prison is not on that walk. The panther finds them on the road the watch sent them down, at the edge of this country or in it.
+Sylvan's country, seen before she is named. Old, alive, and large. The first walk shows unicorns, sprites, an owlbear, a treant, waterfalls, mountains, and trees. The prison is not on that walk, and the flight is not shown there either. Later, life is leaving the deep wood. The panther finds them on the road the watch sent them down, at the edge of this country or in it. It is one of the things that fled.
 
 ### The temple country
 
 **Name:**
 
-Old ground she knows. After the panther she walks them through it and does not call it an errand. He follows a weave he has never felt. She slips off. The entrance is dilapidated, overgrown, and down low. Power is in that ground. Rind, Husk, and Pit wake there. What Power does beyond a harder hit and a bolt is open. Whether the three lizards share one mind is open.
+Old ground she knows. After the panther she walks them through it. Why she brings them there is open. He follows a weave he has never felt. She slips off. The entrance is dilapidated, overgrown, and down low. Power is in that ground. Rind, Husk, and Pit wake there. What Power does beyond a harder hit and a bolt is open. Whether the three lizards share one mind is open.
 
 ### Yigoryl
 
@@ -113,7 +115,7 @@ Where they go after they learn the cage is failing. He beats them, laughs, and l
 
 **Shape, when chosen:**
 
-The site of the original prison. They lure him here. A loose thread can be tied to this ground. The ground catches. It does not wake. Kimmy dies here. The man inside tears free here.
+The site of the original prison. They lure him here. They pound him until the coat frays and the man starts to break out. Then a loose thread can be tied to this ground. Kaelen initiates the bind, and the ground catches. They do not imprison the demon again. The man stumbles out, coughing black liquid, and kills the bound demon. Kimmy dies here. Sylvan learns here that the man still exists. She had believed the demon consumed him. She is outraged and ashamed, and she attacks with a ferocity that helps free him. Whether the mountain speaks or helps is open.
 
 ### A dwarf's bench
 

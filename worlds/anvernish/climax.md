@@ -11,11 +11,13 @@ status: draft
 
 Canon for the last scene of book one. Recovered from the November 29 discussions and accepted December 7. Working spellings in the rest of the riff remain Kaelen, Kimmy, and Sylvan. This file's source text often says Kaelin and Kimmi. Those are the same people.
 
-This scene does not pardon Sylvan. Kaelen can still end the book not liking her. The nod is for him, not for her. The man inside the demon stays hidden until this scene. The middle has already told them she helped imprison the demon.
+This scene does not pardon Sylvan. Kaelen can still end the book not liking her. The nod is for him, not for her. The middle has already told them she helped imprison the demon. It has not told them a man is inside.
+
+Locked 18 December 2026. They do not imprison him again. They defeat him. Early on, Sylvan believed the demon had consumed the man. She had tried to believe something of her friend remained, then accepted that he was gone and only the demon was left. At the end she realizes he has been alive all along. She is outraged and ashamed. Kaelen initiates the bind. Sylvan answers that knowledge by letting the emotion amplify her power, and she attacks with ferocity, helping free the human. He stumbles out, coughing black liquid. Eventually he kills the bound demon, a goo, a husk, a venom-like thing. Whether the mountain speaks or helps is open.
 
 The ooze distorts the man's weave. The demon is beyond Kaelen and still does not have the man's full mastery. What the freed man does should look cleaner than what the possessed thing was doing.
 
-Locked. The old cage is failing and has not failed, until this mountain. In the middle the demon won and still retreated because the prison yanked him back or thrashed him weak. That was not mercy and not a plan to wear Kaelen next. By this fight the automatic leash is gone. The ground is still the cage. It does not wake up and choose a side. A loose thread can be tied to it. The man tears free already dying because the demon wore him for years. Coming back for Kaelen is the threat of a thing that can finally finish a kill.
+Locked. The old cage is failing and has not failed, until this mountain. In the middle the demon won and still retreated because the prison yanked him back or thrashed him weak. That was not mercy and not a plan to wear Kaelen next. By this fight the automatic leash is gone. The ground is still the cage. A loose thread can be tied to it. Whether the mountain speaks or helps is open. The man tears free already dying because the demon wore him for years. Coming back for Kaelen is the threat of a thing that can finally finish a kill.
 
 Sylvan is an ancient master of one thread. She is formidable here. She is not a god.
 
@@ -35,7 +37,7 @@ It is a demonstration of complementary strength, magical ingenuity, sacrifice, t
 
 ## The antagonist
 
-Much of the demon's power comes from possession of a human master. He was an accomplished practitioner. He reached for a dimension or force he should not have touched, and the demon attached itself, imprisoned his consciousness, and used his capabilities. The entity is the demon's intelligence, the human's affinities and knowledge, the demon's unnatural properties, and a parasitic weave holding them together. The human has not ceased to exist. The protagonists are fighting a demon that has stolen the capabilities of someone near the pinnacle of mortal multidimensional weaving. The shell is the eight-and-a-half-foot outer body. The man is the smaller one inside it.
+Much of the demon's power comes from possession of a human master. He was an accomplished practitioner. He reached too far, by accident and by hubris, and the demon attached itself. She believed the demon had consumed him. His consciousness was not gone. The demon used his capabilities. The entity is the demon's intelligence, the human's affinities and knowledge, the demon's unnatural properties, and a parasitic weave holding them together. The human has not ceased to exist. The protagonists are fighting a demon that has stolen the capabilities of someone near the pinnacle of mortal multidimensional weaving. The shell is the eight-and-a-half-foot outer body. The man is the smaller one inside it.
 
 ## What the reader already knows
 
@@ -73,39 +75,35 @@ The staff is natural order. The demon's weave is aberrant. The staff can damage 
 
 They lure the demon to the site of the original cage. A rock in a giant cave, a mountaintop, ground near a volcano: the shape of the place is not chosen. The site is. Kaelen is as far along as this book has brought him. Kimmy's weave is the one she has built. Sylvan is healthy when the fight starts. Others may be with them. One more person is still unnamed. The demon may know it is a lure and be too arrogant to care.
 
+## The pounding
+
+The demon knocks Kaelen nearly unconscious and knocks Sylvan away. She is still there. She is out of the worst of it. He says he will beat the weave out of Kimmy. He is doing it. She is hitting him anyway. The others who can still fight are hitting him too.
+
+The coat starts to fray. Kimmy's staff is biting the stitching. Sylvan's hits are the force of someone who has fought this thing before. The fray is damage they are doing. It is not a rescue.
+
+## The man starts to break out
+
+The human starts to break out of the fraying coat. He has been inside the whole time. He is not a rescuer arriving from elsewhere. This is the moment they realize he is still alive. Sylvan learns it here. She had believed the demon consumed him. She is outraged and ashamed. The middle never told them.
+
+The demon is not dead. He can still fight, and he can still try to leave with the man half held.
+
 ## The binding
 
-The demon knocks Kaelen nearly unconscious and knocks Sylvan away. She is still there. She is out of the worst of it. He says he will beat the weave out of Kimmy. He is doing it. She is hitting him anyway.
+They bind the demon to the mountain after that recognition, not before it.
 
-In that stupor Kaelen sees a fray, a thread Kimmy's staff has already knocked loose. He puts a bandaid on it. He ties the loose thread to the ground to buy her a second. He does not think it will hold. He does not know he is repeating, in miniature, the prison Sylvan once chose.
+Kaelen initiates the bind. In his stupor he sees the fray. He puts a bandaid on it. He ties the loose thread to the ground. He does not think it will hold. He does not know he is repeating, in miniature, the prison Sylvan once chose.
 
-The mountain does not wake. This ground is the old cage, the one whose leash has already failed. The ground can still catch if someone ties the thread. Sylvan has kept this country, so the catch can hold with her in it, even knocked aside. The combination is her ground, his knot, and the thread Kimmy loosened. What Kaelen feels is a snag. The demon tries to move and does not yet understand that his coat is caught. He screeches.
+This ground is the old cage. The ground can still catch if someone ties the thread. Whether the mountain speaks or helps is open. What Kaelen feels is a snag. The demon tries to move and finds he cannot simply walk off. He half panics and half rages. They have stopped an escape. The bind does not kill him.
 
-The snag does not destroy him. He can still attack the people nearby. He cannot simply walk off. He half panics and half rages. They have stopped an escape. They have not found a way to kill him.
+Knowing the man lives, Sylvan lets that emotion amplify her power. She attacks with ferocity, and that ferocity helps free the human.
 
-## What lets the man out
+Inside that rage, the demon kills Kimmy. The death is unambiguous in the moment. It is not a faint Kaelen misreads. Body and weave are catastrophically damaged. She cannot survive on what she has left. He cannot save her yet. He is himself down. The beat of her death, relative to the recognition and the bind, stays open.
 
-The human breaks free because four different pressures land at once. None of them is a rescue arriving from outside.
+## The weaver kills it
 
-Kimmy's hits damage the aberrant weave. The staff is biting the stitching of the coat.
+He stumbles out, coughing black liquid. He is dying, because the demon wore him for years. Possession, the fight, and the breaking-out have left him mortal. He is still a master. The bind holds the demon on that ground. The demon is a goo, a husk, a venom-like thing. He turns on it in rage. It imprisoned him, used his knowledge, and wore his power to cause suffering. He does not throw one larger spell. He shows what mastery is. He may perceive the demon's exposed spirit, work several dimensions, hold several weaves, use the binding, draw on the mountain's connections, stop the parasite from rejoining, and strike the structure of its existence. Those are the intent, not a fixed spell list. He destroys the demon's spirit. He understands what it is. Kaelen sees, directly or indirectly, the distance between himself and a real master. The awe cuts both ways. This is what was living inside the thing they feared.
 
-Sylvan's hits are the force of someone who has fought this thing before, landing on a body that can no longer leave.
-
-Kaelen's bandaid keeps the demon on the cage ground, so the damage can accumulate. In the rout, it could flee.
-
-The original cage grabs the thread he tied. The ground finishes the catch his knot only started.
-
-Together the shell cannot hold the man. That combination is the vehicle. It opens the coat. It does not kill the demon. The man still has to do that himself, after he is out.
-
-Inside the panic and the rage, the demon kills Kimmy. The death is unambiguous in the moment. It is not a faint Kaelen misreads. Body and weave are catastrophically damaged. She protected him and her hits are part of why the coat splits. She cannot survive on what she has left. He cannot save her yet. He is himself down. The reader is allowed to believe they have opened the shell and paid her life for it.
-
-## The man tears free
-
-He has been inside the whole time. He is not a rescuer arriving from elsewhere. He tears himself free. How that looks, flesh or spirit or a collapsing weave, is open. The demon no longer has unrestricted use of his capabilities. The man has his agency. The demon is exposed.
-
-He is dying. Possession, the fight, and the tearing have left him mortal. He is still a master. He turns on the demon in rage. It imprisoned him, used his knowledge, and wore his power to cause suffering. He does not throw one larger spell. He shows what mastery is. He may perceive the demon's exposed spirit, work several dimensions, hold several weaves, use the binding, draw on the mountain's connections, stop the parasite from rejoining, and strike the structure of its existence. Those are the intent, not a fixed spell list. He destroys the demon's spirit. He understands what it is. Kaelen sees, directly or indirectly, the distance between himself and a real master. The awe cuts both ways. This is what was living inside the thing they feared.
-
-The demon's spirit is destroyed. Not imprisoned again. Not driven off to return. The victory is shared. Kaelen made the binding. Sylvan gave her power. Kimmy opened the weave and died doing it. The man delivered the end. None of the four is spare. He could not have gotten out without them. They could not have destroyed the spirit alone.
+The demon's spirit is destroyed. Not imprisoned again. Not driven off to return. The victory is shared. Kimmy and the others frayed the coat. They saw the man was alive. Kaelen initiated the binding. Sylvan's ferocity helped free the man. The man delivered the end. They could not have destroyed the spirit alone.
 
 ## After the kill
 
@@ -147,7 +145,7 @@ The man is the warning of knowledge without restraint, shown rather than lecture
 
 The bond was built before this page. The thread reveals it. The page does not create it.
 
-Four reader rewards, in order: Kaelen binds the demon to the mountain. Kimmy breaks the weave. The master destroys the demon. The master spends himself, and she breathes.
+The order of the last fight: they pound him and the coat frays. The man starts to break out, and they realize he is alive. Sylvan is outraged and ashamed. Kaelen initiates the bind. Sylvan's ferocity helps free the man. He stumbles out, coughing black liquid, and kills the bound demon. He spends himself, and she breathes.
 
 ## Still open
 
