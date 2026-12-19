@@ -1,7 +1,7 @@
 # Author statements for book one. Not approved canon. No scene is cut yet, so claims have no learned_in.
-id: worlds/anvernish/bios/characters/kimmy
+id: domain/anvernish/world/bios/kimmy
 type: bio
-work: works/anvernish/work
+work: domain/anvernish/book1/work
 name: Kimmy
 kind: character
 status: draft

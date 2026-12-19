@@ -16,7 +16,7 @@ Character development scores how much a person changes. Character revelation sco
 | `schemas/` | Contracts for every artifact, plus `schemas/rubrics/fantasy.v1.yaml` |
 | `.cursor/skills/` | The reading passes. `reverse-engineer-book` is the conductor |
 | `references/homeland/` | The Homeland study |
-| `worlds/` and `works/` | Original casts and original books |
+| `domain/` | Original worlds and books. Anvernish lives in `domain/anvernish/` |
 | `patterns/` | Technique notes that cite real study scenes. The pass that writes them is unbuilt |
 | `docs/status.md` | Where the Homeland study stands |
 
@@ -81,10 +81,10 @@ To study a book, ask for `reverse-engineer-book` and name the book. The conducto
 
 Run `python -m ndl validate` after a pass. Then let the conductor rewrite progress. One pass per turn. A pass marked `deferred` stays stopped until you ask for it again.
 
-To start another reference book, add `references/<book>/` with a `work.yaml` and a `source.yaml`, run `outline`, and check the chapter list. Original casts go under `worlds/`. Original books go under `works/`. A markdown file under those roots needs YAML front matter with a `type`, or `validate` rejects it.
+To start another reference book, add `references/<book>/` with a `work.yaml` and a `source.yaml`, run `outline`, and check the chapter list. An original world goes under `domain/<world>/`, with `raw/`, `world/`, and one folder per book. A markdown file under `domain/` needs YAML front matter with a `type`, or `validate` rejects it.
 
 ## Homeland now
 
 `references/homeland/progress.yaml` is the checklist. Chapters 1–29 have scenes, beats, reader fields, bios, and journals. Chapters 1–21 also have heatmaps and chapter evaluations. Chapters 22–29 still need score and challenge. Journeys are drawn: 24 arc threads under `references/homeland/design/threads/`. Eleven bios stay bios, because fewer than two changes were kept. `docs/status.md` is the short status note.
 
-`python -m ndl validate` currently reports one error: `worlds/anvernish/raw-context.md` has no front matter. That file is source material for a later original world. It has not been turned into bios.
+`python -m ndl validate` currently reports one error: `domain/anvernish/raw/raw-context.md` has no front matter. That file is source material for a later original world. It has not been turned into bios.

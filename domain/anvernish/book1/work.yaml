@@ -1,5 +1,5 @@
 # Original book. Working title. The cast is not the Homeland study.
-id: works/anvernish/work
+id: domain/anvernish/book1/work
 type: book
 role: original
 title: Book One
@@ -7,4 +7,4 @@ series: Anvernish
 series_order: 1
 status: draft
 cast_policy: original-cast
-study: Journeys spaced in the manner of the Homeland arcs. The people are original. Homeland characters stay in the study. The plot is settled in the world riff and the climax. The points are ordered in design/spine. A new scene is tested in design/scene-test.
+study: Journeys spaced in the manner of the Homeland arcs. The people are original. Homeland characters stay in the study. The plot is settled in the world riff and the climax. The points are ordered in spine. A new scene is tested in scene-test.

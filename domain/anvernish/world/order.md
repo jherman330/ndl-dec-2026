@@ -1,7 +1,7 @@
 ---
-id: worlds/anvernish/order
+id: domain/anvernish/world/order
 type: article
-work: works/anvernish/work
+work: domain/anvernish/book1/work
 subtype: faction
 title: The Order
 status: draft
@@ -9,7 +9,7 @@ facts:
   - statement: An ancient order of weavers has, for hundreds of years, watched the occasional multi-weaver. They have sometimes helped and sometimes hindered. They do not trust multi-weavers.
     confidence: inferred
     stance: fact
-  - statement: The order has no name yet. Its members are weavers. One woman of the order weaves distance, carries a magic bow, and watches Kaelen. She is filed at worlds/anvernish/bios/characters/distance-weaver.
+  - statement: The order has no name yet. Its members are weavers. One woman of the order weaves distance, carries a magic bow, and watches Kaelen. She is filed at domain/anvernish/world/bios/distance-weaver.
     confidence: inferred
     stance: fact
 ---

@@ -5,12 +5,12 @@ NDL is a file-based study and authoring system for long-form fiction. Homeland, 
 ## Layout
 
 - `references/homeland/` is the study book: `work.yaml`, `source.yaml`, `source/outline.yaml`, `design/`, `knowledge/`, `evaluations/`, `approvals/`, `runs/`.
-- `worlds/` and `works/` are for original casts and original books. Leave them empty until that work starts.
+- `domain/` is original fiction. Each world has one root. `domain/anvernish/raw/` is source talk. `domain/anvernish/world/` is the land, the magic, and the bios. `domain/anvernish/book1/` is this book's spine and, later, its acts, scenes, beats, and heatmaps.
 - `patterns/` holds technique notes that cite the real study scenes.
 - `schemas/` and `schemas/rubrics/fantasy.v1.yaml` are the contracts.
 - `.cursor/skills/reverse-engineer-book/` is the runbook. Child skills are invoked by name.
 
-The narrative tree is book, act, sequence, scene, beat. A book's spine is `works/<book>/design/spine.yaml`, one file, type `spine`. It is the ordered points of that book. Each point holds what happens, what it serves, what the reader learns, what the reader wonders, and the narrative intent. Beats are not the spine. Chapters are a separate source index. Act count is not fixed at three. Beats live in their own file, linked both ways to the scene. A heatmap is one vector of eleven presence scores on a scene: observed when read from a book, prescribed when writing an original scene. Character development scores how much a person changes. Character revelation scores how much the reader's understanding of that person changes. A scene records the reader's emotion on entry, on exit, and the transition between them. A reader question has a stable id and a state of introduced, reinforced, partially answered, or resolved. A journal change names a domain and can record the state before the scene. The fact is the state after it.
+The narrative tree is book, act, sequence, scene, beat. A book's spine is `domain/<world>/book1/spine.yaml`, one file, type `spine`. It is the ordered points of that book. Each point holds what happens, what it serves, what the reader learns, what the reader wonders, and the narrative intent. Beats are not the spine. Chapters are a separate source index. Act count is not fixed at three. Beats live in their own file, linked both ways to the scene. A heatmap is one vector of eleven presence scores on a scene: observed when read from a book, prescribed when writing an original scene. Character development scores how much a person changes. Character revelation scores how much the reader's understanding of that person changes. A scene records the reader's emotion on entry, on exit, and the transition between them. A reader question has a stable id and a state of introduced, reinforced, partially answered, or resolved. A journal change names a domain and can record the state before the scene. The fact is the state after it.
 
 ## Identity
 

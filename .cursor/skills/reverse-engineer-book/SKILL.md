@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Reverse engineer a book
 
-Study how the author uses bios, pacing, emotion, and the other `fantasy.v1` dimensions. Keep the real characters and scenes in the study files. Do not import those characters into `worlds/` or into an original book.
+Study how the author uses bios, pacing, emotion, and the other `fantasy.v1` dimensions. Keep the real characters and scenes in the study files. Do not import those characters into `domain/` or into an original book.
 
 The novel text stays gitignored. Do not write chapter prose into the repository. A short quotation is allowed inside a study file when it shows the technique.
 

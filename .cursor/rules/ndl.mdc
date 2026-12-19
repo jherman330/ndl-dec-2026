@@ -7,7 +7,7 @@ alwaysApply: true
 
 Read `AGENTS.md` before adding roots, schemas, or skills.
 
-Study files under `references/` keep real names, bios, and scores. Original fiction under `works/` and `worlds/` does not cast those characters. The novel text stays gitignored.
+Study files under `references/` keep real names, bios, and scores. Original fiction under `domain/` does not cast those characters. The novel text stays gitignored.
 
 Artifact `id` is the repo-relative path without the extension, with forward slashes. Link artifacts by id.
 

@@ -1,7 +1,7 @@
 ---
-id: worlds/anvernish/climax
+id: domain/anvernish/world/climax
 type: article
-work: works/anvernish/work
+work: domain/anvernish/book1/work
 subtype: other
 title: The Mountain, the Demon, and the Last Weave
 status: draft

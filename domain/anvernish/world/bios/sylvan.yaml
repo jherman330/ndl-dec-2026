@@ -1,7 +1,7 @@
 # Author statements for book one. Not approved canon. No scene is cut yet, so claims have no learned_in.
-id: worlds/anvernish/bios/characters/sylvan
+id: domain/anvernish/world/bios/sylvan
 type: bio
-work: works/anvernish/work
+work: domain/anvernish/book1/work
 name: Sylvan
 kind: character
 status: draft

@@ -1,7 +1,7 @@
 ---
-id: works/anvernish/design/scene-test
+id: domain/anvernish/book1/scene-test
 type: article
-work: works/anvernish/work
+work: domain/anvernish/book1/work
 subtype: other
 title: What a new scene has to earn
 status: draft
@@ -9,7 +9,7 @@ status: draft
 
 # What a new scene has to earn
 
-The plot of book one is settled. The prose is not. Use this when a scene gets more specific. The scenes themselves stay in `worlds/anvernish/raw-context.md` and `worlds/anvernish/climax.md`. The order of the points is `works/anvernish/design/spine`. When a scene might be too convenient, the test is the `earned-plot` skill. The bios and the arc files are still the older cut.
+The plot of book one is settled. The prose is not. Use this when a scene gets more specific. The scenes themselves stay in `domain/anvernish/raw/raw-context.md` and `domain/anvernish/world/climax.md`. The order of the points is `domain/anvernish/book1/spine`. When a scene might be too convenient, the test is the `earned-plot` skill. The bios and the arc files are still the older cut.
 
 ## The turns already chosen
 

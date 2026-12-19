@@ -17,7 +17,7 @@ Do not invent a list of twenty primitives. Add a test when a real scene stumbles
 
 ## What to read
 
-For Anvernish, read only the piece under test, plus `works/anvernish/design/spine.yaml` and `works/anvernish/design/scene-test.md` when the order or the mountain's spending is in question. Do not load the whole riff. Do not load a reference novel. Do not rewrite the scene unless asked. If the event fails, the fix has to use a cause already planted.
+For Anvernish, read only the piece under test, plus `domain/anvernish/book1/spine.yaml` and `domain/anvernish/book1/scene-test.md` when the order or the mountain's spending is in question. Do not load the whole riff. Do not load a reference novel. Do not rewrite the scene unless asked. If the event fails, the fix has to use a cause already planted.
 
 ## The test
 
@@ -49,7 +49,7 @@ Use one of these only when the scene's trouble is actually this. Do not run all 
 
 **Recognition.** Someone passes from ignorance to knowledge. Aristotle calls this anagnorisis. The man tearing free is a recognition. It is earned if a fraying second weave was glimpsed earlier, and unearned if the man is imported on the last page.
 
-**Economy.** A scene earns length when the ending can spend it. That rule lives in `works/anvernish/design/scene-test.md`. It is not a second copy of probability and necessity.
+**Economy.** A scene earns length when the ending can spend it. That rule lives in `domain/anvernish/book1/scene-test.md`. It is not a second copy of probability and necessity.
 
 ## How to answer
 

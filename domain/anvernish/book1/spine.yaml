@@ -1,10 +1,10 @@
 # Spine of one book. Each point is the card. Not beats.
-id: works/anvernish/design/spine
+id: domain/anvernish/book1/spine
 type: spine
-work: works/anvernish/work
+work: domain/anvernish/book1/work
 title: Book One
 status: draft
-summary: The points in the order they happen. Each point says what happens, what it serves, what the reader learns, what the reader wonders, and the narrative intent. Not pacing, and not a scene quota. The longer scenes stay in the riff and in worlds/anvernish/climax. A new scene still has to pass the scene test.
+summary: The points in the order they happen. Each point says what happens, what it serves, what the reader learns, what the reader wonders, and the narrative intent. Not pacing, and not a scene quota. The longer scenes stay in the riff and in domain/anvernish/world/climax. A new scene still has to pass the scene test.
 points:
   - order: 1
     title: Cold open

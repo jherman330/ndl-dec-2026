@@ -1,7 +1,7 @@
 ---
-id: worlds/anvernish/raw-plot
+id: domain/anvernish/raw/raw-plot
 type: article
-work: works/anvernish/work
+work: domain/anvernish/book1/work
 subtype: other
 title: Raw plot blocks
 status: draft

@@ -4,7 +4,7 @@ I have weighted the more recent discussions more heavily. Where an earlier idea 
 
 I would treat this as **NDL Canon Bootstrap v0.1**. Give it to Cursor as source material for populating the knowledge base, rather than asking Cursor to treat every statement as approved canon.
 
-A later riff, 7 December 2026, is at the end of this file. It is informal. Where it disagrees with the bootstrap, with `worlds/anvernish/magic-system.md`, or with the draft bios in `worlds/anvernish/bios/` and the arcs in `works/anvernish/design/threads/`, the riff is the newer talk. It has not been codified into those artifacts. The climax order is canon in `worlds/anvernish/climax.md`. Where that file and this riff disagree, the note at the top of the climax file says which decision stands. When a scene gets more specific, test it in `works/anvernish/design/scene-test.md`. The plot is settled. A new scene earns length by building what the mountain spends. Places, peoples, and the blanks for names are in `worlds/anvernish/world.md`.
+A later riff, 7 December 2026, is at the end of this file. It is informal. Where it disagrees with the bootstrap, with `domain/anvernish/world/magic-system.md`, or with the draft bios in `domain/anvernish/world/bios/` and the arcs in `domain/anvernish/book1/threads/`, the riff is the newer talk. It has not been codified into those artifacts. The climax order is canon in `domain/anvernish/world/climax.md`. Where that file and this riff disagree, the note at the top of the climax file says which decision stands. When a scene gets more specific, test it in `domain/anvernish/book1/scene-test.md`. The plot is settled. A new scene earns length by building what the mountain spends. Places, peoples, and the blanks for names are in `domain/anvernish/world/world.md`.
 
 # Narrative Knowledge Base
 ## Kaelen and Kimmy — Canon Bootstrap v0.1
@@ -1142,7 +1142,7 @@ The story takes place in an original fantasy world containing:
 
 The world contains remnants of older civilizations or traditions whose magical knowledge exceeds what is commonly understood in the present.
 
-The exact geography, political structure, technological level, cultures, and history remain largely unresolved. The working list of places, with the names left blank, is `worlds/anvernish/world.md`. Where this bootstrap disagrees with that file about the temple, the mountain, or the peoples, the world file is the later one.
+The exact geography, political structure, technological level, cultures, and history remain largely unresolved. The working list of places, with the names left blank, is `domain/anvernish/world/world.md`. Where this bootstrap disagrees with that file about the temple, the mountain, or the peoples, the world file is the later one.
 
 Do not automatically import conventional fantasy races, political systems, or religious structures.
 
@@ -2103,7 +2103,7 @@ He went too far with the multi-weave and broke through to a demon world, and to 
 
 He terrorized the world for decades. Sylvan and the others curtailed him in a bloody fight. It killed many people and tore giant rifts. Volcanoes and the rest of that wreckage can be placed later. They did not free him. They imprisoned him. The world was told the demon was banished.
 
-On the cliff the outer body is bound to the mountain. The binding restrains it. The binding does not destroy it. The man comes out of it and kills the demon himself. The order of that fight is canon in `worlds/anvernish/climax.md`.
+On the cliff the outer body is bound to the mountain. The binding restrains it. The binding does not destroy it. The man comes out of it and kills the demon himself. The order of that fight is canon in `domain/anvernish/world/climax.md`.
 
 Three names for the outer demon, not chosen. They should sound like the shell, not like a demon king. **Bulk** is the larger body, blunt, the name people use because the man is hidden inside it. **Seam** is the bad join, the distorted weave. **Oath** is what he broke when he pushed through, and what the curse answers. His own name is a separate question.
 
@@ -2121,7 +2121,7 @@ After that wreck, Sylvan gives them a reprieve. A valley she can hold: a waterfa
 
 ## The ending of book one
 
-The order is canon in `worlds/anvernish/climax.md`. Short form: they lure the demon to the site of the original cage. The demon incapacitates Kaelen. Kimmy knocks a thread loose. He puts a bandaid on it, tying it to that ground, and does not think it will hold. The snag holds him there and does not kill him. He half panics and half rages. Kimmy's hits, Sylvan's hits, the bandaid, and the cage together let the man break free. The demon kills her in that rage. The man destroys the demon's spirit, gives Kaelen one nod, and pours what he has left into the bond. He does not know whether that saves Kaelen or brings Kimmy back. He dies. She breathes. Sylvan survives, damaged. Kaelen can still end the book not liking her. The nod is for him.
+The order is canon in `domain/anvernish/world/climax.md`. Short form: they lure the demon to the site of the original cage. The demon incapacitates Kaelen. Kimmy knocks a thread loose. He puts a bandaid on it, tying it to that ground, and does not think it will hold. The snag holds him there and does not kill him. He half panics and half rages. Kimmy's hits, Sylvan's hits, the bandaid, and the cage together let the man break free. The demon kills her in that rage. The man destroys the demon's spirit, gives Kaelen one nod, and pours what he has left into the bond. He does not know whether that saves Kaelen or brings Kimmy back. He dies. She breathes. Sylvan survives, damaged. Kaelen can still end the book not liking her. The nod is for him.
 
 ## The two gods
 
@@ -2173,9 +2173,9 @@ Giants are monsters, not a nation. A giant is a body carrying a crude persistent
 
 ## The order
 
-Ancient, and full of weavers. For hundreds of years they have watched the occasional multi-weaver. Sometimes they helped. Sometimes they hindered. They do not trust them. The order has no name yet. The file is `worlds/anvernish/order`.
+Ancient, and full of weavers. For hundreds of years they have watched the occasional multi-weaver. Sometimes they helped. Sometimes they hindered. They do not trust them. The order has no name yet. The file is `domain/anvernish/world/order`.
 
-One woman from it is in the book. No name yet. Her thread is distance. She shimmers and is hard to hit, the same kind of miss as the panther. Then a short displacement. Then a jump from place to place. A portal is the far end of that same thread. She carries a magic bow. She is silent and deadly. She joins the group and sometimes leaves on her own schedule. She is watching Kaelen. Her loyalties are unsettled. She is one thread, so Kaelen stays the living multi-weaver. A portal is the far end of her thread. It is not the way they reach the cage. She is not on the spine, and she is not yet the unnamed person in that fight. The bio is `worlds/anvernish/bios/characters/distance-weaver`.
+One woman from it is in the book. No name yet. Her thread is distance. She shimmers and is hard to hit, the same kind of miss as the panther. Then a short displacement. Then a jump from place to place. A portal is the far end of that same thread. She carries a magic bow. She is silent and deadly. She joins the group and sometimes leaves on her own schedule. She is watching Kaelen. Her loyalties are unsettled. She is one thread, so Kaelen stays the living multi-weaver. A portal is the far end of her thread. It is not the way they reach the cage. She is not on the spine, and she is not yet the unnamed person in that fight. The bio is `domain/anvernish/world/bios/distance-weaver`.
 
 ## Still open
 

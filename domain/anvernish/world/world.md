@@ -1,7 +1,7 @@
 ---
-id: worlds/anvernish/world
+id: domain/anvernish/world/world
 type: article
-work: works/anvernish/work
+work: domain/anvernish/book1/work
 subtype: other
 title: The World
 status: draft
@@ -23,7 +23,7 @@ Working draft. Not approved. The series is called Anvernish. That is not yet the
 
 This file is the places the book already needs, and the people who live among them. A name goes on the blank under each place. A range, a town, or a road can be added when a scene walks through it. A place with no job in the ending does not need a name yet.
 
-Magic, the order, and the last fight stay in their own files: `worlds/anvernish/magic-system`, `worlds/anvernish/order`, `worlds/anvernish/climax`.
+Magic, the order, and the last fight stay in their own files: `domain/anvernish/world/magic-system`, `domain/anvernish/world/order`, `domain/anvernish/world/climax`.
 
 ## What people already believe
 

@@ -34,7 +34,7 @@ SCHEMA_FOR_TYPE = {
     "progress": "progress.schema.json",
 }
 
-ROOTS = ("references", "works", "worlds", "patterns")
+ROOTS = ("references", "domain", "patterns")
 RUBRIC_DIMENSIONS = (
     "pacing",
     "action_intensity",

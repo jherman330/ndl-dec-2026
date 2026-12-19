@@ -1,7 +1,7 @@
 ---
-id: worlds/anvernish/magic-system
+id: domain/anvernish/world/magic-system
 type: article
-work: works/anvernish/work
+work: domain/anvernish/book1/work
 subtype: magic
 title: Threadweaving
 status: draft
@@ -19,7 +19,7 @@ Two weaves are canon. The people here can meditate, and Kimmy does. Meditation i
 
 Power is the dragon. It is Kaelen's second dimension. Time is his first. He has weave-sight from the start. What Power does beyond that is still to come.
 
-A later recovery of this same system was checked against this file. Distance is the part that was missing. It is the one thread of the woman from the order, in `worlds/anvernish/bios/characters/distance-weaver`. The rest of that recovery was already in the sections below, or it is an older telling. Fortune is not his first affinity. The panther is him opening Sylvan's vitality weave. The dragon is Power. The last scene stays in `worlds/anvernish/climax.md`.
+A later recovery of this same system was checked against this file. Distance is the part that was missing. It is the one thread of the woman from the order, in `domain/anvernish/world/bios/distance-weaver`. The rest of that recovery was already in the sections below, or it is an older telling. Fortune is not his first affinity. The panther is him opening Sylvan's vitality weave. The dragon is Power. The last scene stays in `domain/anvernish/world/climax.md`.
 
 I recovered considerably more detail about the magic system from our earlier discussions, going back to August 2025, with significant refinements in January, June, July, August, October and November 2026.
 
@@ -290,7 +290,7 @@ This allows specialists to remain credible, valuable, and occasionally superior 
 
 ## Distance
 
-Distance is one thread, practiced by one woman of the order that watches multi-weavers. The order is `worlds/anvernish/order`. She is not a multi-weaver.
+Distance is one thread, practiced by one woman of the order that watches multi-weavers. The order is `domain/anvernish/world/order`. She is not a multi-weaver.
 
 The same principle deepens:
 
@@ -1197,7 +1197,7 @@ The exact architecture of the possession remains unresolved, but the concept is 
 
 The demon's control may be maintained through a sophisticated magical weave.
 
-The climax order is canon in `worlds/anvernish/climax.md`. Kimmy's staff damages the parasitic weave. That damage lets the human master weaver tear himself free. Kaelen, with Sylvan, has bound the demon to the mountain. The binding restrains and does not destroy. Once separated, the human draws on the mountain and his own mastery to destroy the demon's spirit. He then perceives the connection between Kaelen and Kimmy and pours what remains of his life into it, without knowing whether that saves Kaelen or brings Kimmy back.
+The climax order is canon in `domain/anvernish/world/climax.md`. Kimmy's staff damages the parasitic weave. That damage lets the human master weaver tear himself free. Kaelen, with Sylvan, has bound the demon to the mountain. The binding restrains and does not destroy. Once separated, the human draws on the mountain and his own mastery to destroy the demon's spirit. He then perceives the connection between Kaelen and Kimmy and pours what remains of his life into it, without knowing whether that saves Kaelen or brings Kimmy back.
 
 This sequence demonstrates that multidimensional weaving may interact with:
 

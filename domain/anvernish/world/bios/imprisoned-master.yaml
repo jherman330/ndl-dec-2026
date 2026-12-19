@@ -1,7 +1,7 @@
 # Author statements for book one. He has no personal name yet. Not approved canon. No scene is cut yet, so claims have no learned_in.
-id: worlds/anvernish/bios/characters/imprisoned-master
+id: domain/anvernish/world/bios/imprisoned-master
 type: bio
-work: works/anvernish/work
+work: domain/anvernish/book1/work
 name: The imprisoned master
 kind: character
 status: draft
