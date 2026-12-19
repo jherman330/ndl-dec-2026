@@ -16,6 +16,16 @@ artifacts:
   status: draft
   work: domain/anvernish/book1/work
   path: domain/anvernish/raw/raw-plot.md
+- id: domain/anvernish/world/magic-system
+  type: article
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/world/magic-system.md
+- id: domain/anvernish/world/world
+  type: article
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/world/world.md
 - id: references/homeland/design/beats/a-child-of-his-loins
   type: beats
   status: draft
