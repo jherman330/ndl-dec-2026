@@ -5,7 +5,7 @@ NDL is a file-based study and authoring system for long-form fiction. Homeland, 
 ## Layout
 
 - `references/homeland/` is the study book: `work.yaml`, `source.yaml`, `source/outline.yaml`, `design/`, `knowledge/`, `evaluations/`, `approvals/`, `runs/`.
-- `domain/` is original fiction. Each world has one root. `domain/anvernish/raw/` is source talk. `domain/anvernish/world/` is the land, the magic, and the bios. `domain/anvernish/book1/` is this book's spine and, later, its acts, scenes, beats, and heatmaps.
+- `domain/` is original fiction. Each world has one root. `domain/anvernish/raw/` is the source of truth: the talk, the decision log, and the archive of earlier drafts. `domain/anvernish/world/` and `domain/anvernish/book1/` wait for files rebuilt one at a time and reviewed. `book1/work.yaml` is the book record. Acts, scenes, beats, and heatmaps stay empty until there is prose.
 - `patterns/` holds technique notes that cite the real study scenes.
 - `schemas/` and `schemas/rubrics/fantasy.v1.yaml` are the contracts.
 - `.cursor/skills/reverse-engineer-book/` is the runbook. Child skills are invoked by name.

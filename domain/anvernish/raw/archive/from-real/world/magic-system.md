@@ -19,7 +19,7 @@ Two weaves are canon. The people here can meditate, and Kimmy does. Meditation i
 
 Power is the dragon. It is Kaelen's second dimension. Time is his first. He has weave-sight from the start. What Power does beyond that is still to come.
 
-A later recovery of this same system was checked against this file. Distance is the part that was missing. It is the one thread of the woman from the order, in `domain/anvernish/world/bios/distance-weaver`. The rest of that recovery was already in the sections below, or it is an older telling. Fortune is not his first affinity. The panther is him opening Sylvan's vitality weave. The dragon is Power. The last scene stays in `domain/anvernish/world/climax.md`.
+A later recovery of this same system was checked against this file. Distance is the part that was missing. It is the one thread of the woman from the order, in `domain/anvernish/world/bios/distance-weaver`. The rest of that recovery was already in the sections below, or it is an older telling. Fortune is not his. Weave-sight is his from the start. Time is his first weaving power. The panther is him opening Sylvan's vitality weave. The dragon is Power. The last scene stays in `domain/anvernish/world/climax.md`.
 
 I recovered considerably more detail about the magic system from our earlier discussions, going back to August 2025, with significant refinements in January, June, July, August, October and November 2026.
 
@@ -89,7 +89,7 @@ Examples previously discussed include:
 | Continuity | Persistence, stability, structural integrity | Earlier established concept |
 | Power | The dragon. Kaelen's second dimension. What it does beyond that is still to come | Established as his second affinity |
 | Nature | Living systems, and the bonds of a living wood | Sylvan's one thread |
-| Distance | Separation, a miss, a jump, and at the far end a portal | The order woman's one thread |
+| Distance | A miss, then short jumps, and at the far end a portal | The Veiled Accord. Her one thread |
 | Perception | Sensory information and awareness | Proposed |
 | Entropy | Deterioration, disorder, decay | Proposed |
 | Motion | Movement and velocity | Proposed |
@@ -295,8 +295,7 @@ Distance is one thread, practiced by one woman of the order that watches multi-w
 The same principle deepens:
 
 - She shimmers, and a blow misses.
-- She displaces a short way.
-- She jumps from one place to another.
+- She makes short jumps.
 - A portal is the far end.
 
 A portal does not carry the group to the cage. That journey stays the lure.

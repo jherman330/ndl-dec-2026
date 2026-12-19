@@ -7,7 +7,7 @@ kind: character
 status: draft
 motivation: She is watching Kaelen. Whether that watch is for the order, for herself, or for him is not known.
 abilities:
-  - Distance is her one thread. She shimmers and is hard to hit, the same kind of miss as the panther. Then a short displacement. Then a jump from place to place. A portal is the far end of that same thread.
+  - Distance is her one thread. She shimmers and is hard to hit, the same kind of miss as the panther. Then short jumps. A portal is the far end of that same thread.
   - A magic bow is the weapon she chooses. She is silent and deadly with it.
 limitations:
   - She is a weaver of one thread. She is not a second living multi-weaver.
@@ -18,7 +18,7 @@ facts:
   - statement: She belongs to an ancient order of weavers that has watched multi-weavers for hundreds of years. The order does not trust them. It has sometimes helped and sometimes hindered.
     confidence: inferred
     stance: fact
-  - statement: She shimmers before she can jump, and a portal is the far end of the same thread. The progression is hers over time. A portal is not how the group reaches the cage.
+  - statement: She shimmers before the short jumps, and a portal is the far end of the same thread. The progression is hers over time. A portal is not how the group reaches the cage.
     confidence: inferred
     stance: fact
   - statement: She joins Kaelen's group, watches him, and sometimes leaves when she chooses. Her loyalty is unsettled.
