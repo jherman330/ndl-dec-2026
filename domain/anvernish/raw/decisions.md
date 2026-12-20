@@ -9,9 +9,11 @@ status: draft
 
 # Decision log
 
-Raw is the source of truth. This log does not rewrite the raw talk. It records locks, open items, and contradictions so they can be deciphered.
+Raw talk stays in the raw files. This log does not rewrite that talk. It records locks, open items, and contradictions so they can be deciphered.
 
 A raw block stays as it arrived, even when it disagrees with a later lock. A lock is a decision the author made. When a real file is rebuilt, read the raw files and this log, then write the clean file for review.
+
+Locked 20 December 2026. `domain/anvernish/world/magic-system.md` is the source of truth for magic. The clearance section at the top of that file lists contradictions and items that still need a decision.
 
 As of 19 December 2026 the real story files are empty. The last drafts live in `domain/anvernish/raw/archive/from-real/`. Those dumps are history. They are not the working files.
 
@@ -19,6 +21,8 @@ As of 19 December 2026 the real story files are empty. The last drafts live in `
 
 - `domain/anvernish/raw/raw-context.md` — October bootstrap and the 7 December riff. No front matter, on purpose.
 - `domain/anvernish/raw/raw-plot.md` — four plot blocks received 18 December, stored as given, with the lock notes written after each block.
+- `domain/anvernish/raw/raw-magic.md` — magic-system source. The first block was received 20 December 2026 and stored as given.
+- `domain/anvernish/raw/raw-bios.md` — bio source. The Sylvan Nature Weaving block was received 20 December 2026 and stored as given.
 - `domain/anvernish/raw/archive/world-bible-as-given.md` — the world bible as given on 19 December, including the question that came with it.
 - `domain/anvernish/raw/archive/world-bible-corrections-as-given.md` — the corrections given the same day.
 - `domain/anvernish/raw/archive/from-real/` — verbatim copies of the real files as they stood on 19 December, before those files were emptied.
@@ -27,9 +31,11 @@ As of 19 December 2026 the real story files are empty. The last drafts live in `
 
 19 December 2026. Raw is the source of truth. Real files are rebuilt one at a time, reviewed, and then the next file is made. New talk lands in raw first. A lock, or a change made while reviewing a real file, is written here.
 
+20 December 2026. The rebuilt magic file is the source of truth for magic. Raw magic talk remains the archive of what was said.
+
 The series and the folder are Anvernish. The land is Avernesh. Locked 19 December 2026: the character names are Kaelin and Kimmi. Sylvan keeps that spelling. Older files that say Kaelen, Kimmy, Kaylin, Kalyn, or Kimmi are earlier spellings.
 
-The world file holds world knowledge. Character journeys, scene order, reader knowledge, and writing instructions stay out of it. The magic-system file is `domain/anvernish/world/magic-system.md`.
+The world file holds world knowledge. Character journeys, scene order, reader knowledge, and writing instructions stay out of it. The magic-system file is `domain/anvernish/world/magic-system.md`. Bios live under `domain/anvernish/world/bios/`. The bio format is `docs/bio-file-format.md`.
 
 ## Locks
 
@@ -66,6 +72,12 @@ Locked 19 December 2026, while reviewing the world file. Sylvan is a nature weav
 Locked 19 December 2026. Sylvan is an ancient human nature weaver. The dragon and the demon lord live in other dimensions. They do not cross paths with her. She knows of them. They probably think she is an ant.
 
 Two weaves are canon for Kimmi's body. Meditation is the lasting weave. A costly spend buys a little strength when the lasting weave is gone. It cannot save her on the cliff.
+
+Locked 20 December 2026. Kimmi is Vitality.
+
+Locked 20 December 2026. Potency, Scale, Control, Reach, Complexity, and Efficiency and endurance are weaving metrics. They apply to every dimension a weaver uses: Time, Power, Vitality, Nature, Distance, or any later dimension.
+
+Locked 20 December 2026. Nature is life. Sylvan can heal because Nature is life.
 
 The tree is Yigoryl, the mythic tree of all life. The staff comes from its heart. About six feet, about forty pounds, gold inlaid, close to indestructible. Sylvan's face is horror. The staff sings to Kimmi. Before the cliff, it bites some other aberrant creature harder than the weight explains. The reason can stay unnamed.
 
@@ -134,7 +146,12 @@ These stay in the raw text. The lock above is the later decision.
 - Older files spell the leads Kaelen and Kimmy. The locked names are Kaelin and Kimmi.
 - The archived magic-system dump still contains older Fortune and Force notes under the later header that Fortune is not his.
 - The archived bios and arc threads are the older cut. The distance-weaver dump still says the order's name is not settled. The order is the Veiled Accord.
-- `raw-context.md` and `raw-plot.md` still say, in places, that a settled world file or climax file stands over raw. Those sentences are leftover from the earlier filing. Raw is now the source of truth. This log is the deciphering layer.
+- `raw-context.md` and `raw-plot.md` still say, in places, that a settled world file or climax file stands over raw. Those sentences are leftover from the earlier filing. Raw talk stays in raw. This log is the deciphering layer. The rebuilt magic file is the source of truth for magic.
+- `raw-magic.md` says godlike beings left divine imprints, and a Dragon Lord may have left a residue of Power. Whether the dragon is a god is open. The locked name is the dragon.
+- `raw-magic.md` says multi-weavers are exceptionally rare. The only multi-weavers are Kaelin and the human inside the demon.
+- The Sylvan raw bio says Kaelen and Kimmy, and calls Potency, Scale, Control, Reach, Complexity, and Efficiency and endurance dimensions. The locked names are Kaelin and Kimmi. Those six are weaving metrics for every dimension. Kimmi is Vitality. Nature is life, and Sylvan can heal because Nature is life.
+- The Sylvan raw bio says her environment matters. The lock is that forest deterioration does not weaken her. Both can stand if terrain still changes what living material she can act through.
+- `raw-plot.md` says Kaelen performs vitality weaving and restores Kimmy. Kaelin manipulates Sylvan's weave and saves her. He does not restore her with a vitality of his own.
 
 ## What was emptied
 

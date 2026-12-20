@@ -9,7 +9,7 @@ status: draft
 
 # Avernesh
 
-Draft for review. This file holds world knowledge. Character journeys, scene order, reader knowledge, and writing instructions live elsewhere. Raw is the source of truth. The series and the folder are Anvernish. The land is Avernesh.
+Draft for review. This file holds world knowledge. Character journeys, scene order, reader knowledge, and writing instructions live elsewhere. The series and the folder are Anvernish. The land is Avernesh. Magic is specified in `domain/anvernish/world/magic-system.md`.
 
 ## 1. World Identity
 
@@ -35,8 +35,8 @@ Physical life sits among other dimensions. A weaver draws on a dimension as thre
 |---|---|---|
 | Time | A look about half a second ahead | A known dimension |
 | Power | The dragon's dimension | A known dimension |
-| Vitality | Life, healing, a body | A known dimension |
-| Nature | A living wood, and the bonds in it | Sylvan's one thread |
+| Vitality | Life, healing, a body | Kimmi's dimension |
+| Nature | Life, a living wood, and the bonds in it | Sylvan's one thread. Nature is life |
 | Distance | A miss, then short jumps, then a portal | The Veiled Accord woman's thread |
 | Force | Strength and impact | Older note. Whether it is separate from Vitality or Power is open |
 | Fortune | Luck and outcomes | Whether the dimension exists is open |
@@ -49,15 +49,13 @@ The dragon lives in other dimensions. It cannot come into this plane in full. It
 
 ## 4. Magic System
 
-High-level only. The detailed specification is `domain/anvernish/world/magic-system.md`.
+High-level only. The source of truth for magic is `domain/anvernish/world/magic-system.md`.
 
-Most weavers hold one thread. A multi-weaver can join threads from different dimensions. The only multi-weavers are Kaelin and the human inside the demon.
+A thread is a raw manifestation of magic. A weave is a deliberate arrangement of threads. Most weavers hold one dimension. A multi-weaver can join threads from different dimensions. The only multi-weavers are Kaelin and the human inside the demon.
 
 Ordinary magic is a craft. The school teaches that multi-weaving is finished, and dangerous.
 
-A body can hold a lasting weave. A costly spend can buy a little strength when that lasting weave is gone.
-
-Proposed names, not formally approved: channeling, weaving, binding, unweaving, reknitting.
+A body can hold a lasting weave. A costly spend can buy a little strength when that lasting weave is gone. Kimmi is Vitality. Nature is life. Sylvan can heal because Nature is life. Potency, Scale, Control, Reach, Complexity, and Efficiency and endurance apply to every dimension a weaver uses.
 
 How common practical magic is, and whether it has remade trade and war, is open.
 
@@ -98,7 +96,7 @@ Giants are monsters, not a nation. A giant is a body held too big by a crude wea
 
 The distance weaver has no people named yet.
 
-Sylvan is an ancient human nature weaver. She weaves one dimension, Nature, and she is super powerful. She is nothing like the dragon or the demon lord.
+Sylvan is an ancient human nature weaver. She weaves one dimension, Nature, and she is super powerful. She is nothing like the dragon or the demon lord. Her bio is `domain/anvernish/world/bios/sylvan.md`.
 
 Homelands, lifespans, and relations among peoples are open.
 
@@ -185,6 +183,8 @@ No other artifact is locked.
 - Most weavers hold one thread. Multi-weavers are rare.
 - The only multi-weavers are Kaelin and the human inside the demon.
 - Sylvan is an ancient human nature weaver. She weaves Nature only. She is super powerful. She is nothing like the dragon or the demon lord. They live in other dimensions. They do not cross paths with her. She knows of them. They probably think she is an ant.
+- Nature is life. Sylvan can heal because Nature is life.
+- Kimmi is Vitality.
 - A portal is not ordinary travel.
 - Ancient powers may assist, teach, empower, and fight alongside people. They do not independently resolve a central conflict, and they do not take away a person's agency.
 - The lizards are a tiny projection of the dragon. They do not win a fight on their own.

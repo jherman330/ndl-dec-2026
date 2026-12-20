@@ -2,935 +2,365 @@
 id: domain/anvernish/world/magic-system
 type: article
 work: domain/anvernish/book1/work
-subtype: other
+subtype: magic
 title: Threadweaving
 status: draft
 ---
 
 # Threadweaving
 
-This file describes the fundamental nature, mechanics, capabilities, and limitations of magic in Avernesh.
+Draft for review. This file is the source of truth for magic in Avernesh. Raw talk stays in `domain/anvernish/raw/`. Locks stay in `domain/anvernish/raw/decisions.md`. Where raw disagrees with this file, this file stands until a clearance item is decided.
 
-It establishes world knowledge rather than character progression, narrative events, or scene-specific outcomes.
+This file holds magic knowledge. Character journeys, scene order, reader knowledge, and writing instructions live elsewhere.
 
-Established concepts are distinguished from proposed mechanics and unresolved decisions. Proposed mechanics do not become canon without author approval.
+## Clear up
 
-## 1. Magic System Identity
+Items to decide, disambiguate, or give more attention. Answer by number.
 
-Magic in Avernesh is the manipulation of dimensional threads.
+### Contradictions from raw
 
-Physical reality exists alongside other dimensions. Each dimension represents a fundamental aspect of existence and provides capabilities that are not ordinarily available within the physical world.
+1. **Origin and the dragon.** `raw-magic.md` says godlike beings left divine imprints, and a Dragon Lord may have brushed Avernesh and left a residue of Power. The lock is that the dragon is so powerful it cannot yet be described, and whether it is a god is open. The locked name is the dragon. This file keeps magic intrinsic to the world and leaves the imprint story, the gods, and the Dragon Lord name open.
 
-Individuals capable of accessing and manipulating dimensional threads are known as weavers.
+2. **Who can be a multi-weaver.** `raw-magic.md` says multi-weavers are exceptionally rare. The 19 December magic draft said a new multidimensional weaver can still emerge. The lock is that the only multi-weavers are Kaelin and the human inside the demon. This file follows the lock.
 
-Most weavers specialize in a single dimension. Exceptionally rare individuals can access multiple dimensions and potentially combine their threads.
+3. **Weaver attributes.** `raw-magic.md` uses Strength, Control, Capability, Depth, and Breadth. The 19 December magic draft proposed Affinity, Capacity, Control, Knowledge, and Persistence. This file uses the 20 December five, because that block was written as the magic system. The earlier five stay listed here until you keep one set.
 
-Magic is a natural property of reality, although its underlying nature is poorly understood by most inhabitants.
+4. **Sylvan and healing.** Decided 20 December 2026. Nature is life. Sylvan can heal because Nature is life. She weaves Nature only.
 
-A practitioner does not need to understand dimensional cosmology to become an accomplished weaver.
+5. **The panther save.** `raw-plot.md` says Kaelen performs vitality weaving and restores Kimmy. The lock is that Kimmi is mortally wounded, Sylvan opens a weave to end her pain, and Kaelin manipulates Sylvan's weave and saves her. He does not restore her with a vitality of his own. This file follows the lock.
 
-The distinction between what magic actually is and what people believe it to be is fundamental to the setting.
+6. **Distance.** Older drafts and `raw-plot.md` say short-range teleportation or short-range displacement. The lock is shimmer and hard to hit, then short jumps, then a portal. This file follows the lock.
 
-## 2. Design Principles
+7. **Meditation.** The 19 December magic draft left the relationship between meditation and the lasting weave unresolved. The lock is that meditation is the lasting weave. This file follows the lock.
 
-The magic system is governed by the following principles:
+8. **The master.** The 19 December magic draft said his classification as a living multi-weaver needed clarification. The lock is that he is one of the two multi-weavers, still inside the demon. This file follows the lock.
 
-- Magic possesses an underlying structure.
-- Magical capabilities can be studied, understood, and refined.
-- Different dimensions provide fundamentally different capabilities.
-- Individual weavers can possess dramatically different levels of mastery.
-- Single-dimension weavers can become extraordinarily powerful.
-- Multidimensional weaving introduces possibilities unavailable to conventional practitioners.
-- Ancient knowledge may exceed contemporary understanding.
-- Magical effects should remain consistent with established rules.
-- The full capabilities of a dimension are not necessarily known.
-- Extraordinary power does not imply unlimited capability.
+9. **Names.** Older files say Kaelen and Kimmy. The locked names are Kaelin and Kimmi. This file uses the locked names.
 
-The magic system should support discovery and innovation without requiring every possible application to be established in advance.
+### Needs more attention
 
-## 3. Dimensional Cosmology
+10. Nature is life, and Kimmi is Vitality. How Nature healing and Vitality differ still needs a boundary.
+20. Potency, Scale, Control, Reach, Complexity, and Efficiency and endurance now apply to all weaving. How those six sit against Strength, Control, Capability, Depth, and Breadth still needs a decision. Control appears in both lists.
+11. Power and Force still need a boundary. Whether Force is its own dimension is open.
+12. Fortune and Continuity are unconfirmed. Continuity and Fortune are not the confirmed means of the prison binding.
+13. Formal energy limits and replenishment are deferred. The costly spend on Kimmi's body is the one locked cost.
+14. Permanent binding creation, persistence, and dismantling are deferred. The prison is a binding. Why it is failing is open.
+15. Kaelin can manipulate Sylvan's weave at the panther. Whether a weaver can do that in general is open.
+16. Time is about half a second ahead. Whether that future is fixed, and whether Time can do more than perceive, is open.
+17. Portal limits are open. A portal is not ordinary travel, and it is not how the group reaches the cage.
+18. Healing limits are open. Resurrection is not a general capability. Kimmi's return at the end is the human's last gesture, not a standing Vitality rule.
+19. How the demon weaves through the captured human is open. The demon learned his weaving. The hold distorts the weave.
 
-### 3.1 Physical Reality
+## 1. Identity
 
-The physical world is the ordinary plane of existence inhabited by the peoples and creatures of Avernesh.
+Magic in Avernesh is threadweaving: the perception and manipulation of magical threads.
 
-It exists alongside multiple other dimensions.
+Magic is intrinsic to the world. A weaver does not request it from a god. People who can perceive and manipulate threads can use it.
 
-Dimensional threads provide a means through which the properties of those dimensions can influence physical reality.
+Most weavers access one dimension. A weaver who accesses more than one is a multi-weaver. The only multi-weavers are Kaelin and the human inside the demon.
 
-The total number of dimensions is unknown.
+A practitioner can become accomplished without understanding the full cosmology.
 
-### 3.2 Known Dimensions
+What magic is, and what people believe it is, can differ.
 
-| Dimension | Fundamental domain | Standing |
+## 2. Origin
+
+Magic exists throughout Avernesh and can be accessed by those who can perceive and manipulate it.
+
+The origin of that magic is open. Whether ancient beings left imprints, whether those beings are gods, and how the dragon relates to Power remain open. See clearance item 1.
+
+The relationship between the ancient powers and the dimensions themselves is open.
+
+## 3. Threads and weaves
+
+A thread is a raw manifestation of magic within reality.
+
+A weave is a deliberate arrangement of threads constructed to produce an intended effect.
+
+Threads occur naturally throughout the world. Weavers perceive, access, and manipulate threads.
+
+Weaves vary in strength, complexity, precision, and purpose. A weave can act within the weaver, on an external target, or in the surrounding environment.
+
+A thread is not necessarily a weave. A weave is not necessarily a binding. Holding a binding does not necessarily make a person a weaver.
+
+## 4. Weave-sight
+
+Weave-sight is the ability to perceive magical threads and their arrangements.
+
+It can perceive naturally occurring magic and constructed weaves.
+
+Clarity, detail, and depth vary with the weaver's ability and experience.
+
+Weave-sight is a capability. It is not a magical dimension.
+
+Seeing a weave is not the same as understanding it. A weaver may perceive a structure without knowing what it does, how it was made, how it is kept, whether it is dangerous, or how to alter it.
+
+Kaelin has weave-sight.
+
+Whether weave-sight belongs only to certain people, is common among accomplished weavers, or can be trained is open.
+
+## 5. Dimensions
+
+Magic exists across multiple dimensions. Each dimension is a distinct fundamental aspect of reality.
+
+| Dimension | Domain | Standing |
 |---|---|---|
-| Time | Temporal relationships | Established |
-| Power | Raw energy and physical power | Established; precise boundaries developing |
-| Vitality | Biological life and bodily energy | Established |
-| Nature | Living systems and their interrelationships | Established; precise boundaries developing |
+| Time | Temporal relationships | Established. A known manifestation is a look about half a second ahead |
+| Power | Raw energy and physical power | Established. The dragon's dimension |
+| Vitality | Biological life and bodily energy | Established. Kimmi's dimension |
+| Nature | Life, and living systems | Established. Sylvan's one dimension. Nature is life |
 | Distance | Spatial relationships and separation | Established |
 
-### 3.3 Unconfirmed Dimensions
+This list is not exhaustive. Additional dimensions may be introduced later.
 
-| Dimension | Potential domain | Standing |
-|---|---|---|
-| Force | Physical forces, strength, and impact | Unresolved; may overlap Power |
-| Fortune | Probability and favorable outcomes | Unresolved |
-| Continuity | Persistence and stability | Unresolved |
-| Perception | Awareness and sensory capabilities | Proposed |
-| Entropy | Decay and dissolution | Proposed |
-| Demonic | Foreign or corrupting influence | Proposed; not necessarily a dimension |
-
-The existence of a magical effect does not establish the existence of a corresponding dimension.
-
-For example, the existence of a powerful binding does not prove that Continuity is a separate dimension.
-
-Similarly, a demonic entity originating outside the physical plane does not establish that demonic energy constitutes its own dimension.
-
-### 3.4 Dimensions and Planes
-
-The relationship between dimensions and planes of existence remains unresolved.
-
-The dragon and Demon Lord exist outside the physical plane, but it has not been established whether their respective places of existence correspond directly to weaving dimensions.
-
-A dimension may represent a fundamental property of reality without necessarily being a physical location that can be visited.
-
-This distinction requires further development.
-
-## 4. Fundamental Terminology
-
-The following terminology provides a working vocabulary for describing magical phenomena.
-
-| Term | Working definition | Standing |
-|---|---|---|
-| Dimension | A fundamental aspect or domain of reality accessible through weaving. | Established concept |
-| Thread | A connection or manifestation through which dimensional properties can be accessed and manipulated. | Developing |
-| Weave | An organized manipulation of one or more threads that produces a magical effect. | Established concept |
-| Weaver | An individual capable of accessing and manipulating dimensional threads. | Established |
-| Affinity | An individual's capacity to access a particular dimension. | Proposed terminology |
-| Channeling | Drawing upon a dimension to produce an effect. | Proposed terminology |
-| Binding | A weave that persists within a body, object, creature, or location. | Established concept |
-| Unweaving | Disrupting or dismantling an existing weave. | Proposed |
-| Reknitting | Repairing or restructuring an existing weave. | Proposed |
-| Weave-sight | The ability to perceive magical threads and structures. | Established capability |
-| Projection | A limited manifestation of an entity unable or unwilling to enter the physical plane fully. | Established concept |
-
-These terms describe related but distinct concepts.
-
-A thread is not necessarily a weave. A weave is not necessarily a binding. Possessing a binding does not necessarily make an individual a weaver.
-
-## 5. Dimensional Affinity
-
-Most weavers possess access to a single dimension.
-
-The origin of dimensional affinity remains unresolved.
-
-Possible mechanisms include:
-
-- Innate capability.
-- Inherited characteristics.
-- Awakening through extraordinary circumstances.
-- Training and meditation.
-- Exposure to dimensional phenomena.
-- Intervention by ancient powers.
-
-These mechanisms are not mutually exclusive.
-
-It remains possible that individuals possess latent affinities that they have not discovered.
-
-Whether an ordinary person can learn to access a dimension without possessing an existing affinity is unresolved.
-
-### 5.1 Affinity and Mastery
-
-Affinity determines what a practitioner can access.
-
-Mastery determines what the practitioner can accomplish with that access.
-
-Two individuals possessing the same dimensional affinity may have radically different capabilities.
-
-A centuries-old Nature weaver may vastly exceed the capabilities of a young multidimensional weaver.
-
-The number of accessible dimensions is not a reliable measure of overall power.
-
-## 6. Threads
-
-Threads are the fundamental means through which dimensional properties are manipulated.
-
-A thread connects a magical effect to its dimensional source.
-
-The exact metaphysical nature of a thread remains unresolved.
-
-Threads may represent connections, channels, currents, or structures that can be manipulated through concentration and understanding.
-
-### 6.1 Proposed Thread Characteristics
-
-A thread may possess characteristics such as:
-
-| Characteristic | Meaning |
+| Dimension | Standing |
 |---|---|
-| Dimensional origin | The dimension from which it originates. |
-| Intensity | The amount of dimensional influence being applied. |
-| Stability | Its resistance to disruption. |
-| Configuration | Its relationship to other threads. |
-| Persistence | How long its effect remains active. |
-| Attachment | The body, object, location, or other weave to which it is connected. |
+| Force | Unresolved. May overlap Power or Vitality |
+| Fortune | Unresolved. Not Kaelin's |
+| Continuity | Unresolved. Not confirmed as the prison's binding |
+| Perception, Entropy, Demonic | Older proposals. Not established |
 
-These characteristics provide a proposed framework for describing magical effects.
+The existence of a magical effect does not prove a matching dimension. A powerful binding does not prove Continuity. A demonic entity does not prove a Demonic dimension. The bond between two people is not a Love dimension.
 
-They are not yet established as measurable physical properties.
+Most weavers access one dimension. Certain places may hold a greater concentration of a particular dimension. Temple country holds Power. Whether mountains, forests, and other formations hold concentrated magic because of ancient imprints is open.
 
-## 7. Weaves
+The dragon and the demon lord live in other dimensions. Whether those places of existence are the same thing as weaving dimensions is open. A dimension may be a property of reality without being a place that can be visited.
 
-A weave is an organized magical effect produced through the manipulation of dimensional threads.
+## 6. Weaver attributes
 
-A weave may be simple or extraordinarily complex.
+A weaver's ability is not one measure of power. Five attributes distinguish weavers.
 
-A simple weave might enhance a physical action. A complex weave might persist within a living body, maintain a prison, or alter spatial relationships.
-
-### 7.1 Proposed Weave Classification
-
-| Classification | Description |
+| Attribute | Meaning |
 |---|---|
-| Active weave | Maintained through the ongoing activity of a practitioner. |
-| Immediate weave | Produces an effect and then ends. |
-| Persistent weave | Continues beyond its initial creation. |
-| Internal weave | Exists within a living body. |
-| External weave | Operates outside the practitioner's body. |
-| Bound weave | Attached to a body, object, location, or structure. |
-| Composite weave | Combines multiple threads or magical effects. |
-| Aberrant weave | A weave whose nature or configuration is fundamentally abnormal. |
+| Strength | The magnitude of magical energy a weaver can access and manipulate |
+| Control | The precision and stability with which a weaver manipulates threads |
+| Capability | The complexity and sophistication of the weaves a weaver can construct |
+| Depth | The degree of understanding and mastery within a particular dimension |
+| Breadth | The number of distinct dimensions a weaver can access |
 
-These classifications are proposed descriptive categories rather than additional dimensional domains.
+These attributes are independent. A weaver may have extraordinary strength and limited control, or exceptional depth in one dimension and little breadth.
 
-A weave may belong to multiple categories simultaneously.
+A multi-weaver is not inherently superior to a one-dimension weaver. Sylvan has extraordinary mastery of Nature and accesses only that one dimension.
 
-### 7.2 Weave Complexity
+## 6.1 Weaving metrics
 
-A practitioner's capabilities may depend upon more than the amount of power available.
+These metrics apply to every weave, whichever dimension the weaver is using.
 
-Potential contributing factors include:
-
-- Structural complexity.
-- Precision.
-- Stability.
-- Understanding of the underlying dimension.
-- Ability to maintain multiple effects.
-- Experience.
-- Concentration.
-- Efficiency.
-
-A more sophisticated weave may accomplish something that a less sophisticated practitioner cannot achieve through raw power alone.
-
-## 8. Single-Dimension Weaving
-
-Single-dimension weaving is the predominant form of magic in Avernesh.
-
-A single-dimension weaver manipulates threads associated with one dimension.
-
-This limitation does not imply weakness.
-
-A sufficiently accomplished single-dimension weaver can possess extraordinary power, knowledge, and versatility.
-
-Sylvan demonstrates that mastery of a single dimension can produce capabilities far beyond those of ordinary practitioners.
-
-### 8.1 Breadth Within a Dimension
-
-A dimension is not limited to one application.
-
-A practitioner may initially learn a narrow technique and gradually discover additional applications of the same dimension.
-
-For example, Distance weaving may include defensive spatial displacement, short-range teleportation, and eventually the creation of portals.
-
-These are different applications of the same underlying domain.
-
-### 8.2 Cross-Domain Effects
-
-A weave originating from one dimension may produce effects that appear associated with another dimension.
-
-For example:
-
-- Vitality may enhance physical strength.
-- Nature may influence the health of living organisms.
-- Power may produce physical impacts.
-- Distance may affect the apparent movement of objects.
-
-Producing a similar outcome does not necessarily mean two practitioners are accessing the same dimension.
-
-Whether a single-dimension weaver can directly manipulate an existing weave originating from another dimension remains unresolved.
-
-## 9. Multidimensional Weaving
-
-Multidimensional weavers possess access to more than one dimension.
-
-They are extraordinarily rare.
-
-Their significance arises not simply from possessing multiple independent abilities, but from the potential to combine different dimensional properties into a single magical structure.
-
-### 9.1 Independent Use
-
-A multidimensional weaver may use different dimensional affinities independently.
-
-For example, a practitioner possessing Time and Power could potentially use temporal perception and physical power as separate capabilities.
-
-### 9.2 Combined Use
-
-A multidimensional weaver may potentially combine threads from different dimensions.
-
-This could produce effects that are unavailable to a practitioner possessing either dimension individually.
-
-Potential combinations include:
-
-| Combination | Possible application |
+| Metric | Meaning |
 |---|---|
-| Time + Power | Applying physical energy with extraordinary temporal precision. |
-| Vitality + Power | Combining biological enhancement with externally applied energy. |
-| Distance + Power | Applying physical energy across altered spatial relationships. |
-| Nature + Vitality | Influencing living systems and biological processes together. |
-| Time + Distance | Coordinating spatial and temporal relationships. |
+| Potency | The degree to which a weave enhances or intensifies what it acts on |
+| Scale | The quantity, or the extent of a system, a weaver can influence |
+| Control | The precision with which a weaver directs a weave and maintains its properties |
+| Reach | The distance and extent through which a weaver can act |
+| Complexity | The ability to coordinate distinct weaves at the same time |
+| Efficiency and endurance | How quickly and reliably a weaver can construct, maintain, and repeat demanding weaves |
 
-These combinations are exploratory possibilities, not approved character capabilities.
+These metrics are independent. A powerful weaver need not always produce something larger. Mastery can show as a small weave holding a great force, several independent weaves executed together, or a simple weave sustained under immense strain.
 
-### 9.3 Multidimensional Complexity
+## 7. Progression
 
-Accessing multiple dimensions does not automatically provide the ability to combine them safely or effectively.
+A weaver develops through strength, control, capability, depth, potentially breadth, and through the weaving metrics.
 
-A practitioner may need to understand each dimension independently before attempting more sophisticated combinations.
+Progression is not only a greater quantity of magical energy. Understanding, ingenuity, precision, and more sophisticated weaves matter as much.
 
-Potential challenges include:
+Two weavers of the same dimension may develop dramatically different abilities.
 
-- Conflicting dimensional properties.
-- Structural instability.
-- Increased cognitive demands.
-- Unanticipated interactions.
-- Loss of control.
+## 8. Single-dimension weaving
 
-The exact mechanics and risks of combining dimensions remain unresolved.
+Single-dimension weaving is the ordinary form of magic in Avernesh.
 
-### 9.4 Historical Status
+A one-dimension weaver manipulates threads of one dimension. That limit is not weakness. An accomplished one-dimension weaver can be extraordinarily powerful.
 
-Multidimensional weaving existed in the past.
+A dimension is not limited to one application. Distance begins as a shimmer that makes an attack miss, then short jumps, then a portal. Those are applications of one domain.
 
-The school teaches that the art is finished and dangerous.
+A weave from one dimension may produce an effect that looks like another dimension. Vitality may enhance physical strength. Nature may influence the health of living things. Power may produce physical impact. Distance may change how an object appears to move. A similar outcome does not prove the same dimensional source.
 
-The Veiled Accord has monitored multidimensional weavers for hundreds of years.
+Whether a one-dimension weaver can directly manipulate a weave from another dimension is open.
 
-The imprisoned master was a multidimensional weaver.
+## 9. Multidimensional weaving
 
-A new multidimensional weaver can still emerge.
+A multi-weaver accesses more than one dimension.
 
-The precise classification of the imprisoned master as a living, active, or independent multi-weaver requires clarification.
+The distinctive possibility is combining threads from different dimensions in one weave. Combining dimensions may produce effects that one dimension cannot produce alone.
 
-## 10. Weave-Sight
+A multi-weaver may also use each dimension on its own.
 
-Weave-sight is the ability to perceive dimensional threads and magical structures.
+Illustrative combinations, not established techniques:
 
-It is not currently established as a separate dimension.
+- Time and Power: applying force at precisely controlled moments.
+- Vitality and Time: accelerating natural recovery.
+- Vitality and Power: enhancing physical strength while reinforcing the body to bear it.
 
-Weave-sight may allow an individual to observe aspects of magic that are invisible to ordinary inhabitants.
+Accessing more than one dimension does not automatically confer the ability to combine them safely. The mechanics, limits, and risks of combination remain open.
 
-### 10.1 Potential Applications
+The school teaches that multi-weaving is finished and dangerous. That is an institutional belief. The Veiled Accord has watched multi-weavers for hundreds of years, sometimes helping and sometimes hindering, and does not trust them.
 
-- Detecting an active weave.
-- Recognizing an internal weave.
-- Examining the structure of a binding.
-- Identifying a weave's dimensional origin.
-- Detecting structural flaws.
-- Recognizing an abnormal or corrupted weave.
-- Observing interactions between threads.
-- Understanding unfamiliar magical effects.
+The human inside the demon is a multi-weaver. The demon learned his weaving. The hold distorts his weave.
 
-The extent to which these capabilities are immediately available or require training remains unresolved.
+## 10. Time
 
-### 10.2 Perception Versus Understanding
+Time concerns temporal relationships.
 
-Seeing a weave does not necessarily mean understanding it.
+A known manifestation lets a weaver perceive events about half a second before they occur. That awareness does not automatically grant the speed, strength, position, or means to respond.
 
-A practitioner may perceive a magical structure without knowing:
+Kaelin has Time from the start. It is how he escaped the childhood attack with Kimmi on his back.
 
-- What it does.
-- How it was created.
-- How it is maintained.
-- Whether it is dangerous.
-- How to alter or dismantle it.
-
-This distinction allows weave-sight to remain useful without providing automatic mastery over every encountered magical phenomenon.
-
-### 10.3 Prevalence
-
-Whether weave-sight is unique to certain practitioners, common among accomplished weavers, or available through specialized training remains unresolved.
-
-## 11. Time Weaving
-
-Time weaving concerns temporal relationships.
-
-### 11.1 Established Manifestation
-
-A known manifestation allows a practitioner to perceive events approximately half a second before they occur.
-
-This capability provides extraordinary awareness of imminent physical events.
-
-Temporal perception does not automatically grant the physical ability to respond.
-
-A practitioner may know an attack is coming but still lack the speed, strength, position, or means to avoid it.
-
-### 11.2 Unresolved Mechanics
-
-- Whether the future being perceived is fixed or conditional.
-- Whether multiple possible outcomes can be perceived.
-- Whether acting on a perception changes the perceived future.
-- Whether temporal perception is continuous or consciously activated.
-- Whether the perception window can increase.
-- Whether Time weaving can influence time directly rather than merely perceive it.
-
-### 11.3 Potential Advanced Applications
-
-Proposed possibilities include enhanced temporal awareness, more precise timing, and the coordination of other weaves with anticipated events.
+Open: whether the perceived future is fixed or conditional; whether more than one outcome can be seen; whether acting on a perception changes it; whether the perception is continuous or chosen; whether the window can grow; whether Time can influence time rather than only perceive it.
 
 Time travel, reversing death through time, stopping time, and altering history are not established capabilities.
 
-## 12. Power Weaving
+## 11. Power
 
-Power weaving concerns raw energy and physical power.
+Power concerns raw energy and physical power.
 
 The dragon possesses extraordinary mastery of this dimension.
 
-The full capabilities of Power weaving are unknown.
+Known applications: a harder physical hit, then projected bolts of power. Those applications do not exhaust the dimension.
 
-### 12.1 Established Manifestations
+Kaelin gains Power later, from the temple.
 
-Known applications include:
+Open: whether Power creates, transfers, or redirects energy; whether contact is required; whether Power can be applied at a distance; whether it can be stored or bound into an artifact; whether Power and Force are separate; what Power does past a harder hit and a bolt.
 
-- Amplifying physical strikes.
-- Producing projected bolts of power.
+Power weaving and bodily strength are distinct. A Vitality-enhanced body may be stronger in itself. A Power weave may increase the energy of an action without permanently changing the body. That distinction is working and still needs approval.
 
-These are applications of the dimension rather than its complete definition.
-
-### 12.2 Potential Applications
-
-The following are proposed:
-
-| Application | Description |
-|---|---|
-| Impact amplification | Increasing the energy delivered through a physical action. |
-| Energy projection | Applying power beyond the practitioner's immediate physical reach. |
-| Directed force | Applying power in a controlled direction. |
-| Defensive application | Countering or redirecting incoming physical energy. |
-| Structural manipulation | Applying power to objects and physical structures. |
-| Energy concentration | Focusing power into a smaller area. |
-| Sustained application | Maintaining physical power over a period of time. |
-
-### 12.3 Unresolved Mechanics
-
-- Whether Power creates, transfers, or redirects energy.
-- Whether physical contact is required for certain applications.
-- Whether a practitioner can apply Power to distant objects directly.
-- Whether Power can be stored.
-- Whether Power can be bound into artifacts.
-- Whether Power and Force are separate dimensions.
-- Whether Power can influence forms of energy beyond physical impact.
-
-### 12.4 Relationship to Physical Strength
-
-Power weaving and biological strength should not automatically be treated as equivalent.
-
-A Vitality-enhanced body may possess greater intrinsic physical strength.
-
-A Power weave may increase the energy applied through an action without permanently changing the practitioner's body.
-
-This distinction is proposed and requires approval.
-
-## 13. Vitality Weaving
+## 12. Vitality
 
 Vitality concerns biological life and bodily energy.
 
-Its influence may include healing, physical enhancement, and the maintenance of living organisms.
+Kimmi is Vitality. After the panther, her inner weave is Vitality weaving. Meditation is the lasting weave. A costly spend buys a little strength when that lasting weave is gone.
 
-### 13.1 Established Concepts
+A living body can hold a persistent weave. A body can gain extraordinary physical capability through magical enhancement. A costly spend can buy temporary strength when a lasting weave is unavailable.
 
-- A living body can contain a persistent weave.
-- A body can possess extraordinary physical capabilities through magical enhancement.
-- A costly expenditure can provide temporary strength when a lasting weave is unavailable.
+Open: healing of organs, lost limbs, aging, and death; whether restoration needs the original body; whether Vitality can be transferred; whether healing consumes a finite resource; whether excess Vitality can harm a body.
 
-### 13.2 Proposed Applications
+Resurrection is not a general magical capability.
 
-| Application | Description |
-|---|---|
-| Healing | Supporting or accelerating biological recovery. |
-| Physical enhancement | Increasing the body's physical capabilities. |
-| Resilience | Improving resistance to injury or exhaustion. |
-| Recovery | Restoring bodily function following exertion. |
-| Internal reinforcement | Maintaining an enhanced physical state through a persistent weave. |
-| Vitality transfer | Moving or applying life-oriented energy between organisms. |
+Whether every internal weave is Vitality is open. Kimmi's inner weave is Vitality.
 
-### 13.3 Limits of Healing
+## 13. Nature
 
-The following questions remain unresolved:
+Nature is life. Nature also concerns living systems and their interrelationships.
 
-- Can Vitality restore damaged organs?
-- Can it regenerate lost limbs?
-- Can it reverse aging?
-- Can it restore life after death?
-- Does restoration require the original body to remain intact?
-- Can a practitioner transfer their own Vitality to another person?
-- Does healing consume a finite resource?
-- Can excessive Vitality harm a living body?
+Sylvan is an ancient human Nature weaver. She accesses one dimension. She is super powerful. She fought and helped imprison the demon. Forest deterioration does not weaken her.
 
-Resurrection is not established as a general magical capability.
+Sylvan can heal because Nature is life. She can open a vitality weave. She weaves Nature only.
 
-### 13.4 Internal Weaves
+Kimmi is Vitality. How Nature healing and Vitality differ is still open. See clearance item 10.
 
-An internal weave exists within a living body.
+Sylvan's Nature capabilities are recorded in `domain/anvernish/world/bios/sylvan.md`. Nature-woven living material can exceed the strength of its mundane counterpart. Treewalking is passage through living trees. It is not Distance weaving.
 
-Such a weave may enhance the body's capabilities without requiring the individual to consciously manipulate its threads during every action.
+## 14. Distance
 
-Whether an individual possessing an internal weave is necessarily a Vitality weaver remains unresolved.
+Distance concerns spatial relationships and separation.
 
-## 14. Nature Weaving
+Known applications, in order: a shimmer that makes an attack miss, short jumps, and a portal.
 
-Nature concerns living systems and their interrelationships.
+A portal is not ordinary travel. A portal is not how the group reaches the cage.
 
-Sylvan is an exceptionally powerful Nature weaver who has existed for centuries.
+The distance weaver of the Veiled Accord holds this one dimension.
 
-She accesses one dimension.
+Portal limits are open: whether the destination must be known or visited, range, duration, size, how many can pass, whether an anchor is required, whether a binding can prevent a portal, and whether a portal can cross planes.
 
-### 14.1 Potential Domain
+## 15. Bindings and artifacts
 
-Nature weaving may concern the relationships between living organisms, natural environments, and larger ecological systems.
+A binding is a weave that persists within or upon a body, object, creature, location, or structure.
 
-This distinguishes it conceptually from Vitality, which concerns the life and condition of individual organisms.
+Magical weaves can exist within or be bound to physical objects. Some artifacts have extraordinary properties because of their origin, their maker, or the weaves they hold.
 
-The exact boundary between Nature and Vitality remains unresolved.
+The prison containing the demon is a binding. Bindings can deteriorate or fail. Why this prison is failing is open.
 
-### 14.2 Proposed Applications
+The detailed mechanics of creating, sustaining, modifying, and dismantling permanent bindings are deferred.
 
-- Perception of disturbances within living ecosystems.
-- Communication with living organisms.
-- Manipulation of plant growth.
-- Influence over natural environments.
-- Protection of living ecosystems.
-- Recognition of abnormal changes within nature.
-- Interaction with ancient living entities.
+Yigoryl's staff comes from the heart of the mythic tree of all life. White. Gold inlay. About six feet. About forty pounds. Close to indestructible. It stands against the demon and has an unusual relationship with aberrant weaves. Whether it can change length is open. Its properties do not mean every artifact has a will, an affinity, or a bond with a wielder.
 
-These applications are proposed unless independently established.
+## 16. Bodily enhancement
 
-### 14.3 Independence from the Environment
+A living body can hold a lasting magical weave. That weave can give physical capability beyond ordinary limits.
 
-Sylvan's power does not diminish merely because the surrounding forest deteriorates.
+Kimmi is Vitality. Her body holds two weaves. Meditation is the lasting weave. A costly spend buys a little strength when the lasting weave is gone. That spend cannot save her on the cliff.
 
-Nature weaving should not automatically be treated as a capability dependent upon the immediate health of nearby vegetation.
+At the panther, Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves her. That awakens Kimmi's inner weave. Kimmi comes back stronger and more rugged.
 
-Whether other Nature weavers possess different environmental dependencies remains unresolved.
+Open: whether lasting enhancement changes the body's structure; whether greater strength needs greater durability; whether speed and endurance rise with it; whether the lasting weave can be exhausted or disrupted; whether a body can hold more than one internal weave; whether another weaver can repair an internal weave; whether an internal weave can exist apart from the holder's own dimensional access.
 
-## 15. Distance Weaving
+## 17. Aberrant weaves and the demon
 
-Distance weaving concerns spatial relationships and separation.
+The demon is a venom-like symbiote. It captured the human centuries ago. People believe it consumed him. He is still inside. The demon learned his weaving. The hold distorts his weave.
 
-### 15.1 Established Manifestations
+An external entity can attach itself to a weaver and interfere with existing magical capability. A possessed weaver may remain alive. The possessing entity can learn or exploit the weaver's capability. Possession can alter or distort existing weaves. An aberrant weave may interact differently with certain artifacts.
 
-Known applications include:
+The venom-like demon is distinct from the demon lord. Neither entity establishes a Demonic dimension.
 
-- Spatial displacement that causes an attack to miss.
-- Short-range teleportation.
-- Portal creation.
+Open: whether the demon has its own dimensional access; whether it weaves only through the human; whether it can make new weaves on its own; whether corruption is a separate process; whether an aberrant weave can be repaired; whether possession can be reversed without killing the host; whether the demon can live without a host.
 
-These capabilities represent different levels or applications of spatial manipulation.
+## 18. Ancient powers and projections
 
-### 15.2 Proposed Applications
+The dragon lives in other dimensions and cannot enter this plane in full. It is so powerful it cannot yet be described. Whether it is a god is open.
 
-- Altering the effective distance between objects.
-- Moving across a limited separation.
-- Displacing an incoming attack.
-- Creating a connection between two locations.
-- Maintaining a temporary passage.
-- Manipulating the position of an object.
+Aurex, Vael, and Solis are a tiny projection of the dragon. They are smaller than a hand, durable, and able to speak. Whether they share one mind is open.
 
-### 15.3 Portal Mechanics
+The demon lord lives in other dimensions, stays off the page, and is never met. It is so powerful it cannot yet be described. Whether it is a god is open.
 
-Portals are not ordinary transportation.
+Ancient powers may assist, teach, empower, and fight alongside people. They do not independently resolve a central conflict, and they do not take away a person's agency.
 
-Their limitations remain unresolved.
+Projection mechanics remain open: how much power a projection holds, whether it stays connected to its source, whether destroying it harms the source, and whether a projection can weave.
 
-Important questions include:
+## 19. Costs and limits
 
-- Whether the destination must be known.
-- Whether the destination must have been visited.
-- Maximum range.
-- Duration.
-- Size.
-- Number of individuals that can pass through.
-- Whether a portal requires a stable anchor.
-- Whether existing magical bindings can prevent portal creation.
-- Whether a portal can cross planes of existence.
+Magic has limits. A single universal resource is not established.
 
-## 16. Bindings and Persistent Magic
+Working limits include access, strength, control, capability, depth, breadth, concentration, physical condition, complexity, and stability.
 
-A binding is a magical structure that persists within or upon something.
+Raw power and technical mastery are distinct. Extraordinary access without understanding can fail. An experienced weaver may accomplish a complex effect with comparatively little expenditure.
 
-Bindings may exist within living bodies, objects, creatures, locations, or larger structures.
+Formal energy limits and replenishment are deferred.
 
-The prison containing the demon is an established example of a powerful binding.
+## 20. Knowledge and teaching
 
-### 16.1 Binding Targets
+A school of one-dimension weaving exists. Contemporary weavers may know techniques without knowing their dimensional source.
 
-Potential binding targets include:
+A technique can be learned by instruction, observation, repetition, or experiment. Successful use does not require knowledge of the cosmology.
 
-| Target | Possible function |
-|---|---|
-| Living body | Physical enhancement or another persistent biological effect. |
-| Weapon | Persistent magical properties. |
-| Structure | Reinforcement or protection. |
-| Location | A localized magical condition. |
-| Creature | Restriction, containment, or another enduring effect. |
-| Artifact | Preservation of a magical capability. |
+Ancient weavers had capabilities that present institutions may no longer understand.
 
-### 16.2 Persistence
-
-A binding may continue to function long after its creation.
-
-The mechanism that sustains a binding is unresolved.
-
-Possible mechanisms include:
-
-- Continued dimensional access.
-- Stored energy.
-- Self-maintaining weave structures.
-- An external anchor.
-- Periodic renewal.
-- A combination of dimensions.
-
-Continuity and Fortune are not confirmed as the dimensions responsible for binding.
-
-### 16.3 Binding Failure
-
-Bindings can deteriorate or fail.
-
-The ancient prison demonstrates that even extraordinarily powerful magical structures may not remain stable indefinitely.
-
-Possible causes of failure include structural degradation, external interference, internal resistance, or changes to the original conditions under which the binding was created.
-
-The cause of the prison's deterioration remains unresolved.
-
-## 17. Bodily Enhancement
-
-A living body can contain a lasting magical weave.
-
-Such a weave can provide physical capabilities beyond ordinary biological limits.
-
-### 17.1 Lasting Enhancement
-
-A lasting weave can maintain an enhanced physical condition.
-
-Meditation is associated with the maintenance or restoration of this capability in the earlier working material.
-
-The exact relationship between meditation and the lasting weave requires clarification.
-
-### 17.2 Temporary Enhancement
-
-A costly expenditure can provide temporary strength when the lasting weave is unavailable.
-
-This establishes a distinction between sustained physical enhancement and temporary expenditure.
-
-The resource being expended remains unresolved.
-
-### 17.3 Outstanding Mechanics
-
-- Whether lasting enhancement changes the body's physical structure.
-- Whether enhanced strength requires enhanced skeletal durability.
-- Whether physical enhancement also increases speed and endurance.
-- Whether the lasting weave can be exhausted or disrupted.
-- Whether the body can sustain multiple internal weaves.
-- Whether an internal weave can be repaired by another practitioner.
-- Whether an internal weave can exist independently of the individual's own dimensional affinity.
-
-## 18. Magical Artifacts
-
-Magical artifacts possess properties beyond those of ordinary objects.
-
-These properties may result from persistent weaves, ancient materials, primordial intervention, or combinations of these factors.
-
-### 18.1 Artifact Creation
-
-The creation of magical artifacts remains incompletely understood.
-
-Potential mechanisms include:
-
-- Binding a weave into an ordinary object.
-- Constructing an object from magically significant material.
-- Creating an object through an ancient entity's power.
-- Combining multiple dimensional properties.
-
-### 18.2 Yigoryl's Staff
-
-An established artifact originates from the heart of Yigoryl.
-
-Its characteristics include:
-
-- White appearance.
-- Gold inlay.
-- Approximately six feet in length.
-- Approximately forty pounds in weight.
-- Near-indestructibility.
-- A fundamental opposition to the demonic entity.
-- An unusual relationship with aberrant weaves.
-
-The precise magical structure of the staff remains unresolved.
-
-Whether the staff can change its length is unresolved.
-
-Its properties do not establish that all artifacts possess consciousness, affinities, or relationships with their wielders.
-
-## 19. Aberrant Weaves and Demonic Corruption
-
-The venom-like demon demonstrates that an external entity can attach itself to a weaver and interfere with existing magical capabilities.
-
-The demon captured the ancient master and learned his weaving.
-
-Its presence distorts his weave.
-
-### 19.1 Established Concepts
-
-- An external entity can possess or parasitize a practitioner.
-- A possessed practitioner may remain alive.
-- The possessing entity can learn or exploit the practitioner's magical capabilities.
-- Possession can alter or distort existing weaves.
-- An aberrant weave may interact differently with certain artifacts.
-
-### 19.2 Unresolved Mechanics
-
-- Whether the demon possesses its own dimensional affinities.
-- Whether it accesses dimensions through the master.
-- Whether it can create new weaves independently.
-- Whether corruption is a separate magical process.
-- Whether an aberrant weave can be repaired.
-- Whether possession can be reversed without killing the host.
-- Whether the demon can survive independently of its host.
-- Whether similar aberrations can occur without demonic intervention.
-
-The venom-like demon is distinct from the Demon Lord.
-
-The existence of either entity does not establish a separate Demonic dimension.
-
-## 20. Ancient Powers and Projections
-
-Certain entities possess capabilities far beyond those of contemporary practitioners.
-
-The dragon cannot enter the physical plane in its entirety.
-
-The Demon Lord exists outside the physical plane and has never been encountered directly.
-
-The full capabilities of these entities are not currently defined.
-
-### 20.1 The Dragon's Projections
-
-Aurex, Vael, and Solis are tiny projections of the dragon.
-
-They possess physical manifestations capable of existing within the physical plane.
-
-They can speak and possess extraordinary durability.
-
-Whether they share a consciousness, possess independent minds, or represent different aspects of the dragon remains unresolved.
-
-### 20.2 Projection Mechanics
-
-Potential questions include:
-
-- Whether projections contain a portion of the originating entity's power.
-- Whether projections maintain an ongoing connection to their source.
-- Whether destroying a projection harms its source.
-- Whether projections can operate independently.
-- Whether multiple projections share knowledge.
-- Whether projections can create their own weaves.
-
-These mechanics remain unresolved.
-
-## 21. Magical Costs and Limitations
-
-The precise resource model of weaving has not been established.
-
-Magic should possess meaningful limitations without requiring a single universal resource mechanism.
-
-### 21.1 Potential Limiting Factors
-
-| Limitation | Description |
-|---|---|
-| Access | The dimensions a practitioner can reach. |
-| Capacity | The amount of dimensional influence a practitioner can sustain. |
-| Control | The precision with which a practitioner can manipulate threads. |
-| Knowledge | The practitioner's understanding of a particular weave. |
-| Concentration | The ability to maintain an active magical structure. |
-| Physical condition | The practitioner's ability to endure magical exertion. |
-| Complexity | The difficulty of creating or maintaining a weave. |
-| Stability | The likelihood that a weave remains intact. |
-| Compatibility | Whether different threads or structures can interact safely. |
-
-These are proposed limiting factors.
-
-They do not establish that all weaving consumes stamina, life energy, or another finite resource.
-
-### 21.2 Power and Skill
-
-Raw power and technical mastery are distinct.
-
-A practitioner possessing extraordinary access to a dimension may lack the understanding required to use it effectively.
-
-An experienced practitioner may accomplish complex effects with comparatively little expenditure.
-
-### 21.3 Failure
-
-Potential magical failures include:
-
-- Failure to produce an effect.
-- Loss of concentration.
-- Structural instability.
-- Unintended effects.
-- Physical exhaustion.
-- Damage to an existing weave.
-- Disruption of a binding.
-
-The specific consequences of failure depend upon the nature of the weave.
-
-## 22. Magical Education and Knowledge
-
-A school of single-dimension weaving exists in Avernesh.
-
-Contemporary practitioners may understand magical techniques without understanding their dimensional origins.
-
-### 22.1 Practical Knowledge
-
-A practitioner may learn a technique through instruction, observation, repetition, or experimentation.
-
-Successful use does not necessarily require knowledge of the underlying cosmology.
-
-### 22.2 Lost Knowledge
-
-Ancient practitioners possessed capabilities that contemporary institutions may no longer understand.
-
-Knowledge can be lost through historical catastrophe, institutional suppression, cultural change, or the deaths of individual practitioners.
-
-### 22.3 Institutional Beliefs
-
-The school teaches that multidimensional weaving is finished and dangerous.
-
-This is an institutional belief rather than an objective limitation of reality.
-
-The Veiled Accord possesses historical knowledge of multidimensional weavers.
-
-The extent of its understanding remains unresolved.
-
-## 23. World Knowledge and Hidden Knowledge
-
-### Common or Institutional Knowledge
+Common or taught:
 
 - Weavers exist.
-- Magical techniques can be learned.
-- Most practitioners specialize in one form of weaving.
-- Ancient artifacts and magical entities exist.
-- Multidimensional weaving is considered dangerous and no longer practiced.
+- Techniques can be learned.
+- Most weavers specialize in one form of weaving.
+- Multi-weaving is finished and dangerous.
 
-The prevalence of this knowledge among ordinary inhabitants remains unresolved.
+True, and not common knowledge:
 
-### Objective or Hidden Knowledge
+- Magic is the manipulation of threads.
+- More than one dimension exists.
+- Multi-weaving is still possible.
+- A one-dimension weaver can be extraordinarily powerful.
+- The imprisoned master is still alive inside the demon.
+- The ancient prison is a binding.
 
-- Magic originates through dimensional threads.
-- Multiple dimensions exist.
-- Multidimensional weaving remains possible.
-- A single-dimension weaver can possess extraordinary power.
-- The imprisoned master remains alive within the demon.
-- The ancient prison is a persistent binding.
-- The dragon can manifest limited projections.
-- Contemporary magical understanding is incomplete.
+## 21. Constraints
 
-## 24. Established Constraints
-
+- Magic is intrinsic to Avernesh.
+- A thread is a raw manifestation of magic. A weave is a deliberate arrangement of threads.
+- Weave-sight is a capability, not a dimension.
 - Most weavers access one dimension.
-- Multidimensional weavers are exceptionally rare.
-- Single-dimension mastery can produce extraordinary capabilities.
-- Sylvan accesses Nature only.
-- Weave-sight is not currently established as a separate dimension.
-- Fortune, Force, and Continuity are not confirmed dimensions.
-- Power weaving is not limited to its currently demonstrated applications.
-- Portals are not ordinary travel.
-- The dragon cannot fully enter the physical plane.
-- The Demon Lord is distinct from the venom-like demon.
-- A bond between individuals does not constitute a Love dimension.
-- A similar magical outcome does not necessarily imply an identical dimensional source.
-- Unknown magical capabilities must not be treated as established merely because they are theoretically possible.
+- The only multi-weavers are Kaelin and the human inside the demon.
+- A multi-weaver is not inherently superior to a one-dimension weaver.
+- Sylvan accesses Nature only. She is super powerful. She is not a god.
+- Nature is life. Sylvan can heal because Nature is life.
+- Kimmi is Vitality.
+- Potency, Scale, Control, Reach, Complexity, and Efficiency and endurance apply to every dimension a weaver uses.
+- Fortune is not Kaelin's.
+- Kaelin has weave-sight and Time to start. Power comes later, from the temple.
+- Distance runs shimmer, then short jumps, then a portal.
+- Meditation is Kimmi's lasting weave. A costly spend buys a little strength when that weave is gone.
+- A portal is not ordinary travel.
+- The dragon cannot fully enter this plane.
+- The demon lord is distinct from the venom-like demon, and is never met.
+- A similar magical outcome does not prove the same dimensional source.
+- An unknown capability is not established merely because it is possible.
 
-## 25. Unresolved Decisions
+## 22. Open
 
-### Foundational
-
-- The precise nature of a dimension.
-- The relationship between dimensions and planes.
-- The metaphysical nature of threads.
-- The origin of dimensional affinity.
-- Whether affinities can be acquired through training.
-- The prevalence of weavers.
-- The distinction between possessing a weave and being a weaver.
-
-### Mechanical
-
-- Whether dimensional energy is finite or inexhaustible.
-- What limits a practitioner's access to dimensional energy.
-- The resource consumed during temporary bodily enhancement.
-- The role of meditation in maintaining internal weaves.
-- How bindings persist.
-- How bindings deteriorate.
-- Whether weaves can be dismantled or repaired.
-- Whether a practitioner can manipulate a weave from an inaccessible dimension.
-
-### Dimensional
-
-- The distinction between Power and Force.
-- The distinction between Nature and Vitality.
-- Whether Fortune exists.
-- Whether Continuity exists.
-- The mechanics of temporal perception.
-- The limits of Power projection.
-- The limits of Vitality healing.
-- The requirements for portal creation.
-
-### Advanced
-
-- The mechanics of multidimensional weaving.
-- The classification of the imprisoned master as a living multi-weaver.
-- The nature of aberrant weaves.
-- The mechanism of demonic possession.
-- The mechanics of ancient projections.
-- The relationship between Aurex, Vael, and Solis.
-- The magical structure of Yigoryl's staff.
-- The mechanism and deterioration of the ancient prison.
-
-# What I think we should tackle first
-
-There are a lot of unresolved questions in that file, but I wouldn't try to answer them all. I would focus on these seven architectural decisions.
-
-| Priority | Decision | Why it matters |
-|---:|---|---|
-| 1 | **What is a thread?** | Establishes the fundamental building block of magic. |
-| 2 | **What is a weave?** | Determines how magical capabilities are constructed. |
-| 3 | **What limits a weaver?** | Establishes power progression and meaningful limitations. |
-| 4 | **How do internal weaves work?** | Fundamental to Kimmy's capabilities. |
-| 5 | **How does multidimensional weaving work?** | Fundamental to Kaelen's uniqueness. |
-| 6 | **How do bindings persist?** | Fundamental to artifacts, the staff and the demon's prison. |
-| 7 | **Can weavers manipulate other people's weaves?** | Opens enormous possibilities for combat, healing, corruption and magical discovery. |
-
-## One particularly important design decision
-
-I think we should explicitly distinguish these five characteristics of a weaver:
-
-| Characteristic | Question |
-|---|---|
-| **Affinity** | Which dimensions can you access? |
-| **Capacity** | How much power can you draw? |
-| **Control** | How precisely can you manipulate it? |
-| **Knowledge** | What do you understand about constructing weaves? |
-| **Persistence** | How effectively can you sustain or bind a weave? |
-
-This gives us multiple axes of magical progression rather than a single power level.
-
-Sylvan could possess one affinity but extraordinary capacity, control, knowledge and persistence.
-
-Kaelen could possess multiple affinities and extraordinary perception but initially have comparatively limited mastery.
-
-The dragon could be so far beyond either of them that the comparison becomes meaningless.
+The complete dimensional taxonomy. The origin of magic. Whether the dragon or the demon lord is a god. The relationship between dimensions and planes. The origin of dimensional affinity. Whether affinity can be learned. How common weavers are. The difference between holding a weave and being a weaver. Energy limits and replenishment. Binding persistence and failure. Unweaving and repair. Advanced multi-weaving. Counterweaving. How Nature healing and Vitality differ. How the weaving metrics sit against the five weaver attributes. The Power and Force boundary. Fortune. Continuity. Time mechanics. Power beyond a harder hit and a bolt. Healing limits. Portal requirements. The staff's magical structure. The prison's deterioration. The demon's weaving. The lizards' shared mind, or lack of it.

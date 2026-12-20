@@ -11,11 +11,26 @@ artifacts:
   status: draft
   work: domain/anvernish/book1/work
   path: domain/anvernish/raw/decisions.md
+- id: domain/anvernish/raw/raw-bios
+  type: article
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/raw/raw-bios.md
+- id: domain/anvernish/raw/raw-magic
+  type: article
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/raw/raw-magic.md
 - id: domain/anvernish/raw/raw-plot
   type: article
   status: draft
   work: domain/anvernish/book1/work
   path: domain/anvernish/raw/raw-plot.md
+- id: domain/anvernish/world/bios/sylvan
+  type: bio
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/world/bios/sylvan.md
 - id: domain/anvernish/world/magic-system
   type: article
   status: draft
