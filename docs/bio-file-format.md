@@ -6,7 +6,9 @@ The machine contract is `schemas/bio.schema.json`. A markdown bio carries that i
 
 A bio holds the person: identity, history, motive, relationships, capabilities, limits, and what they know. Scene order and reader knowledge belong in the book files. Magic rules that apply to every weaver belong in the magic file. A bio records how this person uses those rules. Writing instructions do not belong in the bio.
 
-Raw talk stays in `domain/anvernish/raw/`. A rebuilt bio is the working file for that person. Clear up sits at the top until the file is reviewed. Contradictions from raw are listed there so they can be decided.
+Raw talk stays in `domain/anvernish/raw/`. A rebuilt bio is the working file for that person or creature. Clear up sits at the top until the file is reviewed. Contradictions from raw are listed there so they can be decided.
+
+People bios live in `domain/anvernish/world/bios/`. Monster bios live in `domain/anvernish/world/bios/monsters/`. A monster bio uses `kind: monster` and `monster_scope` of `kind` or `individual`.
 
 | Section | Content |
 |---|---|

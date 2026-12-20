@@ -16,26 +16,106 @@ artifacts:
   status: draft
   work: domain/anvernish/book1/work
   path: domain/anvernish/raw/raw-bios.md
+- id: domain/anvernish/raw/raw-geography
+  type: article
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/raw/raw-geography.md
 - id: domain/anvernish/raw/raw-magic
   type: article
   status: draft
   work: domain/anvernish/book1/work
   path: domain/anvernish/raw/raw-magic.md
+- id: domain/anvernish/raw/raw-monsters
+  type: article
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/raw/raw-monsters.md
 - id: domain/anvernish/raw/raw-plot
   type: article
   status: draft
   work: domain/anvernish/book1/work
   path: domain/anvernish/raw/raw-plot.md
+- id: domain/anvernish/raw/raw-politics
+  type: article
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/raw/raw-politics.md
+- id: domain/anvernish/raw/raw-woodland
+  type: article
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/raw/raw-woodland.md
+- id: domain/anvernish/world/bios/kaelin
+  type: bio
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/world/bios/kaelin.md
+- id: domain/anvernish/world/bios/kimmi
+  type: bio
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/world/bios/kimmi.md
+- id: domain/anvernish/world/bios/monsters/alpine-lions
+  type: bio
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/world/bios/monsters/alpine-lions.md
+- id: domain/anvernish/world/bios/monsters/cavern-crawler
+  type: bio
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/world/bios/monsters/cavern-crawler.md
+- id: domain/anvernish/world/bios/monsters/dreadstalker
+  type: bio
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/world/bios/monsters/dreadstalker.md
+- id: domain/anvernish/world/bios/monsters/giants
+  type: bio
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/world/bios/monsters/giants.md
+- id: domain/anvernish/world/bios/monsters/grub-giant
+  type: bio
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/world/bios/monsters/grub-giant.md
+- id: domain/anvernish/world/bios/monsters/varkesh
+  type: bio
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/world/bios/monsters/varkesh.md
+- id: domain/anvernish/world/bios/nysera
+  type: bio
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/world/bios/nysera.md
 - id: domain/anvernish/world/bios/sylvan
   type: bio
   status: draft
   work: domain/anvernish/book1/work
   path: domain/anvernish/world/bios/sylvan.md
+- id: domain/anvernish/world/geography
+  type: article
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/world/geography.md
 - id: domain/anvernish/world/magic-system
   type: article
   status: draft
   work: domain/anvernish/book1/work
   path: domain/anvernish/world/magic-system.md
+- id: domain/anvernish/world/politics
+  type: article
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/world/politics.md
+- id: domain/anvernish/world/woodland-creatures
+  type: article
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/world/woodland-creatures.md
 - id: domain/anvernish/world/world
   type: article
   status: draft

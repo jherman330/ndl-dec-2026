@@ -7,4 +7,4 @@ series: Anvernish
 series_order: 1
 status: draft
 cast_policy: original-cast
-study: Journeys spaced in the manner of the Homeland arcs. The people are original. Homeland characters stay in the study. Raw talk stays in domain/anvernish/raw. The decision log is domain/anvernish/raw/decisions. The magic file is the source of truth for magic. Real world and book files are rebuilt one at a time and reviewed.
+study: Journeys spaced in the manner of the Homeland arcs. The people are original. Homeland characters stay in the study. Raw talk stays in domain/anvernish/raw. The decision log is domain/anvernish/raw/decisions. The magic file is the source of truth for magic. The geography file is the source of truth for places. The politics file is the source of truth for factions and authority. Real world and book files are rebuilt one at a time and reviewed.

@@ -257,7 +257,9 @@ Known applications, in order: a shimmer that makes an attack miss, short jumps, 
 
 A portal is not ordinary travel. A portal is not how the group reaches the cage.
 
-The distance weaver of the Veiled Accord holds this one dimension.
+Nysera, the Veiled Accord archer, holds this one dimension. The name is pending confirmation. Her bio is `domain/anvernish/world/bios/nysera.md`.
+
+Some creatures may have innate magical properties without understanding threads. The Dreadstalker's displacement, if confirmed, is instinctive and limited. It is not Distance weaving. The Cavern Crawler's reinforced carapace and vibration sensitivity, if confirmed, are also innate. Alpine Lions, if confirmed, sense magical disturbance without weaving.
 
 Portal limits are open: whether the destination must be known or visited, range, duration, size, how many can pass, whether an anchor is required, whether a binding can prevent a portal, and whether a portal can cross planes.
 

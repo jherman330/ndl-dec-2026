@@ -9,7 +9,7 @@ status: draft
 
 # Avernesh
 
-Draft for review. This file holds world knowledge. Character journeys, scene order, reader knowledge, and writing instructions live elsewhere. The series and the folder are Anvernish. The land is Avernesh. Magic is specified in `domain/anvernish/world/magic-system.md`.
+Draft for review. This file holds world knowledge. Character journeys, scene order, reader knowledge, and writing instructions live elsewhere. The series and the folder are Anvernish. The land is Avernesh. Magic is specified in `domain/anvernish/world/magic-system.md`. Places are specified in `domain/anvernish/world/geography.md`. Factions and authority are specified in `domain/anvernish/world/politics.md`.
 
 ## 1. World Identity
 
@@ -61,40 +61,27 @@ How common practical magic is, and whether it has remade trade and war, is open.
 
 ## 5. Geography
 
-No map. No capital. No borders. No distances. No climates.
+High-level only. The source of truth for places is `domain/anvernish/world/geography.md`.
 
-| Place | Name | What it is |
-|---|---|---|
-| The land | Avernesh | The land of this book |
-| City of the watch | Rivencross | Draft name. Three rivers meet. A tavern of the watch is here |
-| School of one-thread weaving | unnamed | Whether it stands in Rivencross is open |
-| Frontier post | the mining outpost | Draft name. Trouble comes here from the wood |
-| The old forest | the Great Woods | Draft name. Life flees out of it |
-| Sylvan's country | her grove, inside the woods | The valley is this country |
-| The tree | Yigoryl | The mythic tree of all life. Grotto name open |
-| Temple country | unnamed | Dilapidated, overgrown, down low. Power is in that ground |
-| Range beyond the woods | the Dagger Mountains | Draft name |
-| First fight with the demon | unnamed | The failing prison can still yank the demon back |
-| Original prison | unnamed | The cage. Shape open: a rock in a great cave, a height, or ground near a volcano |
-| Childhood place | unnamed | A memory. Not a country traveled back to in this book |
+The land is Avernesh. Whether that name is the world, a continent, or a kingdom is open. No map. No capital. No borders. No distances. No climates.
 
-Sylvan's country holds the wood, Yigoryl, the valley, and the old cage. The temple country is ground she knows. It is not the grotto.
+Standing draft names: Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains. The 20 December geography draft proposes Highmere, the Elderwood, Ironreach, and the Ashen Peaks. Those replacements are not locked.
+
+Sylvan's country holds the wood, Yigoryl, the valley, and the old cage. The temple country is ground she knows. It is not the grotto. The temple entrance is dilapidated, overgrown, and down low.
 
 The demon is fought in two places. The first field is not the cage site. The last fight is at the original prison. The mountain is the prison ground.
 
-Cities can sit on rivers, trade, farms, or mines. Old places are not all on a road, and they are not all on a map.
-
 ## 6. Races and Species
 
-Humans are the common people. The watch, the school, Sylvan, and the imprisoned master are human.
+Humans are the common people. The watch, the school, Sylvan, and the imprisoned master are human. Kaelin's bio is `domain/anvernish/world/bios/kaelin.md`. Kimmi's bio is `domain/anvernish/world/bios/kimmi.md`.
 
 Dwarves are in the world as craft: metal, stone, the finding of flaws. They are not a second cast.
 
 Elves are optional. The wood already has Yigoryl, sprites, and treants. Elves are not the source of threadweaving.
 
-Giants are monsters, not a nation. A giant is a body held too big by a crude weave.
+Giants are monsters, not a nation. A giant is a body held too big by a crude weave. The family bio is `domain/anvernish/world/bios/monsters/giants.md`. The Grub Giant bio is `domain/anvernish/world/bios/monsters/grub-giant.md`.
 
-The distance weaver has no people named yet.
+The distance weaver has no people named yet. Her working bio is `domain/anvernish/world/bios/nysera.md`.
 
 Sylvan is an ancient human nature weaver. She weaves one dimension, Nature, and she is super powerful. She is nothing like the dragon or the demon lord. Her bio is `domain/anvernish/world/bios/sylvan.md`.
 
@@ -108,7 +95,7 @@ How common magic is in daily work is open. Education beyond the one school is op
 
 ## 8. Government and Politics
 
-No kingdom, law, or border is locked. A watch exists in the city. A captain gives orders. The captain's name is open.
+No kingdom, law, or border is locked. A watch exists in the city. A captain gives orders. The captain's name is open. Proposed crown, army, and clergy are listed in `domain/anvernish/world/politics.md`.
 
 The imprisoned master was not a king. He was close: immense political power and immense magic. That is history, not a map of present rule.
 
@@ -140,11 +127,15 @@ The proposed ages — Primordial, Ancient, Great Civilizations, Catastrophe, Pre
 
 ## 13. Factions and Organizations
 
+High-level only. The source of truth for factions and authority is `domain/anvernish/world/politics.md`.
+
 The watch. One captain. The troops can stay a crowd.
 
 The school of one-thread weaving. One schoolmaster. Whether that person also helped lock the prison is open.
 
-The Veiled Accord is the ancient order that has watched multi-weavers for hundreds of years. Sometimes it helped. Sometimes it hindered. It does not trust them. One woman of the Accord weaves Distance and carries a bow. No hall has been placed on the map.
+The Veiled Accord is the ancient order that has watched multi-weavers for hundreds of years. Sometimes it helped. Sometimes it hindered. It does not trust them. One woman of the Accord weaves Distance and carries a bow. Her working name is Nysera, pending confirmation. No hall has been placed on the map.
+
+A crown, a royal army, a clergy, and a Circle of Weavers are proposed. Those names and leaders are not locked.
 
 Merchant guilds, religious orders, and criminal groups are not locked.
 
@@ -166,9 +157,19 @@ The demon lord. It lives in other dimensions. Off the page. Never met. So powerf
 
 The demon is breaking free slowly. Life notices, and life flees. Creatures leave the deep wood and come toward the settlements. How the failing cage disturbs the weave is open.
 
-The Great Woods hold unicorns, sprites, an owlbear, a treant, waterfalls, mountains, and trees. A panther lives in that country, and it is one of the creatures that fled.
+The Great Woods hold unicorns, sprites, an owlbear, a treant, waterfalls, mountains, and trees. A panther lives in that country, and it is one of the creatures that fled. Proposed woodland creatures are catalogued in `domain/anvernish/world/woodland-creatures.md`.
 
 Ordinary animals live here. A creature should have a place it lives. Trolls, wyverns, elementals, and the rest of the older lists are not locked.
+
+The Varkesh are a lasting frontier threat. They are independent of the demon. Their bio is `domain/anvernish/world/bios/monsters/varkesh.md`.
+
+The Dreadstalker is a working name for a solitary apex predator with innate displacement. Whether it is the panther is open. Its bio is `domain/anvernish/world/bios/monsters/dreadstalker.md`.
+
+Giants are monsters. Proposed kinds, including the Grub Giant and the Crag Giant, are listed in `domain/anvernish/world/bios/monsters/giants.md`.
+
+The Cavern Crawler is a proposed underground predator. Its bio is `domain/anvernish/world/bios/monsters/cavern-crawler.md`.
+
+Alpine Lions are proposed sapient mountain beings. Their bio is `domain/anvernish/world/bios/monsters/alpine-lions.md`.
 
 ## 16. Artifacts and Relics
 
@@ -213,4 +214,4 @@ True, and not common knowledge:
 
 ## 19. Unresolved Decisions
 
-Whether Avernesh is the world, a continent, or a kingdom. The school's name and place. The schoolmaster. The watch captain. The grotto. The valley. The first field. The cage name and shape. How the failing cage disturbs the weave. Why the prison is failing. Whether Fortune, Force, and Continuity are dimensions. Whether the dragon or the demon lord is a god. Whether those two know each other. How common magic is. Government, economy, culture, and religion. The master's personal name. The outer demon's name. The distance weaver's name and people. Whether Aurex, Vael, and Solis share one mind. The childhood place. Borders, distances, and climates.
+Whether Avernesh is the world, a continent, or a kingdom. Place names, habitats, and the map are listed in `domain/anvernish/world/geography.md`. Factions, leaders, and strengths are listed in `domain/anvernish/world/politics.md`. The school's name and place. The schoolmaster. The watch captain. The grotto. The valley. The first field. The cage name and shape. How the failing cage disturbs the weave. Why the prison is failing. Whether Fortune, Force, and Continuity are dimensions. Whether the dragon or the demon lord is a god. Whether those two know each other. How common magic is. Government, economy, culture, and religion. The master's personal name. The outer demon's name. The distance weaver's name and people. Whether Aurex, Vael, and Solis share one mind. The childhood place. Borders, distances, and climates.

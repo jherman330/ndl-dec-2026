@@ -15,6 +15,8 @@ A raw block stays as it arrived, even when it disagrees with a later lock. A loc
 
 Locked 20 December 2026. `domain/anvernish/world/magic-system.md` is the source of truth for magic. The clearance section at the top of that file lists contradictions and items that still need a decision.
 
+20 December 2026. `domain/anvernish/world/geography.md` is the rebuilt geography file for review. The clearance section at the top of that file lists contradictions and items that still need a decision. The standing draft place names remain the working names until those items are decided.
+
 As of 19 December 2026 the real story files are empty. The last drafts live in `domain/anvernish/raw/archive/from-real/`. Those dumps are history. They are not the working files.
 
 ## Where the source lives
@@ -22,7 +24,11 @@ As of 19 December 2026 the real story files are empty. The last drafts live in `
 - `domain/anvernish/raw/raw-context.md` — October bootstrap and the 7 December riff. No front matter, on purpose.
 - `domain/anvernish/raw/raw-plot.md` — four plot blocks received 18 December, stored as given, with the lock notes written after each block.
 - `domain/anvernish/raw/raw-magic.md` — magic-system source. The first block was received 20 December 2026 and stored as given.
-- `domain/anvernish/raw/raw-bios.md` — bio source. The Sylvan Nature Weaving block was received 20 December 2026 and stored as given.
+- `domain/anvernish/raw/raw-bios.md` — bio source. The Sylvan Nature Weaving block was received 20 December 2026 and stored as given. The Kaelin biography notes were received the same day and stored as given. The Kimmi biography notes were received the same day and stored as given. The Nysera archer notes were received the same day and stored as given.
+- `domain/anvernish/raw/raw-monsters.md` — monster-bio source. The Varkesh block was received 20 December 2026 and stored as given. The Dreadstalker block was received the same day and stored as given. The giants block was received the same day and stored as given. The Cavern Crawler block was received the same day and stored as given. The Alpine Lions block was received the same day and stored as given.
+- `domain/anvernish/raw/raw-woodland.md` — woodland-creature source. The woodland catalog was received 20 December 2026 and stored as given.
+- `domain/anvernish/raw/raw-geography.md` — geography source. The Geography of Avernesh draft was received 20 December 2026 and stored as given. The real geography file is `domain/anvernish/world/geography.md`.
+- `domain/anvernish/raw/raw-politics.md` — politics source. The factions and power-structures draft was received 20 December 2026 and stored as given. The real politics file is `domain/anvernish/world/politics.md`.
 - `domain/anvernish/raw/archive/world-bible-as-given.md` — the world bible as given on 19 December, including the question that came with it.
 - `domain/anvernish/raw/archive/world-bible-corrections-as-given.md` — the corrections given the same day.
 - `domain/anvernish/raw/archive/from-real/` — verbatim copies of the real files as they stood on 19 December, before those files were emptied.
@@ -35,7 +41,11 @@ As of 19 December 2026 the real story files are empty. The last drafts live in `
 
 The series and the folder are Anvernish. The land is Avernesh. Locked 19 December 2026: the character names are Kaelin and Kimmi. Sylvan keeps that spelling. Older files that say Kaelen, Kimmy, Kaylin, Kalyn, or Kimmi are earlier spellings.
 
-The world file holds world knowledge. Character journeys, scene order, reader knowledge, and writing instructions stay out of it. The magic-system file is `domain/anvernish/world/magic-system.md`. Bios live under `domain/anvernish/world/bios/`. The bio format is `docs/bio-file-format.md`.
+The world file holds world knowledge. Character journeys, scene order, reader knowledge, and writing instructions stay out of it. The magic-system file is `domain/anvernish/world/magic-system.md`. People bios live under `domain/anvernish/world/bios/`. Monster bios live under `domain/anvernish/world/bios/monsters/`. The bio format is `docs/bio-file-format.md`.
+
+20 December 2026. Geography has its own real file, `domain/anvernish/world/geography.md`. The world file keeps a short geography section and points there. The standing draft place names remain the working names until the clearance items in the geography file are decided.
+
+20 December 2026. Politics has its own real file, `domain/anvernish/world/politics.md`. The world file keeps a short factions section and points there. The watch, the school of one-thread weaving, and the Veiled Accord remain the standing institutions until the clearance items in the politics file are decided.
 
 ## Locks
 
@@ -129,7 +139,7 @@ The last real drafts of the world, magic, order, climax, spine, bios, and thread
 
 ## Still open
 
-Why Sylvan walks them to the temple. Whether the mountain speaks. The shape of the cage. The unnamed extra fighter at the cage. The distance weaver's name, and when she joins. The school, and whether it stands in Rivencross. The schoolmaster. The watch captain and the three soldiers. The master's personal name. Which of Bulk, Seam, or Oath, if any, is the outer demon. The grotto. The valley. The first field. What Power does past a harder hit and a bolt. Whether Force and Vitality are one thread. How the failing cage disturbs the weave. Why the prison is failing. Kimmi's weave after she is brought back. Continuity and Fortune as the means of the binding. The childhood ages, families, and place. Borders, distances, and climates. Whether Aurex, Vael, and Solis share one mind. What the rare lizard boon actually is. Which earlier monster the staff bites.
+Why Sylvan walks them to the temple. Whether the mountain speaks. The shape of the cage. The unnamed extra fighter at the cage. The distance weaver's name, and when she joins. The school, and whether it stands in Rivencross. The schoolmaster. The watch captain and the three soldiers. The master's personal name. Which of Bulk, Seam, or Oath, if any, is the outer demon. The grotto. The valley. The first field. What Power does past a harder hit and a bolt. Whether Force and Vitality are one thread. How the failing cage disturbs the weave. Why the prison is failing. Kimmi's weave after she is brought back. Continuity and Fortune as the means of the binding. The childhood ages, families, and place. Borders, distances, and climates. Whether the new geography names replace Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains. Faction leaders, army strength, and whether the Circle of Weavers is the school. Whether Aurex, Vael, and Solis share one mind. What the rare lizard boon actually is. Which earlier monster the staff bites.
 
 The climax draft also left open: how the demon puts Kaelin down, the beat of her death relative to the bind, the mechanics of the binding, the words around the nod, and what anyone says after she breathes.
 
@@ -152,6 +162,32 @@ These stay in the raw text. The lock above is the later decision.
 - The Sylvan raw bio says Kaelen and Kimmy, and calls Potency, Scale, Control, Reach, Complexity, and Efficiency and endurance dimensions. The locked names are Kaelin and Kimmi. Those six are weaving metrics for every dimension. Kimmi is Vitality. Nature is life, and Sylvan can heal because Nature is life.
 - The Sylvan raw bio says her environment matters. The lock is that forest deterioration does not weaken her. Both can stand if terrain still changes what living material she can act through.
 - `raw-plot.md` says Kaelen performs vitality weaving and restores Kimmy. Kaelin manipulates Sylvan's weave and saves her. He does not restore her with a vitality of his own.
+- The Kaelin raw bio notes use Kaelen and Kimmy, say Kimmy suffers a fatal injury, say Kaelen channels Vitality into her, and say he binds the demon. The locked names are Kaelin and Kimmi. Kimmi is mortally wounded, not dead. Kaelin manipulates Sylvan's weave. They defeat the demon. He weakly tries to bind, and the mountain binds hard.
+- The Kaelin raw JSON uses id `domain/anvernish/bios/kaelen`. The real bio id follows the path `domain/anvernish/world/bios/kaelin`.
+- The Kimmi raw bio notes say she suffers an apparently fatal injury, Kaelen channels Vitality into her, and the staff becomes heavier as she attunes. Kimmi is mortally wounded, not dead. Kaelin manipulates Sylvan's weave. The staff lock is about forty pounds. Whether the weight changes is open.
+- The Kimmi raw JSON uses id `domain/anvernish/bios/kimmi`. The real bio id follows the path `domain/anvernish/world/bios/kimmi`.
+- The Nysera raw notes say Unnamed Female Archer, Kaelen, blur and blink, a displacer-beast comparison, Aldemar, and that she accompanies the group. The covering note names her Nysera. The locked names are Kaelin and Kimmi. Distance runs shimmer, then short jumps, then a portal. The distance weaver is not on the spine. The master's personal name is open.
+- The Dreadstalker raw block ties Kimmi's defeat to this creature and gives it innate displacement. The lock is that a panther mortally wounds Kimmi. Whether the Dreadstalker is that panther is open.
+- The giants raw block proposes several giant kinds, and innate reinforcement for the Grub Giant. The lock is that giants are monsters, not a nation, and that a giant is a body held too big by a crude weave.
+- The Cavern Crawler raw block says Kaelen, and sketches a Book One fight that includes Nysera and a Power lesson. The locked names are Kaelin and Kimmi. Nysera is not on the spine. No Crawler fight is locked.
+- The Alpine Lions raw block says Kaelen, names Vaelora beside the locked lizard name Vael, and gives a Book One mountain meeting. The locked names are Kaelin and Kimmi. That meeting is not locked.
+- The geography raw block calls Avernesh the world. Whether Avernesh is the world, a continent, or a kingdom is still open in the rebuilt world file.
+- The geography raw block replaces the standing draft names Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains with Highmere, the Elderwood, Ironreach, and the Ashen Peaks. Those earlier names were kept as draft names on 19 December 2026. The new names are not locked.
+- The geography raw block places the watch city in a southern heartland capital. The watch lock is a tavern. Rivencross is the draft city of that tavern. Whether Highmere is that city is open.
+- The geography raw block names the dragon temple the Sanctum of Embers and places it in the Ashen Peaks. The lock is that the temple entrance is dilapidated, overgrown, and down low. The temple country is unnamed. Power comes soon after the panther, with only a little air between those two scenes.
+- The geography raw block puts Yigoryl and the Verdant Hollow in deep wilderness before the mountain temple. The lock is that Yigoryl gives the staff after the wreck, later than the temple. The grotto name is still open.
+- The geography raw block says Sylvan and other weavers imprisoned the demon, and that numerous weavers sacrificed their life force. The lock is that Sylvan fought and helped imprison the demon. No more weavers are added. Who else helped lock the prison is open.
+- The geography raw block gives the mountain a spirit with its own identity. Whether the mountain speaks is open. The mountain waking and binding is a story lock, not world knowledge.
+- The geography raw block says Kaelen. The locked name is Kaelin.
+- The geography raw block lists great predatory panthers, sprites, Grovekeepers, unicorns and owlbear omitted, and a Book One route through Stoneford, Timberfall, Northwatch, and the White Crown. The panther lock stands. Whether the Dreadstalker is that panther is open. The woodland catalog, sprites, treants, unicorns, and owlbear are still proposals. No Book One route through those settlements is locked.
+- The geography raw block mixes world knowledge with Book One significance, narrative geography, and worldbuilding principles. Scene order, reader knowledge, and writing instructions stay out of a world file.
+- The politics raw block proposes the Crown of Valdren and King Aldric IV. No kingdom is locked.
+- The politics raw block proposes a Royal Army and local guards. The watch is a tavern. One captain. The troops can stay a crowd.
+- The politics raw block proposes a Circle of Weavers and Archweaver Theron. The standing institution is the school of one-thread weaving and one schoolmaster.
+- The politics raw block calls the multi-weaver watchers the Order and proposes First Warden Serath. The locked name is the Veiled Accord.
+- The politics raw block makes Nysera a field agent and says Kaelen. Her rank is open. The locked names are Kaelin and Kimmi. The distance weaver is not on the spine.
+- The politics raw block proposes Varkesh hordes and a rumored Horde King Kharzug. The Varkesh bio leaves culture and any named individual open. They remain independent of the demon.
+- The politics raw block leaves faction relationships unspecified.
 
 ## What was emptied
 
