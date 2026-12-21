@@ -16,7 +16,7 @@ Draft for review. This file is the working bio for the Grub Giant as a kind. Raw
 
 Items to decide, disambiguate, or give more attention. Answer by number.
 
-1. **Name.** Confirm Grub Giant.
+1. **Name.** Locked 21 December 2026. Grub Giant stands.
 
 2. **Crude weave.** The family lock is that a giant is a body held too big by a crude weave. The raw block gives the Grub Giant innate reinforcement of bone, muscle, and skin, without conscious weaving. Which stands?
 
@@ -32,13 +32,13 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 ## 1. Identity
 
-The Grub Giant is a proposed giant kind. Ordinary people could use that name.
+The Grub Giant is a giant kind. Ordinary people use that name.
 
 It is broad, filthy, and thick-skinned. Height is proposed at 12–15 feet.
 
 ## 2. Place
 
-It digs for roots, larvae, and buried creatures. It is a wilderness threat.
+It lives in wilderness. It digs for roots, larvae, and buried creatures.
 
 ## 3. History
 
@@ -71,6 +71,7 @@ Open.
 ## 9. Constraints
 
 - Giants are monsters, not a nation.
+- The Grub Giant lives in wilderness.
 - The crude-weave lock stands until the family clearance is decided.
 
 ## 10. Open

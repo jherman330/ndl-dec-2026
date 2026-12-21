@@ -9,7 +9,7 @@ status: draft
 
 # Raw scene briefs
 
-Incoming source. Stored as given. No real scene file has been rebuilt from this block. Book One scenes stay empty until there is prose.
+Incoming source. Stored as given. Locked 21 December 2026: this brief is the book opening. No real scene file has been rebuilt from it. Book One scenes stay empty until there is prose.
 
 ## 1. Cold opener
 

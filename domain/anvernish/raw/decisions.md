@@ -15,19 +15,23 @@ A raw block stays as it arrived, even when it disagrees with a later lock. A loc
 
 Locked 20 December 2026. `domain/anvernish/world/magic-system.md` is the source of truth for magic. The clearance section at the top of that file lists contradictions and items that still need a decision.
 
-20 December 2026. `domain/anvernish/world/geography.md` is the rebuilt geography file for review. The clearance section at the top of that file lists contradictions and items that still need a decision. The standing draft place names remain the working names until those items are decided.
+20 December 2026. `domain/anvernish/world/geography.md` is the rebuilt geography file for review. The clearance section at the top of that file lists contradictions and items that still need a decision.
+
+Locked 21 December 2026. The 20 December geography names stand, except where a standing lock collides. Avernesh is the world. Eldara is a continent. Valdren is a kingdom. Highmere is the capital and the city of the watch. Crownspire is the castle. The Elderwood is the old forest. The Verdant Hollow is Sylvan's home. Yigoryl stands in Yigoryl's Canyon, still deep in woods and nature. The Silverrun is the principal river. Stoneford, Stonehollow, Timberfall, Northwatch, and Ironreach are frontier settlements. The Ashen Peaks are the high range. The White Crown is high mountain country. The Sanctum of Embers is the temple. The Hollow Mountain is the prison. Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains are superseded. Yigoryl still gives the staff after the wreck, later than the temple. Other weavers help imprison the demon. They are not multi-weavers. The mountain speaks telepathically with the group. The Book One route through those settlements is not locked. Later the same day a settlement road was locked as the map route. Later still the same day that road is kept as infrastructure, and the Book One destinations are locked separately. Later the same day: the Sanctum lives in the mountains, and down low is no longer a lock.
+
+Locked 21 December 2026, later the same day. The Sanctum of Embers lives in the mountains. The entrance is no longer locked as down low. The party travels a fair amount to reach the temple. Sylvan is seeking answers to see whether Kaelin is a multi-weaver. The journey world-builds. Cut scenes introduce the Veiled Accord and the archer. She is told, in a mysterious way, to monitor Kaelin. She is on the spine. After those scenes, the party arrives at the dragon temple.
 
 As of 19 December 2026 the real story files are empty. The last drafts live in `domain/anvernish/raw/archive/from-real/`. Those dumps are history. They are not the working files.
 
 ## Where the source lives
 
 - `domain/anvernish/raw/raw-context.md` — October bootstrap and the 7 December riff. No front matter, on purpose.
-- `domain/anvernish/raw/raw-plot.md` — four plot blocks received 18 December, stored as given, with the lock notes written after each block.
+- `domain/anvernish/raw/raw-plot.md` — four plot blocks received 18 December, stored as given, with the lock notes written after each block. The journey-to-the-temple advice was received 21 December 2026 and stored as given. The author's journey sequence and locks were received the same day and stored as given. The archer's separate-mission talk was received the same day and stored as given. The tavern-to-panther clarification, the demon-emergence question, and the lion lock were received the same day and stored as given. The crack-and-lower-cave lock was received the same day and stored as given. The imprisonment-flashback talk was received the same day and stored as given. The Yigoryl-canyon talk was received the same day and stored as given. The school-kill and childhood-classroom talk was received the same day and stored as given. The note that the childhood scene waits until existing NDL file gaps close was received the same day and stored as given. The Yigoryl-and-choosing talk was received the same day and stored as given. The note that the first field's name waits for scenes and beats was received the same day and stored as given. The geography-close and Book One spine reconstruction talk was received the same day and stored as given. The contradiction review and the request to persist decisions as records were received the same day and stored as given. The additional spine-gap talk was received the same day and stored as given.
 - `domain/anvernish/raw/raw-magic.md` — magic-system source. The first block was received 20 December 2026 and stored as given.
-- `domain/anvernish/raw/raw-bios.md` — bio source. The Sylvan Nature Weaving block was received 20 December 2026 and stored as given. The Kaelin biography notes were received the same day and stored as given. The Kimmi biography notes were received the same day and stored as given. The Nysera archer notes were received the same day and stored as given.
-- `domain/anvernish/raw/raw-monsters.md` — monster-bio source. The Varkesh block was received 20 December 2026 and stored as given. The Dreadstalker block was received the same day and stored as given. The giants block was received the same day and stored as given. The Cavern Crawler block was received the same day and stored as given. The Alpine Lions block was received the same day and stored as given.
+- `domain/anvernish/raw/raw-bios.md` — bio source. The Sylvan Nature Weaving block was received 20 December 2026 and stored as given. The Kaelin biography notes were received the same day and stored as given. The Kimmi biography notes were received the same day and stored as given. The Nysera archer notes were received the same day and stored as given. The mountain bio talk was received 21 December 2026 and stored as given. The name-and-speech talk was received the same day and stored as given. The confirmation of those mountain locks was received the same day and stored as given. The note that speech words, first telepathy, and the sacrifice's content live in scenes and beats was received the same day and stored as given. The real bio is `domain/anvernish/world/bios/oruun.md`. The Kaelin character-development draft was received 21 December 2026 and stored as given. The real bio is `domain/anvernish/world/bios/kaelin.md`. The later Kaelin physical-identity, family, Time, and Power draft was received the same day and stored as given. The collision answers were received the same day and stored as given. Those locks are written into the working bio. The remaining-opens answers were received the same day and stored as given. The Kimmi character-development draft was received the same day and stored as given. The received text ends mid-sentence. The real bio is `domain/anvernish/world/bios/kimmi.md`. The Kimmi additional biography decisions were received the same day and stored as given. The received text ends mid-sentence. The Sylvan character-development draft was received the same day and stored as given. The real bio is `domain/anvernish/world/bios/sylvan.md`. The Nysera character-development draft was received the same day and stored as given. The real bio is `domain/anvernish/world/bios/nysera.md`. A partial Distance draft was received the same day and stored as given. The complete Distance draft was received the same day and stored as given. The imprisoned master's character draft was received the same day and stored as given. The Yigoryl character draft was received the same day and stored as given. The received text ends mid-sentence.
+- `domain/anvernish/raw/raw-monsters.md` — monster-bio source. The Varkesh block was received 20 December 2026 and stored as given. The Dreadstalker block was received the same day and stored as given. The giants block was received the same day and stored as given. The Cavern Crawler block was received the same day and stored as given. The Alpine Lions block was received the same day and stored as given. The Alpine Lion home talk was received 21 December 2026 and stored as given. The Cavern Crawler country talk was received the same day and stored as given. The Varkesh band talk was received the same day and stored as given. The giant-kind lock was received the same day and stored as given. The Nhaleth origin-and-motivation draft was received the same day and stored as given.
 - `domain/anvernish/raw/raw-woodland.md` — woodland-creature source. The woodland catalog was received 20 December 2026 and stored as given.
-- `domain/anvernish/raw/raw-geography.md` — geography source. The Geography of Avernesh draft was received 20 December 2026 and stored as given. The real geography file is `domain/anvernish/world/geography.md`.
+- `domain/anvernish/raw/raw-geography.md` — geography source. The Geography of Avernesh draft was received 20 December 2026 and stored as given. The real geography file is `domain/anvernish/world/geography.md`. The map locks were received 21 December 2026 and stored as given. The remaining geography questions were received later the same day and stored as given.
 - `domain/anvernish/raw/raw-politics.md` — politics source. The factions and power-structures draft was received 20 December 2026 and stored as given. The real politics file is `domain/anvernish/world/politics.md`.
 - `domain/anvernish/raw/raw-scenes.md` — scene-brief source. The cold-opener brief was received 21 December 2026 and stored as given. No real scene file has been rebuilt from it.
 - `domain/anvernish/raw/raw-voice.md` — voice source. The narrative-voice draft was received 21 December 2026 and stored as given. The real voice file is `domain/anvernish/voice.md`.
@@ -39,27 +43,67 @@ As of 19 December 2026 the real story files are empty. The last drafts live in `
 
 19 December 2026. Raw is the source of truth. Real files are rebuilt one at a time, reviewed, and then the next file is made. New talk lands in raw first. A lock, or a change made while reviewing a real file, is written here.
 
+21 December 2026. Standing Anvernish decisions are also persisted as records in `docs/decisions/`. A closed question is cited from that record. See `docs/decisions/0002-persist-anvernish-decisions.md`.
+
 20 December 2026. The rebuilt magic file is the source of truth for magic. Raw magic talk remains the archive of what was said.
 
 The series and the folder are Anvernish. The land is Avernesh. Locked 19 December 2026: the character names are Kaelin and Kimmi. Sylvan keeps that spelling. Older files that say Kaelen, Kimmy, Kaylin, Kalyn, or Kimmi are earlier spellings.
 
 The world file holds world knowledge. Character journeys, scene order, reader knowledge, and writing instructions stay out of it. The magic-system file is `domain/anvernish/world/magic-system.md`. People bios live under `domain/anvernish/world/bios/`. Monster bios live under `domain/anvernish/world/bios/monsters/`. The bio format is `docs/bio-file-format.md`.
 
-20 December 2026. Geography has its own real file, `domain/anvernish/world/geography.md`. The world file keeps a short geography section and points there. The standing draft place names remain the working names until the clearance items in the geography file are decided.
+20 December 2026. Geography has its own real file, `domain/anvernish/world/geography.md`. The world file keeps a short geography section and points there.
 
-20 December 2026. Politics has its own real file, `domain/anvernish/world/politics.md`. The world file keeps a short factions section and points there. The watch, the school of one-thread weaving, and the Veiled Accord remain the standing institutions until the clearance items in the politics file are decided.
+Locked 21 December 2026. The 20 December geography names stand. Later the same day the Sanctum of Embers is locked in the mountains, and down low is no longer a lock.
+
+20 December 2026. Politics has its own real file, `domain/anvernish/world/politics.md`. The world file keeps a short factions section and points there. The watch and the Veiled Accord remain the standing institutions until the clearance items in the politics file are decided. Locked 21 December 2026: the mage school is killed.
 
 21 December 2026. Voice has its own real file, `domain/anvernish/voice.md`. It holds writing instruction. It is not world knowledge.
+
+Locked 21 December 2026. The book opens on the primordial entity before time, from `domain/anvernish/raw/raw-scenes.md`. The page does not name the dragon. After that scene, ordinary life, then Kimmi. The earlier opening, an unnamed powerful figure in the wood and then the tavern, is no longer the book opening. Later the same day: ordinary life is in the agricultural outskirts of Highmere, then Kimmi returns from patrol. The opening tavern is Kimmi's watch tavern in Highmere. Later the same day the author confirmed: the opener is the dragon looking upon the earth rock and making a sun. See `docs/decisions/0003-book-opener.md`.
+
+Locked 21 December 2026. `domain/anvernish/voice.md` v0.1 stands until it is calibrated against actual Anvernish prose.
 
 ## Locks
 
 ### Opening and the watch
 
-The book opens on an unnamed powerful figure in the wood, then the tavern. The cold open withholds her name. The prison is not on that walk.
+Locked 21 December 2026. The book opens on the supremely powerful entity before time. That scene is the brief in `domain/anvernish/raw/raw-scenes.md`. The entity is the dragon. The page does not name him. The reader is not told the rock is Avernesh or that the flame is the sun. After that scene, ordinary life, then Kimmi. There is no bridge explaining the time that has passed. Locked later the same day: ordinary life takes place in the agricultural outskirts of Highmere, followed by Kimmi returning from patrol. The opening tavern is Kimmi's watch tavern in Highmere. Later the same day the author confirmed: the opener is the dragon looking upon the earth rock and making a sun. The village tavern in the brief is not the opener. See `docs/decisions/0003-book-opener.md`.
 
-The watch is a tavern. Kimmi owns it. The troops love her. Kaelin sits with his head down. A messenger brings trouble at an outpost. The captain says take four. She names three. His chair is empty. He is already at the horses. The school is not told in that room. Frank, Tim, and Tyler do not belong in this wood.
+The earlier opening, an unnamed powerful figure in the wood and then the tavern, is superseded as the book opening. Whether that wood walk still happens later is open.
+
+The watch is a tavern. Kimmi owns it. The troops love her. Kaelin sits with his head down. A messenger brings trouble at an outpost. Locked later the same day: that outpost is Stonehollow. The captain says take four. She names three. His chair is empty. He is already at the horses. Frank, Tim, and Tyler do not belong in this wood. Locked later on 21 December 2026: Kimmi is a captain. The person who says take four is her superior officer. That superior is the local leader. See `docs/decisions/0013-kimmi-captain.md`.
 
 The ride is the job that puts them where the panther is. Life is already fleeing. The page does not yet say what they are fleeing.
+
+The take-four talk stays inside the tavern. Kimmi takes three and meets Kaelin waiting outside. They travel to the outpost and fight. After the aftermath they go deeper into the woods and encounter the panther.
+
+Locked 21 December 2026. The mage school is killed. There is no school of one-thread weaving, and no schoolmaster. The childhood scene can be the kids in a classroom, seeing monsters attack. Kaelin saves little Kimmi. She is 8. He is 12. The classroom is not a mage school. Time still opens in that childhood attack. The childhood place, which monsters attack, and the exact beats are a scene issue. Locked later on 21 December 2026: both families were killed in that same childhood attack, twelve years ago. The classroom remains the scene. Kaelin is 24 at the start of Book One. Kimmi is 20. Childhood is in the town they serve in. That town is Highmere.
+
+### Places
+
+Locked 21 December 2026. The 20 December geography names stand, except where a standing lock collides. Avernesh is the world. Eldara is a continent. Valdren is a kingdom. Highmere is the capital and the city of the watch. Crownspire is the castle. The Elderwood is the old forest. The Verdant Hollow is Sylvan's home. Yigoryl stands in Yigoryl's Canyon, still deep in woods and nature. The Silverrun is the principal river. Stoneford, Stonehollow, Timberfall, Northwatch, and Ironreach are frontier settlements. The Ashen Peaks are the high range. The White Crown is high mountain country. The Sanctum of Embers is the temple. The Hollow Mountain is the prison. Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains are superseded.
+
+Locked 21 December 2026, later the same day. The Sanctum of Embers lives in the mountains, in the Ashen Peaks. The entrance is dilapidated and overgrown. Down low is no longer a lock.
+
+Locked 21 December 2026. Yigoryl lives in Yigoryl's Canyon, lower in the mountains, on the way down from the temple. The canyon is still deep in woods and nature. Yigoryl is the heart of life on the planet. The canyon is protected from evil, not entirely. After the temple they travel down, fight the demon, and retreat to Yigoryl to heal. The staff still comes after the wreck, later than the temple. The Verdant Hollow remains Sylvan's home in the Elderwood. Later the same day the author confirmed: Yigoryl is not in Sylvan's home. See `docs/decisions/0004-yigoryl-not-sylvans-home.md`.
+
+Locked 21 December 2026. The choosing and Yigoryl are one place: the canyon. Multiple scenes. After the wreck they retreat there to heal. The staff comes from the tree. They rest there and choose each other. The waterfall, the lake, and the feeling of being held live in that canyon. The valley is no longer a separate place. Timing lives in scenes and beats.
+
+Held: The mountain speaks telepathically with the group. Other weavers help in the imprisonment flashback. They are not multi-weavers. Their names are open.
+
+Locked 21 December 2026. The working map stands with the must-fixes. Avernesh is the world. Eldara is a continent. Valdren is the kingdom. Highmere is the capital. Crownspire is in Highmere. The forest is the Elderwood. The Verdant Hollow is deep in the Elderwood. The range is the Ashen Peaks. The White Crown is high mountain country. The temple is the Sanctum of Embers. The prison is the Hollow Mountain. The cage is the mountain-top ledge. Alpine Lions live and guard that cage. The first demon fight is a lower cave on the Hollow Mountain. The canyon is named Yigoryl's Canyon. Stonehollow is a mine and outpost. The Frostmere Sea, the Stormreach Sea, and the Sunward Sea stand. Varkesh raiding bands stand on the west and east roads.
+
+Locked 21 December 2026. The settlement roads run Highmere to Stoneford, Stoneford to Stonehollow, Stonehollow to Timberfall, Timberfall to Northwatch, then Stoneford to Ironreach, then Ironreach toward the Sanctum of Embers. That network is geographic infrastructure. Later the same day it is no longer the Book One route.
+
+Locked 21 December 2026, later the same day. The opening outpost is Stonehollow. Combat happens inside the mine. Ironreach remains a separate mining settlement. A messenger brings trouble at Stonehollow.
+
+Locked 21 December 2026, later the same day. The narrative destinations, in sequence, are Highmere, Stonehollow, the Elderwood, the Sanctum of Embers, the lower cave, Yigoryl's Canyon, and the Hollow Mountain cage. Intermediate settlements may be visited, passed through, or bypassed depending on narrative needs, terrain, and available roads. Visits to Timberfall, Northwatch, Ironreach, or a return to Stoneford are not required unless those visits serve a narrative purpose. Exact travel paths between destinations stay open until scenes. Geographic consistency and realistic travel times still stand. Yigoryl's Canyon is not an outbound stop before the temple. After the temple they travel down. The first fight is the lower cave. The last fight is the cage. After the first wreck they retreat to Yigoryl's Canyon.
+
+Approximate travel times: Highmere to Stoneford, 5–7 days. Stoneford to Stonehollow, 2–4 days. Stonehollow to Timberfall, 2–4 days. Timberfall to Northwatch, 3–6 days. Stoneford to Ironreach, 3–5 days. Highmere to Yigoryl's Canyon, 2–3 weeks. Sanctum of Embers to the Hollow Mountain, 1–2 days. These are road and country times. They do not require the party to walk every named leg.
+
+Locked 21 December 2026, later the same day. The grotto is a feature within Yigoryl's Canyon. It is not a separate geographic location. Its physical details wait for scenes. Geography is sufficiently complete for narrative development. Borders, climates, exact travel paths, and distances beyond the standing approximate times stay open. Locked later on 21 December 2026: the lower cave is named the Underhollow. `domain/anvernish/world/geography.md` owns detailed geographic information. `domain/anvernish/world/world.md` keeps a short geography section and points there.
+
+21 December 2026, later the same day. A draft Book One spine is written at `domain/anvernish/book1/spine.yaml` for approval. It is reconstructed from locked decisions. It is not approved. Acts, scenes, and beats stay empty until the spine is approved. Later the same day the author said to adhere to later content, not the archived spine. See `docs/decisions/0005-later-content-over-archived-spine.md`. Later the same day additional narrative gaps were added to that draft for review. Those gaps are open questions. They are not locks.
 
 ### The flight
 
@@ -71,19 +115,73 @@ The panther mortally wounds Kimmi. She does not die there. This is where they me
 
 ### After the panther
 
-A little air, not a journey, sits between the panther and the temple. Both are power. She should be seen alive and already changing before he is handed Power.
+Locked 21 December 2026. The earlier lock, a little air and not a journey, is superseded. After the panther the party travels a fair amount to the mountains to see the temple. Kimmi is seen alive and already changing before Kaelin is handed Power.
 
-Soon after, Sylvan walks them through the old temple country. Why she brings them there is open. He follows a weave he has never felt. She slips off. She does not vanish by magic. The entrance is dilapidated, overgrown, and down low. Power is his second dimension. Hits land harder, then bolts. The lizards wake there.
+Sylvan takes them because she is seeking answers to see whether Kaelin is a multi-weaver. The journey world-builds. Cut scenes introduce the Veiled Accord and the archer. She is told, in a mysterious way, to monitor Kaelin. Those cut scenes do not put her with the party yet. After that, the party arrives at the dragon temple.
+
+He follows a weave he has never felt. She slips off. She does not vanish by magic. The entrance is dilapidated and overgrown. The temple lives in the mountains. Power is his second dimension. Hits land harder, then bolts. The lizards wake there.
+
+Locked 21 December 2026. The archer has morals. She is severe. Her separate mission is somewhat mundane. She is tracking someone. Bad people are doing bad things. They are using a lesser person and intend to kill that person. They see her or trap her. She fights back and kills. She does not kill for sport. Human trafficking is no longer the working job. The names of those people, and the exact crime, stay unnamed.
+
+Cryptic scenes of the demon stretching against the cage were proposed and are not locked.
+
+Locked 21 December 2026. Alpine Lions are locked in. They are sapient mountain beings of Avernesh. They appear on the journey to the temple. Tharion, Vaelora, the look, communication, and whether they live on the Hollow Mountain stay open. Vael remains the locked name of one dragon lizard.
+
+Locked 21 December 2026, later the same day. Alpine Lions live and guard the original cage at the mountain-top ledge of the Hollow Mountain. When and where the party encounters them waits for scenes and beats. The earlier lock that they appear on the journey to the temple is superseded as a required meeting place. Tharion, Vaelora, the look, and communication stay open.
+
+Locked 21 December 2026. Cavern Crawlers can live in any underground place. Whether they appear in Book One, and where, waits for scenes and beats. Geography is updated after that.
+
+Locked 21 December 2026. Varkesh rove in bands. That is the important part. They raid various parts. Book One does not go after their homeland. The homeland stays unnamed in this book.
+
+Locked 21 December 2026. Grub Giants live in wilderness. Crag Giants live in mountains. Briar Giants live in woodland. Those three kinds stand. Mire, Pale, and Elder stay unconfirmed. Heights, looks, and Book One appearances stay open. Giants remain monsters, not a nation.
 
 ### Magic and people
 
-Fortune is not Kaelin's. Kaelin has weave-sight and Time to start. Time is about half a second ahead, and it is how he escaped the childhood attack with Kimmi on his back. Power comes later, from the temple.
+Fortune is not Kaelin's. Kaelin has weave-sight and Time to start. Time is how he escaped the childhood attack. In that scene Kimmi is 8 and Kaelin is 12. They are in a classroom. Monsters attack. He saves her. Power comes later, from the temple. Locked later on 21 December 2026: combat Time is about half a second ahead and shrinks with fatigue. Focused Time can reach up to a few seconds.
+
+21 December 2026. Kaelin's character draft is written into `domain/anvernish/world/bios/kaelin.md` for review. He is generally content before Book One. After the panther he continues from curiosity, attachment to Kimmi, and growing responsibility. At the start of the book they have not yet chosen each other as romantic partners. His flaw is difficulty accepting that something cannot be understood, changed, or fixed. The Sanctum facilitates discovery of Power. It does not bestow Power by blessing, prophecy, or reward. See `docs/decisions/0008-kaelin-character.md`.
+
+Locked 21 December 2026, later the same day. Kaelin is 24. He is about six feet, athletic, with a short military buzz cut and often a shadow of stubble. He is a rank-and-file soldier on the military watch. The watch answers to a local leader, then to the crown. Both families were killed in the childhood attack, twelve years ago. Combat Time is about half a second ahead and shrinks with fatigue. Focused Time can reach up to a few seconds. Power imparts, concentrates, and releases extraordinary energy. The listed Power applications stand. In Book One he likely will not reach wave and the broader set. The king's name stays open. See `docs/decisions/0009-kaelin-age-family-time-power.md`.
+
+Locked 21 December 2026, later the same day. Kaelin has blue eyes and blond hair, cropped short. Childhood is in the town they serve in. That town is Highmere. Kimmi is 20. Time and Power are different dimensions. Each draws from a different place. Both burn his available power equally. He does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open. Kimmi's remaining bio waits for its own review. See `docs/decisions/0010-kaelin-remaining-opens.md`.
+
+21 December 2026, later the same day. Kimmi's character draft is written into `domain/anvernish/world/bios/kimmi.md` for review. She is 20, with dark hair cut short, pretty, feminine, athletic, and muscular without enormous bulk. After the panther she continues to understand the changes in her body, explore her growing capabilities, remain alongside Kaelin, protect threatened communities, and because she can confront dangers ordinary soldiers cannot. She has romantic feelings for Kaelin and has largely kept their depth private. They have not yet chosen each other as romantic partners at the start of the book. She is already unusually strong. Whether that strength is latent Vitality stays open. Height, weight, and eye color stay open. The received draft ends mid-sentence. See `docs/decisions/0011-kimmi-character.md`.
+
+Locked 21 December 2026, later the same day. Kimmi is 5 feet 7 inches and about 145 pounds. Green eyes. Black hair, cut short. Before the staff she fights with sword, shield, and daggers. Before the panther she already has extraordinary strength, unusual durability, above-average endurance, and accelerated natural healing. The awakening is not the first appearance of those capabilities. It is a fundamental change in her ability to develop, strengthen, and sustain them. The precise relationship between the preexisting capabilities and the awakened weave stays open. See `docs/decisions/0012-kimmi-body-weapons-awakening.md`.
+
+Locked 21 December 2026, later the same day. Kimmi is a captain. The person who says take four is her superior officer. The one-captain lock is superseded. That superior is the local leader. The superior's name stays open. See `docs/decisions/0013-kimmi-captain.md`.
 
 Sylvan is a woman and a weaver of one dimension. She can open a vitality weave. She is not a multi-weaver. She is formidable. She is not a god.
 
-Locked 19 December 2026, while reviewing the world file. Sylvan is a nature weaver from centuries ago. Her one thread is Nature. She is super powerful. She fought and helped imprison the demon long ago. Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains stay as draft names. The Fractured Plateau and the Waters Below are ignored for now.
+Locked 19 December 2026, while reviewing the world file. Sylvan is a nature weaver from centuries ago. Her one thread is Nature. She is super powerful. She fought and helped imprison the demon long ago. Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains stayed as draft names that day. Locked 21 December 2026: those names are superseded by Highmere, the Elderwood, Ironreach, and the Ashen Peaks. The Fractured Plateau and the Waters Below are ignored for now.
 
 Locked 19 December 2026. Sylvan is an ancient human nature weaver. The dragon and the demon lord live in other dimensions. They do not cross paths with her. She knows of them. They probably think she is an ant.
+
+21 December 2026. Sylvan's character draft is written into `domain/anvernish/world/bios/sylvan.md` for review. She is ancient, not elderly. She is about seven feet tall. She wears well-kept earthy robes and simple leather sandals. She is graceful, reserved, and scholarly. Hair, eyes, specific flaws, and personal habits stay open for refinement. See `docs/decisions/0014-sylvan-character.md`.
+
+Locked 21 December 2026, later the same day. Sylvan's hair is long and dark brown, with strands of silver. Her eyes are deep green. Her flaws are self-reliance, emotional reserve, underestimated human urgency, slow reconsideration, and buried grief over the master. Her home holds centuries of journals, maps, observations, specimens, handwritten books, and records of magical phenomena. See `docs/decisions/0015-sylvan-refinements.md`.
+
+21 December 2026. Nysera's character draft is written into `domain/anvernish/world/bios/nysera.md` for review. She is a specialist in stealth, misdirection, and precision. She is a glass cannon. She wears a hooded cloak. The lizards privately tease Kimmi about her watching Kaelin. There is no love triangle. Age, hair, eyes, personal flaw, motivations, and detailed Distance progression stay proposals. The working name remains pending confirmation. See `docs/decisions/0016-nysera-character.md`.
+
+Locked 21 December 2026, later the same day. The name is Nysera. She is 25 to 27. Dark brown hair, long enough to tie back. Gray eyes. She does not trust in general. Her motives are duty to the Accord, protecting ordinary people from dangerous weavers, understanding Kaelin, and exercising her own judgment. Detailed Distance progression waits for the next prompt. See `docs/decisions/0017-nysera-refinements.md`.
+
+Locked 21 December 2026, later the same day. Shimmer displaces apparent position and is hers at the start of Book One. Short jumps are blinks. Combat blink uses that relocation inside a fight. Full personal portals, group transportation, and long-distance portal weaving stay beyond Book One. Dynamic shimmer, the stages after combat blink, portal mechanics, and the precise Book One endpoint stay proposals. See `docs/decisions/0018-nysera-distance.md`.
+
+21 December 2026. The imprisoned master's character draft is written into `domain/anvernish/world/bios/aldemar.md` for review. The personal name stays open. Aldemar is a proposal. Name, appearance, age, personality details, exact dimensional mastery, and the nature of the bond with Sylvan stay proposals. The standing lock remains: he reached too far by accident and by hubris. Both are true. See `docs/decisions/0019-imprisoned-master-character.md`.
+
+Locked 21 December 2026, later the same day. The name is Aldemar. He has brown hair, a regal beard, amber eyes, and a strong, chiseled chin. He has a heroic look, admired for a reason, without an overt costume. Height, build, and age stay open. See `docs/decisions/0020-aldemar-name-and-look.md`.
+
+Locked 21 December 2026, later the same day. Dark hair with silver. The regal beard stands. Eye color stays open, because the original draft did not name one. Amber eyes are superseded. The heroic look stands: admired for a reason, kept quiet rather than costume-loud. Height, build, and age stay open. See `docs/decisions/0021-aldemar-look-refinements.md`.
+
+Locked 21 December 2026, later the same day. Aldemar is 6 feet 3 inches and about 225 pounds. He is strong and broad-shouldered. Apparent age and actual age stay open. See `docs/decisions/0022-aldemar-height-and-build.md`.
+
+Locked 21 December 2026, later the same day. The demon's name is Nhaleth. The origin-and-motivation draft is stored as given. Replacement-host is not locked. The first retreat remains not mercy and not a plan to wear Kaelin next. See `docs/decisions/0023-nhaleth-name.md`.
+
+Locked 21 December 2026, later the same day. Nhaleth needs a replacement host. Kaelin is that host, or at least the troublesome hero Nhaleth would like to kill so it can move to Kaelin. The Demon Lord hates the Dragon. They know each other. Both are close to gods. Aldemar accidentally opened a rift into the Demon Lord's dimension after always pushing boundaries. Nhaleth weaves only through the host. The lower cave is named the Underhollow. Cryptic stretching scenes belong on the journey to the temple. Sylvan asked Oruun to help cage the demon. Kimmi's restoration is not guaranteed. See `docs/decisions/0024-demon-decisions.md`.
+
+21 December 2026. Yigoryl's character draft is written into `domain/anvernish/world/bios/yigoryl.md` for review. The received text ends mid-sentence in the Sylvan section. Standing locks remain: heart of life on the planet, canyon not Sylvan's home, caretaker, staff after the wreck. See `docs/decisions/0025-yigoryl-draft.md`.
+
+Locked 21 December 2026, later the same day. Yigoryl is the planet's life energy to a degree, and that fact is not told. Yigoryl is Nature. The staff is a gift after the first fight because Kimmi's Vitality can fight the demon. The song is a connection. Kimmi knows the staff is special and does not yet know how. Sylvan reveres Yigoryl. See `docs/decisions/0026-yigoryl-answers.md`.
 
 Two weaves are canon for Kimmi's body. Meditation is the lasting weave. A costly spend buys a little strength when the lasting weave is gone. It cannot save her on the cliff.
 
@@ -97,13 +195,17 @@ The tree is Yigoryl, the mythic tree of all life. The staff comes from its heart
 
 The three lizards are Aurex, Vael, and Solis. Rind, Husk, and Pit are not the names. Locked 19 December 2026: they are a tiny projection of the dragon. Whether the dragon is a god is open. It is so powerful it cannot yet be described.
 
-Distance runs shimmer and hard to hit, then short jumps, then a portal. A portal is not how the group reaches the cage. The distance weaver is one thread, not on the spine, and not the unnamed person at the cage.
+Distance runs shimmer and hard to hit, then short jumps, then a portal. A portal is not how the group reaches the cage. The distance weaver is one thread, and not the unnamed person at the cage. Locked later on 21 December 2026: shimmer displaces apparent position. Short jumps are blinks. Combat blink is the Book One use of that relocation. Full personal portals stay beyond Book One. See `docs/decisions/0018-nysera-distance.md`.
+
+Locked 21 December 2026. The archer is on the spine. She appears first in cut scenes during the journey to the temple. She is told, in a mysterious way, to monitor Kaelin. When she joins the party is open. Her working name remains Nysera, pending confirmation. Locked later the same day: the name is Nysera.
+
+Locked 21 December 2026. She has morals. She is severe. Her separate mission is somewhat mundane: she is tracking someone, finds bad people using a lesser person they intend to kill, and kills when they see her or trap her.
 
 The order is the Veiled Accord. It has watched multi-weavers for hundreds of years, sometimes helping and sometimes hindering, and it does not trust them.
 
 Dwarves are in the world as craft. They are not a second cast. Elves are optional. Giants are monsters.
 
-The only multi-weavers are Kaelin and the human inside the demon. No more weavers for now.
+The only multi-weavers are Kaelin and the human inside the demon. Other weavers may appear. They are not multi-weavers.
 
 The bond is not a Love dimension.
 
@@ -111,17 +213,21 @@ The bond is not a Love dimension.
 
 What they have been fighting has a name. The cage is failing and has not failed. Sylvan tells them she helped imprison the demon. She believes the demon consumed the man. She does not say a man is inside, because she does not think one remains. The man stays hidden until the cage fight.
 
-They go at the demon. He beats them. He could finish them. The cage yanks him back, or it thrashes him until he is weak enough to retreat. He laughs and tears off. That is not mercy and not a plan to wear Kaelin next. The wound is that what they brought is the wrong size.
+Locked 21 December 2026, for now. Can change later. During the centuries, water dripped and eroded the rock. The demon saw a small crack and exploited it over time. He dug down. He is still caged, only stretched and weaker. The first field is a new cave entrance lower on the Hollow Mountain. They meet him there, fight, and lose. The last fight remains at the original prison. Locked 21 December 2026: the first field's name waits for scenes and beats. Geography is updated after that. Locked later the same day: the lower cave is named the Underhollow.
 
-After the wreck, Yigoryl gives the staff. The valley is a separate hour. They rest, and they choose each other. The mountain is not the morning after. Yigoryl and the valley can swap. They should not be the same hour.
+They go at the demon. He beats them. He could finish them. The cage yanks him back, or it thrashes him until he is weak enough to retreat. He laughs and tears off. That is not mercy. The wound is that what they brought is the wrong size. Locked later on 21 December 2026: Nhaleth needs a replacement host, and Kaelin is that host or the troublesome hero it would like to kill so it can move to him. See `docs/decisions/0024-demon-decisions.md`.
+
+After the wreck, they retreat to Yigoryl to heal. Yigoryl gives the staff. They rest there and choose each other. Locked 21 December 2026: that choosing is in the same canyon as Yigoryl, in more than one scene. Timing lives in scenes and beats. The mountain is not the morning after.
 
 ### The master
 
-He was a champion people loved, Sylvan's companion, and the Kaelin of his age. He also reached too far, by accident and by hubris. Both are true. The demon learns. At first Sylvan can stand against it. Later the possessed master is more than she is.
+He was a champion people loved, Sylvan's companion, and the Kaelin of his age. He also reached too far, by accident and by hubris. Both are true. The demon learns. At first Sylvan can stand against it. Later the possessed master is more than she is. Locked later on 21 December 2026: he always pushed boundaries, accidentally opened a rift into the Demon Lord's dimension, could not close it in time, and was absorbed. See `docs/decisions/0024-demon-decisions.md`.
 
 Locked 19 December 2026. The demon is a venom-like symbiote. It captured the human centuries ago. People believe it consumed him over time. The imprisoned master is inside the demon all along. That is not revealed until the end. A demon lord stays off the page. We never meet the lord. It is so powerful it cannot yet be described. Whether it is a god is open. The fellow weavers in the fall-of-the-master block are not added.
 
 A flashback can show the champion, the reach, and the prison. It does not tell the reader the man is still alive before the final battle.
+
+Locked 21 December 2026. The imprisonment is shown as a flashback. Sylvan and other weavers fight the demon. Sylvan finally accepts that the human is consumed. She asks the mountain for a sacrifice. They team up and imprison a howling, thrashing, wounded demon. The flashback does not tell the reader the man is still alive. Those other weavers are not multi-weavers. Their names are open. What the sacrifice is stays open. Locked later the same day: he speaks telepathically with the group. The sacrifice is so-called, and small to him. The earlier hold, no more weavers, is superseded for this imprisonment only. The only multi-weavers remain Kaelin and the human inside the demon.
 
 ### The ending
 
@@ -129,7 +235,13 @@ Locked 18 December 2026. They do not imprison him again. They defeat him.
 
 They lure the demon to the site of the original prison. The automatic leash is gone. Many people beat on the demon. The human breaks free of the venom-like symbiote. They realize he is still alive. Sylvan learns it here. She had believed the demon consumed him. She is outraged and ashamed. He stumbles out, coughing black liquid. The human and Sylvan kill it, mainly the human, with the mountain's help. Kimmi dies only in this last battle. The human brings her back as his last gesture. He gives Kaelin one nod. The nod is for Kaelin, not for Sylvan. His death stays.
 
-Locked 19 December 2026. Kaelin is the one who notices the thread. In a weak attempt he tries to bind. Suddenly the mountain wakes and binds the hell out of the demon, angry that it escaped to begin with. This is a story lock. It belongs in a later climax or book file, not in the world file. Whether the mountain speaks is still open. The speech, little child, you measure time in years, is not locked.
+Locked 19 December 2026. Kaelin is the one who notices the thread. In a weak attempt he tries to bind. Suddenly the mountain wakes and binds the hell out of the demon, angry that it escaped to begin with. This is a story lock. It belongs in a later climax or book file, not in the world file. Locked 21 December 2026: he speaks telepathically with the group. The speech, little child, you measure time in years, is not locked as spoken words.
+
+Locked 21 December 2026. The Hollow Mountain is an ancient being, as old as the planet. He lives for eons. He has caged the demon for centuries. He dislikes the demon. He is fairly neutral toward humanity, because humanity is a blink of an eye. He saw the primordial entity and remembers him. He does not mention that memory at first. His bio is `domain/anvernish/world/bios/oruun.md`.
+
+Locked 21 December 2026, later the same day, and confirmed the same day. His name is Oruun. Hollow Mountain remains the place name. He speaks telepathically with the group. He can refer to the dragon later, very discretely. He does not mention that memory at first. His relationship with time makes even Sylvan seem small. The sacrifice she asks is so-called, and small to him. What she asked is still unnamed. The speech, little child, you measure time in years, stays unlocked as spoken words.
+
+Locked 21 December 2026. The exact words of Oruun's speech, when he first speaks to the group, and what Sylvan asked as a sacrifice live in scenes and beats. Acts, scenes, and beats stay empty until there is prose.
 
 Locked 19 December 2026. Ancient powers may assist, teach, empower, and fight alongside the protagonists, but they must not independently resolve the central conflict or eliminate protagonist agency.
 
@@ -137,23 +249,34 @@ Locked 19 December 2026. Ancient powers may assist, teach, empower, and fight al
 
 ## Draft, not a separate lock
 
-The 19 December world bible was stored as a draft after the corrections. Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains were kept as draft names on 19 December 2026. The Fractured Plateau and the Waters Below are ignored for now. Hollow Coin and the Fractured Watch were older names in that bible and were left out of the book until they are reconciled with a scene.
+The 19 December world bible was stored as a draft after the corrections. Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains were kept as draft names on 19 December 2026. Locked 21 December 2026: those names are superseded. The Fractured Plateau and the Waters Below are ignored for now. Hollow Coin and the Fractured Watch were older names in that bible and were left out of the book until they are reconciled with a scene.
 
 The last real drafts of the world, magic, order, climax, spine, bios, and threads are in the archive. Rebuild from raw and this log. Do not treat an archived draft as already reviewed.
 
 ## Still open
 
-Why Sylvan walks them to the temple. Whether the mountain speaks. The shape of the cage. The unnamed extra fighter at the cage. The distance weaver's name, and when she joins. The school, and whether it stands in Rivencross. The schoolmaster. The watch captain and the three soldiers. The master's personal name. Which of Bulk, Seam, or Oath, if any, is the outer demon. The grotto. The valley. The first field. What Power does past a harder hit and a bolt. Whether Force and Vitality are one thread. How the failing cage disturbs the weave. Why the prison is failing. Kimmi's weave after she is brought back. Continuity and Fortune as the means of the binding. The childhood ages, families, and place. Borders, distances, and climates. Whether the new geography names replace Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains. Faction leaders, army strength, and whether the Circle of Weavers is the school. Whether Aurex, Vael, and Solis share one mind. What the rare lizard boon actually is. Which earlier monster the staff bites. Whether the primordial dragon brief replaces the locked cold open.
+The remaining shape of the cage on the mountain-top ledge. The names of the other weavers in the imprisonment flashback. When that flashback sits in the book. The unnamed extra fighter at the cage. When the distance weaver joins the party. The superior officer's name and the three soldiers. What Power does past a harder hit and a bolt. Whether Force and Vitality are one thread. How the failing cage disturbs the weave. Kimmi's weave after she is brought back. Continuity and Fortune as the means of the binding. The classroom monsters and exact childhood beats wait for scenes. Whether Kaelin multi-weaves during the final demon fight stays open. Borders and climates. Exact travel paths. Distances beyond the standing approximate times. Faction leaders, army strength, and whether the Circle of Weavers stands. Whether Aurex, Vael, and Solis share one mind. What the rare lizard boon actually is. Which earlier monster the staff bites. Whether Sylvan's wood walk still happens after the new opener.  The names of the people on the archer's separate mission, and the exact crime. Cryptic scenes of the demon stretching against the cage belong on the journey to the temple. Exact travel paths between the locked destinations. Alpine Lion names, including Vaelora beside Vael. When and where the party encounters the Alpine Lions waits for scenes and beats. Cavern Crawlers can live in any underground place. Whether they appear in Book One, and where, waits for scenes and beats. Geography is updated after that.
 
 The climax draft also left open: how the demon puts Kaelin down, the beat of her death relative to the bind, the mechanics of the binding, the words around the nod, and what anyone says after she breathes.
 
+## Addressed 21 December 2026
+
+These review items are closed. Cite the record.
+
+- The opener is the dragon looking upon the earth rock and making a sun. The village tavern is not the opener. `docs/decisions/0003-book-opener.md`.
+- Yigoryl is not in Sylvan's home. `docs/decisions/0004-yigoryl-not-sylvans-home.md`.
+- Working files adhere to later content. The archived spine is history. `docs/decisions/0005-later-content-over-archived-spine.md`.
+- The river town is not a lock. `docs/decisions/0006-river-town-not-a-lock.md`.
+- Kaelin manipulates Sylvan's weave and saves Kimmi. They defeat the demon. That sentence is accurate. `docs/decisions/0007-panther-save-and-ending.md`.
+- Kimmi is a captain. The person who says take four is her superior officer. The one-captain lock is superseded. `docs/decisions/0013-kimmi-captain.md`.
+
 ## Contradictions left in raw
 
-These stay in the raw text. The lock above is the later decision.
+These stay in the raw text. The lock above is the later decision. Items already addressed on 21 December 2026 are listed above and are not reopened here.
 
-- The Flight of Life block sends them to a riverside settlement and has Sylvan lead them to the temple to explain Kaelen's abilities. The watch lock is a tavern and an outpost. The temple reason is open.
-- The recovered narrative spine says they imprison the demon again and obtain the mountain's consent. The ending lock is that they defeat him. The mountain wakes and binds after Kaelin's weak attempt. Mountain speech is still open.
-- The fall of the Master Weaver block uses Avernish for the land, calls Sylvan he, adds fellow weavers, and raises a Demon Lord. The land is Avernesh. Sylvan is she. No more weavers. A Demon Lord stays off the page.
+- The Flight of Life block has Sylvan lead them to the temple to explain Kaelen's abilities. Locked 21 December 2026: Sylvan takes them to the temple seeking answers to see whether Kaelin is a multi-weaver. The riverside settlement in that block is not a lock. See `docs/decisions/0006-river-town-not-a-lock.md`.
+- The recovered narrative spine is history. Working files adhere to later content. See `docs/decisions/0005-later-content-over-archived-spine.md`. The ending lock is that they defeat him.
+- The fall of the Master Weaver block uses Avernish for the land, calls Sylvan he, adds fellow weavers, and raises a Demon Lord. The land is Avernesh. Sylvan is she. Locked 21 December 2026: other weavers fight with her in the imprisonment flashback. They are not multi-weavers. A Demon Lord stays off the page.
 - The emotional reversal block has the mountain sustain the binding, and has Sylvan pour vitality into helping his friend. Kaelin notices the thread and tries a weak bind. The mountain wakes and binds hard. Sylvan is she.
 - The world bible as given calls the land Avernish, gives Kaelen Fortune, calls Sylvan he, names the tree Yogoril, starts Distance at short-range teleportation, and calls the order the Watchers. The corrections are Fortune ditched, weave-sight and Time, Sylvan one dimension, Yigoryl, Aurex Vael and Solis, the distance progression, the Veiled Accord, dwarves, and Avernesh.
 - The October bootstrap and the older bios still carry earlier cuts: a displacer-type beast, Kaelen tearing a health weave, Fortune as a possible affinity, and Sylvan as a nature spirit whose peer finishes the order. The later panther lock, the Fortune lock, and the ending lock stand over those cuts when a real file is rebuilt.
@@ -170,32 +293,38 @@ These stay in the raw text. The lock above is the later decision.
 - The Kaelin raw JSON uses id `domain/anvernish/bios/kaelen`. The real bio id follows the path `domain/anvernish/world/bios/kaelin`.
 - The Kimmi raw bio notes say she suffers an apparently fatal injury, Kaelen channels Vitality into her, and the staff becomes heavier as she attunes. Kimmi is mortally wounded, not dead. Kaelin manipulates Sylvan's weave. The staff lock is about forty pounds. Whether the weight changes is open.
 - The Kimmi raw JSON uses id `domain/anvernish/bios/kimmi`. The real bio id follows the path `domain/anvernish/world/bios/kimmi`.
-- The Nysera raw notes say Unnamed Female Archer, Kaelen, blur and blink, a displacer-beast comparison, Aldemar, and that she accompanies the group. The covering note names her Nysera. The locked names are Kaelin and Kimmi. Distance runs shimmer, then short jumps, then a portal. The distance weaver is not on the spine. The master's personal name is open.
+- The Nysera raw notes say Unnamed Female Archer, Kaelen, blur and blink, a displacer-beast comparison, Aldemar, and that she accompanies the group. The covering note names her Nysera. The locked names are Kaelin and Kimmi. Distance runs shimmer, then short jumps, then a portal. Locked 21 December 2026: the archer is on the spine. When she joins the party is open. Locked later on 21 December 2026: the master's name is Aldemar.
 - The Dreadstalker raw block ties Kimmi's defeat to this creature and gives it innate displacement. The lock is that a panther mortally wounds Kimmi. Whether the Dreadstalker is that panther is open.
-- The giants raw block proposes several giant kinds, and innate reinforcement for the Grub Giant. The lock is that giants are monsters, not a nation, and that a giant is a body held too big by a crude weave.
-- The Cavern Crawler raw block says Kaelen, and sketches a Book One fight that includes Nysera and a Power lesson. The locked names are Kaelin and Kimmi. Nysera is not on the spine. No Crawler fight is locked.
-- The Alpine Lions raw block says Kaelen, names Vaelora beside the locked lizard name Vael, and gives a Book One mountain meeting. The locked names are Kaelin and Kimmi. That meeting is not locked.
-- The geography raw block calls Avernesh the world. Whether Avernesh is the world, a continent, or a kingdom is still open in the rebuilt world file.
-- The geography raw block replaces the standing draft names Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains with Highmere, the Elderwood, Ironreach, and the Ashen Peaks. Those earlier names were kept as draft names on 19 December 2026. The new names are not locked.
-- The geography raw block places the watch city in a southern heartland capital. The watch lock is a tavern. Rivencross is the draft city of that tavern. Whether Highmere is that city is open.
-- The geography raw block names the dragon temple the Sanctum of Embers and places it in the Ashen Peaks. The lock is that the temple entrance is dilapidated, overgrown, and down low. The temple country is unnamed. Power comes soon after the panther, with only a little air between those two scenes.
-- The geography raw block puts Yigoryl and the Verdant Hollow in deep wilderness before the mountain temple. The lock is that Yigoryl gives the staff after the wreck, later than the temple. The grotto name is still open.
-- The geography raw block says Sylvan and other weavers imprisoned the demon, and that numerous weavers sacrificed their life force. The lock is that Sylvan fought and helped imprison the demon. No more weavers are added. Who else helped lock the prison is open.
-- The geography raw block gives the mountain a spirit with its own identity. Whether the mountain speaks is open. The mountain waking and binding is a story lock, not world knowledge.
+- The giants raw block proposes several giant kinds, and innate reinforcement for the Grub Giant. The lock is that giants are monsters, not a nation, and that a giant is a body held too big by a crude weave. Locked 21 December 2026: Grub, Crag, and Briar stand, in wilderness, mountains, and woodland.
+- The Cavern Crawler raw block says Kaelen, and sketches a Book One fight that includes Nysera and a Power lesson. The locked names are Kaelin and Kimmi. The archer is on the spine. No Crawler fight is locked. Locked 21 December 2026: Crawlers can live in any underground place. Book One appearance waits for scenes and beats.
+- The Alpine Lions raw block says Kaelen, names Vaelora beside the locked lizard name Vael, and gives a Book One mountain meeting. The locked names are Kaelin and Kimmi. Locked 21 December 2026: Alpine Lions are locked in. Later the same day: they live and guard the original cage at the mountain-top ledge. When and where the party encounters them waits for scenes. Tharion and Vaelora stay unconfirmed. Vael remains the lizard name.
+- The geography raw block calls Avernesh the world. Locked 21 December 2026: Avernesh is the world. Eldara is a continent. Valdren is a kingdom.
+- The geography raw block replaces the standing draft names Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains with Highmere, the Elderwood, Ironreach, and the Ashen Peaks. Locked 21 December 2026: the new names stand. The earlier names are superseded.
+- The geography raw block places the watch city in a southern heartland capital. The watch lock is a tavern. Locked 21 December 2026: Highmere is that city. Kimmi's tavern is there.
+- The geography raw block names the dragon temple the Sanctum of Embers and places it in the Ashen Peaks. Locked 21 December 2026: the name Sanctum of Embers stands, and the temple lives in the mountains. The entrance is dilapidated and overgrown. Down low is no longer a lock. After the panther the party travels a fair amount to reach the temple.
+- The geography raw block puts Yigoryl and the Verdant Hollow in deep wilderness before the mountain temple, and places the Grove in the deeper Elderwood. Locked 21 December 2026: the Verdant Hollow remains Sylvan's home in the Elderwood. Yigoryl lives in a large canyon lower in the mountains. Yigoryl is not in Sylvan's home. After the temple they travel down, fight the demon, and retreat to Yigoryl to heal. The staff still comes after the wreck, later than the temple. Locked later the same day: the grotto is a feature within Yigoryl's Canyon, not a separate place. See `docs/decisions/0004-yigoryl-not-sylvans-home.md`.
+- The geography raw block says Sylvan and other weavers imprisoned the demon, and that numerous weavers sacrificed their life force. Locked 21 December 2026: Sylvan and other weavers imprison the demon in a flashback. She asks the mountain for a sacrifice. Locked 21 December 2026: that sacrifice is so-called, and small to him. What she asked is still unnamed. The life-force sacrifice of numerous weavers is not locked.
+- The geography raw block gives the mountain a spirit with its own identity. Locked 21 December 2026: he is an ancient being. His name is Oruun. He speaks telepathically with the group. The mountain waking and binding is a story lock, not world knowledge.
 - The geography raw block says Kaelen. The locked name is Kaelin.
-- The geography raw block lists great predatory panthers, sprites, Grovekeepers, unicorns and owlbear omitted, and a Book One route through Stoneford, Timberfall, Northwatch, and the White Crown. The panther lock stands. Whether the Dreadstalker is that panther is open. The woodland catalog, sprites, treants, unicorns, and owlbear are still proposals. No Book One route through those settlements is locked.
+- The geography raw block lists great predatory panthers, sprites, Grovekeepers, unicorns and owlbear omitted, and a Book One route through Stoneford, Timberfall, Northwatch, and the White Crown. Locked 21 December 2026: those settlement names stand. The panther lock stands. Whether the Dreadstalker is that panther is open. The woodland catalog, sprites, treants, unicorns, and owlbear are still proposals. Later the same day the settlement roads are infrastructure, and the Book One destinations are Highmere, Stonehollow, the Elderwood, the Sanctum of Embers, the lower cave, Yigoryl's Canyon, and the Hollow Mountain cage.
 - The geography raw block mixes world knowledge with Book One significance, narrative geography, and worldbuilding principles. Scene order, reader knowledge, and writing instructions stay out of a world file.
-- The politics raw block proposes the Crown of Valdren and King Aldric IV. No kingdom is locked.
-- The politics raw block proposes a Royal Army and local guards. The watch is a tavern. One captain. The troops can stay a crowd.
-- The politics raw block proposes a Circle of Weavers and Archweaver Theron. The standing institution is the school of one-thread weaving and one schoolmaster.
+- The politics raw block proposes the Crown of Valdren and King Aldric IV. Valdren is locked as a kingdom. The king is not locked.
+- The politics raw block proposes a Royal Army and local guards. The watch is a tavern. The troops can stay a crowd. Locked 21 December 2026: Kimmi is a captain. She reports to a superior officer. The one-captain lock is superseded.
+- The politics raw block proposes a Circle of Weavers and Archweaver Theron. Locked 21 December 2026: the mage school is killed. The Circle remains a proposal.
 - The politics raw block calls the multi-weaver watchers the Order and proposes First Warden Serath. The locked name is the Veiled Accord.
-- The politics raw block makes Nysera a field agent and says Kaelen. Her rank is open. The locked names are Kaelin and Kimmi. The distance weaver is not on the spine.
+- The politics raw block makes Nysera a field agent and says Kaelen. Her rank is open. The locked names are Kaelin and Kimmi. Locked 21 December 2026: the archer is on the spine.
 - The politics raw block proposes Varkesh hordes and a rumored Horde King Kharzug. The Varkesh bio leaves culture and any named individual open. They remain independent of the demon.
 - The politics raw block leaves faction relationships unspecified.
-- The cold-opener brief opens on an unnamed primordial dragon, then ordinary village life, then Kimmi. The locked opening is an unnamed powerful figure in the wood, then the tavern. That lock still stands. The brief is not a lock.
-- The cold-opener brief says the barren rock becomes the world containing Avernesh, and that magic can emerge because primordial beings exist. Whether Avernesh is the world is open. The origin of magic is open. Whether the dragon is a god is open. The locked name is the dragon.
-- The cold-opener brief proposes a village tavern after the opener. The watch lock is a tavern Kimmi owns, after the wood walk. Whether the village tavern is that watch tavern is open.
+- Older raw still opens on an unnamed powerful figure in the wood, then the tavern. Locked 21 December 2026: the book opens on the primordial entity before time. Whether that wood walk still happens later is open.
+- The cold-opener brief says the barren rock becomes the world containing Avernesh, and that magic can emerge because primordial beings exist. Locked 21 December 2026: Avernesh is the world. The origin of magic is open. Whether the dragon is a god is open. The locked name is the dragon. The page does not name him.
+- The cold-opener brief proposes a village tavern after the opener. The opener is the dragon looking upon the earth rock and making a sun. The village tavern is not the opener. Later the same day: the watch tavern is Kimmi's watch tavern in Highmere. Ordinary life is in the agricultural outskirts of Highmere, then Kimmi returns from patrol. See `docs/decisions/0003-book-opener.md`.
 - The voice raw draft says Kimmy and Kaelen. The locked names are Kimmi and Kaelin.
+- The 21 December journey advice keeps the temple in the mountains and proposes a journey of several days or about a week between the panther and the temple. Locked 21 December 2026: the temple lives in the mountains, and the party travels a fair amount to reach it. The exact elapsed time is open. The order is the Veiled Accord. The archer is on the spine.
+- The 21 December journey advice puts Sylvan's home and Kimmi's attunement to the Staff of Yigoryl before the temple. The lock is that Yigoryl gives the staff after the wreck, later than the temple.
+- The 21 December journey advice says Kaelen and Kimmy. The locked names are Kaelin and Kimmi. Locked 21 December 2026: Sylvan takes them to the temple seeking answers to see whether Kaelin is a multi-weaver.
+- The 21 December journey advice proposes optional companion tree-travel, alpine snow lions on the approach, and an Act I/II temple boundary. Treewalking range is open. Locked 21 December 2026: Alpine Lions are locked in. Later the same day they live and guard the original cage. When and where the party encounters them waits for scenes. Acts stay empty until there is prose. No new travel power is locked.
+- The author's 21 December journey talk proposes a cut scene of the archer killing traffickers, or some other bad guys. Later the same day: the mission is somewhat mundane. She tracks someone, finds bad people using a lesser person they intend to kill, and fights back when seen or trapped. She has morals. She is severe. Human trafficking is not the working job. Cryptic demon scenes on the journey were proposed earlier and are not locked.
+- `raw-context.md` still says the temple is dilapidated, overgrown, and down low, that a little air sits after the panther, that Sylvan has already seen Kaelin is a multi-weaver, and that the distance weaver is not on the spine. Locked 21 December 2026: down low is gone, the party travels a fair amount, Sylvan is seeking whether he is a multi-weaver, and the archer is on the spine.
 
 ## What was emptied
 

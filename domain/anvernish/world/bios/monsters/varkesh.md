@@ -28,7 +28,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 5. **Book One.** The raw block makes them a recurring series species. Do they appear in Book One, and if so, where?
 
-6. **Territory.** Every frontier settlement knows them. Which country do they live in when they are not being pushed toward settlements?
+6. **Territory.** Locked 21 December 2026. They rove in bands and raid various parts. Book One does not go after their homeland.
 
 7. **Culture.** They have a rudimentary culture. What does that include: packs, leaders, calls, dens, trade, or something else?
 
@@ -48,13 +48,13 @@ They are cunning, persistent, opportunistic, intelligent, fast, physically dange
 
 ## 2. Place
 
-Every frontier settlement knows about Varkesh.
+Every frontier settlement knows about Varkesh. They rove in bands and raid various parts. Book One does not go after their homeland.
 
 Farmers build stronger fences because of them. Caravans hire additional guards. Children are warned against wandering into the woods. Experienced travelers recognize their distinctive calls.
 
 They are part of the reason the wilderness of Avernesh has never been fully domesticated.
 
-Their home territory, before the demon's influence pushes them, is open.
+Their homeland is not sought in Book One.
 
 ## 3. History
 
@@ -86,7 +86,7 @@ Frontier settlements, farmers, caravans, and travelers know them as a lasting da
 
 They are independent of the demon.
 
-Their relation to Sylvan, the Great Woods, and other fleeing creatures is open.
+Their relation to Sylvan, the Elderwood, and other fleeing creatures is open.
 
 ## 6. Capabilities
 
@@ -120,10 +120,12 @@ What the Varkesh understand of humans, weavers, and the demon is open.
 - They are a persistent ecological threat. They do not conquer Avernesh.
 - Civilization has never eliminated them.
 - They are independent of the demon.
+- They rove in bands and raid various parts.
+- Book One does not go after their homeland.
 - The demon's influence can push more of them toward settlements.
 - They retreat when the force against them is superior.
 - They learn from previous encounters.
 
 ## 10. Open
 
-Appearance details. Weapons. Territory. Culture. Whether they appear in Book One. Whether they weave. What they know of the demon. The horned beast in the image.
+Appearance details. Weapons. Culture. Whether they appear in Book One. Whether they weave. What they know of the demon. The horned beast in the image.

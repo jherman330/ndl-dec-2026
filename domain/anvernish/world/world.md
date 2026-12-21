@@ -19,7 +19,7 @@ Avernesh is a medieval high-fantasy land. Forests, ranges, rivers, and wild coun
 
 Familiar fantasy is the ground. What is particular is threadweaving, the old powers, and a prison that is failing.
 
-Whether Avernesh is the world, a continent, or a kingdom is open. Scale, borders, and a map are open.
+Avernesh is the world. Eldara is a continent. Valdren is a kingdom on Eldara. Detailed geography lives in `domain/anvernish/world/geography.md`. Borders stay open.
 
 ## 2. Tone and Atmosphere
 
@@ -33,11 +33,11 @@ Physical life sits among other dimensions. A weaver draws on a dimension as thre
 
 | Dimension | What it is | Standing |
 |---|---|---|
-| Time | A look about half a second ahead | A known dimension |
+| Time | Combat Time about half a second ahead; focused Time up to a few seconds | A known dimension |
 | Power | The dragon's dimension | A known dimension |
 | Vitality | Life, healing, a body | Kimmi's dimension |
 | Nature | Life, a living wood, and the bonds in it | Sylvan's one thread. Nature is life |
-| Distance | A miss, then short jumps, then a portal | The Veiled Accord woman's thread |
+| Distance | Apparent-position shimmer, then short jumps or blinks, then a portal | The Veiled Accord woman's thread |
 | Force | Strength and impact | Older note. Whether it is separate from Vitality or Power is open |
 | Fortune | Luck and outcomes | Whether the dimension exists is open |
 | Continuity | What holds | Not confirmed as the prison's binding |
@@ -53,7 +53,7 @@ High-level only. The source of truth for magic is `domain/anvernish/world/magic-
 
 A thread is a raw manifestation of magic. A weave is a deliberate arrangement of threads. Most weavers hold one dimension. A multi-weaver can join threads from different dimensions. The only multi-weavers are Kaelin and the human inside the demon.
 
-Ordinary magic is a craft. The school teaches that multi-weaving is finished, and dangerous.
+Ordinary magic is a craft. The mage school is killed.
 
 A body can hold a lasting weave. A costly spend can buy a little strength when that lasting weave is gone. Kimmi is Vitality. Nature is life. Sylvan can heal because Nature is life. Potency, Scale, Control, Reach, Complexity, and Efficiency and endurance apply to every dimension a weaver uses.
 
@@ -63,17 +63,15 @@ How common practical magic is, and whether it has remade trade and war, is open.
 
 High-level only. The source of truth for places is `domain/anvernish/world/geography.md`.
 
-The land is Avernesh. Whether that name is the world, a continent, or a kingdom is open. No map. No capital. No borders. No distances. No climates.
+Avernesh is the world. Eldara is a continent. Valdren is a kingdom. Highmere is the capital and the city of the watch. The Elderwood is the old forest. The Ashen Peaks are the high range. Detailed places, the working map, and approximate travel times live in `domain/anvernish/world/geography.md`. That file owns detailed geographic information. Climates stay open.
 
-Standing draft names: Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains. The 20 December geography draft proposes Highmere, the Elderwood, Ironreach, and the Ashen Peaks. Those replacements are not locked.
+Sylvan belongs to the Elderwood, the Verdant Hollow, Yigoryl, and the old prison country. Yigoryl lives in Yigoryl's Canyon, lower in the mountains, still deep in woods and nature. The grotto is a feature within that canyon. It is the heart of life on the planet, and a retreat to heal. They rest there and choose each other, in a later scene than the healing and the staff. The Sanctum of Embers is ground she knows, in the Ashen Peaks. It is not the grotto. The temple entrance is dilapidated and overgrown.
 
-Sylvan's country holds the wood, Yigoryl, the valley, and the old cage. The temple country is ground she knows. It is not the grotto. The temple entrance is dilapidated, overgrown, and down low.
-
-The demon is fought in two places. The first field is not the cage site. The last fight is at the original prison. The mountain is the prison ground.
+The demon is fought in two places. The first field is the Underhollow, a new cave entrance lower on the Hollow Mountain. It is not the cage site. The last fight is at the original prison. The Hollow Mountain is the prison. The cage is at the mountain-top ledge. Alpine Lions live there and guard it. Water eroded a crack over the centuries. The demon exploited it, dug down, and is still caged, only stretched and weaker.
 
 ## 6. Races and Species
 
-Humans are the common people. The watch, the school, Sylvan, and the imprisoned master are human. Kaelin's bio is `domain/anvernish/world/bios/kaelin.md`. Kimmi's bio is `domain/anvernish/world/bios/kimmi.md`.
+Humans are the common people. The watch, Sylvan, and the imprisoned master are human. Kaelin's bio is `domain/anvernish/world/bios/kaelin.md`. Kimmi's bio is `domain/anvernish/world/bios/kimmi.md`. The imprisoned master's name is Aldemar. His bio is `domain/anvernish/world/bios/aldemar.md`.
 
 Dwarves are in the world as craft: metal, stone, the finding of flaws. They are not a second cast.
 
@@ -89,15 +87,15 @@ Homelands, lifespans, and relations among peoples are open.
 
 ## 7. Civilization
 
-Medieval craft. Farms, smiths, mines, rivers, stone walls, taverns, a watch, a school of one-thread weaving.
+Medieval craft. Farms, smiths, mines, rivers, stone walls, taverns, a watch. A childhood classroom can exist. It is not a mage school.
 
-How common magic is in daily work is open. Education beyond the one school is open.
+How common magic is in daily work is open. How weaving is taught is open.
 
 ## 8. Government and Politics
 
-No kingdom, law, or border is locked. A watch exists in the city. A captain gives orders. The captain's name is open. Proposed crown, army, and clergy are listed in `domain/anvernish/world/politics.md`.
+Valdren is the kingdom. Highmere is the capital. Crownspire is the castle. The crown stands. No king, law, or border is locked. A military watch exists in Highmere. Kimmi is a captain. She reports to a superior officer. That superior is the local leader. The watch answers to that local leader, then to the crown. The superior's name is open. Proposed king, army, and clergy are listed in `domain/anvernish/world/politics.md`.
 
-The imprisoned master was not a king. He was close: immense political power and immense magic. That is history, not a map of present rule.
+Aldemar was not a king. He was close: immense political power and immense magic. That is history, not a map of present rule.
 
 ## 9. Economy and Commerce
 
@@ -109,19 +107,19 @@ No language, festival, or custom is locked.
 
 ## 11. Religion and Beliefs
 
-The world was told the demon was banished. The school teaches that multi-weaving is finished, and dangerous.
+The world was told the demon was banished. The mage school is killed.
 
 A temple here used to worship the dragon. People do not worship it anymore.
 
-Gods, nature-worship, and the study of weaving as a craft can all be true in different towns. Which theology is true is open. Yigoryl is an old power. Whether the dragon or the demon lord is a god is open. Whether conventional gods exist apart from the ancient powers is open.
+Gods, nature-worship, and the study of weaving as a craft can all be true in different towns. Which theology is true is open. Yigoryl is an old power. The dragon and the demon lord are both close to gods. Whether conventional gods exist apart from the ancient powers is open.
 
 ## 12. History
 
-The master was a champion people loved, Sylvan's companion, and the great weaver of his age. He reached too far, by accident and by hubris. A venom-like demon, a symbiote, captured him centuries ago. People believe it consumed him. The demon learned his weaving. At first Sylvan could stand against it. Later the possessed master was more than she was. Sylvan fought and helped imprison the demon. The world was told the demon was banished.
+Aldemar was a champion people loved, Sylvan's companion, and the great weaver of his age. He always pushed boundaries. He accidentally opened a rift into the Demon Lord's dimension and was absorbed. A venom-like demon, a symbiote named Nhaleth, captured him centuries ago. People believe it consumed him. The demon learned his weaving. At first Sylvan could stand against it. Later the possessed master was more than she was. Sylvan and other weavers fought and imprisoned the demon. The world was told the demon was banished. Those other weavers are not multi-weavers. Their names are open.
 
 He terrorized the world for decades. The bloody fight killed many people and tore giant rifts. Volcanoes and the rest of that wreckage can be placed later.
 
-The cage is failing and has not failed. Why it is failing is open. Who else helped lock it is open.
+The cage is failing and has not failed. Locked for now: water eroded a crack over the centuries, and the demon exploited it. Other weavers helped lock the prison. Their names are open.
 
 The proposed ages — Primordial, Ancient, Great Civilizations, Catastrophe, Present — are scaffolding, not locked history.
 
@@ -129,11 +127,9 @@ The proposed ages — Primordial, Ancient, Great Civilizations, Catastrophe, Pre
 
 High-level only. The source of truth for factions and authority is `domain/anvernish/world/politics.md`.
 
-The watch. One captain. The troops can stay a crowd.
+The watch. Kimmi is a captain. She reports to the local leader. The troops can stay a crowd.
 
-The school of one-thread weaving. One schoolmaster. Whether that person also helped lock the prison is open.
-
-The Veiled Accord is the ancient order that has watched multi-weavers for hundreds of years. Sometimes it helped. Sometimes it hindered. It does not trust them. One woman of the Accord weaves Distance and carries a bow. Her working name is Nysera, pending confirmation. No hall has been placed on the map.
+The Veiled Accord is the ancient order that has watched multi-weavers for hundreds of years. Sometimes it helped. Sometimes it hindered. It does not trust them. One woman of the Accord weaves Distance and carries a bow. Her name is Nysera. She is on the spine. No hall has been placed on the map.
 
 A crown, a royal army, a clergy, and a Circle of Weavers are proposed. Those names and leaders are not locked.
 
@@ -143,33 +139,35 @@ Merchant guilds, religious orders, and criminal groups are not locked.
 
 Ancient powers may assist, teach, empower, and fight alongside people. They do not independently resolve a central conflict, and they do not take away a person's agency.
 
-Sylvan is an ancient human nature weaver. She is not an ancient power of the same kind as the dragon or Yigoryl. She weaves one dimension, Nature, and she is super powerful. She likes order. She fought and helped imprison the demon long ago. She believes it consumed her friend. She knows of the dragon and the demon lord. They do not cross paths with her. They probably think she is an ant. Forest deterioration does not weaken her.
+Sylvan is an ancient human nature weaver. She is not an ancient power of the same kind as the dragon or Yigoryl. She weaves one dimension, Nature, and she is super powerful. She likes order. She fought with other weavers and helped imprison the demon long ago. She believes it consumed her friend. She knows of the dragon and the demon lord. They do not cross paths with her. They probably think she is an ant. Forest deterioration does not weaken her.
 
-Yigoryl. The mythic tree of all life. Ancient and giant. What Sylvan cares for. She is its caretaker.
+Yigoryl. The mythic tree of all life. Ancient and giant. What Sylvan cares for. She is its caretaker. Its bio is `domain/anvernish/world/bios/yigoryl.md`.
 
-The dragon. Power. It lives in other dimensions and cannot come into this plane in full. It is so powerful it cannot yet be described. Whether it is a god is open. Aurex, Vael, and Solis are a tiny projection of the dragon. They are smaller than a hand, durable, and able to speak. Whether they share one mind is open.
+The Hollow Mountain. His name is Oruun. As old as the planet. He has caged the demon for centuries. He speaks telepathically with the group. His bio is `domain/anvernish/world/bios/oruun.md`.
 
-The demon. A venom-like symbiote. It captured the master centuries ago and wears him. People believe it consumed him. The outer body is about eight and a half feet. The demon's hold distorts his weave. The prison is failing.
+The dragon. Power. It lives in other dimensions and cannot come into this plane in full. It is so powerful it cannot yet be described. It is close to a god. It knows the demon lord. Aurex, Vael, and Solis are a tiny projection of the dragon. They are smaller than a hand, durable, and able to speak. Whether they share one mind is open.
 
-The demon lord. It lives in other dimensions. Off the page. Never met. So powerful it cannot yet be described. Whether it is a god is open. The venom-like demon is what came through, not the lord.
+The demon. Its name is Nhaleth. A venom-like symbiote. It captured Aldemar centuries ago and wears him. People believe it consumed him. The outer body is about eight and a half feet. The demon's hold distorts his weave. The prison is failing. Its bio is `domain/anvernish/world/bios/monsters/nhaleth.md`.
+
+The demon lord. It lives in other dimensions. Off the page. Never met. So powerful it cannot yet be described. It is close to a god. It hates the dragon. They know each other. The hatred stays off the page and may be referenced. The venom-like demon is what came through, not the lord.
 
 ## 15. Creatures and Ecology
 
-The demon is breaking free slowly. Life notices, and life flees. Creatures leave the deep wood and come toward the settlements. How the failing cage disturbs the weave is open.
+The demon is breaking free slowly. Life notices, and life flees. Creatures leave the deep wood and come toward the settlements. How the failing cage disturbs the weave is open. The physical failure, locked for now, is water erosion, a crack, and the demon exploiting it over centuries.
 
-The Great Woods hold unicorns, sprites, an owlbear, a treant, waterfalls, mountains, and trees. A panther lives in that country, and it is one of the creatures that fled. Proposed woodland creatures are catalogued in `domain/anvernish/world/woodland-creatures.md`.
+The Elderwood holds unicorns, sprites, an owlbear, a treant, waterfalls, mountains, and trees. A panther lives in that country, and it is one of the creatures that fled. Proposed woodland creatures are catalogued in `domain/anvernish/world/woodland-creatures.md`.
 
 Ordinary animals live here. A creature should have a place it lives. Trolls, wyverns, elementals, and the rest of the older lists are not locked.
 
-The Varkesh are a lasting frontier threat. They are independent of the demon. Their bio is `domain/anvernish/world/bios/monsters/varkesh.md`.
+The Varkesh are a lasting frontier threat. They rove in bands and raid various parts. They are independent of the demon. Book One does not go after their homeland. Their bio is `domain/anvernish/world/bios/monsters/varkesh.md`.
 
 The Dreadstalker is a working name for a solitary apex predator with innate displacement. Whether it is the panther is open. Its bio is `domain/anvernish/world/bios/monsters/dreadstalker.md`.
 
-Giants are monsters. Proposed kinds, including the Grub Giant and the Crag Giant, are listed in `domain/anvernish/world/bios/monsters/giants.md`.
+Giants are monsters. Grub Giants live in wilderness. Crag Giants live in mountains. Briar Giants live in woodland. The family bio is `domain/anvernish/world/bios/monsters/giants.md`.
 
-The Cavern Crawler is a proposed underground predator. Its bio is `domain/anvernish/world/bios/monsters/cavern-crawler.md`.
+The Cavern Crawler is an underground predator. It can live in any underground place. Its bio is `domain/anvernish/world/bios/monsters/cavern-crawler.md`.
 
-Alpine Lions are proposed sapient mountain beings. Their bio is `domain/anvernish/world/bios/monsters/alpine-lions.md`.
+Alpine Lions are sapient mountain beings. They live and guard the original cage at the mountain-top ledge of the Hollow Mountain. Their bio is `domain/anvernish/world/bios/monsters/alpine-lions.md`.
 
 ## 16. Artifacts and Relics
 
@@ -207,11 +205,12 @@ True, and not common knowledge:
 - The master is still inside the demon. He has been there all along.
 - The cage is failing. Life is fleeing that failure.
 - Sylvan helped make the prison.
-- The master reached too far. The demon learned his weaving.
-- Kaelin is a living multi-weaver. The human inside the demon is the other. The school teaches that the art is finished.
+- Aldemar always pushed boundaries and accidentally opened the rift. The demon learned his weaving.
+- Kaelin is a living multi-weaver. The human inside the demon is the other.
 - The staff hates an aberrant weave.
+- Yigoryl is the planet's life energy to a degree. That fact is not told.
 - The demon lord exists and stays off this plane.
 
 ## 19. Unresolved Decisions
 
-Whether Avernesh is the world, a continent, or a kingdom. Place names, habitats, and the map are listed in `domain/anvernish/world/geography.md`. Factions, leaders, and strengths are listed in `domain/anvernish/world/politics.md`. The school's name and place. The schoolmaster. The watch captain. The grotto. The valley. The first field. The cage name and shape. How the failing cage disturbs the weave. Why the prison is failing. Whether Fortune, Force, and Continuity are dimensions. Whether the dragon or the demon lord is a god. Whether those two know each other. How common magic is. Government, economy, culture, and religion. The master's personal name. The outer demon's name. The distance weaver's name and people. Whether Aurex, Vael, and Solis share one mind. The childhood place. Borders, distances, and climates.
+Place habitats and the map are listed in `domain/anvernish/world/geography.md`. Factions, leaders, and strengths are listed in `domain/anvernish/world/politics.md`. The superior officer's name. How the failing cage disturbs the weave. Whether Fortune, Force, and Continuity are dimensions. How common magic is. Government, economy, culture, and religion. The distance weaver's people, and when she joins the party. Whether Aurex, Vael, and Solis share one mind. Borders and climates.

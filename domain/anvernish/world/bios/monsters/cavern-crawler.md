@@ -28,13 +28,13 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 5. **Weakness.** Exposed joints and softer underside. Confirm.
 
-6. **Book One.** The raw block describes how Kaelin, Kimmi, Nysera, and Sylvan would fight one, and how Kaelin might learn Power can do what a sword cannot. Does a Cavern Crawler appear in Book One? If so, where?
+6. **Book One.** Whether a Cavern Crawler appears in Book One, and where, waits for scenes and beats. Geography is updated after that.
 
 7. **Power.** Locked Power applications are a harder hit, then bolts. Confirm whether a Crawler fight is where Kaelin learns Power can beat armor his sword cannot.
 
-8. **Mines.** The mining outpost is a draft place name. Do Crawlers belong to that country, or only to deep caves, abandoned mines, underground waterways, and ruins in general?
+8. **Mines.** Locked 21 December 2026. Crawlers can live in any underground place. They are not tied to Ironreach.
 
-9. **Nysera.** The raw fight note assumes Nysera is present. She is not on the spine. Confirm that fight is not locked.
+9. **Nysera.** The raw fight note assumes Nysera is present. She is on the spine. Confirm that fight is not locked.
 
 10. **Kaelin and Kimmi.** The raw block says Kaelen. The locked names are Kaelin and Kimmi.
 
@@ -50,7 +50,7 @@ Intelligence is animal. It is a solitary, territorial predator.
 
 ## 2. Place
 
-Cavern Crawlers inhabit deep caves, abandoned mines, underground waterways, and ancient subterranean ruins.
+Cavern Crawlers can live in any underground place. That includes deep caves, abandoned mines, underground waterways, and ruins.
 
 They do not seek human settlements. Mining operations sometimes enter their territory.
 
@@ -105,6 +105,7 @@ Miners know the danger. How widely the name Cavern Crawler is used is open.
 ## 9. Constraints
 
 - The working name is Cavern Crawler, pending confirmation.
+- They can live in any underground place.
 - It is a natural creature of Avernesh.
 - Armor and vibration sense are innate. They are not conscious weaving.
 - It is solitary and territorial.
@@ -112,4 +113,4 @@ Miners know the danger. How widely the name Cavern Crawler is used is open.
 
 ## 10. Open
 
-Confirmed look, including eyes and antennae. Size. Book One appearance. Whether a Crawler fight teaches Kaelin something new about Power. Which mines. Whether Nysera is present for any such fight.
+Confirmed look, including eyes and antennae. Size. Whether a Crawler fight teaches Kaelin something new about Power. Whether Nysera is present for any such fight. Book One appearance waits for scenes and beats.

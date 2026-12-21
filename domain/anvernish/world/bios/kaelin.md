@@ -11,151 +11,190 @@ status: draft
 
 Draft for review. This file is the working bio for Kaelin. Raw talk stays in `domain/anvernish/raw/raw-bios.md`. Magic rules live in `domain/anvernish/world/magic-system.md`. Where raw disagrees with this file, this file stands until a clearance item is decided.
 
-Age, appearance, origin, family, motivation, personality, flaw, and personal arc are left open. They are not invented here.
-
 ## Clear up
 
 Items to decide, disambiguate, or give more attention. Answer by number.
 
 ### Already decided, listed so the raw notes can be closed
 
-1. **Name.** The raw notes ask Kaelen or Kaelin. The locked name is Kaelin. This file uses Kaelin. Kimmi is the locked spelling of her name.
+1. **Name.** The locked name is Kaelin. This file uses Kaelin. Kimmi is the locked spelling of her name.
 
-6. **Occupation.** The raw notes ask mercenary, adventurer, soldier, or something else. Kaelin serves on the watch with Kimmi. The watch meets in her tavern.
+2. **Age.** Locked 21 December 2026. He is 24 at the beginning of Book One.
 
-8. **Kimmi, in part.** They have known each other since childhood. As a child he carried her, and Time opened in that attack. They serve on the watch together. In the valley they choose each other. How they first met, and the full shape of the relationship before that choice, remain open below.
+3. **Appearance.** Locked 21 December 2026. About six feet. Average athletic build, broad shoulders. Blond hair, cropped short. Blue eyes. Often a shadow of stubble. A strong, healthy young man, not excessively muscular or brutish.
 
-12. **Time awakening.** Time first manifested in the childhood attack, with Kimmi on his back. It is about half a second ahead.
+5. **Family.** Locked 21 December 2026. Both his family and Kimmi's family were killed in the same childhood attack, twelve years ago. The classroom remains the scene. The community became their home. The shared loss is not the subject of every conversation.
 
-14. **The panther.** The raw notes say Kimmy suffers a fatal injury and Kaelen channels Vitality into her. The lock is that Kimmi is mortally wounded and does not die there. Sylvan opens a weave to end her pain. Kaelin manipulates Sylvan's weave and saves her. He does not restore her with a Vitality of his own. Kimmi is Vitality.
+6. **Occupation.** Locked 21 December 2026. He is a rank-and-file soldier on the military watch. He has little interest in promotion, recognition, or military prestige. The watch answers to a local leader, then to the crown.
 
-17. **Multi-weaving, in part.** The only multi-weavers are Kaelin and the human inside the demon. What makes Kaelin able to combine disciplines, and whether he actually combines Time and Power in Book One, remain open below.
+7. **Swordsmanship.** He is accomplished through watch training, practical experience, and years of integrating Time into combat. A finer training history stays open.
 
-18. **The ending.** The raw notes say he plays a central role in binding the demon. The lock is that they defeat the demon. Kaelin notices the thread and weakly tries to bind. The mountain wakes and binds hard. The human and Sylvan kill it, mainly the human, with the mountain's help.
+8. **Kimmi.** They have known each other since childhood. In that scene they are in a classroom. Monsters attack. He saves little Kimmi. She is 8. He is 12. Time opened in that attack. Both families died in that attack. They serve on the watch together. At the start of Book One the partnership is already easy, with attraction and attachment, and they have not yet chosen each other as romantic partners. At Yigoryl they choose each other.
+
+9. **Motivation.** He is generally content before Book One. After the panther he continues from curiosity, attachment to Kimmi, and a growing sense of responsibility.
+
+10. **Personality.** Intelligent, curious, quietly confident, independent-minded, dry humor, loyal, competitive, grounded, courageous without theater.
+
+11. **Character flaw.** He has difficulty accepting that something cannot be understood, changed, or fixed.
+
+12. **Time.** Locked 21 December 2026. Combat Time is about half a second ahead and shrinks with fatigue. Focused Time can reach up to a few seconds and requires deliberate concentration.
+
+14. **The panther.** Kimmi is mortally wounded and does not die there. Kaelin manipulates Sylvan's weave and saves her. He does not restore her with a Vitality of his own.
+
+16. **Power.** Locked 21 December 2026. Power is the ability to impart, concentrate, and release extraordinary energy. The listed applications stand as Power capabilities. In Book One he likely will not reach wave and the broader set.
+
+17. **Multi-weaving.** Accessing, using, and expertly integrating more than one dimension stay distinct. Locked 21 December 2026: he does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open.
+
+18. **The ending.** They defeat the demon. Kaelin notices the thread and weakly tries to bind. The mountain wakes and binds hard.
 
 ### Needs resolve
 
-2. **Age.** How old is he at the beginning of Book One?
-3. **Appearance.** Height, build, hair, eyes, distinguishing features.
-4. **Origin.** Where was he born and raised? The childhood place is open.
-5. **Family.** Parents, siblings, upbringing, surviving relatives.
-7. **Swordsmanship.** The raw notes call him an accomplished swordsman. Where did he train, and how accomplished is he at the start?
-8. **Kimmi, remaining.** How did they meet? What is their relationship before the valley?
-9. **Motivation.** What does he want out of life before Book One? The raw notes mark this as particularly important.
-10. **Personality.** Temperament, humor, confidence, intelligence, social tendencies. Particularly important.
-11. **Character flaw.** What personal weakness creates meaningful consequences for him? Particularly important.
+4. **Origin.** Locked 21 December 2026. Childhood is in the town they serve in. That town is Highmere. The exact childhood beats still wait for scenes.
 13. **Time perception.** Does he literally perceive the future, or a possible future through Time threads?
-15. **Weave-sight.** He has weave-sight. Is that unique, rare, or common among weavers?
-16. **Power awakening.** He gains Power at the temple. Hits land harder, then bolts. What specifically unlocks it?
-17. **Combining.** Does he combine Time and Power in Book One, and what makes that possible?
-19. **Personal arc.** How does he change internally, apart from magical power? Particularly important.
-20. **Fatal versus mortal.** Confirm the panther lock stands over the raw "fatal injury" line. This file follows the lock.
-21. **Composite weaves.** The raw JSON lists combination of Time and Power as an ability. The magic file treats that combination as illustrative, not an established technique.
-22. **Fatigue.** The raw notes say magical exertion produces fatigue. Formal energy limits are still deferred in the magic file.
-23. **Thread sight as defining gift.** The raw notes propose that seeing weaves may matter more than Time. That remains a proposal.
+15. **Weave-sight prevalence.** Whether weave-sight is unique, rare, or common among weavers stays open in the magic file.
+19. **Personal arc incidents.** Exact incidents in which the flaw creates negative consequences stay open.
+22. **Capacity.** Locked 21 December 2026. Time and Power are different dimensions. Each draws from a different place. Both burn his available power equally.
+24. **The master's reach.** Locked 21 December 2026. Aldemar always pushed boundaries. He accidentally opened a rift into the Demon Lord's dimension and was absorbed.
+25. **Bind mechanics.** Continuity and Fortune are not confirmed as the means of that binding.
+26. **Kimmi's view.** Kimmi's reasons and her view of the relationship are written in her bio. Experiences that deepen the relationship between the tavern and the choosing still wait for narrative development.
 
 ## 1. Identity
 
-Kaelin is a central figure of Book One. He is human. He serves on the watch.
+Kaelin is a central figure of Book One. He is human. He is 24. He is a rank-and-file soldier on the military watch.
 
-His age, appearance, birthplace, and family are open.
+In the childhood scene he is 12. He is about six feet, with an average athletic build and broad shoulders. His hair is blond and cropped short. His eyes are blue. He often has a shadow of stubble. He is a strong, healthy young man, not excessively muscular or brutish.
 
 He has weave-sight and Time from the start. Power comes later, from the temple. Fortune is not his. He is one of the only two multi-weavers. The other is the human inside the demon.
 
+He is an accomplished swordsman and a weaver. He is generally content with his life before Book One. He has little interest in promotion, recognition, or military prestige. His position does not reflect his potential. Kimmi becomes the more physically imposing combatant. His distinction is swordsmanship, perception, intelligence, and weaving.
+
 ## 2. Place
 
-He belongs to the watch. Kimmi owns the tavern where the watch gathers. Rivencross is the draft name of that city.
+He belongs to the military watch. Kimmi owns the tavern where the watch gathers. Highmere is that city. This is his home. These are his people and communities. He has chosen to serve. The watch answers to a local leader, then to the crown.
 
-The childhood place is a memory. It is not a country traveled back to in this book. Where that place is remains open.
+Childhood is in the town they serve in. That town is Highmere. The childhood scene is a memory. It is not a country traveled back to in this book. The childhood scene can be a classroom. That classroom is not a mage school. The exact beats wait for scenes.
 
 ## 3. History
 
-As a child he carries Kimmi. Time opens, and he escapes the attack with her on his back.
+As a child he is in a classroom with Kimmi. She is 8. He is 12. Monsters attack. He saves her. Time opens in that attack. Both families are killed in that same attack. The community becomes their home. People remember the attack, remember the families, and watch Kaelin and Kimmi grow into adulthood. That happened twelve years ago. They have grown up, built lives, and found happiness since then. The shared loss is not the subject of every conversation.
 
-He and Kimmi serve on the watch. In the tavern he sits with his head down. When the captain says take four, his chair is empty. He is already at the horses.
+He discovers an unusual capability without necessarily understanding its theoretical foundations. That experience teaches him the vulnerability of ordinary people.
 
-The ride puts them where the panther is. The panther mortally wounds Kimmi. They meet Sylvan there. Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves Kimmi. That awakens Kimmi's inner weave. Kimmi comes back stronger and more rugged.
+Before Book One he has practical experience using Time, particularly with the sword. His theoretical knowledge of dimensional weaving may be considerably less developed than his practical ability.
 
-Soon after, Sylvan walks them through the old temple country. He follows a weave he has never felt. Power is his second dimension. Hits land harder, then bolts. The lizards wake there.
+He and Kimmi serve on the watch. She is a captain. In the tavern he sits with his head down. When her superior says take four, his chair is empty. He is already at the horses.
 
-They fight the demon and lose. The cage yanks the demon back, or thrashes it until it retreats.
+The ride puts them where the panther is. The panther mortally wounds Kimmi. They meet Sylvan there. Kaelin manipulates Sylvan's weave and saves Kimmi. He does not access Vitality independently. That awakens Kimmi's inner weave.
 
-At the last battle they defeat the demon. Kaelin notices the thread and weakly tries to bind. The mountain wakes and binds hard. The human breaks free. The human and Sylvan kill the demon, mainly the human. Kimmi dies only in this last battle. The human brings her back as his last gesture and gives Kaelin one nod.
+After the panther the party travels a fair amount to the mountains. At the Sanctum of Embers he discovers Power. Hits land harder, then bolts. The lizards wake there.
+
+They fight the demon and lose.
+
+At the last battle they defeat the demon. Kaelin notices a thread or structural feature associated with the original binding and weakly tries to bind. He cannot complete that bind alone. The mountain wakes and binds hard. The human and Sylvan kill the demon, mainly the human. Kimmi dies only in this last battle. The human brings her back and gives Kaelin one nod.
 
 ## 4. Character
 
-His motivation, temperament, humor, confidence, and flaw are open.
+He is generally content before Book One. He enjoys the work. He is not driven by wealth, rank, recognition, magical supremacy, or greatness.
 
-What is locked of his conduct: he is already moving when the watch is still choosing riders. He will not leave Kimmi to die at the panther. He tries a weak bind at the end, and the mountain finishes that bind.
+He understands the vulnerability of ordinary people. Watch service has reinforced that. He does not look down on the other soldiers. He respects their willingness to face danger without his advantages.
+
+His responsibility rests on home, people, chosen service, knowledge of vulnerability, and the chance that he can help where others cannot. The childhood attack, and the community that raised him, sit under that attachment to Highmere and the surrounding communities.
+
+After the panther he continues for three reasons. He wants to understand how he manipulated Sylvan's weave. He wants to understand what happened to Kimmi and what she is becoming. As he sees the growing disturbances, he increasingly feels an obligation to investigate and help.
+
+He does not need prophecy, destiny, coercion, or a reluctant-hero conflict. He can be interested, and even excited, about what he might discover.
+
+He is intelligent and perceptive, intellectually curious, quietly confident, independent-minded, dryly humorous, loyal, competitive, grounded, and courageous without theater.
+
+His central flaw is difficulty accepting that something cannot be understood, changed, or fixed. That refusal is part of why he will not accept Kimmi's impending death at the panther. It can also lead him past the limits of his knowledge and capabilities.
+
+His personal arc is capability, understanding, and responsibility. He does not transform from a selfish man into a good man. By the end of Book One he remains recognizably the same person, more aware of the scale of the world and of the responsibilities that may accompany extraordinary capability.
+
+Aldemar always pushed boundaries. He accidentally opened a rift into the Demon Lord's dimension and was absorbed.
 
 ## 5. Relationships
 
-Kimmi is Vitality. They have known each other since the childhood attack. They serve on the watch together. She owns the tavern. In the valley they choose each other.
+Kimmi is Vitality. They have known each other since the childhood attack. Both families died in that attack. The community raised them. Their relationship is already substantial when Book One begins. They operate as partners. There is attraction and attachment. They have not yet chosen each other as romantic partners. They choose each other at Yigoryl's Canyon.
 
-Sylvan is the ancient Nature weaver they meet at the panther. She opens the weave he manipulates to save Kimmi.
+Kimmi is a capable, independent woman whom he respects and trusts. She becomes the more physically imposing combatant.
 
-The human inside the demon is the other multi-weaver. The master was the Kaelin of his age. The nod at the end is for Kaelin.
+Kimmi is a captain. She reports to a superior officer. That superior is the local leader. The superior's name is open. The watch answers through that local leader to the crown.
 
-The Veiled Accord watches multi-weavers and does not trust them.
+Sylvan is the ancient Nature weaver they meet at the panther. The human inside the demon is the other multi-weaver. The Veiled Accord watches multi-weavers and does not trust them.
 
 ## 6. Capabilities
 
-He is a swordsman. The raw notes call him accomplished relative to an ordinary combatant. Training and starting level remain open.
+He is an accomplished swordsman. Early combat identity is swordsmanship enhanced by Time.
 
-He has weave-sight. He can perceive magical threads and the structures of existing weaves. Seeing a weave is not the same as understanding it, reproducing it, modifying it, or dismantling it.
+He has weave-sight and an unusual aptitude for perceiving weave structure. Seeing a weave is not understanding, reproducing, modifying, or mastering it.
 
-Time is his first dimension. He perceives events about half a second before they occur. He uses that in combat with the sword. Perceiving the event does not give him the speed or means to answer it.
+Time is his first dimension. Combat Time is relatively instinctive through practice. It gives him about half a second, used for swordsmanship, dodging, and positioning. That horizon shrinks with fatigue. Focused Time requires deliberate concentration and can reach up to a few seconds, for anticipating an event or examining an immediate future. Focused Time comes in short, demanding bursts and is difficult to maintain while actively fighting. Seeing an attack does not guarantee he can avoid it.
 
-At the panther he manipulates Sylvan's weave. That is a locked act. Whether he can manipulate another person's weave in general is open.
+At the panther he manipulates Sylvan's weave. Whether he can manipulate another person's weave in general is open.
 
-Power is his second dimension, gained at the temple. Hits land harder, then he can throw bolts.
+Power is his second dimension, discovered at the temple. Power is the ability to impart, concentrate, and release extraordinary energy. The Sanctum facilitates discovery. Applications include amplification of a sword strike, a short discharge on contact, a projected bolt, an impulse that throws an opponent back, a wider wave, concentration of greater Power into a smaller release, and counterforce against an incoming impact. Concentrated impact at the moment of contact is a signature use. Power stays raw, direct, and formidable. It is not elaborate constructs or a universal solution.
 
-He can access Time and Power. Access is not mastery. Combining those dimensions is possible for a multi-weaver and is not yet an established Book One technique.
+In Book One he likely will not reach wave and the broader set. Early Book One Power is a harder strike, then bolts, then further applications as scenes allow.
 
-His breadth stands beside Sylvan's depth. She has spent centuries mastering Nature. His access to more than one dimension does not make him her equal in mastery.
+He can access Time and Power. Alternating between them is not the same as using both at once. Using both at once is not the same as integrating threads from both dimensions into one weave. He does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open. Proposed Book One experiments include perfect impact, delayed discharge, timed interception, and a compound strike. Those named techniques are available directions. They are not required scene beats.
+
+Time and Power are different dimensions. Each draws from a different place. Both burn his available power equally.
+
+His breadth stands beside Sylvan's depth. The former master, at the end, is far beyond him.
+
+At the end he recognizes enough of the original binding to attempt a weak bind. His perception exceeds his ability to execute it.
 
 Magic mechanics live in `domain/anvernish/world/magic-system.md`. This bio records how he uses them.
 
 ## 7. Limitations
 
-His starting Time window is about half a second.
+Combat Time starts at about half a second and shrinks with fatigue. Focused Time is short and hard to hold in a fight.
 
-He does not start as a Power weaver.
+He does not start as a Power weaver. In Book One he likely will not reach wave and the broader Power set.
 
 He is not a Vitality weaver. He does not save Kimmi with a Vitality of his own.
 
-Early understanding of threads and weaving is limited.
+Seeing an attack does not make him untouchable. Multiple attackers, lack of room, superior speed, and overwhelming force can still beat the warning.
 
-He does not begin anywhere near Sylvan's accumulated mastery.
+He cannot complete the final bind alone. His strength does not erase Kimmi, Sylvan, Nysera, or other companions.
 
-Fortune is not his.
-
-The costs of composite weaving, and formal energy limits, remain open.
+Time and Power draw from different places. Both burn his available power equally.
 
 ## 8. Knowledge and belief
 
 He can see weaves. He does not start knowing what they are.
 
-He follows a weave he has never felt toward the temple.
+Before Book One he knows Time as a practical capability.
+
+After the panther he knows he did something he does not fully understand.
+
+At the Sanctum, discovering Power confirms that he can access more than one dimension. That does not give him mastery.
 
 He does not know, through most of the book, that the human is still alive inside the demon.
 
-Whether he understands that he is a multi-weaver, and when, is open.
+At the end he recognizes enough of the original binding to try a weak bind. He does not necessarily understand the entire construction.
 
 ## 9. Constraints
 
 - The name is Kaelin. Her name is Kimmi.
-- He serves on the watch.
-- He has weave-sight and Time to start. Time is about half a second ahead.
-- Time is how he escaped the childhood attack with Kimmi on his back.
+- He is 24 at the start of Book One. Kimmi is 20.
+- He has blue eyes and blond hair, cropped short.
+- Childhood is in the town they serve in. That town is Highmere.
+- He is a rank-and-file soldier on the military watch. The watch answers to a local leader, then to the crown.
+- He has weave-sight and Time to start. Combat Time is about half a second ahead and shrinks with fatigue. Focused Time can reach up to a few seconds.
+- Time is how he escaped the childhood attack. Kimmi is 8. He is 12. They are in a classroom. Monsters attack. He saves her. Both families die in that attack.
 - Fortune is not his.
-- Power comes later, from the temple. Hits land harder, then bolts.
+- Power comes later, from the temple. Power imparts, concentrates, and releases extraordinary energy.
+- In Book One he likely will not reach wave and the broader Power set.
 - He is one of the only two multi-weavers.
-- At the panther Kimmi is mortally wounded, not dead. He manipulates Sylvan's weave and saves her. He does not restore her with a Vitality of his own.
+- He does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open.
+- Time and Power are different dimensions. Each draws from a different place. Both burn his available power equally.
+- At the panther Kimmi is mortally wounded, not dead. He manipulates Sylvan's weave and saves her.
 - Kimmi is Vitality.
+- They choose each other at Yigoryl's Canyon.
 - They defeat the demon. He notices the thread and weakly tries to bind. The mountain wakes and binds hard.
-- A multi-weaver is not inherently superior to a one-dimension weaver.
+- He cannot complete the final bind alone.
 
 ## 10. Open
 
-Age. Appearance. Origin. Family. Sword training and starting skill. How he and Kimmi met, and their relationship before the valley. Motivation. Personality. Flaw. Time perception mechanics. Weave-sight prevalence. What unlocks Power at the temple. Whether he combines Time and Power in Book One. Personal arc. Fatigue and costs. Whether weave-sight is his defining gift.
+Finer sword-training history. Personal interests outside the watch. Specific examples of humor. Exact incidents in which the flaw creates consequences. Exact timing of his understanding of multi-weaving. Whether he multi-weaves during the final demon fight. Specific preparatory experiences for the final binding. Whether Time shows a fixed or possible future. Weave-sight prevalence. Bind mechanics beyond the locked weak attempt and the mountain's hard bind. The superior officer's name. The king's name.

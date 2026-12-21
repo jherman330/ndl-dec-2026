@@ -13,7 +13,7 @@ Draft for review. This file is the source of truth for factions and authority in
 
 This file holds political knowledge. Character journeys, scene order, reader knowledge, and writing instructions live elsewhere. Magic is specified in `domain/anvernish/world/magic-system.md`. Places are specified in `domain/anvernish/world/geography.md`. The world file is `domain/anvernish/world/world.md`.
 
-All new names and numbers from the 20 December politics draft are proposed. They are not locked.
+Place names Valdren, Highmere, and Crownspire are locked in `domain/anvernish/world/geography.md`. All new political names and numbers from the 20 December politics draft are proposed. They are not locked.
 
 ## Clear up
 
@@ -21,21 +21,21 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 ### Contradictions from raw and the standing world files
 
-1. **Kingdom.** No kingdom, law, or border is locked. The politics draft proposes the Crown of Valdren, King Aldric IV, Crownspire, and Highmere. Valdren, Crownspire, and Highmere are also geography proposals. This file lists them as proposals. The imprisoned master was not a king. He was close: immense political power and immense magic. That is history, not a map of present rule.
+1. **Kingdom.** Valdren, Highmere, and Crownspire are locked as places. Locked 21 December 2026: the crown stands. The watch answers to a local leader, then to the crown. The king's name is not locked. The politics draft proposes King Aldric IV. This file lists that name as a proposal. No law or border is locked. The imprisoned master was not a king. He was close: immense political power and immense magic. That is history, not a map of present rule.
 
-2. **The watch.** The watch is a tavern. Kimmi owns it. One captain gives orders. The troops can stay a crowd. The politics draft proposes a Royal Army, local guards, and magistrates. Whether the watch is a city guard, a separate company, or something else is open. The captain's name is open.
+2. **The watch.** Locked 21 December 2026. The watch is a military watch. It is a tavern. Kimmi owns it. The troops can stay a crowd. Kaelin is a rank-and-file soldier on that watch. Locked later the same day: Kimmi is a captain. She reports to a superior officer. That superior is the local leader. The one-captain lock is superseded. The superior's name is open. In the tavern the superior says take four and Kimmi names three.
 
-3. **The school.** The standing institution is the school of one-thread weaving. One schoolmaster. The school teaches that multi-weaving is finished, and dangerous. Whether the schoolmaster also helped lock the prison is open. The politics draft proposes a Circle of Weavers led by Archweaver Theron, about 300 affiliated weavers, teaching, research, and advice to the kingdom. Whether the Circle is the school, a larger body around it, or a different institution is open.
+3. **The mage school.** Locked 21 December 2026. The mage school is killed. There is no school of one-thread weaving, and no schoolmaster. The politics draft proposes a Circle of Weavers led by Archweaver Theron, about 300 affiliated weavers, teaching, research, and advice to the kingdom. That Circle is not locked.
 
 4. **The Order.** The locked name is the Veiled Accord. It has watched multi-weavers for hundreds of years, sometimes helping and sometimes hindering, and it does not trust them. The politics draft calls it the Order, proposes First Warden Serath, and gives a membership of about 200. This file keeps the Veiled Accord as the working name.
 
-5. **Nysera.** Her working name is Nysera, pending confirmation. Her rank in the Accord is open. The politics draft makes her a field agent. The distance weaver is one thread, not on the spine, and not the unnamed person at the cage. This file does not lock her rank or a Book One appearance.
+5. **Nysera.** Her name is Nysera. Her rank in the Accord is open. The politics draft makes her a field agent. The distance weaver is one thread, on the spine, and not the unnamed person at the cage. She first appears in cut scenes during the journey to the temple, told to monitor Kaelin. When she joins the party is open. This file does not lock her rank.
 
 6. **Names.** The politics draft says Kaelen. The locked names are Kaelin and Kimmi. This file uses the locked names.
 
-7. **Varkesh.** The standing bio treats them as a species and a persistent ecological threat, independent of the demon. Culture, home territory, and any named individual are open. The politics draft proposes hordes, a rumored Horde King Kharzug, pack sizes, and a northern stronghold, and says to leave his existence open until a later book. This file keeps Kharzug as a rumor, not a confirmed person.
+7. **Varkesh.** The standing bio treats them as a species and a persistent ecological threat, independent of the demon. Locked 21 December 2026: they rove in bands and raid various parts. Book One does not go after their homeland. Culture and any named individual are open. The politics draft proposes hordes, a rumored Horde King Kharzug, pack sizes, and a northern stronghold, and says to leave his existence open until a later book. This file keeps Kharzug as a rumor, not a confirmed person.
 
-8. **Alpine Lions.** They are proposed sapient mountain beings. Names, Vaelora beside Vael, communication, and a Book One meeting are still open. The politics draft treats them as a people with no centralized leader. That matches the species draft. "Powerful natural magic" sits beside the standing note that their magical perception is innate and that they do not weave as humans do.
+8. **Alpine Lions.** Locked 21 December 2026: they are sapient mountain beings. Later the same day: they live and guard the original cage at the mountain-top ledge of the Hollow Mountain. When and where the party encounters them waits for scenes. Names, Vaelora beside Vael, and communication are still open. The politics draft treats them as a people with no centralized leader. That matches the species draft. "Powerful natural magic" sits beside the standing note that their magical perception is innate and that they do not weave as humans do.
 
 9. **Sylvan.** She is an ancient human nature weaver, not a kingdom and not an army. The politics draft treats her as an independent power. That fits. Whether the Crown, the Circle, and the Accord recognize her importance is proposed. Older raw says Sylvan likes the Veiled Accord. That is not locked.
 
@@ -61,50 +61,44 @@ These are the standing institutions. Proposed names from the 20 December politic
 
 | Institution | Working name | Proposed name | Standing |
 |---|---|---|---|
-| Human rule | none locked | Crown of Valdren, King Aldric IV | No kingdom is locked |
-| City force | the watch | Royal Army, local guards | Watch is a tavern. One captain |
-| Weaving school | school of one-thread weaving | Circle of Weavers, Archweaver Theron | One schoolmaster |
+| Human rule | Valdren, Highmere, Crownspire, the crown | Crown of Valdren, King Aldric IV | Places and the crown locked. King not locked |
+| City force | the military watch | Royal Army, local guards | Watch is a tavern. Kimmi is a captain. She reports to the local leader, then the crown |
+| Weaving school | none | Circle of Weavers, Archweaver Theron | Mage school killed. Circle not locked |
 | Multi-weaver watchers | the Veiled Accord | the Order, First Warden Serath | Locked name is the Veiled Accord |
 | Religion | none locked | the Clergy, High Prelate Mereth | Theology is open |
 | Frontier threat | the Varkesh | Varkesh Hordes, rumored Kharzug | Species. Independent of the demon |
-| Mountain people | Alpine Lions | Alpine Lions, no central leader | Proposed species |
+| Mountain people | Alpine Lions | Alpine Lions, no central leader | Locked species. No central leader |
 | Independent power | Sylvan | Sylvan | Ancient human nature weaver |
 
 ## 2. The watch
 
-The watch exists in the city. A captain gives orders. The captain's name is open.
+The watch exists in Highmere. It is a military watch. Kimmi is a captain. She reports to a superior officer. That superior is the local leader. The superior's name is open.
 
-The watch is a tavern. Kimmi owns it. The troops love her. The troops can stay a crowd.
+The watch is a tavern. Kimmi owns it. The troops love her. The troops can stay a crowd. Kaelin is a rank-and-file soldier on this watch.
 
-The school is not told in that room.
+The watch answers to the local leader, then to the crown. In the tavern the superior says take four. Kimmi names three.
 
-Whether this watch answers to a crown, an army, or only to the city is open.
+## 3. The mage school
 
-## 3. The school of one-thread weaving
+The mage school is killed. There is no school of one-thread weaving, and no schoolmaster.
 
-One school. One schoolmaster. The schoolmaster's name is open. Whether that person also helped lock the prison is open.
-
-The school teaches that multi-weaving is finished, and dangerous. That is an institutional belief.
-
-The school is unnamed. Whether it stands in the watch city is open.
-
-The politics draft's Circle of Weavers is a proposed larger institution: study, teaching, preservation of knowledge, and advice to a kingdom. About 300 affiliated weavers, most modest. That Circle is not locked. See clearance item 3.
+The politics draft's Circle of Weavers is a proposed institution: study, teaching, preservation of knowledge, and advice to a kingdom. About 300 affiliated weavers, most modest. That Circle is not locked. See clearance item 3.
 
 ## 4. The Veiled Accord
 
 The Veiled Accord is the ancient order that has watched multi-weavers for hundreds of years. Sometimes it helped. Sometimes it hindered. It does not trust them.
 
-One woman of the Accord weaves Distance and carries a bow. Her working name is Nysera, pending confirmation. No hall has been placed on the map.
+One woman of the Accord weaves Distance and carries a bow. Her name is Nysera. No hall has been placed on the map.
 
 The politics draft proposes First Warden Serath, an inner council, regional wardens, field agents, observers, scholars, and support, totaling about 200. It also proposes that the Accord observe before intervening, keep records of exceptional weavers, and intervene when a credible threat emerges. Those ranks and numbers are not locked.
 
 The Accord does not possess authority over Sylvan. Whether it keeps records of her is proposed.
 
-The distance weaver is not on the spine.
+The distance weaver is on the spine. She first appears in cut scenes during the journey to the temple. When she joins the party is open.
 
 ## 5. Proposed crown
 
-No kingdom is locked.
+Valdren, Highmere, and Crownspire are locked as places. The crown stands. No king is locked.
 
 The politics draft proposes the Crown of Valdren, governing established human territories from Crownspire in Highmere. King Aldric IV is proposed as a pragmatic ruler concerned with stability. The Crown, in that draft, cannot necessarily command powerful weavers or ancient beings, and is weaker in the deep wilderness.
 
@@ -141,7 +135,7 @@ There is no separate divine magic system. Magic remains threadweaving.
 
 ## 8. The Varkesh
 
-The Varkesh are a lasting frontier threat. They are independent of the demon. Their bio is `domain/anvernish/world/bios/monsters/varkesh.md`.
+The Varkesh are a lasting frontier threat. They rove in bands and raid various parts. They are independent of the demon. Book One does not go after their homeland. Their bio is `domain/anvernish/world/bios/monsters/varkesh.md`.
 
 They are cunning, persistent, and dangerous. Every frontier settlement knows them. Their home territory is open. Culture is open.
 
@@ -151,7 +145,7 @@ The demon's emergence may threaten Varkesh territory as well as human settlement
 
 ## 9. Alpine Lions
 
-Alpine Lions are proposed sapient mountain beings. They have no centralized leadership in the species draft. Known proposed individuals are Tharion and Vaelora. Their bio is `domain/anvernish/world/bios/monsters/alpine-lions.md`.
+Alpine Lions are sapient mountain beings. They have no centralized leadership. Tharion and Vaelora are unconfirmed names. Their bio is `domain/anvernish/world/bios/monsters/alpine-lions.md`.
 
 They are proud, reserved, territorial, and fiercely independent. Human affairs concern them little unless territory or survival is threatened.
 
@@ -161,7 +155,7 @@ The politics draft says they respect Sylvan partly because she lives on a timesc
 
 Sylvan is an ancient human nature weaver. She has no army, no formal government, and no political territory.
 
-Her allegiance is to life and the natural world. She is Yigoryl's caretaker. She fought and helped imprison the demon. She is nothing like the dragon or the demon lord.
+Her allegiance is to life and the natural world. She is Yigoryl's caretaker. She fought with other weavers and helped imprison the demon. She is nothing like the dragon or the demon lord.
 
 The Crown, the Circle, and the Accord, if those institutions stand, may recognize her importance without fully understanding her. That recognition is proposed.
 
@@ -192,4 +186,4 @@ Dwarves remain craft, not a faction. Giants remain monsters, not a nation.
 
 ## 13. Open
 
-Whether a kingdom exists. The watch captain. The schoolmaster. Whether the Circle is the school. Whether the Accord's proposed ranks and leader stand. Nysera's rank. The clergy. The proposed king, marshal, prelate, and archweaver. Whether Kharzug exists. Army, Circle, Accord, and Varkesh numbers. Faction relationships. Guilds, criminals, neighbors, and rival sects.
+Whether a kingdom exists. The superior officer's name. Whether the Circle of Weavers stands. Whether the Accord's proposed ranks and leader stand. Nysera's rank. The clergy. The proposed king, marshal, prelate, and archweaver. Whether Kharzug exists. Army, Circle, Accord, and Varkesh numbers. Faction relationships. Guilds, criminals, neighbors, and rival sects.

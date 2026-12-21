@@ -20,7 +20,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 1. **Name.** The raw block calls Dreadstalker a working name. Confirm or replace it.
 
-2. **The panther.** The lock is that a panther mortally wounds Kimmi, and that a panther lives in the Great Woods and fled. The raw Dreadstalker block says Kimmi's defeat becomes more believable, and that Sylvan wonders why one is hunting in this territory. Is the Dreadstalker the panther, a replacement for the panther, or a different creature?
+2. **The panther.** The lock is that a panther mortally wounds Kimmi, and that a panther lives in the Elderwood and fled. The raw Dreadstalker block says Kimmi's defeat becomes more believable, and that Sylvan wonders why one is hunting in this territory. Is the Dreadstalker the panther, a replacement for the panther, or a different creature?
 
 3. **Kimmi.** The lock is that Kimmi is mortally wounded and does not die at that fight. The raw block says she is not killed, and also says Kimmi's defeat. Confirm the panther lock stands.
 

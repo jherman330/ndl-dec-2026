@@ -1,0 +1,33 @@
+# Decision records
+
+These records persist standing decisions so a closed question can be cited as addressed.
+
+| Record | Decision |
+|---|---|
+| [0001-file-spine.md](0001-file-spine.md) | Homeland study and original fiction stay in separate trees. |
+| [0002-persist-anvernish-decisions.md](0002-persist-anvernish-decisions.md) | Anvernish decisions are persisted as records here. |
+| [0003-book-opener.md](0003-book-opener.md) | The opener is the dragon looking upon the earth rock and making a sun. |
+| [0004-yigoryl-not-sylvans-home.md](0004-yigoryl-not-sylvans-home.md) | Yigoryl is not in Sylvan's home. |
+| [0005-later-content-over-archived-spine.md](0005-later-content-over-archived-spine.md) | Later locked content stands over the archived spine. |
+| [0006-river-town-not-a-lock.md](0006-river-town-not-a-lock.md) | The river town is not a lock. |
+| [0007-panther-save-and-ending.md](0007-panther-save-and-ending.md) | Kaelin manipulates Sylvan's weave. They defeat the demon. |
+| [0008-kaelin-character.md](0008-kaelin-character.md) | Kaelin's motives, flaw, partnership, and Power discovery. |
+| [0009-kaelin-age-family-time-power.md](0009-kaelin-age-family-time-power.md) | Kaelin is 24, a watch grunt. Both families died. Time has two modes. Power has a fuller set. |
+| [0010-kaelin-remaining-opens.md](0010-kaelin-remaining-opens.md) | Blue eyes, blond cropped hair. Childhood in Highmere. Kimmi is 20. He multi-weaves before the demon. |
+| [0011-kimmi-character.md](0011-kimmi-character.md) | Kimmi's appearance, motives, flaw, starting strength, and private romantic feelings. |
+| [0012-kimmi-body-weapons-awakening.md](0012-kimmi-body-weapons-awakening.md) | Kimmi's measurements, weapons, pre-panther capabilities, and progressive awakening. |
+| [0013-kimmi-captain.md](0013-kimmi-captain.md) | Kimmi is a captain. Her superior says take four. |
+| [0014-sylvan-character.md](0014-sylvan-character.md) | Sylvan is about seven feet, reserved, and scholarly. Hair, eyes, flaws, and habits stay open. |
+| [0015-sylvan-refinements.md](0015-sylvan-refinements.md) | Dark brown hair with silver, deep green eyes, five flaws, and the scholar's home. |
+| [0016-nysera-character.md](0016-nysera-character.md) | Nysera is a hooded glass-cannon specialist. Age, hair, eyes, flaw, and detailed progression stay proposals. |
+| [0017-nysera-refinements.md](0017-nysera-refinements.md) | Name Nysera, age 25 to 27, gray eyes, general distrust, and four motives. |
+| [0018-nysera-distance.md](0018-nysera-distance.md) | Shimmer and combat blink are locked. Later Distance stages stay proposals. |
+| [0019-imprisoned-master-character.md](0019-imprisoned-master-character.md) | The imprisoned master's draft is stored. The name and the biography proposals stay open. |
+| [0020-aldemar-name-and-look.md](0020-aldemar-name-and-look.md) | The name is Aldemar. Brown hair, regal beard, amber eyes, chiseled chin, heroic look. |
+| [0021-aldemar-look-refinements.md](0021-aldemar-look-refinements.md) | Dark hair with silver. Regal beard. Eye color stays open. Heroic look confirmed. |
+| [0022-aldemar-height-and-build.md](0022-aldemar-height-and-build.md) | Aldemar is 6 feet 3 inches, about 225 pounds, strong and broad-shouldered. |
+| [0023-nhaleth-name.md](0023-nhaleth-name.md) | The demon's name is Nhaleth. Replacement-host stays unlocked. |
+| [0024-demon-decisions.md](0024-demon-decisions.md) | Replacement host, the rift, parasitism, the Underhollow, and the other demon locks. |
+| [0025-yigoryl-draft.md](0025-yigoryl-draft.md) | Yigoryl's draft is stored. The received text ends mid-sentence. |
+| [0026-yigoryl-answers.md](0026-yigoryl-answers.md) | Yigoryl is Nature and planet energy to a degree. The staff connects with Kimmi. |
+| [0027-reader-fields.md](0027-reader-fields.md) | Scenes may withhold and infer. Beats may change the reader only. Questions may hold a hidden answer. |

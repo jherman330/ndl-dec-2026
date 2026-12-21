@@ -19,7 +19,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 1. **Approval.** The raw file says every name, description, and magical property is a proposal. Which entries stay?
 
-2. **Sprites.** The world file already says the Great Woods hold sprites. Are Moss Sprites those sprites, or a different creature?
+2. **Sprites.** The world file already says the Elderwood holds sprites. Are Moss Sprites those sprites, or a different creature?
 
 3. **Fairies.** Fairies are new. Confirm they belong in Avernesh.
 

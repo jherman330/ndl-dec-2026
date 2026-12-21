@@ -22,9 +22,9 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 2. **Family.** Are these one related people, or several species that humans lump together as giants?
 
-3. **Book One.** The raw block proposes Grub Giants and Crag Giants for Book One, and Elder Giants for later. Confirm.
+3. **Book One.** Whether Grub, Crag, or Briar appear in Book One is open. Elder Giants stay out unless you say otherwise.
 
-4. **The table.** Grub, Crag, Briar, Mire, Pale, and Elder are listed as potential giants. Which names and heights are kept?
+4. **The table.** Locked 21 December 2026: Grub, Crag, and Briar stand. Heights stay open. Mire, Pale, and Elder stay unconfirmed.
 
 5. **Trade.** The raw block says some giants might trade with humans. Confirm or leave open.
 
@@ -36,22 +36,20 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 Giants are monsters. They are not a nation.
 
-The raw block proposes that giant is a name people of Avernesh use for several kinds of enormous humanoid creatures. Some are beasts. Some are intelligent. That classification is not locked.
+Giant is a name people of Avernesh use for several kinds of enormous creatures. Grub, Crag, and Briar are locked kinds.
 
 ## 2. Place
 
-Proposed kinds and country:
-
-| Name | Height | Proposed character |
+| Name | Country | Standing |
 |---|---|---|
-| Grub Giant | 12–15 ft | Broad, filthy, thick-skinned omnivores. Diggers. Aggressive when disturbed |
-| Crag Giant | 18–22 ft | Mountain dwellers. Dense bones. Rocklike skin. Tremendous strength |
-| Briar Giant | 14–18 ft | Woodland giants. Hard to detect among ancient trees |
-| Mire Giant | 12–16 ft | Swamp ambush predators |
-| Pale Giant | 16–20 ft | Subterranean. Poor eyesight. Sensitive to vibration |
-| Elder Giant | 25–35 ft | Rare, intelligent, long-lived. Not inherently hostile |
+| Grub Giant | Wilderness | Locked 21 December 2026 |
+| Crag Giant | Mountains | Locked 21 December 2026 |
+| Briar Giant | Woodland | Locked 21 December 2026 |
+| Mire Giant | Swamp. Proposed | Unconfirmed |
+| Pale Giant | Underground. Proposed | Unconfirmed |
+| Elder Giant | Open | Unconfirmed. Out of Book One unless you say otherwise |
 
-These rows are proposed. They are not locked.
+Heights and looks stay open.
 
 ## 3. History
 
@@ -85,8 +83,9 @@ People of Avernesh know giants as monsters. What they call each kind is open.
 
 - Giants are monsters, not a nation.
 - A giant is a body held too big by a crude weave, until clearance item 1 is decided.
+- Grub Giants live in wilderness. Crag Giants live in mountains. Briar Giants live in woodland.
 - Elder Giants stay out of Book One unless you say otherwise.
 
 ## 10. Open
 
-Crude weave versus innate reinforcement. Which kinds exist. Book One appearances. Trade. Common culture, or none.
+Crude weave versus innate reinforcement. Heights and looks. Book One appearances. Trade. Common culture, or none. Whether Mire, Pale, and Elder exist.

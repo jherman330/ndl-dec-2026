@@ -29,11 +29,11 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 5. **The panther save.** `raw-plot.md` says Kaelen performs vitality weaving and restores Kimmy. The lock is that Kimmi is mortally wounded, Sylvan opens a weave to end her pain, and Kaelin manipulates Sylvan's weave and saves her. He does not restore her with a vitality of his own. This file follows the lock.
 
-6. **Distance.** Older drafts and `raw-plot.md` say short-range teleportation or short-range displacement. The lock is shimmer and hard to hit, then short jumps, then a portal. This file follows the lock.
+6. **Distance.** Older drafts and `raw-plot.md` say short-range teleportation or short-range displacement. The lock is shimmer and hard to hit, then short jumps, then a portal. Locked later on 21 December 2026: shimmer displaces apparent position and does not move the body. Short jumps are blinks: physical relocation across a short distance. This file follows the lock.
 
 7. **Meditation.** The 19 December magic draft left the relationship between meditation and the lasting weave unresolved. The lock is that meditation is the lasting weave. This file follows the lock.
 
-8. **The master.** The 19 December magic draft said his classification as a living multi-weaver needed clarification. The lock is that he is one of the two multi-weavers, still inside the demon. This file follows the lock.
+8. **The master.** The 19 December magic draft said his classification as a living multi-weaver needed clarification. The lock is that he is one of the two multi-weavers, still inside the demon. This file follows the lock. Which dimensions he held stays open. A later character draft proposes Time, Power, Vitality, and Distance. That list is not locked.
 
 9. **Names.** Older files say Kaelen and Kimmy. The locked names are Kaelin and Kimmi. This file uses the locked names.
 
@@ -44,12 +44,12 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 11. Power and Force still need a boundary. Whether Force is its own dimension is open.
 12. Fortune and Continuity are unconfirmed. Continuity and Fortune are not the confirmed means of the prison binding.
 13. Formal energy limits and replenishment are deferred. The costly spend on Kimmi's body is the one locked cost.
-14. Permanent binding creation, persistence, and dismantling are deferred. The prison is a binding. Why it is failing is open.
+14. Permanent binding creation, persistence, and dismantling are deferred. The prison is a binding. Locked for now: water eroded a crack over the centuries, and the demon exploited it. He is still caged, only stretched and weaker.
 15. Kaelin can manipulate Sylvan's weave at the panther. Whether a weaver can do that in general is open.
-16. Time is about half a second ahead. Whether that future is fixed, and whether Time can do more than perceive, is open.
+16. Time has two modes. Combat Time is about half a second ahead and shrinks with fatigue. Focused Time can reach up to a few seconds and requires deliberate concentration. Whether that future is fixed, and whether Time can do more than perceive, is open. Time and Power are different dimensions. Each draws from a different place. Both burn Kaelin's available power equally.
 17. Portal limits are open. A portal is not ordinary travel, and it is not how the group reaches the cage.
-18. Healing limits are open. Resurrection is not a general capability. Kimmi's return at the end is the human's last gesture, not a standing Vitality rule.
-19. How the demon weaves through the captured human is open. The demon learned his weaving. The hold distorts the weave.
+18. Healing limits are open. Resurrection is not a general capability. Kimmi's return at the end is the human's last gesture, not a standing Vitality rule. Before the panther she already heals faster than most people. After the panther that healing can increase progressively. How that healing differs from Nature healing stays open.
+19. Locked 21 December 2026. Nhaleth weaves only through the host, similar to venom. It has dominated Aldemar and can control him to a little extent. The hold distorts the weave.
 
 ## 1. Identity
 
@@ -105,7 +105,7 @@ Magic exists across multiple dimensions. Each dimension is a distinct fundamenta
 
 | Dimension | Domain | Standing |
 |---|---|---|
-| Time | Temporal relationships | Established. A known manifestation is a look about half a second ahead |
+| Time | Temporal relationships | Established. Combat Time is about half a second ahead. Focused Time can reach up to a few seconds |
 | Power | Raw energy and physical power | Established. The dragon's dimension |
 | Vitality | Biological life and bodily energy | Established. Kimmi's dimension |
 | Nature | Life, and living systems | Established. Sylvan's one dimension. Nature is life |
@@ -171,7 +171,7 @@ Single-dimension weaving is the ordinary form of magic in Avernesh.
 
 A one-dimension weaver manipulates threads of one dimension. That limit is not weakness. An accomplished one-dimension weaver can be extraordinarily powerful.
 
-A dimension is not limited to one application. Distance begins as a shimmer that makes an attack miss, then short jumps, then a portal. Those are applications of one domain.
+A dimension is not limited to one application. Distance begins as a shimmer that makes an attack miss, then short jumps, then a portal. Those are applications of one domain. Shimmer displaces apparent position. Short jumps, also called blinks, change actual location.
 
 A weave from one dimension may produce an effect that looks like another dimension. Vitality may enhance physical strength. Nature may influence the health of living things. Power may produce physical impact. Distance may change how an object appears to move. A similar outcome does not prove the same dimensional source.
 
@@ -193,33 +193,41 @@ Illustrative combinations, not established techniques:
 
 Accessing more than one dimension does not automatically confer the ability to combine them safely. The mechanics, limits, and risks of combination remain open.
 
-The school teaches that multi-weaving is finished and dangerous. That is an institutional belief. The Veiled Accord has watched multi-weavers for hundreds of years, sometimes helping and sometimes hindering, and does not trust them.
+Locked 21 December 2026. Kaelin does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open.
 
-The human inside the demon is a multi-weaver. The demon learned his weaving. The hold distorts his weave.
+The mage school is killed. The Veiled Accord has watched multi-weavers for hundreds of years, sometimes helping and sometimes hindering, and does not trust them.
+
+Aldemar, the human inside the demon, is a multi-weaver. The demon's name is Nhaleth. Nhaleth learned his weaving. The hold distorts his weave.
 
 ## 10. Time
 
 Time concerns temporal relationships.
 
-A known manifestation lets a weaver perceive events about half a second before they occur. That awareness does not automatically grant the speed, strength, position, or means to respond.
+A known manifestation lets a weaver perceive events before they occur. That awareness does not automatically grant the speed, strength, position, or means to respond.
 
-Kaelin has Time from the start. It is how he escaped the childhood attack with Kimmi on his back.
+Kaelin has Time from the start. It is how he escaped the childhood attack. In that scene the kids are in a classroom. Monsters attack. He saves little Kimmi. She is 8. He is 12.
 
-Open: whether the perceived future is fixed or conditional; whether more than one outcome can be seen; whether acting on a perception changes it; whether the perception is continuous or chosen; whether the window can grow; whether Time can influence time rather than only perceive it.
+Locked 21 December 2026. Kaelin's Time has two modes. Combat perception is relatively instinctive through practice. Its horizon is about half a second, used for swordsmanship, dodging, and positioning. That foresight shrinks with fatigue. Focused perception requires deliberate concentration. Its horizon can reach up to a few seconds, for anticipating an event or examining an immediate future. Focused Time comes in short, demanding bursts and is difficult to maintain while actively fighting.
+
+Locked 21 December 2026. Time and Power are different dimensions. Each draws from a different place. Both burn Kaelin's available power equally.
+
+Open: whether the perceived future is fixed or conditional; whether more than one outcome can be seen; whether acting on a perception changes it; whether Time can influence time rather than only perceive it.
 
 Time travel, reversing death through time, stopping time, and altering history are not established capabilities.
 
 ## 11. Power
 
-Power concerns raw energy and physical power.
+Power concerns raw energy and physical power. Locked 21 December 2026: Power is the ability to impart, concentrate, and release extraordinary energy.
 
 The dragon possesses extraordinary mastery of this dimension.
 
 Known applications: a harder physical hit, then projected bolts of power. Those applications do not exhaust the dimension.
 
-Kaelin gains Power later, from the temple.
+Locked 21 December 2026. Power applications include amplification of a physical strike, a short discharge on contact, a projected bolt, an impulse that throws a target back, a wider wave, concentration of greater Power into a smaller release, and counterforce against an incoming impact. Power stays raw, direct, and formidable. It is not elaborate constructs, summoned weapons, or a universal solution to every physical problem.
 
-Open: whether Power creates, transfers, or redirects energy; whether contact is required; whether Power can be applied at a distance; whether it can be stored or bound into an artifact; whether Power and Force are separate; what Power does past a harder hit and a bolt.
+Kaelin gains Power later, from the temple. In Book One he likely will not reach wave and the broader set.
+
+Open: whether Power creates, transfers, or redirects energy; whether it can be stored or bound into an artifact; whether Power and Force are separate.
 
 Power weaving and bodily strength are distinct. A Vitality-enhanced body may be stronger in itself. A Power weave may increase the energy of an action without permanently changing the body. That distinction is working and still needs approval.
 
@@ -228,6 +236,8 @@ Power weaving and bodily strength are distinct. A Vitality-enhanced body may be 
 Vitality concerns biological life and bodily energy.
 
 Kimmi is Vitality. After the panther, her inner weave is Vitality weaving. Meditation is the lasting weave. A costly spend buys a little strength when that lasting weave is gone.
+
+Before the panther she already has extraordinary strength, unusual durability, above-average endurance, and accelerated natural healing. Those qualities largely exist as inherent qualities. The awakening is not their first appearance. After the panther she begins developing them deliberately through meditation and internal weaving. The precise relationship between those preexisting qualities and the awakened weave stays open. This file does not establish a latent-weave mechanism. Her pre-panther healing is not locked as Nature healing or as conscious Vitality weaving.
 
 A living body can hold a persistent weave. A body can gain extraordinary physical capability through magical enhancement. A costly spend can buy temporary strength when a lasting weave is unavailable.
 
@@ -241,7 +251,7 @@ Whether every internal weave is Vitality is open. Kimmi's inner weave is Vitalit
 
 Nature is life. Nature also concerns living systems and their interrelationships.
 
-Sylvan is an ancient human Nature weaver. She accesses one dimension. She is super powerful. She fought and helped imprison the demon. Forest deterioration does not weaken her.
+Sylvan is an ancient human Nature weaver. She accesses one dimension. She is super powerful. She fought with other weavers and helped imprison the demon. Forest deterioration does not weaken her.
 
 Sylvan can heal because Nature is life. She can open a vitality weave. She weaves Nature only.
 
@@ -249,17 +259,29 @@ Kimmi is Vitality. How Nature healing and Vitality differ is still open. See cle
 
 Sylvan's Nature capabilities are recorded in `domain/anvernish/world/bios/sylvan.md`. Nature-woven living material can exceed the strength of its mundane counterpart. Treewalking is passage through living trees. It is not Distance weaving.
 
+Locked 21 December 2026. Yigoryl is Nature. Kimmi is Vitality. Yigoryl sees that Vitality as a way to fight the demon and gifts Kimmi the staff.
+
 ## 14. Distance
 
-Distance concerns spatial relationships and separation.
+Distance concerns spatial relationships and separation. Distance weaving manipulates spatial relationships between objects, individuals, and locations. It is distinct from Time weaving, illusion, and conventional movement.
 
 Known applications, in order: a shimmer that makes an attack miss, short jumps, and a portal.
 
-A portal is not ordinary travel. A portal is not how the group reaches the cage.
+Locked 21 December 2026. Shimmer is Nysera's established capability at the beginning of Book One. She creates a localized spatial distortion that displaces her apparent position from her actual physical position. An observer may perceive her standing slightly to the left or right of where she actually exists. This is not invisibility, an illusionary duplicate, or physical teleportation. Her actual body remains physically present and vulnerable. Wide-area attacks, environmental hazards, and opponents who can identify her actual position remain effective threats.
 
-Nysera, the Veiled Accord archer, holds this one dimension. The name is pending confirmation. Her bio is `domain/anvernish/world/bios/nysera.md`.
+Short jumps are blinks. Unlike shimmer, a blink changes her actual physical location. Early blinks are relatively short, potentially only a few feet. They require concentration and may be unreliable under pressure. She needs spatial awareness to identify a safe destination. She cannot casually relocate into occupied solid matter.
 
-Some creatures may have innate magical properties without understanding threads. The Dreadstalker's displacement, if confirmed, is instinctive and limited. It is not Distance weaving. The Cavern Crawler's reinforced carapace and vibration sensitivity, if confirmed, are also innate. Alpine Lions, if confirmed, sense magical disturbance without weaving.
+Combat blink is that relocation used inside a fight. Blink becomes an available tactical capability rather than only a separate deliberate act. She can evade and counter, move between firing positions, appear beside or behind an opponent, leave close combat, change elevation within her limits, cross a gap, or blink during an ongoing movement. Repeated blinks are demanding. Fatigue reduces range, precision, and frequency. She remains physically vulnerable between relocations.
+
+Distance does not grant physical strength, durability, healing, or immunity. It does not provide an unrestricted escape from every danger. Fatigue makes shimmer less stable, shortens blink range, and raises the concentration required.
+
+A portal is not ordinary travel. A portal is not how the group reaches the cage. Full personal portals, group transportation, and long-distance portal weaving stay beyond Book One. Portal mechanics stay proposals.
+
+Dynamic shimmer, extended relocation, external displacement, passenger blink, aperture, portal archery, and the precise Book One endpoint stay proposals.
+
+Nysera, the Veiled Accord archer, holds this one dimension. Her bio is `domain/anvernish/world/bios/nysera.md`.
+
+Some creatures may have innate magical properties without understanding threads. The Dreadstalker's displacement, if confirmed, is instinctive and limited. It is not Distance weaving. The Cavern Crawler's reinforced carapace and vibration sensitivity, if confirmed, are also innate. Alpine Lions sense magical disturbance without weaving.
 
 Portal limits are open: whether the destination must be known or visited, range, duration, size, how many can pass, whether an anchor is required, whether a binding can prevent a portal, and whether a portal can cross planes.
 
@@ -269,11 +291,11 @@ A binding is a weave that persists within or upon a body, object, creature, loca
 
 Magical weaves can exist within or be bound to physical objects. Some artifacts have extraordinary properties because of their origin, their maker, or the weaves they hold.
 
-The prison containing the demon is a binding. Bindings can deteriorate or fail. Why this prison is failing is open.
+The prison containing the demon is a binding. Bindings can deteriorate or fail. Locked for now: water eroded a crack over the centuries, and the demon exploited it. He is still caged, only stretched and weaker.
 
 The detailed mechanics of creating, sustaining, modifying, and dismantling permanent bindings are deferred.
 
-Yigoryl's staff comes from the heart of the mythic tree of all life. White. Gold inlay. About six feet. About forty pounds. Close to indestructible. It stands against the demon and has an unusual relationship with aberrant weaves. Whether it can change length is open. Its properties do not mean every artifact has a will, an affinity, or a bond with a wielder.
+Yigoryl's staff comes from the heart of the mythic tree of all life. White. Gold inlay. About six feet. About forty pounds. Close to indestructible. It stands against the demon and has an unusual relationship with aberrant weaves. Whether it can change length is open. Its properties do not mean every artifact has a will, an affinity, or a bond with a wielder. Kimmi takes the staff later. That does not erase her earlier combat with sword, shield, and daggers.
 
 ## 16. Bodily enhancement
 
@@ -283,7 +305,9 @@ Kimmi is Vitality. Her body holds two weaves. Meditation is the lasting weave. A
 
 At the panther, Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves her. That awakens Kimmi's inner weave. Kimmi comes back stronger and more rugged.
 
-Open: whether lasting enhancement changes the body's structure; whether greater strength needs greater durability; whether speed and endurance rise with it; whether the lasting weave can be exhausted or disrupted; whether a body can hold more than one internal weave; whether another weaver can repair an internal weave; whether an internal weave can exist apart from the holder's own dimensional access.
+Locked 21 December 2026. Extraordinary physical capabilities were already present before the panther. The awakening is a fundamental change in her ability to develop, strengthen, and sustain those capabilities. Through meditation, practice, and the development of her internal weave, she becomes progressively stronger, more durable, more resistant to impact, cutting, and penetration, more capable of extraordinary loads, and faster at healing. Her skin eventually becomes increasingly difficult to cut. Those developments are progressive. They do not eliminate pain, fatigue, injury, or death. Increasing strength does not require a corresponding increase in physical size.
+
+Open: the precise relationship between her preexisting capabilities and the awakened weave; whether lasting enhancement changes the body's structure; whether speed rises with strength; whether the lasting weave can be exhausted or disrupted; whether a body can hold more than one internal weave; whether another weaver can repair an internal weave; whether an internal weave can exist apart from the holder's own dimensional access.
 
 ## 17. Aberrant weaves and the demon
 
@@ -293,15 +317,17 @@ An external entity can attach itself to a weaver and interfere with existing mag
 
 The venom-like demon is distinct from the demon lord. Neither entity establishes a Demonic dimension.
 
-Open: whether the demon has its own dimensional access; whether it weaves only through the human; whether it can make new weaves on its own; whether corruption is a separate process; whether an aberrant weave can be repaired; whether possession can be reversed without killing the host; whether the demon can live without a host.
+Locked 21 December 2026. Nhaleth weaves only through the host. Corruption is similar to possession. Nhaleth can live without a host, but that is painful and it will soon expire. Reversing possession is a one-off. No one knows the rule.
+
+Open: whether an aberrant weave can be repaired.
 
 ## 18. Ancient powers and projections
 
-The dragon lives in other dimensions and cannot enter this plane in full. It is so powerful it cannot yet be described. Whether it is a god is open.
+The dragon lives in other dimensions and cannot enter this plane in full. It is so powerful it cannot yet be described. Locked 21 December 2026: the dragon is close to a god.
 
 Aurex, Vael, and Solis are a tiny projection of the dragon. They are smaller than a hand, durable, and able to speak. Whether they share one mind is open.
 
-The demon lord lives in other dimensions, stays off the page, and is never met. It is so powerful it cannot yet be described. Whether it is a god is open.
+The demon lord lives in other dimensions, stays off the page, and is never met. It is so powerful it cannot yet be described. Locked 21 December 2026: the demon lord is close to a god. The lord hates the dragon. They know each other.
 
 Ancient powers may assist, teach, empower, and fight alongside people. They do not independently resolve a central conflict, and they do not take away a person's agency.
 
@@ -319,7 +345,7 @@ Formal energy limits and replenishment are deferred.
 
 ## 20. Knowledge and teaching
 
-A school of one-dimension weaving exists. Contemporary weavers may know techniques without knowing their dimensional source.
+The mage school is killed. Contemporary weavers may know techniques without knowing their dimensional source. How weaving is taught is open.
 
 A technique can be learned by instruction, observation, repetition, or experiment. Successful use does not require knowledge of the cosmology.
 
@@ -338,7 +364,7 @@ True, and not common knowledge:
 - More than one dimension exists.
 - Multi-weaving is still possible.
 - A one-dimension weaver can be extraordinarily powerful.
-- The imprisoned master is still alive inside the demon.
+- Aldemar is still alive inside the demon.
 - The ancient prison is a binding.
 
 ## 21. Constraints
@@ -354,8 +380,10 @@ True, and not common knowledge:
 - Kimmi is Vitality.
 - Potency, Scale, Control, Reach, Complexity, and Efficiency and endurance apply to every dimension a weaver uses.
 - Fortune is not Kaelin's.
-- Kaelin has weave-sight and Time to start. Power comes later, from the temple.
-- Distance runs shimmer, then short jumps, then a portal.
+- Kaelin has weave-sight and Time to start. Combat Time is about half a second ahead and shrinks with fatigue. Focused Time can reach up to a few seconds. Power comes later, from the temple. Power imparts, concentrates, and releases extraordinary energy.
+- Time and Power are different dimensions. Each draws from a different place. Both burn Kaelin's available power equally.
+- Kaelin does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open.
+- Distance runs shimmer, then short jumps, then a portal. Shimmer displaces apparent position. Short jumps are blinks and change actual location.
 - Meditation is Kimmi's lasting weave. A costly spend buys a little strength when that weave is gone.
 - A portal is not ordinary travel.
 - The dragon cannot fully enter this plane.
@@ -365,4 +393,4 @@ True, and not common knowledge:
 
 ## 22. Open
 
-The complete dimensional taxonomy. The origin of magic. Whether the dragon or the demon lord is a god. The relationship between dimensions and planes. The origin of dimensional affinity. Whether affinity can be learned. How common weavers are. The difference between holding a weave and being a weaver. Energy limits and replenishment. Binding persistence and failure. Unweaving and repair. Advanced multi-weaving. Counterweaving. How Nature healing and Vitality differ. How the weaving metrics sit against the five weaver attributes. The Power and Force boundary. Fortune. Continuity. Time mechanics. Power beyond a harder hit and a bolt. Healing limits. Portal requirements. The staff's magical structure. The prison's deterioration. The demon's weaving. The lizards' shared mind, or lack of it.
+The complete dimensional taxonomy. The origin of magic. Whether an aberrant weave can be repaired. The relationship between dimensions and planes. The origin of dimensional affinity. Whether affinity can be learned. How common weavers are. The difference between holding a weave and being a weaver. Energy limits and replenishment. Binding persistence and failure. Unweaving and repair. Advanced multi-weaving. Counterweaving. How Nature healing and Vitality differ. How the weaving metrics sit against the five weaver attributes. The Power and Force boundary. Fortune. Continuity. Whether Time shows a fixed or possible future. Healing limits. Portal requirements. The staff's magical structure. The prison's deterioration. Whether an aberrant weave can be repaired. The lizards' shared mind, or lack of it.

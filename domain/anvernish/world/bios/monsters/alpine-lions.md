@@ -30,9 +30,9 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 7. **Magical perception.** Confirm innate sensing without weaving, and set its limits.
 
-8. **Mountains.** The Dagger Mountains are a draft range name. Do Alpine Lions live there, on the prison mountain, or in unnamed high ranges?
+8. **Mountains.** Locked 21 December 2026. They live and guard the original cage at the mountain-top ledge of the Hollow Mountain.
 
-9. **Book One.** The raw block gives Tharion and Vaelora a mountain meeting with Sylvan and her companions. That meeting is not locked. Does it happen in Book One?
+9. **Book One.** When and where the party encounters them waits for scenes and beats. The raw block gives Tharion and Vaelora a mountain meeting with Sylvan and her companions. Those two names are not confirmed.
 
 10. **Kaelin and Kimmi.** The raw block says Kaelen. The locked names are Kaelin and Kimmi.
 
@@ -54,13 +54,13 @@ They are neither inherently good nor evil.
 
 ## 2. Place
 
-They live in remote high mountains: inaccessible cliffs, high plateaus, and peaks.
+They live and guard the original cage at the mountain-top ledge of the Hollow Mountain, in the Ashen Peaks.
 
 They typically live in bonded pairs. Those bonds may last for centuries.
 
 ## 3. History
 
-No Alpine Lion history is locked beyond their long lives and Sylvan's proposed friendships.
+They live and guard the original cage. No further Alpine Lion history is locked beyond their long lives and Sylvan's proposed friendships.
 
 ## 4. Character
 
@@ -96,7 +96,8 @@ They know their mountains. They can sense that something unnatural is stirring. 
 
 ## 9. Constraints
 
-- Alpine Lions are sapient mountain beings, pending confirmation.
+- Alpine Lions are sapient mountain beings.
+- They live and guard the original cage at the mountain-top ledge of the Hollow Mountain.
 - They do not weave as humans weave.
 - Sylvan does not command them.
 - They are not mounts or permanent companions.
@@ -105,7 +106,7 @@ They know their mountains. They can sense that something unnatural is stirring. 
 
 ## 10. Open
 
-Names, including Vaelora beside Vael. Look. Size and weight. Ages. Communication. Perception limits. Which mountains. Book One meeting. Offspring. Whether the demon later breaks their neutrality.
+Names, including Vaelora beside Vael. Look. Size and weight. Ages. Communication. Perception limits. Offspring. Whether the demon later breaks their neutrality. When and where the party encounters them waits for scenes and beats.
 
 ## Tharion
 

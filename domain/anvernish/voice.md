@@ -13,7 +13,7 @@ Draft for review. This file is the source of truth for how Anvernish prose is wr
 
 This file holds writing instruction. World knowledge, character journeys, scene order, and reader knowledge live elsewhere.
 
-This is Draft v0.1. It has not been calibrated against enough actual Anvernish prose.
+This is Draft v0.1. Locked 21 December 2026: it stands until it is calibrated against actual Anvernish prose.
 
 ## Clear up
 
@@ -21,9 +21,9 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 1. **Names.** The raw draft says Kimmy and Kaelen. The locked names are Kimmi and Kaelin. This file uses the locked names.
 
-2. **Calibration.** The covering note says this is a first draft, not a definitive literary voice, because it has not been checked against enough actual prose. Confirm this v0.1 stands until that calibration.
+2. **Calibration.** Decided 21 December 2026. This v0.1 stands until it is calibrated against actual Anvernish prose.
 
-3. **Humor examples.** Kimmi’s exuberance, Kaelin’s temperament, and the archer’s quiet disposition are used as humor sources. Kaelin’s temperament and Kimmi’s deeper personality are still open in their bios. Nysera’s name is pending confirmation.
+3. **Humor examples.** Kimmi’s exuberance, Kaelin’s temperament, and the archer’s quiet disposition are used as humor sources. Kaelin’s temperament and Kimmi’s deeper personality are still open in their bios. Nysera’s name is locked.
 
 4. **World tone.** `domain/anvernish/world/world.md` already says the world feels ancient, expansive, beautiful, dangerous, and mysterious. This file keeps that feeling and adds how the page is written.
 

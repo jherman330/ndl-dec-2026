@@ -40,6 +40,8 @@
         "emotional_change": { "type": "string" },
         "tension_change": { "type": "string" },
         "state_change": { "type": "string" },
+        "reader_change": { "type": "string", "minLength": 1 },
+        "flexibility": { "enum": ["required", "flexible"] },
         "related_beats": { "type": "array", "items": { "type": "string" } },
         "confidence": { "enum": ["observed", "inferred"] },
         "paragraph_start": { "type": "integer", "minimum": 1 },

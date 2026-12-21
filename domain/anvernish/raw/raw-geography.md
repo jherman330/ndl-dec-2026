@@ -827,3 +827,30 @@ These consequences allow the demon's influence to become apparent through interc
 I think this gives us enough geographical foundation to begin planning the book without falling into endless worldbuilding.
 
 The next logical step is to establish **a proper regional map with approximate distances and travel times**. Once we have that, we can start laying out the acts and scenes against an actual physical journey.
+
+## 2. Map locks
+
+Received 21 December 2026. Stored as given.
+
+yes go with thhe must fixes you listed
+
+yes on 9
+yes on 10
+11 lock it
+
+i am fine with the new things being added
+
+do all this
+
+## 3. Remaining geography questions
+
+Received 21 December 2026. Stored as given. The locks from this talk are written in `domain/anvernish/raw/decisions.md`.
+
+Resolve the remaining geography questions as follows:
+
+- The grotto is a feature within Yigoryl's Canyon, not a separate geographic location. Its physical details can wait until scene development.
+- The opening tavern is Kimmi's watch tavern in Highmere. The ordinary-life opening takes place in the agricultural outskirts of Highmere, followed by Kimmi returning from patrol.
+- Reconcile world.md with geography.md. Geography.md owns detailed geographic information.
+- Leave borders, climates, exact travel paths, distances and the lower-cave name open.
+
+Generate the updated map handoff and consider geography sufficiently complete for narrative development.
