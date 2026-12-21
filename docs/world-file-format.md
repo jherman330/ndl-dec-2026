@@ -2,7 +2,7 @@
 
 Template for a rebuilt world file. A section with no lock stays open. Do not invent geography, culture, government, economy, or custom to fill a row.
 
-The world file holds world knowledge: the land, the powers, the peoples, the places, the history, and the rules of the world. Character journeys belong in bios. Scene order and reader knowledge belong in the book files. Writing instructions do not belong in the world file. A later magic file, faction file, bio, or climax file can carry the full treatment.
+The world file holds world knowledge: the land, the powers, the peoples, the places, the history, and the rules of the world. Character journeys belong in bios. Scene order and reader knowledge belong in the book files. Writing instructions do not belong in the world file. For Anvernish they live in `domain/anvernish/voice.md`. A later magic file, faction file, bio, or climax file can carry the full treatment.
 
 | Section | Content |
 |---|---|

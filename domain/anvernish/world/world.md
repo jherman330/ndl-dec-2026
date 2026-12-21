@@ -9,7 +9,7 @@ status: draft
 
 # Avernesh
 
-Draft for review. This file holds world knowledge. Character journeys, scene order, reader knowledge, and writing instructions live elsewhere. The series and the folder are Anvernish. The land is Avernesh. Magic is specified in `domain/anvernish/world/magic-system.md`. Places are specified in `domain/anvernish/world/geography.md`. Factions and authority are specified in `domain/anvernish/world/politics.md`.
+Draft for review. This file holds world knowledge. Character journeys, scene order, reader knowledge, and writing instructions live elsewhere. The series and the folder are Anvernish. The land is Avernesh. Magic is specified in `domain/anvernish/world/magic-system.md`. Places are specified in `domain/anvernish/world/geography.md`. Factions and authority are specified in `domain/anvernish/world/politics.md`. Writing instructions are specified in `domain/anvernish/voice.md`.
 
 ## 1. World Identity
 

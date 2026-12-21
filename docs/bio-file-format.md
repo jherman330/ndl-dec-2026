@@ -4,7 +4,7 @@ Template for a rebuilt character or monster bio. A section with no lock stays op
 
 The machine contract is `schemas/bio.schema.json`. A markdown bio carries that identity in front matter: `id`, `type: bio`, `work`, `name`, `kind`, and `status`. The body follows the sections below.
 
-A bio holds the person: identity, history, motive, relationships, capabilities, limits, and what they know. Scene order and reader knowledge belong in the book files. Magic rules that apply to every weaver belong in the magic file. A bio records how this person uses those rules. Writing instructions do not belong in the bio.
+A bio holds the person: identity, history, motive, relationships, capabilities, limits, and what they know. Scene order and reader knowledge belong in the book files. Magic rules that apply to every weaver belong in the magic file. A bio records how this person uses those rules. Writing instructions do not belong in the bio. For Anvernish they live in `domain/anvernish/voice.md`.
 
 Raw talk stays in `domain/anvernish/raw/`. A rebuilt bio is the working file for that person or creature. Clear up sits at the top until the file is reviewed. Contradictions from raw are listed there so they can be decided.
 
