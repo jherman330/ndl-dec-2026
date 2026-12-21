@@ -41,11 +41,26 @@ artifacts:
   status: draft
   work: domain/anvernish/book1/work
   path: domain/anvernish/raw/raw-politics.md
+- id: domain/anvernish/raw/raw-scenes
+  type: article
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/raw/raw-scenes.md
+- id: domain/anvernish/raw/raw-voice
+  type: article
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/raw/raw-voice.md
 - id: domain/anvernish/raw/raw-woodland
   type: article
   status: draft
   work: domain/anvernish/book1/work
   path: domain/anvernish/raw/raw-woodland.md
+- id: domain/anvernish/voice
+  type: article
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/voice.md
 - id: domain/anvernish/world/bios/kaelin
   type: bio
   status: draft

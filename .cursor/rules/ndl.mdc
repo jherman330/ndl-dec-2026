@@ -16,3 +16,5 @@ Open only the files named by the active skill. Do not load a whole book.
 Do not edit an approved body without setting `status` back to `draft` and listing dependents. Evaluation skills write a new file and do not revise the subject in that run.
 
 `ndl outline` and `ndl index` outputs are generated. Do not hand-edit them.
+
+When writing Anvernish prose, follow `domain/anvernish/voice.md`.

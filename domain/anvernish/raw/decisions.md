@@ -29,6 +29,8 @@ As of 19 December 2026 the real story files are empty. The last drafts live in `
 - `domain/anvernish/raw/raw-woodland.md` — woodland-creature source. The woodland catalog was received 20 December 2026 and stored as given.
 - `domain/anvernish/raw/raw-geography.md` — geography source. The Geography of Avernesh draft was received 20 December 2026 and stored as given. The real geography file is `domain/anvernish/world/geography.md`.
 - `domain/anvernish/raw/raw-politics.md` — politics source. The factions and power-structures draft was received 20 December 2026 and stored as given. The real politics file is `domain/anvernish/world/politics.md`.
+- `domain/anvernish/raw/raw-scenes.md` — scene-brief source. The cold-opener brief was received 21 December 2026 and stored as given. No real scene file has been rebuilt from it.
+- `domain/anvernish/raw/raw-voice.md` — voice source. The narrative-voice draft was received 21 December 2026 and stored as given. The real voice file is `domain/anvernish/voice.md`.
 - `domain/anvernish/raw/archive/world-bible-as-given.md` — the world bible as given on 19 December, including the question that came with it.
 - `domain/anvernish/raw/archive/world-bible-corrections-as-given.md` — the corrections given the same day.
 - `domain/anvernish/raw/archive/from-real/` — verbatim copies of the real files as they stood on 19 December, before those files were emptied.
@@ -46,6 +48,8 @@ The world file holds world knowledge. Character journeys, scene order, reader kn
 20 December 2026. Geography has its own real file, `domain/anvernish/world/geography.md`. The world file keeps a short geography section and points there. The standing draft place names remain the working names until the clearance items in the geography file are decided.
 
 20 December 2026. Politics has its own real file, `domain/anvernish/world/politics.md`. The world file keeps a short factions section and points there. The watch, the school of one-thread weaving, and the Veiled Accord remain the standing institutions until the clearance items in the politics file are decided.
+
+21 December 2026. Voice has its own real file, `domain/anvernish/voice.md`. It holds writing instruction. It is not world knowledge.
 
 ## Locks
 
@@ -139,7 +143,7 @@ The last real drafts of the world, magic, order, climax, spine, bios, and thread
 
 ## Still open
 
-Why Sylvan walks them to the temple. Whether the mountain speaks. The shape of the cage. The unnamed extra fighter at the cage. The distance weaver's name, and when she joins. The school, and whether it stands in Rivencross. The schoolmaster. The watch captain and the three soldiers. The master's personal name. Which of Bulk, Seam, or Oath, if any, is the outer demon. The grotto. The valley. The first field. What Power does past a harder hit and a bolt. Whether Force and Vitality are one thread. How the failing cage disturbs the weave. Why the prison is failing. Kimmi's weave after she is brought back. Continuity and Fortune as the means of the binding. The childhood ages, families, and place. Borders, distances, and climates. Whether the new geography names replace Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains. Faction leaders, army strength, and whether the Circle of Weavers is the school. Whether Aurex, Vael, and Solis share one mind. What the rare lizard boon actually is. Which earlier monster the staff bites.
+Why Sylvan walks them to the temple. Whether the mountain speaks. The shape of the cage. The unnamed extra fighter at the cage. The distance weaver's name, and when she joins. The school, and whether it stands in Rivencross. The schoolmaster. The watch captain and the three soldiers. The master's personal name. Which of Bulk, Seam, or Oath, if any, is the outer demon. The grotto. The valley. The first field. What Power does past a harder hit and a bolt. Whether Force and Vitality are one thread. How the failing cage disturbs the weave. Why the prison is failing. Kimmi's weave after she is brought back. Continuity and Fortune as the means of the binding. The childhood ages, families, and place. Borders, distances, and climates. Whether the new geography names replace Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains. Faction leaders, army strength, and whether the Circle of Weavers is the school. Whether Aurex, Vael, and Solis share one mind. What the rare lizard boon actually is. Which earlier monster the staff bites. Whether the primordial dragon brief replaces the locked cold open.
 
 The climax draft also left open: how the demon puts Kaelin down, the beat of her death relative to the bind, the mechanics of the binding, the words around the nod, and what anyone says after she breathes.
 
@@ -188,6 +192,10 @@ These stay in the raw text. The lock above is the later decision.
 - The politics raw block makes Nysera a field agent and says Kaelen. Her rank is open. The locked names are Kaelin and Kimmi. The distance weaver is not on the spine.
 - The politics raw block proposes Varkesh hordes and a rumored Horde King Kharzug. The Varkesh bio leaves culture and any named individual open. They remain independent of the demon.
 - The politics raw block leaves faction relationships unspecified.
+- The cold-opener brief opens on an unnamed primordial dragon, then ordinary village life, then Kimmi. The locked opening is an unnamed powerful figure in the wood, then the tavern. That lock still stands. The brief is not a lock.
+- The cold-opener brief says the barren rock becomes the world containing Avernesh, and that magic can emerge because primordial beings exist. Whether Avernesh is the world is open. The origin of magic is open. Whether the dragon is a god is open. The locked name is the dragon.
+- The cold-opener brief proposes a village tavern after the opener. The watch lock is a tavern Kimmi owns, after the wood walk. Whether the village tavern is that watch tavern is open.
+- The voice raw draft says Kimmy and Kaelen. The locked names are Kimmi and Kaelin.
 
 ## What was emptied
 
