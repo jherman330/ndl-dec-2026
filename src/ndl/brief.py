@@ -609,6 +609,28 @@ def _temporally_project(entries: list[dict], inventory: dict) -> list[dict]:
             }
         )
         existing += " " + statement.lower()
+    contributions = [
+        section
+        for section in inventory.get("sections") or []
+        if section.get("kind") == "contribution" and section.get("temporal") == "opening"
+    ]
+    for section in contributions:
+        statement = str(section.get("text") or "").strip()
+        if not statement or statement.lower() in existing:
+            continue
+        projected.append(
+            {
+                "kind": "contribution",
+                "text": statement,
+                "sources": [
+                    {
+                        "source_id": section.get("source_id"),
+                        "section_id": section.get("section_id"),
+                    }
+                ],
+            }
+        )
+        existing += " " + statement.lower()
     worldstate = inventory.get("worldstate") or {}
     if worldstate.get("available"):
         for entry in worldstate.get("entries") or []:

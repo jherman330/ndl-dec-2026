@@ -83,6 +83,8 @@ Run `python -m ndl validate` after a pass. Then let the conductor rewrite progre
 
 To start another reference book, add `references/<book>/` with a `work.yaml` and a `source.yaml`, run `outline`, and check the chapter list. An original world goes under `domain/<world>/`, with `raw/`, `world/`, and one folder per book. A markdown file under `domain/` needs YAML front matter with a `type`, or `validate` rejects it.
 
+Original-fiction continuity uses observations as the journal of scene-derived contributions. `python -m ndl enrich` accepts or rejects enrichment items. `python -m ndl supersede --preview` reports the impact of superseding a scene or group. Foundational biographies and world files stay independently authored.
+
 ## Homeland now
 
 `references/homeland/progress.yaml` is the checklist. Chapters 1–29 have scenes, beats, reader fields, bios, and journals. Chapters 1–21 also have heatmaps and chapter evaluations. Chapters 22–29 still need score and challenge. Journeys are drawn: 24 arc threads under `references/homeland/design/threads/`. Eleven bios stay bios, because fewer than two changes were kept. `docs/status.md` is the short status note.

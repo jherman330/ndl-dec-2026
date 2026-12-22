@@ -1,0 +1,199 @@
+id: domain/anvernish/book1/beats/110-tavern
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/110-tavern
+status: draft
+
+beats:
+  - id: domain/anvernish/book1/beats/110-tavern#1
+    order: 1
+    beat_type: arrival
+    action: >
+      Kimmi and the returning soldiers of the watch arrive at
+      a familiar tavern in Highmere following a difficult
+      encounter with the Varkesh.
+
+      They are tired, travel-worn and exhilarated to have
+      survived. Their arrival brings greetings, hoots,
+      hollers and immediate activity from the bartender,
+      who knows Kimmi and the soldiers.
+
+      The tavern is a familiar gathering place for the watch,
+      but Kimmi does not own the establishment.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/110-tavern#2
+    order: 2
+    beat_type: setup
+    action: >
+      Establish the other significant occupants of the room
+      naturally within the tavern activity.
+
+      Commander Aldric Venn is already present near the
+      fireplace, removed from the noise of the celebration.
+      He does not interfere with the festivities. The reader
+      need not hear his name.
+
+      Kaelin, who participated in the same patrol, has arrived
+      ahead of the others and is quietly seated with a drink.
+      He is the fair-haired soldier against the wall. He is
+      not Garrick. Both men have fair hair.
+
+      Brenna is the woman with the glove. Garrick and Torven
+      are the two men at the dice. Their names need not be
+      spoken on the page. Which man occupies which place at
+      the dice table is not established.
+
+      Kaelin remains unnamed to the reader. He is comfortable
+      in his surroundings and does not seek attention.
+      Do not enter his thoughts or describe his abilities.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/110-tavern#3
+    order: 3
+    beat_type: levity
+    action: >
+      The soldiers drink, laugh and recount their recent
+      encounter with the Varkesh.
+
+      They boast about their own exploits, celebrate the
+      accomplishments of their companions, interrupt one
+      another and dispute or embellish accounts of the fight.
+
+      Allow the relief of surviving genuine danger to emerge
+      naturally through their exuberance.
+
+      The novelist may invent appropriate battle anecdotes,
+      incidental soldiers, disagreements and humorous details
+      consistent with established fictional truths.
+    flexibility: flexible
+
+  - id: domain/anvernish/book1/beats/110-tavern#4
+    order: 4
+    beat_type: reveal
+    action: >
+      Kimmi becomes the center of the celebration through
+      her personality, humor and rapport with the soldiers.
+
+      Her troops celebrate her exploits through a bawdy,
+      humorous song or drinking tale. Kimmi participates
+      willingly in the irreverence and gives as good as
+      she receives.
+
+      Her extraordinary physical strength is treated as
+      familiar by the soldiers rather than as a new discovery.
+      Their stories may exaggerate the details of her exploits
+      without making her established capabilities meaningless.
+
+      Establish affection, camaraderie and respect without
+      requiring explicit declarations of loyalty.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/110-tavern#5
+    order: 5
+    beat_type: levity
+    action: >
+      A soldier makes a playful remark questioning whether
+      Kimmi is a man, in reference to her extraordinary
+      strength or exploits.
+
+      Kimmi turns the joke back on him, questioning whether
+      he is a man, and the exchange produces laughter.
+
+      The exchange should feel affectionate, spontaneous
+      and consistent with the established relationships
+      among the soldiers.
+
+      The exact dialogue and surrounding circumstances
+      are left to the novelist.
+    flexibility: flexible
+
+  - id: domain/anvernish/book1/beats/110-tavern#6
+    order: 6
+    beat_type: setup
+    action: >
+      The quiet, fair-haired soldier remains a natural
+      part of the tavern environment without competing
+      with Kimmi for the reader's attention.
+
+      Kimmi may exchange a brief, familiar glance with him.
+      If present, the interaction should feel ordinary
+      rather than announcing a significant relationship.
+
+      Do not name him, explain his history, enter his
+      thoughts or reveal his abilities.
+    flexibility: flexible
+
+  - id: domain/anvernish/book1/beats/110-tavern#7
+    order: 7
+    beat_type: reversal
+    action: >
+      A messenger arrives carrying news of a dangerous
+      incursion at an outpost.
+
+      The arrival introduces a genuine change in the
+      circumstances of the evening. The report indicates
+      that something serious has happened and a military
+      response is required.
+
+      Kimmi and Kaelin recognize the seriousness of the
+      situation immediately.
+    emotional_change: >
+      Exuberance and relaxation give way to alertness,
+      concern and professional readiness.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/110-tavern#8
+    order: 8
+    beat_type: reveal
+    action: >
+      Kimmi responds to the news with immediate professional
+      focus. Her irreverent, celebratory demeanor gives way
+      to the capable military officer beneath it.
+
+      She engages with her superior and the messenger,
+      seeking whatever information is appropriate to the
+      situation.
+
+      Demonstrate her competence through behavior, attention,
+      questions and decisions rather than explaining it
+      to the reader.
+
+      Kaelin also recognizes the change in circumstances
+      and responds with quiet readiness. His response
+      should remain understated.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/110-tavern#9
+    order: 9
+    beat_type: decision
+    action: >
+      Commander Aldric Venn instructs her to respond to the
+      incursion and take four soldiers with her.
+
+      Kimmi selects Brenna, Garrick, and Torven without
+      hesitation. She does not name Kaelin or explain the
+      apparent discrepancy. The reader need not hear the
+      three names.
+
+      She accepts the assignment and prepares to leave.
+      The reader is left to wonder about the fourth soldier.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/110-tavern#10
+    order: 10
+    beat_type: departure
+    action: >
+      Kimmi departs the tavern to undertake the assignment.
+
+      The quiet soldier has also left without drawing
+      significant attention to himself.
+
+      The novelist may indicate his departure indirectly,
+      such as through his now-empty table or abandoned
+      drinking place.
+
+      Do not reveal his destination, identify him as the
+      fourth soldier or depict his preparations with the
+      horses. Those developments belong to the next scene.
+    flexibility: required

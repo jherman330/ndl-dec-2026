@@ -32,6 +32,7 @@ reader_learning:
   - Kimmi and Kaelin share an established working relationship
     characterized by familiarity, trust and mutual respect.
   - Both are capable professionals preparing for a dangerous assignment.
+  - Brenna is one of the soldiers preparing to leave.
 
 reader_wonder:
   - Who is Kaelin beyond being a soldier of the watch?
@@ -45,13 +46,15 @@ reader_withhold:
   - Kaelin's Time weaving abilities.
   - Kaelin's potential as a multi-weaver.
   - The full emotional depth of their relationship.
+  - The names of Garrick and Torven.
 
 beats_id: domain/anvernish/book1/beats/120-outside-tavern
 
 summary: >
-  Kimmi emerges from the tavern with the three soldiers she
-  selected for the assignment. Outside, Kaelin is already
-  preparing the horses.
+  Kimmi emerges from the tavern with Brenna, Garrick, and
+  Torven, the three soldiers she selected for the assignment.
+  Outside, Kaelin is already preparing the horses. The page
+  names Brenna as she laces her boot at the trough.
 
   He greets her with familiar irreverence rather than military
   formality. Kimmi accepts his presence without surprise,
@@ -78,7 +81,16 @@ cast:
       id: domain/anvernish/world/bios/kaelin
       familiarity: personal
       name_known: true
-    - name: the three soldiers Kimmi selected
+    - name: Brenna
+      id: domain/anvernish/world/bios/brenna
+      familiarity: personal
+      name_known: true
+    - name: Garrick
+      id: domain/anvernish/world/bios/garrick
+      familiarity: personal
+      name_known: false
+    - name: Torven
+      id: domain/anvernish/world/bios/torven
       familiarity: personal
       name_known: false
   impacting: []
@@ -86,6 +98,9 @@ dependencies:
   characters:
     - domain/anvernish/world/bios/kimmi
     - domain/anvernish/world/bios/kaelin
+    - domain/anvernish/world/bios/brenna
+    - domain/anvernish/world/bios/garrick
+    - domain/anvernish/world/bios/torven
   locations:
     - highmere
   factions:

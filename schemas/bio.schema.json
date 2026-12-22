@@ -17,7 +17,11 @@
     "abilities": { "type": "array", "items": { "type": "string" } },
     "limitations": { "type": "array", "items": { "type": "string" } },
     "facts": { "type": "array", "items": { "$ref": "#/$defs/claim" } },
-    "interpretations": { "type": "array", "items": { "$ref": "#/$defs/claim" } }
+    "interpretations": { "type": "array", "items": { "$ref": "#/$defs/claim" } },
+    "origin_scene": { "type": "string", "minLength": 1 },
+    "origin_observation": { "type": "string", "minLength": 1 },
+    "origin_contribution": { "type": "string", "minLength": 1 },
+    "scene_derived": { "type": "boolean" }
   },
   "$defs": {
     "claim": {

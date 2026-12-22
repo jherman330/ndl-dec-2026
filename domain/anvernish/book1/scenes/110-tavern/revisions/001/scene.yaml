@@ -1,0 +1,138 @@
+id: domain/anvernish/book1/scenes/110-tavern
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 110
+temporal_scope: book-present
+
+literary_intent: >
+  Introduce Kimmi in her element among the soldiers of the watch.
+  Establish her larger-than-life personality, extraordinary but
+  familiar physical strength, irreverent humor, charisma and
+  genuine bond with her troops.
+
+  Allow the reader to experience the warmth, noise, camaraderie
+  and relief of soldiers celebrating their survival after a
+  dangerous encounter.
+
+  Introduce Kaelin indirectly through his quiet contrast with
+  the celebration, without identifying him or establishing his
+  importance to the story.
+
+  Reveal Kimmi's professional competence through the immediate
+  change in her demeanor when news of a dangerous incursion
+  arrives. Establish the instinctive awareness and readiness
+  shared by Kimmi and Kaelin without explaining their relationship.
+
+  Transition naturally from ordinary military life into the
+  inciting assignment that begins the central adventure.
+
+reader_learning:
+  - Kimmi is charismatic, irreverent, confident and larger than life.
+  - Her troops genuinely enjoy her company and respect her leadership.
+  - Kimmi possesses extraordinary physical strength that is already
+    familiar to the soldiers who serve with her.
+  - The watch regularly faces genuine danger in its duties.
+  - The Varkesh are a dangerous threat familiar to the watch.
+  - Kimmi's exuberance does not diminish her professional competence.
+  - Kimmi recognizes danger and responds decisively when duty calls.
+  - The soldiers have lives, personalities and relationships beyond
+    their military assignments.
+
+reader_wonder:
+  - Who is the quiet, fair-haired soldier seated apart from the celebration?
+  - What has happened at the outpost?
+  - Why does Kimmi name only three soldiers when instructed to take four?
+
+reader_withhold:
+  - The identity of the quiet, fair-haired soldier as Kaelin.
+  - Kaelin's weaving abilities and extraordinary potential.
+  - The depth and history of Kimmi and Kaelin's relationship.
+  - The identity of the fourth soldier Kimmi intends to take.
+  - The names of Brenna, Garrick, Torven, and Commander Aldric Venn.
+  - The underlying cause of the dangerous incursion.
+
+beats_id: domain/anvernish/book1/beats/110-tavern
+
+summary: >
+  Kimmi and her troops arrive at a familiar Highmere tavern
+  following a difficult encounter with the Varkesh. The soldiers
+  celebrate their survival with drinks, exaggerated battle stories,
+  bawdy songs and affectionate insults.
+
+  Kimmi dominates the room through her personality rather than
+  formal authority. Commander Aldric Venn sits near the fireplace,
+  away from the commotion. Kaelin, still unidentified to the reader,
+  has arrived ahead of the others and quietly enjoys a drink.
+  Brenna is the woman with the glove. Garrick and Torven are the
+  two men at the dice.
+
+  A messenger arrives with news of a dangerous incursion at an
+  outpost. Kimmi immediately becomes focused and professional.
+  Aldric Venn orders her to take four soldiers. She selects Brenna,
+  Garrick, and Torven and departs, leaving the identity of the
+  fourth unresolved to the reader.
+
+transition: >
+  Move from the warmth and exuberance of the tavern into the
+  preparations for departure. In the following scene, Kaelin
+  is already outside with the horses, having understood what
+  was required without needing to be asked.
+
+cast:
+  appearing:
+    - name: Kimmi
+      id: domain/anvernish/world/bios/kimmi
+      familiarity: personal
+      name_known: true
+    - name: Kaelin
+      id: domain/anvernish/world/bios/kaelin
+      familiarity: personal
+      name_known: true
+    - name: Aldric Venn
+      id: domain/anvernish/world/bios/aldric-venn
+      familiarity: personal
+      name_known: false
+    - name: Brenna
+      id: domain/anvernish/world/bios/brenna
+      familiarity: personal
+      name_known: false
+    - name: Garrick
+      id: domain/anvernish/world/bios/garrick
+      familiarity: personal
+      name_known: false
+    - name: Torven
+      id: domain/anvernish/world/bios/torven
+      familiarity: personal
+      name_known: false
+    - name: the bartender
+      familiarity: personal
+      name_known: false
+    - name: the messenger
+      familiarity: sight
+      name_known: false
+    - name: unnamed watch soldiers
+      familiarity: personal
+      name_known: false
+  impacting:
+    - name: Varkesh
+      id: domain/anvernish/world/bios/monsters/varkesh
+      familiarity: reputation
+      name_known: true
+      reason: The soldiers have just survived an encounter with the Varkesh, and that threat shapes the celebration and the later assignment.
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/kaelin
+    - domain/anvernish/world/bios/aldric-venn
+    - domain/anvernish/world/bios/brenna
+    - domain/anvernish/world/bios/garrick
+    - domain/anvernish/world/bios/torven
+  locations:
+    - highmere
+  factions:
+    - watch
+  entities:
+    - domain/anvernish/world/bios/monsters/varkesh
+  artifacts: []

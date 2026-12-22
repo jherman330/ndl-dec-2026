@@ -409,6 +409,15 @@ def _apply_changes(
         )
         if identity is None:
             continue
+        if change.get("support") == "repeat" and identity not in current:
+            result["excluded"].append(
+                {
+                    "scene_id": scene_id,
+                    "index": index,
+                    "reason": "repeat does not independently establish a condition",
+                }
+            )
+            continue
         prior = current.get(identity)
         before = change.get("before")
         if isinstance(before, str) and prior and prior.get("fact") and before.strip() != str(prior.get("fact")).strip():
@@ -429,6 +438,22 @@ def _apply_changes(
                 )
                 continue
         resolved = _resolved_entry(change, source=source, origin=scene_id, subject=identity[0])
+        resolved["observation_id"] = scene_id.replace("/scenes/", "/observations/")
+        resolved["prose_hash"] = record.get("prose_hash")
+        observation_path = None
+        try:
+            from ndl.observe import current_observation_path
+
+            observation_path = current_observation_path(scene_id, root=root)
+        except Exception:
+            observation_path = None
+        if observation_path and observation_path.is_file():
+            try:
+                observed = load_document(observation_path)
+            except (OSError, ValueError):
+                observed = None
+            if isinstance(observed, dict) and isinstance(observed.get("revision"), int):
+                resolved["observation_revision"] = observed["revision"]
         if effect == "end":
             resolved["presence"] = "ended"
             resolved["fact"] = change.get("fact") or (prior.get("fact") if prior else "")
@@ -475,7 +500,7 @@ def _keyed_identity(
 
 def _resolved_entry(entry: dict, *, source: str | None, origin: str, subject: str) -> dict:
     presence = entry.get("presence") or "known"
-    return {
+    resolved = {
         "subject": subject,
         "dimension": entry.get("dimension"),
         "key": entry.get("key"),
@@ -489,6 +514,15 @@ def _resolved_entry(entry: dict, *, source: str | None, origin: str, subject: st
         "source": source,
         "origin": origin,
     }
+    if entry.get("support"):
+        resolved["support"] = entry.get("support")
+    if entry.get("depends_on"):
+        resolved["depends_on"] = list(entry.get("depends_on") or [])
+    if entry.get("claim_id"):
+        resolved["claim_id"] = entry.get("claim_id")
+    if entry.get("id"):
+        resolved["change_id"] = entry.get("id")
+    return resolved
 
 
 def _scene_record_error(record: dict, scene_id: str, scope: str, work: str, root: Path) -> str | None:

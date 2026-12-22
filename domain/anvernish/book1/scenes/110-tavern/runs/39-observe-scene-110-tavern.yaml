@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/runs/39-observe-scene-110-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/110-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/110-tavern
+  - domain/anvernish/book1/worldstate/initial
+  - domain/anvernish/book1/observations/100-ordinary-life
+outputs:
+  - domain/anvernish/book1/observations/110-tavern
+  - domain/anvernish/book1/worldstate/110-tavern
+prompt: Observer brief assembled with --include-draft because the ordinary-life observation remains unapproved. Book-present scope used. Observation stored as draft. Worldstate derived from the observation. Prose was not revised. Observation was not approved. Enrichment was not accepted.
+next_action: Author review of the tavern observation. Do not approve until the author asks.

@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
+from ndl.history import archive_prose
 from ndl.repo import repo_root, split_front_matter, split_raw_front_matter
 from ndl.resolve import ResolveError, normalize_prose, prose_path, prose_word_count, read_scene, scene_layout
 
@@ -29,6 +30,8 @@ def replace_scene_prose(
         raise ValueError("prose is empty")
     word_count = prose_word_count(body)
     if layout == "scene-centric":
+        if destination.is_file() and destination.read_text(encoding="utf-8").strip():
+            archive_prose(scene_id, root=root)
         destination.write_text(body + "\n", encoding="utf-8")
         return {
             "scene_id": scene_id,

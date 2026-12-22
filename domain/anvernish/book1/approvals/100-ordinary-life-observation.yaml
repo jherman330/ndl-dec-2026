@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/100-ordinary-life-observation
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-22T21:39:48+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/observations/100-ordinary-life
+- domain/anvernish/book1/worldstate/100-ordinary-life
+hashes:
+  prose: e638716433b5f0b83d3744ece4045f4c4199201cad05de03b5477769abfec293
+  observation: f4b5b5247b835c37b1aeb661cf7ce51ed98f48f5dd9af18d987bb192d051e5eb
+notes: Observation approved for domain/anvernish/book1/scenes/100-ordinary-life. Derived worldstate follows this observation and was not approved independently.

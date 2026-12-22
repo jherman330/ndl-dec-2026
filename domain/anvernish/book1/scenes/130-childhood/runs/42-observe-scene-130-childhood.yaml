@@ -1,0 +1,17 @@
+id: domain/anvernish/book1/runs/42-observe-scene-130-childhood
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/130-childhood
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/130-childhood
+  - domain/anvernish/book1/worldstate/initial
+  - domain/anvernish/world/bios/kimmi
+  - domain/anvernish/world/bios/kaelin
+  - docs/decisions/0038-childhood-place-and-varkesh.md
+outputs:
+  - domain/anvernish/book1/observations/130-childhood
+  - domain/anvernish/book1/worldstate/130-childhood
+prompt: Author clarification applied. Both families are killed in the childhood attack. The revised observation records that objective truth separately from character knowledge and reader revelation. Previous observation archived. Prose was not revised. Observation was not approved in this run. Enrichment was not accepted.
+next_action: Approve the childhood observation if it complies with the author clarifications.

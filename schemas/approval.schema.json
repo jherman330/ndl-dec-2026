@@ -13,6 +13,8 @@
     "decision": { "enum": ["approved", "rejected"] },
     "artifact_ids": { "type": "array", "minItems": 1, "items": { "type": "string" } },
     "hashes": { "type": "object", "additionalProperties": { "type": "string" } },
-    "notes": { "type": "string" }
+    "notes": { "type": "string" },
+    "revision": { "type": "integer", "minimum": 1 },
+    "historical": { "type": "boolean" }
   }
 }

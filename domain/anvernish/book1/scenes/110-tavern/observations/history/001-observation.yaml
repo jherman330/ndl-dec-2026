@@ -1,0 +1,329 @@
+id: domain/anvernish/book1/observations/history/110-tavern-001
+type: narrative-observation
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/110-tavern
+status: superseded
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/110-tavern/prose.md
+prose_hash: 2717d1bbfc215aac0839994bbaa73ef40e0d643760be9eb9cacfe1ce5a502ae3
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: true
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/100-ordinary-life
+events:
+- id: tavern-arrival
+  summary: Kimmi and a watchman come through the tavern door together after he kisses her shield boss.
+  basis: explicit
+  evidence:
+  - excerpt: The man in the doorway kissed her square on the shield boss
+    basis: explicit
+  - excerpt: the two of them came through the door together
+    basis: explicit
+- id: ditch-fight-recounted
+  summary: Soldiers recount a ditch fight with Varkesh. Kimmi remembers a dry clucking call and a silent Varkesh in the water.
+  basis: explicit
+  evidence:
+  - excerpt: The Varkesh in the water hadn’t made a sound.
+    basis: explicit
+  - excerpt: a dry clucking sound that might have come from a bird settling to roost
+    basis: explicit
+- id: kimmi-pulled-big-man
+  summary: Kimmi says she got the big watchman out by taking hold of his belt and pulling.
+  basis: explicit
+  evidence:
+  - excerpt: I got hold of your belt and pulled.
+    basis: explicit
+- id: bench-lift
+  summary: Kimmi lifts the bench with the big watchman still sitting on it so a needle can be recovered.
+  basis: explicit
+  evidence:
+  - excerpt: She hooked one hand under the end of the bench and raised it with him still on it.
+    basis: explicit
+- id: fair-haired-soldier-present
+  summary: A fair-haired soldier sits apart, turns a nick in his cup, and is not named on the page.
+  basis: explicit
+  evidence:
+  - excerpt: Against the wall, a fair-haired soldier sat with his head down over a drink.
+    basis: explicit
+  - excerpt: he turned the nick in the rim away from his lip, as he did every time.
+    basis: explicit
+- id: dispatch-arrives
+  summary: A rider brings a dispatch. Creatures came out of the wood two nights running; children were put in a storehouse.
+  basis: explicit
+  evidence:
+  - excerpt: they’d come out of the wood two nights running.
+    basis: explicit
+  - excerpt: The storehouse. That’s where they’d put the children.
+    basis: explicit
+- id: take-four-name-three
+  summary: The commander orders Kimmi to the outpost and to take four. She names three soldiers.
+  basis: explicit
+  evidence:
+  - excerpt: Get to the outpost. Find out what’s still standing and hold it if you can. Take four.
+    basis: explicit
+  - excerpt: “You,” Kimmi said to the woman with the glove. “And you two at the dice.”
+    basis: explicit
+- id: shield-exchanged
+  summary: Kimmi’s shield strap breaks. She takes a sound shield and leaves the broken strap with hers.
+  basis: explicit
+  evidence:
+  - excerpt: the lower one came away in her hand.
+    basis: explicit
+  - excerpt: She exchanged the shield for a sound one and hung the broken strap over the peg with hers.
+    basis: explicit
+- id: kimmi-leaves-tavern
+  summary: Kimmi leaves the tavern. The fair-haired soldier’s chair is pushed in and his cup is half full.
+  basis: explicit
+  evidence:
+  - excerpt: She opened the door and went out.
+    basis: explicit
+  - excerpt: the good chair stood pushed in, the cup with the nick in it half full.
+    basis: explicit
+worldstate_changes:
+- id: kimmi-location-tavern
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  before: Kimmi is with the watch on the agricultural outskirts, moving toward Highmere.
+  fact: Kimmi is at the watch tavern in Highmere, then leaves through the tavern door.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/110-tavern
+  reused_identity: true
+  evidence:
+  - excerpt: the two of them came through the door together
+    basis: explicit
+  - excerpt: She opened the door and went out.
+    basis: explicit
+- id: watch-at-tavern
+  subject: the-watch
+  dimension: location
+  key: current
+  before: The watch is returning toward Highmere along the cart road, grey with dried mud from somewhere the local farmers do not recognize.
+  fact: The returning watch is gathered at the tavern in Highmere.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/110-tavern
+  reused_identity: true
+  evidence:
+  - excerpt: the two of them came through the door together to a roar that shook dust out of the rafters.
+    basis: explicit
+- id: kimmi-shield-exchanged
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: shield
+  before: Kimmi fights with a shield.
+  fact: Kimmi has exchanged her broken-strap shield for a sound shield. The broken strap hangs over the peg with her former shield.
+  effect: change
+  duration: temporary
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/110-tavern
+  reused_identity: true
+  evidence:
+  - excerpt: She exchanged the shield for a sound one and hung the broken strap over the peg with hers.
+    basis: explicit
+- id: outpost-assignment
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  fact: Kimmi is ordered to get to the outpost, find out what is still standing, and hold it if she can.
+  effect: establish
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/110-tavern
+  evidence:
+  - excerpt: Get to the outpost. Find out what’s still standing and hold it if you can. Take four.
+    basis: explicit
+immediate_continuity:
+- id: three-named-fourth-open
+  summary: Kimmi has named three soldiers. The commander said take four. The fourth is not named in this scene.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: Take four.
+    basis: explicit
+  - excerpt: “You,” Kimmi said to the woman with the glove. “And you two at the dice.”
+    basis: explicit
+- id: fair-haired-already-gone
+  summary: When Kimmi leaves, the fair-haired soldier’s chair is empty and his cup is half full.
+  duration: immediate
+  evidence:
+  - excerpt: the good chair stood pushed in, the cup with the nick in it half full.
+    basis: explicit
+- id: mud-still-in-hair
+  summary: Kimmi still has dried mud in her hair from the return.
+  duration: temporary
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: Her short black hair was stiff where the mud had dried in it.
+    basis: explicit
+new_facts:
+- id: varkesh-water-silence
+  statement: In the recounted ditch fight, the Varkesh in the water made no sound. A dry clucking call came from across the ditch.
+  basis: explicit
+  proposed_destination: domain/anvernish/world/bios/monsters/varkesh
+  evidence:
+  - excerpt: The Varkesh in the water hadn’t made a sound.
+    basis: explicit
+  - excerpt: a dry clucking sound that might have come from a bird settling to roost
+    basis: explicit
+character_knowledge:
+- id: kimmi-knows-dispatch
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi knows the relay report that creatures came out of the wood two nights running and that children were put in a storehouse.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: What did you see?
+    basis: explicit
+  - excerpt: The storehouse. That’s where they’d put the children.
+    basis: explicit
+- id: kimmi-remembers-varkesh
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi remembers the ditch fight, including the silent Varkesh in the water and the call from the far bank.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: Kimmi remembered the call from across the ditch
+    basis: explicit
+reader_revelations:
+- id: tavern-celebration
+  statement: The reader sees the watch celebrating survival after a dangerous encounter.
+  basis: explicit
+  evidence:
+  - excerpt: Somebody started a song about the moon coming out over the ditch.
+    basis: explicit
+- id: assignment-to-outpost
+  statement: The reader learns the watch is being sent to an outpost after attacks from the wood.
+  basis: explicit
+  evidence:
+  - excerpt: Get to the outpost. Find out what’s still standing and hold it if you can.
+    basis: explicit
+unresolved:
+- id: fourth-soldier
+  question: The commander said take four. Kimmi named three. The fourth is not named in this scene.
+  evidence:
+  - excerpt: Take four.
+    basis: unresolved
+  - excerpt: “You,” Kimmi said to the woman with the glove. “And you two at the dice.”
+    basis: unresolved
+- id: fair-haired-identity
+  question: The fair-haired soldier is not named. The page does not establish that he is Kaelin.
+  evidence:
+  - excerpt: Against the wall, a fair-haired soldier sat with his head down over a drink.
+    basis: unresolved
+- id: borrowed-kit-after-return
+  question: The tavern page does not show whether Kimmi still carries the borrowed pack and shield from the road.
+  evidence:
+  - excerpt: Kimmi took her shield from beside the door.
+    basis: unresolved
+- id: storehouse-water
+  question: Whether there is water in the storehouse is not established. The rider does not know.
+  evidence:
+  - excerpt: Is there water inside?
+    basis: unresolved
+  - excerpt: The rider looked at her blankly.
+    basis: unresolved
+- id: outpost-name
+  question: The outpost is not named on the page.
+  evidence:
+  - excerpt: Get to the outpost.
+    basis: unresolved
+conflicts: []
+reconciliations:
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  disposition: changed
+- subject: the-watch
+  dimension: location
+  key: current
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: shield
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: borrowed-kit
+  disposition: uncertain
+  notes: The tavern page does not show the borrowed kit being kept or returned.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: role
+  key: watch-captain
+  disposition: remains
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: capabilities
+  key: physical-strength
+  disposition: no_recorded_update
+  notes: Lifting the occupied bench is consistent with established strength.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-partnership
+  disposition: no_recorded_update
+  notes: The fair-haired soldier is not named. That does not change the established partnership.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: affiliation
+  key: watch
+  disposition: no_recorded_update
+- subject: domain/anvernish/world/world
+  dimension: ecology
+  key: flight-of-life
+  disposition: remains
+  notes: The dispatch reports creatures coming out of the wood. That is consistent with the recorded flight toward settlements.
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates:
+  - id: commander-unnamed
+    summary: Kimmi’s commander appears, unnamed, with a bad leg, and gives the outpost order.
+    basis: explicit
+    evidence:
+    - excerpt: By the hearth her commander sat with his bad leg stretched toward the fire
+      basis: explicit
+  - id: bartender-unnamed
+    summary: The tavern bartender is a familiar unnamed presence and asks after his good knife.
+    basis: explicit
+    evidence:
+    - excerpt: That one’s for whoever brought my good knife home.
+      basis: explicit
+  - id: glove-woman-unnamed
+    summary: The woman with the glove is one of the three Kimmi names for the ride.
+    basis: explicit
+    evidence:
+    - excerpt: “You,” Kimmi said to the woman with the glove.
+      basis: explicit
+  character_information:
+  - id: commander-bad-leg
+    summary: Kimmi’s commander has a bad leg.
+    basis: explicit
+    evidence:
+    - excerpt: her commander sat with his bad leg stretched toward the fire
+      basis: explicit
+  proposed_canon:
+  - id: watch-tavern-gathering
+    summary: The watch gathers at this tavern after coming in. The page does not say Kimmi owns it.
+    basis: inferred
+    proposed_destination: domain/anvernish/world/geography
+    evidence:
+    - excerpt: the two of them came through the door together to a roar that shook dust out of the rafters.
+      basis: inferred
+notes: Draft observation for author review. Prior book-present state includes the unapproved ordinary-life observation and is not authoritative. The fair-haired soldier is not identified as Kaelin on this page. No observation is approved. No enrichment is accepted.
+freshness: historical
+revision: 1

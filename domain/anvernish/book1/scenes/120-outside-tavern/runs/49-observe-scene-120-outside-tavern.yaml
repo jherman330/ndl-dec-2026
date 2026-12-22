@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/runs/49-observe-scene-120-outside-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/120-outside-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+  - domain/anvernish/book1/observations/110-tavern
+  - domain/anvernish/world/geography
+outputs:
+  - domain/anvernish/book1/observations/120-outside-tavern
+  - domain/anvernish/book1/worldstate/120-outside-tavern
+prompt: Naming-pass reconciliation after the authorized Brenna substitution. The page now names Brenna and Kaelin. Garrick and Torven remain unnamed. The existing “three men” line is preserved for later manuscript review. Previous observation archived. Enrichment was not accepted.
+next_action: Author review of the reconciled outside-tavern observation.

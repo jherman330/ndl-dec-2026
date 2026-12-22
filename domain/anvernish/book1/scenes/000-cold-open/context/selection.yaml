@@ -1,4 +1,4 @@
-input_hash: 8ccc23325f1e9a4a2c5560fd87ba7b059d5d8cb9ccc1d200a3439c00a8fa42a9
+input_hash: 40a2d08d3024746a538033788f15edf43a1883b2a9e5b9689a5bf232d696a3ec
 inventory_includes: []
 requested_sources: []
 selected:
@@ -223,7 +223,7 @@ temporal_limitations:
 - The standing plane limitation is that the dragon cannot come into this plane in full. The sources do not specify how that limitation applies during this primordial passage through emerging realities.
 - Proposed ages, including a Primordial age, are scaffolding and not locked history.
 - The sources establish that the planet is barren. They do not establish further physical detail of the rock at this moment.
-notes: Refreshed after approval of initial worldstate. Opening conditions for this scene's temporal scope are included. Familiarity is projected from the declared cast.
+notes: Refreshed after supporting-cast canon and initial worldstate reapproval. This primordial opening does not use Watch identities.
 scene_id: domain/anvernish/book1/scenes/000-cold-open
 work: domain/anvernish/book1/work
 type: context-selection

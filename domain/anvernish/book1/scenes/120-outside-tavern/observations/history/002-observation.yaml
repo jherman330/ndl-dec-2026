@@ -1,0 +1,246 @@
+id: domain/anvernish/book1/observations/history/120-outside-tavern-002
+type: narrative-observation
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/120-outside-tavern
+status: superseded
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/120-outside-tavern/prose.md
+prose_hash: 95c4a017cef2ab56a2cb74a938550bde409fb384441aa1f2fd68d1401d20ebc0
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: true
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/110-tavern
+events:
+- id: three-come-out
+  summary: Kimmi holds the tavern door while the three she called come out.
+  basis: explicit
+  evidence:
+  - excerpt: Kimmi held the tavern door while the three she’d called by name came out.
+    basis: explicit
+- id: kaelin-at-horses
+  summary: The fair-haired soldier from the tavern is already at the hitch rail. Kimmi then names him Kaelin.
+  basis: explicit
+  evidence:
+  - excerpt: The fair-haired soldier from the tavern stood at the hitch rail, drawing a girth snug.
+    basis: explicit
+  - excerpt: “Kaelin,” Kimmi said. “Did he give a number?”
+    basis: explicit
+- id: no-number
+  summary: Neither Kimmi nor Kaelin heard the messenger give a number.
+  basis: explicit
+  evidence:
+  - excerpt: “No.”
+    basis: explicit
+  - excerpt: I was listening for one too
+    basis: explicit
+- id: hear-out-travelers
+  summary: Kimmi orders that anyone coming from the outpost be heard out. Kaelin will take the other side of the road.
+  basis: explicit
+  evidence:
+  - excerpt: If we meet anyone coming from the outpost, we hear them out
+    basis: explicit
+  - excerpt: I’ll take the other side of the road.
+    basis: explicit
+- id: bread-shared
+  summary: Kimmi offers bread. Kaelin takes the smaller piece. Neither looks down.
+  basis: explicit
+  evidence:
+  - excerpt: She broke the bread and held a piece out to him. He took the smaller one from her other hand.
+    basis: explicit
+- id: fourth-confirmed
+  summary: A soldier asks whether anyone else is coming. The party is Kimmi, Kaelin, and the three she named.
+  basis: explicit
+  evidence:
+  - excerpt: Nobody else coming, then?
+    basis: explicit
+  - excerpt: Close enough to hear me,” she said to the three.
+    basis: explicit
+- id: party-faces-dark
+  summary: The five ride to the mouth of the yard and face the dark, Kimmi and Kaelin shoulder to shoulder.
+  basis: explicit
+  evidence:
+  - excerpt: At the mouth of the yard they drew up shoulder to shoulder, their horses facing the dark.
+    basis: explicit
+worldstate_changes:
+- id: kimmi-location-leaving
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  before: Kimmi is at the watch tavern in Highmere, then leaves through the tavern door.
+  fact: Kimmi is mounted with the chosen party at the mouth of the tavern yard, facing the dark, leaving for Stonehollow.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: inferred
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+  - domain/anvernish/world/geography
+  reused_identity: true
+  evidence:
+  - excerpt: She untied her gray and swung up
+    basis: explicit
+  - excerpt: their horses facing the dark.
+    basis: explicit
+- id: party-assembled
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  before: Kimmi is ordered to get to Stonehollow, find out what is still standing, and hold it if she can. The page calls the destination the outpost and does not name Stonehollow.
+  fact: Kimmi is leaving with Kaelin and the three she named, under orders to reach Stonehollow and hear out anyone coming from it. The page still calls the destination the outpost.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: inferred
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+  - domain/anvernish/world/geography
+  reused_identity: true
+  evidence:
+  - excerpt: If we meet anyone coming from the outpost, we hear them out
+    basis: explicit
+  - excerpt: Close enough to hear me,” she said to the three.
+    basis: explicit
+immediate_continuity:
+- id: five-riders
+  summary: Five horses stood at the rail. The party leaving is Kimmi, Kaelin, and three soldiers.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: Five horses stood along the rail
+    basis: explicit
+  - excerpt: Close enough to hear me,” she said to the three.
+    basis: explicit
+- id: kaelin-other-side
+  summary: Kaelin will take the other side of the road so travelers see a watch coat either way.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kaelin
+  evidence:
+  - excerpt: I’ll take the other side of the road. They’ll see a watch coat either way.
+    basis: explicit
+- id: messenger-horse-spent
+  summary: The messenger’s horse stands bare-backed, sweat dried in white scallops.
+  duration: temporary
+  evidence:
+  - excerpt: At the far end of the rail stood the messenger’s horse, bare-backed now.
+    basis: explicit
+new_facts: []
+character_knowledge:
+- id: kimmi-kaelin-no-number
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi knows that Kaelin also did not hear the messenger give a number.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: Did he give a number?
+    basis: explicit
+  - excerpt: I was listening for one too
+    basis: explicit
+- id: kaelin-knows-no-number
+  character: domain/anvernish/world/bios/kaelin
+  claim: Kaelin knows the messenger did not give a number, and he was listening for one.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: I was listening for one too
+    basis: explicit
+reader_revelations:
+- id: kaelin-named
+  statement: The reader is given Kaelin’s name and sees him already waiting with the horses. The page identifies him as the fair-haired soldier from the tavern.
+  basis: explicit
+  evidence:
+  - excerpt: The fair-haired soldier from the tavern stood at the hitch rail
+    basis: explicit
+  - excerpt: “Kaelin,” Kimmi said.
+    basis: explicit
+- id: partnership-without-explanation
+  statement: The reader sees Kimmi and Kaelin coordinate without looking down or needing the arrangement explained.
+  basis: explicit
+  evidence:
+  - excerpt: He took the smaller one from her other hand. Neither of them looked down.
+    basis: explicit
+  - excerpt: Kaelin brought his mare level with the gray, leaving Kimmi room to turn without looking back to see if she needed it.
+    basis: explicit
+- id: destination-unnamed-on-page
+  statement: The reader is still told only that the party is going toward the outpost. The page does not name Stonehollow.
+  basis: explicit
+  evidence:
+  - excerpt: anyone coming from the outpost
+    basis: explicit
+unresolved:
+- id: outpost-number
+  question: How many attackers or survivors are at Stonehollow is not established. The messenger gave no number.
+  evidence:
+  - excerpt: Did he give a number?
+    basis: unresolved
+  - excerpt: “No.”
+    basis: unresolved
+conflicts: []
+reconciliations:
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: shield
+  disposition: no_recorded_update
+  notes: The page does not revisit the exchanged shield.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: borrowed-kit
+  disposition: no_recorded_update
+  notes: This page does not show the borrowed pack and shield. That omitted detail may remain unspecified unless it becomes narratively consequential.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-partnership
+  disposition: remains
+  notes: The page shows easy coordination. It does not change the established partnership into a new kind of bond.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-romance
+  disposition: no_recorded_update
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: affiliation
+  key: watch
+  disposition: remains
+- subject: the-watch
+  dimension: location
+  key: current
+  disposition: no_recorded_update
+  notes: The chosen party leaves the tavern yard. The rest of the watch is not followed. That remaining activity may stay unspecified unless it becomes narratively consequential.
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates:
+  - id: three-soldiers-unnamed
+    summary: The three soldiers Kimmi named remain unnamed on this page, including the woman with the split lip.
+    basis: explicit
+    evidence:
+    - excerpt: the three she’d called by name came out.
+      basis: explicit
+    - excerpt: The woman with the split lip put a boot up on the trough
+      basis: explicit
+  character_information:
+  - id: kaelin-fair-haired
+    summary: The fair-haired soldier from the tavern is Kaelin. This identification applies to the tavern soldier, not automatically to every fair-haired soldier in earlier scenes.
+    subject: domain/anvernish/world/bios/kaelin
+    basis: explicit
+    support: confirm
+    claim_id: kaelin-identity
+    evidence:
+    - excerpt: The fair-haired soldier from the tavern stood at the hitch rail
+      basis: explicit
+    - excerpt: “Kaelin,” Kimmi said.
+      basis: explicit
+  proposed_canon: []
+notes: Draft observation for author review. Prior state includes unapproved ordinary-life and tavern observations and is not authoritative. The destination is Stonehollow. The page does not name it. Kaelin is the fair-haired soldier from the tavern. This page does not identify the ordinary-life soldier who caught Kimmi’s belt. Borrowed kit, messenger identity, and the remaining watch may stay unspecified unless they become narratively consequential. No observation is approved. No enrichment is accepted.
+freshness: historical
+revision: 2

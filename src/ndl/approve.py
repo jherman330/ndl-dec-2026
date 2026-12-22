@@ -13,6 +13,7 @@ from pathlib import Path
 
 import yaml
 
+from ndl.history import archive_approval
 from ndl.repo import load_document, posix_rel, repo_root
 from ndl.resolve import prose_hash, read_prose, read_scene, resolve, resolve_optional
 from ndl.worldstate import scene_prose_hash
@@ -325,6 +326,8 @@ def _write_approval(
 ) -> None:
     destination = root / f"{approval_id}.yaml"
     destination.parent.mkdir(parents=True, exist_ok=True)
+    if destination.is_file():
+        archive_approval(approval_id, root=root)
     record = {
         "id": approval_id,
         "type": "approval",

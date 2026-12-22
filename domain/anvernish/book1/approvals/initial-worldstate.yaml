@@ -2,10 +2,10 @@ id: domain/anvernish/book1/approvals/initial-worldstate
 type: approval
 work: domain/anvernish/book1/work
 reviewer: author
-decided_at: '2026-12-22T20:42:40+00:00'
+decided_at: '2026-12-22T21:39:45+00:00'
 decision: approved
 artifact_ids:
 - domain/anvernish/book1/worldstate/initial
 hashes:
-  worldstate: 9b277027a1fe0424ddf9d8b98f846661b3015b7170e52b66ebe4ce4fb375af07
-notes: Author accepted the initial worldstate across primordial, childhood, and book-present, with the recorded refinements.
+  worldstate: 4591c6dcd651a7ff7fefc85aea6639f50fca6d3f62a7a8dbaeb3d6d182ed4724
+notes: Initial worldstate approved.

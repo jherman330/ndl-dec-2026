@@ -1,0 +1,144 @@
+id: domain/anvernish/book1/heatmaps/110-tavern
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/110-tavern
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+
+scores:
+  - dimension: pacing
+    value: 5
+    rationale: >
+      Allow the tavern celebration, characterization and
+      camaraderie sufficient room to develop naturally.
+      Increase narrative momentum when the messenger arrives.
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+
+  - dimension: action_intensity
+    value: 2
+    rationale: >
+      The scene contains lively physical activity and
+      accounts of recent combat, but no significant
+      present-time combat.
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+
+  - dimension: dramatic_tension
+    value: 5
+    rationale: >
+      Begin with relaxed celebration and minimal immediate
+      tension. Introduce a pronounced change when the
+      messenger brings news of the incursion.
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+
+  - dimension: emotional_intensity
+    value: 5
+    rationale: >
+      Express exhilaration, relief, affection and belonging
+      among soldiers who have survived danger. Transition
+      into genuine concern and professional resolve.
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+
+  - dimension: character_development
+    value: 2
+    rationale: >
+      The scene primarily establishes existing personalities,
+      relationships and capabilities rather than producing
+      significant internal character transformation.
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+
+  - dimension: character_revelation
+    value: 9
+    rationale: >
+      Establish Kimmi's larger-than-life personality,
+      charisma, humor, extraordinary strength, rapport
+      with her soldiers and professional competence.
+
+      Introduce Kaelin indirectly through his contrasting
+      temperament and understated response to danger.
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+
+  - dimension: worldbuilding
+    value: 6
+    rationale: >
+      Develop the lived culture of the watch, the tavern,
+      military hierarchy and the recurring threat of the
+      Varkesh through behavior, conversation, storytelling
+      and incidental environmental details.
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+
+  - dimension: mystery_and_intrigue
+    value: 5
+    rationale: >
+      Introduce curiosity about the quiet soldier, the
+      dangerous incursion and the identity of the fourth
+      soldier without artificially emphasizing their mystery.
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+
+  - dimension: stakes
+    value: 5
+    rationale: >
+      Establish the genuine danger inherent in the soldiers'
+      ordinary duties and introduce a new threat requiring
+      an immediate military response.
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: medium
+
+  - dimension: humor_and_levity
+    value: 8
+    rationale: >
+      Humor is central to the tavern celebration and Kimmi's
+      characterization. Encourage bawdy songs, affectionate
+      insults, exaggerated stories and spontaneous banter.
+
+      Allow the humor to diminish naturally when the
+      seriousness of the new assignment becomes apparent.
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+
+  - dimension: narrative_progression
+    value: 7
+    rationale: >
+      Transition from the introductory depiction of ordinary
+      military life into the assignment that initiates the
+      central adventure.
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+
+  - dimension: wonder_and_awe
+    value: 2
+    rationale: >
+      Kimmi's extraordinary strength may intrigue the reader,
+      but it is familiar to her companions. The scene should
+      remain grounded in human experience rather than
+      emphasizing supernatural spectacle.
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+
+  - dimension: intimacy
+    value: 4
+    rationale: >
+      Establish emotional familiarity, affection and belonging
+      among the soldiers. Permit subtle evidence of the
+      familiarity between Kimmi and Kaelin without explicitly
+      revealing the nature or depth of their relationship.
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: medium
+
+  - dimension: discovery
+    value: 5
+    rationale: >
+      Allow the reader to discover the personalities of the
+      protagonists, the culture of the watch, the existence
+      of recurring threats and the circumstances initiating
+      the new assignment.
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high

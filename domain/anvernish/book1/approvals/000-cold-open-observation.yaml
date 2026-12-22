@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/000-cold-open-observation
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-22T21:24:04+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/observations/000-cold-open
+- domain/anvernish/book1/worldstate/000-cold-open
+hashes:
+  prose: d17ed1683d3a396b042f762f637fa9971baf62570dbc97ca51de2bfb8012cd8f
+  observation: 034a34b71590d2c07bd26e494d08c4bb0eb1956a6c4a1a8e66b6575ede7fb8d9
+notes: Author approved the cold-open observation after review. Working narrative approval, not a declaration that later editorial revision is closed.

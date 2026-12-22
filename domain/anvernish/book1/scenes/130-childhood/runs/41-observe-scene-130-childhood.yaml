@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/41-observe-scene-130-childhood
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/130-childhood
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/130-childhood
+  - domain/anvernish/book1/worldstate/initial
+outputs:
+  - domain/anvernish/book1/observations/130-childhood
+  - domain/anvernish/book1/worldstate/130-childhood
+prompt: Observer brief assembled against the approved childhood initial baseline without --include-draft. Childhood scope used. Book-present facts were not treated as current childhood conditions. Observation stored as draft. Worldstate derived from the observation. Prose was not revised. Observation was not approved. Enrichment was not accepted.
+next_action: Author review of the childhood observation. Do not approve until the author asks.

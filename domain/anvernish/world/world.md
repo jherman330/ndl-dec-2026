@@ -93,7 +93,7 @@ How common magic is in daily work is open. How weaving is taught is open.
 
 ## 8. Government and Politics
 
-Valdren is the kingdom. Highmere is the capital. Crownspire is the castle. The crown stands. No king, law, or border is locked. A military watch exists in Highmere. Kimmi is a captain. She reports to a superior officer. That superior is the local leader. The watch answers to that local leader, then to the crown. The superior's name is open. Proposed king, army, and clergy are listed in `domain/anvernish/world/politics.md`.
+Valdren is the kingdom. Highmere is the capital. Crownspire is the castle. The crown stands. No king, law, or border is locked. A military watch exists in Highmere. Kimmi is a captain. She reports to Commander Aldric Venn. That superior is the local leader. The watch answers to that local leader, then to the crown. Named Watch membership is listed in `domain/anvernish/world/politics.md`. Proposed king, army, and clergy are listed in `domain/anvernish/world/politics.md`.
 
 Aldemar was not a king. He was close: immense political power and immense magic. That is history, not a map of present rule.
 
@@ -213,4 +213,4 @@ True, and not common knowledge:
 
 ## 19. Unresolved Decisions
 
-Place habitats and the map are listed in `domain/anvernish/world/geography.md`. Factions, leaders, and strengths are listed in `domain/anvernish/world/politics.md`. The superior officer's name. How the failing cage disturbs the weave. Whether Fortune, Force, and Continuity are dimensions. How common magic is. Government, economy, culture, and religion. The distance weaver's people, and when she joins the party. Whether Aurex, Vael, and Solis share one mind. Borders and climates.
+Place habitats and the map are listed in `domain/anvernish/world/geography.md`. Factions, leaders, and strengths are listed in `domain/anvernish/world/politics.md`. How the failing cage disturbs the weave. Whether Fortune, Force, and Continuity are dimensions. How common magic is. Government, economy, culture, and religion. The distance weaver's people, and when she joins the party. Whether Aurex, Vael, and Solis share one mind. Borders and climates.

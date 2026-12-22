@@ -6,7 +6,11 @@ import argparse
 import sys
 from pathlib import Path
 
+import yaml
+
 from ndl.approve import ApprovalError, approve, reject
+from ndl.enrich import EnrichmentError, decide_enrichment
+from ndl.supersede import SupersedeError, apply_supersede, preview_supersede
 from ndl.brief import assemble_brief, render_brief, render_inspection
 from ndl.fb2 import chapter_text, read_fb2
 from ndl.inventory import build_inventory, render_inventory
@@ -111,6 +115,19 @@ def main(argv: list[str] | None = None) -> int:
     reject_cmd.add_argument("--id", required=True)
     reject_cmd.add_argument("--reviewer", required=True)
     reject_cmd.add_argument("--notes")
+
+    enrich_cmd = sub.add_parser("enrich", help="accept or reject scene-derived enrichment items")
+    enrich_cmd.add_argument("--scene", required=True)
+    enrich_cmd.add_argument("--accept", action="append", default=[])
+    enrich_cmd.add_argument("--reject", action="append", default=[])
+    enrich_cmd.add_argument("--reviewer", required=True)
+
+    supersede_cmd = sub.add_parser("supersede", help="preview or supersede one scene or a declared group")
+    supersede_cmd.add_argument("--scene")
+    supersede_cmd.add_argument("--from", dest="start")
+    supersede_cmd.add_argument("--to", dest="end")
+    supersede_cmd.add_argument("--preview", action="store_true")
+    supersede_cmd.add_argument("--reviewer")
 
     write_prose = sub.add_parser(
         "write-prose",
@@ -221,6 +238,36 @@ def main(argv: list[str] | None = None) -> int:
         print(stored["path"])
         print(f"decision: {stored['decision']}")
         print(f"kind: {stored['kind']}")
+        return 0
+    if args.command == "enrich":
+        try:
+            stored = decide_enrichment(
+                args.scene,
+                accept=args.accept,
+                reject=args.reject,
+                reviewer=args.reviewer,
+            )
+        except EnrichmentError as exc:
+            raise SystemExit(str(exc)) from exc
+        print(stored["path"])
+        print(f"status: {stored['status']}")
+        return 0
+    if args.command == "supersede":
+        try:
+            if args.preview:
+                report = preview_supersede(scene=args.scene, start=args.start, end=args.end)
+            elif not args.reviewer:
+                raise SupersedeError("supersession requires --preview or --reviewer")
+            else:
+                report = apply_supersede(
+                    scene=args.scene,
+                    start=args.start,
+                    end=args.end,
+                    reviewer=args.reviewer,
+                )
+        except SupersedeError as exc:
+            raise SystemExit(str(exc)) from exc
+        sys.stdout.write(yaml.safe_dump(report, sort_keys=False, allow_unicode=True, width=10000))
         return 0
     if args.command == "reject":
         try:

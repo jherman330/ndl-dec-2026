@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/runs/43-observe-scene-110-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/110-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/110-tavern
+  - domain/anvernish/book1/observations/100-ordinary-life
+  - domain/anvernish/world/geography
+outputs:
+  - domain/anvernish/book1/observations/110-tavern
+  - domain/anvernish/book1/worldstate/110-tavern
+prompt: Author clarification applied. The outpost is Stonehollow. The page does not name it. Incidental unspecified details were distinguished from continuity defects. Previous observation archived. Prose was not revised. Observation held for supporting-character identity reconciliation. Enrichment was not accepted.
+next_action: Hold tavern observation approval until supporting character identities are reconciled.

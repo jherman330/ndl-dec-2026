@@ -8,7 +8,6 @@ notes: 'Initial worldstate for primordial, childhood, and book-present. Conditio
   '
 uncertainties:
 - Kimmi's birthplace, if distinct from her childhood in a settlement in the vicinity of Highmere, is open.
-- The superior officer's name is open.
 - The precise relationship between Kimmi's preexisting capabilities and the later awakened weave is open.
 - Whether Kimmi's preexisting strength, durability, endurance, and healing are latent Vitality is open.
 - Kaelin's finer sword-training history is open.
@@ -110,6 +109,17 @@ scopes:
     sources:
     - domain/anvernish/world/bios/kimmi
     - domain/anvernish/world/politics
+  - subject: domain/anvernish/world/bios/kimmi
+    dimension: command
+    key: superior
+    fact: Kimmi reports to Commander Aldric Venn, the local leader of the Watch.
+    presence: known
+    duration: enduring
+    sources:
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/aldric-venn
+    - domain/anvernish/world/politics
+    - docs/decisions/0045-commander-aldric-venn.md
   - subject: domain/anvernish/world/bios/kimmi
     dimension: capabilities
     key: physical-strength

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scene revision manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "scene_id", "revision", "status", "files"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "scene-revision" },
+    "work": { "type": "string" },
+    "scene_id": { "type": "string" },
+    "revision": { "type": "integer", "minimum": 1 },
+    "status": { "enum": ["historical"] },
+    "prose_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "observation_id": { "type": "string" },
+    "observation_revision": { "type": "integer", "minimum": 1 },
+    "files": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "approvals": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "notes": { "type": "string" }
+  }
+}

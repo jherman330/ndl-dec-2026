@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/runs/48-observe-scene-110-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/110-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/110-tavern
+  - domain/anvernish/book1/observations/100-ordinary-life
+  - domain/anvernish/world/geography
+outputs:
+  - domain/anvernish/book1/observations/110-tavern
+  - domain/anvernish/book1/worldstate/110-tavern
+prompt: Naming-pass reconciliation after the authorized Brenna substitution. The page now names Brenna. Aldric Venn, Garrick, Torven, and Kaelin remain unnamed on this page. Previous observation archived. Enrichment was not accepted.
+next_action: Author review of the reconciled tavern observation.

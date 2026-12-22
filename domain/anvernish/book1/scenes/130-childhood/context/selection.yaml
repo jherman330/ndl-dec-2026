@@ -1,4 +1,4 @@
-input_hash: c7c442c495835a25396068dcb581a817472ae2f4eaaf8060ddcd06ced5fc65c6
+input_hash: cbac9f3f12786c2600aa7f508065b9dd9dea659b6371bc289d73788c52d17b43
 inventory_includes: []
 requested_sources: []
 selected:
@@ -338,7 +338,7 @@ projection:
   - source_id: domain/anvernish/world/geography
     section_id: 18-creature-habitats
 - kind: faction
-  text: The watch exists as a military watch associated with Highmere. In this childhood scene members of the watch move toward the attacked settlement to repel the Varkesh and protect civilians. The watch answers to a local leader, then to the crown. The crown stands. No king is locked. The superior officer's name is open and is not needed for this childhood scene.
+  text: The watch exists as a military watch associated with Highmere. In this childhood scene members of the watch move toward the attacked settlement to repel the Varkesh and protect civilians. The watch answers to a local leader, then to the crown. The crown stands. No king is locked. Adult command under Commander Aldric Venn is not a current childhood condition and is not needed for this scene.
   sources:
   - source_id: domain/anvernish/world/politics
     section_id: 2-the-watch
@@ -349,7 +349,7 @@ projection:
   - source_id: domain/anvernish/world/world
     section_id: 13-factions-and-organizations
 - kind: preceding
-  text: The previous presented scene is outside the tavern in book-present Highmere, where adult Kimmi and Kaelin prepare to leave on assignment. That scene belongs to a different temporal scope. It is not childhood continuity. No approved observation or approved worldstate supplies realized childhood conditions. This flashback begins in the schoolhouse twelve years earlier.
+  text: The previous presented scene is outside the tavern in book-present Highmere, where adult Kimmi and Kaelin prepare to leave on assignment. That scene belongs to a different temporal scope. It is not childhood continuity. Approved childhood worldstate supplies the opening childhood conditions. Book-present observations are not childhood continuity. This flashback begins in the schoolhouse twelve years earlier.
   sources:
   - source_id: domain/anvernish/book1/scenes/120-outside-tavern
     section_id: preceding-events
@@ -442,10 +442,10 @@ contradictions:
 temporal_limitations:
 - Approved initial worldstate supplies the opening conditions for the childhood scope.
 - Previous presented scenes belong to book-present or primordial scopes and are not childhood predecessor continuity.
-- No approved observations exist for the preceding book-present scenes.
+- Approved book-present observations belong to a later temporal scope and are not childhood continuity.
 - Biographies mix later developments with childhood facts. Projection keeps childhood and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
 - Adult Time modes describe later practiced capability. This scene is the first instinctive manifestation.
-notes: Refreshed after approval of initial worldstate. Opening conditions for this scene's temporal scope are included. Familiarity is projected from the declared cast.
+notes: Refreshed after supporting-cast canon and initial worldstate reapproval. Adult Watch identities remain outside childhood conditions.
 scene_id: domain/anvernish/book1/scenes/130-childhood
 work: domain/anvernish/book1/work
 type: context-selection

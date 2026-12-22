@@ -96,7 +96,7 @@ Kimmi pulled the commander’s chair around for him. He sat stiffly, both hands 
 
 Her commander folded the dispatch along its old crease. “Get to the outpost. Find out what’s still standing and hold it if you can. Take four.”
 
-“You,” Kimmi said to the woman with the glove. “And you two at the dice.” One had already reached down for his sword belt. The other stood with a heel on each of his cloak tails. “A sound shield apiece. Fill every skin you can carry. We won’t stop for water until we know what’s ahead of us.”
+“You,” Kimmi said to Brenna. “And you two at the dice.” One had already reached down for his sword belt. The other stood with a heel on each of his cloak tails. “A sound shield apiece. Fill every skin you can carry. We won’t stop for water until we know what’s ahead of us.”
 
 The woman bit through her thread and drew the glove on.
 

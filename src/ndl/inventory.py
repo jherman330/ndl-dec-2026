@@ -24,6 +24,7 @@ from ndl.entities import (
 from ndl.repo import artifact_id, load_document, posix_rel, split_front_matter
 from ndl.resolve import is_archive, is_scene_directory, read_scene, resolve, resolve_optional
 from ndl.continuity import continuity_sections
+from ndl.contributions import contribution_sections, orphaned_identities
 from ndl.temporal import claim_applicability, scene_documents
 from ndl.worldstate import resolve_worldstate
 
@@ -87,8 +88,26 @@ def build_inventory(scene_id: str, *, root: Path, include: list[str] | None = No
 
     sections.extend(_preceding_sections(root, scene_id, scene_path))
     sections.extend(continuity_sections(scene_id, root=root))
+    sections.extend(contribution_sections(scene_id, root=root))
     sections.extend(_spine_sections(root, scene))
     sections.extend(_question_sections(root, scene_id, scene))
+    if world:
+        orphans = orphaned_identities(scene_path.parent.parent.parent, root=root)
+        if orphans:
+            listed = ", ".join(item["id"] for item in orphans)
+            limitations.append(
+                "Scene-derived identities without remaining accepted support are potentially orphaned: "
+                + listed
+            )
+            orphan_ids = {item["id"] for item in orphans}
+            sections = [
+                section
+                for section in sections
+                if not (
+                    section.get("kind") in {"character", "character-fact"}
+                    and section.get("source_id") in orphan_ids
+                )
+            ]
 
     worldstate = resolve_worldstate(scene_id, root=root)
     limitations.extend(worldstate.get("limitations") or [])

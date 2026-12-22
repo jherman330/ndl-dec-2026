@@ -69,6 +69,10 @@ def is_scene_centric_path(path: Path) -> bool:
         and (path.parent.parent.parent / "scene.yaml").is_file()
     ):
         return True
+    if path.parent.name == "history" and path.parent.parent.name == "prose":
+        return False
+    if path.name == "manifest.yaml" and path.parent.parent.name == "revisions":
+        return True
     return False
 
 
@@ -248,6 +252,19 @@ def _scene_centric_candidates(root: Path, identifier: str) -> list[Path]:
             path = book / "scenes" / slug / "observations" / "history" / f"{number}-observation.yaml"
             if path.is_file() and (path.parent.parent.parent / "scene.yaml").is_file():
                 found.append(path)
+    if len(parts) >= 3 and parts[-2] == "revisions":
+        book = root.joinpath(*parts[:-2])
+        token = parts[-1]
+        if "-" in token:
+            slug, number = token.rsplit("-", 1)
+            path = book / "scenes" / slug / "revisions" / number / "manifest.yaml"
+            if path.is_file():
+                found.append(path)
+    if len(parts) >= 4 and parts[-3] == "approvals" and parts[-2] == "history":
+        book = root.joinpath(*parts[:-3])
+        path = book / "approvals" / "history" / f"{parts[-1]}.yaml"
+        if path.is_file():
+            found.append(path)
     return found
 
 
@@ -271,6 +288,8 @@ def _scene_centric_id(path: Path, root: Path) -> str:
         return Path(*parts[:-1]).as_posix()
     if path.parent.name == "history" and path.parent.parent.name == "observations":
         scene_dir = path.parent.parent.parent
+    elif path.name == "manifest.yaml" and path.parent.parent.name == "revisions":
+        scene_dir = path.parent.parent.parent
     elif path.name in SCENE_FILES or HISTORICAL_OBSERVED.match(path.name):
         scene_dir = path.parent
     else:
@@ -289,6 +308,8 @@ def _scene_centric_id(path: Path, root: Path) -> str:
     if path.parent.name == "history" and path.parent.parent.name == "observations":
         number = path.name.split("-", 1)[0]
         return f"{book_id}/observations/history/{slug}-{number}"
+    if path.name == "manifest.yaml" and path.parent.parent.name == "revisions":
+        return f"{book_id}/revisions/{slug}-{path.parent.name}"
     if path.name == "heatmap.observed.yaml":
         return f"{book_id}/heatmaps/{slug}-observed"
     if HISTORICAL_OBSERVED.match(path.name):

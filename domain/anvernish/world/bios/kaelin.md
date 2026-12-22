@@ -189,7 +189,11 @@ Kimmi is Vitality. They have known each other since the childhood attack. Both f
 
 Kimmi is a capable, independent woman whom he respects and trusts. She becomes the more physically imposing combatant.
 
-Kimmi is a captain. She reports to a superior officer. That superior is the local leader. The superior's name is open. The watch answers through that local leader to the crown.
+Kimmi is a captain. She reports to Commander Aldric Venn, and that command is not current childhood. That superior is the local leader. The watch answers through that local leader to the crown.
+
+Kaelin has his own dignity, independence, interests, and emotional life, and that adult characterization is not current childhood. He is not a jealous, possessive, resentful, or brooding man waiting for Kimmi to choose him, and that adult characterization is not current childhood. Given their longstanding friendship, he may know about some of her social or romantic experiences, and that adult characterization is not current childhood. Specific knowledge or reactions are not established here, and that adult characterization is not current childhood. No romantic history is invented for him at this stage, and that adult characterization is not current childhood.
+
+He is a separate person from Garrick, both men have fair hair, he is the fair-haired soldier seated against the wall in the tavern, he subsequently prepares the horses, and that adult identity is not current childhood.
 
 Sylvan is the ancient Nature weaver they meet at the panther. The human inside the demon is the other multi-weaver. The Veiled Accord watches multi-weavers and does not trust them.
 
@@ -251,7 +255,9 @@ At the end he recognizes enough of the original binding to try a weak bind. He d
 - He is 24 at the start of Book One. Kimmi is 20.
 - He has blue eyes and blond hair, cropped short.
 - Childhood is in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults.
-- He is a rank-and-file soldier on the military watch. The watch answers to a local leader, then to the crown.
+- He is a rank-and-file soldier on the military watch. The watch answers to Commander Aldric Venn, then to the crown, and that command is not current childhood.
+- He is not Garrick, both have fair hair, and that adult identity is not current childhood.
+- He is not characterized as jealous, possessive, resentful, or brooding over Kimmi, no romantic history is established for him at this stage, and that adult characterization is not current childhood.
 - He has weave-sight and Time to start. Combat Time is about half a second ahead and shrinks with fatigue. Focused Time can reach up to a few seconds.
 - Time is how he escaped the childhood attack. Kimmi is 8. He is 12. They are in a schoolhouse. Varkesh attack. He saves her. Both families die in that attack.
 - Fortune is not his.
@@ -268,4 +274,4 @@ At the end he recognizes enough of the original binding to try a weak bind. He d
 
 ## 10. Open
 
-Finer sword-training history. Personal interests outside the watch. Specific examples of humor. Exact incidents in which the flaw creates consequences. Exact timing of his understanding of multi-weaving. Whether he multi-weaves during the final demon fight. Specific preparatory experiences for the final binding. Whether Time shows a fixed or possible future. Weave-sight prevalence. Bind mechanics beyond the locked weak attempt and the mountain's hard bind. The superior officer's name. The king's name.
+Finer sword-training history. Personal interests outside the watch. Specific examples of humor. Exact incidents in which the flaw creates consequences. Exact timing of his understanding of multi-weaving. Whether he multi-weaves during the final demon fight. Specific preparatory experiences for the final binding. Whether Time shows a fixed or possible future. Weave-sight prevalence. Bind mechanics beyond the locked weak attempt and the mountain's hard bind. Whether he knows particular details of Kimmi's social or romantic experiences. The king's name.

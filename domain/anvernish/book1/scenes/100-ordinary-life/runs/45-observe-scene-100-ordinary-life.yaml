@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/45-observe-scene-100-ordinary-life
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/100-ordinary-life
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/100-ordinary-life
+  - domain/anvernish/book1/worldstate/initial
+outputs:
+  - domain/anvernish/book1/observations/100-ordinary-life
+  - domain/anvernish/book1/worldstate/100-ordinary-life
+prompt: Author identity mapping applied. The fair-haired soldier who catches Kimmi by the belt is Garrick. The page does not name him. He is not Kaelin. Both men have fair hair. Previous observation archived. Prose was not revised. Observation held pending the naming pass. Enrichment was not accepted.
+next_action: Hold ordinary-life observation approval until the naming pass is complete.

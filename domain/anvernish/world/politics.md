@@ -23,7 +23,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 1. **Kingdom.** Valdren, Highmere, and Crownspire are locked as places. Locked 21 December 2026: the crown stands. The watch answers to a local leader, then to the crown. The king's name is not locked. The politics draft proposes King Aldric IV. This file lists that name as a proposal. No law or border is locked. The imprisoned master was not a king. He was close: immense political power and immense magic. That is history, not a map of present rule.
 
-2. **The watch.** Locked 21 December 2026. The watch is a military watch. It gathers at a tavern. Kimmi does not own that tavern. The troops can stay a crowd. Kaelin is a rank-and-file soldier on that watch. Locked later the same day: Kimmi is a captain. She reports to a superior officer. That superior is the local leader. The one-captain lock is superseded. The superior's name is open. In the tavern the superior says take four and Kimmi names three.
+2. **The watch.** Locked 21 December 2026. The watch is a military watch. It gathers at a tavern. Kimmi does not own that tavern. The troops can stay a crowd. Kaelin is a rank-and-file soldier on that watch. Locked later the same day: Kimmi is a captain. She reports to a superior officer. That superior is the local leader. The one-captain lock is superseded. Locked 22 December 2026: the superior is Commander Aldric Venn. He is not the proposed King Aldric IV. In the tavern the superior says take four and Kimmi names three.
 
 3. **The mage school.** Locked 21 December 2026. The mage school is killed. There is no school of one-thread weaving, and no schoolmaster. The politics draft proposes a Circle of Weavers led by Archweaver Theron, about 300 affiliated weavers, teaching, research, and advice to the kingdom. That Circle is not locked.
 
@@ -72,11 +72,22 @@ These are the standing institutions. Proposed names from the 20 December politic
 
 ## 2. The watch
 
-The watch exists in Highmere. It is a military watch. Kimmi is a captain. She reports to a superior officer. That superior is the local leader. The superior's name is open.
+The watch exists in Highmere. It is a military watch. Kimmi is a captain. She reports to Commander Aldric Venn. That superior is the local leader.
 
 The watch gathers at a tavern. Kimmi does not own it. The troops love her. The troops can stay a crowd. Kaelin is a rank-and-file soldier on this watch.
 
 The watch answers to the local leader, then to the crown. In the tavern the superior says take four. Kimmi names three.
+
+Currently established named members are listed here by biography reference. Character detail lives in those biographies. This list is not the entire Watch. Other personnel remain available for later development.
+
+| Role | Biography |
+|---|---|
+| Senior officer and local leader | `domain/anvernish/world/bios/aldric-venn` |
+| Captain | `domain/anvernish/world/bios/kimmi` |
+| Rank-and-file soldier | `domain/anvernish/world/bios/kaelin` |
+| Soldier | `domain/anvernish/world/bios/garrick` |
+| Soldier | `domain/anvernish/world/bios/brenna` |
+| Veteran infantryman | `domain/anvernish/world/bios/torven` |
 
 ## 3. The mage school
 
@@ -186,4 +197,4 @@ Dwarves remain craft, not a faction. Giants remain monsters, not a nation.
 
 ## 13. Open
 
-Whether a kingdom exists. The superior officer's name. Whether the Circle of Weavers stands. Whether the Accord's proposed ranks and leader stand. Nysera's rank. The clergy. The proposed king, marshal, prelate, and archweaver. Whether Kharzug exists. Army, Circle, Accord, and Varkesh numbers. Faction relationships. Guilds, criminals, neighbors, and rival sects.
+Whether a kingdom exists. Whether the Circle of Weavers stands. Whether the Accord's proposed ranks and leader stand. Nysera's rank. The clergy. The proposed king, marshal, prelate, and archweaver. Whether Kharzug exists. Army, Circle, Accord, and Varkesh numbers. Faction relationships. Guilds, criminals, neighbors, and rival sects.

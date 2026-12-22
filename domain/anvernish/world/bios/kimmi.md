@@ -60,6 +60,50 @@ facts:
     confidence: observed
     stance: fact
     true_in: book-present
+  - statement: Kimmi reports to Commander Aldric Venn, her immediate superior and the local leader of the Watch.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi is attractive, physically exceptional, confident, charismatic, outgoing, and socially comfortable.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Some men and women within the Watch and broader military community find Kimmi attractive.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi enjoys flirting, playful banter, physical affection, and occasional consensual romantic or sexual encounters with adult men and women.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi has had various casual dalliances and no serious, enduring, or recurring romantic relationships.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi generally avoids romantic involvement with people within her direct chain of command.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi does not deliberately manipulate people, exploit her authority, or make promises of commitment that she does not intend to keep.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi's casual attractions and encounters are an ordinary part of her adult life and are not a defining characteristic of her identity.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi is considerably more comfortable with attraction and physical intimacy than with emotional vulnerability or lasting commitment.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi's feelings for Kaelin are longstanding, unusually deep, and largely unspoken, and they are qualitatively different from her casual attractions and encounters.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi trusts Kaelin profoundly, but acknowledging the depth of her feelings and making herself emotionally vulnerable to him are difficult for her.
+    confidence: observed
+    stance: fact
+    true_in: book-present
   - statement: Kimmi's and Kaelin's families are killed in the childhood attack.
     confidence: observed
     stance: fact
@@ -96,7 +140,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 4. **Origin.** Childhood is in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults. Her family and Kaelin's family were killed in the same childhood attack, twelve years ago. She was 8. He was 12. The community became her home. Birthplace, if distinct from that childhood, stays open.
 
-5. **Occupation.** The tavern is a gathering place for the watch. Kimmi does not own it. The troops love her. She is a captain in the military watch. She reports to a superior officer. That superior is the local leader, and is the captain who says take four in the tavern. She names three. She has considerable practical authority, fights alongside her soldiers, and leads through relationships, competence, courage, and camaraderie. People know her, trust her, and enjoy her company. The tavern is a gathering place for soldiers. She is not seeking political influence or advancement for its own sake. The superior's name stays open.
+5. **Occupation.** The tavern is a gathering place for the watch. Kimmi does not own it. The troops love her. She is a captain in the military watch. She reports to Commander Aldric Venn. That superior is the local leader, and is the officer who says take four in the tavern. She names three. She has considerable practical authority, fights alongside her soldiers, and leads through relationships, competence, courage, and camaraderie. People know her, trust her, and enjoy her company. The tavern is a gathering place for soldiers. She is not seeking political influence or advancement for its own sake.
 
 6. **Kaelin.** They have known each other since childhood. In that scene they are in a schoolhouse in a settlement in the vicinity of Highmere. Varkesh attack. Kaelin saves her. She is 8. He is 12. Time opened in that attack. They serve on the watch together. At the start of Book One the partnership is already easy. She has affection, attraction, trust, and romantic feelings, and she has largely kept the depth of those feelings private. They have not yet chosen each other as romantic partners. At Yigoryl they choose each other.
 
@@ -119,7 +163,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 ### Needs resolve
 
 4. **Origin, remaining.** Birthplace, if it is distinct from her childhood in a settlement in the vicinity of Highmere. The settlement name stays open.
-5. **Superior.** The superior officer's name stays open.
+5. **Superior.** Locked 22 December 2026. The superior officer is Commander Aldric Venn.
 13. **Awakening, remaining.** The precise relationship between her preexisting capabilities and the awakened internal weave.
 14. **Staff weight and charging.** The lock is about forty pounds. The raw notes say the staff becomes heavier as she charges and attunes through meditation. Meditation is already locked as her lasting body weave. Does the staff also change weight?
 15. **Yigoryl.** Locked 21 December 2026. Yigoryl is Nature and sees Kimmi's Vitality as a way to fight the demon. The staff is that gift. Yigoryl is sorry for the responsibility. Kimmi is built for it. The song is a connection. Kimmi knows the staff is special and does not yet know how. Apostle is not a word the book tells.
@@ -135,7 +179,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 ## 1. Identity
 
-Kimmi is a central figure of Book One. She is a human woman. She is 20. The troops love her. She is a captain in the military watch. She reports to a superior officer. The watch tavern is a gathering place. She does not own it.
+Kimmi is a central figure of Book One. She is a human woman. She is 20. The troops love her. She is a captain in the military watch. She reports to Commander Aldric Venn, and that command is not current childhood. The watch tavern is a gathering place. She does not own it.
 
 In the childhood scene she is 8. She is 5 feet 7 inches and about 145 pounds at the beginning of Book One. Her eyes are green. Her hair is black and cut short. She is pretty, feminine, athletic, and curvy. She has defined abdominal muscles, powerful thighs, developed shoulders, and muscular arms, without excessive muscular bulk. Her extraordinary strength is not proportional to her size or muscular development.
 
@@ -145,7 +189,7 @@ She is Vitality. After the panther, her inner weave is Vitality weaving. She is 
 
 ## 2. Place
 
-She belongs to the watch. Highmere is that city. This is her home. These are her people. She is a captain. She reports to a superior officer, who is the local leader. She fights alongside her soldiers, joins their banter, and understands their lives. People know her, trust her, and enjoy her company. The tavern is a gathering place for soldiers and a natural extension of her social personality.
+She belongs to the watch. Highmere is that city. This is her home. These are her people. She is a captain. She reports to Commander Aldric Venn, who is the local leader, and that command is not current childhood. She fights alongside her soldiers, joins their banter, and understands their lives. People know her, trust her, and enjoy her company. The tavern is a gathering place for soldiers and a natural extension of her social personality.
 
 Childhood is in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults. The childhood scene is a schoolhouse. That schoolhouse is not a mage school. The settlement name and the exact beats wait for scenes.
 
@@ -153,7 +197,7 @@ Childhood is in a settlement in the vicinity of Highmere. Highmere remains the t
 
 As a child she is in a schoolhouse with Kaelin, in a settlement in the vicinity of Highmere. She is 8. He is 12. Varkesh attack. He saves her. Time opens in that attack. Both families are killed in that same attack. The community becomes her home. People remember the attack, remember the families, and watch her grow into adulthood. That happened twelve years ago. She has had happiness, friendship, laughter, accomplishment, and belonging since then. The shared loss is not the subject of every conversation.
 
-In the watch tavern she names three when her superior says take four. Kaelin is already at the horses.
+In the watch tavern she names three when Commander Aldric Venn says take four, and that assignment is not current childhood. Kaelin is already at the horses.
 
 The ride puts them where the panther is. The panther mortally wounds her. They meet Sylvan. Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves her. Her inner weave awakens. She comes back stronger and more rugged.
 
@@ -197,13 +241,15 @@ She can confront extraordinary physical danger while struggling to make herself 
 
 The shared childhood loss informs her attachments. It does not define every part of her life.
 
+These are book-present facts. They are not current childhood characterization. As an adult she is attractive, physically exceptional, confident, charismatic, outgoing, and socially comfortable, and that adult social life is not current childhood. Some men and women within the Watch and broader military community find her attractive, and that adult social life is not current childhood. She enjoys flirting, playful banter, physical affection, and occasional consensual romantic or sexual encounters with adult men and women, and that adult social life is not current childhood. She has had various casual dalliances and no serious, enduring, or recurring romantic relationships, and that adult social life is not current childhood. She generally avoids romantic involvement with people within her direct chain of command, and that adult social life is not current childhood. She does not deliberately manipulate people, exploit her authority, or make promises of commitment that she does not intend to keep, and that adult social life is not current childhood. These experiences are an ordinary part of her adult life rather than a defining characteristic of her identity, and that adult social life is not current childhood. They may inform dialogue, humor, and social interaction when relevant, and they are not mandatory subjects for every scene, and that adult social life is not current childhood. She is considerably more comfortable with attraction and physical intimacy than with emotional vulnerability or lasting commitment, and that adult social life is not current childhood. Her tendency to live in the moment contributes to that distinction, and that adult social life is not current childhood.
+
 ## 5. Relationships
 
 Kaelin has known her since the childhood attack. Both families died in that attack. The community raised them. She has been emotionally attached to him since he saved her when she was 8. That attachment has matured into affection, attraction, trust, and romantic feelings.
 
 She trusts him with her life. She understands his habits, humor, capabilities, and personality. She teases him, challenges him, and shares ordinary experiences with him. She enjoys his company.
 
-She has largely kept the depth of her romantic feelings private. Her reluctance to initiate a romantic relationship is not a lack of attraction, and it is not uncertainty about whether Kaelin matters to her. She is afraid of taking a step that could fundamentally change one of the most important relationships in her life. She is comfortable with their existing partnership. Committing to something more requires a kind of vulnerability she generally avoids.
+She has largely kept the depth of her romantic feelings private. Her reluctance to initiate a romantic relationship is not a lack of attraction, and it is not uncertainty about whether Kaelin matters to her. She is afraid of taking a step that could fundamentally change one of the most important relationships in her life. She is comfortable with their existing partnership. Committing to something more requires a kind of vulnerability she generally avoids. Her adult feelings for Kaelin are longstanding, unusually deep, and largely unspoken, and that adult distinction is not current childhood. Those feelings are qualitatively different from her casual attractions and encounters, and that adult distinction is not current childhood. She trusts him profoundly, and that adult distinction is not current childhood. Acknowledging the depth of her feelings and making herself emotionally vulnerable to him are difficult for her, and that adult distinction is not current childhood. At the start of Book One this remains unspoken, and that adult distinction is not current childhood. Romantic commitment, mutual confession, and later developments are not established early, and that adult distinction is not current childhood.
 
 At the start of Book One they have not yet chosen each other as romantic partners. The relationship already has familiar closeness, banter, unspoken affection, mutual trust, attraction, and companionship. The choosing at Yigoryl's Canyon is an act of courage for her. She allows herself to commit to something meaningful beyond the immediate moment.
 
@@ -217,7 +263,7 @@ Yigoryl gives her the staff after the first fight and the loss. The staff connec
 
 The human inside the demon brings her back at the end.
 
-She is a captain. She reports to a superior officer. That superior is the local leader. The superior's name is open. The watch answers through that local leader to the crown.
+She is a captain. She reports to Commander Aldric Venn, and that command is not current childhood. That superior is the local leader. The watch answers through that local leader to the crown.
 
 ## 6. Capabilities
 
@@ -280,8 +326,11 @@ Whether she understands her inner weave as Vitality, and when, is open.
 - She is 5 feet 7 inches and about 145 pounds. Green eyes. Black hair, cut short. Pretty, feminine, athletic, and curvy, without excessive muscular bulk.
 - Childhood is in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults.
 - In the childhood scene she is 8 and he is 12. They are in a schoolhouse. Varkesh attack. He saves her. Both families die in that attack.
-- She does not own the watch tavern. The troops love her. She is a captain in the military watch. She reports to a superior officer. That superior is the local leader.
-- In the tavern the superior says take four and she names three.
+- She does not own the watch tavern. The troops love her. She is a captain in the military watch. She reports to Commander Aldric Venn, and that command is not current childhood. That superior is the local leader.
+- In the tavern the superior says take four and she names three, and that assignment is not current childhood.
+- Adult social and romantic life belongs only to the book-present scope. It is not current childhood.
+- Casual attractions and encounters are ordinary adult background. They are not a defining caricature, and they are not required in every scene. That adult social life is not current childhood.
+- Feelings for Kaelin remain qualitatively different from casual attractions. Do not prematurely establish romantic commitment or mutual confession. That adult distinction is not current childhood.
 - She is already extraordinarily strong at the start of Book One, stronger than the largest soldiers under her command. She also has unusual durability, above-average endurance, and accelerated natural healing.
 - Before the staff she fights with sword, shield, and daggers. Taking the staff does not erase that experience.
 - She is Vitality.
@@ -299,4 +348,4 @@ Whether she understands her inner weave as Vitality, and when, is open.
 
 ## 10. Open
 
-Birthplace if distinct from her childhood in a settlement in the vicinity of Highmere. The settlement name. The superior officer's name. The precise relationship between preexisting capabilities and the awakened weave. Staff weight, charging, and attunement. Apostle. Vitality aura. Healing of others. How her healing differs from Nature healing. Personal arc. The statue. What she does in the temple. The rest of the additional-decisions draft after the cutoff.
+Birthplace if distinct from her childhood in a settlement in the vicinity of Highmere. The settlement name. The precise relationship between preexisting capabilities and the awakened weave. Staff weight, charging, and attunement. Apostle. Vitality aura. Healing of others. How her healing differs from Nature healing. Personal arc. The statue. What she does in the temple. The rest of the additional-decisions draft after the cutoff.

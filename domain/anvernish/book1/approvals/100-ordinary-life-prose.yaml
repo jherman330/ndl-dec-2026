@@ -1,0 +1,11 @@
+id: domain/anvernish/book1/approvals/100-ordinary-life-prose
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-22T21:07:43+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/scenes/100-ordinary-life
+hashes:
+  prose: e638716433b5f0b83d3744ece4045f4c4199201cad05de03b5477769abfec293
+notes: Working narrative approval of current prose. Not editorially final.

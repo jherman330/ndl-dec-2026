@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/runs/44-observe-scene-120-outside-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/120-outside-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+  - domain/anvernish/book1/observations/110-tavern
+  - domain/anvernish/world/geography
+outputs:
+  - domain/anvernish/book1/observations/120-outside-tavern
+  - domain/anvernish/book1/worldstate/120-outside-tavern
+prompt: Author clarification applied. The destination is Stonehollow. The page does not name it. Kaelin is identified as the tavern fair-haired soldier, not automatically as every earlier fair-haired soldier. Previous observation archived. Prose was not revised. Observation held for supporting-character identity reconciliation. Enrichment was not accepted.
+next_action: Hold outside-tavern observation approval until supporting character identities are reconciled.

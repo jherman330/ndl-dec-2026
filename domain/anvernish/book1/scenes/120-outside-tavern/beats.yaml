@@ -9,8 +9,11 @@ beats:
     order: 1
     beat_type: arrival
     action: >
-      Kimmi emerges from the tavern with the three soldiers
-      she selected for the assignment.
+      Kimmi emerges from the tavern with Brenna, Garrick, and
+      Torven, the three soldiers she selected for the
+      assignment. The reader hears Brenna's name. Garrick
+      and Torven need not be named. Brenna is the woman
+      who laces her boot at the trough.
 
       The scene moves from the warmth and noise of the tavern
       into the night air and the practical circumstances
@@ -56,7 +59,7 @@ beats:
     order: 4
     beat_type: setup
     action: >
-      Kimmi, Kaelin and the three selected soldiers complete
+      Kimmi, Kaelin, Garrick, Brenna, and Torven complete
       their immediate preparations for the assignment.
 
       The party is ready to leave.

@@ -2,15 +2,15 @@ id: domain/anvernish/book1/observations/100-ordinary-life
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/100-ordinary-life
-status: draft
+status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/100-ordinary-life/prose.md
 prose_hash: e638716433b5f0b83d3744ece4045f4c4199201cad05de03b5477769abfec293
 prior_state:
-  authoritative: false
-  initial_baseline: draft
-  complete: false
-  include_draft: true
+  authoritative: true
+  initial_baseline: approved
+  complete: true
+  include_draft: false
   as_of: initial
 events:
 - id: farmers-and-cow
@@ -62,16 +62,16 @@ events:
   - excerpt: She's always got somebody's.
     basis: explicit
 - id: bow-and-steer
-  summary: The captain bows to the fallen farmer, her shields slip, and a fair-haired soldier steers her around a gatepost.
-  basis: explicit
+  summary: The captain bows to the fallen farmer, her shields slip, and Garrick, a fair-haired soldier, steers her around a gatepost. The page does not name him.
+  basis: inferred
   evidence:
   - excerpt: she swept him a low and magnificent bow
     basis: explicit
   - excerpt: A fair-haired soldier caught the back of her belt and steered her round it.
     basis: explicit
-- id: unnamed-soldier-assists
-  summary: A fair-haired soldier catches the captain's belt and steers her. She does not look to see whose hand it is. The page records the assistance. It does not establish that she knows who he is.
-  basis: explicit
+- id: garrick-assists
+  summary: Garrick catches the captain's belt and steers her. She does not look to see whose hand it is. The page records the assistance and does not name him. He is not Kaelin.
+  basis: inferred
   evidence:
   - excerpt: A fair-haired soldier caught the back of her belt and steered her round it. She didn't look to see whose hand it was. She only leaned her weight into it
     basis: explicit
@@ -204,6 +204,14 @@ character_knowledge:
     basis: explicit
   - excerpt: Then they can want it while I wash.
     basis: explicit
+- id: captain-does-not-look
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi does not look to see whose hand steered her. The page does not establish that she identifies Garrick in that moment.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: She didn't look to see whose hand it was.
+    basis: explicit
 reader_revelations:
 - id: ordinary-life-after-opening
   statement: After the opening, the reader is shown ordinary farm trouble on the outskirts of Highmere.
@@ -212,7 +220,7 @@ reader_revelations:
   - excerpt: The cow was in the ditch again.
     basis: explicit
 - id: captain-returns-with-watch
-  statement: The reader sees the watch returning, with a small captain who carries extra kit and leads by banter.
+  statement: The reader sees the watch returning, with a small captain who carries extra kit and leads by banter. The page does not name Kimmi or Garrick.
   basis: explicit
   evidence:
   - excerpt: You couldn't miss her, though she was nearly the smallest of them.
@@ -237,33 +245,6 @@ unresolved:
   question: What someone will want from the captain tonight is not established.
   evidence:
   - excerpt: going to want it tonight, Captain. You know they are.
-    basis: unresolved
-- id: when-kit-taken
-  question: When the captain took the big soldier's pack and shield is not established.
-  evidence:
-  - excerpt: She's got the big lad's kit
-    basis: unresolved
-- id: borrowed-kit-damage
-  question: The prose does not establish that the borrowed shield or pack was damaged. One shield in the column shows torn paint. The page does not establish whether that damaged shield is the one Kimmi carries or another shield.
-  evidence:
-  - excerpt: One shield showed pale new wood where something had torn through the paint.
-    basis: unresolved
-  - excerpt: a second shield, a very large one, slung over the first
-    basis: unresolved
-- id: fair-haired-identity
-  question: The fair-haired soldier is not named. The page does not establish that he is Kaelin.
-  evidence:
-  - excerpt: A fair-haired soldier caught the back of her belt and steered her round it.
-    basis: unresolved
-- id: forearm-injury
-  question: Whether the rag on one man's forearm marks a serious injury is not established.
-  evidence:
-  - excerpt: One man had a rag knotted round his forearm.
-    basis: unresolved
-- id: what-waits-in-highmere
-  question: What waits for them in Highmere is not established.
-  evidence:
-  - excerpt: moving fast on the pale road toward the walls
     basis: unresolved
 conflicts: []
 reconciliations:
@@ -300,12 +281,12 @@ reconciliations:
   dimension: relationship
   key: kaelin-partnership
   disposition: no_recorded_update
-  notes: An unidentified fair-haired soldier steers her. That does not change the established partnership. The soldier's identity remains separately unresolved.
+  notes: Garrick steers her. That does not change the established Kaelin partnership. The page does not name Garrick.
 - subject: domain/anvernish/world/bios/kaelin
   dimension: affiliation
   key: watch
   disposition: no_recorded_update
-  notes: Kaelin is not named in this scene.
+  notes: Kaelin is not named in this scene. The fair-haired soldier who catches the belt is Garrick, not Kaelin.
 - subject: domain/anvernish/world/bios/monsters/nhaleth
   dimension: prison
   key: cage
@@ -314,7 +295,18 @@ reconciliations:
   dimension: ecology
   key: flight-of-life
   disposition: no_recorded_update
-notes: 'Draft observation for author review. Prior state was inspected with --include-draft and is not authoritative. The captain is identified with Kimmi from role, command, and scene context; the prose itself uses captain, not her name. Author correction after Iteration B review: the damaged shield is not identified as a different shield from the one Kimmi carries; the unidentified soldier does not make the Kaelin partnership uncertain; the steering is an observed event rather than character knowledge of his identity; the farmers'' familiarity is local characterization. The previous draft is preserved in observations/history. No observation is approved.
-
-  '
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates: []
+  character_information:
+  - id: garrick-belt-assist
+    summary: The fair-haired soldier who catches Kimmi by the belt near the gatepost is Garrick. The page does not name him. He is not Kaelin. Both men have fair hair.
+    basis: inferred
+    evidence:
+    - excerpt: A fair-haired soldier caught the back of her belt and steered her round it.
+      basis: inferred
+  proposed_canon: []
+notes: Draft observation for author review. Prior state is the approved book-present baseline. The captain is Kimmi. The fair-haired soldier who catches her belt is Garrick. The page does not name either of them. Garrick and Kaelin both have fair hair. Borrowed-kit timing, damaged-shield identity, and the forearm rag may remain unspecified unless they become narratively consequential. No observation is approved. No enrichment is accepted.
 freshness: current
+revision: 2

@@ -10,7 +10,7 @@ The author stated that Kimmi is a captain in the military watch and reports to a
 
 ## Decision
 
-Kimmi is a captain. The person who says take four is her superior officer. The one-captain lock is superseded. That superior is the local leader. The watch still answers to the local leader, then to the crown. The superior's name stays open. The tavern scene stands: the superior says take four, and Kimmi names three.
+Kimmi is a captain. The person who says take four is her superior officer. The one-captain lock is superseded. That superior is the local leader. The watch still answers to the local leader, then to the crown. The tavern scene stands: the superior says take four, and Kimmi names three. Locked 22 December 2026: that superior is Commander Aldric Venn. See `docs/decisions/0045-commander-aldric-venn.md`.
 
 ## Consequences
 

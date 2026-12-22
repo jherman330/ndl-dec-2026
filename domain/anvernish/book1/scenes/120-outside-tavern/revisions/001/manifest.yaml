@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/revisions/120-outside-tavern-001
+type: scene-revision
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/120-outside-tavern
+revision: 1
+status: historical
+files:
+  scene: domain/anvernish/book1/scenes/120-outside-tavern/revisions/001/scene.yaml
+  beats: domain/anvernish/book1/scenes/120-outside-tavern/revisions/001/beats.yaml
+  heatmap: domain/anvernish/book1/scenes/120-outside-tavern/revisions/001/heatmap.yaml
+  prose: domain/anvernish/book1/scenes/120-outside-tavern/revisions/001/prose.md
+  observation: domain/anvernish/book1/scenes/120-outside-tavern/revisions/001/observation.yaml
+  worldstate: domain/anvernish/book1/scenes/120-outside-tavern/revisions/001/worldstate.yaml
+  selection: domain/anvernish/book1/scenes/120-outside-tavern/revisions/001/selection.yaml
+approvals:
+- domain/anvernish/book1/scenes/120-outside-tavern/revisions/001/120-outside-tavern-prose.yaml
+notes: Original coherent scene revision preserved before the authorized Brenna name substitution.
+prose_hash: 95c4a017cef2ab56a2cb74a938550bde409fb384441aa1f2fd68d1401d20ebc0
+observation_id: domain/anvernish/book1/observations/120-outside-tavern
+observation_revision: 3

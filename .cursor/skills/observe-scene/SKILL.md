@@ -55,7 +55,7 @@ Compare the page with the declared cast. Propose enrichment for:
 - new enduring information about established characters
 - potential biography or canon additions for people, places, cultures, or institutions
 
-Keep those proposals in `enrichment`. Keep temporal character state in `worldstate_changes`. Do not write biographies, world files, or scene cards.
+Keep those proposals in `enrichment`. Keep temporal character state in `worldstate_changes`. Classify support as `establish`, `confirm`, or `repeat` when a proposal restates an existing claim. Confirmation needs independent evidence. Repetition names `depends_on`. Give persistent cross-scope facts an explicit `true_in`. Do not write biographies, world files, or scene cards.
 
 Do not invent causes, timings, or transitions the prose does not depict. An observed condition is not automatically an observed event that caused it.
 
@@ -91,4 +91,4 @@ To correct a draft observation, store a revised record. The previous current obs
 
 ## Done
 
-Write `domain/<world>/book1/scenes/<slug>/runs/<n>-observe-scene-<slug>.yaml`. Use the next unused book-wide run number. Leave status draft. Do not approve observations, initial worldstate, biographies, or world files. Do not revise prose. Stop for author review.
+Write `domain/<world>/book1/scenes/<slug>/runs/<n>-observe-scene-<slug>.yaml`. Use the next unused book-wide run number. Leave status draft. Do not approve observations, initial worldstate, biographies, or world files. Do not accept enrichment items. Do not revise prose. Stop for author review.

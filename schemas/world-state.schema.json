@@ -109,7 +109,14 @@
         "status": { "enum": ["proposed", "draft", "reviewed", "approved", "rejected", "superseded"] },
         "confidence": { "enum": ["observed", "inferred"] },
         "stance": { "enum": ["fact", "belief", "intention", "speculation", "contradicted"] },
-        "sources": { "type": "array", "items": { "type": "string" } }
+        "sources": { "type": "array", "items": { "type": "string" } },
+        "support": { "enum": ["establish", "confirm", "repeat"] },
+        "depends_on": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "claim_id": { "type": "string", "minLength": 1 },
+        "true_in": { "type": "string", "minLength": 1 }
       }
     },
     "entry": {

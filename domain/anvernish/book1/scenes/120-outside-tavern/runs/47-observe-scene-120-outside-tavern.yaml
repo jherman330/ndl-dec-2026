@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/runs/47-observe-scene-120-outside-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/120-outside-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+  - domain/anvernish/book1/observations/110-tavern
+  - domain/anvernish/world/geography
+outputs:
+  - domain/anvernish/book1/observations/120-outside-tavern
+  - domain/anvernish/book1/worldstate/120-outside-tavern
+prompt: Author identity mapping applied. The departing party is Kimmi, Kaelin, Garrick, Brenna, and Torven. Brenna is the woman with the split lip. The page names Kaelin and does not name the other three. The existing “three men” line is preserved for later manuscript review. Previous observation archived. Prose was not revised. Observation held pending the naming pass. Enrichment was not accepted.
+next_action: Hold outside-tavern observation approval until the naming pass is complete.

@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/runs/46-observe-scene-110-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/110-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/110-tavern
+  - domain/anvernish/book1/observations/100-ordinary-life
+  - domain/anvernish/world/geography
+outputs:
+  - domain/anvernish/book1/observations/110-tavern
+  - domain/anvernish/book1/worldstate/110-tavern
+prompt: Author identity mapping applied. Kaelin is the fair-haired soldier against the wall. Brenna is the woman with the glove. Garrick and Torven are the two men at the dice. Commander Aldric Venn assigns the mission. The page does not use those names. Dice-table positions are not distinguished. Previous observation archived. Prose was not revised. Observation held pending the naming pass. Enrichment was not accepted.
+next_action: Hold tavern observation approval until the naming pass is complete.

@@ -29,12 +29,20 @@ beats:
       Establish the other significant occupants of the room
       naturally within the tavern activity.
 
-      Kimmi's superior officer is already present near the
+      Commander Aldric Venn is already present near the
       fireplace, removed from the noise of the celebration.
-      He does not interfere with the festivities.
+      He does not interfere with the festivities. The reader
+      need not hear his name.
 
       Kaelin, who participated in the same patrol, has arrived
       ahead of the others and is quietly seated with a drink.
+      He is the fair-haired soldier against the wall. He is
+      not Garrick. Both men have fair hair.
+
+      Brenna is the woman with the glove. Garrick and Torven
+      are the two men at the dice. Their names need not be
+      spoken on the page. Which man occupies which place at
+      the dice table is not established.
 
       Kaelin remains unnamed to the reader. He is comfortable
       in his surroundings and does not seek attention.
@@ -160,12 +168,13 @@ beats:
     order: 9
     beat_type: decision
     action: >
-      Kimmi's superior instructs her to respond to the
+      Commander Aldric Venn instructs her to respond to the
       incursion and take four soldiers with her.
 
-      Kimmi names three soldiers without hesitation.
-      She does not name Kaelin or explain the apparent
-      discrepancy.
+      Kimmi selects Brenna, Garrick, and Torven without
+      hesitation. She does not name Kaelin or explain the
+      apparent discrepancy. The reader hears Brenna's name.
+      Garrick, Torven, and Aldric Venn need not be named.
 
       She accepts the assignment and prepares to leave.
       The reader is left to wonder about the fourth soldier.

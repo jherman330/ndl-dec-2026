@@ -165,6 +165,17 @@ def store_observation(
     }
     destination = current_observation_path(scene_id, root=root)
     record["id"] = observation_id(scene_id)
+    history = history_dir(scene_id, root=root)
+    prior_revision = 0
+    if destination.is_file():
+        try:
+            current = load_document(destination)
+        except (OSError, ValueError):
+            current = None
+        if isinstance(current, dict) and isinstance(current.get("revision"), int):
+            prior_revision = int(current["revision"])
+    archived = len(list(history.glob("*-observation.yaml"))) if history.is_dir() else 0
+    record["revision"] = max(prior_revision, archived) + 1
     errors = validate_observation(record, scene_id, root=root, include_draft=include_draft)
     if errors:
         raise ObservationError("; ".join(errors))
@@ -267,6 +278,15 @@ def validate_observation(
                     f"worldstate_changes/{index}: reuse existing identity {matching} instead of inventing {identity}"
                 )
         errors.extend(_evidence_errors(change.get("evidence"), prose, f"worldstate_changes/{index}"))
+        support = change.get("support")
+        if support is not None and support not in {"establish", "confirm", "repeat"}:
+            errors.append(f"worldstate_changes/{index}: support must be establish, confirm, or repeat")
+        if support == "confirm" and not (change.get("depends_on") or change.get("claim_id")):
+            errors.append(
+                f"worldstate_changes/{index}: confirm requires claim_id or depends_on for independent support"
+            )
+        if support == "repeat" and not change.get("depends_on"):
+            errors.append(f"worldstate_changes/{index}: repeat requires depends_on")
     for category in (
         "events",
         "immediate_continuity",
@@ -284,6 +304,31 @@ def validate_observation(
                     _canonical, error = canonical_subject(character, work=work, root=root)
                     if error:
                         errors.append(f"{category}/{index}: {error}")
+    enrichment = record.get("enrichment")
+    if isinstance(enrichment, dict):
+        seen_enrichment: set[str] = set()
+        for category in (
+            "undeclared_established",
+            "new_named",
+            "new_unnamed_candidates",
+            "character_information",
+            "proposed_canon",
+        ):
+            for index, item in enumerate(enrichment.get(category) or []):
+                if not isinstance(item, dict):
+                    continue
+                item_id = str(item.get("id") or "")
+                if item_id in seen_enrichment:
+                    errors.append(f"enrichment/{category}/{index}: duplicate contribution id {item_id}")
+                seen_enrichment.add(item_id)
+                errors.extend(_evidence_errors(item.get("evidence"), prose, f"enrichment/{category}/{index}"))
+                support = item.get("support")
+                if support == "confirm" and not (item.get("depends_on") or item.get("claim_id")):
+                    errors.append(
+                        f"enrichment/{category}/{index}: confirm requires claim_id or depends_on"
+                    )
+                if support == "repeat" and not item.get("depends_on"):
+                    errors.append(f"enrichment/{category}/{index}: repeat requires depends_on")
     for index, item in enumerate(record.get("reconciliations") or []):
         if not isinstance(item, dict):
             continue
@@ -325,6 +370,10 @@ def derive_worldstate(record: dict, scene_id: str, *, root: Path) -> dict:
                 "confidence",
                 "stance",
                 "sources",
+                "support",
+                "depends_on",
+                "claim_id",
+                "true_in",
             )
             if key in change
         }

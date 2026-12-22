@@ -1,0 +1,127 @@
+id: domain/anvernish/book1/heatmaps/120-outside-tavern
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/120-outside-tavern
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: >
+      A concise transitional scene with purposeful movement
+      and little interruption to the developing momentum.
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+
+  - dimension: action_intensity
+    value: 2
+    rationale: >
+      Physical preparations for departure rather than combat
+      or immediate confrontation.
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+
+  - dimension: dramatic_tension
+    value: 4
+    rationale: >
+      The dangerous assignment creates underlying urgency,
+      while the characters remain composed and capable.
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+
+  - dimension: emotional_intensity
+    value: 3
+    rationale: >
+      Familiarity and confidence are expressed with restraint
+      rather than overt emotional declarations.
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+
+  - dimension: character_development
+    value: 1
+    rationale: >
+      Reveal an existing partnership rather than create
+      a new relationship or internal transformation.
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+
+  - dimension: character_revelation
+    value: 8
+    rationale: >
+      Introduce Kaelin more directly and establish his
+      initiative, confidence and familiarity with Kimmi.
+      Reveal another dimension of Kimmi through her
+      unquestioned trust in him.
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+
+  - dimension: worldbuilding
+    value: 3
+    rationale: >
+      Ground the scene in the practical realities of
+      military travel, equipment and nighttime departure.
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: medium
+
+  - dimension: mystery_and_intrigue
+    value: 6
+    rationale: >
+      Resolve the identity of the fourth soldier while
+      encouraging curiosity about Kaelin and the history
+      underlying his relationship with Kimmi.
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+
+  - dimension: stakes
+    value: 5
+    rationale: >
+      Carry forward the urgency and human consequences
+      of the outpost incursion established in the tavern.
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+
+  - dimension: humor_and_levity
+    value: 3
+    rationale: >
+      Permit understated humor arising from familiarity
+      without returning to the celebratory mood of
+      the preceding scene.
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+
+  - dimension: narrative_progression
+    value: 6
+    rationale: >
+      Complete the formation of the party and move the
+      characters from receiving the assignment to being
+      ready to undertake it.
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+
+  - dimension: wonder_and_awe
+    value: 0
+    rationale: >
+      The scene is grounded in human relationships and
+      practical action rather than supernatural spectacle.
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+
+  - dimension: intimacy
+    value: 6
+    rationale: >
+      Convey the ease, familiarity and mutual understanding
+      of an established personal partnership without
+      explicit romantic or emotional exposition.
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+
+  - dimension: discovery
+    value: 5
+    rationale: >
+      The reader discovers Kaelin's identity and his
+      significance to Kimmi while remaining unaware
+      of his extraordinary capabilities and history.
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high

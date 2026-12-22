@@ -16,7 +16,7 @@ She laughed. Five horses stood along the rail, hers at the near end with the rei
 
 “Traitor,” she told him, and took out the heel of bread he’d found.
 
-The soldiers went to their horses. The woman with the split lip put a boot up on the trough to lace it tighter. One of the men had come out with his shield slung over his shoulder; when he swung it down to lash it to the saddle, the horse shied, and Kimmi caught the shield by its rim. She held it out flat and still. The horse blew warm into the hollow of it.
+The soldiers went to their horses. Brenna put a boot up on the trough to lace it tighter. One of the men had come out with his shield slung over his shoulder; when he swung it down to lash it to the saddle, the horse shied, and Kimmi caught the shield by its rim. She held it out flat and still. The horse blew warm into the hollow of it.
 
 “Now he knows it’s wood,” she said. “Let him smell your hand.”
 

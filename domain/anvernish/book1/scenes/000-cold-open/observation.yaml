@@ -2,7 +2,7 @@ id: domain/anvernish/book1/observations/000-cold-open
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/000-cold-open
-status: draft
+status: approved
 scope: primordial
 prose_ref: domain/anvernish/book1/scenes/000-cold-open/prose.md
 prose_hash: d17ed1683d3a396b042f762f637fa9971baf62570dbc97ca51de2bfb8012cd8f

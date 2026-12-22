@@ -39,6 +39,7 @@ reader_learning:
   - Kimmi recognizes danger and responds decisively when duty calls.
   - The soldiers have lives, personalities and relationships beyond
     their military assignments.
+  - Kimmi names Brenna for the assignment.
 
 reader_wonder:
   - Who is the quiet, fair-haired soldier seated apart from the celebration?
@@ -50,6 +51,7 @@ reader_withhold:
   - Kaelin's weaving abilities and extraordinary potential.
   - The depth and history of Kimmi and Kaelin's relationship.
   - The identity of the fourth soldier Kimmi intends to take.
+  - The names of Garrick, Torven, and Commander Aldric Venn.
   - The underlying cause of the dangerous incursion.
 
 beats_id: domain/anvernish/book1/beats/110-tavern
@@ -61,14 +63,16 @@ summary: >
   bawdy songs and affectionate insults.
 
   Kimmi dominates the room through her personality rather than
-  formal authority. Her superior sits near the fireplace, away
-  from the commotion. Kaelin, still unidentified to the reader,
+  formal authority. Commander Aldric Venn sits near the fireplace,
+  away from the commotion. Kaelin, still unidentified to the reader,
   has arrived ahead of the others and quietly enjoys a drink.
+  Kimmi names Brenna. Garrick and Torven are the two men at the dice.
 
   A messenger arrives with news of a dangerous incursion at an
   outpost. Kimmi immediately becomes focused and professional.
-  Her superior orders her to take four soldiers. She names three
-  and departs, leaving the identity of the fourth unresolved.
+  Aldric Venn orders her to take four soldiers. She selects Brenna,
+  Garrick, and Torven and departs, leaving the identity of the
+  fourth unresolved to the reader.
 
 transition: >
   Move from the warmth and exuberance of the tavern into the
@@ -86,7 +90,20 @@ cast:
       id: domain/anvernish/world/bios/kaelin
       familiarity: personal
       name_known: true
-    - name: Kimmi's superior officer
+    - name: Aldric Venn
+      id: domain/anvernish/world/bios/aldric-venn
+      familiarity: personal
+      name_known: false
+    - name: Brenna
+      id: domain/anvernish/world/bios/brenna
+      familiarity: personal
+      name_known: true
+    - name: Garrick
+      id: domain/anvernish/world/bios/garrick
+      familiarity: personal
+      name_known: false
+    - name: Torven
+      id: domain/anvernish/world/bios/torven
       familiarity: personal
       name_known: false
     - name: the bartender
@@ -108,6 +125,10 @@ dependencies:
   characters:
     - domain/anvernish/world/bios/kimmi
     - domain/anvernish/world/bios/kaelin
+    - domain/anvernish/world/bios/aldric-venn
+    - domain/anvernish/world/bios/brenna
+    - domain/anvernish/world/bios/garrick
+    - domain/anvernish/world/bios/torven
   locations:
     - highmere
   factions:

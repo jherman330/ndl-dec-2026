@@ -43,6 +43,7 @@ SCHEMA_FOR_TYPE = {
     "progress": "progress.schema.json",
     "context-selection": "context-selection.schema.json",
     "narrative-observation": "narrative-observation.schema.json",
+    "scene-revision": "scene-revision.schema.json",
 }
 
 ROOTS = ("references", "domain", "patterns")
@@ -767,7 +768,11 @@ def _artifact_paths(root: Path) -> list[Path]:
             if path.suffix.lower() in {".yaml", ".yml", ".md"} and path.is_file():
                 if path.name == ".gitkeep" or is_archive(path):
                     continue
-                if path.name == "prose.md" and (path.parent / "scene.yaml").is_file():
+                if path.name == "prose.md":
+                    continue
+                if path.parent.name == "history" and path.parent.parent.name == "prose":
+                    continue
+                if "revisions" in path.parts and path.name != "manifest.yaml":
                     continue
                 found.append(path)
     return sorted(found)
@@ -817,7 +822,7 @@ def _scene_directory_errors(scene_dir: Path, root: Path) -> list[str]:
         "observation.yaml",
     }
     for path in scene_dir.iterdir():
-        if path.name in {"evaluations", "runs", "context", "observations"} and path.is_dir():
+        if path.name in {"evaluations", "runs", "context", "observations", "prose", "revisions"} and path.is_dir():
             continue
         if path.is_file() and (path.name in allowed_files or path.name.startswith("heatmap.observed.")):
             continue

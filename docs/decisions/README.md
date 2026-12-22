@@ -47,3 +47,5 @@ These records persist standing decisions so a closed question can be cited as ad
 | [0041-enrichment-application-follow-up.md](0041-enrichment-application-follow-up.md) | Observation may propose canon enrichment. Applying those proposals is a later authoring pass. |
 | [0042-temporal-biography-projection.md](0042-temporal-biography-projection.md) | Biography facts carry temporal applicability. Future facts stay out of the novelist projection. |
 | [0043-kimmi-does-not-own-the-tavern.md](0043-kimmi-does-not-own-the-tavern.md) | Kimmi does not own the watch tavern. |
+| [0044-observations-as-contribution-journal.md](0044-observations-as-contribution-journal.md) | Approved observations are the contribution journal. |
+| [0045-commander-aldric-venn.md](0045-commander-aldric-venn.md) | Kimmi's superior is Commander Aldric Venn. |

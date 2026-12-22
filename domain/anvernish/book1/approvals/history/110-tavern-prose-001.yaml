@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/history/110-tavern-prose-001
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-22T21:07:43+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/scenes/110-tavern
+hashes:
+  prose: 2717d1bbfc215aac0839994bbaa73ef40e0d643760be9eb9cacfe1ce5a502ae3
+notes: Working narrative approval of current prose. Not editorially final.
+historical: true
+revision: 1
