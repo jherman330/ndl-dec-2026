@@ -20,6 +20,8 @@ A simple beat needs only `id`, `order`, `beat_type`, and `action`. Add participa
 
 Beats record fictional events. Name what actually happens, including truths the reader is not yet meant to know. Do not obscure a beat because `reader_withhold` keeps that truth off the page. Reader learning, reader wonder, reader withhold, and literary intent belong on the scene. Tension and emotional intensity belong on the heatmap. Do not write what the reader should feel. Do not instruct the prose to explain an absence.
 
+If the beats name people, places, factions, or other identifiable entities, propose updates to the scene `dependencies` for author review. Do not silently rewrite other creative fields.
+
 Use the author's wording when it already names the event. Do not expand a short progression into an exhaustive specification.
 
 ## Done

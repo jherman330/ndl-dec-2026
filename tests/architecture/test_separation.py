@@ -130,6 +130,8 @@ def test_fresh_brief_preserves_requirement_and_omits_prose() -> None:
     assert current_prose
     assert current_prose not in dumped
     assert current_prose not in rendered
+    assert "# inspection" not in rendered
+    assert "you may invent appropriate details" in rendered
     assert "the dragon moved through the forming dark" not in dumped
     assert brief["mode"] == "fresh"
 
@@ -142,8 +144,10 @@ def test_brief_includes_reader_withhold_as_author_knowledge() -> None:
         "The fire becomes its sun.",
         "The specific reason the planet caught his attention.",
     ]
-    assert any(item["truth"] == "The being is a primordial dragon god." for item in live["fictional_truth"])
+    assert live["reader_withhold"][0] == "The being is a primordial dragon god."
     assert live["author_knows_fictional_truth"] is True
+    mismatches = (live.get("knowledge_classification") or {}).get("classification_mismatches") or []
+    assert any(item["claim"] == "The specific reason the planet caught his attention." for item in mismatches)
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
         for relative in (
@@ -163,9 +167,10 @@ def test_brief_includes_reader_withhold_as_author_knowledge() -> None:
         scene_path.write_text(yaml.safe_dump(meta, sort_keys=False, allow_unicode=True), encoding="utf-8")
         withheld = assemble_brief("domain/anvernish/book1/scenes/000-cold-open", root=root)
         assert withheld["reader_withhold"] == [WITHHELD_TRUTH]
-        assert any(item["truth"] == WITHHELD_TRUTH for item in withheld["fictional_truth"])
         assert withheld["author_knows_fictional_truth"] is True
         assert "previous_prose" not in withheld
+        rendered = render_brief(withheld)
+        assert WITHHELD_TRUTH in rendered
 
 
 def test_revision_brief_includes_current_prose() -> None:

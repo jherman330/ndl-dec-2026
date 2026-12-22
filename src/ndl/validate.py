@@ -41,6 +41,7 @@ SCHEMA_FOR_TYPE = {
     "approval": "approval.schema.json",
     "run": "run.schema.json",
     "progress": "progress.schema.json",
+    "context-selection": "context-selection.schema.json",
 }
 
 ROOTS = ("references", "domain", "patterns")
@@ -116,6 +117,8 @@ def validate_repo(root: Path | None = None) -> list[str]:
         else:
             seen_ids[key] = _rel(path, root)
             documents[key] = loaded
+        if doc_type == "scene" and str(identifier).startswith("domain/"):
+            errors.extend(_scene_dependency_errors(str(identifier), loaded, root))
         if doc_type == "heatmap":
             errors.extend(_heatmap_errors(_rel(path, root), loaded))
         if doc_type == "literary-evaluation":
@@ -324,6 +327,15 @@ def _world_state_errors(identifier: str, doc: dict, documents: dict[str, dict]) 
         if isinstance(before, str) and isinstance(fact, str) and before.strip() == fact.strip():
             errors.append(f"{identifier}: changes/{index}: before and fact are the same state")
     return errors
+
+
+def _scene_dependency_errors(identifier: str, doc: dict, root: Path) -> list[str]:
+    from ndl.entities import resolve_scene_dependencies
+
+    if "dependencies" not in doc:
+        return []
+    resolved = resolve_scene_dependencies(identifier, doc, root=root)
+    return [f"{identifier}: {error}" for error in resolved.get("errors") or []]
 
 
 def _scene_withhold_errors(identifier: str, doc: dict) -> list[str]:
@@ -613,7 +625,7 @@ def _scene_directory_errors(scene_dir: Path, root: Path) -> list[str]:
         "heatmap.observed.yaml",
     }
     for path in scene_dir.iterdir():
-        if path.name in {"evaluations", "runs"} and path.is_dir():
+        if path.name in {"evaluations", "runs", "context"} and path.is_dir():
             continue
         if path.is_file() and (path.name in allowed_files or path.name.startswith("heatmap.observed.")):
             continue

@@ -6,14 +6,16 @@ import argparse
 import sys
 from pathlib import Path
 
-from ndl.brief import assemble_brief, render_brief
+from ndl.brief import assemble_brief, render_brief, render_inspection
 from ndl.fb2 import chapter_text, read_fb2
+from ndl.inventory import build_inventory, render_inventory
 from ndl.migrate_scene_layout import migrate_scene_layout
 from ndl.migrate_separation import migrate_repo
 from ndl.outline import build_outline
 from ndl.prose import render_write_result, replace_scene_prose
 from ndl.repo import load_yaml, repo_root
 from ndl.resolve import ResolveError, prose_path, render_resolve
+from ndl.selection import SelectionError, store_selection
 from ndl.validate import validate_repo, write_index
 
 
@@ -36,6 +38,24 @@ def main(argv: list[str] | None = None) -> int:
     brief = sub.add_parser("brief", help="print the assembled creative brief for one scene")
     brief.add_argument("--scene", required=True)
     brief.add_argument("--revision", action="store_true", help="include the current prose for a revision pass")
+    brief.add_argument(
+        "--inspect",
+        action="store_true",
+        help="print engineering inspection data instead of the creative prompt",
+    )
+
+    inventory = sub.add_parser(
+        "context-inventory",
+        help="print the deterministic fictional-knowledge inventory for semantic selection",
+    )
+    inventory.add_argument("--scene", required=True)
+
+    select = sub.add_parser(
+        "context-select",
+        help="validate and store a derived context selection record",
+    )
+    select.add_argument("--scene", required=True)
+    select.add_argument("--selection", type=Path, required=True, help="YAML selection and projection record")
 
     write_prose = sub.add_parser(
         "write-prose",
@@ -83,7 +103,29 @@ def main(argv: list[str] | None = None) -> int:
             raise SystemExit(str(exc)) from exc
         return 0
     if args.command == "brief":
-        sys.stdout.write(render_brief(assemble_brief(args.scene, revision=args.revision)))
+        assembled = assemble_brief(args.scene, revision=args.revision)
+        if args.inspect:
+            sys.stdout.write(render_inspection(assembled))
+        else:
+            sys.stdout.write(render_brief(assembled))
+        return 0
+    if args.command == "context-inventory":
+        try:
+            sys.stdout.write(render_inventory(build_inventory(args.scene, root=repo_root())))
+        except Exception as exc:
+            raise SystemExit(str(exc)) from exc
+        return 0
+    if args.command == "context-select":
+        loaded = load_yaml(args.selection)
+        if not isinstance(loaded, dict):
+            raise SystemExit("selection file must be a YAML mapping")
+        try:
+            stored = store_selection(args.scene, loaded)
+        except SelectionError as exc:
+            raise SystemExit(str(exc)) from exc
+        print(stored["path"])
+        print(f"input_hash: {stored['input_hash']}")
+        print(f"freshness: {stored['freshness']}")
         return 0
     if args.command == "write-prose":
         try:

@@ -18,8 +18,8 @@ Read the scene directory on disk. Resolve logical ids with `python -m ndl resolv
 |---|---|---|
 | No scene card, or the author wants literary intent, reader learning, reader wonder, or reader withhold revised | `specify-scene` | Show the card and prescribed heatmap. Do not write prose. |
 | Scene card exists, and beats are missing or the author wants the events revised | `capture-beats` | Show the beats. Do not write prose. |
-| Card, beats, and prescribed heatmap exist, and the author has not said the scene is ready | none | Wait. Offer `python -m ndl brief --scene <scene-id>` if the author wants the assembled brief. |
-| Author says the scene is ready and asks for prose | `write-scene` | Fresh generation uses `python -m ndl brief --scene <scene-id>` and `python -m ndl write-prose`. Do not open `scene.yaml` or `prose.md`. Show the prose. Do not critique in the same turn. |
+| Card, beats, and prescribed heatmap exist, and the author has not said the scene is ready | none | Wait. If the author wants the assembled brief, run `select-context` when no current selection exists, then offer `python -m ndl brief --scene <scene-id>`. |
+| Author says the scene is ready and asks for prose | `write-scene` | Fresh generation uses a current context selection, `python -m ndl brief --scene <scene-id>`, and `python -m ndl write-prose`. The novelist receives only the creative prompt. Do not open `scene.yaml` or `prose.md`. Show the prose. Do not critique in the same turn. |
 | Generated prose exists, and the author asks for a critique, evaluation, or observed scores | `evaluate-scene` | Run one evaluator, starting with `blind-reader`. Do not revise the subject. A placeholder body is not generated prose. |
 | Author asks to change prose after critique | `write-scene` | Revision uses `python -m ndl brief --scene <scene-id> --revision`. Leave the prescribed heatmap unless the author changes the target. |
 
@@ -38,6 +38,7 @@ For slug `<slug>`, the scene directory is `domain/<world>/book1/scenes/<slug>/`:
 - `heatmap.observed.yaml` — current observed heatmap, written only by `score-observed`
 - `evaluations/` — literary evaluations, created when the first evaluation is written
 - `runs/` — scene-owned runs. Keep the book-wide numbering `<n>-<skill>-<slug>.yaml`
+- `context/selection.yaml` — current derived context selection. Historical selections stay under `context/history/`. These records are not authoritative narrative artifacts.
 
 Shared files stay outside the scene directory:
 
@@ -51,4 +52,4 @@ Status stays `draft` until the author approves. "Ready for prose" is the author'
 
 ## Do not
 
-Do not invent canon, approve artifacts, commit world state, or invent paragraph ranges. Do not run two child skills in one turn.
+Do not approve artifacts, commit world state, or invent paragraph ranges. Do not promote newly invented prose details into approved canon. Do not contradict established fictional truth. Do not run two child skills in one turn.

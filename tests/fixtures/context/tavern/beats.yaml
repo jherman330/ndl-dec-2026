@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/beats/110-tavern-fixture
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/110-tavern-fixture
+status: draft
+beats:
+  - id: domain/anvernish/book1/beats/110-tavern-fixture#1
+    order: 1
+    beat_type: setup
+    action: TEST FIXTURE. Kimmi is in her watch tavern in Highmere with the troops. Kaelin is present. The superior officer is present and unnamed.
+  - id: domain/anvernish/book1/beats/110-tavern-fixture#2
+    order: 2
+    beat_type: order
+    action: TEST FIXTURE. The superior speaks to Kimmi about a watch assignment. This fixture does not lock the later take-four exchange.

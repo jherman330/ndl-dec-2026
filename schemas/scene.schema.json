@@ -92,6 +92,17 @@
         "reader_emotion_leaving": { "type": "string", "minLength": 1 },
         "reader_emotion_transition": { "type": "string", "minLength": 1 }
       }
+    },
+    "dependencies": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "characters": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "locations": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "factions": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "entities": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "artifacts": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+      }
     }
   },
   "allOf": [

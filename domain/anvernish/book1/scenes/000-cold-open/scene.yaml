@@ -28,3 +28,12 @@ reader_withhold:
 required_text:
   opening_line: "He existed before time and space knew which direction to go."
 beats_id: domain/anvernish/book1/beats/000-cold-open
+dependencies:
+  characters: []
+  locations: []
+  factions: []
+  entities:
+    - the-dragon
+  artifacts:
+    - domain/anvernish/world/world
+    - domain/anvernish/world/magic-system

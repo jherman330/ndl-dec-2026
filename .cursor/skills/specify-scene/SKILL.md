@@ -14,7 +14,7 @@ One scene slug, and the spine point it serves. Read only the locks, bios, and wo
 
 The slug starts with a three-digit order so the folders sort. The cold open, before Chapter One, is `000`. Chapter One starts at `100` and steps by 10: `100`, `110`, `120`. Chapter Two starts at `200`. A later insertion takes a free number, such as `105`. Use the same slug on the scene, the beats, and the heatmaps.
 
-- Scene card at `domain/<world>/book1/scenes/<slug>/scene.yaml`. It holds literary intent, reader learning, reader wonder, and reader withhold when the scene needs it. Do not write `prose.md` in this pass. Do not store `word_count`.
+- Scene card at `domain/<world>/book1/scenes/<slug>/scene.yaml`. It holds literary intent, reader learning, reader wonder, and reader withhold when the scene needs it. Propose optional `dependencies` for author review: characters, locations, factions, entities, and artifacts. Use logical artifact ids where they exist, and stable slugs only when resolution is unambiguous. Do not write `prose.md` in this pass. Do not store `word_count`.
 - Prescribed heatmap at `domain/<world>/book1/scenes/<slug>/heatmap.yaml`, `intent: prescribed`, rubric `fantasy.v2`. Logical id remains `domain/<world>/book1/heatmaps/<slug>`.
 - A question file for each new reader-wonder item, at `domain/<world>/book1/questions/`, with `world_truth` when the answer is known. `world_truth` is author knowledge. It is not a substitute for `reader_withhold`.
 - Create only the scene directory and the files this pass needs. Do not create empty `evaluations/`, `runs/`, or observed-heatmap files.

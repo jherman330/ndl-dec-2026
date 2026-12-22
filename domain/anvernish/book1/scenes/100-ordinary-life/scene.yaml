@@ -24,3 +24,15 @@ reader_wonder:
 beats_id: domain/anvernish/book1/beats/100-ordinary-life
 transition: Abrupt cut from the cold open, with no bridge. After this scene, the watch tavern.
 summary: Unnamed farmers struggle with livestock on the outskirts of Highmere. Kimmi and troops pass at a short distance, returning toward town.
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/kimmi
+  locations:
+    - highmere
+  factions:
+    - the-watch
+  entities: []
+  artifacts:
+    - domain/anvernish/world/world
+    - domain/anvernish/world/geography
+    - domain/anvernish/world/politics

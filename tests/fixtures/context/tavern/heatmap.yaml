@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/110-tavern-fixture
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/110-tavern-fixture
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    rationale: TEST FIXTURE. Ordinary tavern talk.
+    locator: domain/anvernish/book1/scenes/110-tavern-fixture
+    confidence: low
+  - dimension: action_intensity
+    value: 1
+    rationale: TEST FIXTURE. No fight.
+    locator: domain/anvernish/book1/scenes/110-tavern-fixture
+    confidence: low
+  - dimension: dramatic_tension
+    value: 3
+    rationale: TEST FIXTURE. An order is coming.
+    locator: domain/anvernish/book1/scenes/110-tavern-fixture
+    confidence: low
+  - dimension: emotional_intensity
+    value: 3
+    rationale: TEST FIXTURE. Familiar company.
+    locator: domain/anvernish/book1/scenes/110-tavern-fixture
+    confidence: low
+  - dimension: character_development
+    value: 1
+    rationale: TEST FIXTURE. Little change.
+    locator: domain/anvernish/book1/scenes/110-tavern-fixture
+    confidence: low
+  - dimension: character_revelation
+    value: 5
+    rationale: TEST FIXTURE. Kimmi and Kaelin among the watch.
+    locator: domain/anvernish/book1/scenes/110-tavern-fixture
+    confidence: low
+  - dimension: worldbuilding
+    value: 5
+    rationale: TEST FIXTURE. Tavern and watch.
+    locator: domain/anvernish/book1/scenes/110-tavern-fixture
+    confidence: low
+  - dimension: mystery_and_intrigue
+    value: 2
+    rationale: TEST FIXTURE. Light curiosity.
+    locator: domain/anvernish/book1/scenes/110-tavern-fixture
+    confidence: low
+  - dimension: stakes
+    value: 2
+    rationale: TEST FIXTURE. An assignment, not a battle.
+    locator: domain/anvernish/book1/scenes/110-tavern-fixture
+    confidence: low
+  - dimension: humor_and_levity
+    value: 4
+    rationale: TEST FIXTURE. Watch camaraderie.
+    locator: domain/anvernish/book1/scenes/110-tavern-fixture
+    confidence: low
+  - dimension: narrative_progression
+    value: 4
+    rationale: TEST FIXTURE. Moves toward a job.
+    locator: domain/anvernish/book1/scenes/110-tavern-fixture
+    confidence: low
+  - dimension: wonder_and_awe
+    value: 1
+    rationale: TEST FIXTURE. Ordinary room.
+    locator: domain/anvernish/book1/scenes/110-tavern-fixture
+    confidence: low
+  - dimension: intimacy
+    value: 4
+    rationale: TEST FIXTURE. Partnership in the room.
+    locator: domain/anvernish/book1/scenes/110-tavern-fixture
+    confidence: low
+  - dimension: discovery
+    value: 3
+    rationale: TEST FIXTURE. The watch at home.
+    locator: domain/anvernish/book1/scenes/110-tavern-fixture
+    confidence: low

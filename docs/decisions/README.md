@@ -36,3 +36,5 @@ These records persist standing decisions so a closed question can be cited as ad
 | [0030-reader-withhold.md](0030-reader-withhold.md) | Reader withhold is a scene dimension. The writer still knows the fictional truth. |
 | [0031-fresh-prose-isolation.md](0031-fresh-prose-isolation.md) | Fresh generation uses the brief and does not open the scene Markdown file. |
 | [0032-scene-centric-storage.md](0032-scene-centric-storage.md) | Anvernish scenes live in scene directories. Logical ids stay stable. |
+| [0033-creative-authoring-boundary.md](0033-creative-authoring-boundary.md) | The novelist receives a literary assignment. Workflow stays with the orchestrator. |
+| [0034-narrative-context-resolution.md](0034-narrative-context-resolution.md) | Context selection is derived. Brief assembly stays deterministic. |

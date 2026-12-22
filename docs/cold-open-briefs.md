@@ -24,15 +24,17 @@ The previous prose was available.
 
 ## After
 
-The fresh brief is printed by:
+The fresh creative prompt is printed by:
 
 ```text
 python -m ndl brief --scene domain/anvernish/book1/scenes/000-cold-open
 ```
 
-It includes literary intent, reader learning, reader wonder, reader withhold when present, relevant fictional truth for the author, exact author requirements, transition, POV, beat actions, heatmap scores without rationales, and voice guidance from section 1 onward.
+Engineering provenance is printed separately with `--inspect`.
 
-It excludes summary, observed feeling, evaluations, unrelated canon, and previous prose. Question `world_truth` is author knowledge. The page still honors reader withholding.
+It includes a novelist assignment, relevant fictional context, literary intent, reader learning, reader wonder, reader withhold when present, relevant fictional truth for the author, exact author requirements, transition, POV, beat actions, heatmap scores as literary guidance, and voice guidance.
+
+It excludes summary, observed feeling, evaluations, historical raw discussion, engineering inspection, and previous prose. Question `world_truth` is author knowledge. The page still honors reader withholding. Lexical context selection cannot prove semantic relevance.
 
 Fresh generation reads that brief. It does not open `scene.yaml` or `prose.md`. New prose is stored with `python -m ndl write-prose`, which writes only `prose.md` and does not print the previous body. Revision is a separate pass and uses `--revision` when the current prose is needed.
 

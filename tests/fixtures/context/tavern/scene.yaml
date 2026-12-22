@@ -1,0 +1,32 @@
+id: domain/anvernish/book1/scenes/110-tavern-fixture
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 110
+literary_intent: >
+  TEST FIXTURE ONLY. Not a live scene card. Show Kimmi in her watch tavern
+  among the troops, with Kaelin present and her unnamed superior giving an
+  order. The novelist would need character, relationship, tavern, and watch
+  knowledge to portray the room.
+reader_learning:
+  - Kimmi owns the watch tavern and is a captain among her troops.
+reader_wonder:
+  - What work will the superior give the watch?
+reader_withhold:
+  - The superior officer's name is not established.
+beats_id: domain/anvernish/book1/beats/110-tavern-fixture
+summary: TEST FIXTURE. Kimmi, Kaelin, troops, and the unnamed superior are in the watch tavern in Highmere.
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/kaelin
+  locations:
+    - highmere
+  factions:
+    - the-watch
+  entities: []
+  artifacts:
+    - domain/anvernish/world/world
+    - domain/anvernish/world/geography
+    - domain/anvernish/world/politics
