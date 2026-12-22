@@ -6,73 +6,75 @@ intent: prescribed
 rubric: fantasy.v2
 status: draft
 scores:
-  - dimension: wonder_and_awe
-    value: 9
-    confidence: medium
+  - dimension: pacing
+    value: 3
+    rationale: Unhurried progression.
     locator: domain/anvernish/book1/scenes/000-cold-open
-    rationale: Scale is the main experience.
-  - dimension: mystery_and_intrigue
-    value: 8
-    confidence: medium
-    locator: domain/anvernish/book1/scenes/000-cold-open
-    rationale: Three questions stay open.
+    confidence: high
   - dimension: action_intensity
     value: 1
-    confidence: medium
+    rationale: Minimal physical activity.
     locator: domain/anvernish/book1/scenes/000-cold-open
-    rationale: A pause, a breath, a departure.
+    confidence: high
   - dimension: dramatic_tension
     value: 1
-    confidence: medium
+    rationale: Minimal conflict or anticipation.
     locator: domain/anvernish/book1/scenes/000-cold-open
-    rationale: No opposed want.
-  - dimension: humor_and_levity
-    value: 0
     confidence: high
-    locator: domain/anvernish/book1/scenes/000-cold-open
-    rationale: No play.
-  - dimension: pacing
-    value: 5
-    confidence: medium
-    locator: domain/anvernish/book1/scenes/000-cold-open
-    rationale: Four turns, with room to dwell.
   - dimension: emotional_intensity
-    value: 3
-    confidence: medium
+    value: 2
+    rationale: Restrained emotional register.
     locator: domain/anvernish/book1/scenes/000-cold-open
-    rationale: Feeling stays small.
+    confidence: high
   - dimension: character_development
     value: 0
+    rationale: No character evolution.
+    locator: domain/anvernish/book1/scenes/000-cold-open
     confidence: high
-    locator: domain/anvernish/book1/scenes/000-cold-open
-    rationale: He does not change.
   - dimension: character_revelation
-    value: 4
-    confidence: medium
+    value: 3
+    rationale: Limited insight into the presence.
     locator: domain/anvernish/book1/scenes/000-cold-open
-    rationale: Temperament appears. No name.
+    confidence: high
   - dimension: worldbuilding
     value: 4
-    confidence: medium
+    rationale: Foundational cosmological context.
     locator: domain/anvernish/book1/scenes/000-cold-open
-    rationale: Scale is shown. Rules are not taught.
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 8
+    rationale: Substantial unresolved curiosity.
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: high
   - dimension: stakes
     value: 0
+    rationale: No immediate jeopardy.
+    locator: domain/anvernish/book1/scenes/000-cold-open
     confidence: high
+  - dimension: humor_and_levity
+    value: 0
+    rationale: No comedic emphasis.
     locator: domain/anvernish/book1/scenes/000-cold-open
-    rationale: No mortal cost.
+    confidence: high
   - dimension: narrative_progression
-    value: 2
-    confidence: medium
+    value: 3
+    rationale: Limited event progression.
     locator: domain/anvernish/book1/scenes/000-cold-open
-    rationale: A fire is left. The mortal story has not started.
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 9
+    rationale: Dominant experiential dimension.
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: high
   - dimension: intimacy
     value: 0
+    rationale: No interpersonal connection.
+    locator: domain/anvernish/book1/scenes/000-cold-open
     confidence: high
-    locator: domain/anvernish/book1/scenes/000-cold-open
-    rationale: No closeness.
   - dimension: discovery
-    value: 3
-    confidence: medium
+    value: 4
+    rationale: Partial exposure to an unfamiliar reality.
     locator: domain/anvernish/book1/scenes/000-cold-open
-    rationale: One understanding can form. It is not the scene's main work.
+    confidence: medium
+objective_metrics:
+  beat_count: 4

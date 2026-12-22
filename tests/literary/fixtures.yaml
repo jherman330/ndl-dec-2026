@@ -21,6 +21,22 @@ fixtures:
     prose: "The dragon looked at Avernesh and made the sun."
     expected_findings: ["withhold contradicted"]
     expected_non_findings: []
+  - id: reader-withhold-disclosed
+    evaluator: evaluate-intent
+    prose: "The dragon looked at the barren planet and breathed a sun into being."
+    expected_findings: ["premature disclosure"]
+    expected_non_findings: []
+  - id: reader-withhold-obscure
+    evaluator: compare-reader
+    prose: "Something happened. Then something else happened. Nothing could be known."
+    expected_findings: ["excessive obscurity"]
+    expected_non_findings: []
+  - id: reader-withhold-inferred
+    evaluator: compare-reader
+    prose: "He breathed, and a lasting fire stood beside the barren world. He went on."
+    expected_findings: ["appropriate inference"]
+    expected_non_findings: ["premature disclosure"]
+
   - id: productive-mystery
     evaluator: blind-reader
     prose: "He left a little fire beside the rock and moved on. The flame stayed."

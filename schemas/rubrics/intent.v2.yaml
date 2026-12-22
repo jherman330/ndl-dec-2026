@@ -10,8 +10,11 @@ checks:
   - literary_intent
   - reader_learning
   - reader_wonder
+  - reader_withhold
   - required_beats
   - flexible_beats
   - withhold
   - author_requirements
+  - required_text
   - transition
+

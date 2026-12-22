@@ -14,15 +14,17 @@ One scene slug, and the spine point it serves. Read only the locks, bios, and wo
 
 The slug starts with a three-digit order so the folders sort. The cold open, before Chapter One, is `000`. Chapter One starts at `100` and steps by 10: `100`, `110`, `120`. Chapter Two starts at `200`. A later insertion takes a free number, such as `105`. Use the same slug on the scene, the beats, and the heatmaps.
 
-- Scene card at `domain/<world>/book1/scenes/<slug>.md`. Front matter holds literary intent, reader learning, and reader wonder. The body repeats the summary until prose exists. Do not write prose.
+- Scene card at `domain/<world>/book1/scenes/<slug>.md`. Front matter holds literary intent, reader learning, reader wonder, and reader withhold when the scene needs it. The body repeats the summary until prose exists. Do not write prose.
 - Prescribed heatmap at `domain/<world>/book1/heatmaps/<slug>.yaml`, `intent: prescribed`, rubric `fantasy.v2`.
-- A question file for each new reader-wonder item, with `world_truth` when the answer is known and must stay off the page.
+- A question file for each new reader-wonder item, with `world_truth` when the answer is known. `world_truth` is author knowledge. It is not a substitute for `reader_withhold`.
 
 `origin` is `authored`. `status` is `draft`. Omit `chapter_id` and `source_spans` until prose is aligned to a chapter. Heatmap locators are the scene id. Do not invent paragraph ranges.
 
-`literary_intent` is why the scene exists. `reader_learning` is what the reader should understand, not the event list. `reader_wonder` is intended curiosity. `summary` is navigation metadata. `withhold`, `pov`, `transition`, and `author_requirements` are narrow controls. Populate a control only when the scene needs it. Do not put physical progression on the scene. Beats are captured by `capture-beats`.
+`literary_intent` is why the scene exists. `reader_learning` is what the reader should understand, not the event list. `reader_wonder` is intended curiosity. `reader_withhold` is an optional list of fictional truths that should not yet be explicitly revealed to the reader. Capture a withhold only when the author intends one. Write the truth itself, not a prohibition such as "do not name the dragon." `summary` is navigation metadata. `withhold`, `pov`, `transition`, and `author_requirements` remain available for older cards. Prefer `reader_withhold` for new reader-facing secrets. `pov`, `transition`, and `author_requirements` are narrow controls. Populate a control only when the scene needs it. Do not put physical progression on the scene. Beats are captured by `capture-beats`.
 
-Keep an author-approved sentence exact in `author_requirements`. Do not paraphrase it into `reader_learning`.
+Fictional truth, author knowledge, and reader knowledge are distinct. Record the truth the author needs. Do not hide that truth from later authoring passes.
+
+Keep an author-approved sentence exact in `author_requirements` or `required_text`. Do not paraphrase it into `reader_learning`.
 
 ## Done
 

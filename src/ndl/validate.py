@@ -235,6 +235,7 @@ def _reference_errors(documents: dict[str, dict]) -> list[str]:
         if doc.get("type") == "scene":
             errors.extend(_scene_reference_errors(identifier, doc, documents))
             errors.extend(_scene_question_errors(identifier, doc, documents))
+            errors.extend(_scene_withhold_errors(identifier, doc))
         if doc.get("type") == "question":
             errors.extend(_question_file_errors(identifier, doc, documents))
         if doc.get("type") == "literary-evaluation":
@@ -299,6 +300,23 @@ def _world_state_errors(identifier: str, doc: dict, documents: dict[str, dict]) 
         fact = change.get("fact")
         if isinstance(before, str) and isinstance(fact, str) and before.strip() == fact.strip():
             errors.append(f"{identifier}: changes/{index}: before and fact are the same state")
+    return errors
+
+
+def _scene_withhold_errors(identifier: str, doc: dict) -> list[str]:
+    errors = []
+    seen: set[str] = set()
+    for index, item in enumerate(doc.get("reader_withhold") or []):
+        if not isinstance(item, str):
+            continue
+        truth = item.strip()
+        if not truth:
+            errors.append(f"{identifier}: reader_withhold/{index}: empty truth")
+            continue
+        if truth in seen:
+            errors.append(f"{identifier}: reader_withhold/{index}: duplicate truth")
+            continue
+        seen.add(truth)
     return errors
 
 

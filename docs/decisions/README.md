@@ -33,3 +33,5 @@ These records persist standing decisions so a closed question can be cited as ad
 | [0027-reader-fields.md](0027-reader-fields.md) | Scenes may withhold and infer. Beats may change the reader only. Questions may hold a hidden answer. |
 | [0028-scene-before-prose.md](0028-scene-before-prose.md) | A scene may omit chapter and paragraph spans until it is approved. |
 | [0029-narrative-separation.md](0029-narrative-separation.md) | Scene, beats, heatmap, and brief each own one job. |
+| [0030-reader-withhold.md](0030-reader-withhold.md) | Reader withhold is a scene dimension. The writer still knows the fictional truth. |
+| [0031-fresh-prose-isolation.md](0031-fresh-prose-isolation.md) | Fresh generation uses the brief and does not open the scene Markdown file. |

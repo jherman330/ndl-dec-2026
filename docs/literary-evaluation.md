@@ -8,7 +8,7 @@ The author-facing workflow for judging original prose. Scores are advisory. The 
 |---|---|---|
 | Presence | heatmap, `fantasy.v1` or `fantasy.v2` | How strongly is this quality present? |
 | Prose quality | literary-evaluation, `prose-quality.v1` | How well is the writing executed? |
-| Intent | literary-evaluation, `intent.v2` | Did the prose realize literary intent, reader learning, reader wonder, and the beats? |
+| Intent | literary-evaluation, `intent.v2` | Did the prose realize literary intent, reader learning, reader wonder, reader withhold, and the beats? |
 | Reader | literary-evaluation, context `blind` | What does a reader appear to take away? |
 | Canon | literary-evaluation | Does the prose contradict established truth? |
 | Patterns | literary-evaluation | Is a stylistic habit hurting this passage? |
@@ -19,7 +19,7 @@ A scene can match its heatmap and still be poorly written. A well-written scene 
 
 1. `blind-reader` reads only the prose and earlier approved prose. It does not read the card, bios, or canon.
 2. Informed evaluators run only when the scene needs them: `evaluate-prose`, `audit-prose-patterns`, `evaluate-intent`, `evaluate-canon`, `evaluate-dialogue` if there is speech, `evaluate-combat` if there is a fight, `score-observed`.
-3. `compare-reader` compares the blind report with reader learning, reader wonder, and withhold.
+3. `compare-reader` compares the blind report with reader learning, reader wonder, and reader withhold. It looks for premature disclosure, excessive obscurity, and appropriate inference.
 4. `synthesize-evaluation` consolidates findings. It does not rewrite prose.
 5. A revision happens only if the author asks, and it does not overwrite the original.
 6. `compare-prose` may compare original and revision in both orders.

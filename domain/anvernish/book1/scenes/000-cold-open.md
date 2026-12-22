@@ -4,53 +4,44 @@ type: scene
 work: domain/anvernish/book1/work
 status: draft
 origin: authored
-confidence: inferred
-act_id: null
-sequence_id: null
-order: 1
-word_count: 224
-summary: An unnamed presence pauses at a barren rock, leaves a little fire, and moves on.
-literary_intent: Evoke wonder at the incomprehensible scale of primordial existence.
+literary_intent: >
+  Evoke wonder at the incomprehensible scale of primordial
+  existence. Depict a primordial dragon god traveling through
+  emerging realities. Something about a barren planet catches
+  his attention. Mildly curious about what might develop there,
+  he casually creates a sun with his breath and continues
+  on his journey.
+
+  Convey the enormous disparity between the magnitude of
+  the event and its significance to the dragon.
 reader_learning:
-  - Creation can be incidental to a primordial being.
+  - Beings of incomprehensible power exist.
+  - Creation on a cosmic scale can be effortless.
 reader_wonder:
-  - question_id: domain/anvernish/book1/questions/what-is-this-presence
-    text: What is this presence?
-    state: introduced
-  - question_id: domain/anvernish/book1/questions/why-did-the-rock-catch-its-attention
-    text: Why did the rock catch its attention?
-    state: introduced
-  - question_id: domain/anvernish/book1/questions/what-will-that-fire-become
-    text: What will that fire become?
-    state: introduced
-pov: the presence
-withhold:
-  - Do not name the presence.
-  - Do not name the rock, or call it a world.
-  - Do not name the fire, or say what it becomes.
-  - Do not explain what caught his attention.
-  - Do not introduce other primordial beings.
-  - Do not teach the magic system.
-  - Do not add prophecy, destiny, or a chosen people.
-  - Do not claim the act had a purpose.
-author_requirements:
-  - He existed before time and space knew which direction to go.
-transition: Cut, with no bridge, to ordinary agricultural life.
+  - What is this being?
+  - What caught his attention?
+  - What will become of the world?
+reader_withhold:
+  - The being is a primordial dragon god.
+  - The barren rock is the future world of Avernesh.
+  - The fire becomes its sun.
+  - The specific reason the planet caught his attention.
+required_text:
+  opening_line: "He existed before time and space knew which direction to go."
 beats_id: domain/anvernish/book1/beats/000-cold-open
+word_count: 199
 ---
 
-He was already moving before time and space had a direction. The realities around him were still emerging. A form could gather out of the dark, hold for a while, and come apart. Nothing kept a record that it had been there.
+He existed before time and space knew which direction to go. He moved through the unfinished dark, and the dark took shape around his passage. Light gathered in the wake of him. Dust turned and held. Farther off, raw matter folded into a ring and stayed. He traveled on. Those makings were only what happened as he went.
 
-Where he passed, extraordinary things took form. A fold of pale light. A weight that had not been there. A brief order in the drifting dust. He did not stop to see what became of them. The forming asked nothing of him, and he did not hurry.
+Then a barren rock caught him.
 
-Then a barren rock caught his attention.
+It hung alone in a quiet reach, dry stone under a thin dark, no water on it and nothing growing. He slowed. Something about the empty place kept his attention for a moment. The curiosity was mild. He looked, as if a little fire might give such a place a chance to become something.
 
-It hung quiet in the dark. No water shone on it. Nothing grew. An otherwise unremarkable stone, and still it held him. He paused beside it, mildly curious. He did not search the surface for a mark. He did not circle it. The interest was already there, and it stayed small.
+He breathed.
 
-He breathed a little fire beside the rock.
+Fire left him and remained beside the stone. Light struck the dry surface and ran across it. Heat arrived where there had been only cold. To him it was a breath, spent without effort. He watched only long enough to see that the fire would keep.
 
-The flame left him and remained. It burned in the dark beside the stone, small and steady. He did not feed it. He did not cup it or name it. The act cost him no visible effort. He did not bless the stone, and he did not promise to return.
+Then he continued on his journey.
 
-He moved on.
-
-The flame remained. He was already elsewhere, and the rock was no longer in his attention.
+The rock remained. The fire remained beside it. He was already traveling again, and the unfinished dark closed over a making that had cost him almost nothing.

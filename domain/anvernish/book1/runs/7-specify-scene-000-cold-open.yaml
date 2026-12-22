@@ -1,0 +1,11 @@
+id: domain/anvernish/book1/runs/7-specify-scene-000-cold-open
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/000-cold-open
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/000-cold-open
+outputs:
+  - domain/anvernish/book1/scenes/000-cold-open
+next_action: Author review of the updated cold-open scene card. Do not write prose until the author asks.

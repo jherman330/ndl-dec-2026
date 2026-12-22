@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Evaluate canon and continuity
 
-Read the prose, then only the bios and world files the scene touches. A withheld truth is not a contradiction. A page that states the opposite of a lock is a contradiction.
+Read the prose, then only the bios and world files the scene touches. A truth withheld from the reader is not a contradiction. A page that states the opposite of a lock is a contradiction.
 
 Check names, capabilities, injuries, places, and what each person can know. A character who forgets a locked capability needs a finding. A new capability invented to end a fight is a finding.
 

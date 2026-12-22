@@ -1,6 +1,6 @@
 ---
 name: blind-reader
-description: Record what a reader appears to learn, infer, feel, and wonder from scene prose alone. Use as the first evaluation pass, before any comparison with the scene card. Must not read bios, canon, intent, beats, or withhold lists.
+description: Record what a reader appears to learn, infer, feel, and wonder from scene prose alone. Use as the first evaluation pass, before any comparison with the scene card. Must not read bios, canon, intent, beats, or withhold lists, including reader_withhold.
 disable-model-invocation: true
 ---
 
@@ -12,7 +12,7 @@ The scene prose. Earlier scene prose the author has already accepted for reading
 
 ## Forbidden
 
-Scene card, beats, prescribed heatmap, questions, `world_truth`, bios, world files, spine, the assembled creative brief, and any explanation of intent.
+Scene card, beats, prescribed heatmap, questions, `world_truth`, `reader_withhold`, bios, world files, spine, the assembled creative brief, and any explanation of intent.
 
 ## Write
 

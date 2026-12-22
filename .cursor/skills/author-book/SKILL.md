@@ -16,12 +16,12 @@ Read the scene's files on disk. Do not trust a previous summary.
 
 | State on disk | Next skill | Stop after |
 |---|---|---|
-| No scene card, or the author wants literary intent, reader learning, or reader wonder revised | `specify-scene` | Show the card and prescribed heatmap. Do not write prose. |
+| No scene card, or the author wants literary intent, reader learning, reader wonder, or reader withhold revised | `specify-scene` | Show the card and prescribed heatmap. Do not write prose. |
 | Scene card exists, and beats are missing or the author wants the events revised | `capture-beats` | Show the beats. Do not write prose. |
 | Card, beats, and prescribed heatmap exist, and the author has not said the scene is ready | none | Wait. Offer `python -m ndl brief --scene <scene-id>` if the author wants the assembled brief. |
-| Author says the scene is ready and asks for prose | `write-scene` | Show the prose. Do not critique in the same turn. |
+| Author says the scene is ready and asks for prose | `write-scene` | Fresh generation uses `python -m ndl brief --scene <scene-id>` and `python -m ndl write-prose`. Do not open the scene Markdown file. Show the prose. Do not critique in the same turn. |
 | Prose exists, and the author asks for a critique, evaluation, or observed scores | `evaluate-scene` | Run one evaluator, starting with `blind-reader`. Do not revise the subject. |
-| Author asks to change prose after critique | `write-scene` | Revise the prose only. Leave the prescribed heatmap unless the author changes the target. |
+| Author asks to change prose after critique | `write-scene` | Revision uses `python -m ndl brief --scene <scene-id> --revision`. Leave the prescribed heatmap unless the author changes the target. |
 
 One scene at a time. Do not start the next scene's prose because the previous card exists.
 
@@ -31,7 +31,7 @@ The slug starts with a three-digit order. `000` is the cold open. Chapter One is
 
 For slug `<slug>`:
 
-- `domain/<world>/book1/scenes/<slug>.md` — literary intent and reader experience in the front matter. Prose in the body only after `write-scene`.
+- `domain/<world>/book1/scenes/<slug>.md` — literary intent, reader learning, reader wonder, and reader withhold in the front matter. Prose in the body only after `write-scene`.
 - `domain/<world>/book1/beats/<slug>.yaml`
 - `domain/<world>/book1/heatmaps/<slug>.yaml` — prescribed
 - `domain/<world>/book1/heatmaps/<slug>-observed.yaml` — observed, written only by `score-observed`

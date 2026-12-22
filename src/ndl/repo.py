@@ -41,13 +41,18 @@ def dump_yaml(path: Path, data: object, header: str) -> None:
 
 
 def split_front_matter(text: str) -> tuple[object, str]:
+    raw_front, body = split_raw_front_matter(text)
+    loaded = yaml.safe_load(raw_front) or {}
+    return loaded, body
+
+
+def split_raw_front_matter(text: str) -> tuple[str, str]:
     if not text.startswith("---"):
         raise ValueError("missing YAML front matter")
     parts = text.split("---", 2)
     if len(parts) < 3:
         raise ValueError("front matter was not closed")
-    loaded = yaml.safe_load(parts[1]) or {}
-    return loaded, parts[2]
+    return parts[1], parts[2]
 
 
 def load_document(path: Path) -> object:

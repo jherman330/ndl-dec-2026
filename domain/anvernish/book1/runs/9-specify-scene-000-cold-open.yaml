@@ -1,0 +1,11 @@
+id: domain/anvernish/book1/runs/9-specify-scene-000-cold-open
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/000-cold-open
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/000-cold-open
+outputs:
+  - domain/anvernish/book1/scenes/000-cold-open
+next_action: Author asked to regenerate prose from this card in the same request.

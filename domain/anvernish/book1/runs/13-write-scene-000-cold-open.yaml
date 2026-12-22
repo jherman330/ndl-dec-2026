@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/runs/13-write-scene-000-cold-open
+type: run
+work: domain/anvernish/book1/work
+skill: write-scene
+target: domain/anvernish/book1/scenes/000-cold-open
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/000-cold-open
+  - domain/anvernish/book1/beats/000-cold-open
+  - domain/anvernish/book1/heatmaps/000-cold-open
+  - domain/anvernish/voice
+outputs:
+  - domain/anvernish/book1/scenes/000-cold-open
+prompt: Fresh brief assembled. Voice loaded. Previous prose omitted. Required opening line kept exact. Reader withhold honored on the page.
+next_action: Author review of the cold-open prose. Do not evaluate until the author asks.

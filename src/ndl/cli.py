@@ -10,6 +10,7 @@ from ndl.brief import assemble_brief, render_brief
 from ndl.fb2 import chapter_text, read_fb2
 from ndl.migrate_separation import migrate_repo
 from ndl.outline import build_outline
+from ndl.prose import render_write_result, replace_scene_prose
 from ndl.repo import load_yaml, repo_root
 from ndl.validate import validate_repo, write_index
 
@@ -29,6 +30,15 @@ def main(argv: list[str] | None = None) -> int:
     brief = sub.add_parser("brief", help="print the assembled creative brief for one scene")
     brief.add_argument("--scene", required=True)
     brief.add_argument("--revision", action="store_true", help="include the current prose for a revision pass")
+
+    write_prose = sub.add_parser(
+        "write-prose",
+        help="replace a scene body while preserving YAML front matter",
+    )
+    write_prose.add_argument("--scene", required=True)
+    source = write_prose.add_mutually_exclusive_group(required=True)
+    source.add_argument("--prose", type=Path, help="file containing only the new prose body")
+    source.add_argument("--stdin", action="store_true", help="read the new prose body from stdin")
 
     span = sub.add_parser("span", help="print one source span to stdout")
     span.add_argument("--work", default="references/homeland")
@@ -59,6 +69,13 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.command == "brief":
         sys.stdout.write(render_brief(assemble_brief(args.scene, revision=args.revision)))
+        return 0
+    if args.command == "write-prose":
+        scene_path = repo_root() / f"{args.scene}.md"
+        if args.prose and args.prose.resolve() == scene_path.resolve():
+            raise SystemExit("prose source must not be the destination scene file")
+        prose = sys.stdin.read() if args.stdin else args.prose.read_text(encoding="utf-8")
+        sys.stdout.write(render_write_result(replace_scene_prose(args.scene, prose)))
         return 0
     if args.command == "span":
         _print_span(args.work, args.locator)

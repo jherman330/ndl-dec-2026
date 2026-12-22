@@ -24,7 +24,7 @@ Copy `word_count` from the outline for the covered paragraphs. Do not invent the
 
 Write the beats in `references/homeland/design/beats/<scene-slug>.yaml`. The beats file sets `scene_id` to the scene.
 
-The file holds one or many ordered beats. Each beat names who is in it and what happens. Do not put reader outcomes or literary purpose on a beat. `beat_type` is one of reveal, decision, reversal, confrontation, pursuit, reflection, arrival, departure, loss, gain, alliance, betrayal, setup, payoff, levity, exposition, recognition, or `other` with `beat_type_label`.
+The file holds one or many ordered beats. Each beat names who is in it and what happens. Name the actual event, even when the page withholds that truth from the reader. Do not put reader outcomes or literary purpose on a beat. `beat_type` is one of reveal, decision, reversal, confrontation, pursuit, reflection, arrival, departure, loss, gain, alliance, betrayal, setup, payoff, levity, exposition, recognition, or `other` with `beat_type_label`.
 
 ## Done
 

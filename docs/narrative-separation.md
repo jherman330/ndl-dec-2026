@@ -5,7 +5,7 @@ Each artifact owns one job. Relationships are expected. Repeated creative direct
 | Artifact | Owns |
 |---|---|
 | Spine | Major events and progression |
-| Scene | Literary intent, reader learning, reader wonder |
+| Scene | Literary intent, reader learning, reader wonder, reader withhold |
 | Beats | Fictional events |
 | Heatmap | Intensity and texture |
 | Voice | Literary expression |
@@ -14,25 +14,29 @@ Each artifact owns one job. Relationships are expected. Repeated creative direct
 | Prose | Literary realization |
 | Evaluation | Assessment |
 
+Fictional truth, author knowledge, and reader knowledge are distinct. The authoring agent should know the relevant fictional truth even when that information is intentionally withheld from the reader. Mystery should be created through literary execution, not by depriving the writer of information.
+
 ## Scene
 
 Required creative field after a scene leaves `proposed`: `literary_intent`.
 
-`reader_learning` is understanding, not chronology. `reader_wonder` keeps question ids. `summary` is navigation metadata. `withhold`, `pov`, `transition`, and `author_requirements` are narrow controls.
+`reader_learning` is understanding, not chronology. `reader_wonder` keeps question ids when a question file exists. `reader_withhold` is an optional list of fictional truths that should not yet be explicitly revealed to the reader. Write the truth, not a prohibition. `summary` is navigation metadata. `withhold` remains for older cards. `pov`, `transition`, and `author_requirements` are narrow controls.
 
 Observed reader feeling lives under `observed`. It is not authoring intent.
 
 ## Beats
 
-A simple beat needs `id`, `order`, `beat_type`, and `action`. Reader outcomes do not belong here.
+A simple beat needs `id`, `order`, `beat_type`, and `action`. Beats name what actually happens, including truths withheld from the reader. Reader outcomes do not belong here.
 
 Capture is the default beat mode. Suggestions stay separate from accepted decisions.
 
 ## Brief
 
-`python -m ndl brief --scene domain/anvernish/book1/scenes/000-cold-open` prints the fresh creative brief and an inspection block. Add `--revision` to include the current prose.
+`python -m ndl brief --scene domain/anvernish/book1/scenes/000-cold-open` prints the fresh creative brief and an inspection block. The brief is the authoritative source of scene authoring context. Add `--revision` to include the current prose.
 
-The brief omits hidden `world_truth`, evaluations, and previous prose on a fresh generation. An exact author requirement is copied unchanged.
+On a fresh generation the authoring agent does not open the destination scene Markdown file. Previous prose stays out of the brief and out of the agent's reading. `python -m ndl write-prose --scene <scene-id> --prose <temp-file>` replaces the body and preserves the YAML front matter. That command does not print the previous prose.
+
+The brief includes relevant fictional truth for the author, including `reader_withhold` and question `world_truth` when those records exist. It omits evaluations and previous prose on a fresh generation. An exact author requirement is copied unchanged. The prose honors reader withholding. The brief does not hide the truth from the writer.
 
 ## Rubrics
 

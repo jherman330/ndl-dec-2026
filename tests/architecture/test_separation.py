@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import json
+import shutil
 import sys
+import tempfile
 from pathlib import Path
 
 import yaml
@@ -12,9 +14,10 @@ from jsonschema import Draft202012Validator
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 
-from ndl.brief import assemble_brief  # noqa: E402
-from ndl.repo import load_document, split_front_matter  # noqa: E402
-from ndl.validate import validate_repo  # noqa: E402
+from ndl.brief import assemble_brief, render_brief  # noqa: E402
+from ndl.prose import render_write_result, replace_scene_prose  # noqa: E402
+from ndl.repo import load_document, split_front_matter, split_raw_front_matter  # noqa: E402
+from ndl.validate import _scene_withhold_errors, validate_repo  # noqa: E402
 
 SCENE_FORBIDDEN = {
     "description",
@@ -28,6 +31,7 @@ SCENE_FORBIDDEN = {
     "reader_emotion_transition",
 }
 BEAT_FORBIDDEN = {"function", "reader_change", "tension_change"}
+WITHHELD_TRUTH = "The presence is a primordial dragon."
 
 
 def load_schema(name: str) -> dict:
@@ -41,9 +45,45 @@ def test_cold_open_scene_uses_separated_fields() -> None:
     assert errors == []
     assert SCENE_FORBIDDEN.isdisjoint(meta)
     assert meta["literary_intent"]
-    assert meta["reader_learning"] == ["Creation can be incidental to a primordial being."]
-    assert "He existed before time and space knew which direction to go." in meta["author_requirements"]
-    assert "He was already moving" in body
+    assert meta["reader_learning"]
+    assert meta["reader_wonder"]
+    assert meta["reader_withhold"] == [
+        "The being is a primordial dragon god.",
+        "The barren rock is the future world of Avernesh.",
+        "The fire becomes its sun.",
+        "The specific reason the planet caught his attention.",
+    ]
+    assert meta["required_text"]["opening_line"] == "He existed before time and space knew which direction to go."
+    assert "He existed before time and space knew which direction to go." in body
+
+
+def test_scene_schema_accepts_reader_withhold() -> None:
+    meta, _body = split_front_matter((ROOT / "domain/anvernish/book1/scenes/000-cold-open.md").read_text(encoding="utf-8"))
+    assert isinstance(meta, dict)
+    sample = dict(meta)
+    sample["reader_withhold"] = [WITHHELD_TRUTH]
+    errors = list(Draft202012Validator(load_schema("scene.schema.json")).iter_errors(sample))
+    assert errors == []
+    sample["reader_withhold"] = [""]
+    errors = list(Draft202012Validator(load_schema("scene.schema.json")).iter_errors(sample))
+    assert errors
+    sample["withhold"] = ["Do not name the presence."]
+    sample["reader_withhold"] = [WITHHELD_TRUTH]
+    errors = list(Draft202012Validator(load_schema("scene.schema.json")).iter_errors(sample))
+    assert errors == []
+
+
+def test_validator_rejects_blank_and_duplicate_reader_withhold() -> None:
+    identifier = "domain/anvernish/book1/scenes/example"
+    assert _scene_withhold_errors(identifier, {"reader_withhold": ["  "]}) == [
+        f"{identifier}: reader_withhold/0: empty truth"
+    ]
+    duplicate = _scene_withhold_errors(
+        identifier,
+        {"reader_withhold": [WITHHELD_TRUTH, WITHHELD_TRUTH]},
+    )
+    assert duplicate == [f"{identifier}: reader_withhold/1: duplicate truth"]
+    assert _scene_withhold_errors(identifier, {"reader_withhold": [WITHHELD_TRUTH]}) == []
 
 
 def test_cold_open_beats_are_events() -> None:
@@ -76,19 +116,96 @@ def test_fresh_brief_preserves_requirement_and_omits_prose() -> None:
     assert brief["voice_loaded"] is True
     assert brief["previous_prose_included"] is False
     assert "previous_prose" not in brief
-    assert brief["author_requirements"] == ["He existed before time and space knew which direction to go."]
-    assert brief["hidden_identity_leaked"] is False
+    assert brief["required_text"]["opening_line"] == "He existed before time and space knew which direction to go."
+    assert brief["author_knows_fictional_truth"] is True
+    assert brief["beats"]
+    assert "The primordial dragon travels through emerging realities" in brief["beats"][0]["action"]
     payload = {key: value for key, value in brief.items() if key not in {"included", "excluded", "voice"}}
     dumped = yaml.safe_dump(payload, allow_unicode=True).lower()
-    assert "he was already moving before time and space had a direction" not in dumped
-    assert "world_truth" not in dumped
-    assert "the presence is the dragon" not in dumped
+    rendered = render_brief(brief).lower()
+    _meta, body = split_front_matter((ROOT / "domain/anvernish/book1/scenes/000-cold-open.md").read_text(encoding="utf-8"))
+    current_prose = body.strip().lower()
+    assert current_prose
+    assert current_prose not in dumped
+    assert current_prose not in rendered
+    assert "the dragon moved through the forming dark" not in dumped
+    assert brief["mode"] == "fresh"
+
+
+def test_brief_includes_reader_withhold_as_author_knowledge() -> None:
+    live = assemble_brief("domain/anvernish/book1/scenes/000-cold-open")
+    assert live["reader_withhold"] == [
+        "The being is a primordial dragon god.",
+        "The barren rock is the future world of Avernesh.",
+        "The fire becomes its sun.",
+        "The specific reason the planet caught his attention.",
+    ]
+    assert any(item["truth"] == "The being is a primordial dragon god." for item in live["fictional_truth"])
+    assert live["author_knows_fictional_truth"] is True
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        for relative in (
+            "domain/anvernish/book1/scenes/000-cold-open.md",
+            "domain/anvernish/book1/beats/000-cold-open.yaml",
+            "domain/anvernish/book1/heatmaps/000-cold-open.yaml",
+            "domain/anvernish/voice.md",
+        ):
+            source = ROOT / relative
+            destination = root / relative
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source, destination)
+        scene_path = root / "domain/anvernish/book1/scenes/000-cold-open.md"
+        meta, body = split_front_matter(scene_path.read_text(encoding="utf-8"))
+        assert isinstance(meta, dict)
+        meta["reader_withhold"] = [WITHHELD_TRUTH]
+        dumped_meta = yaml.safe_dump(meta, sort_keys=False, allow_unicode=True)
+        scene_path.write_text("---\n" + dumped_meta + "---\n" + body, encoding="utf-8")
+        withheld = assemble_brief("domain/anvernish/book1/scenes/000-cold-open", root=root)
+        assert withheld["reader_withhold"] == [WITHHELD_TRUTH]
+        assert any(item["truth"] == WITHHELD_TRUTH for item in withheld["fictional_truth"])
+        assert withheld["author_knows_fictional_truth"] is True
+        assert "previous_prose" not in withheld
 
 
 def test_revision_brief_includes_current_prose() -> None:
     brief = assemble_brief("domain/anvernish/book1/scenes/000-cold-open", revision=True)
+    assert brief["mode"] == "revision"
     assert brief["previous_prose_included"] is True
-    assert "He was already moving" in brief["previous_prose"]
+    assert "He existed before time and space knew which direction to go." in brief["previous_prose"]
+
+
+def test_write_prose_preserves_front_matter_and_hides_previous_body() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        relative = "domain/anvernish/book1/scenes/000-cold-open.md"
+        source = ROOT / relative
+        destination = root / relative
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, destination)
+        live_before = source.read_text(encoding="utf-8")
+        original = destination.read_text(encoding="utf-8")
+        raw_front, old_body = split_raw_front_matter(original)
+        meta, _body = split_front_matter(original)
+        assert isinstance(meta, dict)
+        new_prose = "He existed before time and space knew which direction to go. A new body."
+        result = replace_scene_prose(
+            "domain/anvernish/book1/scenes/000-cold-open",
+            new_prose,
+            root=root,
+        )
+        written = destination.read_text(encoding="utf-8")
+        new_front, new_body = split_raw_front_matter(written)
+        expected_front = raw_front.replace(
+            f"word_count: {meta['word_count']}",
+            f"word_count: {len(new_prose.split())}",
+        )
+        assert new_front == expected_front
+        assert new_body.strip() == new_prose
+        assert old_body.strip() not in written
+        output = render_write_result(result)
+        assert old_body.strip() not in output
+        assert "previous_prose_returned: false" in output
+        assert source.read_text(encoding="utf-8") == live_before
 
 
 def test_repo_validates_except_known_raw_context() -> None:
@@ -98,10 +215,14 @@ def test_repo_validates_except_known_raw_context() -> None:
 
 if __name__ == "__main__":
     test_cold_open_scene_uses_separated_fields()
+    test_scene_schema_accepts_reader_withhold()
+    test_validator_rejects_blank_and_duplicate_reader_withhold()
     test_cold_open_beats_are_events()
     test_cold_open_heatmap_uses_fantasy_v2()
     test_homeland_heatmap_stays_on_v1()
     test_fresh_brief_preserves_requirement_and_omits_prose()
+    test_brief_includes_reader_withhold_as_author_knowledge()
     test_revision_brief_includes_current_prose()
+    test_write_prose_preserves_front_matter_and_hides_previous_body()
     test_repo_validates_except_known_raw_context()
-    print("7 passed")
+    print("11 passed")

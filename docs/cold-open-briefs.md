@@ -30,9 +30,11 @@ The fresh brief is printed by:
 python -m ndl brief --scene domain/anvernish/book1/scenes/000-cold-open
 ```
 
-It includes literary intent, reader learning, reader wonder, exact author requirements, disclosure constraints that do not name the hidden identities, transition, POV, beat actions, heatmap scores without rationales, and voice guidance from section 1 onward.
+It includes literary intent, reader learning, reader wonder, reader withhold when present, relevant fictional truth for the author, exact author requirements, transition, POV, beat actions, heatmap scores without rationales, and voice guidance from section 1 onward.
 
-It excludes summary, observed feeling, question `world_truth`, evaluations, unrelated canon, and previous prose.
+It excludes summary, observed feeling, evaluations, unrelated canon, and previous prose. Question `world_truth` is author knowledge. The page still honors reader withholding.
+
+Fresh generation reads that brief. It does not open `domain/anvernish/book1/scenes/000-cold-open.md`. New prose is stored with `python -m ndl write-prose`, which keeps the YAML front matter and does not print the previous body. Revision is a separate pass and uses `--revision` when the current prose is needed.
 
 The approved opening sentence is preserved exactly:
 
