@@ -1,0 +1,23 @@
+---
+name: blind-reader
+description: Record what a reader appears to learn, infer, feel, and wonder from scene prose alone. Use as the first evaluation pass, before any comparison with the scene card. Must not read bios, canon, intent, beats, or withhold lists.
+disable-model-invocation: true
+---
+
+# Blind reader
+
+## Allowed
+
+The scene prose. Earlier scene prose the author has already accepted for reading, if any. A short instruction to read as a first-time reader.
+
+## Forbidden
+
+Scene card, beats, prescribed heatmap, questions, `world_truth`, bios, world files, spine, and any explanation of intent.
+
+## Write
+
+`domain/<world>/book1/evaluations/<slug>-blind-reader.md`, type `literary-evaluation`, `context_mode: blind`, `skill: blind-reader`, `skill_version: "1"`, `rubric: reader.v1`.
+
+Fill `reader_report`: learned, inferred, believed, unclear, questions, emotions, continue_reading, misunderstandings. Distinguish productive mystery from confusion. Quote the passage that caused each strong reaction.
+
+Compute `prose_hash` as SHA-256 of the scene body. Status `draft`. Do not compare with the card in this pass.

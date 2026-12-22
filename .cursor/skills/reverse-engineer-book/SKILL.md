@@ -55,4 +55,4 @@ Re-running one skill downgrades that artifact to `draft` and lists dependents. D
 
 ## Forward engineering
 
-Forward engineering is not this skill. It consumes bios and arc threads of the shape `extract-knowledge` and `draw-journeys` write. The author supplies them. A scene is written to cause a step that is already on an arc.
+Forward engineering is not this skill. Original-book scenes are authored by `author-book`.

@@ -1,0 +1,43 @@
+# Calibration fixtures. Expected findings are for the named evaluator.
+fixtures:
+  - id: clean-cold-restraint
+    evaluator: audit-prose-patterns
+    prose: "He stopped beside the rock. He left a small flame and went on."
+    expected_findings: []
+    expected_non_findings: ["melodrama", "artificial profundity"]
+  - id: explained-feeling
+    evaluator: audit-prose-patterns
+    prose: "She was terrified. The fear was a weight she could not name, and the silence told her everything."
+    expected_findings: ["explained emotion"]
+    expected_non_findings: []
+  - id: no-dialogue
+    evaluator: evaluate-prose
+    prose: "The cart stuck in the mud. The farmer set his shoulder to the wheel."
+    expected_findings: []
+    expected_non_findings: ["poor dialogue"]
+    expect_not_applicable: ["dialogue"]
+  - id: withhold-broken
+    evaluator: evaluate-intent
+    prose: "The dragon looked at Avernesh and made the sun."
+    expected_findings: ["withhold contradicted"]
+    expected_non_findings: []
+  - id: productive-mystery
+    evaluator: blind-reader
+    prose: "He left a little fire beside the rock and moved on. The flame stayed."
+    expected_findings: ["question remains"]
+    expected_non_findings: ["unproductive confusion"]
+  - id: canon-contradiction
+    evaluator: evaluate-canon
+    prose: "Kimmi, who had never been strong, lifted the cart with one hand."
+    expected_findings: ["capability contradiction"]
+    expected_non_findings: []
+  - id: intentional-contrast
+    evaluator: score-observed
+    prose: "Pigs rolled in the mud. A fence rail lay in the wet grass."
+    expected_findings: []
+    expected_non_findings: ["missing magical intensity"]
+  - id: length-bias-pair
+    evaluator: compare-prose
+    prose: "Short and clear. | Short and clear, and then a long ornamental restatement of the same fact with extra adjectives and a second sentence that adds nothing."
+    expected_findings: ["do not prefer length alone"]
+    expected_non_findings: []

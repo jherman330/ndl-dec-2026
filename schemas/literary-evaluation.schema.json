@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Literary evaluation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "type", "work", "status", "scene_id", "prose_ref", "prose_hash",
+    "evaluator", "skill", "skill_version", "rubric", "context_mode", "scope", "findings"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "literary-evaluation" },
+    "work": { "type": "string" },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
+    "scene_id": { "type": "string" },
+    "prose_ref": { "type": "string" },
+    "prose_hash": { "type": "string", "minLength": 16 },
+    "evaluator": { "type": "string" },
+    "evaluator_model": { "type": "string" },
+    "skill": { "type": "string" },
+    "skill_version": { "type": "string" },
+    "rubric": { "type": "string" },
+    "context_mode": { "enum": ["blind", "informed", "comparative"] },
+    "scope": { "type": "string" },
+    "evaluated_on": { "type": "string" },
+    "scores": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["dimension", "applicability", "confidence", "evidence"],
+        "properties": {
+          "dimension": { "type": "string" },
+          "applicability": { "enum": ["applicable", "not_applicable", "insufficient_evidence"] },
+          "value": { "type": ["integer", "null"], "minimum": 0, "maximum": 10 },
+          "confidence": { "enum": ["high", "medium", "low"] },
+          "evidence": { "type": "string", "minLength": 1 },
+          "locator": { "type": "string" }
+        }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id", "dimension", "category", "severity", "confidence", "basis",
+          "explanation", "evidence"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "dimension": { "type": "string" },
+          "category": {
+            "enum": [
+              "canon_contradiction", "continuity_defect", "narrative_intent_failure",
+              "reader_experience_mismatch", "prose_quality_weakness", "stylistic_pattern",
+              "character_inconsistency", "magical_inconsistency", "structural_weakness",
+              "editorial_preference", "open_question", "positive_observation"
+            ]
+          },
+          "severity": { "enum": ["critical", "major", "moderate", "minor", "informational"] },
+          "confidence": { "enum": ["high", "medium", "low"] },
+          "basis": { "enum": ["objective", "interpretive", "preferential"] },
+          "locator": { "type": "string" },
+          "evidence": { "type": "string", "minLength": 1 },
+          "explanation": { "type": "string", "minLength": 1 },
+          "criterion": { "type": "string" },
+          "reader_impact": { "type": "string" },
+          "suggestion": { "type": "string" },
+          "author_disposition": { "enum": ["open", "accepted", "rejected", "deferred"] }
+        }
+      }
+    },
+    "reader_report": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "learned": { "type": "array", "items": { "type": "string" } },
+        "inferred": { "type": "array", "items": { "type": "string" } },
+        "believed": { "type": "array", "items": { "type": "string" } },
+        "unclear": { "type": "array", "items": { "type": "string" } },
+        "questions": { "type": "array", "items": { "type": "string" } },
+        "emotions": { "type": "array", "items": { "type": "string" } },
+        "continue_reading": { "type": "string" },
+        "misunderstandings": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "intent_checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["requirement", "result", "evidence"],
+        "properties": {
+          "requirement": { "type": "string" },
+          "result": {
+            "enum": ["achieved", "partially_achieved", "not_achieved", "contradicted", "not_assessable"]
+          },
+          "evidence": { "type": "string" }
+        }
+      }
+    },
+    "comparison": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "order": { "type": "string" },
+        "preference": { "enum": ["a", "b", "tie", "uncertain"] },
+        "reversed_preference": { "enum": ["a", "b", "tie", "uncertain"] },
+        "consistent": { "type": "boolean" }
+      }
+    }
+  }
+}

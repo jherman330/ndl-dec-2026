@@ -1,0 +1,19 @@
+id: intent.v1
+meaning: "Each requirement is achieved, partially achieved, not achieved, contradicted, or not assessable. Prose need not repeat a beat description."
+results:
+  - achieved
+  - partially_achieved
+  - not_achieved
+  - contradicted
+  - not_assessable
+checks:
+  - narrative_intent
+  - scene_objective
+  - required_beats
+  - flexible_beats
+  - reader_knowledge
+  - reader_inference
+  - reader_questions
+  - withhold
+  - emotion_transition
+  - exit_and_next_scene

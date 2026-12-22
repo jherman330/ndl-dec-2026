@@ -1,0 +1,22 @@
+id: fantasy.v2
+status: proposed
+extends: fantasy.v1
+note: "Not in force. Heatmaps still use fantasy.v1. This proposal adds dimensions fantasy.v1 was not built to measure."
+added_dimensions:
+  - id: wonder_and_awe
+    anchors:
+      0: "No scale or awe registers."
+      5: "One moment of scale or awe is present, and the scene does not explain it away."
+      10: "Awe at that scale is the scene's main experience."
+  - id: intimacy
+    anchors:
+      0: "No interpersonal closeness is present."
+      5: "One moment of closeness changes the scene."
+      10: "Closeness is the scene's main experience."
+  - id: discovery
+    anchors:
+      0: "The reader gains no new understanding."
+      5: "The reader gains one meaningful understanding."
+      10: "Discovery is the scene's main work."
+held:
+  - "Magical spectacle stays out until a scene needs a measure distinct from wonder and from action."

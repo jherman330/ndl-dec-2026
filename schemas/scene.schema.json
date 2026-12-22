@@ -3,7 +3,7 @@
   "title": "Scene",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "type", "work", "status", "origin", "chapter_id", "source_spans", "description", "narrative_intent"],
+  "required": ["id", "type", "work", "status", "origin", "description", "narrative_intent"],
   "properties": {
     "id": { "type": "string" },
     "type": { "const": "scene" },
@@ -81,7 +81,7 @@
     {
       "if": { "properties": { "status": { "const": "approved" } }, "required": ["status"] },
       "then": {
-        "required": ["word_count", "beats_id"]
+        "required": ["chapter_id", "source_spans", "word_count", "beats_id"]
       }
     }
   ]

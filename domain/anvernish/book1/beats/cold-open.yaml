@@ -1,0 +1,69 @@
+# Beats for the cold open. No paragraph ranges until the prose is aligned.
+id: domain/anvernish/book1/beats/cold-open
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/cold-open
+status: draft
+beats:
+  - id: domain/anvernish/book1/beats/cold-open#1
+    order: 1
+    beat_type: setup
+    flexibility: required
+    function: Open on a presence that was already moving before ordinary time.
+    participants:
+      - the presence
+    action: He exists before time and space have a direction. He moves. Form sometimes gathers where he passes, and he does not stop for it.
+    information: The forming is incidental. No other being is introduced. Nothing is named.
+    emotional_change: The reader meets scale without a threat.
+    tension_change: Curiosity, with no danger.
+    state_change: ""
+    reader_change: The reader infers that extraordinary capability can be casual.
+    confidence: inferred
+  - id: domain/anvernish/book1/beats/cold-open#2
+    order: 2
+    beat_type: recognition
+    flexibility: required
+    function: Let a barren rock catch him, and leave the reason unexplained.
+    participants:
+      - the presence
+    action: He pauses beside an otherwise unremarkable rock. Something about it holds him. He does not examine it as a task.
+    information: What caught his attention is not told.
+    emotional_change: Mild interest, quickly contained.
+    tension_change: The question of why this rock, and no answer.
+    state_change: ""
+    reader_change: The reader wonders why the rock mattered, and is not given the reason.
+    related_beats:
+      - domain/anvernish/book1/beats/cold-open#1
+    confidence: inferred
+  - id: domain/anvernish/book1/beats/cold-open#3
+    order: 3
+    beat_type: gain
+    flexibility: required
+    function: Leave a little fire as a whim, not a design.
+    participants:
+      - the presence
+    action: He leaves a small flame beside the rock, as if warmth might someday make the stone interesting. The act costs him no visible effort.
+    information: The flame is not called the sun. The rock is not called a world.
+    emotional_change: The reader feels the size of the act against the smallness of his attention.
+    tension_change: Wonder, with no prophecy attached.
+    state_change: A little fire is left burning beside the rock.
+    reader_change: The reader infers that the act was casual, and wonders what the fire will become.
+    related_beats:
+      - domain/anvernish/book1/beats/cold-open#2
+    confidence: inferred
+  - id: domain/anvernish/book1/beats/cold-open#4
+    order: 4
+    beat_type: departure
+    flexibility: required
+    function: Let him move on, and leave the next scene free to cut to ordinary life.
+    participants:
+      - the presence
+    action: He continues on his way. There is no blessing, no promise, and no return.
+    information: The fire remains. He does not.
+    emotional_change: Indifference closes the scene.
+    tension_change: The questions stay open. Nothing ominous is announced.
+    state_change: The presence has moved on. The fire is still there.
+    reader_change: The reader is left with the fire and no explanation.
+    related_beats:
+      - domain/anvernish/book1/beats/cold-open#3
+    confidence: inferred

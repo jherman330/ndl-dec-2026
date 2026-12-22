@@ -31,3 +31,4 @@ These records persist standing decisions so a closed question can be cited as ad
 | [0025-yigoryl-draft.md](0025-yigoryl-draft.md) | Yigoryl's draft is stored. The received text ends mid-sentence. |
 | [0026-yigoryl-answers.md](0026-yigoryl-answers.md) | Yigoryl is Nature and planet energy to a degree. The staff connects with Kimmi. |
 | [0027-reader-fields.md](0027-reader-fields.md) | Scenes may withhold and infer. Beats may change the reader only. Questions may hold a hidden answer. |
+| [0028-scene-before-prose.md](0028-scene-before-prose.md) | A scene may omit chapter and paragraph spans until it is approved. |

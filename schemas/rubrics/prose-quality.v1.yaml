@@ -1,0 +1,49 @@
+id: prose-quality.v1
+scale: "Integers 0 through 10 when applicable. Anchors at 0, 5, and 10. Not applicable and insufficient evidence carry no value."
+meaning: "A score measures quality of execution, not narrative intensity. A high heatmap score is not a prose-quality score. Do not average these dimensions into one number."
+evidence: "Every applicable score quotes or locates a passage. A dimension the scene does not use is not_applicable."
+dimensions:
+  - id: clarity
+    definition: "The reader can tell what is happening, who is acting, and where."
+    anchors: {0: "The action or reference is unclear.", 5: "The scene is followable, with a few muddy spots.", 10: "Each sentence lands without a second reading."}
+    not_applicable: "Never, for prose that exists."
+  - id: voice
+    definition: "The narration has a stable manner that fits the work's voice file."
+    anchors: {0: "The manner shifts or fights the voice file.", 5: "The manner is mostly stable.", 10: "The manner is consistent and specific to this book."}
+  - id: sentence_craft
+    definition: "Sentences are shaped, varied, and free of accidental breakage."
+    anchors: {0: "Sentences collapse or repeat one mold.", 5: "Sentences are serviceable.", 10: "Length and shape serve the moment."}
+  - id: rhythm
+    definition: "Cadence supports the scene's pace."
+    anchors: {0: "Cadence fights the scene.", 5: "Cadence is even.", 10: "Cadence changes when the scene changes."}
+  - id: word_choice
+    definition: "Words are precise and earned."
+    anchors: {0: "Words are vague, inflated, or wrong.", 5: "Words are adequate.", 10: "Words are exact."}
+  - id: immersion
+    definition: "The scene has physical presence."
+    anchors: {0: "The scene is abstract.", 5: "Some concrete detail is present.", 10: "Place, body, and action are present without a catalog."}
+  - id: showing
+    definition: "Feeling and significance are dramatized where the scene needs them."
+    anchors: {0: "The page names the feeling and stops.", 5: "Some dramatizing, some naming.", 10: "The reader can infer the feeling from the action."}
+    false_positive: "A plain statement of fact is not telling."
+  - id: economy
+    definition: "The scene spends words on what it needs."
+    anchors: {0: "The scene repeats or explains what it already showed.", 5: "Some excess.", 10: "Nothing necessary is missing, and little is spare."}
+  - id: pov_discipline
+    definition: "The narration stays inside the chosen viewpoint and distance."
+    anchors: {0: "The viewpoint slips.", 5: "The viewpoint mostly holds.", 10: "The viewpoint holds, including what this person cannot know."}
+    not_applicable: "A scene with no viewpoint character, such as a distant cold open, may still be scored for distance."
+  - id: figurative_language
+    definition: "Images are coherent and few enough to see."
+    anchors: {0: "Images collide or pile up.", 5: "Images are occasional and clear.", 10: "An image earns its place."}
+    not_applicable: "A scene with no figurative language is not_applicable, not a low score."
+  - id: dialogue
+    definition: "Speech sounds like these people and does work."
+    anchors: {0: "Speech is interchangeable or explanatory.", 5: "Speech is usable.", 10: "Speech is particular and carries subtext."}
+    not_applicable: "A scene with no dialogue."
+  - id: tonal_control
+    definition: "The tone matches the scene's intent and does not inflate it."
+    anchors: {0: "Tone overplays or undercuts the intent.", 5: "Tone mostly holds.", 10: "Tone is exact."}
+  - id: mechanics
+    definition: "Grammar, punctuation, and reference are correct enough to read."
+    anchors: {0: "Errors block reading.", 5: "Occasional slips.", 10: "Clean."}
