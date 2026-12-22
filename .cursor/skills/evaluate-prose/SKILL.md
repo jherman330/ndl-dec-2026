@@ -10,4 +10,4 @@ Read `schemas/rubrics/prose-quality.v1.yaml`, the scene prose, and `domain/<worl
 
 Score only applicable dimensions. No dialogue means dialogue is `not_applicable`, with no numeric value. No figurative language is `not_applicable`.
 
-Write `domain/<world>/book1/evaluations/<slug>-evaluate-prose.md`. Every applicable score needs a quoted passage. Do not average the scores. Do not treat a heatmap value as a quality score.
+Write the evaluation under `domain/<world>/book1/scenes/<slug>/evaluations/`. The first file may be `<slug>-evaluate-prose.md`. A later pass writes a new file and does not overwrite. Every applicable score needs a quoted passage. Do not average the scores. Do not treat a heatmap value as a quality score.

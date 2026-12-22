@@ -9,7 +9,15 @@ import json
 import yaml
 from jsonschema import Draft202012Validator
 
-from ndl.repo import artifact_id, load_document, repo_root
+from ndl.repo import load_document, repo_root
+from ndl.resolve import (
+    discover_runs,
+    is_archive,
+    is_scene_directory,
+    logical_id,
+    prose_word_count,
+    run_number,
+)
 
 SCHEMA_FOR_TYPE = {
     "book": "book.schema.json",
@@ -74,6 +82,8 @@ def validate_repo(root: Path | None = None) -> list[str]:
     schemas = _load_schemas(root)
     errors: list[str] = []
     documents: dict[str, dict] = {}
+    seen_ids: dict[str, str] = {}
+    errors.extend(_layout_errors(root))
     for path in _artifact_paths(root):
         try:
             loaded = load_document(path)
@@ -89,14 +99,23 @@ def validate_repo(root: Path | None = None) -> list[str]:
             errors.append(f"{_rel(path, root)}: unknown type {doc_type!r}")
             continue
         identifier = loaded.get("id")
-        expected = artifact_id(path, root)
+        expected = logical_id(path, root)
         if identifier != expected:
             errors.append(f"{_rel(path, root)}: id is {identifier!r}, path id is {expected!r}")
+        schema_doc = loaded
+        if path.name == "scene.yaml":
+            errors.extend(_scene_centric_card_errors(_rel(path, root), path, loaded))
+            schema_doc = _scene_centric_schema_doc(path, loaded)
         validator = Draft202012Validator(schemas[schema_name])
-        for error in sorted(validator.iter_errors(loaded), key=lambda item: list(item.path)):
+        for error in sorted(validator.iter_errors(schema_doc), key=lambda item: list(item.path)):
             location = "/".join(str(part) for part in error.path) or "(root)"
             errors.append(f"{_rel(path, root)}: {location}: {error.message}")
-        documents[str(identifier)] = loaded
+        key = str(identifier)
+        if key in seen_ids:
+            errors.append(f"{_rel(path, root)}: duplicate id {key} also in {seen_ids[key]}")
+        else:
+            seen_ids[key] = _rel(path, root)
+            documents[key] = loaded
         if doc_type == "heatmap":
             errors.extend(_heatmap_errors(_rel(path, root), loaded))
         if doc_type == "literary-evaluation":
@@ -107,6 +126,7 @@ def validate_repo(root: Path | None = None) -> list[str]:
             errors.extend(_spine_errors(_rel(path, root), loaded))
     errors.extend(_reference_errors(documents))
     errors.extend(_coverage_errors(documents))
+    errors.extend(_run_number_errors(root))
     return errors
 
 
@@ -120,9 +140,12 @@ def write_index(root: Path | None = None) -> Path:
             continue
         if not isinstance(loaded, dict) or "id" not in loaded:
             continue
+        identifier = loaded.get("id")
+        if any(row["id"] == identifier for row in rows):
+            continue
         rows.append(
             {
-                "id": loaded.get("id"),
+                "id": identifier,
                 "type": loaded.get("type"),
                 "status": loaded.get("status"),
                 "work": loaded.get("work"),
@@ -540,10 +563,110 @@ def _artifact_paths(root: Path) -> list[Path]:
             continue
         for path in base.rglob("*"):
             if path.suffix.lower() in {".yaml", ".yml", ".md"} and path.is_file():
-                if path.name == ".gitkeep" or "archive" in path.parts:
+                if path.name == ".gitkeep" or is_archive(path):
+                    continue
+                if path.name == "prose.md" and (path.parent / "scene.yaml").is_file():
                     continue
                 found.append(path)
     return sorted(found)
+
+
+def _layout_errors(root: Path) -> list[str]:
+    errors: list[str] = []
+    for name in ROOTS:
+        base = root / name
+        if not base.exists():
+            continue
+        for scenes in base.rglob("scenes"):
+            if not scenes.is_dir() or is_archive(scenes):
+                continue
+            for child in scenes.iterdir():
+                if child.name == "archive" or not child.is_dir():
+                    artifact = child.with_suffix("")
+                    scene_dir = scenes / child.stem
+                    if child.suffix.lower() == ".md" and is_scene_directory(scene_dir):
+                        errors.append(
+                            f"{_rel(child, root)}: scene exists in both artifact-centric and scene-centric layouts"
+                        )
+                    continue
+                if child.name == "archive":
+                    continue
+                if not is_scene_directory(child):
+                    errors.append(f"{_rel(child, root)}: scene directory has no scene.yaml")
+                    continue
+                errors.extend(_scene_directory_errors(child, root))
+                sibling = scenes / f"{child.name}.md"
+                if sibling.is_file():
+                    errors.append(
+                        f"{_rel(sibling, root)}: scene exists in both artifact-centric and scene-centric layouts"
+                    )
+    return errors
+
+
+def _scene_directory_errors(scene_dir: Path, root: Path) -> list[str]:
+    errors: list[str] = []
+    allowed_files = {
+        "scene.yaml",
+        "prose.md",
+        "beats.yaml",
+        "heatmap.yaml",
+        "heatmap.observed.yaml",
+    }
+    for path in scene_dir.iterdir():
+        if path.name in {"evaluations", "runs"} and path.is_dir():
+            continue
+        if path.is_file() and (path.name in allowed_files or path.name.startswith("heatmap.observed.")):
+            continue
+        errors.append(f"{_rel(path, root)}: unexpected path in scene directory")
+    return errors
+
+
+def _scene_centric_card_errors(label: str, path: Path, doc: dict) -> list[str]:
+    errors: list[str] = []
+    if "word_count" in doc:
+        errors.append(f"{label}: scene-centric cards do not store word_count")
+    if doc.get("status") == "approved":
+        prose = path.parent / "prose.md"
+        if not prose.is_file() or not prose.read_text(encoding="utf-8").strip():
+            errors.append(f"{label}: approved scene-centric scene has no prose")
+    return errors
+
+
+def _scene_centric_schema_doc(path: Path, doc: dict) -> dict:
+    schema_doc = dict(doc)
+    if doc.get("status") == "approved" and "word_count" not in schema_doc:
+        prose = path.parent / "prose.md"
+        if prose.is_file():
+            schema_doc["word_count"] = prose_word_count(prose.read_text(encoding="utf-8"))
+    return schema_doc
+
+
+def _run_number_errors(root: Path) -> list[str]:
+    errors: list[str] = []
+    books: list[Path] = []
+    domain = root / "domain"
+    if domain.is_dir():
+        for world in domain.iterdir():
+            book = world / "book1"
+            if book.is_dir():
+                books.append(book)
+    references = root / "references"
+    if references.is_dir():
+        for work in references.iterdir():
+            if work.is_dir():
+                books.append(work)
+    for book in books:
+        seen: dict[int, str] = {}
+        for path in discover_runs(book):
+            number = run_number(path)
+            if number is None:
+                continue
+            label = _rel(path, root)
+            if number in seen:
+                errors.append(f"{label}: duplicate run number {number} also in {seen[number]}")
+            else:
+                seen[number] = label
+    return errors
 
 
 def _load_schemas(root: Path) -> dict[str, dict]:

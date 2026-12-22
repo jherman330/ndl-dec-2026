@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/beats/100-ordinary-life
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/100-ordinary-life
+status: draft
+beats:
+  - id: domain/anvernish/book1/beats/100-ordinary-life#1
+    order: 1
+    beat_type: setup
+    action: Unnamed farmers struggle with livestock on the agricultural outskirts of Highmere.
+  - id: domain/anvernish/book1/beats/100-ordinary-life#2
+    order: 2
+    beat_type: arrival
+    action: Kimmi and troops pass at a short distance, returning toward town. They do not stop or speak with the farmers.

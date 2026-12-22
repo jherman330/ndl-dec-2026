@@ -6,16 +6,23 @@ from pathlib import Path
 
 import yaml
 
-from ndl.repo import load_document, repo_root, split_front_matter
+from ndl.repo import load_document, repo_root
+from ndl.resolve import (
+    ResolveError,
+    prescribed_heatmap_path,
+    read_prose,
+    read_scene,
+    resolve,
+    resolve_optional,
+)
 
 
 def assemble_brief(scene_id: str, *, revision: bool = False, root: Path | None = None) -> dict:
     root = root or repo_root()
-    scene_path = _artifact_path(root, scene_id, ".md")
-    scene_text = scene_path.read_text(encoding="utf-8")
-    scene, body = split_front_matter(scene_text)
-    if not isinstance(scene, dict) or scene.get("type") != "scene":
-        raise ValueError(f"{scene_id} is not a scene")
+    try:
+        scene, _scene_path = read_scene(scene_id, root=root)
+    except ResolveError as exc:
+        raise ValueError(str(exc)) from exc
 
     included: list[str] = []
     excluded: list[str] = []
@@ -66,18 +73,17 @@ def assemble_brief(scene_id: str, *, revision: bool = False, root: Path | None =
 
     beats_id = scene.get("beats_id")
     if isinstance(beats_id, str):
-        beats = load_document(_artifact_path(root, beats_id, ".yaml"))
+        beats = load_document(resolve(beats_id, root=root))
         brief["beats"] = _beat_brief(beats if isinstance(beats, dict) else {})
         included.append(beats_id)
     else:
         excluded.append("beats: none linked")
 
-    heatmap_id = scene_id.replace("/scenes/", "/heatmaps/")
-    heatmap_path = _artifact_path(root, heatmap_id, ".yaml")
-    if heatmap_path.exists():
+    heatmap_path = prescribed_heatmap_path(scene_id, root=root)
+    if heatmap_path is not None:
         heatmap = load_document(heatmap_path)
         brief["heatmap"] = _heatmap_brief(heatmap if isinstance(heatmap, dict) else {})
-        included.append(heatmap_id)
+        included.append(str(heatmap.get("id") if isinstance(heatmap, dict) else heatmap_path))
     else:
         excluded.append("heatmap: none")
 
@@ -92,7 +98,7 @@ def assemble_brief(scene_id: str, *, revision: bool = False, root: Path | None =
     excluded.append("canon: unrelated world files stay out of a fresh brief")
     excluded.append("evaluations: evaluator instructions are not authoring context")
     if revision:
-        brief["previous_prose"] = body.strip()
+        brief["previous_prose"] = read_prose(scene_id, root=root)
         included.append("scene.body")
     else:
         excluded.append("previous prose: omitted on a fresh generation")
@@ -122,10 +128,6 @@ def render_brief(brief: dict) -> str:
     )
 
 
-def _artifact_path(root: Path, identifier: str, suffix: str) -> Path:
-    return root / f"{identifier}{suffix}"
-
-
 def _world_name(scene_id: str) -> str | None:
     parts = scene_id.split("/")
     if len(parts) >= 2 and parts[0] == "domain":
@@ -134,10 +136,8 @@ def _world_name(scene_id: str) -> str | None:
 
 
 def _direction(root: Path, identifier: str, field: str) -> str | None:
-    path_yaml = _artifact_path(root, identifier, ".yaml")
-    path_md = _artifact_path(root, identifier, ".md")
-    path = path_yaml if path_yaml.exists() else path_md
-    if not path.exists():
+    path = resolve_optional(identifier, root=root)
+    if path is None:
         return None
     loaded = load_document(path)
     if isinstance(loaded, dict):
@@ -223,12 +223,11 @@ def _scene_questions(root: Path, scene_id: str, scene: dict) -> list[dict]:
 
 
 def _load_question(root: Path, question_id: str) -> dict | None:
-    for suffix in (".md", ".yaml", ".yml"):
-        path = root / f"{question_id}{suffix}"
-        if path.exists():
-            loaded = load_document(path)
-            return loaded if isinstance(loaded, dict) else None
-    return None
+    path = resolve_optional(question_id, root=root)
+    if path is None:
+        return None
+    loaded = load_document(path)
+    return loaded if isinstance(loaded, dict) else None
 
 
 def _question_paths(root: Path, work_id: str) -> list[Path]:

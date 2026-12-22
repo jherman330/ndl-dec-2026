@@ -1,0 +1,26 @@
+id: domain/anvernish/book1/scenes/100-ordinary-life
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 100
+literary_intent: >
+  Cut hard from the cold open into ordinary life, with no bridge
+  and no look back at the primordial scene. Ground the reader in
+  the agricultural outskirts of Highmere, where unnamed farmers
+  are struggling with livestock. Then let Kimmi and troops pass
+  at a short distance, returning toward town. The contrast is
+  the point: mortal work, small trouble, and a watch coming home.
+reader_learning:
+  - After the cosmic opening, life here is ordinary farm work and ordinary trouble.
+  - Kimmi is a captain of the watch, returning toward Highmere with troops.
+reader_wonder:
+  - question_id: domain/anvernish/book1/questions/what-has-the-patrol-been-doing
+    text: What has the patrol been doing?
+    state: introduced
+  - question_id: domain/anvernish/book1/questions/what-waits-in-highmere
+    text: What waits for them in Highmere?
+    state: introduced
+beats_id: domain/anvernish/book1/beats/100-ordinary-life
+transition: Abrupt cut from the cold open, with no bridge. After this scene, the watch tavern.
+summary: Unnamed farmers struggle with livestock on the outskirts of Highmere. Kimmi and troops pass at a short distance, returning toward town.

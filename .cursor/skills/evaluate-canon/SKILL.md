@@ -10,4 +10,4 @@ Read the prose, then only the bios and world files the scene touches. A truth wi
 
 Check names, capabilities, injuries, places, and what each person can know. A character who forgets a locked capability needs a finding. A new capability invented to end a fight is a finding.
 
-Write `domain/<world>/book1/evaluations/<slug>-evaluate-canon.md`. Do not edit canon.
+Write the evaluation under `domain/<world>/book1/scenes/<slug>/evaluations/`. The first file may be `<slug>-evaluate-canon.md`. A later pass writes a new file and does not overwrite. Do not edit canon.

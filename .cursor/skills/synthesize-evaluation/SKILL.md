@@ -6,8 +6,8 @@ disable-model-invocation: true
 
 # Synthesize an evaluation
 
-Read every literary-evaluation file for the scene. Keep the source skill on each finding. Merge duplicates. Put canon contradictions and intent contradictions first. Keep preferences labeled as preferences. Keep positive findings.
+Read the literary-evaluation files for the scene whose `prose_hash` matches the current normalized prose. If more than one current file exists for the same skill, stop and ask which one to use. Historical reports stay readable and are not treated as current findings. Keep the source skill on each finding. Merge duplicates. Put canon contradictions and intent contradictions first. Keep preferences labeled as preferences. Keep positive findings.
 
 Say whether the prose is ready for author review. Recommend only changes that address a finding. Do not rewrite the prose. Do not drop a critical finding because other scores are high.
 
-Write `domain/<world>/book1/evaluations/<slug>-synthesis.md`.
+Write the synthesis under `domain/<world>/book1/scenes/<slug>/evaluations/`. The first file may be `<slug>-synthesis.md`. A later pass writes a new file and does not overwrite.

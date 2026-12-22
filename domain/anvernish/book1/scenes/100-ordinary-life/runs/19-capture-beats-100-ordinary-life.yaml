@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/runs/19-capture-beats-100-ordinary-life
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/beats/100-ordinary-life
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/100-ordinary-life
+  - docs/decisions/0003-book-opener
+outputs:
+  - domain/anvernish/book1/beats/100-ordinary-life
+  - domain/anvernish/book1/scenes/100-ordinary-life
+next_action: Author review of the beats. Do not write prose until the author says the scene is ready.

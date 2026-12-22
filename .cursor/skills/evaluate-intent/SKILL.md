@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Read `schemas/rubrics/intent.v2.yaml`, the scene card, the beats, and the prose.
 
-Write `domain/<world>/book1/evaluations/<slug>-evaluate-intent.md` with `intent_checks`. Mark each requirement `achieved`, `partially_achieved`, `not_achieved`, `contradicted`, or `not_assessable`. A flexible beat may be absent. A required beat must happen. The prose need not paraphrase the beat file. A `reader_withhold` or `withhold` truth that the page explicitly reveals is `contradicted`. An author requirement or `required_text` line that was designated exact must appear exactly.
+Write the evaluation under `domain/<world>/book1/scenes/<slug>/evaluations/`. The first file may be `<slug>-evaluate-intent.md`. A later pass writes a new file and does not overwrite. Include `intent_checks`. Mark each requirement `achieved`, `partially_achieved`, `not_achieved`, `contradicted`, or `not_assessable`. A flexible beat may be absent. A required beat must happen. The prose need not paraphrase the beat file. A `reader_withhold` or `withhold` truth that the page explicitly reveals is `contradicted`. An author requirement or `required_text` line that was designated exact must appear exactly.
 
 Assess three withhold outcomes separately:
 

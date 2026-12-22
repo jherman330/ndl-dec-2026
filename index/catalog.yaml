@@ -5,42 +5,142 @@ artifacts:
   type: beats
   status: draft
   work: domain/anvernish/book1/work
-  path: domain/anvernish/book1/beats/000-cold-open.yaml
+  path: domain/anvernish/book1/scenes/000-cold-open/beats.yaml
+- id: domain/anvernish/book1/beats/100-ordinary-life
+  type: beats
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/100-ordinary-life/beats.yaml
 - id: domain/anvernish/book1/evaluations/000-cold-open-blind-reader
   type: literary-evaluation
   status: draft
   work: domain/anvernish/book1/work
-  path: domain/anvernish/book1/evaluations/000-cold-open-blind-reader.md
+  path: domain/anvernish/book1/scenes/000-cold-open/evaluations/000-cold-open-blind-reader.md
 - id: domain/anvernish/book1/heatmaps/000-cold-open
   type: heatmap
   status: draft
   work: domain/anvernish/book1/work
-  path: domain/anvernish/book1/heatmaps/000-cold-open.yaml
-- id: domain/anvernish/book1/questions/what-is-this-presence
+  path: domain/anvernish/book1/scenes/000-cold-open/heatmap.yaml
+- id: domain/anvernish/book1/heatmaps/100-ordinary-life
+  type: heatmap
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/100-ordinary-life/heatmap.yaml
+- id: domain/anvernish/book1/questions/what-has-the-patrol-been-doing
   type: question
   status: draft
   work: domain/anvernish/book1/work
-  path: domain/anvernish/book1/questions/what-is-this-presence.md
-- id: domain/anvernish/book1/questions/what-will-that-fire-become
+  path: domain/anvernish/book1/questions/what-has-the-patrol-been-doing.md
+- id: domain/anvernish/book1/questions/what-waits-in-highmere
   type: question
   status: draft
   work: domain/anvernish/book1/work
-  path: domain/anvernish/book1/questions/what-will-that-fire-become.md
-- id: domain/anvernish/book1/questions/why-did-the-rock-catch-its-attention
-  type: question
-  status: draft
-  work: domain/anvernish/book1/work
-  path: domain/anvernish/book1/questions/why-did-the-rock-catch-its-attention.md
+  path: domain/anvernish/book1/questions/what-waits-in-highmere.md
 - id: domain/anvernish/book1/runs/1-write-scene-000-cold-open
   type: run
   status: completed
   work: domain/anvernish/book1/work
-  path: domain/anvernish/book1/runs/1-write-scene-000-cold-open.yaml
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/1-write-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/10-write-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/10-write-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/11-write-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/11-write-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/12-specify-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/12-specify-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/13-write-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/13-write-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/14-write-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/14-write-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/15-write-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/15-write-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/16-write-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/16-write-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/17-write-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/17-write-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/18-specify-scene-100-ordinary-life
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/100-ordinary-life/runs/18-specify-scene-100-ordinary-life.yaml
+- id: domain/anvernish/book1/runs/19-capture-beats-100-ordinary-life
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/100-ordinary-life/runs/19-capture-beats-100-ordinary-life.yaml
+- id: domain/anvernish/book1/runs/2-specify-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/2-specify-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/3-specify-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/3-specify-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/4-specify-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/4-specify-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/5-specify-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/5-specify-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/6-write-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/6-write-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/7-specify-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/7-specify-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/8-write-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/8-write-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/9-specify-scene-000-cold-open
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/000-cold-open/runs/9-specify-scene-000-cold-open.yaml
 - id: domain/anvernish/book1/scenes/000-cold-open
   type: scene
   status: draft
   work: domain/anvernish/book1/work
-  path: domain/anvernish/book1/scenes/000-cold-open.md
+  path: domain/anvernish/book1/scenes/000-cold-open/scene.yaml
+- id: domain/anvernish/book1/scenes/100-ordinary-life
+  type: scene
+  status: draft
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/100-ordinary-life/scene.yaml
 - id: domain/anvernish/book1/spine
   type: spine
   status: draft

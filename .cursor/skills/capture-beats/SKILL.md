@@ -14,7 +14,7 @@ disable-model-invocation: true
 
 ## Write
 
-Write `domain/<world>/book1/beats/<slug>.yaml`, linked both ways to the scene.
+Write `domain/<world>/book1/scenes/<slug>/beats.yaml`, linked both ways to the scene. The logical id remains `domain/<world>/book1/beats/<slug>`.
 
 A simple beat needs only `id`, `order`, `beat_type`, and `action`. Add participants, information, character emotional change, or state change only when that information is distinct and necessary.
 

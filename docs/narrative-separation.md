@@ -34,7 +34,7 @@ Capture is the default beat mode. Suggestions stay separate from accepted decisi
 
 `python -m ndl brief --scene domain/anvernish/book1/scenes/000-cold-open` prints the fresh creative brief and an inspection block. The brief is the authoritative source of scene authoring context. Add `--revision` to include the current prose.
 
-On a fresh generation the authoring agent does not open the destination scene Markdown file. Previous prose stays out of the brief and out of the agent's reading. `python -m ndl write-prose --scene <scene-id> --prose <temp-file>` replaces the body and preserves the YAML front matter. That command does not print the previous prose.
+On a fresh generation the authoring agent does not open `scene.yaml` or `prose.md`. Previous prose stays out of the brief and out of the agent's reading. `python -m ndl write-prose --scene <scene-id> --prose <temp-file>` writes only `prose.md` for a scene-centric scene. That command does not print the previous prose. Word count is derived from `prose.md`.
 
 The brief includes relevant fictional truth for the author, including `reader_withhold` and question `world_truth` when those records exist. It omits evaluations and previous prose on a fresh generation. An exact author requirement is copied unchanged. The prose honors reader withholding. The brief does not hide the truth from the writer.
 
@@ -44,4 +44,4 @@ Homeland heatmaps remain `fantasy.v1`. New heatmaps use `fantasy.v2`. Intent eva
 
 ## Migration
 
-`python -m ndl migrate-separation` rewrites live scenes, beats, and spines. Pre-separation copies stay under archive paths, which validation skips.
+`python -m ndl migrate-separation` rewrites live scenes, beats, and spines. It skips scene-centric directories. Pre-separation copies stay under archive paths, which validation skips. Anvernish Book One now uses scene directories. Homeland stays artifact-centric.

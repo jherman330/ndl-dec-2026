@@ -10,4 +10,4 @@ Read the scene prose and `domain/<world>/voice.md`. Look for melodrama, artifici
 
 A pattern is a finding only when it weakens this passage. Intentional repetition is not a defect. Quote the passage, say the literary problem, and suggest a correction. Do not call the text AI-written.
 
-Write `domain/<world>/book1/evaluations/<slug>-audit-prose-patterns.md`. If the prose is clean, write a positive observation and do not invent a defect.
+Write the evaluation under `domain/<world>/book1/scenes/<slug>/evaluations/`. The first file may be `<slug>-audit-prose-patterns.md`. A later pass writes a new file and does not overwrite. If the prose is clean, write a positive observation and do not invent a defect.

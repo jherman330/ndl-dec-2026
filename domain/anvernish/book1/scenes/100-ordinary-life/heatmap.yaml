@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/100-ordinary-life
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/100-ordinary-life
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    rationale: Ordinary work, then a passing patrol. Steady, not rushed.
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: action_intensity
+    value: 3
+    rationale: Physical struggle with livestock. No fight.
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 2
+    rationale: The pressure is practical farm trouble, not danger.
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 3
+    rationale: Frustration and effort in the work, kept ordinary.
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: character_development
+    value: 0
+    rationale: No one changes. Kimmi is seen only at a distance.
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: character_revelation
+    value: 3
+    rationale: First distant glimpse of Kimmi as a captain returning with troops.
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: worldbuilding
+    value: 5
+    rationale: Highmere outskirts, farm work, and a watch patrol coming home.
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: mystery_and_intrigue
+    value: 2
+    rationale: Light curiosity about the patrol and the town. No secret plot.
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: stakes
+    value: 1
+    rationale: Livestock and a day's work. Lives are not at risk.
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 3
+    rationale: Livestock trouble can carry a little ordinary comedy.
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: narrative_progression
+    value: 4
+    rationale: Moves the book onto mortal ground and brings Kimmi toward town.
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 1
+    rationale: Deliberately low after the cold open.
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: intimacy
+    value: 1
+    rationale: No close bond on the page. The patrol stays at a distance.
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: discovery
+    value: 3
+    rationale: The reader discovers ordinary Highmere life and the returning watch.
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium

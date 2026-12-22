@@ -33,9 +33,9 @@ Ask to evaluate a scene that already has prose. Name the scene. The agent follow
 
 ## Files
 
-`domain/<world>/book1/evaluations/<slug>-<skill>.md` is a literary evaluation. The older `<slug>.md` evaluation file remains the short challenge record.
+A literary evaluation lives in `domain/<world>/book1/scenes/<slug>/evaluations/`. The first file for a skill may be `<slug>-<skill>.md`. A later pass writes a new file and does not overwrite. The older Homeland `<slug>.md` evaluation file remains the short challenge record.
 
-`prose_hash` is the SHA-256 of the scene body. A finding whose hash does not match the current body is stale.
+`prose_hash` is the SHA-256 of the normalized prose text. A finding whose hash does not match the current prose is historical relative to the current version. That mismatch does not invalidate the historical evaluation. Current-version comparison uses the matching hash.
 
 ## Limits
 

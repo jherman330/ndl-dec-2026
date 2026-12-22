@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Evaluate one scene
 
-Read `docs/literary-evaluation.md`. Run one evaluator skill, then stop, unless the author asked for the full sequence.
+Read `docs/literary-evaluation.md`. Resolve the scene with `python -m ndl resolve --id <scene-id>`. Evaluate only generated prose. A placeholder body is not ready for evaluation. Run one evaluator skill, then stop, unless the author asked for the full sequence.
 
 ## Select
 

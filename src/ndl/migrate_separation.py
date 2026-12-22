@@ -46,6 +46,13 @@ def migrate_repo(root: Path | None = None) -> dict[str, int]:
     return counts
 
 
+def _in_scene_centric_tree(path: Path) -> bool:
+    for parent in path.parents:
+        if (parent / "scene.yaml").is_file():
+            return True
+    return False
+
+
 def _live_paths(root: Path, suffixes: set[str]) -> list[Path]:
     found: list[Path] = []
     for name in ("references", "domain"):
@@ -54,6 +61,8 @@ def _live_paths(root: Path, suffixes: set[str]) -> list[Path]:
             continue
         for path in base.rglob("*"):
             if path.suffix.lower() in suffixes and path.is_file() and "archive" not in path.parts:
+                if _in_scene_centric_tree(path):
+                    continue
                 found.append(path)
     return sorted(found)
 

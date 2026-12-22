@@ -35,9 +35,9 @@ python -m ndl brief --scene <scene-id> --revision
 
 Read that brief. Do not assemble context by opening the scene files yourself.
 
-On a fresh generation, do not open the destination scene Markdown file. Do not read its front matter or its body. The brief already carries the card fields the prose needs, and it omits previous prose. Do not read archived or rejected prose.
+On a fresh generation, do not open `scene.yaml` or `prose.md`. The brief already carries the card fields the prose needs, and it omits previous prose. Do not read archived or rejected prose.
 
-On a revision, previous prose may appear only because `--revision` put it in the brief. Still do not open the destination scene Markdown file.
+On a revision, previous prose may appear only because `--revision` put it in the brief. Still do not open `scene.yaml` or `prose.md`.
 
 The brief may include fictional truth the reader is not yet meant to know. Do not reopen the whole canon. Do not open `references/homeland/`.
 
@@ -49,13 +49,13 @@ Fictional truth, author knowledge, and reader knowledge are distinct. Know the r
 
 Narrative specifications describe intended outcomes and fictional events. They are not text to translate into prose. Literary execution belongs to this pass: dialogue, sensory detail, gesture, rhythm, atmosphere, and imagery, so long as they stay inside the approved direction and established truth.
 
-Write the new prose to a temporary file that is not the scene Markdown file. Then persist it:
+Write the new prose to a temporary file that is not `prose.md`. Then persist it:
 
 ```text
 python -m ndl write-prose --scene <scene-id> --prose <temp-file>
 ```
 
-That command replaces the scene body and preserves the existing YAML front matter. It does not print the previous prose. Do not open the scene Markdown file to paste the body or to check the result.
+That command writes only `prose.md`. It does not modify `scene.yaml` and does not print the previous prose. Do not open the scene files to paste the body or to check the result.
 
 Realize the beats. Do not copy beat wording onto the page. Do not explain a reader inference the events can carry. Honor `reader_withhold` by not explicitly revealing those truths. Implication, omission, and inference are allowed. Do not prescribe one method of withholding. Do not convert a withheld truth into a sentence about what did not happen. Keep every `author_requirements` sentence and every `required_text` line exact. Do not add canon. Do not change the prescribed heatmap.
 
@@ -63,4 +63,4 @@ Leave `chapter_id` and `source_spans` omitted until a chapter outline exists and
 
 ## Done
 
-Write `domain/<world>/book1/runs/<n>-write-scene-<slug>.yaml` with `next_action` naming the author review of the prose. Record that the brief was assembled, whether the pass was fresh or revision, whether voice was loaded, and whether previous prose was included. Validate. Stop. Do not call `critique-scene` in this pass. Show the author the prose you wrote. Do not reopen the scene file to quote it.
+Write `domain/<world>/book1/scenes/<slug>/runs/<n>-write-scene-<slug>.yaml` with `next_action` naming the author review of the prose. Use the next unused book-wide run number. Record that the brief was assembled, whether the pass was fresh or revision, whether voice was loaded, and whether previous prose was included. Validate. Stop. Do not call `critique-scene` in this pass. Show the author the prose you wrote. Do not reopen `prose.md` to quote it.

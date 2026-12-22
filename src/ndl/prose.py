@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 
 from ndl.repo import repo_root, split_front_matter, split_raw_front_matter
+from ndl.resolve import ResolveError, normalize_prose, prose_path, prose_word_count, read_scene, scene_layout
 
 WORD_COUNT_LINE = re.compile(r"(?m)^word_count:[ \t]*\d+[ \t]*$")
 
@@ -17,24 +18,36 @@ def replace_scene_prose(
     root: Path | None = None,
 ) -> dict[str, object]:
     root = root or repo_root()
-    path = root / f"{scene_id}.md"
-    if not path.is_file():
-        raise FileNotFoundError(f"{scene_id} is not a scene file")
-    text = path.read_text(encoding="utf-8")
+    try:
+        _scene, scene_file = read_scene(scene_id, root=root)
+        layout = scene_layout(scene_id, root=root)
+        destination = prose_path(scene_id, root=root)
+    except ResolveError as exc:
+        raise FileNotFoundError(str(exc)) from exc
+    body = normalize_prose(prose)
+    if not body:
+        raise ValueError("prose is empty")
+    word_count = prose_word_count(body)
+    if layout == "scene-centric":
+        destination.write_text(body + "\n", encoding="utf-8")
+        return {
+            "scene_id": scene_id,
+            "path": destination.relative_to(root).as_posix(),
+            "word_count": word_count,
+            "front_matter_preserved": True,
+            "previous_prose_returned": False,
+        }
+    text = scene_file.read_text(encoding="utf-8")
     meta, _body = split_front_matter(text)
     if not isinstance(meta, dict) or meta.get("type") != "scene":
         raise ValueError(f"{scene_id} is not a scene")
-    body = prose.strip()
-    if not body:
-        raise ValueError("prose is empty")
     raw_front, _old_body = split_raw_front_matter(text)
-    word_count = len(body.split())
     if "word_count" in meta:
         raw_front = WORD_COUNT_LINE.sub(f"word_count: {word_count}", raw_front)
-    path.write_text(f"---{raw_front}---\n\n{body}\n", encoding="utf-8")
+    scene_file.write_text(f"---{raw_front}---\n\n{body}\n", encoding="utf-8")
     return {
         "scene_id": scene_id,
-        "path": path.relative_to(root).as_posix(),
+        "path": scene_file.relative_to(root).as_posix(),
         "word_count": word_count,
         "front_matter_preserved": True,
         "previous_prose_returned": False,

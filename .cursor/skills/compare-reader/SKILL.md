@@ -6,9 +6,9 @@ disable-model-invocation: true
 
 # Compare reader and card
 
-Read the blind-reader evaluation first. Then read the scene card. Do not revise the blind-reader file.
+Read the current blind-reader evaluation first: same `scene_id`, and `prose_hash` equal to the current normalized prose hash. If more than one current blind-reader file exists, stop and ask which one to use. Then read the scene card. Do not revise the blind-reader file. Historical reports stay unchanged.
 
-Write `domain/<world>/book1/evaluations/<slug>-compare-reader.md`.
+Write the evaluation under `domain/<world>/book1/scenes/<slug>/evaluations/`. The first file may be `<slug>-compare-reader.md`. A later pass writes a new file and does not overwrite.
 
 For each item in `reader_learning`, `reader_wonder`, `reader_withhold`, and `withhold`, record whether the blind report shows it, misses it, or contradicts it.
 

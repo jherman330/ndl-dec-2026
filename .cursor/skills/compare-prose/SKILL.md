@@ -8,4 +8,4 @@ disable-model-invocation: true
 
 Label the candidates A and B. Do not record which model or person wrote them in the judgment. Judge A against B, then B against A. Allow a tie and uncertainty. Do not prefer the longer or more ornate passage for that reason alone.
 
-Write `domain/<world>/book1/evaluations/<slug>-compare-prose.md` with `context_mode: comparative`. If the two orders disagree, set `consistent: false` and do not declare a winner.
+Write the evaluation under `domain/<world>/book1/scenes/<slug>/evaluations/` with `context_mode: comparative`. The first file may be `<slug>-compare-prose.md`. A later pass writes a new file and does not overwrite. If the two orders disagree, set `consistent: false` and do not declare a winner.
