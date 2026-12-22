@@ -1,0 +1,11 @@
+id: domain/anvernish/book1/runs/37-specify-scene-130-childhood
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/130-childhood
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/130-childhood
+outputs:
+  - domain/anvernish/book1/heatmaps/130-childhood
+next_action: Author review of the scene card, beats, and prescribed heatmap. Do not write prose until the author says the scene is ready.

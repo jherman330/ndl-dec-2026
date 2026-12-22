@@ -9,6 +9,8 @@ from __future__ import annotations
 
 import re
 
+from ndl.temporal import _needle_matches, future_needles
+
 OPEN_MARKERS = (
     "is open",
     "stays open",
@@ -204,13 +206,27 @@ def classify_claim(claim: str, sentences: list[str]) -> dict:
 
 def _inventory_sentences(inventory: dict) -> list[str]:
     sentences: list[str] = []
+    fact_sources = {
+        section.get("source_id")
+        for section in inventory.get("sections") or []
+        if section.get("kind") == "character-fact"
+    }
     for section in inventory.get("sections") or []:
+        if section.get("temporal") == "future":
+            continue
+        if section.get("kind") == "character" and section.get("source_id") in fact_sources:
+            continue
         text = str(section.get("text") or "")
         for part in re.split(r"(?<=[.!?])\s+|\n+", text):
             cleaned = part.strip(" -")
             if cleaned:
                 sentences.append(cleaned)
-    return sentences
+    needles = future_needles(inventory.get("sections") or [])
+    return [
+        sentence
+        for sentence in sentences
+        if not any(_needle_matches(needle, sentence.lower()) for needle in needles)
+    ]
 
 
 def _related(claim: str, sentence: str) -> bool:

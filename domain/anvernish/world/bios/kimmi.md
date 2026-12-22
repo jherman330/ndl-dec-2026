@@ -5,6 +5,77 @@ work: domain/anvernish/book1/work
 name: Kimmi
 kind: character
 status: draft
+facts:
+  - statement: Kimmi is a human woman.
+    confidence: observed
+    stance: fact
+  - statement: Kimmi is eight years old.
+    confidence: observed
+    stance: fact
+    true_in: childhood
+  - statement: Kimmi is twenty at the beginning of Book One.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi is five feet seven inches and about one hundred forty-five pounds, with green eyes and black hair cut short.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi lives in a settlement in the vicinity of Highmere.
+    confidence: observed
+    stance: fact
+    true_in: childhood
+  - statement: Kimmi already knows Kaelin from growing up near one another.
+    confidence: observed
+    stance: fact
+  - statement: Kimmi is unusually physically capable for her age.
+    confidence: observed
+    stance: fact
+    true_in: childhood
+  - statement: Kimmi is a captain in the military watch.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi does not own the watch tavern.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: The watch tavern is a familiar gathering place for the watch.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi is already extraordinarily strong, durable, and enduring, and she heals faster than most people.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi fights with sword, shield, and daggers.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi is outgoing, expressive, playful, courageous, warm, and inclined to act.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi has affection, attraction, and trust toward Kaelin and has largely kept the depth of those feelings private.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kimmi's and Kaelin's families are killed in the childhood attack.
+    confidence: observed
+    stance: fact
+    true_in: domain/anvernish/book1/scenes/130-childhood
+  - statement: The panther mortally wounds Kimmi, and her inner weave awakens.
+    confidence: observed
+    stance: fact
+    true_in: domain/anvernish/book1/scenes/panther
+  - statement: Yigoryl gives Kimmi the staff.
+    confidence: observed
+    stance: fact
+    true_in: domain/anvernish/book1/scenes/yigoryl
+  - statement: Kimmi and Kaelin choose each other at Yigoryl's Canyon.
+    confidence: observed
+    stance: fact
+    true_in: domain/anvernish/book1/scenes/choosing
 ---
 
 # Kimmi
@@ -23,11 +94,11 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 3. **Appearance.** Locked 21 December 2026. She is 5 feet 7 inches and about 145 pounds at the beginning of Book One. Green eyes. Black hair, cut short. Pretty, feminine, athletic, and curvy. Defined abdominal muscles, powerful thighs, developed shoulders, and muscular arms, without excessive muscular bulk. Her extraordinary strength is not proportional to her size or muscular development. As her capabilities increase, she remains recognizably human and feminine. Increasing strength does not require a corresponding increase in physical size. Older talk gave about five foot six and about one hundred thirty pounds. Those measurements are superseded.
 
-4. **Origin.** Childhood is in Highmere, the town they serve in. Her family and Kaelin's family were killed in the same childhood attack, twelve years ago. She was 8. He was 12. The community became her home. Birthplace, if distinct from that childhood, stays open.
+4. **Origin.** Childhood is in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults. Her family and Kaelin's family were killed in the same childhood attack, twelve years ago. She was 8. He was 12. The community became her home. Birthplace, if distinct from that childhood, stays open.
 
-5. **Occupation.** Kimmi owns the tavern where the watch gathers. The troops love her. She is a captain in the military watch. She reports to a superior officer. That superior is the local leader, and is the captain who says take four in the tavern. She names three. She has considerable practical authority, fights alongside her soldiers, and leads through relationships, competence, courage, and camaraderie. People know her, trust her, and enjoy her company. The tavern is a gathering place for soldiers. She is not seeking political influence or advancement for its own sake. The superior's name stays open.
+5. **Occupation.** The tavern is a gathering place for the watch. Kimmi does not own it. The troops love her. She is a captain in the military watch. She reports to a superior officer. That superior is the local leader, and is the captain who says take four in the tavern. She names three. She has considerable practical authority, fights alongside her soldiers, and leads through relationships, competence, courage, and camaraderie. People know her, trust her, and enjoy her company. The tavern is a gathering place for soldiers. She is not seeking political influence or advancement for its own sake. The superior's name stays open.
 
-6. **Kaelin.** They have known each other since childhood. In that scene they are in a classroom. Monsters attack. Kaelin saves her. She is 8. He is 12. Time opened in that attack. They serve on the watch together. At the start of Book One the partnership is already easy. She has affection, attraction, trust, and romantic feelings, and she has largely kept the depth of those feelings private. They have not yet chosen each other as romantic partners. At Yigoryl they choose each other.
+6. **Kaelin.** They have known each other since childhood. In that scene they are in a schoolhouse in a settlement in the vicinity of Highmere. Varkesh attack. Kaelin saves her. She is 8. He is 12. Time opened in that attack. They serve on the watch together. At the start of Book One the partnership is already easy. She has affection, attraction, trust, and romantic feelings, and she has largely kept the depth of those feelings private. They have not yet chosen each other as romantic partners. At Yigoryl they choose each other.
 
 7. **Personality.** Outgoing, expressive, boisterous, energetic, playful, competitive, courageous, warm, loyal, and independent. Devil-may-care. More inclined to act than hesitate.
 
@@ -47,7 +118,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 ### Needs resolve
 
-4. **Origin, remaining.** Birthplace, if it is distinct from Highmere childhood.
+4. **Origin, remaining.** Birthplace, if it is distinct from her childhood in a settlement in the vicinity of Highmere. The settlement name stays open.
 5. **Superior.** The superior officer's name stays open.
 13. **Awakening, remaining.** The precise relationship between her preexisting capabilities and the awakened internal weave.
 14. **Staff weight and charging.** The lock is about forty pounds. The raw notes say the staff becomes heavier as she charges and attunes through meditation. Meditation is already locked as her lasting body weave. Does the staff also change weight?
@@ -64,25 +135,25 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 ## 1. Identity
 
-Kimmi is a central figure of Book One. She is a human woman. She is 20. She owns the tavern of the watch. The troops love her. She is a captain in the military watch. She reports to a superior officer.
+Kimmi is a central figure of Book One. She is a human woman. She is 20. The troops love her. She is a captain in the military watch. She reports to a superior officer. The watch tavern is a gathering place. She does not own it.
 
 In the childhood scene she is 8. She is 5 feet 7 inches and about 145 pounds at the beginning of Book One. Her eyes are green. Her hair is black and cut short. She is pretty, feminine, athletic, and curvy. She has defined abdominal muscles, powerful thighs, developed shoulders, and muscular arms, without excessive muscular bulk. Her extraordinary strength is not proportional to her size or muscular development.
 
-Her family was killed in the childhood attack, twelve years ago. Childhood is in Highmere, the town they serve in.
+Her family was killed in the childhood attack, twelve years ago. Childhood is in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults.
 
 She is Vitality. After the panther, her inner weave is Vitality weaving. She is not a multi-weaver.
 
 ## 2. Place
 
-She belongs to the watch and to her tavern. Highmere is that city. This is her home. These are her people. She is a captain. She reports to a superior officer, who is the local leader. She fights alongside her soldiers, joins their banter, and understands their lives. People know her, trust her, and enjoy her company. The tavern is a gathering place for soldiers and a natural extension of her social personality.
+She belongs to the watch. Highmere is that city. This is her home. These are her people. She is a captain. She reports to a superior officer, who is the local leader. She fights alongside her soldiers, joins their banter, and understands their lives. People know her, trust her, and enjoy her company. The tavern is a gathering place for soldiers and a natural extension of her social personality.
 
-Childhood is in Highmere, the town they serve in. The childhood scene can be a classroom. That classroom is not a mage school. The exact beats wait for scenes.
+Childhood is in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults. The childhood scene is a schoolhouse. That schoolhouse is not a mage school. The settlement name and the exact beats wait for scenes.
 
 ## 3. History
 
-As a child she is in a classroom with Kaelin. She is 8. He is 12. Monsters attack. He saves her. Time opens in that attack. Both families are killed in that same attack. The community becomes her home. People remember the attack, remember the families, and watch her grow into adulthood. That happened twelve years ago. She has had happiness, friendship, laughter, accomplishment, and belonging since then. The shared loss is not the subject of every conversation.
+As a child she is in a schoolhouse with Kaelin, in a settlement in the vicinity of Highmere. She is 8. He is 12. Varkesh attack. He saves her. Time opens in that attack. Both families are killed in that same attack. The community becomes her home. People remember the attack, remember the families, and watch her grow into adulthood. That happened twelve years ago. She has had happiness, friendship, laughter, accomplishment, and belonging since then. The shared loss is not the subject of every conversation.
 
-She owns the tavern. In that room she names three when her superior says take four. Kaelin is already at the horses.
+In the watch tavern she names three when her superior says take four. Kaelin is already at the horses.
 
 The ride puts them where the panther is. The panther mortally wounds her. They meet Sylvan. Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves her. Her inner weave awakens. She comes back stronger and more rugged.
 
@@ -207,9 +278,9 @@ Whether she understands her inner weave as Vitality, and when, is open.
 - The name is Kimmi. His name is Kaelin.
 - She is 20 at the beginning of Book One. Kaelin is 24.
 - She is 5 feet 7 inches and about 145 pounds. Green eyes. Black hair, cut short. Pretty, feminine, athletic, and curvy, without excessive muscular bulk.
-- Childhood is in Highmere, the town they serve in.
-- In the childhood scene she is 8 and he is 12. They are in a classroom. Monsters attack. He saves her. Both families die in that attack.
-- She owns the tavern. The troops love her. She is a captain in the military watch. She reports to a superior officer. That superior is the local leader.
+- Childhood is in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults.
+- In the childhood scene she is 8 and he is 12. They are in a schoolhouse. Varkesh attack. He saves her. Both families die in that attack.
+- She does not own the watch tavern. The troops love her. She is a captain in the military watch. She reports to a superior officer. That superior is the local leader.
 - In the tavern the superior says take four and she names three.
 - She is already extraordinarily strong at the start of Book One, stronger than the largest soldiers under her command. She also has unusual durability, above-average endurance, and accelerated natural healing.
 - Before the staff she fights with sword, shield, and daggers. Taking the staff does not erase that experience.
@@ -228,4 +299,4 @@ Whether she understands her inner weave as Vitality, and when, is open.
 
 ## 10. Open
 
-Birthplace if distinct from Highmere childhood. The superior officer's name. The precise relationship between preexisting capabilities and the awakened weave. Staff weight, charging, and attunement. Apostle. Vitality aura. Healing of others. How her healing differs from Nature healing. Personal arc. The statue. What she does in the temple. The rest of the additional-decisions draft after the cutoff.
+Birthplace if distinct from her childhood in a settlement in the vicinity of Highmere. The settlement name. The superior officer's name. The precise relationship between preexisting capabilities and the awakened weave. Staff weight, charging, and attunement. Apostle. Vitality aura. Healing of others. How her healing differs from Nature healing. Personal arc. The statue. What she does in the temple. The rest of the additional-decisions draft after the cutoff.

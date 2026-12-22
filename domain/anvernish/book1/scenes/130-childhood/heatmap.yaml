@@ -1,0 +1,173 @@
+id: domain/anvernish/book1/heatmaps/130-childhood
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/130-childhood
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+
+scores:
+  - dimension: pacing
+    value: 8
+    rationale: >
+      Establish ordinary childhood life before an abrupt
+      transition into danger. Maintain urgency throughout
+      the escape, allowing a natural deceleration when
+      the children reach relative safety.
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+
+  - dimension: action_intensity
+    value: 8
+    rationale: >
+      A sudden monster attack and dangerous escape
+      create sustained physical action.
+
+      The central action is survival through the
+      perspective of vulnerable children rather
+      than heroic combat.
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+
+  - dimension: dramatic_tension
+    value: 9
+    rationale: >
+      Build from an unfamiliar perception of danger
+      into an immediate threat to the children's lives.
+
+      Sustain uncertainty through the escape and
+      provide partial resolution through the arrival
+      of the watch.
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+
+  - dimension: emotional_intensity
+    value: 8
+    rationale: >
+      Contrast ordinary childhood experience with
+      sudden terror, vulnerability, courage and
+      concern for another person.
+
+      Allow relief and uncertainty to coexist at
+      the conclusion without extending into the
+      full emotional aftermath of the attack.
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+
+  - dimension: character_development
+    value: 7
+    rationale: >
+      Depict a formative childhood experience that
+      contributes to the eventual development of
+      both protagonists.
+
+      Kaelin makes a consequential choice to protect
+      Kimmi and experiences the first manifestations
+      of his extraordinary capabilities.
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+
+  - dimension: character_revelation
+    value: 9
+    rationale: >
+      Reveal the childhood personalities of Kaelin
+      and Kimmi, their existing familiarity, Kaelin's
+      intelligence and courage, and the vulnerability
+      beneath the adult Kimmi's extraordinary confidence.
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+
+  - dimension: worldbuilding
+    value: 7
+    rationale: >
+      Establish ordinary childhood education, civilian
+      settlement life, the danger posed by the Varkesh
+      and the protective role of the watch through
+      lived experience rather than exposition.
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+
+  - dimension: mystery_and_intrigue
+    value: 7
+    rationale: >
+      Introduce unexplained changes in Kaelin's
+      perception and his apparently extraordinary
+      ability to avoid danger.
+
+      Leave the mechanics of his abilities and
+      the fate of the children's families unresolved
+      to the reader.
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+
+  - dimension: stakes
+    value: 9
+    rationale: >
+      The children face immediate threats to their
+      lives within an attack that endangers their
+      families, neighbors and community.
+
+      Keep the stakes personal and immediate rather
+      than expanding them into larger cosmological
+      consequences.
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+
+  - dimension: humor_and_levity
+    value: 1
+    rationale: >
+      Ordinary childhood interactions may contain
+      natural warmth or lightness before the attack.
+
+      Humor is not a significant component of
+      the subsequent danger and escape.
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+
+  - dimension: narrative_progression
+    value: 6
+    rationale: >
+      Although the scene occurs outside the
+      book-present chronology, it provides significant
+      foundations for understanding the protagonists,
+      their relationship and Kaelin's emerging abilities.
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+
+  - dimension: wonder_and_awe
+    value: 5
+    rationale: >
+      Introduce the extraordinary through subtle,
+      unfamiliar manifestations of magical perception.
+
+      Wonder should arise from the experience itself
+      rather than from spectacular displays of power
+      or explanations of the magical system.
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+
+  - dimension: intimacy
+    value: 8
+    rationale: >
+      Establish the personal and emotional connection
+      between two children through familiarity,
+      vulnerability, protection and shared survival.
+
+      Express their bond through behavior and
+      immediate human experience rather than
+      declarations about their future relationship.
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+
+  - dimension: discovery
+    value: 8
+    rationale: >
+      Reveal an important part of the protagonists'
+      shared past and the first manifestations of
+      Kaelin's magical perception.
+
+      Allow both Kaelin and the reader to experience
+      something extraordinary without yet understanding
+      its nature.
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high

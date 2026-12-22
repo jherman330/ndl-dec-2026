@@ -32,17 +32,35 @@ def history_dir(scene_id: str, *, root: Path) -> Path:
     return current_selection_path(scene_id, root=root).parent / "history"
 
 
-def load_current_selection(scene_id: str, *, root: Path | None = None) -> dict:
-    root = root or repo_root()
-    inventory = build_inventory(scene_id, root=root)
+def stored_inventory_includes(scene_id: str, *, root: Path) -> list[str]:
     path = current_selection_path(scene_id, root=root)
     if not path.is_file():
+        return []
+    loaded = load_document(path)
+    if not isinstance(loaded, dict):
+        return []
+    includes = loaded.get("inventory_includes") or []
+    if not isinstance(includes, list):
+        return []
+    return [str(item) for item in includes if str(item).strip()]
+
+
+def load_current_selection(scene_id: str, *, root: Path | None = None) -> dict:
+    root = root or repo_root()
+    path = current_selection_path(scene_id, root=root)
+    includes = stored_inventory_includes(scene_id, root=root) if path.is_file() else []
+    inventory = build_inventory(scene_id, root=root, include=includes)
+    if not path.is_file():
+        inventory = build_inventory(scene_id, root=root)
         return {
             "status": "missing",
             "fresh": False,
+            "complete": False,
             "record": None,
             "path": None,
             "input_hash": inventory["input_hash"],
+            "inventory": inventory,
+            "inventory_includes": [],
             "limitations": ["No current context selection record was found."],
         }
     loaded = load_document(path)
@@ -50,28 +68,43 @@ def load_current_selection(scene_id: str, *, root: Path | None = None) -> dict:
         return {
             "status": "invalid",
             "fresh": False,
+            "complete": False,
             "record": None,
             "path": posix_rel(path, root),
             "input_hash": inventory["input_hash"],
+            "inventory": inventory,
+            "inventory_includes": includes,
             "limitations": ["The current context selection record is not a mapping."],
         }
     errors = validate_selection_record(loaded, inventory, root=root)
     recorded_hash = loaded.get("input_hash")
-    fresh = recorded_hash == inventory["input_hash"] and not errors
+    requested = [str(item) for item in loaded.get("requested_sources") or [] if str(item).strip()]
+    complete = not requested
+    fresh = recorded_hash == inventory["input_hash"] and not errors and complete
     limitations = []
     if recorded_hash != inventory["input_hash"]:
         limitations.append(
             "The stored context selection is stale because relevant inputs changed. It was not reused."
         )
+    if requested:
+        limitations.append(
+            "The stored context selection still has unresolved source requests and is not final: "
+            + ", ".join(requested)
+        )
     limitations.extend(errors)
+    status = "current" if fresh else ("incomplete" if requested and recorded_hash == inventory["input_hash"] and not errors else "stale")
     return {
-        "status": "current" if fresh else "stale",
+        "status": status,
         "fresh": fresh,
+        "complete": complete and not errors,
         "record": loaded if fresh else None,
         "historical_record": None if fresh else loaded,
         "path": posix_rel(path, root),
         "input_hash": inventory["input_hash"],
         "recorded_hash": recorded_hash,
+        "inventory": inventory,
+        "inventory_includes": includes,
+        "requested_sources": requested,
         "limitations": limitations,
         "errors": errors,
     }
@@ -79,7 +112,8 @@ def load_current_selection(scene_id: str, *, root: Path | None = None) -> dict:
 
 def store_selection(scene_id: str, selection: dict, *, root: Path | None = None) -> dict:
     root = root or repo_root()
-    inventory = build_inventory(scene_id, root=root)
+    includes = [str(item) for item in selection.get("inventory_includes") or [] if str(item).strip()]
+    inventory = build_inventory(scene_id, root=root, include=includes)
     scene, _path = read_scene(scene_id, root=root)
     record = dict(selection)
     record["scene_id"] = scene_id
@@ -87,10 +121,16 @@ def store_selection(scene_id: str, selection: dict, *, root: Path | None = None)
     record["type"] = "context-selection"
     record["status"] = "draft"
     record["freshness"] = "current"
+    record["inventory_includes"] = includes
+    record.setdefault("requested_sources", [])
     record.setdefault("input_hash", inventory["input_hash"])
     destination = current_selection_path(scene_id, root=root)
     record["id"] = _selection_id(destination, root)
     errors = validate_selection_record(record, inventory, root=root, require_current_hash=True)
+    if record.get("requested_sources"):
+        errors.append(
+            "requested_sources remain unresolved; expand the inventory and repeat selection before storing a final record"
+        )
     if errors:
         raise SelectionError("; ".join(errors))
     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -104,6 +144,7 @@ def store_selection(scene_id: str, selection: dict, *, root: Path | None = None)
         "path": posix_rel(destination, root),
         "input_hash": record["input_hash"],
         "freshness": "current",
+        "inventory_includes": record.get("inventory_includes") or [],
     }
 
 
@@ -140,6 +181,20 @@ def validate_selection_record(
                 errors.append(
                     f"projection/{index}/sources/{source_index}: {key[0]}#{key[1]} is not in the current inventory"
                 )
+    catalog_ids = {
+        str(item.get("source_id"))
+        for item in inventory.get("source_catalog") or []
+        if isinstance(item, dict) and item.get("source_id")
+    }
+    inventory_ids = {
+        str(section.get("source_id"))
+        for section in inventory.get("sections") or []
+        if isinstance(section, dict) and section.get("source_id")
+    }
+    for index, source_id in enumerate(record.get("requested_sources") or []):
+        value = str(source_id)
+        if value not in catalog_ids and value not in inventory_ids:
+            errors.append(f"requested_sources/{index}: {value} is not in the current source catalog")
     required = set(inventory.get("required_sources") or [])
     selected_sources = {
         str(item.get("source_id"))

@@ -1,0 +1,94 @@
+id: domain/anvernish/book1/scenes/120-outside-tavern
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 120
+temporal_scope: book-present
+
+literary_intent: >
+  Reveal the established partnership between Kimmi and Kaelin
+  through their actions, familiarity and effortless coordination.
+
+  Having established Kimmi as an extraordinary and charismatic
+  individual, introduce Kaelin as someone she naturally regards
+  as a peer and whose competence she takes for granted.
+
+  Resolve the immediate mystery of the fourth soldier while
+  deepening the reader's curiosity about Kaelin and his
+  relationship with Kimmi.
+
+  Transition from the warmth and celebration of the tavern
+  into the purposeful preparations for a dangerous assignment.
+
+  Favor understatement. The significance of their relationship
+  should emerge from what requires no explanation between them.
+
+reader_learning:
+  - The quiet soldier from the tavern is Kaelin.
+  - Kaelin is the fourth soldier Kimmi intended to take.
+  - Kimmi expected Kaelin to understand the situation and act independently.
+  - Kaelin is comfortable and confident in Kimmi's presence.
+  - Kimmi and Kaelin share an established working relationship
+    characterized by familiarity, trust and mutual respect.
+  - Both are capable professionals preparing for a dangerous assignment.
+
+reader_wonder:
+  - Who is Kaelin beyond being a soldier of the watch?
+  - Why does Kimmi place such instinctive confidence in him?
+  - What experiences have produced this degree of familiarity?
+  - What is the nature of their relationship beyond their military duties?
+
+reader_withhold:
+  - Kimmi and Kaelin's shared childhood history.
+  - The circumstances that originally brought them together.
+  - Kaelin's Time weaving abilities.
+  - Kaelin's potential as a multi-weaver.
+  - The full emotional depth of their relationship.
+
+beats_id: domain/anvernish/book1/beats/120-outside-tavern
+
+summary: >
+  Kimmi emerges from the tavern with the three soldiers she
+  selected for the assignment. Outside, Kaelin is already
+  preparing the horses.
+
+  He greets her with familiar irreverence rather than military
+  formality. Kimmi accepts his presence without surprise,
+  explanation or introduction.
+
+  Their brief interaction and coordinated preparations reveal
+  an established partnership grounded in mutual confidence.
+
+  The five soldiers prepare to depart for the outpost.
+
+transition: >
+  The party is assembled and ready to undertake the assignment.
+  The immediate question of the fourth soldier is resolved,
+  while the reader's curiosity about Kaelin and his shared
+  history with Kimmi remains open.
+
+cast:
+  appearing:
+    - name: Kimmi
+      id: domain/anvernish/world/bios/kimmi
+      familiarity: personal
+      name_known: true
+    - name: Kaelin
+      id: domain/anvernish/world/bios/kaelin
+      familiarity: personal
+      name_known: true
+    - name: the three soldiers Kimmi selected
+      familiarity: personal
+      name_known: false
+  impacting: []
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/kaelin
+  locations:
+    - highmere
+  factions:
+    - watch
+  entities: []
+  artifacts: []

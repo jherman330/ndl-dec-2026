@@ -52,6 +52,12 @@ def main(argv: list[str] | None = None) -> int:
         help="print the deterministic fictional-knowledge inventory for semantic selection",
     )
     inventory.add_argument("--scene", required=True)
+    inventory.add_argument(
+        "--include",
+        action="append",
+        default=[],
+        help="load an additional catalog biography for this inventory pass",
+    )
 
     select = sub.add_parser(
         "context-select",
@@ -160,7 +166,9 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.command == "context-inventory":
         try:
-            sys.stdout.write(render_inventory(build_inventory(args.scene, root=repo_root())))
+            sys.stdout.write(
+                render_inventory(build_inventory(args.scene, root=repo_root(), include=args.include))
+            )
         except Exception as exc:
             raise SystemExit(str(exc)) from exc
         return 0

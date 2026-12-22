@@ -1,0 +1,454 @@
+input_hash: c7c442c495835a25396068dcb581a817472ae2f4eaaf8060ddcd06ced5fc65c6
+inventory_includes: []
+requested_sources: []
+selected:
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: kimmi
+  rationale: Required character dependency. Working biography header for Kimmi, who is eight in this childhood scene.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 1-identity
+  rationale: Childhood age is current. Adult appearance, captaincy, tavern ownership, and Vitality identity are later developments mixed in the same section.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 2-place
+  rationale: Childhood place is a settlement near Highmere. Adult watch and tavern place are later.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 3-history
+  rationale: This scene is the childhood attack. Family deaths are author knowledge. Later tavern, panther, staff, and last-battle events are omitted.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 4-character
+  rationale: Persistent temperament useful for an eight-year-old portrayal. Adult military motives and later-book continuation are omitted.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 5-relationships
+  rationale: They already know each other. Adult romance, captaincy, and later companions are omitted.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 6-capabilities
+  rationale: Adult extraordinary strength and later weaving are not current childhood conditions. The scene may show unusual capability for her age.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 9-constraints
+  rationale: Locked childhood ages, place, Varkesh attack, and family deaths. Adult constraints are later.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 10-open
+  rationale: Settlement name and birthplace stay open.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: kaelin
+  rationale: Required character dependency. Working biography header for Kaelin, who is twelve in this childhood scene.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 1-identity
+  rationale: Childhood age is current. Adult appearance, rank, Time modes, Power, and multi-weaver identity are later developments mixed in the same section.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 2-place
+  rationale: Childhood place is a settlement near Highmere. Adult watch service is later.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 3-history
+  rationale: This scene is the childhood attack and the opening of Time. Family deaths are author knowledge. Later watch, panther, temple, and last-battle events are omitted.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 4-character
+  rationale: Persistent intelligence, curiosity, loyalty, and courage. Adult watch motives and later-book continuation are omitted.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 5-relationships
+  rationale: They have known each other since childhood. Adult partnership and romance are later.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 6-capabilities
+  rationale: Author knowledge of weave-sight and Time. Adult swordsmanship, combat Time modes, and Power are later.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 8-knowledge-and-belief
+  rationale: In this first manifestation he does not understand what he is seeing.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 9-constraints
+  rationale: Locked childhood ages, place, Varkesh attack, Time opening, and family deaths.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 10-open
+  rationale: Weave-sight prevalence and other opens stay unresolved.
+- source_id: domain/anvernish/world/bios/monsters/varkesh
+  section_id: varkesh
+  rationale: Required entity dependency. Species bio header.
+- source_id: domain/anvernish/world/bios/monsters/varkesh
+  section_id: 1-identity
+  rationale: Varkesh identity, threat, and behavioral model for the attack.
+- source_id: domain/anvernish/world/bios/monsters/varkesh
+  section_id: 2-place
+  rationale: They raid various parts. Children are warned. Distinctive calls.
+- source_id: domain/anvernish/world/bios/monsters/varkesh
+  section_id: 3-history
+  rationale: Persistent species history. Demon influence is later-book pressure and is not established as the cause of this childhood attack.
+- source_id: domain/anvernish/world/bios/monsters/varkesh
+  section_id: 4-character
+  rationale: Cunning, opportunistic, coordinated, self-preserving raiders.
+- source_id: domain/anvernish/world/bios/monsters/varkesh
+  section_id: 5-relationships
+  rationale: Settlements know them as a lasting danger. Independent of the demon.
+- source_id: domain/anvernish/world/bios/monsters/varkesh
+  section_id: 6-capabilities
+  rationale: Upright or all-fours movement, strength, coordination, calls.
+- source_id: domain/anvernish/world/bios/monsters/varkesh
+  section_id: 7-limitations
+  rationale: An individual is dangerous but not overwhelmingly powerful.
+- source_id: domain/anvernish/world/bios/monsters/varkesh
+  section_id: 8-knowledge-and-belief
+  rationale: Frontier people know Varkesh as a fact of the country.
+- source_id: domain/anvernish/world/bios/monsters/varkesh
+  section_id: 9-constraints
+  rationale: Species constraints. They raid and retreat from superior force.
+- source_id: domain/anvernish/world/bios/monsters/varkesh
+  section_id: 10-open
+  rationale: Appearance details, weapons, and culture stay open.
+- source_id: domain/anvernish/world/geography
+  section_id: geography-of-avernesh
+  rationale: Required geography source. Standing map note.
+- source_id: domain/anvernish/world/geography
+  section_id: 1-overview
+  rationale: Places Highmere inside Avernesh, Eldara, and Valdren.
+- source_id: domain/anvernish/world/geography
+  section_id: 2-places
+  rationale: Highmere is the capital. Childhood place is a nearby settlement.
+- source_id: domain/anvernish/world/geography
+  section_id: 3-hierarchy
+  rationale: World, continent, kingdom, and capital hierarchy.
+- source_id: domain/anvernish/world/geography
+  section_id: 4-highmere
+  rationale: Required location dependency. Highmere is the nearby capital. Adult tavern and captaincy facts are later.
+- source_id: domain/anvernish/world/geography
+  section_id: 5-the-mage-school
+  rationale: The schoolhouse is not a mage school.
+- source_id: domain/anvernish/world/geography
+  section_id: 15-the-childhood-place
+  rationale: Direct place of this scene. Settlement near Highmere. Varkesh attack. Family deaths are author knowledge.
+- source_id: domain/anvernish/world/geography
+  section_id: 17-layout
+  rationale: Highmere sits in the southern heartland. The settlement is in that vicinity.
+- source_id: domain/anvernish/world/geography
+  section_id: 18-creature-habitats
+  rationale: Varkesh rove and raid various parts. Ordinary animals live on the land.
+- source_id: domain/anvernish/world/geography
+  section_id: 20-open
+  rationale: Climates, exact paths, and unnamed settlement details stay open.
+- source_id: domain/anvernish/world/politics
+  section_id: politics-of-avernesh
+  rationale: Required politics source. Proposed political names are not locked.
+- source_id: domain/anvernish/world/politics
+  section_id: 1-working-institutions
+  rationale: Watch and crown as standing institutions.
+- source_id: domain/anvernish/world/politics
+  section_id: 2-the-watch
+  rationale: Required faction dependency. The watch exists. Adult ranks in this section are later.
+- source_id: domain/anvernish/world/politics
+  section_id: 3-the-mage-school
+  rationale: Mage school is killed.
+- source_id: domain/anvernish/world/politics
+  section_id: 8-the-varkesh
+  rationale: Varkesh as a lasting frontier threat, independent of the demon.
+- source_id: domain/anvernish/world/politics
+  section_id: 13-open
+  rationale: Political opens stay unresolved.
+- source_id: domain/anvernish/world/magic-system
+  section_id: threadweaving
+  rationale: Required magic artifact. Magic knowledge header.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 1-identity
+  rationale: Magic is threadweaving. Useful author knowledge for first manifestations.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 4-weave-sight
+  rationale: Weave-sight first manifests in this scene. Seeing is not understanding.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 10-time
+  rationale: Time opens in this childhood attack as instinctive perception. Adult combat and focused modes are later practice.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 21-constraints
+  rationale: Weave-sight is a capability. Time travel and stopping time are not established.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 22-open
+  rationale: Whether Time shows a fixed or possible future stays open.
+- source_id: domain/anvernish/world/world
+  section_id: avernesh
+  rationale: World identity. The land is Avernesh.
+- source_id: domain/anvernish/world/world
+  section_id: 1-world-identity
+  rationale: Medieval high-fantasy ground for a civilian settlement.
+- source_id: domain/anvernish/world/world
+  section_id: 2-tone-and-atmosphere
+  rationale: Genuine danger and wonder belong here.
+- source_id: domain/anvernish/world/world
+  section_id: 5-geography
+  rationale: High-level placement of Highmere as capital.
+- source_id: domain/anvernish/world/world
+  section_id: 6-races-and-species
+  rationale: Humans are the common people.
+- source_id: domain/anvernish/world/world
+  section_id: 7-civilization
+  rationale: Medieval craft. A childhood schoolhouse can exist and is not a mage school.
+- source_id: domain/anvernish/world/world
+  section_id: 8-government-and-politics
+  rationale: Highmere, the crown, and the watch exist as institutions. Adult ranks are later.
+- source_id: domain/anvernish/world/world
+  section_id: 13-factions-and-organizations
+  rationale: High-level watch facts.
+- source_id: domain/anvernish/world/world
+  section_id: 19-unresolved-decisions
+  rationale: World opens stay unresolved.
+- source_id: domain/anvernish/book1/spine
+  section_id: point-5
+  rationale: This scene's book-direction point. Childhood flashback, Varkesh attack, Time opens, families die.
+- source_id: domain/anvernish/book1/scenes/120-outside-tavern
+  section_id: preceding-events
+  rationale: Previous presented scene is book-present. It is not childhood continuity. Recorded so the flashback boundary stays visible.
+projection:
+- kind: character
+  text: 'Viewpoint familiarity for this scene. Knowing someone does not always mean knowing or using a name. Reader-facing identity secrets remain withheld even when the novelist knows them. - Kimmi: appears. Familiarity: personal. the viewpoint knows the name. - Kaelin: appears. Familiarity: personal. the viewpoint knows the name. - the teacher: appears. Familiarity: personal. the viewpoint does not know or use a personal name. - other children: appears. Familiarity: personal. the viewpoint does not know or use a personal name. - Varkesh: appears. Familiarity: stranger. the viewpoint does not know or use a personal name. - watch soldiers: appears. Familiarity: sight. the viewpoint does not know or use a personal name. - Kimmi and Kaelin''s families: affects the scene from offstage. Familiarity: personal. the viewpoint does not know or use a personal name. Reason: The fate of their families shapes the attack and remains withheld. The declared cast is an expectation, not an allowlist. Incidental people, creatures, and names may still appear.'
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: character
+  text: 'Viewpoint familiarity for this scene. Knowing someone does not always mean knowing or using a name. Reader-facing identity secrets remain withheld even when the novelist knows them. - Kimmi appears. Familiarity: personal. the viewpoint knows the name. - Kaelin appears. Familiarity: personal. the viewpoint knows the name. - the teacher appears. Familiarity: personal. the viewpoint does not know or use a personal name. - other children appears. Familiarity: personal. the viewpoint does not know or use a personal name. - Varkesh appears. Familiarity: stranger. the viewpoint does not know or use a personal name. - watch soldiers appears. Familiarity: sight. the viewpoint does not know or use a personal name. - Kimmi and Kaelin''s families affects the scene from offstage. Familiarity: personal. the viewpoint does not know or use a personal name. Reason: The fate of their families shapes the attack and remains withheld. The declared cast is an expectation, not an allowlist. Incidental people, creatures, and names may still appear.'
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: world
+  text: The land is Avernesh, a medieval high-fantasy world of forests, ranges, rivers, wild country, cities, villages, and frontier posts. Eldara is a continent. Valdren is a kingdom on Eldara. Highmere is the capital of Valdren and the city of the watch. The series and folder are Anvernish; the land is Avernesh. Familiar farms, walls, schools, and a watch belong on this ground. Humans are the common people. How common magic is in daily work is open. No language, festival, custom, currency, or locked school routine is established. Climates stay open. The world feels ancient, expansive, beautiful, dangerous, and mysterious. Genuine danger and wonder belong here.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+  - source_id: domain/anvernish/world/world
+    section_id: 1-world-identity
+  - source_id: domain/anvernish/world/world
+    section_id: 2-tone-and-atmosphere
+  - source_id: domain/anvernish/world/world
+    section_id: 6-races-and-species
+  - source_id: domain/anvernish/world/world
+    section_id: 7-civilization
+  - source_id: domain/anvernish/world/geography
+    section_id: 1-overview
+  - source_id: domain/anvernish/world/geography
+    section_id: 3-hierarchy
+- kind: location
+  text: This scene takes place twelve years before the book-present narrative, in an ordinary schoolhouse in a civilian settlement in the vicinity of Highmere. The settlement has no locked name. Highmere sits in the fertile southern heartland and remains the town they later serve in as adults. The childhood scene is a memory. It is not a country traveled back to in the adult story. The schoolhouse provides ordinary childhood education. It is not a mage school. The mage school is killed. There is no school of one-thread weaving. Highmere itself has walls, markets, taverns, guild halls, barracks, and Crownspire castle; those adult city facts locate the capital and do not require this scene to enter Highmere. The city's size and trade volume are open.
+  sources:
+  - source_id: domain/anvernish/world/geography
+    section_id: 15-the-childhood-place
+  - source_id: domain/anvernish/world/geography
+    section_id: 5-the-mage-school
+  - source_id: domain/anvernish/world/geography
+    section_id: 4-highmere
+  - source_id: domain/anvernish/world/geography
+    section_id: 2-places
+  - source_id: domain/anvernish/world/geography
+    section_id: 17-layout
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 2-place
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 2-place
+  - source_id: domain/anvernish/world/politics
+    section_id: 3-the-mage-school
+- kind: character
+  text: In this scene Kimmi is a human girl, eight years old. She already knows Kaelin from growing up near him. She is physically capable for her age and remains a frightened child in circumstances beyond her understanding. Her adult eyes are green and her adult hair is black and cut short; childhood appearance beyond age eight is not separately locked. Birthplace, if distinct from this childhood settlement, stays open.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 9-constraints
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 10-open
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 6-capabilities
+- kind: character
+  text: Kimmi's standing character is outgoing, expressive, inclined to act, brave, warm, and willing to put herself near danger for other people. Those traits describe the person she becomes. In this scene she is eight, vulnerable, and frightened. Unusual quickness or physical capability for her age may appear. She is not an adult soldier here.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 1-identity
+- kind: character
+  text: In this scene Kaelin is a human boy, twelve years old. He already knows Kimmi from growing up near her. He is intelligent and curious, and in this scene he is distracted from the lesson by a spiderweb near a window. His adult hair is blond and cropped short and his adult eyes are blue; childhood appearance beyond age twelve is not separately locked.
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 9-constraints
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 4-character
+- kind: character
+  text: Kaelin's standing character is intelligent, perceptive, intellectually curious, loyal, grounded, and courageous without theater. In this scene that courage appears as a frightened twelve-year-old choosing to go after Kimmi rather than only saving himself. He does not yet understand weave-sight or Time.
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 8-knowledge-and-belief
+- kind: relationship
+  text: Kimmi and Kaelin already know each other before this attack. Their relationship existed before the traumatic event. He saves her in this attack. This scene may show childhood familiarity, protection, and shared survival. It should not reduce their entire later relationship to this single experience.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 5-relationships
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 5-relationships
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 3-history
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 3-history
+- kind: history
+  text: Author knowledge for this scene. As children they are in a schoolhouse in a settlement in the vicinity of Highmere. Kimmi is 8. Kaelin is 12. Varkesh attack. He saves her. Time opens in that attack. Both families are killed in that same attack. The community later becomes their home. People remember the attack, remember the families, and watch them grow into adulthood. The family deaths and the subsequent upbringing are not confirmed to the children or revealed to the reader in this scene. The scene ends with the children together under the protection of the watch.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 3-history
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 3-history
+  - source_id: domain/anvernish/world/geography
+    section_id: 15-the-childhood-place
+  - source_id: domain/anvernish/book1/spine
+    section_id: point-5
+- kind: magic
+  text: Author knowledge. Weave-sight is the ability to perceive magical threads and their arrangements. It can perceive naturally occurring magic and constructed weaves. Seeing a weave is not the same as understanding it. Weave-sight is a capability, not a dimension. This scene is the first manifestation of Kaelin's weave-sight. He has never previously experienced weaving or magical perception. He does not understand what he is seeing. Whether weave-sight is unique, rare, or common stays open.
+  sources:
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 4-weave-sight
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 21-constraints
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 6-capabilities
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 8-knowledge-and-belief
+- kind: magic
+  text: Author knowledge. Time concerns temporal relationships. A known manifestation lets a weaver perceive events before they occur. That awareness does not automatically grant the speed, strength, position, or means to respond. Time is how Kaelin escaped this childhood attack. In this scene it first manifests as instinctive perception of immediate future danger. He does not consciously manipulate Time, slow the world, cast spells, or understand the ability. Time travel, stopping time, and altering history are not established capabilities. Whether the perceived future is fixed or conditional stays open.
+  sources:
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 10-time
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 3-history
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 9-constraints
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 22-open
+- kind: entity
+  text: The Varkesh are a species of Avernesh and a persistent ecological threat. Hyenas are the behavioral model. They are cunning, persistent, opportunistic, intelligent, fast, physically dangerous, self-preserving, and adaptable. They can move upright or drop onto all fours. An individual is stronger than an average human and is not overwhelmingly powerful. They hunt in coordination, communicate, and have a rudimentary culture. They prey on poorly defended settlements and retreat from superior force. Distinctive calls are known to experienced travelers. They rove in bands and raid various parts. Every frontier settlement knows them. They are independent of the demon. Appearance details, weapons, and culture stay open. Two Varkesh breach this schoolhouse.
+  sources:
+  - source_id: domain/anvernish/world/bios/monsters/varkesh
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/bios/monsters/varkesh
+    section_id: 2-place
+  - source_id: domain/anvernish/world/bios/monsters/varkesh
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/monsters/varkesh
+    section_id: 6-capabilities
+  - source_id: domain/anvernish/world/bios/monsters/varkesh
+    section_id: 7-limitations
+  - source_id: domain/anvernish/world/bios/monsters/varkesh
+    section_id: 9-constraints
+  - source_id: domain/anvernish/world/bios/monsters/varkesh
+    section_id: 10-open
+  - source_id: domain/anvernish/world/politics
+    section_id: 8-the-varkesh
+  - source_id: domain/anvernish/world/geography
+    section_id: 18-creature-habitats
+- kind: faction
+  text: The watch exists as a military watch associated with Highmere. In this childhood scene members of the watch move toward the attacked settlement to repel the Varkesh and protect civilians. The watch answers to a local leader, then to the crown. The crown stands. No king is locked. The superior officer's name is open and is not needed for this childhood scene.
+  sources:
+  - source_id: domain/anvernish/world/politics
+    section_id: 2-the-watch
+  - source_id: domain/anvernish/world/politics
+    section_id: 1-working-institutions
+  - source_id: domain/anvernish/world/world
+    section_id: 8-government-and-politics
+  - source_id: domain/anvernish/world/world
+    section_id: 13-factions-and-organizations
+- kind: preceding
+  text: The previous presented scene is outside the tavern in book-present Highmere, where adult Kimmi and Kaelin prepare to leave on assignment. That scene belongs to a different temporal scope. It is not childhood continuity. No approved observation or approved worldstate supplies realized childhood conditions. This flashback begins in the schoolhouse twelve years earlier.
+  sources:
+  - source_id: domain/anvernish/book1/scenes/120-outside-tavern
+    section_id: preceding-events
+  - source_id: domain/anvernish/book1/spine
+    section_id: point-5
+- kind: constraint
+  text: The locked names are Kimmi and Kaelin. Do not invent a locked settlement name. Do not invent a locked king. Do not turn the schoolhouse into a mage school. Do not confirm the family deaths to the children or the reader. Do not extend the scene into the discovery of those deaths or their subsequent upbringing. Do not depict Kaelin as understanding or deliberately using weave-sight or Time. Do not treat adult bodies, adult ranks, or later weaving mastery as current childhood conditions. Varkesh appearance details and weapons stay open. The demon is not established as the cause of this childhood attack.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 9-constraints
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 9-constraints
+  - source_id: domain/anvernish/world/geography
+    section_id: 5-the-mage-school
+  - source_id: domain/anvernish/world/geography
+    section_id: 15-the-childhood-place
+  - source_id: domain/anvernish/world/bios/monsters/varkesh
+    section_id: 10-open
+  - source_id: domain/anvernish/world/politics
+    section_id: 13-open
+- kind: condition
+  text: Kaelin's Time has not yet opened.
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: kaelin
+- kind: condition
+  text: Kaelin has not yet experienced weave-sight.
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: kaelin
+- kind: condition
+  text: Kaelin is intelligent and curious.
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: kaelin
+- kind: condition
+  text: Kaelin is twelve years old.
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: kaelin
+- kind: condition
+  text: Kimmi is unusually physically capable for her age.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi's and Kaelin's families are alive.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi is eight years old.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi and Kaelin live in a settlement in the vicinity of Highmere. The settlement name is not established.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi and Kaelin already know each other from growing up near one another.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: The children attend an ordinary schoolhouse. It is not a mage school.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+unresolved_questions:
+- The childhood settlement has no locked name.
+- Kimmi's birthplace, if distinct from this childhood settlement, is open.
+- Childhood appearance details beyond the locked ages are not separately specified.
+- Varkesh appearance details, weapons, and culture stay open.
+- Whether Varkesh weave stays open.
+- Whether weave-sight is unique, rare, or common stays open.
+- Whether Time shows a fixed or possible future stays open.
+- How common magic is in daily work stays open.
+- Climates, borders, and exact local paths stay open.
+- No king is locked.
+- What happened to their families remains a reader question in this scene.
+- What Kaelin perceived in the spiderweb remains a reader question.
+- How he anticipated unseen dangers remains a reader question.
+contradictions:
+- Kimmi's and Kaelin's biographies mix childhood ages with adult identity, appearance, rank, and later capabilities. Treat this scene from the childhood facts. Do not silently apply adult bodies or adult roles.
+- Politics and geography describe the adult watch, Kimmi as captain, and her tavern. This scene is twelve years earlier. Preserve the adult institutional facts as later knowledge. Do not silently make the children watch soldiers.
+- The Varkesh bio still lists whether they appear in Book One as open. The childhood scene, spine, geography, and biographies now say Varkesh attack in this childhood scene. Preserve both wordings. Do not drop the attack.
+- Varkesh history says the demon's growing influence later pushes larger numbers toward settlements. That later pressure is not established as the cause of this childhood attack.
+temporal_limitations:
+- Approved initial worldstate supplies the opening conditions for the childhood scope.
+- Previous presented scenes belong to book-present or primordial scopes and are not childhood predecessor continuity.
+- No approved observations exist for the preceding book-present scenes.
+- Biographies mix later developments with childhood facts. Projection keeps childhood and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
+- Adult Time modes describe later practiced capability. This scene is the first instinctive manifestation.
+notes: Refreshed after approval of initial worldstate. Opening conditions for this scene's temporal scope are included. Familiarity is projected from the declared cast.
+scene_id: domain/anvernish/book1/scenes/130-childhood
+work: domain/anvernish/book1/work
+type: context-selection
+status: draft
+freshness: current
+id: domain/anvernish/book1/scenes/130-childhood/context/selection

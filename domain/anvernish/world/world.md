@@ -87,7 +87,7 @@ Homelands, lifespans, and relations among peoples are open.
 
 ## 7. Civilization
 
-Medieval craft. Farms, smiths, mines, rivers, stone walls, taverns, a watch. A childhood classroom can exist. It is not a mage school.
+Medieval craft. Farms, smiths, mines, rivers, stone walls, taverns, a watch. A childhood schoolhouse can exist. It is not a mage school.
 
 How common magic is in daily work is open. How weaving is taught is open.
 

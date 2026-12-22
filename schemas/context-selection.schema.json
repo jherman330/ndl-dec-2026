@@ -60,6 +60,14 @@
         }
       }
     },
+    "inventory_includes": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "requested_sources": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
     "unresolved_questions": {
       "type": "array",
       "items": { "type": "string", "minLength": 1 }

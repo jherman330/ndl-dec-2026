@@ -29,6 +29,13 @@ reader_withhold:
 required_text:
   opening_line: "He existed before time and space knew which direction to go."
 beats_id: domain/anvernish/book1/beats/000-cold-open
+cast:
+  appearing:
+    - name: the primordial dragon
+      id: the-dragon
+      familiarity: stranger
+      name_known: false
+  impacting: []
 dependencies:
   characters: []
   locations: []

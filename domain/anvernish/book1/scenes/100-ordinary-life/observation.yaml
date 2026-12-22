@@ -288,11 +288,6 @@ reconciliations:
   disposition: remains
   notes: The farmers and soldiers treat her as captain.
 - subject: domain/anvernish/world/bios/kimmi
-  dimension: role
-  key: tavern-owner
-  disposition: remains
-  notes: She calls the destination her door and sets a pot-scrubbing forfeit.
-- subject: domain/anvernish/world/bios/kimmi
   dimension: affiliation
   key: watch
   disposition: remains

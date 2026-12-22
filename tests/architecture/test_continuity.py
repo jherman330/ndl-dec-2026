@@ -160,7 +160,7 @@ def test_explicit_approval_and_separation() -> None:
         assert worldstate["status"] == "approved"
         live_initial = load_document(ROOT / "domain/anvernish/book1/worldstate/initial.yaml")
         live_observation = load_document(ROOT / "domain/anvernish/book1/scenes/100-ordinary-life/observation.yaml")
-        assert live_initial["status"] == "draft"
+        assert live_initial["status"] == "approved"
         assert live_observation["status"] == "draft"
 
 
@@ -268,8 +268,6 @@ def test_tavern_projection_is_literary_and_relevant() -> None:
         assert "sylvan" not in lowered
         assert "underhollow" not in lowered
         assert "selection_status:" in inspection
-        live_tavern = ROOT / "domain/anvernish/book1/scenes/110-tavern"
-        assert not live_tavern.exists()
         fixture_live = ROOT / "domain/anvernish/book1/scenes/110-tavern-fixture"
         assert not fixture_live.exists()
 
@@ -313,14 +311,14 @@ def test_ordinary_observation_corrections_are_preserved() -> None:
 
 def test_homeland_compatibility_and_live_unapproved() -> None:
     errors = validate_repo(ROOT)
-    assert errors == ["domain/anvernish/raw/raw-context.md: missing YAML front matter"]
+    assert errors == []
     brief = assemble_brief("references/homeland/design/scenes/house-do-urden")
     rendered = render_brief(brief)
     assert "1. Authoring assignment" not in rendered
     initial = load_document(ROOT / "domain/anvernish/book1/worldstate/initial.yaml")
     ordinary = load_document(ROOT / "domain/anvernish/book1/scenes/100-ordinary-life/observation.yaml")
     cold = load_document(ROOT / "domain/anvernish/book1/scenes/000-cold-open/observation.yaml")
-    assert initial["status"] == "draft"
+    assert initial["status"] == "approved"
     assert ordinary["status"] == "draft"
     assert cold["status"] == "draft"
 

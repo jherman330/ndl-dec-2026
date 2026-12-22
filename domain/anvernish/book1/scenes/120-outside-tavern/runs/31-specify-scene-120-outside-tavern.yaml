@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/runs/31-specify-scene-120-outside-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/120-outside-tavern
+status: partial
+inputs:
+  - domain/anvernish/book1/spine
+  - domain/anvernish/world/bios/kimmi
+  - domain/anvernish/world/bios/kaelin
+outputs:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+next_action: Author review of the scene card. Prescribed heatmap and beats are still missing. Do not write prose until the author asks.

@@ -23,7 +23,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 1. **Kingdom.** Valdren, Highmere, and Crownspire are locked as places. Locked 21 December 2026: the crown stands. The watch answers to a local leader, then to the crown. The king's name is not locked. The politics draft proposes King Aldric IV. This file lists that name as a proposal. No law or border is locked. The imprisoned master was not a king. He was close: immense political power and immense magic. That is history, not a map of present rule.
 
-2. **The watch.** Locked 21 December 2026. The watch is a military watch. It is a tavern. Kimmi owns it. The troops can stay a crowd. Kaelin is a rank-and-file soldier on that watch. Locked later the same day: Kimmi is a captain. She reports to a superior officer. That superior is the local leader. The one-captain lock is superseded. The superior's name is open. In the tavern the superior says take four and Kimmi names three.
+2. **The watch.** Locked 21 December 2026. The watch is a military watch. It gathers at a tavern. Kimmi does not own that tavern. The troops can stay a crowd. Kaelin is a rank-and-file soldier on that watch. Locked later the same day: Kimmi is a captain. She reports to a superior officer. That superior is the local leader. The one-captain lock is superseded. The superior's name is open. In the tavern the superior says take four and Kimmi names three.
 
 3. **The mage school.** Locked 21 December 2026. The mage school is killed. There is no school of one-thread weaving, and no schoolmaster. The politics draft proposes a Circle of Weavers led by Archweaver Theron, about 300 affiliated weavers, teaching, research, and advice to the kingdom. That Circle is not locked.
 
@@ -62,7 +62,7 @@ These are the standing institutions. Proposed names from the 20 December politic
 | Institution | Working name | Proposed name | Standing |
 |---|---|---|---|
 | Human rule | Valdren, Highmere, Crownspire, the crown | Crown of Valdren, King Aldric IV | Places and the crown locked. King not locked |
-| City force | the military watch | Royal Army, local guards | Watch is a tavern. Kimmi is a captain. She reports to the local leader, then the crown |
+| City force | the military watch | Royal Army, local guards | The watch gathers at a tavern. Kimmi is a captain. She reports to the local leader, then the crown |
 | Weaving school | none | Circle of Weavers, Archweaver Theron | Mage school killed. Circle not locked |
 | Multi-weaver watchers | the Veiled Accord | the Order, First Warden Serath | Locked name is the Veiled Accord |
 | Religion | none locked | the Clergy, High Prelate Mereth | Theology is open |
@@ -74,7 +74,7 @@ These are the standing institutions. Proposed names from the 20 December politic
 
 The watch exists in Highmere. It is a military watch. Kimmi is a captain. She reports to a superior officer. That superior is the local leader. The superior's name is open.
 
-The watch is a tavern. Kimmi owns it. The troops love her. The troops can stay a crowd. Kaelin is a rank-and-file soldier on this watch.
+The watch gathers at a tavern. Kimmi does not own it. The troops love her. The troops can stay a crowd. Kaelin is a rank-and-file soldier on this watch.
 
 The watch answers to the local leader, then to the crown. In the tavern the superior says take four. Kimmi names three.
 

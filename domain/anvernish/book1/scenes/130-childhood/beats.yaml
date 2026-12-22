@@ -1,0 +1,211 @@
+id: domain/anvernish/book1/beats/130-childhood
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/130-childhood
+status: draft
+
+beats:
+  - id: domain/anvernish/book1/beats/130-childhood#1
+    order: 1
+    beat_type: setup
+    action: >
+      Establish an ordinary schoolhouse in a civilian
+      settlement in the vicinity of Highmere.
+
+      Kaelin is twelve years old. Kimmi is eight.
+      They already know each other from growing up
+      near one another.
+
+      The schoolhouse provides ordinary childhood
+      education. It is not a school for magic or
+      weaving.
+
+      Kaelin is intelligent but distracted from the
+      lesson, studying a spiderweb near a window.
+
+      Allow the ordinary life of the classroom and
+      the personalities of the children to emerge
+      naturally before the attack.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/130-childhood#2
+    order: 2
+    beat_type: other
+    beat_type_label: discovery
+    action: >
+      While studying the spiderweb, Kaelin experiences
+      an unfamiliar change in his perception.
+
+      He becomes aware of something beyond the
+      physical strands of the web. His attention
+      shifts beyond the window toward the trees
+      outside.
+
+      He senses that something is wrong and rises
+      from his place, intending to draw attention
+      to it.
+
+      This is the first manifestation of Kaelin's
+      weave-sight. He has never previously experienced
+      weaving or magical perception.
+
+      Kaelin does not understand what he is seeing.
+      The reader experiences the phenomenon through
+      his limited childhood understanding.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/130-childhood#3
+    order: 3
+    beat_type: reversal
+    action: >
+      Two Varkesh breach the schoolhouse. At least
+      one enters through a window and attacks
+      the teacher.
+
+      The ordinary classroom erupts into confusion
+      and panic. Children freeze, scatter or attempt
+      to escape.
+
+      Establish the suddenness and brutality of
+      the attack through the children's experience.
+
+      The precise actions of the creatures, teacher
+      and other children are left to the novelist.
+    emotional_change: >
+      Ordinary childhood curiosity gives way to
+      confusion, terror and immediate danger.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/130-childhood#4
+    order: 4
+    beat_type: confrontation
+    action: >
+      Kimmi attempts to escape the attack.
+
+      Her unusual quickness and physical capability
+      for her age may become apparent, but she
+      remains a frightened eight-year-old child.
+
+      Another child near her is caught by one of
+      the Varkesh.
+
+      Kimmi becomes isolated, disoriented or trapped
+      without an obvious means of reaching safety.
+
+      The exact circumstances of her predicament
+      are left to the novelist.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/130-childhood#5
+    order: 5
+    beat_type: decision
+    action: >
+      Kaelin recognizes that Kimmi is in danger.
+
+      Although terrified himself, he chooses to
+      go after her rather than concentrate solely
+      on his own escape.
+
+      He reaches Kimmi, gets her onto his back
+      and attempts to carry her to safety.
+
+      His decision arises from their existing
+      familiarity and his instinct to protect her,
+      not from confidence in magical abilities
+      or an expectation of defeating the creatures.
+    emotional_change: >
+      Fear remains present but is accompanied by
+      determination and concern for Kimmi.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/130-childhood#6
+    order: 6
+    beat_type: pursuit
+    action: >
+      Kaelin carries Kimmi out of the schoolhouse
+      and through the attacked settlement.
+
+      The danger extends beyond the classroom.
+      Varkesh, fleeing civilians, frightened animals
+      and the surrounding destruction create an
+      unpredictable environment.
+
+      Kaelin begins experiencing instinctive
+      impressions of immediate future danger.
+
+      He senses where he can safely step or move
+      before the danger becomes apparent through
+      ordinary perception.
+
+      Possible manifestations include narrowly
+      avoiding a collapsing horse or moving out
+      of the path of a creature emerging from
+      somewhere outside his field of vision.
+
+      These examples are illustrative rather than
+      prescribed choreography.
+
+      Kaelin does not consciously manipulate Time,
+      slow the world, cast spells or understand
+      the nature of his emerging ability.
+
+      His survival may appear to be extraordinary
+      luck, although his emerging affinity for
+      Time is contributing to it.
+    state_change: >
+      Kaelin's affinity for Time manifests for
+      the first time as instinctive perception
+      of immediate future danger.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/130-childhood#7
+    order: 7
+    beat_type: arrival
+    action: >
+      The children flee toward a defensible refuge.
+
+      They encounter members of the watch moving
+      toward the attacked settlement to repel
+      the Varkesh and protect civilians.
+
+      Demonstrate the competence and protective
+      purpose of the watch through its actions.
+
+      Soldiers may organize the defense, direct
+      fleeing civilians, establish safe routes
+      or otherwise provide meaningful assistance.
+
+      The precise refuge and military response
+      are left to the novelist.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/130-childhood#8
+    order: 8
+    beat_type: payoff
+    action: >
+      Kaelin and Kimmi reach relative safety
+      under the protection of the watch.
+
+      They remain frightened and exhausted,
+      but the immediate danger to them has passed.
+
+      The devastation of the settlement suggests
+      the possibility of considerable personal loss.
+
+      Both children lose their families as a
+      consequence of the attack, but this truth
+      is not confirmed to them or revealed to
+      the reader in this scene.
+
+      End with the children together, allowing
+      their shared experience and emerging bond
+      to carry the emotional significance.
+
+      Do not extend the scene into the discovery
+      of their families' deaths or their subsequent
+      upbringing.
+    emotional_change: >
+      Immediate terror gives way to relative relief,
+      exhaustion and uncertainty about what has
+      been lost.
+    flexibility: required

@@ -205,7 +205,7 @@ Time concerns temporal relationships.
 
 A known manifestation lets a weaver perceive events before they occur. That awareness does not automatically grant the speed, strength, position, or means to respond.
 
-Kaelin has Time from the start. It is how he escaped the childhood attack. In that scene the kids are in a classroom. Monsters attack. He saves little Kimmi. She is 8. He is 12.
+Kaelin has Time from the start. It is how he escaped the childhood attack. In that scene the kids are in a schoolhouse in a settlement in the vicinity of Highmere. Varkesh attack. He saves little Kimmi. She is 8. He is 12.
 
 Locked 21 December 2026. Kaelin's Time has two modes. Combat perception is relatively instinctive through practice. Its horizon is about half a second, used for swordsmanship, dodging, and positioning. That foresight shrinks with fatigue. Focused perception requires deliberate concentration. Its horizon can reach up to a few seconds, for anticipating an event or examining an immediate future. Focused Time comes in short, demanding bursts and is difficult to maintain while actively fighting.
 

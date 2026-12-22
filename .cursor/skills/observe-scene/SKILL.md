@@ -47,6 +47,16 @@ Distinguish:
 
 Do not formalize every gesture, object, movement, line, sensory detail, metaphor, incidental character, or environmental observation. Ordinary details may still matter when they establish relationships, immediate continuity, or recurring fictional knowledge.
 
+Compare the page with the declared cast. Propose enrichment for:
+
+- previously established characters who appeared or materially affected the scene and were not declared
+- newly introduced named characters
+- newly introduced unnamed characters who may warrant persistent identities
+- new enduring information about established characters
+- potential biography or canon additions for people, places, cultures, or institutions
+
+Keep those proposals in `enrichment`. Keep temporal character state in `worldstate_changes`. Do not write biographies, world files, or scene cards.
+
 Do not invent causes, timings, or transitions the prose does not depict. An observed condition is not automatically an observed event that caused it.
 
 Do not assume a condition ended merely because the prose omitted it. Do not assume every temporary condition remains relevant forever. Preserve uncertainty when the outcome is not established.
@@ -65,7 +75,7 @@ Every substantive worldstate change, new fact, unresolved implication, or confli
 
 ## Write
 
-Write the observation to a temporary YAML file that is not `observation.yaml`. Include every category from the observation schema, even when a category is empty.
+Write the observation to a temporary YAML file that is not `observation.yaml`. Include every required category from the observation schema, even when a category is empty. Include `enrichment` with each of its lists, even when a list is empty.
 
 Then persist it:
 

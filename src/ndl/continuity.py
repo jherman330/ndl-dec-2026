@@ -448,6 +448,11 @@ def _relevant_subjects(scene: dict) -> set[str]:
         for item in dependencies.get(key) or []:
             if isinstance(item, str):
                 subjects.add(item)
+    cast = scene.get("cast") or {}
+    for key in ("appearing", "impacting"):
+        for item in cast.get(key) or []:
+            if isinstance(item, dict) and isinstance(item.get("id"), str):
+                subjects.add(item["id"])
     return subjects
 
 

@@ -213,7 +213,7 @@ def test_write_prose_preserves_front_matter_and_hides_previous_body() -> None:
 
 def test_repo_validates_except_known_raw_context() -> None:
     errors = validate_repo(ROOT)
-    assert errors == ["domain/anvernish/raw/raw-context.md: missing YAML front matter"]
+    assert errors == []
 
 
 if __name__ == "__main__":

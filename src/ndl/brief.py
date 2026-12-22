@@ -20,6 +20,7 @@ from ndl.resolve import (
     resolve_optional,
 )
 from ndl.selection import load_current_selection, render_projection
+from ndl.temporal import filter_projection_text, future_needles
 
 NOVELIST_ASSIGNMENT = """You are the novelist responsible for bringing the following scene to life as part of a high-fantasy novel.
 
@@ -118,7 +119,8 @@ def assemble_brief(scene_id: str, *, revision: bool = False, root: Path | None =
     classification = None
     selection_state = None
     if original_fiction:
-        inventory = build_inventory(scene_id, root=root)
+        selection_state = load_current_selection(scene_id, root=root)
+        inventory = selection_state.get("inventory") or build_inventory(scene_id, root=root)
         classification = classify_scene_knowledge(scene if isinstance(scene, dict) else {}, inventory)
         brief["knowledge_classification"] = classification
         included.append("knowledge_classification")
@@ -163,6 +165,7 @@ def assemble_brief(scene_id: str, *, revision: bool = False, root: Path | None =
             inventory or {},
             classification or {},
             root=root,
+            selection_state=selection_state,
         )
     else:
         context = gather_fictional_context(
@@ -502,8 +505,9 @@ def _selected_fictional_context(
     classification: dict,
     *,
     root: Path,
+    selection_state: dict | None = None,
 ) -> tuple[dict, dict]:
-    selection_state = load_current_selection(scene_id, root=root)
+    selection_state = selection_state or load_current_selection(scene_id, root=root)
     temporal = list((inventory.get("worldstate") or {}).get("limitations") or [])
     mixed = [
         f"{section.get('source_id')}#{section.get('section_id')} mixes persistent knowledge with later developments."
@@ -532,7 +536,10 @@ def _selected_fictional_context(
     }
     record = selection_state.get("record")
     if selection_state.get("fresh") and isinstance(record, dict):
-        entries = consolidate_continuity_entries(render_projection(record))
+        entries = _temporally_project(
+            consolidate_continuity_entries(render_projection(record)),
+            inventory,
+        )
         context["entries"] = entries
         context["projection"] = [
             {
@@ -569,6 +576,54 @@ def _selected_fictional_context(
         )
         context["entries"] = []
     return context, selection_state
+
+
+def _temporally_project(entries: list[dict], inventory: dict) -> list[dict]:
+    needles = future_needles(inventory.get("sections") or [])
+    projected: list[dict] = []
+    for item in entries:
+        text = filter_projection_text(str(item.get("text") or ""), needles)
+        if not text:
+            continue
+        projected.append({**item, "text": text})
+    opening = [
+        section
+        for section in inventory.get("sections") or []
+        if section.get("kind") == "character-fact" and section.get("temporal") == "opening"
+    ]
+    existing = " ".join(str(item.get("text") or "") for item in projected).lower()
+    for section in opening:
+        statement = str(section.get("text") or "").strip()
+        if not statement or statement.lower() in existing:
+            continue
+        projected.append(
+            {
+                "kind": "character",
+                "text": statement,
+                "sources": [
+                    {
+                        "source_id": section.get("source_id"),
+                        "section_id": section.get("section_id"),
+                    }
+                ],
+            }
+        )
+        existing += " " + statement.lower()
+    worldstate = inventory.get("worldstate") or {}
+    if worldstate.get("available"):
+        for entry in worldstate.get("entries") or []:
+            fact = str(entry.get("fact") or "").strip()
+            if not fact or fact.lower() in existing:
+                continue
+            projected.append(
+                {
+                    "kind": "condition",
+                    "text": fact,
+                    "sources": [{"source_id": entry.get("source") or "worldstate", "section_id": "resolved"}],
+                }
+            )
+            existing += " " + fact.lower()
+    return projected
 
 
 def _classified_fictional_truth(classification: dict, root: Path, scene_id: str, scene: dict) -> list[dict]:

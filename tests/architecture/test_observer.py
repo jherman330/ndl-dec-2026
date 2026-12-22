@@ -52,7 +52,9 @@ def _install_fixture(root: Path, *, initial_status: str = "approved") -> None:
         "origin: authored\n"
         "order: 100\n"
         "temporal_scope: book-present\n"
-        "literary_intent: Fixture scene for observation.\n",
+        "literary_intent: Fixture scene for observation.\n"
+        "cast:\n  appearing: []\n  impacting: []\n"
+        "dependencies:\n  characters: []\n  locations: []\n  factions: []\n  entities: []\n  artifacts: []\n",
     )
     _write(root / "domain/demo/book1/scenes/100-start/prose.md", PROSE)
     _write(
@@ -63,7 +65,9 @@ def _install_fixture(root: Path, *, initial_status: str = "approved") -> None:
         "status: draft\n"
         "origin: authored\n"
         "temporal_scope: primordial\n"
-        "literary_intent: Historical fixture scene.\n",
+        "literary_intent: Historical fixture scene.\n"
+        "cast:\n  appearing: []\n  impacting: []\n"
+        "dependencies:\n  characters: []\n  locations: []\n  factions: []\n  entities: []\n  artifacts: []\n",
     )
     _write(root / "domain/demo/book1/scenes/000-history/prose.md", "A barren world waits.\n")
     _write(
@@ -264,6 +268,51 @@ def _observation(prose: str = PROSE) -> dict:
     }
 
 
+def test_observe_brief_includes_declared_cast() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        _install_fixture(root)
+        brief = assemble_observe_brief(SCENE, root=root)
+        assert "cast" in brief
+        assert brief["cast"]["declared"]["appearing"] == []
+        assert "allowlist" in brief["cast"]["note"]
+
+
+def test_observation_without_enrichment_remains_valid() -> None:
+    schema = yaml.safe_load((ROOT / "schemas/narrative-observation.schema.json").read_text(encoding="utf-8"))
+    Draft202012Validator(schema).validate(_observation())
+
+
+def test_observation_enrichment_validates_and_does_not_write_canon() -> None:
+    schema = yaml.safe_load((ROOT / "schemas/narrative-observation.schema.json").read_text(encoding="utf-8"))
+    record = _observation()
+    record["enrichment"] = {
+        "undeclared_established": [],
+        "new_named": [
+            {
+                "id": "named-soldier",
+                "summary": "A named watch soldier appears.",
+                "name": "Harl",
+                "proposed_destination": "biography",
+                "basis": "explicit",
+                "evidence": [{"excerpt": "Kimmi carries another soldier's pack", "basis": "explicit"}],
+            }
+        ],
+        "new_unnamed_candidates": [],
+        "character_information": [],
+        "proposed_canon": [],
+    }
+    Draft202012Validator(schema).validate(record)
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        _install_fixture(root)
+        store_observation(SCENE, record, root=root)
+        stored = load_document(root / "domain/demo/book1/scenes/100-start/observation.yaml")
+        assert isinstance(stored, dict)
+        assert stored["enrichment"]["new_named"][0]["name"] == "Harl"
+        assert not (root / "domain/demo/world/bios/harl.md").exists()
+
+
 def test_observation_schema_and_store() -> None:
     schema = yaml.safe_load((ROOT / "schemas/narrative-observation.schema.json").read_text(encoding="utf-8"))
     Draft202012Validator(schema).validate(_observation())
@@ -388,7 +437,7 @@ def test_homeland_journals_remain_compatible() -> None:
     assert isinstance(journal, dict)
     Draft202012Validator(schema).validate(journal)
     errors = validate_repo(ROOT)
-    assert errors == ["domain/anvernish/raw/raw-context.md: missing YAML front matter"]
+    assert errors == []
 
 
 if __name__ == "__main__":
@@ -397,4 +446,7 @@ if __name__ == "__main__":
     test_identity_reuse_and_belief_separation()
     test_draft_boundary_history_and_scope()
     test_homeland_journals_remain_compatible()
-    print("5 passed")
+    test_observe_brief_includes_declared_cast()
+    test_observation_without_enrichment_remains_valid()
+    test_observation_enrichment_validates_and_does_not_write_canon()
+    print("8 passed")

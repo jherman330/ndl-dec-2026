@@ -5,6 +5,77 @@ work: domain/anvernish/book1/work
 name: Kaelin
 kind: character
 status: draft
+facts:
+  - statement: Kaelin is a human man.
+    confidence: observed
+    stance: fact
+  - statement: Kaelin is twelve years old.
+    confidence: observed
+    stance: fact
+    true_in: childhood
+  - statement: Kaelin is twenty-four at the beginning of Book One.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kaelin is about six feet, with blond hair cropped short, blue eyes, and often a shadow of stubble.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kaelin lives in a settlement in the vicinity of Highmere.
+    confidence: observed
+    stance: fact
+    true_in: childhood
+  - statement: Kaelin already knows Kimmi from growing up near one another.
+    confidence: observed
+    stance: fact
+  - statement: Kaelin is intelligent and curious.
+    confidence: observed
+    stance: fact
+    true_in: childhood
+  - statement: Kaelin has never previously experienced weaving or magical perception.
+    confidence: observed
+    stance: fact
+    true_in: childhood
+  - statement: Kaelin is a rank-and-file soldier on the military watch.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kaelin is an accomplished swordsman.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kaelin has weave-sight and practical Time.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kaelin is intelligent, curious, quietly confident, and dryly humorous.
+    confidence: observed
+    stance: fact
+    true_in: book-present
+  - statement: Kaelin's weave-sight first manifests during the childhood attack.
+    confidence: observed
+    stance: fact
+    true_in: domain/anvernish/book1/scenes/130-childhood
+  - statement: Kaelin's Time opens during the childhood attack.
+    confidence: observed
+    stance: fact
+    true_in: domain/anvernish/book1/scenes/130-childhood
+  - statement: Kimmi's and Kaelin's families are killed in the childhood attack.
+    confidence: observed
+    stance: fact
+    true_in: domain/anvernish/book1/scenes/130-childhood
+  - statement: Kaelin manipulates Sylvan's weave and saves Kimmi at the panther.
+    confidence: observed
+    stance: fact
+    true_in: domain/anvernish/book1/scenes/panther
+  - statement: Kaelin discovers Power at the Sanctum of Embers.
+    confidence: observed
+    stance: fact
+    true_in: domain/anvernish/book1/scenes/sanctum
+  - statement: Kimmi and Kaelin choose each other at Yigoryl's Canyon.
+    confidence: observed
+    stance: fact
+    true_in: domain/anvernish/book1/scenes/choosing
 ---
 
 # Kaelin
@@ -29,7 +100,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 7. **Swordsmanship.** He is accomplished through watch training, practical experience, and years of integrating Time into combat. A finer training history stays open.
 
-8. **Kimmi.** They have known each other since childhood. In that scene they are in a classroom. Monsters attack. He saves little Kimmi. She is 8. He is 12. Time opened in that attack. Both families died in that attack. They serve on the watch together. At the start of Book One the partnership is already easy, with attraction and attachment, and they have not yet chosen each other as romantic partners. At Yigoryl they choose each other.
+8. **Kimmi.** They have known each other since childhood. In that scene they are in a schoolhouse in a settlement in the vicinity of Highmere. Varkesh attack. He saves little Kimmi. She is 8. He is 12. Time opened in that attack. Both families died in that attack. They serve on the watch together. At the start of Book One the partnership is already easy, with attraction and attachment, and they have not yet chosen each other as romantic partners. At Yigoryl they choose each other.
 
 9. **Motivation.** He is generally content before Book One. After the panther he continues from curiosity, attachment to Kimmi, and a growing sense of responsibility.
 
@@ -49,7 +120,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 ### Needs resolve
 
-4. **Origin.** Locked 21 December 2026. Childhood is in the town they serve in. That town is Highmere. The exact childhood beats still wait for scenes.
+4. **Origin.** Locked 22 December 2026. Childhood is in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults. The settlement name and the exact childhood beats still wait for scenes.
 13. **Time perception.** Does he literally perceive the future, or a possible future through Time threads?
 15. **Weave-sight prevalence.** Whether weave-sight is unique, rare, or common among weavers stays open in the magic file.
 19. **Personal arc incidents.** Exact incidents in which the flaw creates negative consequences stay open.
@@ -70,13 +141,13 @@ He is an accomplished swordsman and a weaver. He is generally content with his l
 
 ## 2. Place
 
-He belongs to the military watch. Kimmi owns the tavern where the watch gathers. Highmere is that city. This is his home. These are his people and communities. He has chosen to serve. The watch answers to a local leader, then to the crown.
+He belongs to the military watch. The watch gathers at a tavern in Highmere. Kimmi does not own that tavern. Highmere is that city. This is his home. These are his people and communities. He has chosen to serve. The watch answers to a local leader, then to the crown.
 
-Childhood is in the town they serve in. That town is Highmere. The childhood scene is a memory. It is not a country traveled back to in this book. The childhood scene can be a classroom. That classroom is not a mage school. The exact beats wait for scenes.
+Childhood is in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults. The childhood scene is a memory. It is not a country traveled back to in this book. The childhood scene is a schoolhouse. That schoolhouse is not a mage school. The settlement name and the exact beats wait for scenes.
 
 ## 3. History
 
-As a child he is in a classroom with Kimmi. She is 8. He is 12. Monsters attack. He saves her. Time opens in that attack. Both families are killed in that same attack. The community becomes their home. People remember the attack, remember the families, and watch Kaelin and Kimmi grow into adulthood. That happened twelve years ago. They have grown up, built lives, and found happiness since then. The shared loss is not the subject of every conversation.
+As a child he is in a schoolhouse with Kimmi, in a settlement in the vicinity of Highmere. She is 8. He is 12. Varkesh attack. He saves her. Time opens in that attack. Both families are killed in that same attack. The community becomes their home. People remember the attack, remember the families, and watch Kaelin and Kimmi grow into adulthood. That happened twelve years ago. They have grown up, built lives, and found happiness since then. The shared loss is not the subject of every conversation.
 
 He discovers an unusual capability without necessarily understanding its theoretical foundations. That experience teaches him the vulnerability of ordinary people.
 
@@ -179,10 +250,10 @@ At the end he recognizes enough of the original binding to try a weak bind. He d
 - The name is Kaelin. Her name is Kimmi.
 - He is 24 at the start of Book One. Kimmi is 20.
 - He has blue eyes and blond hair, cropped short.
-- Childhood is in the town they serve in. That town is Highmere.
+- Childhood is in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults.
 - He is a rank-and-file soldier on the military watch. The watch answers to a local leader, then to the crown.
 - He has weave-sight and Time to start. Combat Time is about half a second ahead and shrinks with fatigue. Focused Time can reach up to a few seconds.
-- Time is how he escaped the childhood attack. Kimmi is 8. He is 12. They are in a classroom. Monsters attack. He saves her. Both families die in that attack.
+- Time is how he escaped the childhood attack. Kimmi is 8. He is 12. They are in a schoolhouse. Varkesh attack. He saves her. Both families die in that attack.
 - Fortune is not his.
 - Power comes later, from the temple. Power imparts, concentrates, and releases extraordinary energy.
 - In Book One he likely will not reach wave and the broader Power set.

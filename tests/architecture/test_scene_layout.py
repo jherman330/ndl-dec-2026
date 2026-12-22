@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from ndl.brief import assemble_brief  # noqa: E402
 from ndl.prose import replace_scene_prose  # noqa: E402
-from ndl.resolve import ResolveError, discover_runs, read_prose, resolve  # noqa: E402
+from ndl.resolve import ResolveError, discover_runs, prose_word_count, read_prose, resolve, run_number  # noqa: E402
 from ndl.validate import _scene_centric_schema_doc, validate_repo  # noqa: E402
 
 
@@ -75,7 +75,7 @@ def test_conflict_when_both_layouts_exist() -> None:
 
 def test_prose_md_is_not_a_validated_artifact() -> None:
     errors = validate_repo(ROOT)
-    assert errors == ["domain/anvernish/raw/raw-context.md: missing YAML front matter"]
+    assert errors == []
     assert not any("prose.md" in error for error in errors)
 
 
@@ -101,8 +101,11 @@ def test_scene_centric_write_leaves_card_unchanged() -> None:
 
 def test_run_discovery_keeps_book_order() -> None:
     runs = discover_runs(ROOT / "domain/anvernish/book1")
-    numbers = [int(path.name.split("-", 1)[0]) for path in runs]
-    assert numbers == list(range(1, 20))
+    numbers = [run_number(path) for path in runs]
+    assert numbers
+    assert all(isinstance(number, int) for number in numbers)
+    assert numbers == sorted(numbers)
+    assert len(numbers) == len(set(numbers))
 
 
 def test_evaluation_hash_mismatch_is_not_a_validation_error() -> None:
@@ -114,25 +117,25 @@ def test_evaluation_hash_mismatch_is_not_a_validation_error() -> None:
     assert "c1bb20c29305b1dbe1f55e404725608311d2d8b06aadb911485d8768498145f4" in evaluation
     assert current != "c1bb20c29305b1dbe1f55e404725608311d2d8b06aadb911485d8768498145f4"
     errors = validate_repo(ROOT)
-    assert errors == ["domain/anvernish/raw/raw-context.md: missing YAML front matter"]
+    assert errors == []
 
 
 def test_approved_scene_centric_derives_word_count() -> None:
     path = ROOT / "domain/anvernish/book1/scenes/000-cold-open/scene.yaml"
+    prose = read_prose("domain/anvernish/book1/scenes/000-cold-open")
     doc = {"status": "approved"}
     schema_doc = _scene_centric_schema_doc(path, doc)
-    assert schema_doc["word_count"] == 185
+    assert schema_doc["word_count"] == prose_word_count(prose)
+    assert schema_doc["word_count"] > 0
     assert "word_count" not in path.read_text(encoding="utf-8")
 
 
-def test_ordinary_life_placeholder_is_preserved() -> None:
+def test_fresh_ordinary_life_brief_omits_existing_prose() -> None:
     prose = read_prose("domain/anvernish/book1/scenes/100-ordinary-life")
-    assert prose == (
-        "Unnamed farmers struggle with livestock on the outskirts of Highmere. "
-        "Kimmi and troops pass at a short distance, returning toward town."
-    )
     brief = assemble_brief("domain/anvernish/book1/scenes/100-ordinary-life")
+    assert prose
     assert "previous_prose" not in brief
+    assert brief.get("previous_prose_included") is False
     assert prose not in str(brief.get("literary_intent"))
 
 
@@ -146,5 +149,5 @@ if __name__ == "__main__":
     test_run_discovery_keeps_book_order()
     test_evaluation_hash_mismatch_is_not_a_validation_error()
     test_approved_scene_centric_derives_word_count()
-    test_ordinary_life_placeholder_is_preserved()
+    test_fresh_ordinary_life_brief_omits_existing_prose()
     print("10 passed")

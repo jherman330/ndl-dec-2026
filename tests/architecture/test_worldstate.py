@@ -44,6 +44,8 @@ def _scene(slug: str, scope: str, order: int | None) -> str:
         f"{order_line}"
         f"temporal_scope: {scope}\n"
         "literary_intent: Fixture scene for worldstate resolution.\n"
+        "cast:\n  appearing: []\n  impacting: []\n"
+        "dependencies:\n  characters: []\n  locations: []\n  factions: []\n  entities: []\n  artifacts: []\n"
     )
 
 
@@ -472,6 +474,21 @@ def test_temporal_scope_resolves_before_sidecar_exists() -> None:
         assert primordial["scope"] == live_cold["temporal_scope"]
         assert present["scope"] == live_ordinary["temporal_scope"]
         assert primordial["scope"] != present["scope"]
+        childhood = resolve_state(
+            "domain/anvernish/book1/scenes/130-childhood",
+            when="before",
+            root=ROOT,
+            authoritative_only=False,
+        )
+        assert childhood["scope"] == "childhood"
+        assert childhood["scope"] != present["scope"]
+        kimmi_age = _entry(childhood, "domain/anvernish/world/bios/kimmi", "identity", "age")
+        weave_sight = _entry(childhood, "domain/anvernish/world/bios/kaelin", "capabilities", "weave-sight")
+        assert kimmi_age is not None and kimmi_age["fact"].startswith("Kimmi is eight")
+        assert weave_sight is not None and weave_sight["presence"] == "absent"
+        assert _entry(childhood, "domain/anvernish/world/bios/kaelin", "capabilities", "power") is None
+        assert _entry(childhood, "domain/anvernish/world/bios/kimmi", "possessions", "staff") is None
+        assert _entry(childhood, "domain/anvernish/world/bios/kimmi", "role", "tavern-owner") is None
 
 
 def test_historical_scope_does_not_overwrite_present_state() -> None:
@@ -800,7 +817,7 @@ def test_homeland_journals_remain_compatible_and_unapproved() -> None:
     assert "dimension" not in journal["changes"][0]
     assert "key" not in journal["changes"][0]
     errors = validate_repo(ROOT)
-    assert errors == ["domain/anvernish/raw/raw-context.md: missing YAML front matter"]
+    assert errors == []
     brief = assemble_brief("references/homeland/design/scenes/house-do-urden")
     rendered = render_brief(brief)
     assert brief["heatmap"]["intent"] == "observed"

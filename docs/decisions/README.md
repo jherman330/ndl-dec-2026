@@ -13,7 +13,7 @@ These records persist standing decisions so a closed question can be cited as ad
 | [0007-panther-save-and-ending.md](0007-panther-save-and-ending.md) | Kaelin manipulates Sylvan's weave. They defeat the demon. |
 | [0008-kaelin-character.md](0008-kaelin-character.md) | Kaelin's motives, flaw, partnership, and Power discovery. |
 | [0009-kaelin-age-family-time-power.md](0009-kaelin-age-family-time-power.md) | Kaelin is 24, a watch grunt. Both families died. Time has two modes. Power has a fuller set. |
-| [0010-kaelin-remaining-opens.md](0010-kaelin-remaining-opens.md) | Blue eyes, blond cropped hair. Childhood in Highmere. Kimmi is 20. He multi-weaves before the demon. |
+| [0010-kaelin-remaining-opens.md](0010-kaelin-remaining-opens.md) | Blue eyes, blond cropped hair. Childhood in Highmere, later superseded. Kimmi is 20. He multi-weaves before the demon. |
 | [0011-kimmi-character.md](0011-kimmi-character.md) | Kimmi's appearance, motives, flaw, starting strength, and private romantic feelings. |
 | [0012-kimmi-body-weapons-awakening.md](0012-kimmi-body-weapons-awakening.md) | Kimmi's measurements, weapons, pre-panther capabilities, and progressive awakening. |
 | [0013-kimmi-captain.md](0013-kimmi-captain.md) | Kimmi is a captain. Her superior says take four. |
@@ -41,3 +41,9 @@ These records persist standing decisions so a closed question can be cited as ad
 | [0035-worldstate-foundation.md](0035-worldstate-foundation.md) | Worldstate tracks current condition. Draft state is not authoritative continuity. |
 | [0036-narrative-observer.md](0036-narrative-observer.md) | The observer proposes continuity from actual prose. Observations remain draft until approval. |
 | [0037-authoritative-continuity.md](0037-authoritative-continuity.md) | Approved prose and observations enter resolution and literary context projection. |
+| [0038-childhood-place-and-varkesh.md](0038-childhood-place-and-varkesh.md) | The childhood scene takes precedent. The attack is in a settlement near Highmere. The attackers are Varkesh. |
+| [0039-road-to-stonehollow.md](0039-road-to-stonehollow.md) | After childhood, a travel scene world-builds on the road to Stonehollow. The mine fight stays its own point. |
+| [0040-scene-cast-and-biography-filter.md](0040-scene-cast-and-biography-filter.md) | Original-fiction scenes declare cast and dependencies. Inventory loads only relevant biographies. |
+| [0041-enrichment-application-follow-up.md](0041-enrichment-application-follow-up.md) | Observation may propose canon enrichment. Applying those proposals is a later authoring pass. |
+| [0042-temporal-biography-projection.md](0042-temporal-biography-projection.md) | Biography facts carry temporal applicability. Future facts stay out of the novelist projection. |
+| [0043-kimmi-does-not-own-the-tavern.md](0043-kimmi-does-not-own-the-tavern.md) | Kimmi does not own the watch tavern. |

@@ -120,6 +120,7 @@ def validate_repo(root: Path | None = None) -> list[str]:
             documents[key] = loaded
         if doc_type == "scene" and str(identifier).startswith("domain/"):
             errors.extend(_scene_dependency_errors(str(identifier), loaded, root))
+            errors.extend(_scene_cast_errors(str(identifier), loaded, root))
         if doc_type == "heatmap":
             errors.extend(_heatmap_errors(_rel(path, root), loaded))
         if doc_type == "literary-evaluation":
@@ -466,12 +467,45 @@ def _observation_errors(identifier: str, doc: dict, documents: dict[str, dict], 
 
 
 def _scene_dependency_errors(identifier: str, doc: dict, root: Path) -> list[str]:
-    from ndl.entities import resolve_scene_dependencies
+    from ndl.entities import DEPENDENCY_KINDS, resolve_scene_dependencies
 
+    errors: list[str] = []
+    if doc.get("origin") == "authored":
+        deps = doc.get("dependencies")
+        if not isinstance(deps, dict):
+            errors.append(f"{identifier}: authored scenes must declare dependencies")
+        else:
+            for kind in DEPENDENCY_KINDS:
+                if kind not in deps:
+                    errors.append(f"{identifier}: dependencies.{kind} must be declared, even when empty")
+                elif not isinstance(deps.get(kind), list):
+                    errors.append(f"{identifier}: dependencies.{kind} must be a list")
     if "dependencies" not in doc:
-        return []
+        return errors
     resolved = resolve_scene_dependencies(identifier, doc, root=root)
-    return [f"{identifier}: {error}" for error in resolved.get("errors") or []]
+    errors.extend(f"{identifier}: {error}" for error in resolved.get("errors") or [])
+    return errors
+
+
+def _scene_cast_errors(identifier: str, doc: dict, root: Path) -> list[str]:
+    from ndl.entities import CAST_KINDS, resolve_scene_cast
+
+    errors: list[str] = []
+    if doc.get("origin") == "authored":
+        cast = doc.get("cast")
+        if not isinstance(cast, dict):
+            errors.append(f"{identifier}: authored scenes must declare cast")
+        else:
+            for kind in CAST_KINDS:
+                if kind not in cast:
+                    errors.append(f"{identifier}: cast.{kind} must be declared, even when empty")
+                elif not isinstance(cast.get(kind), list):
+                    errors.append(f"{identifier}: cast.{kind} must be a list")
+    if "cast" not in doc:
+        return errors
+    resolved = resolve_scene_cast(identifier, doc, root=root)
+    errors.extend(f"{identifier}: {error}" for error in resolved.get("errors") or [])
+    return errors
 
 
 def _scene_withhold_errors(identifier: str, doc: dict) -> list[str]:
@@ -570,14 +604,34 @@ def _relationship_errors(identifier: str, doc: dict, documents: dict[str, dict])
 
 def _claim_ref_errors(identifier: str, doc: dict, documents: dict[str, dict]) -> list[str]:
     errors = []
+    scopes = {
+        str(item.get("temporal_scope"))
+        for item in documents.values()
+        if item.get("type") == "scene" and isinstance(item.get("temporal_scope"), str)
+    }
+    work = doc.get("work")
+    scene_prefix = ""
+    if isinstance(work, str) and work.endswith("/work"):
+        scene_prefix = work[: -len("/work")] + "/scenes/"
     for key in ("facts", "interpretations", "changes"):
         for index, claim in enumerate(doc.get(key) or []):
             if not isinstance(claim, dict):
                 continue
-            for field in ("learned_in", "true_in"):
-                value = claim.get(field)
-                if isinstance(value, str) and documents.get(value, {}).get("type") != "scene":
-                    errors.append(f"{identifier}: {key}/{index}/{field} {value} is not a scene")
+            learned = claim.get("learned_in")
+            if isinstance(learned, str) and documents.get(learned, {}).get("type") != "scene":
+                errors.append(f"{identifier}: {key}/{index}/learned_in {learned} is not a scene")
+            true_in = claim.get("true_in")
+            if not isinstance(true_in, str):
+                continue
+            if documents.get(true_in, {}).get("type") == "scene":
+                continue
+            if true_in in scopes:
+                continue
+            if scene_prefix and true_in.startswith(scene_prefix) and "/" not in true_in[len(scene_prefix) :]:
+                continue
+            errors.append(
+                f"{identifier}: {key}/{index}/true_in {true_in} is not a scene or temporal scope"
+            )
     return errors
 
 

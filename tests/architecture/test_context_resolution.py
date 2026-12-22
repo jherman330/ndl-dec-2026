@@ -340,7 +340,176 @@ def test_tavern_fixture_exercises_required_context_dimensions() -> None:
 
 def test_validate_accepts_live_dependency_metadata() -> None:
     errors = validate_repo(ROOT)
-    assert errors == ["domain/anvernish/raw/raw-context.md: missing YAML front matter"]
+    assert errors == []
+
+
+def test_authored_scenes_require_cast_and_complete_dependencies() -> None:
+    ordinary = load_document(ROOT / "domain/anvernish/book1/scenes/100-ordinary-life/scene.yaml")
+    childhood = load_document(ROOT / "domain/anvernish/book1/scenes/130-childhood/scene.yaml")
+    assert isinstance(ordinary, dict) and isinstance(childhood, dict)
+    assert ordinary["cast"]["appearing"]
+    assert "impacting" in ordinary["cast"]
+    assert set(ordinary["dependencies"]) == {"characters", "locations", "factions", "entities", "artifacts"}
+    appearing_ids = {item.get("id") for item in childhood["cast"]["appearing"]}
+    assert "domain/anvernish/world/bios/monsters/varkesh" in appearing_ids
+    ordinary_ids = {item.get("id") for item in ordinary["cast"]["appearing"]}
+    assert "domain/anvernish/world/bios/kaelin" in ordinary_ids
+
+
+def test_inventory_filters_irrelevant_biographies() -> None:
+    ordinary = build_inventory(ORDINARY, root=ROOT)
+    childhood = build_inventory("domain/anvernish/book1/scenes/130-childhood", root=ROOT)
+    ordinary_bios = {section["source_id"] for section in ordinary["sections"] if section["kind"] == "character"}
+    childhood_bios = {section["source_id"] for section in childhood["sections"] if section["kind"] == "character"}
+    assert "domain/anvernish/world/bios/kimmi" in ordinary_bios
+    assert "domain/anvernish/world/bios/kaelin" in ordinary_bios
+    assert "domain/anvernish/world/bios/yigoryl" not in ordinary_bios
+    assert "domain/anvernish/world/bios/aldemar" not in ordinary_bios
+    assert "domain/anvernish/world/bios/monsters/alpine-lions" not in ordinary_bios
+    assert childhood_bios == {
+        "domain/anvernish/world/bios/kimmi",
+        "domain/anvernish/world/bios/kaelin",
+        "domain/anvernish/world/bios/monsters/varkesh",
+    }
+    catalog_ids = {item["source_id"] for item in ordinary["source_catalog"]}
+    assert "domain/anvernish/world/bios/yigoryl" in catalog_ids
+    yigoryl = next(item for item in ordinary["source_catalog"] if item["source_id"] == "domain/anvernish/world/bios/yigoryl")
+    assert yigoryl["inventoried"] is False
+    assert "text" not in yigoryl
+    familiarity = {
+        item["name"]: item.get("familiarity")
+        for item in ordinary["assignment"]["cast"]["appearing"]
+    }
+    assert familiarity["Kimmi"] == "personal"
+    assert familiarity["unnamed farmers"] == "stranger"
+
+
+def test_inventory_include_loads_requested_biography() -> None:
+    inventory = build_inventory(
+        ORDINARY,
+        root=ROOT,
+        include=["domain/anvernish/world/bios/yigoryl"],
+    )
+    bios = {section["source_id"] for section in inventory["sections"] if section["kind"] == "character"}
+    assert "domain/anvernish/world/bios/yigoryl" in bios
+    assert inventory["inventory_includes"] == ["domain/anvernish/world/bios/yigoryl"]
+
+
+def test_cast_id_loads_biography_without_explicit_dependency() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        _copy_live_world(root)
+        path = root / "domain/anvernish/book1/scenes/100-ordinary-life/scene.yaml"
+        scene = load_document(path)
+        assert isinstance(scene, dict)
+        scene["dependencies"]["characters"] = ["domain/anvernish/world/bios/kimmi"]
+        path.write_text(yaml.safe_dump(scene, sort_keys=False, allow_unicode=True), encoding="utf-8")
+        inventory = build_inventory(ORDINARY, root=root)
+        bios = {section["source_id"] for section in inventory["sections"] if section["kind"] == "character"}
+        assert "domain/anvernish/world/bios/kaelin" in bios
+
+
+def test_unresolved_source_request_is_not_stored_as_final() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        _copy_live_world(root)
+        _install_tavern_fixture(root)
+        record = _mock_selection(
+            TAVERN,
+            root,
+            [
+                ("domain/anvernish/world/bios/kimmi", "1-identity", "character"),
+                ("domain/anvernish/world/bios/kaelin", "1-identity", "character"),
+            ],
+        )
+        record["requested_sources"] = ["domain/anvernish/world/bios/yigoryl"]
+        try:
+            store_selection(TAVERN, record, root=root)
+        except SelectionError as exc:
+            assert "requested_sources" in str(exc)
+        else:
+            raise AssertionError("expected unresolved source requests to block final storage")
+
+
+def test_brief_reproduces_expanded_inventory_includes() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        _copy_live_world(root)
+        inventory = build_inventory(
+            ORDINARY,
+            root=root,
+            include=["domain/anvernish/world/bios/yigoryl"],
+        )
+        lookup = {(section["source_id"], section["section_id"]): section for section in inventory["sections"]}
+        selected = []
+        projection = []
+        for source_id, section_id, kind in (
+            ("domain/anvernish/world/bios/kimmi", "1-identity", "character"),
+            ("domain/anvernish/world/bios/kaelin", "1-identity", "character"),
+            ("domain/anvernish/world/bios/yigoryl", "1-identity", "character"),
+        ):
+            selected.append(
+                {
+                    "source_id": source_id,
+                    "section_id": section_id,
+                    "rationale": "Expanded inventory fixture.",
+                }
+            )
+            projection.append(
+                {
+                    "kind": kind,
+                    "text": lookup[(source_id, section_id)]["text"][:200],
+                    "sources": [{"source_id": source_id, "section_id": section_id}],
+                }
+            )
+        required = set(inventory["required_sources"])
+        selected_sources = {item["source_id"] for item in selected}
+        for source_id in sorted(required - selected_sources):
+            section = next(item for item in inventory["sections"] if item["source_id"] == source_id)
+            selected.append(
+                {
+                    "source_id": source_id,
+                    "section_id": section["section_id"],
+                    "rationale": "Required dependency source.",
+                }
+            )
+            projection.append(
+                {
+                    "kind": section["kind"],
+                    "text": section["text"][:200],
+                    "sources": [{"source_id": source_id, "section_id": section["section_id"]}],
+                }
+            )
+        stored = store_selection(
+            ORDINARY,
+            {
+                "input_hash": inventory["input_hash"],
+                "inventory_includes": ["domain/anvernish/world/bios/yigoryl"],
+                "selected": selected,
+                "projection": projection,
+            },
+            root=root,
+        )
+        assert stored["inventory_includes"] == ["domain/anvernish/world/bios/yigoryl"]
+        brief = assemble_brief(ORDINARY, root=root)
+        assert brief["selection"]["fresh"] is True
+        assert brief["selection"]["inventory_includes"] == ["domain/anvernish/world/bios/yigoryl"]
+        prompt = render_brief(brief)
+        assert "Yigoryl" in prompt
+
+
+def test_invalid_cast_id_fails_validation() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        _copy_live_world(root)
+        shutil.copytree(ROOT / "schemas", root / "schemas", dirs_exist_ok=True)
+        path = root / "domain/anvernish/book1/scenes/100-ordinary-life/scene.yaml"
+        scene = load_document(path)
+        assert isinstance(scene, dict)
+        scene["cast"]["appearing"].append({"name": "Nobody", "id": "domain/anvernish/world/bios/nobody"})
+        path.write_text(yaml.safe_dump(scene, sort_keys=False, allow_unicode=True), encoding="utf-8")
+        errors = validate_repo(root)
+        assert any("nobody" in error for error in errors)
 
 
 if __name__ == "__main__":
@@ -356,4 +525,11 @@ if __name__ == "__main__":
     test_cold_open_classification_mismatch_is_reported()
     test_tavern_fixture_exercises_required_context_dimensions()
     test_validate_accepts_live_dependency_metadata()
-    print("12 passed")
+    test_authored_scenes_require_cast_and_complete_dependencies()
+    test_inventory_filters_irrelevant_biographies()
+    test_inventory_include_loads_requested_biography()
+    test_cast_id_loads_biography_without_explicit_dependency()
+    test_unresolved_source_request_is_not_stored_as_final()
+    test_brief_reproduces_expanded_inventory_includes()
+    test_invalid_cast_id_fails_validation()
+    print("20 passed")

@@ -1,0 +1,66 @@
+id: domain/anvernish/book1/beats/120-outside-tavern
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/120-outside-tavern
+status: draft
+
+beats:
+  - id: domain/anvernish/book1/beats/120-outside-tavern#1
+    order: 1
+    beat_type: arrival
+    action: >
+      Kimmi emerges from the tavern with the three soldiers
+      she selected for the assignment.
+
+      The scene moves from the warmth and noise of the tavern
+      into the night air and the practical circumstances
+      of preparing to leave.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/120-outside-tavern#2
+    order: 2
+    beat_type: payoff
+    action: >
+      Kaelin is already outside preparing the horses.
+
+      He heard the report and understood what was required
+      without waiting for instructions or an invitation.
+
+      His presence resolves the mystery of the fourth soldier.
+
+      Kaelin says, "Took you long enough."
+
+      Kimmi accepts his presence naturally and without surprise.
+      There is no formal greeting or introduction between them.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/120-outside-tavern#3
+    order: 3
+    beat_type: reveal
+    action: >
+      Through brief conversation and the practical work of
+      preparing for departure, reveal the familiarity,
+      confidence and mutual respect between Kimmi and Kaelin.
+
+      Kaelin's name becomes known to the reader naturally.
+
+      Kimmi treats Kaelin as a trusted peer in competence
+      and judgment, without diminishing her authority
+      as captain.
+
+      Their interaction suggests a substantial shared history
+      without recounting or explaining it.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/120-outside-tavern#4
+    order: 4
+    beat_type: setup
+    action: >
+      Kimmi, Kaelin and the three selected soldiers complete
+      their immediate preparations for the assignment.
+
+      The party is ready to leave.
+
+      The scene ends at the threshold of the journey rather
+      than developing the journey itself.
+    flexibility: required

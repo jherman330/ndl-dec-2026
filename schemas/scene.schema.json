@@ -104,7 +104,30 @@
         "artifacts": { "type": "array", "items": { "type": "string", "minLength": 1 } }
       }
     },
+    "cast": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["appearing", "impacting"],
+      "properties": {
+        "appearing": { "type": "array", "items": { "$ref": "#/$defs/cast_entry" } },
+        "impacting": { "type": "array", "items": { "$ref": "#/$defs/cast_entry" } }
+      }
+    },
     "temporal_scope": { "type": "string", "minLength": 1 }
+  },
+  "$defs": {
+    "cast_entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "id": { "type": "string", "minLength": 1 },
+        "familiarity": { "enum": ["personal", "sight", "reputation", "stranger"] },
+        "name_known": { "type": "boolean" },
+        "reason": { "type": "string", "minLength": 1 }
+      }
+    }
   },
   "allOf": [
     {

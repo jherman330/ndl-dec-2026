@@ -1,0 +1,11 @@
+id: domain/anvernish/book1/runs/33-specify-scene-120-outside-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/120-outside-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+outputs:
+  - domain/anvernish/book1/heatmaps/120-outside-tavern
+next_action: Author review of the scene card and prescribed heatmap. Do not write prose until the author says the scene is ready.

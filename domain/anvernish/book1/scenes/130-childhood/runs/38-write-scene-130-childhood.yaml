@@ -1,0 +1,16 @@
+id: domain/anvernish/book1/runs/38-write-scene-130-childhood
+type: run
+work: domain/anvernish/book1/work
+skill: write-scene
+target: domain/anvernish/book1/scenes/130-childhood
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/130-childhood
+  - domain/anvernish/book1/beats/130-childhood
+  - domain/anvernish/book1/heatmaps/130-childhood
+  - domain/anvernish/voice
+  - domain/anvernish/book1/scenes/130-childhood/context/selection
+outputs:
+  - domain/anvernish/book1/scenes/130-childhood
+prompt: Fresh brief assembled from a current context selection. Voice loaded. Previous prose omitted. Scene card and prose.md not opened for generation. Novelist received only the creative prompt. A Cursor subagent still inherited runtime context. Prose persisted with write-prose.
+next_action: Author review of the childhood prose. Do not evaluate until the author asks.

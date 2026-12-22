@@ -18,7 +18,7 @@ Read the scene directory on disk. Resolve logical ids with `python -m ndl resolv
 |---|---|---|
 | No scene card, or the author wants literary intent, reader learning, reader wonder, or reader withhold revised | `specify-scene` | Show the card and prescribed heatmap. Do not write prose. |
 | Scene card exists, and beats are missing or the author wants the events revised | `capture-beats` | Show the beats. Do not write prose. |
-| Card, beats, and prescribed heatmap exist, and the author has not said the scene is ready | none | Wait. If the author wants the assembled brief, run `select-context` when no current selection exists, then offer `python -m ndl brief --scene <scene-id>`. |
+| Card, beats, and prescribed heatmap exist, and the author has not said the scene is ready | none | Wait. If the author wants the assembled brief, run `select-context` when no current complete selection exists, then offer `python -m ndl brief --scene <scene-id>`. |
 | Author says the scene is ready and asks for prose | `write-scene` | Fresh generation uses a current context selection, `python -m ndl brief --scene <scene-id>`, and `python -m ndl write-prose`. The novelist receives only the creative prompt. Do not open `scene.yaml` or `prose.md`. Show the prose. Do not critique in the same turn. |
 | Generated prose exists, and the author asks what the page established or asks for continuity observation | `observe-scene` | Store a draft observation. Do not approve it. Do not revise prose. |
 | The author explicitly approves or rejects initial worldstate, scene prose, or a reviewed observation | none | Use `python -m ndl approve` or `python -m ndl reject`. Approving prose does not approve extracted consequences. Do not approve derived scene worldstate independently. |
@@ -33,7 +33,7 @@ The slug starts with a three-digit order. `000` is the cold open. Chapter One is
 
 For slug `<slug>`, the scene directory is `domain/<world>/book1/scenes/<slug>/`:
 
-- `scene.yaml` — literary intent, reader learning, reader wonder, and reader withhold. Optional structural `temporal_scope`. Logical id `domain/<world>/book1/scenes/<slug>`.
+- `scene.yaml` — literary intent, reader learning, reader wonder, and reader withhold. Declared `cast` and `dependencies`. Optional structural `temporal_scope`. Logical id `domain/<world>/book1/scenes/<slug>`. Cast is an expectation, not an allowlist.
 - `prose.md` — literary content only, written by `write-prose`. Omit it until prose is generated. A leftover summary sentence is a placeholder, not generated prose.
 - `beats.yaml` — logical id `domain/<world>/book1/beats/<slug>`
 - `heatmap.yaml` — prescribed heatmap. Logical id `domain/<world>/book1/heatmaps/<slug>`

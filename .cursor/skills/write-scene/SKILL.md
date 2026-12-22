@@ -29,7 +29,7 @@ Fresh generation and revision are different.
 
 The deterministic brief is the authoritative source of scene authoring context.
 
-Before assembling the brief, confirm a current context selection exists. If none exists, or inspection reports that the stored selection is stale, run `select-context` first. Do not ask the novelist to retrieve context. Do not reuse a stale selection.
+Before assembling the brief, confirm a current complete context selection exists. If none exists, if inspection reports that the stored selection is stale, or if source requests remain unresolved, run `select-context` first and complete discovery. Do not ask the novelist to retrieve context. Do not reuse a stale or incomplete selection.
 
 Fresh generation:
 

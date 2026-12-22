@@ -12,10 +12,19 @@ import json
 import re
 from pathlib import Path
 
-from ndl.entities import resolve_scene_dependencies, scene_dependencies, section_slug, slugify
+from ndl.entities import (
+    biography_source_ids,
+    resolve_scene_cast,
+    resolve_scene_dependencies,
+    scene_cast,
+    scene_dependencies,
+    section_slug,
+    slugify,
+)
 from ndl.repo import artifact_id, load_document, posix_rel, split_front_matter
 from ndl.resolve import is_archive, is_scene_directory, read_scene, resolve, resolve_optional
 from ndl.continuity import continuity_sections
+from ndl.temporal import claim_applicability, scene_documents
 from ndl.worldstate import resolve_worldstate
 
 HEADING = re.compile(r"^(#{1,6})\s+(.*)$")
@@ -39,27 +48,40 @@ LATER_MARKERS = (
 )
 
 
-def build_inventory(scene_id: str, *, root: Path) -> dict:
+def build_inventory(scene_id: str, *, root: Path, include: list[str] | None = None) -> dict:
     scene, scene_path = read_scene(scene_id, root=root)
     beats = _load_beats(scene, root)
     world = _world_name(scene_id)
     dependencies = resolve_scene_dependencies(scene_id, scene, root=root)
+    cast = resolve_scene_cast(scene_id, scene, root=root)
+    includes = _normalize_includes(include)
     sections: list[dict] = []
     limitations: list[str] = [
         "The inventory lists available fictional knowledge. Semantic relevance is decided by a separate selection invocation.",
         "Historical raw discussion is excluded from the inventory.",
+        "The declared cast is an expectation of who appears or materially affects the scene. It is not an allowlist of who may appear.",
+        "World articles remain fully inventoried in this pass. Discrete biography filtering does not yet cut geography, politics, or other shared articles.",
     ]
     excluded = [
         "raw/: historical discussion is not current fictional knowledge",
         "evaluations: evaluator instructions are not authoring context",
         "observed heatmaps: observed scores are not intended direction",
         "preceding literary intent: reader-experience direction is not preceding event context",
+        "undeclared biographies: listed in source_catalog without section text",
     ]
 
+    catalog: list[dict] = []
+    loaded_bios: set[str] = set()
     if world:
         sections.extend(_world_sections(root, world))
-        sections.extend(_bio_sections(root, world, dependencies))
-        sections.extend(_relationship_sections(root, world))
+        catalog = _bio_catalog(root, world)
+        loaded_bios = biography_source_ids(dependencies, cast)
+        extra, include_errors = _resolve_includes(includes, catalog)
+        limitations.extend(include_errors)
+        loaded_bios.update(extra)
+        sections.extend(_bio_sections(root, world, loaded_bios))
+        sections.extend(_bio_fact_sections(root, world, loaded_bios, scene, scene_id))
+        sections.extend(_relationship_sections(root, world, loaded_bios))
     else:
         limitations.append("This scene is not under domain/<world>/, so original-fiction world files were not inventoried.")
 
@@ -72,16 +94,23 @@ def build_inventory(scene_id: str, *, root: Path) -> dict:
     limitations.extend(worldstate.get("limitations") or [])
     if dependencies["errors"]:
         limitations.extend(dependencies["errors"])
+    if cast["errors"]:
+        limitations.extend(cast["errors"])
 
-    required_sources = _required_sources(dependencies)
+    required_sources = _required_sources(dependencies, loaded_bios)
     for section in sections:
         section["required"] = section["source_id"] in required_sources or (
             section.get("kind") == "character" and section["source_id"] in required_sources
         )
 
+    inventoried = {section.get("source_id") for section in sections}
+    for item in catalog:
+        item["inventoried"] = item.get("source_id") in inventoried
+
     inventory = {
         "scene_id": scene_id,
         "work": scene.get("work"),
+        "inventory_includes": includes,
         "assignment": {
             "literary_intent": scene.get("literary_intent"),
             "reader_learning": scene.get("reader_learning"),
@@ -92,9 +121,12 @@ def build_inventory(scene_id: str, *, root: Path) -> dict:
             "transition": scene.get("transition"),
             "beats": beats,
             "dependencies": scene_dependencies(scene),
+            "cast": scene_cast(scene),
         },
         "dependencies": dependencies,
+        "cast": cast,
         "required_sources": sorted(required_sources),
+        "source_catalog": catalog,
         "sections": sections,
         "worldstate": worldstate,
         "limitations": limitations,
@@ -110,6 +142,16 @@ def inventory_hash(inventory: dict, *, scene: dict, beats_doc: dict) -> str:
         "scene": _scene_hash_payload(scene),
         "beats": beats_doc,
         "dependencies": inventory.get("dependencies", {}).get("declared"),
+        "cast": inventory.get("cast", {}).get("declared"),
+        "inventory_includes": inventory.get("inventory_includes") or [],
+        "source_catalog": [
+            {
+                "source_id": item.get("source_id"),
+                "name": item.get("name"),
+                "kind": item.get("kind"),
+            }
+            for item in inventory.get("source_catalog") or []
+        ],
         "sections": [
             {
                 "source_id": section.get("source_id"),
@@ -178,6 +220,8 @@ SELECTOR_CONTRACT = {
         "silently resolve conflicts",
         "treat a withheld unanswered question as an established truth",
         "discard personality, relationship, behavioral, or historical character knowledge merely because beats omit it",
+        "treat the declared cast as an exhaustive allowlist of who may appear",
+        "treat a stored selection with unresolved requested_sources as final context",
         "present later-book developments as already true when worldstate cannot confirm them",
         "include irrelevant future knowledge merely because it can be labeled as not yet true",
         "enumerate later plot events that the current scene does not need",
@@ -197,14 +241,78 @@ def _scene_hash_payload(scene: dict) -> dict:
     return {key: value for key, value in scene.items() if key != "observed"}
 
 
-def _required_sources(dependencies: dict) -> set[str]:
+def _required_sources(dependencies: dict, bios: set[str] | None = None) -> set[str]:
     required: set[str] = set()
     resolved = dependencies.get("resolved") or {}
     for kind in ("characters", "locations", "factions", "entities", "artifacts"):
         for item in resolved.get(kind) or []:
             if item.get("status") == "resolved" and item.get("source_id"):
                 required.add(str(item["source_id"]))
+    required.update(bios or [])
     return required
+
+
+def _normalize_includes(include: list[str] | None) -> list[str]:
+    found: list[str] = []
+    for item in include or []:
+        value = str(item).strip()
+        if value and value not in found:
+            found.append(value)
+    return found
+
+
+def _bio_catalog(root: Path, world: str) -> list[dict]:
+    bios = root / "domain" / world / "world" / "bios"
+    found: list[dict] = []
+    if not bios.exists():
+        return found
+    for path in sorted(bios.rglob("*")):
+        if path.suffix.lower() not in {".md", ".yaml", ".yml"} or not path.is_file() or is_archive(path):
+            continue
+        try:
+            loaded = load_document(path)
+        except (OSError, ValueError):
+            continue
+        if not isinstance(loaded, dict) or loaded.get("type") != "bio":
+            continue
+        source_id = str(loaded.get("id") or artifact_id(path, root))
+        found.append(
+            {
+                "source_id": source_id,
+                "name": loaded.get("name"),
+                "kind": loaded.get("kind") or "character",
+                "path": posix_rel(path, root),
+            }
+        )
+    return found
+
+
+def _resolve_includes(includes: list[str], catalog: list[dict]) -> tuple[set[str], list[str]]:
+    by_id = {str(item.get("source_id")): item for item in catalog}
+    by_name = {}
+    for item in catalog:
+        name = str(item.get("name") or "").strip().lower()
+        if name:
+            by_name.setdefault(name, []).append(item)
+        stem = str(item.get("source_id") or "").rsplit("/", 1)[-1].lower()
+        if stem:
+            by_name.setdefault(stem, []).append(item)
+    resolved: set[str] = set()
+    errors: list[str] = []
+    for identifier in includes:
+        if identifier in by_id:
+            resolved.add(identifier)
+            continue
+        matches = by_name.get(identifier.lower()) or []
+        unique = {str(item.get("source_id")) for item in matches}
+        if len(unique) == 1:
+            resolved.add(next(iter(unique)))
+            continue
+        if len(unique) > 1:
+            errors.append(f"inventory include {identifier!r} is ambiguous: {', '.join(sorted(unique))}")
+            continue
+        errors.append(f"inventory include {identifier!r} does not resolve to a biography")
+    return resolved, errors
 
 
 def _world_sections(root: Path, world: str) -> list[dict]:
@@ -219,29 +327,82 @@ def _world_sections(root: Path, world: str) -> list[dict]:
     return found
 
 
-def _bio_sections(root: Path, world: str, dependencies: dict) -> list[dict]:
+def _bio_sections(root: Path, world: str, allowed: set[str]) -> list[dict]:
     bios = root / "domain" / world / "world" / "bios"
     found: list[dict] = []
     if not bios.exists():
         return found
-    required = {
-        item.get("source_id")
-        for item in (dependencies.get("resolved") or {}).get("characters") or []
-        if item.get("status") == "resolved"
-    }
     for path in sorted(bios.rglob("*")):
         if path.suffix.lower() not in {".md", ".yaml", ".yml"} or not path.is_file() or is_archive(path):
             continue
         sections = _file_sections(path, root, kind="character")
         source_id = artifact_id(path, root)
+        try:
+            loaded = load_document(path)
+        except (OSError, ValueError):
+            loaded = {}
+        if isinstance(loaded, dict) and isinstance(loaded.get("id"), str):
+            source_id = loaded["id"]
+        if source_id not in allowed:
+            continue
         for section in sections:
-            section["dependency_required"] = source_id in required
+            section["dependency_required"] = True
             section["temporal"] = _temporal_status(section.get("title") or "", section.get("text") or "")
         found.extend(sections)
     return found
 
 
-def _relationship_sections(root: Path, world: str) -> list[dict]:
+def _bio_fact_sections(
+    root: Path,
+    world: str,
+    allowed: set[str],
+    scene: dict,
+    scene_id: str,
+) -> list[dict]:
+    bios = root / "domain" / world / "world" / "bios"
+    found: list[dict] = []
+    if not bios.exists():
+        return found
+    scenes = scene_documents(root, str(scene.get("work") or ""))
+    current = dict(scene)
+    current.setdefault("id", scene_id)
+    for path in sorted(bios.rglob("*")):
+        if path.suffix.lower() not in {".md", ".yaml", ".yml"} or not path.is_file() or is_archive(path):
+            continue
+        try:
+            loaded = load_document(path)
+        except (OSError, ValueError):
+            continue
+        if not isinstance(loaded, dict):
+            continue
+        source_id = loaded.get("id") if isinstance(loaded.get("id"), str) else artifact_id(path, root)
+        if source_id not in allowed:
+            continue
+        for index, claim in enumerate(loaded.get("facts") or [], start=1):
+            if not isinstance(claim, dict):
+                continue
+            statement = str(claim.get("statement") or "").strip()
+            if not statement:
+                continue
+            applicability = claim_applicability(claim, current, scenes)
+            found.append(
+                {
+                    "source_id": source_id,
+                    "section_id": f"fact-{index}",
+                    "kind": "character-fact",
+                    "title": statement,
+                    "text": statement,
+                    "path": posix_rel(path, root),
+                    "temporal": applicability,
+                    "true_in": claim.get("true_in"),
+                    "stance": claim.get("stance"),
+                    "dependency_required": True,
+                }
+            )
+    return found
+
+
+def _relationship_sections(root: Path, world: str, allowed_bios: set[str] | None = None) -> list[dict]:
     found: list[dict] = []
     for folder in (
         root / "domain" / world / "world" / "relationships",
@@ -257,6 +418,9 @@ def _relationship_sections(root: Path, world: str) -> list[dict]:
             except (OSError, ValueError):
                 continue
             if not isinstance(loaded, dict) or loaded.get("type") != "relationship":
+                continue
+            endpoints = {str(item) for item in loaded.get("endpoints") or [] if str(item).strip()}
+            if allowed_bios is not None and endpoints and not (endpoints & allowed_bios):
                 continue
             text = str(loaded.get("claim") or "")
             found.append(

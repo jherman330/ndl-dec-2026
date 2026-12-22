@@ -33,7 +33,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 5. **The valley.** Locked 21 December 2026. The choosing and Yigoryl are one place: the canyon. Multiple scenes. The waterfall, the lake, and the feeling of being held live there. Timing lives in scenes and beats. The Verdant Hollow remains Sylvan's home.
 6. **The first field.** The first field is the Underhollow, the new cave entrance lower on the Hollow Mountain. It is not the cage site. The failing prison can still yank the demon back there. Locked 21 December 2026: the name is the Underhollow.
 7. **The cage.** Locked 21 December 2026. The original cage is at the mountain-top ledge of the Hollow Mountain. Alpine Lions live there and guard it. Remaining shape on that ledge can wait.
-8. **The childhood place.** Locked 21 December 2026. Childhood is in the town they serve in. That town is Highmere. It is a memory, not a country traveled back to in this book. The childhood scene can be a classroom. Kimmi is 8. Kaelin is 12. The monsters and the exact beats wait for scenes.
+8. **The childhood place.** Locked 22 December 2026. The childhood scene takes precedent. The attack happens in a schoolhouse in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults. The childhood scene is a memory, not a country traveled back to in this book. Kimmi is 8. Kaelin is 12. Varkesh attack. The settlement name and the exact beats wait for scenes.
 9. **Alpine Lions.** Locked 21 December 2026. They live and guard the original cage at the mountain-top ledge of the Hollow Mountain. When and where the party encounters them waits for scenes and beats.
 10. **Cavern Crawlers.** Locked 21 December 2026. They can live in any underground place. Whether they appear in Book One, and where, waits for scenes and beats. Geography is updated after that.
 11. **Varkesh.** Locked 21 December 2026. They rove in bands and raid various parts. Book One does not go after their homeland.
@@ -41,7 +41,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 13. **Map.** Locked 21 December 2026. The working map stands with the locked names. Approximate travel times are locked. Borders and climates stay open.
 14. The Fractured Plateau and the Waters Below stay ignored for now. Hollow Coin and the Fractured Watch stay out until they are reconciled with a scene.
 15. **Book One destinations.** Locked 21 December 2026. The narrative destinations, in sequence, are Highmere, Stonehollow, the Elderwood, the Sanctum of Embers, the Underhollow, Yigoryl's Canyon, and the Hollow Mountain cage. The settlement road network is geographic infrastructure. It is not the Book One route. Intermediate settlements may be visited, passed through, or bypassed. Visits to Timberfall, Northwatch, Ironreach, or a return to Stoneford are not required unless a scene needs them. Exact travel paths between destinations stay open until scenes. Yigoryl's Canyon is not an outbound stop before the temple.
-16. **Opening places.** Locked 21 December 2026. Ordinary life takes place in the agricultural outskirts of Highmere. Kimmi then returns from patrol. The opening tavern is Kimmi's watch tavern in Highmere.
+16. **Opening places.** Locked 21 December 2026. Ordinary life takes place in the agricultural outskirts of Highmere. Kimmi then returns from patrol. The opening tavern is the watch tavern in Highmere. Kimmi does not own it.
 17. Whether the Dreadstalker is the panther is open. The panther lives in the Elderwood and fled. The woodland catalog is still proposed. The world file still lists unicorns, sprites, an owlbear, and a treant.
 18. **The grotto.** Locked 21 December 2026. The grotto is a feature within Yigoryl's Canyon. It is not a separate geographic location. Its physical details wait for scenes.
 19. After the panther the party travels a fair amount to the Sanctum of Embers. The exact path stays open until scenes. The settlement roads remain available infrastructure.
@@ -67,7 +67,7 @@ Locked 21 December 2026 from the 20 December geography draft. The Sanctum of Emb
 | The world | Avernesh | The world of this book |
 | Continent | Eldara | A continent of Avernesh |
 | Kingdom | Valdren | The kingdom of Book One |
-| Capital | Highmere | City of the watch. Kimmi's tavern is here |
+| Capital | Highmere | City of the watch. The watch tavern is here |
 | Royal castle | Crownspire | Castle in Highmere |
 | Mage school | none | Killed 21 December 2026 |
 | Principal forest | the Elderwood | Life flees out of it |
@@ -87,7 +87,7 @@ Locked 21 December 2026 from the 20 December geography draft. The Sanctum of Emb
 | High mountain country | the White Crown | High peaks |
 | First fight with the demon | new cave entrance, lower on the Hollow Mountain | Name waits for scenes and beats. Not the cage site. The failing prison can still yank the demon back |
 | Original prison | the Hollow Mountain, mountain-top ledge | The cage. Alpine Lions live and guard it |
-| Childhood place | Highmere | The town they serve in. A memory. Not a country traveled back to in this book |
+| Childhood place | A settlement in the vicinity of Highmere | A memory. Not a country traveled back to in this book. Highmere remains the town they serve in as adults |
 
 Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains are superseded names.
 
@@ -106,9 +106,9 @@ Other continents, kingdoms, and civilizations are undefined.
 
 ## 4. Highmere
 
-Highmere is the capital of Valdren and the city of the watch. Kimmi owns a tavern in it. The troops are hers. She is a captain. She reports to a superior officer. That superior is the local leader.
+Highmere is the capital of Valdren and the city of the watch. The watch gathers at a tavern in it. Kimmi does not own that tavern. The troops are hers. She is a captain. She reports to a superior officer. That superior is the local leader.
 
-It sits in the fertile heartland, with walls, markets, taverns, guild halls, barracks, and Crownspire castle. Roads and trade routes reach it. Agricultural outskirts lie around the city. The ordinary-life opening takes place there. Kimmi then returns from patrol. The opening tavern is her watch tavern in Highmere.
+It sits in the fertile heartland, with walls, markets, taverns, guild halls, barracks, and Crownspire castle. Roads and trade routes reach it. Agricultural outskirts lie around the city. The ordinary-life opening takes place there. Kimmi then returns from patrol. The opening tavern is the watch tavern in Highmere.
 
 The city's size and trade volume are open. The crown, the king, and the army are politics, specified in `domain/anvernish/world/politics.md`.
 
@@ -116,7 +116,7 @@ The city's size and trade volume are open. The crown, the king, and the army are
 
 The mage school is killed. There is no school of one-thread weaving.
 
-A childhood classroom can exist. It is not a mage school.
+A childhood schoolhouse can exist. It is not a mage school. The childhood attack happens in a settlement in the vicinity of Highmere.
 
 ## 6. The Elderwood
 
@@ -216,7 +216,7 @@ The demon is breaking free slowly. Life notices, and life flees. Creatures leave
 
 ## 15. The childhood place
 
-Highmere, the town they serve in. A memory. Not a country traveled back to in this book. The childhood scene can be the kids in a classroom, seeing monsters attack. Kaelin saves little Kimmi. She is 8. He is 12. Both families die in that attack. The monsters and the exact beats wait for scenes.
+A settlement in the vicinity of Highmere. A memory. Not a country traveled back to in this book. Highmere remains the town they serve in as adults. The childhood scene is the kids in a schoolhouse. Varkesh attack. Kaelin saves little Kimmi. She is 8. He is 12. Both families die in that attack. The settlement name and the exact beats wait for scenes.
 
 ## 16. The Silverrun and travel
 

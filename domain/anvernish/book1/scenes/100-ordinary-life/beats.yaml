@@ -11,4 +11,7 @@ beats:
   - id: domain/anvernish/book1/beats/100-ordinary-life#2
     order: 2
     beat_type: arrival
-    action: Kimmi and troops pass at a short distance, returning toward town. They do not stop or speak with the farmers.
+    action: >
+      Kimmi, Kaelin, and the other watch troops pass at a short
+      distance, returning toward town. They do not stop or speak
+      with the farmers.

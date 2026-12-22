@@ -1,10 +1,6 @@
-id: domain/anvernish/book1/scenes/000-cold-open/context/selection
-type: context-selection
-work: domain/anvernish/book1/work
-scene_id: domain/anvernish/book1/scenes/000-cold-open
-status: draft
-freshness: current
-input_hash: c6ae1fa7afaa7f02b327316a94e0498028ae30d5e3cc3164bac9e98ed8d60fb7
+input_hash: 8ccc23325f1e9a4a2c5560fd87ba7b059d5d8cb9ccc1d200a3439c00a8fa42a9
+inventory_includes: []
+requested_sources: []
 selected:
 - source_id: domain/anvernish/world/world
   section_id: avernesh
@@ -67,6 +63,16 @@ selected:
   section_id: point-1
   rationale: Book direction for this cold open. The dragon looks upon the earth rock and makes a sun. The page does not name him. The reader is not told the rock is Avernesh or that the flame is the sun.
 projection:
+- kind: character
+  text: 'Viewpoint familiarity for this scene. Knowing someone does not always mean knowing or using a name. Reader-facing identity secrets remain withheld even when the novelist knows them. - the primordial dragon: appears. Familiarity: stranger. the viewpoint does not know or use a personal name. The declared cast is an expectation, not an allowlist. Incidental people, creatures, and names may still appear.'
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+- kind: character
+  text: 'Viewpoint familiarity for this scene. Knowing someone does not always mean knowing or using a name. Reader-facing identity secrets remain withheld even when the novelist knows them. - the primordial dragon appears. Familiarity: stranger. the viewpoint does not know or use a personal name. The declared cast is an expectation, not an allowlist. Incidental people, creatures, and names may still appear.'
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
 - kind: world
   text: 'The series and the folder are Anvernish. The land is Avernesh. Avernesh is the world. Eldara is a continent of Avernesh, and Valdren is a kingdom on Eldara. Borders stay open. In the later developed world, Avernesh is a medieval high-fantasy land of forests, ranges, rivers, wild country, cities, villages, frontier posts, ruins, monsters, and primordial beings older than the present kingdoms. Magic there is something even a master does not fully understand. Familiar fantasy is the ground. What is particular is threadweaving and the old powers. The world feels ancient, expansive, beautiful, dangerous, and mysterious. Adventure, wonder, humor, and genuine danger belong here. Ancient powers may assist, teach, empower, and fight alongside people. They do not independently resolve a central conflict, and they do not take away a person''s agency. Author knowledge for this opening: the barren rock is the future world of Avernesh, and the fire becomes its sun. The reader is not yet told those names or that identification.'
   sources:
@@ -168,6 +174,26 @@ projection:
     section_id: 21-constraints
   - source_id: domain/anvernish/world/magic-system
     section_id: 2-origin
+- kind: condition
+  text: The planet that catches the being's attention is barren.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+- kind: condition
+  text: The barren planet has not yet received the fire that will become its sun.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+- kind: condition
+  text: A primordial dragon entity of incomprehensible power exists and travels through emerging realities.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+- kind: condition
+  text: The being is a primordial dragon entity of incomprehensible power.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
 unresolved_questions:
 - The specific reason the barren planet caught the dragon's attention is not established. It is an unresolved question, not an established withheld truth.
 - Whether the dragon is a god is open.
@@ -192,8 +218,15 @@ contradictions:
 - World cosmology and the dimensions table lock Power as the dragon's dimension, and the Power section says the dragon possesses extraordinary mastery of that dimension. Magic origin still leaves how the dragon relates to Power open. Preserve both.
 - Magic identity says a weaver does not request magic from a god, and magic is intrinsic to the world. Religion leaves which theology is true open, and origin leaves whether ancient beings are gods open. Do not invent a divine source for magic or for the sun.
 temporal_limitations:
-- No worldstate artifacts were found, so current character and world conditions cannot be resolved from worldstate.
+- Approved initial worldstate supplies the opening conditions for the primordial scope.
 - This scene is the primordial cold open. The later developed civilization, geography, and institutions of Avernesh are not conditions of this moment.
 - The standing plane limitation is that the dragon cannot come into this plane in full. The sources do not specify how that limitation applies during this primordial passage through emerging realities.
 - Proposed ages, including a Primordial age, are scaffolding and not locked history.
 - The sources establish that the planet is barren. They do not establish further physical detail of the rock at this moment.
+notes: Refreshed after approval of initial worldstate. Opening conditions for this scene's temporal scope are included. Familiarity is projected from the declared cast.
+scene_id: domain/anvernish/book1/scenes/000-cold-open
+work: domain/anvernish/book1/work
+type: context-selection
+status: draft
+freshness: current
+id: domain/anvernish/book1/scenes/000-cold-open/context/selection

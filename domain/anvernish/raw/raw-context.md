@@ -1,3 +1,12 @@
+---
+id: domain/anvernish/raw/raw-context
+type: article
+work: domain/anvernish/book1/work
+subtype: other
+title: Raw context
+status: draft
+---
+
 I've consolidated the strongest information from our previous discussions, including the October 21 story bible and, more importantly, our November 29–30 discussions, where we worked through much of the story, character progression, magic system and ending.
 
 I have weighted the more recent discussions more heavily. Where an earlier idea complements a newer one, I've retained it. Where they contradict each other, I've favored the newer version and identified the discrepancy.

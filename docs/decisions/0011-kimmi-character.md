@@ -16,6 +16,8 @@ Later the same day, `docs/decisions/0012-kimmi-body-weapons-awakening.md` supers
 
 Childhood is in Highmere. Both families died in the childhood attack. The community raised her. The shared loss does not define every part of her life.
 
+Later, on 22 December 2026, `docs/decisions/0038-childhood-place-and-varkesh.md` supersedes the Highmere childhood-place lock. The childhood attack happens in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults.
+
 She serves on the military watch because this is her home and these are her people. After the panther she continues to understand the changes in her body, explore her growing capabilities, remain alongside Kaelin, protect threatened communities, and because she can confront dangers ordinary soldiers cannot.
 
 She is outgoing, boisterous, playful, competitive, courageous, warm, loyal, and independent. Her flaw is recklessness, living in the moment, and difficulty committing to uncertain long-term consequences. She can face physical danger while struggling to be emotionally vulnerable.

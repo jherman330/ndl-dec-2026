@@ -1,10 +1,6 @@
-id: domain/anvernish/book1/scenes/100-ordinary-life/context/selection
-type: context-selection
-work: domain/anvernish/book1/work
-scene_id: domain/anvernish/book1/scenes/100-ordinary-life
-status: draft
-freshness: current
-input_hash: 2fd59b71dcf0f5b9868c5211c57cb88012a7054ab3a3b90bfeedfc5963fc9842
+input_hash: 5763a5bda8e3992b86be8a8e234a1c49e6d25b4f8e9b8bd37b0ee18c344ca1c8
+inventory_includes: []
+requested_sources: []
 selected:
 - source_id: domain/anvernish/world/bios/kimmi
   section_id: kimmi
@@ -154,6 +150,16 @@ selected:
   section_id: question
   rationale: 'Linked reader question. Author answer: they return toward Highmere; the next locked scene is the watch tavern; this scene does not enter the town.'
 projection:
+- kind: character
+  text: 'Viewpoint familiarity for this scene. Knowing someone does not always mean knowing or using a name. Reader-facing identity secrets remain withheld even when the novelist knows them. - unnamed farmers: appears. Familiarity: stranger. the viewpoint does not know or use a personal name. - Kimmi: appears. Familiarity: personal. the viewpoint knows the name. - Kaelin: appears. Familiarity: personal. the viewpoint knows the name. - unnamed watch troops: appears. Familiarity: personal. the viewpoint does not know or use a personal name. The declared cast is an expectation, not an allowlist. Incidental people, creatures, and names may still appear.'
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: character
+  text: 'Viewpoint familiarity for this scene. Knowing someone does not always mean knowing or using a name. Reader-facing identity secrets remain withheld even when the novelist knows them. - unnamed farmers appears. Familiarity: stranger. the viewpoint does not know or use a personal name. - Kimmi appears. Familiarity: personal. the viewpoint knows the name. - Kaelin appears. Familiarity: personal. the viewpoint knows the name. - unnamed watch troops appears. Familiarity: personal. the viewpoint does not know or use a personal name. The declared cast is an expectation, not an allowlist. Incidental people, creatures, and names may still appear.'
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
 - kind: world
   text: The land is Avernesh, a medieval high-fantasy world of forests, ranges, rivers, wild country, cities, villages, and frontier posts. Eldara is a continent. Valdren is a kingdom on Eldara. Book One stays inside Valdren and the wilderness beyond its northern frontier. Highmere is the capital of Valdren and the city of the watch. Crownspire is the castle in Highmere. The series and folder are Anvernish; the land is Avernesh. Familiar farm work, walls, taverns, and a watch belong on this ground. Humans are the common people. How common magic is in daily work is open. No language, festival, custom, currency, guild, or locked trade route is established. Climates stay open. The world feels ancient, expansive, beautiful, dangerous, and mysterious. Adventure, wonder, humor, and genuine danger belong here.
   sources:
@@ -176,7 +182,7 @@ projection:
   - source_id: domain/anvernish/world/geography
     section_id: 3-hierarchy
 - kind: location
-  text: Highmere sits in the fertile southern heartland. It has walls, markets, taverns, guild halls, barracks, and Crownspire castle. Roads and trade routes reach it. Agricultural outskirts lie around the city. This scene takes place on those outskirts. Cities can sit on farms. Ordinary animals live on the land. The city's size and trade volume are open. The Silverrun rises in the Ashen Peaks and runs south through the frontier into the heartland. Highmere to Stoneford is about five to seven days by road and country; that travel fact locates the capital and does not put this scene on the road. Kimmi then returns from patrol. The opening tavern, after this scene, is her watch tavern in Highmere. This scene does not enter the town.
+  text: Highmere sits in the fertile southern heartland. It has walls, markets, taverns, guild halls, barracks, and Crownspire castle. Roads and trade routes reach it. Agricultural outskirts lie around the city. This scene takes place on those outskirts. Cities can sit on farms. Ordinary animals live on the land. The city's size and trade volume are open. The Silverrun rises in the Ashen Peaks and runs south through the frontier into the heartland. Highmere to Stoneford is about five to seven days by road and country; that travel fact locates the capital and does not put this scene on the road. Kimmi then returns from patrol. The opening tavern, after this scene, is the watch tavern in Highmere. This scene does not enter the town.
   sources:
   - source_id: domain/anvernish/world/geography
     section_id: 4-highmere
@@ -195,7 +201,7 @@ projection:
   - source_id: domain/anvernish/book1/questions/what-waits-in-highmere
     section_id: question
 - kind: faction
-  text: The watch exists in Highmere. It is a military watch, and it is a tavern. Kimmi owns the tavern. She is a captain. She reports to a superior officer. That superior is the local leader. The superior's name is open. The troops love her. The troops can stay a crowd. Kaelin is a rank-and-file soldier on this watch. The watch answers to the local leader, then to the crown. The crown stands. No king is locked. A proposed standing royal army does not replace the watch. The people passing at a distance are Kimmi and her troops, returning toward town from patrol.
+  text: The watch exists in Highmere. It is a military watch, and it is a tavern. Kimmi does not own the tavern. She is a captain. She reports to a superior officer. That superior is the local leader. The superior's name is open. The troops love her. The troops can stay a crowd. Kaelin is a rank-and-file soldier on this watch. The watch answers to the local leader, then to the crown. The crown stands. No king is locked. A proposed standing royal army does not replace the watch. The people passing at a distance are Kimmi and her troops, returning toward town from patrol.
   sources:
   - source_id: domain/anvernish/world/politics
     section_id: 2-the-watch
@@ -214,7 +220,7 @@ projection:
   - source_id: domain/anvernish/world/geography
     section_id: 4-highmere
 - kind: character
-  text: Kimmi is a human woman, twenty at the beginning of Book One. She is five feet seven inches and about one hundred forty-five pounds. Her eyes are green. Her hair is black and cut short. She is pretty, feminine, athletic, and curvy, with defined abdominal muscles, powerful thighs, developed shoulders, and muscular arms, without excessive muscular bulk. Her extraordinary strength is not proportional to her size or muscular development. She owns the tavern of the watch. The troops love her. She is a captain in the military watch and reports to a superior officer whose name is open. Highmere is her home. These are her people. She fights alongside her soldiers, joins their banter, and understands their lives. People know her, trust her, and enjoy her company. Even at a short distance, she can be recognized as the captain coming home with her troops.
+  text: Kimmi is a human woman, twenty at the beginning of Book One. She is five feet seven inches and about one hundred forty-five pounds. Her eyes are green. Her hair is black and cut short. She is pretty, feminine, athletic, and curvy, with defined abdominal muscles, powerful thighs, developed shoulders, and muscular arms, without excessive muscular bulk. Her extraordinary strength is not proportional to her size or muscular development. She does not own the tavern of the watch. The troops love her. She is a captain in the military watch and reports to a superior officer whose name is open. Highmere is her home. These are her people. She fights alongside her soldiers, joins their banter, and understands their lives. People know her, trust her, and enjoy her company. Even at a short distance, she can be recognized as the captain coming home with her troops.
   sources:
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: 1-identity
@@ -276,7 +282,7 @@ projection:
   - source_id: domain/anvernish/book1/scenes/000-cold-open
     section_id: preceding-events
 - kind: scene
-  text: Unnamed farmers struggle with livestock on the agricultural outskirts of Highmere. Kimmi and the troops are returning from patrol toward Highmere. They pass at a short distance and do not stop or speak with the farmers. The particular work of this patrol is not locked. The next locked scene is Kimmi's watch tavern. This scene does not enter the town. What waits for them in Highmere remains a reader question; the author answer is that they are returning toward Highmere and the next locked scene is the tavern. After an abrupt cut, this scene puts the story on mortal ground and brings Kimmi in from work she already does.
+  text: Unnamed farmers struggle with livestock on the agricultural outskirts of Highmere. Kimmi and the troops are returning from patrol toward Highmere. They pass at a short distance and do not stop or speak with the farmers. The particular work of this patrol is not locked. The next locked scene is the watch tavern. This scene does not enter the town. What waits for them in Highmere remains a reader question; the author answer is that they are returning toward Highmere and the next locked scene is the tavern. After an abrupt cut, this scene puts the story on mortal ground and brings Kimmi in from work she already does.
   sources:
   - source_id: domain/anvernish/book1/questions/what-has-the-patrol-been-doing
     section_id: question
@@ -303,6 +309,136 @@ projection:
     section_id: 19-unresolved-decisions
   - source_id: domain/anvernish/world/geography
     section_id: 5-the-mage-school
+- kind: condition
+  text: Kaelin belongs to the military watch.
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 1-identity
+- kind: condition
+  text: Kaelin is an accomplished swordsman.
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 1-identity
+- kind: condition
+  text: Kaelin has Time. Combat Time is about half a second ahead and shrinks with fatigue. Focused Time can reach up to a few seconds.
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 1-identity
+- kind: condition
+  text: Kaelin has weave-sight.
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 1-identity
+- kind: condition
+  text: Kaelin is 24 at the beginning of Book One.
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 1-identity
+- kind: condition
+  text: Kaelin is a rank-and-file soldier on the military watch.
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 1-identity
+- kind: condition
+  text: Kimmi belongs to the military watch.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi is an experienced close-quarters combatant.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi has unusual physical durability.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi has above-average endurance.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi has accelerated natural healing.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi's inner weave is not yet awakened.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi already possesses extraordinary physical strength that substantially exceeds what her size suggests.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi is 20 at the beginning of Book One.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi does not start the book as a weaver who understands Vitality.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi's exact location at the opening of the book-present scope is not independently locked beyond her Highmere life and the ordinary-life return from patrol.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi fights with daggers.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi fights with a shield.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi fights with a sword.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi and Kaelin have known each other since childhood. At the start of Book One the partnership is already easy, with trust and companionship.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi and Kaelin have not yet chosen each other as romantic partners. Kimmi has affection, attraction, and romantic feelings, and she has largely kept their depth private.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: Kimmi is a captain in the military watch.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: The demon remains caged. The cage is failing and has not failed.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: The demon is imprisoned, not banished. That imprisonment is the objective condition.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+- kind: condition
+  text: The population was told the demon was banished. That collective account is belief, not the objective imprisonment.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+- kind: condition
+  text: Creatures leave the deep wood and come toward the settlements.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
 unresolved_questions:
 - The particular work of this patrol is not locked.
 - The superior officer's name is open.
@@ -318,10 +454,15 @@ contradictions:
 - Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings; do not silently drop either.
 - Kimmi's biography says she is Vitality. The same biography also says she does not start the book as a weaver who understands Vitality, and that preexisting strength largely exists as inherent qualities. Treat opening portrayal from the opening facts, and do not silently resolve the identity wording.
 temporal_limitations:
-- No worldstate artifacts were found, so current character and world conditions cannot be resolved from worldstate.
-- Temporal status of later biography developments cannot be confirmed without worldstate.
+- Approved initial worldstate supplies the opening conditions for the book-present scope.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Kimmi's biography mixes opening facts with later developments. Projection keeps opening and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
 - Geography and world files mix persistent places with later Book One destinations. This scene stays on the agricultural outskirts of Highmere and does not enter the town.
 - The cold open has already happened. Its events are preceding fact. Its literary intent is not this later scene's purpose.
-notes: Selector output for domain/anvernish/book1/scenes/100-ordinary-life. Magic catalogs, Distance weaving, woodland creature catalogs, later-book cosmology, and later spine points were left unselected. Required sources Kimmi, geography, politics, and world are present.
+notes: Refreshed after approval of initial worldstate. Opening conditions for this scene's temporal scope are included. Familiarity is projected from the declared cast.
+scene_id: domain/anvernish/book1/scenes/100-ordinary-life
+work: domain/anvernish/book1/work
+type: context-selection
+status: draft
+freshness: current
+id: domain/anvernish/book1/scenes/100-ordinary-life/context/selection

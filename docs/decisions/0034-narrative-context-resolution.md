@@ -23,6 +23,6 @@ Worldstate resolution is a narrow interface. Missing worldstate and temporal unc
 ## Consequences
 
 - Live scene cards may gain structural dependency metadata. Other creative fields stay unchanged.
-- Scenes without dependencies remain valid.
+- Homeland scenes without dependencies remain valid. Original-fiction authored scenes now declare dependencies; see `0040-scene-cast-and-biography-filter.md`.
 - Homeland brief behavior stays on the legacy path.
 - Future scene and beat workflows propose dependencies for author review.

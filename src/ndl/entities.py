@@ -33,6 +33,8 @@ SKIP_HEADINGS = {
     "working institutions",
 }
 DEPENDENCY_KINDS = ("characters", "locations", "factions", "entities", "artifacts")
+CAST_KINDS = ("appearing", "impacting")
+FAMILIARITY_VALUES = ("personal", "sight", "reputation", "stranger")
 
 
 class DependencyError(Exception):
@@ -74,6 +76,107 @@ def scene_dependencies(scene: dict) -> dict[str, list[str]]:
         if isinstance(values, list):
             result[kind] = [str(item) for item in values if str(item).strip()]
     return result
+
+
+def empty_cast() -> dict[str, list[dict]]:
+    return {kind: [] for kind in CAST_KINDS}
+
+
+def scene_cast(scene: dict) -> dict[str, list[dict]]:
+    raw = scene.get("cast")
+    result = empty_cast()
+    if not isinstance(raw, dict):
+        return result
+    for kind in CAST_KINDS:
+        values = raw.get(kind) or []
+        if not isinstance(values, list):
+            continue
+        entries = []
+        for item in values:
+            if isinstance(item, dict) and str(item.get("name") or "").strip():
+                entries.append(dict(item))
+        result[kind] = entries
+    return result
+
+
+def resolve_cast_identifier(identifier: str, *, index: dict, root: Path) -> dict:
+    identifier = identifier.strip()
+    if "/" in identifier:
+        return _resolve_artifact("cast", identifier, root=root)
+    last_error = None
+    for kind in ("characters", "entities", "locations", "factions"):
+        try:
+            resolved = resolve_dependency(kind, identifier, index=index, root=root)
+            resolved["kind"] = "cast"
+            return resolved
+        except DependencyError as exc:
+            last_error = exc
+    raise DependencyError(str(last_error) if last_error else f"cast id {identifier!r} does not resolve")
+
+
+def resolve_scene_cast(scene_id: str, scene: dict, *, root: Path) -> dict:
+    world = _world_name(scene_id)
+    index = build_entity_index(root, world) if world else empty_index()
+    declared = scene_cast(scene)
+    resolved: dict[str, list[dict]] = {kind: [] for kind in CAST_KINDS}
+    errors: list[str] = []
+    for kind, entries in declared.items():
+        for entry in entries:
+            record = {
+                "name": entry.get("name"),
+                "id": entry.get("id"),
+                "familiarity": entry.get("familiarity"),
+                "name_known": entry.get("name_known"),
+                "reason": entry.get("reason"),
+                "status": "unestablished",
+            }
+            identifier = entry.get("id")
+            if isinstance(identifier, str) and identifier.strip():
+                try:
+                    match = resolve_cast_identifier(identifier, index=index, root=root)
+                    record.update(
+                        {
+                            "status": "resolved",
+                            "source_id": match.get("source_id"),
+                            "section_id": match.get("section_id"),
+                            "path": match.get("path"),
+                            "target": match.get("target"),
+                            "resolved_name": match.get("name"),
+                        }
+                    )
+                except DependencyError as exc:
+                    errors.append(str(exc))
+                    record["status"] = "unresolved" if "does not resolve" in str(exc) else "ambiguous"
+                    record["error"] = str(exc)
+            resolved[kind].append(record)
+    return {
+        "declared": declared,
+        "resolved": resolved,
+        "errors": errors,
+    }
+
+
+def biography_source_ids(dependencies: dict, cast: dict | None = None) -> set[str]:
+    found: set[str] = set()
+    resolved = dependencies.get("resolved") or {}
+    for kind in ("characters", "entities"):
+        for item in resolved.get(kind) or []:
+            source_id = item.get("source_id")
+            path = str(item.get("path") or "")
+            if item.get("status") == "resolved" and isinstance(source_id, str) and "/bios/" in path.replace("\\", "/"):
+                found.add(source_id)
+            elif item.get("status") == "resolved" and isinstance(source_id, str) and "/bios/" in source_id:
+                found.add(source_id)
+    if isinstance(cast, dict):
+        for kind in CAST_KINDS:
+            for item in (cast.get("resolved") or {}).get(kind) or []:
+                source_id = item.get("source_id")
+                path = str(item.get("path") or "")
+                if item.get("status") == "resolved" and isinstance(source_id, str) and (
+                    "/bios/" in path.replace("\\", "/") or "/bios/" in source_id
+                ):
+                    found.add(source_id)
+    return found
 
 
 def resolve_scene_dependencies(scene_id: str, scene: dict, *, root: Path) -> dict:

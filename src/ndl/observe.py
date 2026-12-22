@@ -13,7 +13,7 @@ from pathlib import Path
 import yaml
 from jsonschema import Draft202012Validator
 
-from ndl.entities import resolve_scene_dependencies
+from ndl.entities import resolve_scene_cast, resolve_scene_dependencies
 from ndl.inventory import LATER_MARKERS, build_inventory
 from ndl.repo import load_document, load_yaml, posix_rel, repo_root
 from ndl.resolve import prose_hash, prose_path, read_prose, read_scene, resolve
@@ -68,6 +68,7 @@ def assemble_observe_brief(
     )
     inventory = build_inventory(scene_id, root=root)
     dependencies = resolve_scene_dependencies(scene_id, scene, root=root)
+    cast = resolve_scene_cast(scene_id, scene, root=root)
     knowledge = _observer_knowledge(inventory)
     brief = {
         "role": "narrative-observer",
@@ -91,6 +92,15 @@ def assemble_observe_brief(
         },
         "state_identities": _state_identity_keys(prior),
         "entities": _entity_identities(dependencies),
+        "cast": {
+            "declared": cast.get("declared"),
+            "resolved": cast.get("resolved"),
+            "note": (
+                "The declared cast is an expectation of who appears or materially affects the scene. "
+                "It is not an allowlist. Compare the page with this expectation and propose enrichment; "
+                "do not treat an undeclared incidental person as an error."
+            ),
+        },
         "knowledge": knowledge,
         "uncertainties": _initial_uncertainties(scene_id, root),
         "specifications": {

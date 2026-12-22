@@ -23,11 +23,31 @@ reader_wonder:
     text: What waits for them in Highmere?
     state: introduced
 beats_id: domain/anvernish/book1/beats/100-ordinary-life
+reader_withhold:
+  - The identity of Kaelin among the returning watch.
 transition: Abrupt cut from the cold open, with no bridge. After this scene, the watch tavern.
 summary: Unnamed farmers struggle with livestock on the outskirts of Highmere. Kimmi and troops pass at a short distance, returning toward town.
+cast:
+  appearing:
+    - name: unnamed farmers
+      familiarity: stranger
+      name_known: false
+    - name: Kimmi
+      id: domain/anvernish/world/bios/kimmi
+      familiarity: personal
+      name_known: true
+    - name: Kaelin
+      id: domain/anvernish/world/bios/kaelin
+      familiarity: personal
+      name_known: true
+    - name: unnamed watch troops
+      familiarity: personal
+      name_known: false
+  impacting: []
 dependencies:
   characters:
     - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/kaelin
   locations:
     - highmere
   factions:

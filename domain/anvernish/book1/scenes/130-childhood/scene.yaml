@@ -1,0 +1,155 @@
+id: domain/anvernish/book1/scenes/130-childhood
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 130
+temporal_scope: childhood
+
+literary_intent: >
+  Reveal the childhood origins of the relationship between
+  Kimmi and Kaelin through a formative experience of shared
+  danger.
+
+  Establish Kaelin as an intelligent, curious twelve-year-old
+  boy whose courage and instinct to protect Kimmi emerge
+  despite his own considerable fear.
+
+  Show Kimmi as an eight-year-old child, physically capable
+  for her age but vulnerable and frightened in circumstances
+  beyond her understanding.
+
+  Establish the brutality and genuine dangers of the world
+  through an attack on an ordinary civilian settlement.
+
+  Depict the first manifestations of Kaelin's weave-sight
+  and his affinity for Time as mysterious experiences rather
+  than understood or deliberately exercised magical abilities.
+
+  Establish the watch as a competent protective institution
+  whose soldiers willingly move toward danger to defend
+  others.
+
+  Provide an emotional foundation for the familiarity,
+  confidence and trust between Kimmi and Kaelin in the
+  book-present narrative, without reducing their entire
+  relationship to this single experience.
+
+reader_learning:
+  - Kimmi and Kaelin have known each other since childhood.
+  - Kaelin was twelve and Kimmi was eight during the attack.
+  - Their relationship existed before the traumatic event.
+  - Kaelin was intelligent and curious even as a child.
+  - Kaelin chooses to help Kimmi despite being frightened himself.
+  - Kimmi was unusually physically capable even as a young child.
+  - The Varkesh pose a genuine threat to civilian settlements.
+  - The watch protects civilians and responds competently to danger.
+  - Kaelin experiences something extraordinary during the attack
+    that allows him to narrowly avoid dangers he could not
+    ordinarily anticipate.
+  - Their shared survival provides part of the foundation for
+    their adult relationship.
+
+reader_wonder:
+  - What did Kaelin perceive while looking at the spiderweb?
+  - How did Kaelin anticipate dangers he could not have seen?
+  - Was his survival extraordinary luck or something more?
+  - What happened to their families?
+  - How did these two children become the people encountered
+    in the book-present narrative?
+
+reader_withhold:
+  - The full nature and mechanics of weave-sight.
+  - The full nature and mechanics of Time weaving.
+  - Kaelin's eventual ability to manipulate Time deliberately.
+  - Kaelin's eventual potential as a multi-weaver.
+  - Confirmation that both children lose their families
+    in the attack.
+  - The subsequent circumstances of their upbringing.
+  - The development of their relationship during the years
+    between childhood and the book-present narrative.
+
+beats_id: domain/anvernish/book1/beats/130-childhood
+
+summary: >
+  Twelve years before the book-present narrative, Kaelin,
+  aged twelve, and Kimmi, aged eight, attend an ordinary
+  schoolhouse in a settlement in the vicinity of Highmere.
+
+  Distracted from his lesson, Kaelin studies a spiderweb
+  near a window. His perception changes in a way he has
+  never experienced before. His attention shifts toward
+  the trees outside, and he senses something is wrong.
+
+  Two Varkesh breach the classroom, attacking the teacher
+  and throwing the children into panic.
+
+  Kaelin sees Kimmi in danger and goes after her despite
+  his own fear. He gets her onto his back and carries her
+  through the chaos of the attacked settlement.
+
+  During their escape, Kaelin instinctively perceives
+  immediate future dangers, allowing him to narrowly
+  avoid threats that would otherwise have injured or
+  killed them. He does not understand or consciously
+  control what is happening.
+
+  The children flee toward a defensible refuge and
+  encounter members of the watch responding to the attack.
+
+  They reach relative safety together. The destruction
+  behind them suggests terrible loss, but the fate of
+  their families remains unresolved to the children
+  and the reader.
+
+transition: >
+  End the childhood memory with the children reaching
+  relative safety under the protection of the watch.
+
+  Leave their longer-term circumstances and the fate
+  of their families unrevealed.
+
+  The subsequent book-present scene returns to the
+  adult Kimmi and Kaelin traveling toward
+  Stonehollow.
+
+cast:
+  appearing:
+    - name: Kimmi
+      id: domain/anvernish/world/bios/kimmi
+      familiarity: personal
+      name_known: true
+    - name: Kaelin
+      id: domain/anvernish/world/bios/kaelin
+      familiarity: personal
+      name_known: true
+    - name: the teacher
+      familiarity: personal
+      name_known: false
+    - name: other children
+      familiarity: personal
+      name_known: false
+    - name: Varkesh
+      id: domain/anvernish/world/bios/monsters/varkesh
+      familiarity: stranger
+      name_known: false
+    - name: watch soldiers
+      familiarity: sight
+      name_known: false
+  impacting:
+    - name: Kimmi and Kaelin's families
+      familiarity: personal
+      name_known: false
+      reason: The fate of their families shapes the attack and remains withheld.
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/kaelin
+  locations:
+    - highmere
+  factions:
+    - watch
+  entities:
+    - domain/anvernish/world/bios/monsters/varkesh
+  artifacts:
+    - domain/anvernish/world/magic-system
