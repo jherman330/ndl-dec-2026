@@ -1,0 +1,83 @@
+id: domain/anvernish/book1/beats/140-road-to-stonehollow
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: draft
+
+beats:
+  - id: domain/anvernish/book1/beats/140-road-to-stonehollow#1
+    order: 1
+    beat_type: departure
+    action: >
+      The five soldiers leave Highmere behind and begin
+      their journey toward Stonehollow. Establish the
+      practical reality of mounted travel and the
+      assignment's urgency.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/140-road-to-stonehollow#2
+    order: 2
+    beat_type: exposition
+    action: >
+      Reveal the wider kingdom through the experience
+      of traveling across it. Allow the landscape,
+      infrastructure, inhabitants, and ordinary activities
+      to emerge naturally through observation and interaction.
+    flexibility: flexible
+
+  - id: domain/anvernish/book1/beats/140-road-to-stonehollow#3
+    order: 3
+    beat_type: recognition
+    action: >
+      Establish Garrick, Brenna, and Torven as distinct
+      individuals through their behavior, conversation,
+      competencies, and relationships. Introduce their
+      names naturally where not already known to the reader.
+      Avoid formal character introductions.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/140-road-to-stonehollow#4
+    order: 4
+    beat_type: levity
+    action: >
+      Allow the soldiers to enjoy one another's company.
+      Their familiarity permits humor, teasing, disagreement,
+      and informality without undermining military competence
+      or the seriousness of their assignment.
+    flexibility: flexible
+
+  - id: domain/anvernish/book1/beats/140-road-to-stonehollow#5
+    order: 5
+    beat_type: decision
+    action: >
+      Through a practical matter arising during the journey,
+      demonstrate Kimmi's competence as a field commander
+      and the party's ability to function together.
+      Allow Kaelin to exercise independent judgment.
+    flexibility: flexible
+
+  - id: domain/anvernish/book1/beats/140-road-to-stonehollow#6
+    order: 6
+    beat_type: reflection
+    action: >
+      During a necessary pause in the journey, the soldiers
+      attend to their horses, equipment, food, or other
+      practical needs. The pace briefly relaxes without
+      suggesting that the party has forgotten its mission.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/140-road-to-stonehollow#7
+    order: 7
+    beat_type: setup
+    action: >
+      Kimmi and Kaelin sit beside one another, their
+      shoulders touching with the unconscious familiarity
+      of people who have shared much of their lives.
+      Neither feels the need to move away. The moment
+      provides the emotional and physical bridge into
+      their childhood memory.
+    information: >
+      The significance of this gesture will become apparent
+      through the existing childhood scene rather than
+      through explanation in the present.
+    flexibility: required

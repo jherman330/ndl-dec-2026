@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/50-specify-scene-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+outputs:
+  - domain/anvernish/book1/heatmaps/140-road-to-stonehollow
+  - domain/anvernish/book1/questions/what-has-driven-the-creatures-toward-stonehollow
+  - domain/anvernish/book1/questions/what-will-the-soldiers-find-when-they-arrive
+  - domain/anvernish/book1/questions/what-accounts-for-the-ease-between-kimmi-and-kaelin
+next_action: Author review of the scene card and prescribed heatmap. Do not write prose until the author says the scene is ready. Preserve the existing 130-childhood prose.

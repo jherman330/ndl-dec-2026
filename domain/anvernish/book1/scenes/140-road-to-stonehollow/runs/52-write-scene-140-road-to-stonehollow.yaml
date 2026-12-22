@@ -1,0 +1,16 @@
+id: domain/anvernish/book1/runs/52-write-scene-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: write-scene
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/beats/140-road-to-stonehollow
+  - domain/anvernish/book1/heatmaps/140-road-to-stonehollow
+  - domain/anvernish/voice
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/context/selection
+outputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+prompt: Fresh brief assembled from a current context selection. Voice loaded. Previous prose omitted. Scene card and prose.md not opened for generation. Novelist received only the creative prompt. A Cursor subagent still inherited runtime context. The novelist appended the existing childhood passage; persistence kept only the road scene through the shoulder-to-shoulder hook. Childhood prose was not regenerated. Prose persisted with write-prose.
+next_action: Author review of the road-to-Stonehollow prose. Do not evaluate until the author asks. Preserve the existing 130-childhood prose.

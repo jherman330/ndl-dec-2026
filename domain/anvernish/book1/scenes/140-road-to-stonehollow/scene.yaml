@@ -1,0 +1,116 @@
+id: domain/anvernish/book1/scenes/140-road-to-stonehollow
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 140
+temporal_scope: book-present
+
+literary_intent: >
+  Allow the reader to travel through Avernesh in the company
+  of five soldiers who know one another. Establish the
+  supporting cast as recognizable individuals, deepen the
+  reader's understanding of Kimmi and Kaelin through ordinary
+  interaction, and make the kingdom feel inhabited beyond
+  the walls of Highmere. Maintain an underlying awareness
+  of the urgency of their assignment without allowing it
+  to dominate every moment. End with an intimate but
+  unremarkable moment of familiarity that provides a
+  natural transition into the existing childhood flashback.
+
+reader_learning:
+  - Garrick, Brenna, and Torven are distinct individuals
+    with established relationships within the Watch.
+  - Kimmi is an effective field commander as well as
+    a charismatic and irreverent personality.
+  - Kaelin is an independent and capable soldier whose
+    relationship with Kimmi extends beyond military rank.
+  - The kingdom contains working communities, traveled
+    roads, and ordinary lives beyond Highmere.
+  - The party takes the Stonehollow assignment seriously
+    despite their familiarity and humor.
+
+reader_wonder:
+  - question_id: domain/anvernish/book1/questions/what-has-driven-the-creatures-toward-stonehollow
+    text: What has driven the creatures toward Stonehollow?
+    state: introduced
+  - question_id: domain/anvernish/book1/questions/what-will-the-soldiers-find-when-they-arrive
+    text: What will the soldiers find when they arrive?
+    state: introduced
+  - question_id: domain/anvernish/book1/questions/what-accounts-for-the-ease-between-kimmi-and-kaelin
+    text: What accounts for the unusual ease and familiarity between Kimmi and Kaelin?
+    state: introduced
+
+reader_withhold:
+  - The underlying cause of the disturbances.
+  - The true nature and extent of Kimmi's latent abilities.
+  - Future magical developments.
+  - Explicit resolution of Kimmi and Kaelin's romantic
+    feelings.
+
+beats_id: domain/anvernish/book1/beats/140-road-to-stonehollow
+
+summary: >
+  Kimmi, Kaelin, Garrick, Brenna, and Torven travel from
+  Highmere toward Stonehollow. Through the journey,
+  conversation, practical military duties, and encounters
+  with the surrounding landscape, the reader becomes
+  acquainted with the party and the wider kingdom.
+  During a necessary rest, a quiet moment of physical
+  familiarity between Kimmi and Kaelin evokes their
+  shared childhood.
+
+transition: >
+  Transition into the existing 130-childhood flashback
+  through an understated moment in which Kimmi and Kaelin
+  sit shoulder to shoulder. Preserve the existing
+  childhood prose without modification. Do not narrate
+  the childhood events within this scene.
+
+author_requirements:
+  - Preserve the existing 130-childhood prose without modification.
+  - Insert that childhood scene as written after the journey hook.
+  - Do not narrate the childhood events inside this scene.
+
+cast:
+  appearing:
+    - name: Kimmi
+      id: domain/anvernish/world/bios/kimmi
+      familiarity: personal
+      name_known: true
+    - name: Kaelin
+      id: domain/anvernish/world/bios/kaelin
+      familiarity: personal
+      name_known: true
+    - name: Garrick
+      id: domain/anvernish/world/bios/garrick
+      familiarity: personal
+      name_known: true
+    - name: Brenna
+      id: domain/anvernish/world/bios/brenna
+      familiarity: personal
+      name_known: true
+    - name: Torven
+      id: domain/anvernish/world/bios/torven
+      familiarity: personal
+      name_known: true
+  impacting: []
+
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/kaelin
+    - domain/anvernish/world/bios/garrick
+    - domain/anvernish/world/bios/brenna
+    - domain/anvernish/world/bios/torven
+  locations:
+    - highmere
+    - the-northern-frontier
+    - the-silverrun-and-travel
+  factions:
+    - watch
+  entities: []
+  artifacts:
+    - domain/anvernish/world/world
+    - domain/anvernish/world/geography
+    - domain/anvernish/world/politics

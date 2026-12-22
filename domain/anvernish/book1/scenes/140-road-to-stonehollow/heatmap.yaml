@@ -1,0 +1,92 @@
+id: domain/anvernish/book1/heatmaps/140-road-to-stonehollow
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+
+scores:
+  - dimension: pacing
+    value: 5
+    rationale: Purposeful travel with room for interaction.
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+
+  - dimension: action_intensity
+    value: 2
+    rationale: Physical activity without a required combat encounter.
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+
+  - dimension: dramatic_tension
+    value: 4
+    rationale: The assignment creates underlying tension.
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: medium
+
+  - dimension: emotional_intensity
+    value: 4
+    rationale: Warmth and familiarity culminating in quiet intimacy.
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: medium
+
+  - dimension: character_development
+    value: 3
+    rationale: Relationships are established rather than transformed.
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+
+  - dimension: character_revelation
+    value: 9
+    rationale: Major opportunity to establish the traveling cast.
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+
+  - dimension: worldbuilding
+    value: 8
+    rationale: Reveal the inhabited kingdom through travel.
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+
+  - dimension: mystery_and_intrigue
+    value: 4
+    rationale: The destination and central relationship remain intriguing.
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: medium
+
+  - dimension: stakes
+    value: 5
+    rationale: The threatened settlement remains the reason for travel.
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+
+  - dimension: humor_and_levity
+    value: 7
+    rationale: Natural camaraderie among familiar soldiers.
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+
+  - dimension: narrative_progression
+    value: 5
+    rationale: Physical progress toward Stonehollow and cast establishment.
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+
+  - dimension: wonder_and_awe
+    value: 4
+    rationale: Opportunities for distinctive landscape and fantasy texture.
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: medium
+
+  - dimension: intimacy
+    value: 7
+    rationale: Established companionship and understated physical familiarity.
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+
+  - dimension: discovery
+    value: 6
+    rationale: Reader discovers the wider world and supporting characters.
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
