@@ -37,7 +37,8 @@ def test_cold_open_creative_prompt_is_literary_and_isolated() -> None:
     assert "write-prose" not in prompt
     assert prose not in lowered
     assert "The specific reason the planet caught his attention." in prompt
-    assert "Do not invent a canonical answer" in prompt
+    assert "should not yet be explicitly revealed to the reader" in prompt
+    assert "Do not invent a canonical answer" not in prompt
     assert "500" not in prompt
     assert "physical form should remain ambiguous" not in lowered
     assert "included:" in inspection

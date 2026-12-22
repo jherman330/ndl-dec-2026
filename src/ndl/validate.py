@@ -443,6 +443,7 @@ def _observation_errors(identifier: str, doc: dict, documents: dict[str, dict], 
             root=root,
             include_draft=include_draft,
             require_current_hash=True,
+            allow_approved=True,
         )
     )
     worldstate_id = scene_id.replace("/scenes/", "/worldstate/")
@@ -456,6 +457,10 @@ def _observation_errors(identifier: str, doc: dict, documents: dict[str, dict], 
         if observed_ids != stored_ids:
             errors.append(
                 f"{identifier}: worldstate.yaml must be derived from this observation and not edited independently"
+            )
+        if worldstate.get("status") != derived.get("status"):
+            errors.append(
+                f"{identifier}: derived worldstate status must match the source observation"
             )
     return errors
 

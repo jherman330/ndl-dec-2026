@@ -14,7 +14,7 @@ The orchestrator manages this invocation. The novelist does not retrieve context
 python -m ndl context-inventory --scene <scene-id>
 ```
 
-The inventory is deterministic. It lists resolved dependencies, source sections, preceding events, linked questions, worldstate status, and the current `input_hash`.
+The inventory is deterministic. It lists resolved dependencies, source sections, preceding events, approved narrative continuity, approved current conditions, linked questions, worldstate status, and the current `input_hash`.
 
 ## Selection
 
@@ -30,6 +30,12 @@ Optimize for sufficient relevant knowledge, not the smallest prompt. When unsure
 Character dependencies must retrieve the relevant biographies. Then choose the biography sections and facts useful for this scene. Do not discard personality, relationships, behavior, or history merely because the beats omit them.
 
 Distinguish persistent character knowledge from later narrative developments. If worldstate cannot confirm temporal status, keep the limitation visible. Do not invent worldstate.
+
+Use approved resolved worldstate and approved narrative observations when they are present. Select by the target scene's characters, locations, entities, literary intent, intended events, temporal scope, and relevant preceding circumstances. Preserve narrative momentum: recent realized events, immediate scene-boundary circumstances, temporary conditions, unfinished activities, commitments, unresolved implications, relationship manifestations, and relevant newly introduced details.
+
+Distinguish immediate predecessor continuity from enduring worldstate. Do not assume that the previous presented scene shares the target scene's temporal scope or directly precedes it in fictional chronology. Do not include unrelated observations from another scope. Do not include every resolved state entry or every observation category. Do not treat prior observations as mandatory beats. Preserve uncertainty. Do not present an unresolved implication as established fact.
+
+When projecting continuity, write one concise literary account of the relevant preceding circumstances. Do not repeat the same information merely because it appears in more than one observation category. Keep unspecified implications visible without turning them into creative prohibitions. Preserve explicit author-reserved decisions and reader-withholding requirements.
 
 Distinguish four kinds of knowledge:
 

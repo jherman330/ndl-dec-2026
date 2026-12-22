@@ -276,6 +276,8 @@ def _kind_heading(kind: str) -> str:
         "question": "Author answers to reader questions",
         "relationship": "Relationships",
         "worldstate": "Current worldstate",
+        "continuity": "Continuity",
+        "condition": "Current conditions",
         "conflict": "Unresolved distinctions",
     }
     return labels.get(kind, kind.replace("_", " ").title())

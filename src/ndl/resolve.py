@@ -63,6 +63,12 @@ def is_scene_centric_path(path: Path) -> bool:
         return True
     if path.parent.name in {"evaluations", "runs"} and (path.parent.parent / "scene.yaml").is_file():
         return True
+    if (
+        path.parent.name == "history"
+        and path.parent.parent.name == "observations"
+        and (path.parent.parent.parent / "scene.yaml").is_file()
+    ):
+        return True
     return False
 
 
@@ -234,6 +240,14 @@ def _scene_centric_candidates(root: Path, identifier: str) -> list[Path]:
         path = parent / "scenes" / name / "observation.yaml"
         if path.is_file() and (path.parent / "scene.yaml").is_file():
             found.append(path)
+    if len(parts) >= 4 and parts[-3] == "observations" and parts[-2] == "history":
+        book = root.joinpath(*parts[:-3])
+        token = parts[-1]
+        if "-" in token:
+            slug, number = token.rsplit("-", 1)
+            path = book / "scenes" / slug / "observations" / "history" / f"{number}-observation.yaml"
+            if path.is_file() and (path.parent.parent.parent / "scene.yaml").is_file():
+                found.append(path)
     return found
 
 
@@ -255,7 +269,12 @@ def _scene_centric_id(path: Path, root: Path) -> str:
     parts = rel.parts
     if path.name == "scene.yaml":
         return Path(*parts[:-1]).as_posix()
-    scene_dir = path.parent if path.name in SCENE_FILES or HISTORICAL_OBSERVED.match(path.name) else path.parent.parent
+    if path.parent.name == "history" and path.parent.parent.name == "observations":
+        scene_dir = path.parent.parent.parent
+    elif path.name in SCENE_FILES or HISTORICAL_OBSERVED.match(path.name):
+        scene_dir = path.parent
+    else:
+        scene_dir = path.parent.parent
     book = scene_dir.parent.parent
     slug = scene_dir.name
     book_id = book.relative_to(root).as_posix()
@@ -267,6 +286,9 @@ def _scene_centric_id(path: Path, root: Path) -> str:
         return f"{book_id}/worldstate/{slug}"
     if path.name == "observation.yaml":
         return f"{book_id}/observations/{slug}"
+    if path.parent.name == "history" and path.parent.parent.name == "observations":
+        number = path.name.split("-", 1)[0]
+        return f"{book_id}/observations/history/{slug}-{number}"
     if path.name == "heatmap.observed.yaml":
         return f"{book_id}/heatmaps/{slug}-observed"
     if HISTORICAL_OBSERVED.match(path.name):

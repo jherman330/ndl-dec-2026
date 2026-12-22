@@ -8,6 +8,7 @@ import yaml
 
 from ndl.classify import classify_scene_knowledge
 from ndl.context import gather_fictional_context, render_context_entries
+from ndl.continuity import consolidate_continuity_entries, is_author_reserved
 from ndl.inventory import build_inventory
 from ndl.repo import load_document, repo_root
 from ndl.resolve import (
@@ -230,6 +231,7 @@ def render_inspection(brief: dict) -> str:
         "worldstate": context.get("worldstate"),
         "conflicts": context.get("conflicts") or [],
         "limitations": context.get("limitations") or [],
+        "temporal_limitations": context.get("temporal_limitations") or [],
         "provenance_note": (
             "Deterministic provenance validation checks identifiers and source links. "
             "It does not prove semantic factual accuracy."
@@ -300,10 +302,38 @@ def _render_fictional_context(brief: dict) -> str:
                 lines.append(f"- {item['truth']}")
         blocks.append("\n".join(lines))
     unresolved = classification.get("unresolved_questions") or context.get("unresolved_questions") or []
-    if unresolved:
+    withhold = {
+        str(item)
+        for item in (brief.get("reader_withhold") or brief.get("withhold") or [])
+        if isinstance(item, str)
+    }
+    continuity_text = " ".join(
+        str(item.get("text") or "")
+        for item in context.get("entries") or []
+        if isinstance(item, dict) and item.get("kind") == "continuity"
+    ).lower()
+    reserved = [
+        item
+        for item in unresolved
+        if is_author_reserved(str(item)) or str(item) in withhold
+    ]
+    ordinary = [
+        item
+        for item in unresolved
+        if item not in reserved and str(item).lower() not in continuity_text
+    ]
+    if reserved:
         blocks.append(
-            "Unresolved fictional questions. These answers are not established. Do not invent a canonical answer:\n"
-            + "\n".join(f"- {item}" for item in unresolved)
+            "Author-reserved decisions. These remain open for the author. Do not close them on the page:\n"
+            + "\n".join(f"- {item}" for item in reserved)
+        )
+    if ordinary:
+        blocks.append(
+            "Unspecified matters. These are not established facts. "
+            "You may invent appropriate details and develop unresolved circumstances "
+            "consistent with established fictional truths and this scene's authorial intent. "
+            "Do not present them as already settled:\n"
+            + "\n".join(f"- {item}" for item in ordinary)
         )
     contradictions = classification.get("contradictions") or context.get("conflicts") or []
     if contradictions:
@@ -311,9 +341,6 @@ def _render_fictional_context(brief: dict) -> str:
             "Unresolved distinctions. Preserve the conflict; do not silently choose one source:\n"
             + "\n".join(f"- {item}" for item in contradictions)
         )
-    temporal = context.get("temporal_limitations") or []
-    if temporal:
-        blocks.append("Temporal limitations:\n" + "\n".join(f"- {item}" for item in temporal))
     return "\n\n".join(block for block in blocks if block).strip()
 
 
@@ -505,7 +532,7 @@ def _selected_fictional_context(
     }
     record = selection_state.get("record")
     if selection_state.get("fresh") and isinstance(record, dict):
-        entries = render_projection(record)
+        entries = consolidate_continuity_entries(render_projection(record))
         context["entries"] = entries
         context["projection"] = [
             {

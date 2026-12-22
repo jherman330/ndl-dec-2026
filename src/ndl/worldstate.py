@@ -63,7 +63,7 @@ def resolve_worldstate(scene_id: str, *, root: Path) -> dict:
         result["as_of"] = resolved.get("as_of")
         result["entries"] = list(resolved.get("entries") or [])
         result["limitations"].append(
-            "Resolved worldstate is available for inspection. It is not yet consumed by the novelist prompt."
+            "Resolved worldstate is available for inspection and for context selection. The novelist receives a literary projection, not this record."
         )
         if not resolved.get("complete"):
             result["limitations"].append(
@@ -175,7 +175,7 @@ def resolve_state(
         return result
 
     current: dict[tuple[str, str, str], dict] = {}
-    initial_approved = bool(initial and initial.get("status") == APPROVED)
+    initial_approved = _initial_is_authoritative(initial, initial_path, book_dir, root)
     if initial and initial.get("status") in EXCLUDED_FILE_STATUSES:
         result["gaps"].append(f"Initial worldstate status is {initial.get('status')}.")
         result["limitations"].append("Rejected or superseded initial worldstate is not active draft state.")
@@ -265,8 +265,14 @@ def resolve_state(
         if file_status in EXCLUDED_FILE_STATUSES:
             result["gaps"].append(f"{other_id}: worldstate status is {file_status}.")
             continue
-        if authoritative_only and file_status != APPROVED:
-            result["gaps"].append(f"{other_id}: worldstate status is {file_status}, not approved.")
+        authority_gap = _scene_authority_gap(
+            other_id,
+            record,
+            root=root,
+            authoritative_only=authoritative_only,
+        )
+        if authority_gap:
+            result["gaps"].append(authority_gap)
             if file_status in ACTIVE_DRAFT_STATUSES:
                 result["draft_present"] = True
             continue
@@ -497,6 +503,75 @@ def _scene_record_error(record: dict, scene_id: str, scope: str, work: str, root
         return f"{scene_id}: worldstate does not identify temporal scope."
     if declared_scope != scope:
         return f"{scene_id}: worldstate scope {declared_scope} conflicts with scene temporal_scope {scope}."
+    return None
+
+
+def _initial_is_authoritative(
+    initial: dict | None,
+    initial_path: Path | None,
+    book_dir: Path,
+    root: Path,
+) -> bool:
+    if not initial or initial.get("status") != APPROVED:
+        return False
+    if not str(initial.get("id") or "").startswith("domain/"):
+        return True
+    from ndl.approve import initial_is_approved
+
+    try:
+        book_id = book_dir.relative_to(root).as_posix()
+    except ValueError:
+        return False
+    return initial_is_approved(book_id, root=root)
+
+
+def _scene_authority_gap(
+    scene_id: str,
+    record: dict,
+    *,
+    root: Path,
+    authoritative_only: bool,
+) -> str | None:
+    if not scene_id.startswith("domain/"):
+        return None
+    from ndl.approve import observation_is_approved, prose_is_approved
+    from ndl.observe import current_observation_path, derive_worldstate
+
+    try:
+        observation_path = current_observation_path(scene_id, root=root)
+    except Exception:
+        observation_path = None
+    observation = None
+    if observation_path and observation_path.is_file():
+        try:
+            loaded = load_document(observation_path)
+        except (OSError, ValueError):
+            loaded = None
+        if isinstance(loaded, dict):
+            observation = loaded
+    if observation is None:
+        return f"{scene_id}: no current narrative observation exists for the derived worldstate."
+    observation_status = observation.get("status")
+    if observation_status in EXCLUDED_FILE_STATUSES:
+        return f"{scene_id}: observation status is {observation_status}."
+    current_hash = scene_prose_hash(scene_id, root=root)
+    if current_hash and observation.get("prose_hash") != current_hash:
+        return f"{scene_id}: observation is stale relative to the current prose."
+    derived = derive_worldstate(observation, scene_id, root=root)
+    if record.get("prose_hash") != derived.get("prose_hash") or record.get("status") != derived.get("status"):
+        return f"{scene_id}: derived worldstate is inconsistent with its source observation."
+    observed_ids = [item.get("id") for item in observation.get("worldstate_changes") or [] if isinstance(item, dict)]
+    stored_ids = [item.get("id") for item in record.get("changes") or [] if isinstance(item, dict)]
+    if observed_ids != stored_ids:
+        return f"{scene_id}: derived worldstate was modified independently of its source observation."
+    if not authoritative_only:
+        return None
+    if not prose_is_approved(scene_id, root=root):
+        return f"{scene_id}: prose is not approved."
+    if observation_status != APPROVED or not observation_is_approved(scene_id, root=root):
+        return f"{scene_id}: observation status is {observation_status}, not approved."
+    if record.get("status") != APPROVED:
+        return f"{scene_id}: worldstate status is {record.get('status')}, not approved."
     return None
 
 

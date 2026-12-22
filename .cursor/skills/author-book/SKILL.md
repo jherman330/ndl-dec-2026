@@ -21,6 +21,7 @@ Read the scene directory on disk. Resolve logical ids with `python -m ndl resolv
 | Card, beats, and prescribed heatmap exist, and the author has not said the scene is ready | none | Wait. If the author wants the assembled brief, run `select-context` when no current selection exists, then offer `python -m ndl brief --scene <scene-id>`. |
 | Author says the scene is ready and asks for prose | `write-scene` | Fresh generation uses a current context selection, `python -m ndl brief --scene <scene-id>`, and `python -m ndl write-prose`. The novelist receives only the creative prompt. Do not open `scene.yaml` or `prose.md`. Show the prose. Do not critique in the same turn. |
 | Generated prose exists, and the author asks what the page established or asks for continuity observation | `observe-scene` | Store a draft observation. Do not approve it. Do not revise prose. |
+| The author explicitly approves or rejects initial worldstate, scene prose, or a reviewed observation | none | Use `python -m ndl approve` or `python -m ndl reject`. Approving prose does not approve extracted consequences. Do not approve derived scene worldstate independently. |
 | Generated prose exists, and the author asks for a critique, evaluation, or observed scores | `evaluate-scene` | Run one evaluator, starting with `blind-reader`. Do not revise the subject. A placeholder body is not generated prose. |
 | Author asks to change prose after critique | `write-scene` | Revision uses `python -m ndl brief --scene <scene-id> --revision`. Leave the prescribed heatmap unless the author changes the target. |
 
@@ -56,4 +57,4 @@ Status stays `draft` until the author approves. "Ready for prose" is the author'
 
 ## Do not
 
-Do not approve artifacts, commit world state, or invent paragraph ranges. Do not promote newly invented prose details into approved canon. Do not contradict established fictional truth. Do not run two child skills in one turn.
+Do not approve artifacts unless the author explicitly asks. Do not invent paragraph ranges. Do not promote newly invented prose details into approved canon. Do not contradict established fictional truth. Do not run two child skills in one turn.

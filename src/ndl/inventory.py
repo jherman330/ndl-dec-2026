@@ -15,6 +15,7 @@ from pathlib import Path
 from ndl.entities import resolve_scene_dependencies, scene_dependencies, section_slug, slugify
 from ndl.repo import artifact_id, load_document, posix_rel, split_front_matter
 from ndl.resolve import is_archive, is_scene_directory, read_scene, resolve, resolve_optional
+from ndl.continuity import continuity_sections
 from ndl.worldstate import resolve_worldstate
 
 HEADING = re.compile(r"^(#{1,6})\s+(.*)$")
@@ -63,6 +64,7 @@ def build_inventory(scene_id: str, *, root: Path) -> dict:
         limitations.append("This scene is not under domain/<world>/, so original-fiction world files were not inventoried.")
 
     sections.extend(_preceding_sections(root, scene_id, scene_path))
+    sections.extend(continuity_sections(scene_id, root=root))
     sections.extend(_spine_sections(root, scene))
     sections.extend(_question_sections(root, scene_id, scene))
 
@@ -118,6 +120,15 @@ def inventory_hash(inventory: dict, *, scene: dict, beats_doc: dict) -> str:
         ],
         "worldstate": inventory.get("worldstate"),
         "required_sources": inventory.get("required_sources"),
+        "continuity": [
+            {
+                "source_id": section.get("source_id"),
+                "section_id": section.get("section_id"),
+                "text_hash": _sha256(str(section.get("text") or "")),
+            }
+            for section in inventory.get("sections") or []
+            if section.get("kind") in {"continuity", "condition"}
+        ],
     }
     encoded = json.dumps(payload, sort_keys=True, ensure_ascii=False, default=str)
     return hashlib.sha256(encoded.encode("utf-8")).hexdigest()
@@ -157,6 +168,8 @@ SELECTOR_CONTRACT = {
     "must_distinguish": [
         "relevant established fictional knowledge",
         "relevant current narrative state",
+        "immediate predecessor continuity",
+        "enduring worldstate",
         "future narrative knowledge useful for intentional foreshadowing or continuity",
         "future narrative knowledge irrelevant to the current scene",
     ],
@@ -168,6 +181,12 @@ SELECTOR_CONTRACT = {
         "present later-book developments as already true when worldstate cannot confirm them",
         "include irrelevant future knowledge merely because it can be labeled as not yet true",
         "enumerate later plot events that the current scene does not need",
+        "include every resolved state entry or every observation category",
+        "include unrelated observations from another temporal scope",
+        "treat prior observations as mandatory beats",
+        "present an unresolved implication as established fact",
+        "repeat the same continuity merely because it appears in more than one observation category",
+        "treat an ordinary unspecified matter as a prohibition against invention",
     ],
     "when_uncertain": "Retain meaningful established context rather than filtering aggressively. If future knowledge has no legitimate narrative purpose in this scene, exclude it.",
     "output": "YAML matching the context-selection contract: selected, projection, unresolved_questions, contradictions, temporal_limitations, and the inventory input_hash.",

@@ -13,10 +13,12 @@ from jsonschema import Draft202012Validator
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 
+from ndl.approve import approve  # noqa: E402
 from ndl.brief import assemble_brief, render_brief  # noqa: E402
 from ndl.inventory import build_inventory  # noqa: E402
+from ndl.observe import derive_worldstate  # noqa: E402
 from ndl.repo import load_document  # noqa: E402
-from ndl.resolve import prose_hash, resolve  # noqa: E402
+from ndl.resolve import prose_hash, read_prose, resolve  # noqa: E402
 from ndl.validate import validate_repo  # noqa: E402
 from ndl.worldstate import canonical_subject, resolve_state, resolve_worldstate  # noqa: E402
 
@@ -136,6 +138,81 @@ def _install_fixture(root: Path) -> None:
             },
             sort_keys=False,
         ),
+    )
+    _authorize_fixture(root)
+
+
+def _authorize_fixture(root: Path) -> None:
+    initial = root / "domain/demo/book1/worldstate/initial.yaml"
+    if initial.is_file():
+        loaded = load_document(initial)
+        if isinstance(loaded, dict) and loaded.get("status") == "approved":
+            approve("domain/demo/book1/worldstate/initial", reviewer="fixture", root=root)
+    scenes = root / "domain/demo/book1/scenes"
+    if not scenes.is_dir():
+        return
+    for scene_dir in scenes.iterdir():
+        worldstate_path = scene_dir / "worldstate.yaml"
+        if not worldstate_path.is_file():
+            continue
+        scene_id = f"domain/demo/book1/scenes/{scene_dir.name}"
+        worldstate = load_document(worldstate_path)
+        approved = isinstance(worldstate, dict) and worldstate.get("status") == "approved"
+        _write_observation_from_worldstate(root, scene_id)
+        if approved:
+            approve(scene_id, reviewer="fixture", root=root)
+            approve(f"domain/demo/book1/observations/{scene_dir.name}", reviewer="fixture", root=root)
+
+
+def _write_observation_from_worldstate(root: Path, scene_id: str) -> None:
+    slug = scene_id.rsplit("/", 1)[-1]
+    worldstate = load_document(root / f"domain/demo/book1/scenes/{slug}/worldstate.yaml")
+    if not isinstance(worldstate, dict):
+        return
+    prose = read_prose(scene_id, root=root)
+    excerpt = prose.strip() or "fixture"
+    changes = []
+    for change in worldstate.get("changes") or []:
+        if not isinstance(change, dict):
+            continue
+        item = dict(change)
+        item.setdefault("evidence", [{"excerpt": excerpt[:80], "basis": "explicit"}])
+        item.setdefault("confidence", "observed")
+        item.setdefault("stance", "fact")
+        item.setdefault("sources", [scene_id])
+        changes.append(item)
+    observation = {
+        "id": f"domain/demo/book1/observations/{slug}",
+        "type": "narrative-observation",
+        "work": "domain/demo/book1/work",
+        "scene_id": scene_id,
+        "status": "draft",
+        "scope": worldstate.get("scope"),
+        "prose_ref": f"domain/demo/book1/scenes/{slug}/prose.md",
+        "prose_hash": worldstate.get("prose_hash") or prose_hash(prose),
+        "prior_state": {
+            "authoritative": True,
+            "initial_baseline": "approved",
+            "complete": True,
+            "include_draft": False,
+        },
+        "events": [],
+        "worldstate_changes": changes,
+        "immediate_continuity": [],
+        "new_facts": [],
+        "character_knowledge": [],
+        "reader_revelations": [],
+        "unresolved": [],
+        "conflicts": [],
+        "reconciliations": [],
+        "freshness": "current",
+    }
+    path = root / f"domain/demo/book1/scenes/{slug}/observation.yaml"
+    path.write_text(yaml.safe_dump(observation, sort_keys=False), encoding="utf-8")
+    derived = derive_worldstate(observation, scene_id, root=root)
+    (root / f"domain/demo/book1/scenes/{slug}/worldstate.yaml").write_text(
+        yaml.safe_dump(derived, sort_keys=False),
+        encoding="utf-8",
     )
 
 
@@ -379,6 +456,9 @@ def test_temporal_scope_resolves_before_sidecar_exists() -> None:
         root = Path(tmp)
         _install_fixture(root)
         (root / "domain/demo/book1/scenes/100-start/worldstate.yaml").unlink()
+        observation = root / "domain/demo/book1/scenes/100-start/observation.yaml"
+        if observation.is_file():
+            observation.unlink()
         resolved = resolve_state("domain/demo/book1/scenes/100-start", when="before", root=root)
         assert resolved["scope"] == "book-present"
         assert _entry(resolved, KIMMI, "capabilities", "physical-strength")
@@ -455,6 +535,9 @@ def test_conflicts_gaps_unknowns_and_stale_observations() -> None:
                 sort_keys=False,
             ),
         )
+        _write_observation_from_worldstate(root, "domain/demo/book1/scenes/130-conflict")
+        approve("domain/demo/book1/scenes/130-conflict", reviewer="fixture", root=root)
+        approve("domain/demo/book1/observations/130-conflict", reviewer="fixture", root=root)
         conflicted = resolve_state("domain/demo/book1/scenes/130-conflict", when="after", root=root)
         assert conflicted["conflicts"]
         assert _entry(conflicted, KIMMI, "possessions", "sword")["fact"] == "Kimmi carries a sword."
@@ -464,6 +547,11 @@ def test_conflicts_gaps_unknowns_and_stale_observations() -> None:
         assert isinstance(record, dict)
         record["prose_hash"] = "0" * 64
         start_path.write_text(yaml.safe_dump(record, sort_keys=False), encoding="utf-8")
+        observation_path = root / "domain/demo/book1/scenes/100-start/observation.yaml"
+        observation = load_document(observation_path)
+        assert isinstance(observation, dict)
+        observation["prose_hash"] = "0" * 64
+        observation_path.write_text(yaml.safe_dump(observation, sort_keys=False), encoding="utf-8")
         stale = resolve_state("domain/demo/book1/scenes/110-next", when="before", root=root)
         assert any("stale" in item for item in stale["gaps"])
         assert _entry(stale, KIMMI, "capabilities", "physical-strength")["fact"] == "Kimmi is extraordinarily strong."
@@ -515,6 +603,9 @@ def test_approved_speculation_is_excluded_from_factual_state() -> None:
             }
         )
         path.write_text(yaml.safe_dump(record, sort_keys=False), encoding="utf-8")
+        _write_observation_from_worldstate(root, "domain/demo/book1/scenes/100-start")
+        approve("domain/demo/book1/scenes/100-start", reviewer="fixture", root=root)
+        approve("domain/demo/book1/observations/100-start", reviewer="fixture", root=root)
         resolved = resolve_state("domain/demo/book1/scenes/100-start", when="after", root=root)
         assert _entry(resolved, KIMMI, "capabilities", "aura") is None
         assert any(item.get("stance") == "speculation" for item in resolved["excluded"])
@@ -559,7 +650,10 @@ def test_unkeyed_original_fiction_changes_are_excluded() -> None:
         path.write_text(yaml.safe_dump(record, sort_keys=False), encoding="utf-8")
         resolved = resolve_state("domain/demo/book1/scenes/100-start", when="after", root=root)
         assert not any(str(item.get("key") or "").startswith("legacy-") for item in resolved["entries"])
-        assert any("addressable identity" in item for item in resolved["limitations"])
+        assert any(
+            "independently" in item or "inconsistent" in item or "addressable identity" in item
+            for item in resolved["gaps"] + resolved["limitations"]
+        )
 
 
 def test_duplicate_initial_identities_are_reported() -> None:
@@ -582,6 +676,7 @@ def test_duplicate_initial_identities_are_reported() -> None:
             yaml.safe_dump(initial, sort_keys=False),
             encoding="utf-8",
         )
+        approve("domain/demo/book1/worldstate/initial", reviewer="fixture", root=root)
         resolved = resolve_state("domain/demo/book1/scenes/100-start", when="before", root=root)
         assert any("duplicate identity" in item for item in resolved["conflicts"])
         assert _entry(resolved, KIMMI, "possessions", "sword")["fact"] == "Kimmi carries a sword."
@@ -623,6 +718,9 @@ def test_explicit_scene_order_overrides_filename_order() -> None:
                 sort_keys=False,
             ),
         )
+        _write_observation_from_worldstate(root, "domain/demo/book1/scenes/200-later-name")
+        approve("domain/demo/book1/scenes/200-later-name", reviewer="fixture", root=root)
+        approve("domain/demo/book1/observations/200-later-name", reviewer="fixture", root=root)
         before_start = resolve_state("domain/demo/book1/scenes/100-start", when="before", root=root)
         assert _entry(before_start, KIMMI, "condition", "ready")["fact"] == "Kimmi is ready."
         assert any("conflicts with directory order" in item for item in before_start["conflicts"])
@@ -666,6 +764,11 @@ def test_rejected_and_superseded_state_are_not_active_draft() -> None:
         assert isinstance(record, dict)
         record["status"] = "superseded"
         start_path.write_text(yaml.safe_dump(record, sort_keys=False), encoding="utf-8")
+        observation_path = root / "domain/demo/book1/scenes/100-start/observation.yaml"
+        observation = load_document(observation_path)
+        assert isinstance(observation, dict)
+        observation["status"] = "superseded"
+        observation_path.write_text(yaml.safe_dump(observation, sort_keys=False), encoding="utf-8")
         superseded = resolve_state(
             "domain/demo/book1/scenes/110-next",
             when="before",

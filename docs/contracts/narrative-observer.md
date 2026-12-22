@@ -58,6 +58,14 @@ The observer must:
 
 Ordinary-life prose may establish that Kimmi is carrying another soldier's equipment. It does not, by that fact alone, establish when she took it or that the borrowed equipment was damaged. The observer must preserve that distinction.
 
+If one shield in a column shows damage, do not identify it as a different shield from the one a character carries unless the prose makes that distinction. The damaged shield's identity remains unknown.
+
+An unidentified person does not make an established partnership uncertain. Record no update to that partnership. Preserve uncertainty about the person's identity separately.
+
+An unnamed person's action is an observed event or relationship manifestation. It is not character knowledge of that person's identity unless the prose establishes that knowledge.
+
+Local familiarity belongs to the speakers on the page. Do not generalize it into a standing rule.
+
 ## Prohibitions
 
 - Do not infer explanations that the prose does not establish.
@@ -83,4 +91,6 @@ Proposed records remain draft until the author approves them. Only `stance: fact
 
 ## Approval boundary
 
-Approving prose does not approve extracted consequences. Iteration B stores draft observations only. Full approval and subsequent-scene context integration remain Iteration C.
+Approving prose does not approve extracted consequences. An observation contributes authoritative continuity only after the corresponding prose version and the observation have been explicitly approved. Derived scene worldstate follows the observation and cannot be approved independently.
+
+The observer brief includes relevant established knowledge and prior-state identities. It does not dump unrelated future book developments, and it does not repeat resolved facts already present in prior state.

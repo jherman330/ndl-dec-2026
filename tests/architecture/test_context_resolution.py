@@ -189,7 +189,8 @@ def test_store_and_assemble_projection() -> None:
         assert brief["selection"]["fresh"] is True
         assert "Avernesh is a medieval high-fantasy land" in prompt
         assert "The specific reason the planet caught his attention." in prompt
-        assert "Do not invent a canonical answer" in prompt
+        assert "Do not invent a canonical answer" not in prompt
+        assert "should not yet be explicitly revealed to the reader" in prompt
         inspection = render_inspection(brief)
         assert "classification_mismatches:" in inspection
         assert "does not prove semantic factual accuracy" in inspection

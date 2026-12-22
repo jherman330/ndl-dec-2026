@@ -6,6 +6,7 @@ import argparse
 import sys
 from pathlib import Path
 
+from ndl.approve import ApprovalError, approve, reject
 from ndl.brief import assemble_brief, render_brief, render_inspection
 from ndl.fb2 import chapter_text, read_fb2
 from ndl.inventory import build_inventory, render_inventory
@@ -94,6 +95,16 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="validate against explicitly requested draft prior state",
     )
+
+    approve_cmd = sub.add_parser("approve", help="explicitly approve prose, an observation, or initial worldstate")
+    approve_cmd.add_argument("--id", required=True)
+    approve_cmd.add_argument("--reviewer", required=True)
+    approve_cmd.add_argument("--notes")
+
+    reject_cmd = sub.add_parser("reject", help="explicitly reject prose, an observation, or initial worldstate")
+    reject_cmd.add_argument("--id", required=True)
+    reject_cmd.add_argument("--reviewer", required=True)
+    reject_cmd.add_argument("--notes")
 
     write_prose = sub.add_parser(
         "write-prose",
@@ -193,6 +204,24 @@ def main(argv: list[str] | None = None) -> int:
         print(stored["worldstate_path"])
         print(f"prose_hash: {stored['prose_hash']}")
         print(f"status: {stored['status']}")
+        return 0
+    if args.command == "approve":
+        try:
+            stored = approve(args.id, reviewer=args.reviewer, notes=args.notes)
+        except ApprovalError as exc:
+            raise SystemExit(str(exc)) from exc
+        print(stored["path"])
+        print(f"decision: {stored['decision']}")
+        print(f"kind: {stored['kind']}")
+        return 0
+    if args.command == "reject":
+        try:
+            stored = reject(args.id, reviewer=args.reviewer, notes=args.notes)
+        except ApprovalError as exc:
+            raise SystemExit(str(exc)) from exc
+        print(stored["path"])
+        print(f"decision: {stored['decision']}")
+        print(f"kind: {stored['kind']}")
         return 0
     if args.command == "worldstate":
         try:

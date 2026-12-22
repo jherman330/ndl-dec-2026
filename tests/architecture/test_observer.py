@@ -13,6 +13,7 @@ from jsonschema import Draft202012Validator
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 
+from ndl.approve import approve  # noqa: E402
 from ndl.observe import (  # noqa: E402
     ObservationError,
     assemble_observe_brief,
@@ -117,6 +118,8 @@ def _install_fixture(root: Path, *, initial_status: str = "approved") -> None:
             sort_keys=False,
         ),
     )
+    if initial_status == "approved":
+        approve("domain/demo/book1/worldstate/initial", reviewer="fixture", root=root)
 
 
 def _observation(prose: str = PROSE) -> dict:

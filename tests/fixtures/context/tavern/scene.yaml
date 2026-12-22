@@ -4,6 +4,7 @@ work: domain/anvernish/book1/work
 status: draft
 origin: authored
 order: 110
+temporal_scope: book-present
 literary_intent: >
   TEST FIXTURE ONLY. Not a live scene card. Show Kimmi in her watch tavern
   among the troops, with Kaelin present and her unnamed superior giving an

@@ -53,6 +53,14 @@ Do not assume a condition ended merely because the prose omitted it. Do not assu
 
 Do not promote belief, intention, speculation, or literary imagery into factual worldstate.
 
+Do not treat two objects as distinct unless the prose distinguishes them. If a damaged shield appears and a character carries a shield, the identity of the damaged shield remains unknown unless the page identifies it.
+
+An unidentified person does not make an established relationship uncertain. Record no update to that relationship. Preserve uncertainty about the unidentified person's identity separately.
+
+An action by an unnamed person is an observed event or relationship manifestation. It is not character knowledge of that person's identity unless the prose establishes that knowledge.
+
+Local familiarity belongs to the speakers on the page. Do not generalize a farmer's remark into a standing rule about a character.
+
 Every substantive worldstate change, new fact, unresolved implication, or conflict needs a direct prose excerpt. Evidence existence does not prove the interpretation.
 
 ## Write
@@ -68,6 +76,8 @@ python -m ndl observe-store --scene <scene-id> --observation <temp-file>
 Add `--include-draft` only when the brief was assembled with that flag.
 
 The store command validates schema, identities, evidence excerpts, and prose hash. It writes draft `observation.yaml` and derives draft `worldstate.yaml` from the observation. Do not edit `worldstate.yaml` independently.
+
+To correct a draft observation, store a revised record. The previous current observation is archived under `observations/history/`. Do not regenerate merely to repair a reviewed semantic error.
 
 ## Done
 
