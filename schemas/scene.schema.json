@@ -103,7 +103,8 @@
         "entities": { "type": "array", "items": { "type": "string", "minLength": 1 } },
         "artifacts": { "type": "array", "items": { "type": "string", "minLength": 1 } }
       }
-    }
+    },
+    "temporal_scope": { "type": "string", "minLength": 1 }
   },
   "allOf": [
     {

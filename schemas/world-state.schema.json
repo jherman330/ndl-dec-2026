@@ -3,30 +3,146 @@
   "title": "World state journal entry",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "type", "work", "after", "status", "changes"],
+  "required": ["id", "type", "work", "status"],
   "properties": {
     "id": { "type": "string" },
     "type": { "const": "world-state" },
     "work": { "type": "string" },
+    "kind": { "enum": ["initial", "scene"] },
     "after": { "type": "string" },
-    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
+    "scope": { "type": "string", "minLength": 1 },
+    "prose_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "rejected", "superseded"] },
+    "notes": { "type": "string" },
+    "uncertainties": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
     "changes": {
       "type": "array",
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": ["subject", "fact", "confidence", "stance"],
+      "items": { "$ref": "#/$defs/change" }
+    },
+    "scopes": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/scope" }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "kind": { "const": "initial" } }, "required": ["kind"] },
+      "then": {
+        "required": ["scopes"],
         "properties": {
-          "domain": {
-            "enum": ["characters", "knowledge", "abilities", "locations", "world", "threads"]
-          },
-          "subject": { "type": "string" },
-          "before": { "type": "string", "minLength": 1 },
-          "fact": { "type": "string" },
-          "confidence": { "enum": ["observed", "inferred"] },
-          "stance": { "enum": ["fact", "belief", "intention", "speculation", "contradicted"] },
-          "sources": { "type": "array", "items": { "type": "string" } }
+          "after": false,
+          "changes": false,
+          "scope": false,
+          "prose_hash": false
         }
+      },
+      "else": { "required": ["after", "changes"] }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "scene" } }, "required": ["kind"] },
+      "then": {
+        "properties": { "scopes": false }
+      }
+    },
+    {
+      "if": {
+        "required": ["id", "kind"],
+        "properties": {
+          "id": { "pattern": "^domain/" },
+          "kind": { "const": "initial" }
+        }
+      },
+      "then": { "required": ["kind", "scopes"] }
+    },
+    {
+      "if": {
+        "required": ["id"],
+        "properties": { "id": { "pattern": "^domain/" } }
+      },
+      "then": { "required": ["kind"] }
+    },
+    {
+      "if": {
+        "required": ["id", "kind"],
+        "properties": {
+          "id": { "pattern": "^domain/" },
+          "kind": { "const": "scene" }
+        }
+      },
+      "then": {
+        "required": ["kind", "after", "scope", "prose_hash", "changes"],
+        "properties": {
+          "changes": {
+            "items": {
+              "required": ["id", "subject", "dimension", "key", "fact", "effect", "confidence", "stance", "sources"],
+              "properties": {
+                "sources": { "minItems": 1, "items": { "type": "string", "minLength": 1 } }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "change": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["subject", "fact", "confidence", "stance"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "domain": {
+          "enum": ["characters", "knowledge", "abilities", "locations", "world", "threads"]
+        },
+        "subject": { "type": "string" },
+        "dimension": { "type": "string", "minLength": 1 },
+        "key": { "type": "string", "minLength": 1 },
+        "before": { "type": "string", "minLength": 1 },
+        "fact": { "type": "string" },
+        "presence": { "enum": ["known", "unknown", "absent"] },
+        "effect": { "enum": ["establish", "change", "end", "unknown"] },
+        "duration": { "enum": ["enduring", "temporary", "immediate", "unknown"] },
+        "event": { "type": "string", "minLength": 1 },
+        "status": { "enum": ["proposed", "draft", "reviewed", "approved", "rejected", "superseded"] },
+        "confidence": { "enum": ["observed", "inferred"] },
+        "stance": { "enum": ["fact", "belief", "intention", "speculation", "contradicted"] },
+        "sources": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["subject", "dimension", "key", "fact", "sources"],
+      "properties": {
+        "subject": { "type": "string", "minLength": 1 },
+        "dimension": { "type": "string", "minLength": 1 },
+        "key": { "type": "string", "minLength": 1 },
+        "fact": { "type": "string" },
+        "presence": { "enum": ["known", "unknown", "absent"] },
+        "duration": { "enum": ["enduring", "temporary", "immediate", "unknown"] },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "notes": { "type": "string" }
+      }
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "entries"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "label": { "type": "string" },
+        "entries": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entry" }
+        },
+        "notes": { "type": "string" }
       }
     }
   }

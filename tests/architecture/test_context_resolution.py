@@ -309,7 +309,9 @@ def test_tavern_fixture_exercises_required_context_dimensions() -> None:
         assert "watch tavern" in geography.lower()
         assert "military watch" in politics.lower()
         assert "have not yet chosen each other" in kimmi.lower()
-        assert inventory["worldstate"]["available"] is False
+        assert inventory["worldstate"]["knowledge_complete"] is False
+        if inventory["worldstate"]["available"]:
+            assert inventory["worldstate"]["initial_baseline"] == "approved"
         record = _mock_selection(
             TAVERN,
             root,

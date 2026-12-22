@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import re
 from pathlib import Path
 
@@ -13,6 +14,8 @@ SCENE_FILES = {
     "beats.yaml",
     "heatmap.yaml",
     "heatmap.observed.yaml",
+    "worldstate.yaml",
+    "observation.yaml",
 }
 HISTORICAL_OBSERVED = re.compile(r"^heatmap\.observed\.[A-Za-z0-9._-]+\.yaml$")
 RUN_PREFIX = re.compile(r"^(\d+)-")
@@ -23,7 +26,17 @@ class ResolveError(Exception):
 
 
 def normalize_prose(text: str) -> str:
+    """Normalize prose for hashing and word count.
+
+    Line endings become LF. Leading and trailing whitespace are stripped.
+    Internal spacing and wording are otherwise preserved.
+    """
     return text.replace("\r\n", "\n").replace("\r", "\n").strip()
+
+
+def prose_hash(text: str) -> str:
+    """SHA-256 of normalized prose. Empty prose hashes as the empty string."""
+    return hashlib.sha256(normalize_prose(text).encode("utf-8")).hexdigest()
 
 
 def prose_word_count(text: str) -> int:
@@ -213,6 +226,14 @@ def _scene_centric_candidates(root: Path, identifier: str) -> list[Path]:
         found.extend(_named_scene_files(parent / "scenes", "evaluations", f"{name}.md"))
     elif kind == "runs":
         found.extend(_named_scene_files(parent / "scenes", "runs", f"{name}.yaml"))
+    elif kind == "worldstate":
+        path = parent / "scenes" / name / "worldstate.yaml"
+        if path.is_file() and (path.parent / "scene.yaml").is_file():
+            found.append(path)
+    elif kind == "observations":
+        path = parent / "scenes" / name / "observation.yaml"
+        if path.is_file() and (path.parent / "scene.yaml").is_file():
+            found.append(path)
     return found
 
 
@@ -242,6 +263,10 @@ def _scene_centric_id(path: Path, root: Path) -> str:
         return f"{book_id}/beats/{slug}"
     if path.name == "heatmap.yaml":
         return f"{book_id}/heatmaps/{slug}"
+    if path.name == "worldstate.yaml":
+        return f"{book_id}/worldstate/{slug}"
+    if path.name == "observation.yaml":
+        return f"{book_id}/observations/{slug}"
     if path.name == "heatmap.observed.yaml":
         return f"{book_id}/heatmaps/{slug}-observed"
     if HISTORICAL_OBSERVED.match(path.name):

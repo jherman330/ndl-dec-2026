@@ -1,0 +1,317 @@
+id: domain/anvernish/book1/observations/100-ordinary-life
+type: narrative-observation
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/100-ordinary-life
+status: draft
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/100-ordinary-life/prose.md
+prose_hash: e638716433b5f0b83d3744ece4045f4c4199201cad05de03b5477769abfec293
+prior_state:
+  authoritative: false
+  initial_baseline: draft
+  complete: false
+  include_draft: true
+  as_of: initial
+events:
+- id: farmers-and-cow
+  summary: A farm family on the outskirts of Highmere is trying to get a cow out of a ditch as the light goes long.
+  basis: explicit
+  evidence:
+  - excerpt: The cow was in the ditch again.
+    basis: explicit
+  - excerpt: Beyond the last field the walls of Highmere ran pale and level
+    basis: explicit
+- id: watch-returns
+  summary: The watch comes in along the cart road in a loose, mud-grey column, returning toward Highmere.
+  basis: explicit
+  evidence:
+  - excerpt: That's the watch coming in
+    basis: explicit
+  - excerpt: They were grey to the thighs with dried mud, and there was no grey mud anywhere the woman knew of.
+    basis: explicit
+- id: captain-carries-kit
+  summary: The captain walks with the column carrying her own sword and shield plus a second large shield and a heavy pack identified as the big soldier's kit.
+  basis: explicit
+  evidence:
+  - excerpt: She had a sword at her hip, her own shield on her back, and a second shield, a very large one, slung over the first. A pack that would have made a decent load for a mule hung from one shoulder.
+    basis: explicit
+  - excerpt: She's got the big lad's kit
+    basis: explicit
+- id: tonight-and-wash
+  summary: A soldier says someone will want something from the captain tonight; she puts that off until she washes.
+  basis: explicit
+  evidence:
+  - excerpt: going to want it tonight, Captain. You know they are.
+    basis: explicit
+  - excerpt: Then they can want it while I wash.
+    basis: explicit
+- id: laugh-frees-cow
+  summary: The captain's laugh carries across the field, and the cow stands up out of the ditch.
+  basis: explicit
+  evidence:
+  - excerpt: It was an enormous laugh.
+    basis: explicit
+  - excerpt: the cow, who had been unmoved by the husband, the rope, two counts of three and a lifetime of the old man's advice, pricked both ears and stood up.
+    basis: explicit
+- id: bow-and-steer
+  summary: The captain bows to the fallen farmer, her shields slip, and a fair-haired soldier steers her around a gatepost.
+  basis: explicit
+  evidence:
+  - excerpt: she swept him a low and magnificent bow
+    basis: explicit
+  - excerpt: A fair-haired soldier caught the back of her belt and steered her round it.
+    basis: explicit
+- id: race-to-her-door
+  summary: The captain challenges the column to race to her door and they run toward the walls.
+  basis: explicit
+  evidence:
+  - excerpt: Last one through my door scrubs the pots!
+    basis: explicit
+  - excerpt: a knot of dark moving fast on the pale road toward the walls
+    basis: explicit
+worldstate_changes:
+- id: kimmi-location-current
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  before: Kimmi's exact location at the opening of the book-present scope is not independently locked beyond her Highmere life and the ordinary-life return from patrol.
+  fact: Kimmi is with the watch on the agricultural outskirts, moving toward Highmere.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/100-ordinary-life
+  reused_identity: true
+  evidence:
+  - excerpt: That's the watch coming in
+    basis: explicit
+  - excerpt: There's the captain
+    basis: explicit
+  - excerpt: moving fast on the pale road toward the walls
+    basis: explicit
+- id: kimmi-borrowed-kit
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: borrowed-kit
+  fact: Kimmi is carrying another soldier's large shield and a heavy pack, identified on the page as the big lad's kit.
+  effect: establish
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/100-ordinary-life
+  evidence:
+  - excerpt: a second shield, a very large one, slung over the first. A pack that would have made a decent load for a mule hung from one shoulder.
+    basis: explicit
+  - excerpt: The big one was shouting that she had his pack, that she had his *shield*
+    basis: explicit
+- id: watch-returning
+  subject: the-watch
+  dimension: location
+  key: current
+  fact: The watch is returning toward Highmere along the cart road, grey with dried mud from somewhere the local farmers do not recognize.
+  effect: establish
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/100-ordinary-life
+  evidence:
+  - excerpt: That's the watch coming in
+    basis: explicit
+  - excerpt: They were grey to the thighs with dried mud, and there was no grey mud anywhere the woman knew of.
+    basis: explicit
+  - excerpt: toward the walls
+    basis: explicit
+immediate_continuity:
+- id: running-to-her-door
+  summary: The watch is running toward Highmere and the captain's door; the last one through is to scrub the pots.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: Last one through my door scrubs the pots!
+    basis: explicit
+  - excerpt: broke into a shambling, clattering run
+    basis: explicit
+- id: borrowed-kit-still-carried
+  summary: At the scene boundary Kimmi is still carrying the big soldier's pack and shield.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: hitched the pack higher
+    basis: explicit
+  - excerpt: she had his pack, that she had his *shield*
+    basis: explicit
+- id: wash-before-tonight
+  summary: Someone is expected to want something from the captain tonight; she has deferred it until she washes.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: going to want it tonight, Captain. You know they are.
+    basis: explicit
+  - excerpt: Then they can want it while I wash.
+    basis: explicit
+- id: patrol-wear
+  summary: The returning watch is travel-worn; one shield shows torn paint, one man has a rag on his forearm, and one walks barefoot with boots around his neck.
+  duration: temporary
+  subject: the-watch
+  evidence:
+  - excerpt: One shield showed pale new wood where something had torn through the paint. One man had a rag knotted round his forearm. Another walked barefoot, his boots hung about his neck by the laces
+    basis: explicit
+new_facts:
+- id: captain-habit-of-carrying-kit
+  statement: A local farmer says the captain is always carrying somebody's kit. That is the farmer's observation, not yet a confirmed standing rule.
+  basis: inferred
+  proposed_destination: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: She's always got somebody's.
+    basis: explicit
+- id: highmere-visible-from-fields
+  statement: From these outskirts the walls of Highmere and the towers of Crownspire are visible.
+  basis: explicit
+  proposed_destination: domain/anvernish/world/geography
+  evidence:
+  - excerpt: Beyond the last field the walls of Highmere ran pale and level, and above them rose the towers of Crownspire
+    basis: explicit
+character_knowledge:
+- id: captain-knows-tonight
+  character: domain/anvernish/world/bios/kimmi
+  claim: The captain knows that someone will want something from her tonight.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: going to want it tonight, Captain. You know they are.
+    basis: explicit
+  - excerpt: Then they can want it while I wash.
+    basis: explicit
+- id: fair-haired-soldier-assists
+  character: domain/anvernish/world/bios/kimmi
+  claim: A fair-haired soldier steers the captain without her looking to see whose hand it is, and she accepts the steering.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: A fair-haired soldier caught the back of her belt and steered her round it. She didn't look to see whose hand it was. She only leaned her weight into it
+    basis: explicit
+reader_revelations:
+- id: ordinary-life-after-opening
+  statement: After the opening, the reader is shown ordinary farm trouble on the outskirts of Highmere.
+  basis: explicit
+  evidence:
+  - excerpt: The cow was in the ditch again.
+    basis: explicit
+- id: captain-returns-with-watch
+  statement: The reader sees the watch returning, with a small captain who carries extra kit and leads by banter.
+  basis: explicit
+  evidence:
+  - excerpt: You couldn't miss her, though she was nearly the smallest of them.
+    basis: explicit
+  - excerpt: She's got the big lad's kit
+    basis: explicit
+- id: patrol-has-been-elsewhere
+  statement: The reader can infer that the patrol has been somewhere unlike these fields, from the unfamiliar grey mud and the worn gear.
+  basis: inferred
+  evidence:
+  - excerpt: there was no grey mud anywhere the woman knew of
+    basis: explicit
+  - excerpt: One shield showed pale new wood where something had torn through the paint.
+    basis: explicit
+unresolved:
+- id: patrol-work
+  question: What the patrol has been doing is not established.
+  evidence:
+  - excerpt: They were grey to the thighs with dried mud, and there was no grey mud anywhere the woman knew of.
+    basis: unresolved
+- id: tonight-demand
+  question: What someone will want from the captain tonight is not established.
+  evidence:
+  - excerpt: going to want it tonight, Captain. You know they are.
+    basis: unresolved
+- id: when-kit-taken
+  question: When the captain took the big soldier's pack and shield is not established.
+  evidence:
+  - excerpt: She's got the big lad's kit
+    basis: unresolved
+- id: borrowed-kit-damage
+  question: The prose does not establish that the borrowed shield or pack was damaged. A different shield in the column shows torn paint.
+  evidence:
+  - excerpt: One shield showed pale new wood where something had torn through the paint.
+    basis: unresolved
+  - excerpt: a second shield, a very large one, slung over the first
+    basis: unresolved
+- id: fair-haired-identity
+  question: The fair-haired soldier is not named. The page does not establish that he is Kaelin.
+  evidence:
+  - excerpt: A fair-haired soldier caught the back of her belt and steered her round it.
+    basis: unresolved
+- id: forearm-injury
+  question: Whether the rag on one man's forearm marks a serious injury is not established.
+  evidence:
+  - excerpt: One man had a rag knotted round his forearm.
+    basis: unresolved
+- id: what-waits-in-highmere
+  question: What waits for them in Highmere is not established.
+  evidence:
+  - excerpt: moving fast on the pale road toward the walls
+    basis: unresolved
+conflicts: []
+reconciliations:
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  disposition: changed
+  notes: The unknown opening location is replaced by the observed return toward Highmere.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: sword
+  disposition: remains
+  notes: She still has a sword at her hip.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: shield
+  disposition: remains
+  notes: She still carries her own shield, with a second shield over it.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: role
+  key: watch-captain
+  disposition: remains
+  notes: The farmers and soldiers treat her as captain.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: role
+  key: tavern-owner
+  disposition: remains
+  notes: She calls the destination her door and sets a pot-scrubbing forfeit.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: affiliation
+  key: watch
+  disposition: remains
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: capabilities
+  key: physical-strength
+  disposition: no_recorded_update
+  notes: Carrying a mule-weight pack without noticing it is consistent with established strength and does not change the recorded condition.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-partnership
+  disposition: uncertain
+  notes: A fair-haired soldier steers her, but the page does not name him.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: affiliation
+  key: watch
+  disposition: no_recorded_update
+  notes: Kaelin is not named in this scene.
+- subject: domain/anvernish/world/bios/monsters/nhaleth
+  dimension: prison
+  key: cage
+  disposition: no_recorded_update
+- subject: domain/anvernish/world/world
+  dimension: ecology
+  key: flight-of-life
+  disposition: no_recorded_update
+notes: 'Draft observation for author review. Prior state was inspected with --include-draft and is not authoritative. The captain is identified with Kimmi from role, command, and scene context; the prose itself uses captain, not her name. No observation is approved.
+
+  '
+freshness: current

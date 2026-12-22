@@ -4,6 +4,7 @@ work: domain/anvernish/book1/work
 status: draft
 origin: authored
 order: 100
+temporal_scope: book-present
 literary_intent: >
   Cut hard from the cold open into ordinary life, with no bridge
   and no look back at the primordial scene. Ground the reader in

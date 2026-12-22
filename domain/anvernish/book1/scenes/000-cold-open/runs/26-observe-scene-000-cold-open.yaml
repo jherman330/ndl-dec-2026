@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/26-observe-scene-000-cold-open
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/000-cold-open
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/000-cold-open
+  - domain/anvernish/book1/worldstate/initial
+outputs:
+  - domain/anvernish/book1/observations/000-cold-open
+  - domain/anvernish/book1/worldstate/000-cold-open
+prompt: Observer brief assembled with --include-draft because initial worldstate is unapproved. Primordial scope used. Observation stored as draft. Worldstate derived from the observation. Prose was not revised.
+next_action: Author review of the cold-open observation. Do not approve until the author asks.

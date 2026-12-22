@@ -1,0 +1,241 @@
+id: domain/anvernish/book1/observations/000-cold-open
+type: narrative-observation
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/000-cold-open
+status: draft
+scope: primordial
+prose_ref: domain/anvernish/book1/scenes/000-cold-open/prose.md
+prose_hash: d17ed1683d3a396b042f762f637fa9971baf62570dbc97ca51de2bfb8012cd8f
+prior_state:
+  authoritative: false
+  initial_baseline: draft
+  complete: false
+  include_draft: true
+  as_of: initial
+events:
+- id: being-travels
+  summary: A vast being moves through emerging realities and does not stop to learn what they become.
+  basis: explicit
+  evidence:
+  - excerpt: He existed before time and space knew which direction to go.
+    basis: explicit
+  - excerpt: He did not stop to learn what any of it became.
+    basis: explicit
+- id: stops-at-stone
+  summary: He stops at a barren stone hanging alone in empty dark and looks over both sides of it.
+  basis: explicit
+  evidence:
+  - excerpt: Then there was a stone.
+    basis: explicit
+  - excerpt: At this one, he stopped.
+    basis: explicit
+  - excerpt: Nothing grew there. Nothing crawled or flowed or stirred.
+    basis: explicit
+- id: breath-becomes-fire
+  summary: He breathes out; the plume gathers, tightens, and bursts into flame near the stone.
+  basis: explicit
+  evidence:
+  - excerpt: He breathed out.
+    basis: explicit
+  - excerpt: until it could be crushed no closer and burst into flame.
+    basis: explicit
+- id: fire-lights-stone
+  summary: Gold light strikes the stone, shadows appear, and frozen matter in the cracks begins to loosen.
+  basis: explicit
+  evidence:
+  - excerpt: Gold struck the stone.
+    basis: explicit
+  - excerpt: Deep in the cracks, things that had been frozen since the stone was made began to tick, and loosen, and lift in thin white wisps.
+    basis: explicit
+- id: path-bends
+  summary: The stone's path bends toward the fire, and he watches it go once around.
+  basis: explicit
+  evidence:
+  - excerpt: Then its path bent, ever so slightly, toward the fire, and went on bending.
+    basis: explicit
+  - excerpt: He watched it go once around.
+    basis: explicit
+- id: being-leaves
+  summary: He leaves without looking back; on the stone, the shadows have begun to move.
+  basis: explicit
+  evidence:
+  - excerpt: he moved into them without looking back.
+    basis: explicit
+  - excerpt: Behind him, on the little stone, the shadows had begun to move.
+    basis: explicit
+worldstate_changes:
+- id: sun-fire-present
+  subject: domain/anvernish/world/world
+  dimension: cosmology
+  key: sun
+  before: The barren planet has not yet received the fire that will become its sun.
+  fact: A gathered fire now burns near the barren stone and lights it.
+  effect: change
+  duration: enduring
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/000-cold-open
+  reused_identity: true
+  evidence:
+  - excerpt: until it could be crushed no closer and burst into flame.
+    basis: explicit
+  - excerpt: Gold struck the stone.
+    basis: explicit
+- id: barren-planet-lit
+  subject: domain/anvernish/world/world
+  dimension: condition
+  key: barren-planet
+  before: The planet that catches the being's attention is barren.
+  fact: The stone remains a barren rock of cliffs and cracked plains, now lit by the nearby fire, with frozen matter in the cracks beginning to loosen.
+  effect: change
+  duration: enduring
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/000-cold-open
+  reused_identity: true
+  evidence:
+  - excerpt: Nothing grew there. Nothing crawled or flowed or stirred.
+    basis: explicit
+  - excerpt: Gold struck the stone.
+    basis: explicit
+  - excerpt: Deep in the cracks, things that had been frozen since the stone was made began to tick, and loosen, and lift in thin white wisps.
+    basis: explicit
+- id: stone-orbit
+  subject: domain/anvernish/world/world
+  dimension: cosmology
+  key: path
+  fact: The stone's path has begun to bend around the nearby fire, and it has gone once around.
+  effect: establish
+  duration: enduring
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/000-cold-open
+  evidence:
+  - excerpt: Then its path bent, ever so slightly, toward the fire, and went on bending.
+    basis: explicit
+  - excerpt: He watched it go once around.
+    basis: explicit
+- id: dragon-location
+  subject: the-dragon
+  dimension: location
+  key: current
+  fact: The being has left the stone and moved on into further unfinished realities.
+  effect: establish
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/000-cold-open
+  evidence:
+  - excerpt: He drew his eye away, and distance came hurrying once more to fill the place where he had been.
+    basis: explicit
+  - excerpt: he moved into them without looking back.
+    basis: explicit
+immediate_continuity:
+- id: fire-remains
+  summary: The fire remains near the stone after the being leaves.
+  duration: immediate
+  subject: domain/anvernish/world/world
+  evidence:
+  - excerpt: Gold struck the stone.
+    basis: explicit
+  - excerpt: Behind him, on the little stone, the shadows had begun to move.
+    basis: explicit
+- id: being-gone
+  summary: The being is no longer lingering at the stone.
+  duration: immediate
+  subject: the-dragon
+  evidence:
+  - excerpt: he moved into them without looking back.
+    basis: explicit
+new_facts:
+- id: breath-can-become-fire
+  statement: In this scene the being's breath gathers and becomes a fire that lights the stone. The page does not establish this as a permanent cosmological rule.
+  basis: explicit
+  proposed_destination: domain/anvernish/world/world
+  evidence:
+  - excerpt: It left him as a pale plume and crossed the dark, passing well clear of the stone, and there it slowed and began to gather.
+    basis: explicit
+  - excerpt: burst into flame.
+    basis: explicit
+character_knowledge: []
+reader_revelations:
+- id: being-exists
+  statement: The reader meets a vast being who exists before ordered time and space and travels through unfinished realities.
+  basis: explicit
+  evidence:
+  - excerpt: He existed before time and space knew which direction to go.
+    basis: explicit
+- id: stone-and-fire
+  statement: The reader sees the being stop at a barren stone, make a fire, and watch the stone begin to circle it.
+  basis: explicit
+  evidence:
+  - excerpt: At this one, he stopped.
+    basis: explicit
+  - excerpt: He watched it go once around.
+    basis: explicit
+- id: fire-may-be-sun
+  statement: The reader may infer that the fire will become the stone's sun. The page shows fire, light, and a bending path; it does not name the fire as a sun.
+  basis: inferred
+  evidence:
+  - excerpt: Gold struck the stone.
+    basis: explicit
+  - excerpt: Then its path bent, ever so slightly, toward the fire, and went on bending.
+    basis: inferred
+unresolved:
+- id: why-this-stone
+  question: Why this stone held his attention is not established.
+  evidence:
+  - excerpt: At this one, he stopped.
+    basis: unresolved
+  - excerpt: What might a thing like that do, if it were given a little time?
+    basis: unresolved
+- id: what-stone-becomes
+  question: What the stone will become is not established.
+  evidence:
+  - excerpt: Nothing much had happened yet.
+    basis: unresolved
+  - excerpt: Behind him, on the little stone, the shadows had begun to move.
+    basis: unresolved
+- id: being-identity-on-page
+  question: The page does not name the being as a dragon or as a god. Those classifications remain outside what this prose explicitly reveals.
+  evidence:
+  - excerpt: Had there been eyes to watch him go by, they would have seen an edge. A curve. A vast ridged shining
+    basis: unresolved
+- id: earlier-realities
+  question: What became of the earlier realities he passed through is not established.
+  evidence:
+  - excerpt: He did not stop to learn what any of it became.
+    basis: unresolved
+conflicts: []
+reconciliations:
+- subject: domain/anvernish/world/world
+  dimension: condition
+  key: barren-planet
+  disposition: changed
+  notes: The stone is still barren rock, but it is no longer unlit and wholly frozen in the cracks.
+- subject: domain/anvernish/world/world
+  dimension: cosmology
+  key: sun
+  disposition: changed
+  notes: The previously absent fire is now present and lighting the stone. The prose does not name it a sun.
+- subject: the-dragon
+  dimension: existence
+  key: present
+  disposition: remains
+- subject: the-dragon
+  dimension: identity
+  key: dragon-entity
+  disposition: no_recorded_update
+  notes: The prose does not contradict the established dragon-entity identity and does not settle whether god is an accurate classification.
+notes: 'Draft observation for author review. Prior state was inspected with --include-draft and is not authoritative. Literary imagery from the earlier realities is not formalized as permanent world rules. Withheld names and classifications are not treated as explicit reader revelations. No observation is approved.
+
+  '
+freshness: current

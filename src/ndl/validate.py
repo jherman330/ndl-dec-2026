@@ -42,6 +42,7 @@ SCHEMA_FOR_TYPE = {
     "run": "run.schema.json",
     "progress": "progress.schema.json",
     "context-selection": "context-selection.schema.json",
+    "narrative-observation": "narrative-observation.schema.json",
 }
 
 ROOTS = ("references", "domain", "patterns")
@@ -127,7 +128,7 @@ def validate_repo(root: Path | None = None) -> list[str]:
             errors.extend(_outline_errors(_rel(path, root), loaded))
         if doc_type == "spine":
             errors.extend(_spine_errors(_rel(path, root), loaded))
-    errors.extend(_reference_errors(documents))
+    errors.extend(_reference_errors(documents, root))
     errors.extend(_coverage_errors(documents))
     errors.extend(_run_number_errors(root))
     return errors
@@ -252,7 +253,7 @@ def _outline_errors(label: str, doc: dict) -> list[str]:
     return errors
 
 
-def _reference_errors(documents: dict[str, dict]) -> list[str]:
+def _reference_errors(documents: dict[str, dict], root: Path) -> list[str]:
     errors = []
     for identifier, doc in documents.items():
         work = doc.get("work")
@@ -271,7 +272,9 @@ def _reference_errors(documents: dict[str, dict]) -> list[str]:
         if doc.get("type") == "beats":
             errors.extend(_beats_reference_errors(identifier, doc, documents))
         if doc.get("type") == "world-state":
-            errors.extend(_world_state_errors(identifier, doc, documents))
+            errors.extend(_world_state_errors(identifier, doc, documents, root))
+        if doc.get("type") == "narrative-observation":
+            errors.extend(_observation_errors(identifier, doc, documents, root))
         if doc.get("type") == "relationship":
             errors.extend(_relationship_errors(identifier, doc, documents))
         errors.extend(_claim_ref_errors(identifier, doc, documents))
@@ -314,11 +317,81 @@ def _beats_reference_errors(identifier: str, doc: dict, documents: dict[str, dic
     return errors
 
 
-def _world_state_errors(identifier: str, doc: dict, documents: dict[str, dict]) -> list[str]:
+def _world_state_errors(identifier: str, doc: dict, documents: dict[str, dict], root: Path) -> list[str]:
+    from ndl.worldstate import canonical_subject
+
+    errors: list[str] = []
+    kind = doc.get("kind") or "scene"
+    work = doc.get("work")
+    if isinstance(work, str) and work not in documents:
+        errors.append(f"{identifier}: work {work} does not resolve")
+    if kind == "initial":
+        if doc.get("after") or doc.get("changes") or doc.get("scope") or doc.get("prose_hash"):
+            errors.append(f"{identifier}: initial worldstate cannot carry scene-level fields")
+        scopes = doc.get("scopes")
+        if not isinstance(scopes, list):
+            errors.append(f"{identifier}: initial worldstate requires scopes")
+        else:
+            seen: set[str] = set()
+            for index, scope in enumerate(scopes):
+                if not isinstance(scope, dict):
+                    continue
+                scope_id = scope.get("id")
+                if isinstance(scope_id, str):
+                    if scope_id in seen:
+                        errors.append(f"{identifier}: duplicate scope {scope_id}")
+                    seen.add(scope_id)
+                seen_identities: set[tuple[str, str, str]] = set()
+                for entry_index, entry in enumerate(scope.get("entries") or []):
+                    if not isinstance(entry, dict):
+                        continue
+                    if not entry.get("key") or not entry.get("dimension") or not entry.get("subject"):
+                        errors.append(
+                            f"{identifier}: scopes/{index}/entries/{entry_index}: keyed state entries need subject, dimension, and key"
+                        )
+                        continue
+                    subject = str(entry.get("subject"))
+                    if identifier.startswith("domain/"):
+                        canonical, error = canonical_subject(subject, work=str(work or ""), root=root)
+                        if error:
+                            errors.append(
+                                f"{identifier}: scopes/{index}/entries/{entry_index}: {error}"
+                            )
+                        elif canonical:
+                            subject = canonical
+                    identity = (subject, str(entry.get("dimension")), str(entry.get("key")))
+                    if identity in seen_identities:
+                        errors.append(
+                            f"{identifier}: scopes/{index}: duplicate state identity {identity}"
+                        )
+                    seen_identities.add(identity)
+        return errors
+
+    if doc.get("scopes"):
+        errors.append(f"{identifier}: scene worldstate cannot carry initial scopes")
     after = doc.get("after")
     if not isinstance(after, str) or documents.get(after, {}).get("type") != "scene":
         return [f"{identifier}: after {after} is not a scene"]
-    errors = []
+    scene = documents.get(after) or {}
+    if isinstance(work, str) and isinstance(scene.get("work"), str) and work != scene.get("work"):
+        errors.append(f"{identifier}: work {work} does not match scene work {scene.get('work')}")
+    scene_scope = scene.get("temporal_scope")
+    declared_scope = doc.get("scope")
+    if isinstance(scene_scope, str) and isinstance(declared_scope, str) and scene_scope != declared_scope:
+        errors.append(
+            f"{identifier}: scope {declared_scope} conflicts with scene temporal_scope {scene_scope}"
+        )
+    if identifier.startswith("domain/"):
+        expected_after = identifier.replace("/worldstate/", "/scenes/")
+        if after != expected_after:
+            errors.append(f"{identifier}: after {after} does not match scene {expected_after}")
+        if not isinstance(scene_scope, str) or not scene_scope:
+            errors.append(f"{identifier}: scene {after} has no temporal_scope")
+        if not declared_scope:
+            errors.append(f"{identifier}: original-fiction scene worldstate requires scope")
+        if not doc.get("prose_hash"):
+            errors.append(f"{identifier}: scene worldstate requires prose_hash")
+    seen_change_ids: set[str] = set()
     for index, change in enumerate(doc.get("changes") or []):
         if not isinstance(change, dict):
             continue
@@ -326,6 +399,64 @@ def _world_state_errors(identifier: str, doc: dict, documents: dict[str, dict]) 
         fact = change.get("fact")
         if isinstance(before, str) and isinstance(fact, str) and before.strip() == fact.strip():
             errors.append(f"{identifier}: changes/{index}: before and fact are the same state")
+        if identifier.startswith("domain/"):
+            if not change.get("id"):
+                errors.append(f"{identifier}: changes/{index}: original-fiction changes need id")
+            elif str(change.get("id")) in seen_change_ids:
+                errors.append(f"{identifier}: changes/{index}: duplicate change id {change.get('id')}")
+            else:
+                seen_change_ids.add(str(change.get("id")))
+            if not change.get("dimension") or not change.get("key") or not change.get("subject"):
+                errors.append(
+                    f"{identifier}: changes/{index}: original-fiction changes need subject, dimension, and key"
+                )
+            if not change.get("effect"):
+                errors.append(f"{identifier}: changes/{index}: original-fiction changes need effect")
+            sources = change.get("sources")
+            if not isinstance(sources, list) or not sources:
+                errors.append(f"{identifier}: changes/{index}: original-fiction changes need provenance")
+            subject = change.get("subject")
+            if isinstance(subject, str):
+                _canonical, error = canonical_subject(subject, work=str(work or ""), root=root)
+                if error:
+                    errors.append(f"{identifier}: changes/{index}: {error}")
+    return errors
+
+
+def _observation_errors(identifier: str, doc: dict, documents: dict[str, dict], root: Path) -> list[str]:
+    from ndl.observe import derive_worldstate, validate_observation
+
+    errors: list[str] = []
+    scene_id = doc.get("scene_id")
+    if not isinstance(scene_id, str) or documents.get(scene_id, {}).get("type") != "scene":
+        errors.append(f"{identifier}: scene_id {scene_id} is not a scene")
+        return errors
+    historical = doc.get("status") == "superseded" or doc.get("freshness") == "historical"
+    include_draft = bool((doc.get("prior_state") or {}).get("include_draft"))
+    if historical:
+        return errors
+    errors.extend(
+        f"{identifier}: {error}"
+        for error in validate_observation(
+            doc,
+            scene_id,
+            root=root,
+            include_draft=include_draft,
+            require_current_hash=True,
+        )
+    )
+    worldstate_id = scene_id.replace("/scenes/", "/worldstate/")
+    worldstate = documents.get(worldstate_id)
+    if isinstance(worldstate, dict):
+        derived = derive_worldstate(doc, scene_id, root=root)
+        if worldstate.get("prose_hash") != derived.get("prose_hash"):
+            errors.append(f"{identifier}: derived worldstate prose_hash does not match the observation")
+        observed_ids = [item.get("id") for item in doc.get("worldstate_changes") or [] if isinstance(item, dict)]
+        stored_ids = [item.get("id") for item in worldstate.get("changes") or [] if isinstance(item, dict)]
+        if observed_ids != stored_ids:
+            errors.append(
+                f"{identifier}: worldstate.yaml must be derived from this observation and not edited independently"
+            )
     return errors
 
 
@@ -623,9 +754,11 @@ def _scene_directory_errors(scene_dir: Path, root: Path) -> list[str]:
         "beats.yaml",
         "heatmap.yaml",
         "heatmap.observed.yaml",
+        "worldstate.yaml",
+        "observation.yaml",
     }
     for path in scene_dir.iterdir():
-        if path.name in {"evaluations", "runs", "context"} and path.is_dir():
+        if path.name in {"evaluations", "runs", "context", "observations"} and path.is_dir():
             continue
         if path.is_file() and (path.name in allowed_files or path.name.startswith("heatmap.observed.")):
             continue

@@ -3,6 +3,7 @@ type: scene
 work: domain/anvernish/book1/work
 status: draft
 origin: authored
+temporal_scope: primordial
 literary_intent: >
   Evoke wonder at the incomprehensible scale of primordial
   existence. Depict a primordial dragon god traveling through

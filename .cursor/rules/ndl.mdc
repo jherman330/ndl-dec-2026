@@ -18,3 +18,5 @@ Do not edit an approved body without setting `status` back to `draft` and listin
 `ndl outline` and `ndl index` outputs are generated. Do not hand-edit them.
 
 When writing Anvernish prose, follow `domain/anvernish/voice.md`. The novelist receives the assembled creative prompt from `python -m ndl brief`. Persistence, validation, evaluation, and context selection stay outside that prompt. `ndl brief` stays deterministic and uses only a current valid selection record.
+
+Worldstate describes current condition. Persistent fictional knowledge describes the world. Draft worldstate is not authoritative continuity. Inspect resolved state with `python -m ndl worldstate --scene <scene-id>`.

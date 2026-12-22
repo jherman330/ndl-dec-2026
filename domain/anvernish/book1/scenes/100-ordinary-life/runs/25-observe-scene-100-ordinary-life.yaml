@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/25-observe-scene-100-ordinary-life
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/100-ordinary-life
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/100-ordinary-life
+  - domain/anvernish/book1/worldstate/initial
+outputs:
+  - domain/anvernish/book1/observations/100-ordinary-life
+  - domain/anvernish/book1/worldstate/100-ordinary-life
+prompt: Observer brief assembled with --include-draft because initial worldstate is unapproved. Draft prior state was labeled non-authoritative. Observation stored as draft. Worldstate derived from the observation. Prose was not revised.
+next_action: Author review of the ordinary-life observation. Do not approve until the author asks.

@@ -1,0 +1,270 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Narrative observation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "work",
+    "scene_id",
+    "status",
+    "scope",
+    "prose_ref",
+    "prose_hash",
+    "prior_state",
+    "events",
+    "worldstate_changes",
+    "immediate_continuity",
+    "new_facts",
+    "character_knowledge",
+    "reader_revelations",
+    "unresolved",
+    "conflicts",
+    "reconciliations"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "narrative-observation" },
+    "work": { "type": "string" },
+    "scene_id": { "type": "string" },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "rejected", "superseded"] },
+    "freshness": { "enum": ["current", "historical", "stale"] },
+    "scope": { "type": "string", "minLength": 1 },
+    "prose_ref": { "type": "string" },
+    "prose_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "prior_state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["authoritative", "initial_baseline", "complete", "include_draft"],
+      "properties": {
+        "authoritative": { "type": "boolean" },
+        "initial_baseline": { "type": ["string", "null"] },
+        "complete": { "type": "boolean" },
+        "include_draft": { "type": "boolean" },
+        "as_of": { "type": ["string", "null"] }
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/event" }
+    },
+    "worldstate_changes": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/change" }
+    },
+    "immediate_continuity": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/continuity" }
+    },
+    "new_facts": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/fact" }
+    },
+    "character_knowledge": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/knowledge" }
+    },
+    "reader_revelations": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/revelation" }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/unresolved" }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/conflict" }
+    },
+    "reconciliations": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/reconciliation" }
+    },
+    "notes": { "type": "string" }
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["excerpt", "basis"],
+      "properties": {
+        "excerpt": { "type": "string", "minLength": 1 },
+        "locator": { "type": "string", "minLength": 1 },
+        "basis": { "enum": ["explicit", "inferred", "unresolved"] }
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "summary", "basis", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "summary": { "type": "string", "minLength": 1 },
+        "basis": { "enum": ["explicit", "inferred"] },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/evidence" }
+        }
+      }
+    },
+    "change": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "subject",
+        "dimension",
+        "key",
+        "fact",
+        "effect",
+        "confidence",
+        "stance",
+        "sources",
+        "evidence"
+      ],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "subject": { "type": "string", "minLength": 1 },
+        "dimension": { "type": "string", "minLength": 1 },
+        "key": { "type": "string", "minLength": 1 },
+        "before": { "type": "string", "minLength": 1 },
+        "fact": { "type": "string", "minLength": 1 },
+        "presence": { "enum": ["known", "unknown", "absent"] },
+        "effect": { "enum": ["establish", "change", "end", "unknown"] },
+        "duration": { "enum": ["enduring", "temporary", "immediate", "unknown"] },
+        "event": { "type": "string", "minLength": 1 },
+        "status": { "enum": ["proposed", "draft", "reviewed", "approved", "rejected", "superseded"] },
+        "confidence": { "enum": ["observed", "inferred"] },
+        "stance": { "enum": ["fact", "belief", "intention", "speculation", "contradicted"] },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/evidence" }
+        },
+        "reused_identity": { "type": "boolean" }
+      }
+    },
+    "continuity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "summary", "duration", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "summary": { "type": "string", "minLength": 1 },
+        "duration": { "enum": ["temporary", "immediate", "unknown"] },
+        "subject": { "type": "string" },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/evidence" }
+        }
+      }
+    },
+    "fact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "statement", "basis", "proposed_destination", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "statement": { "type": "string", "minLength": 1 },
+        "basis": { "enum": ["explicit", "inferred"] },
+        "proposed_destination": { "type": "string", "minLength": 1 },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/evidence" }
+        }
+      }
+    },
+    "knowledge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "character", "claim", "stance", "basis", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "character": { "type": "string", "minLength": 1 },
+        "claim": { "type": "string", "minLength": 1 },
+        "stance": { "enum": ["belief", "intention", "knowledge", "inference"] },
+        "basis": { "enum": ["explicit", "inferred"] },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/evidence" }
+        }
+      }
+    },
+    "revelation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "statement", "basis", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "statement": { "type": "string", "minLength": 1 },
+        "basis": { "enum": ["explicit", "inferred"] },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/evidence" }
+        }
+      }
+    },
+    "unresolved": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "question", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "question": { "type": "string", "minLength": 1 },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/evidence" }
+        }
+      }
+    },
+    "conflict": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "summary", "against", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "summary": { "type": "string", "minLength": 1 },
+        "against": {
+          "enum": [
+            "fictional_knowledge",
+            "prior_worldstate",
+            "character_capability",
+            "narrative_constraint",
+            "continuity_condition"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/evidence" }
+        }
+      }
+    },
+    "reconciliation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["subject", "dimension", "key", "disposition"],
+      "properties": {
+        "subject": { "type": "string", "minLength": 1 },
+        "dimension": { "type": "string", "minLength": 1 },
+        "key": { "type": "string", "minLength": 1 },
+        "disposition": {
+          "enum": ["remains", "changed", "ended", "unknown", "no_recorded_update", "uncertain"]
+        },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

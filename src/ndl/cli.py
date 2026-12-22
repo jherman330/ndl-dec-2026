@@ -9,6 +9,7 @@ from pathlib import Path
 from ndl.brief import assemble_brief, render_brief, render_inspection
 from ndl.fb2 import chapter_text, read_fb2
 from ndl.inventory import build_inventory, render_inventory
+from ndl.observe import ObservationError, assemble_observe_brief, render_observe_brief, store_observation
 from ndl.migrate_scene_layout import migrate_scene_layout
 from ndl.migrate_separation import migrate_repo
 from ndl.outline import build_outline
@@ -17,6 +18,7 @@ from ndl.repo import load_yaml, repo_root
 from ndl.resolve import ResolveError, prose_path, render_resolve
 from ndl.selection import SelectionError, store_selection
 from ndl.validate import validate_repo, write_index
+from ndl.worldstate import render_worldstate, resolve_state
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -56,6 +58,42 @@ def main(argv: list[str] | None = None) -> int:
     )
     select.add_argument("--scene", required=True)
     select.add_argument("--selection", type=Path, required=True, help="YAML selection and projection record")
+
+    worldstate = sub.add_parser(
+        "worldstate",
+        help="inspect resolved worldstate at a scene position",
+    )
+    worldstate.add_argument("--scene", required=True)
+    worldstate.add_argument("--when", choices=("before", "after"), default="before")
+    worldstate.add_argument("--entity", help="optional subject id filter")
+    worldstate.add_argument(
+        "--include-draft",
+        action="store_true",
+        help="include unapproved draft state for inspection; not authoritative",
+    )
+
+    observe_brief = sub.add_parser(
+        "observe-brief",
+        help="print the deterministic Narrative Observer brief for one scene",
+    )
+    observe_brief.add_argument("--scene", required=True)
+    observe_brief.add_argument(
+        "--include-draft",
+        action="store_true",
+        help="include unapproved draft prior state for development inspection; not authoritative",
+    )
+
+    observe_store = sub.add_parser(
+        "observe-store",
+        help="validate and store a draft narrative observation",
+    )
+    observe_store.add_argument("--scene", required=True)
+    observe_store.add_argument("--observation", type=Path, required=True)
+    observe_store.add_argument(
+        "--include-draft",
+        action="store_true",
+        help="validate against explicitly requested draft prior state",
+    )
 
     write_prose = sub.add_parser(
         "write-prose",
@@ -126,6 +164,48 @@ def main(argv: list[str] | None = None) -> int:
         print(stored["path"])
         print(f"input_hash: {stored['input_hash']}")
         print(f"freshness: {stored['freshness']}")
+        return 0
+    if args.command == "observe-brief":
+        try:
+            brief = assemble_observe_brief(
+                args.scene,
+                root=repo_root(),
+                include_draft=args.include_draft,
+            )
+        except Exception as exc:
+            raise SystemExit(str(exc)) from exc
+        sys.stdout.write(render_observe_brief(brief))
+        return 0
+    if args.command == "observe-store":
+        loaded = load_yaml(args.observation)
+        if not isinstance(loaded, dict):
+            raise SystemExit("observation file must be a YAML mapping")
+        try:
+            stored = store_observation(
+                args.scene,
+                loaded,
+                root=repo_root(),
+                include_draft=args.include_draft,
+            )
+        except ObservationError as exc:
+            raise SystemExit(str(exc)) from exc
+        print(stored["path"])
+        print(stored["worldstate_path"])
+        print(f"prose_hash: {stored['prose_hash']}")
+        print(f"status: {stored['status']}")
+        return 0
+    if args.command == "worldstate":
+        try:
+            resolved = resolve_state(
+                args.scene,
+                when=args.when,
+                entity=args.entity,
+                root=repo_root(),
+                authoritative_only=not args.include_draft,
+            )
+        except Exception as exc:
+            raise SystemExit(str(exc)) from exc
+        sys.stdout.write(render_worldstate(resolved))
         return 0
     if args.command == "write-prose":
         try:

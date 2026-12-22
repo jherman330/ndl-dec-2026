@@ -20,6 +20,7 @@ Read the scene directory on disk. Resolve logical ids with `python -m ndl resolv
 | Scene card exists, and beats are missing or the author wants the events revised | `capture-beats` | Show the beats. Do not write prose. |
 | Card, beats, and prescribed heatmap exist, and the author has not said the scene is ready | none | Wait. If the author wants the assembled brief, run `select-context` when no current selection exists, then offer `python -m ndl brief --scene <scene-id>`. |
 | Author says the scene is ready and asks for prose | `write-scene` | Fresh generation uses a current context selection, `python -m ndl brief --scene <scene-id>`, and `python -m ndl write-prose`. The novelist receives only the creative prompt. Do not open `scene.yaml` or `prose.md`. Show the prose. Do not critique in the same turn. |
+| Generated prose exists, and the author asks what the page established or asks for continuity observation | `observe-scene` | Store a draft observation. Do not approve it. Do not revise prose. |
 | Generated prose exists, and the author asks for a critique, evaluation, or observed scores | `evaluate-scene` | Run one evaluator, starting with `blind-reader`. Do not revise the subject. A placeholder body is not generated prose. |
 | Author asks to change prose after critique | `write-scene` | Revision uses `python -m ndl brief --scene <scene-id> --revision`. Leave the prescribed heatmap unless the author changes the target. |
 
@@ -31,19 +32,22 @@ The slug starts with a three-digit order. `000` is the cold open. Chapter One is
 
 For slug `<slug>`, the scene directory is `domain/<world>/book1/scenes/<slug>/`:
 
-- `scene.yaml` — literary intent, reader learning, reader wonder, and reader withhold. Logical id `domain/<world>/book1/scenes/<slug>`.
+- `scene.yaml` — literary intent, reader learning, reader wonder, and reader withhold. Optional structural `temporal_scope`. Logical id `domain/<world>/book1/scenes/<slug>`.
 - `prose.md` — literary content only, written by `write-prose`. Omit it until prose is generated. A leftover summary sentence is a placeholder, not generated prose.
 - `beats.yaml` — logical id `domain/<world>/book1/beats/<slug>`
 - `heatmap.yaml` — prescribed heatmap. Logical id `domain/<world>/book1/heatmaps/<slug>`
 - `heatmap.observed.yaml` — current observed heatmap, written only by `score-observed`
 - `evaluations/` — literary evaluations, created when the first evaluation is written
 - `runs/` — scene-owned runs. Keep the book-wide numbering `<n>-<skill>-<slug>.yaml`
+- `observation.yaml` — current draft narrative observation. Logical id `domain/<world>/book1/observations/<slug>`. Historical observations stay under `observations/history/`.
+- `worldstate.yaml` — incremental continuity changes derived from the current observation. Omit it until that pass exists. Logical id `domain/<world>/book1/worldstate/<slug>`. Do not edit it independently of the observation.
 - `context/selection.yaml` — current derived context selection. Historical selections stay under `context/history/`. These records are not authoritative narrative artifacts.
 
 Shared files stay outside the scene directory:
 
 - `domain/<world>/book1/questions/<question-slug>.md`
 - `domain/<world>/book1/spine.yaml`
+- `domain/<world>/book1/worldstate/initial.yaml`
 - `domain/<world>/voice.md`
 
 Word count is derived from `prose.md`. Do not store `word_count` on `scene.yaml`.

@@ -1,0 +1,329 @@
+id: domain/anvernish/book1/worldstate/initial
+type: world-state
+work: domain/anvernish/book1/work
+kind: initial
+status: draft
+notes: >
+  Draft initial worldstate for author review. Conditions are drawn from
+  established biographies, world files, and book direction. Persistent
+  geography, institutional description, and unresolved questions remain in
+  their existing knowledge artifacts. Future developments are not recorded as
+  current conditions. An empty scope would mean that no initial conditions had
+  been recorded, not that nothing exists. This artifact is not approved.
+uncertainties:
+  - Kimmi's birthplace, if distinct from her Highmere childhood, is open.
+  - The superior officer's name is open.
+  - The precise relationship between Kimmi's preexisting capabilities and the later awakened weave is open.
+  - Whether Kimmi's preexisting strength, durability, endurance, and healing are latent Vitality is open.
+  - Kaelin's finer sword-training history is open.
+  - Whether weave-sight is unique, rare, or common is open.
+  - The king's name is open.
+  - Whether the Dreadstalker is the panther is open.
+  - How the failing cage disturbs the weave is open.
+  - The particular work of the opening patrol is not locked.
+  - Whether the term god is an accurate classification of the primordial dragon entity is open.
+  - The specific reason the barren planet caught the primordial being's attention is not established.
+  - The population was told the demon was banished. That collective account is knowledge and belief, not the objective imprisonment condition.
+scopes:
+  - id: primordial
+    label: Primordial cold open
+    notes: >
+      Conditions at the beginning of the cold-open scope, before the being
+      creates the sun. Book One present-day people and institutions are not
+      current conditions in this scope.
+    entries:
+      - subject: the-dragon
+        dimension: existence
+        key: present
+        fact: A primordial dragon entity of incomprehensible power exists and travels through emerging realities.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/book1/scenes/000-cold-open
+          - domain/anvernish/world/world
+          - docs/decisions/0003-book-opener.md
+      - subject: the-dragon
+        dimension: identity
+        key: dragon-entity
+        fact: The being is a primordial dragon entity of incomprehensible power.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/book1/scenes/000-cold-open
+          - domain/anvernish/world/world
+      - subject: domain/anvernish/world/world
+        dimension: condition
+        key: barren-planet
+        fact: The planet that catches the being's attention is barren.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/book1/scenes/000-cold-open
+      - subject: domain/anvernish/world/world
+        dimension: cosmology
+        key: sun
+        fact: The barren planet has not yet received the fire that will become its sun.
+        presence: absent
+        duration: enduring
+        sources:
+          - domain/anvernish/book1/scenes/000-cold-open
+          - docs/decisions/0003-book-opener.md
+  - id: book-present
+    label: Principal Book One narrative
+    notes: >
+      Conditions at the beginning of Book One's present-day narrative, before
+      ordinary-life scene events. Later developments such as the panther
+      awakening, Power, the staff, and the choosing are not current conditions.
+    entries:
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: identity
+        key: age
+        fact: Kimmi is 20 at the beginning of Book One.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+          - docs/decisions/0011-kimmi-character.md
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: location
+        key: current
+        fact: Kimmi's exact location at the opening of the book-present scope is not independently locked beyond her Highmere life and the ordinary-life return from patrol.
+        presence: unknown
+        duration: immediate
+        sources:
+          - domain/anvernish/world/geography
+          - domain/anvernish/book1/spine
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: role
+        key: watch-captain
+        fact: Kimmi is a captain in the military watch.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+          - domain/anvernish/world/politics
+          - docs/decisions/0013-kimmi-captain.md
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: role
+        key: tavern-owner
+        fact: Kimmi owns the tavern where the watch gathers.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+          - domain/anvernish/world/politics
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: affiliation
+        key: watch
+        fact: Kimmi belongs to the military watch.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+          - domain/anvernish/world/politics
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: capabilities
+        key: physical-strength
+        fact: Kimmi already possesses extraordinary physical strength that substantially exceeds what her size suggests.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+          - docs/decisions/0012-kimmi-body-weapons-awakening.md
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: capabilities
+        key: durability
+        fact: Kimmi has unusual physical durability.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+          - docs/decisions/0012-kimmi-body-weapons-awakening.md
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: capabilities
+        key: endurance
+        fact: Kimmi has above-average endurance.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+          - docs/decisions/0012-kimmi-body-weapons-awakening.md
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: capabilities
+        key: healing
+        fact: Kimmi has accelerated natural healing.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+          - docs/decisions/0012-kimmi-body-weapons-awakening.md
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: capabilities
+        key: inner-weave
+        fact: Kimmi's inner weave is not yet awakened.
+        presence: absent
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+          - domain/anvernish/world/magic-system
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: capabilities
+        key: close-combat
+        fact: Kimmi is an experienced close-quarters combatant.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: possessions
+        key: sword
+        fact: Kimmi fights with a sword.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+          - docs/decisions/0012-kimmi-body-weapons-awakening.md
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: possessions
+        key: shield
+        fact: Kimmi fights with a shield.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+          - docs/decisions/0012-kimmi-body-weapons-awakening.md
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: possessions
+        key: daggers
+        fact: Kimmi fights with daggers.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+          - docs/decisions/0012-kimmi-body-weapons-awakening.md
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: possessions
+        key: staff
+        fact: Kimmi does not yet possess Yigoryl's staff.
+        presence: absent
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+          - domain/anvernish/book1/spine
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: knowledge
+        key: vitality
+        fact: Kimmi does not start the book as a weaver who understands Vitality.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+      - subject: domain/anvernish/world/bios/kaelin
+        dimension: identity
+        key: age
+        fact: Kaelin is 24 at the beginning of Book One.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kaelin
+          - docs/decisions/0009-kaelin-age-family-time-power.md
+      - subject: domain/anvernish/world/bios/kaelin
+        dimension: role
+        key: watch-soldier
+        fact: Kaelin is a rank-and-file soldier on the military watch.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kaelin
+          - domain/anvernish/world/politics
+          - docs/decisions/0009-kaelin-age-family-time-power.md
+      - subject: domain/anvernish/world/bios/kaelin
+        dimension: affiliation
+        key: watch
+        fact: Kaelin belongs to the military watch.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kaelin
+          - domain/anvernish/world/politics
+      - subject: domain/anvernish/world/bios/kaelin
+        dimension: capabilities
+        key: swordsmanship
+        fact: Kaelin is an accomplished swordsman.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kaelin
+      - subject: domain/anvernish/world/bios/kaelin
+        dimension: capabilities
+        key: weave-sight
+        fact: Kaelin has weave-sight.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kaelin
+          - domain/anvernish/world/magic-system
+      - subject: domain/anvernish/world/bios/kaelin
+        dimension: capabilities
+        key: time
+        fact: Kaelin has Time. Combat Time is about half a second ahead and shrinks with fatigue. Focused Time can reach up to a few seconds.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kaelin
+          - domain/anvernish/world/magic-system
+          - docs/decisions/0009-kaelin-age-family-time-power.md
+      - subject: domain/anvernish/world/bios/kaelin
+        dimension: capabilities
+        key: power
+        fact: Kaelin has not yet discovered Power.
+        presence: absent
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kaelin
+          - domain/anvernish/book1/spine
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: relationship
+        key: kaelin-partnership
+        fact: Kimmi and Kaelin have known each other since childhood. At the start of Book One the partnership is already easy, with trust and companionship.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+          - domain/anvernish/world/bios/kaelin
+      - subject: domain/anvernish/world/bios/kimmi
+        dimension: relationship
+        key: kaelin-romance
+        fact: Kimmi and Kaelin have not yet chosen each other as romantic partners. Kimmi has affection, attraction, and romantic feelings, and she has largely kept their depth private.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/bios/kimmi
+          - domain/anvernish/world/bios/kaelin
+          - docs/decisions/0011-kimmi-character.md
+      - subject: domain/anvernish/world/bios/monsters/nhaleth
+        dimension: prison
+        key: imprisoned
+        fact: The demon is imprisoned, not banished.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/world
+      - subject: domain/anvernish/world/bios/monsters/nhaleth
+        dimension: prison
+        key: cage
+        fact: The demon remains caged. The cage is failing and has not failed.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/world
+          - domain/anvernish/world/geography
+      - subject: domain/anvernish/world/world
+        dimension: ecology
+        key: flight-of-life
+        fact: The demon is breaking free slowly. Life notices, and life flees. Creatures leave the deep wood and come toward the settlements.
+        presence: known
+        duration: enduring
+        sources:
+          - domain/anvernish/world/world
+          - domain/anvernish/world/geography
