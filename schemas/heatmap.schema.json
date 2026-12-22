@@ -10,7 +10,7 @@
     "work": { "type": "string" },
     "scene_id": { "type": "string" },
     "intent": { "enum": ["observed", "prescribed"] },
-    "rubric": { "const": "fantasy.v1" },
+    "rubric": { "enum": ["fantasy.v1", "fantasy.v2"] },
     "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
     "scores": {
       "type": "array",
@@ -23,7 +23,8 @@
             "enum": [
               "pacing", "action_intensity", "dramatic_tension", "emotional_intensity",
               "character_development", "character_revelation", "worldbuilding",
-              "mystery_and_intrigue", "stakes", "humor_and_levity", "narrative_progression"
+              "mystery_and_intrigue", "stakes", "humor_and_levity", "narrative_progression",
+              "wonder_and_awe", "intimacy", "discovery"
             ]
           },
           "value": { "type": "integer", "minimum": 0, "maximum": 10 },

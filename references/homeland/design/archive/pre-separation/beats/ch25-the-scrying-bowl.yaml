@@ -1,0 +1,42 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch25-the-scrying-bowl
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch25-the-scrying-bowl
+status: draft
+beats:
+- id: references/homeland/design/beats/ch25-the-scrying-bowl#1
+  order: 1
+  paragraph_start: 17
+  paragraph_end: 20
+  beat_type: decision
+  function: Reduce the search to two priestesses and a distant look.
+  participants:
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  - Vierna Do'Urden
+  - Maya Do'Urden
+  action: Malice instructs Vierna and Maya to leave. They are to say nothing of the revelations and do nothing to hint at the purpose. They bow and scurry, unhappy with the secondary roles and unable to change them. Malice tells Briza that first they will look, and see if they can learn of the guilty one from afar.
+  information: The younger sisters carry the secret out under an order of silence. The method is observation at a distance.
+  emotional_change: Their exclusion is accepted because it cannot be refused.
+  tension_change: A four-woman crisis thins to a pair.
+  state_change: Vierna and Maya are out. The search is now a private watching.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch25-the-scrying-bowl#2
+  order: 2
+  paragraph_start: 21
+  paragraph_end: 23
+  beat_type: setup
+  function: Charge the bowl and sit down where the gym can be seen.
+  participants:
+  - Briza Do'Urden
+  - Matron Malice Do'Urden
+  action: Briza understands and names the scrying bowl. She rushes from the anteroom into the chapel proper, finds the wide golden bowl laced with black pearls in the central altar, and sets it there with trembling hands. From the most sacred compartment she brings the house's prized possession, a great onyx chalice. Malice joins her, takes the chalice, and dips it in the sticky unholy water of the font at the entrance. She chants the syllables as they are printed. The chant is not translated. She pours the water into the golden bowl. She and Briza sit down to watch.
+  information: The chant in the source is the string Spide-rae aught icor ven. The bowl, the pearls, the chalice, and the unholy water are the instrument. No image has appeared yet.
+  emotional_change: Trembling care settles into the stillness of sitting down.
+  tension_change: Preparation ends at the moment of looking.
+  state_change: The scrying is open. The two of them are watching.
+  related_beats:
+  - references/homeland/design/beats/ch25-the-scrying-bowl#1
+  confidence: observed

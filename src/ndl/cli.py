@@ -6,7 +6,9 @@ import argparse
 import sys
 from pathlib import Path
 
+from ndl.brief import assemble_brief, render_brief
 from ndl.fb2 import chapter_text, read_fb2
+from ndl.migrate_separation import migrate_repo
 from ndl.outline import build_outline
 from ndl.repo import load_yaml, repo_root
 from ndl.validate import validate_repo, write_index
@@ -22,6 +24,11 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser("validate", help="check schemas, ids, and references")
     sub.add_parser("index", help="rebuild index/catalog.yaml")
+    sub.add_parser("migrate-separation", help="migrate scenes, beats, and spines to the separated contract")
+
+    brief = sub.add_parser("brief", help="print the assembled creative brief for one scene")
+    brief.add_argument("--scene", required=True)
+    brief.add_argument("--revision", action="store_true", help="include the current prose for a revision pass")
 
     span = sub.add_parser("span", help="print one source span to stdout")
     span.add_argument("--work", default="references/homeland")
@@ -45,6 +52,13 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "index":
         path = write_index()
         print(path.relative_to(repo_root()).as_posix())
+        return 0
+    if args.command == "migrate-separation":
+        counts = migrate_repo()
+        print(counts)
+        return 0
+    if args.command == "brief":
+        sys.stdout.write(render_brief(assemble_brief(args.scene, revision=args.revision)))
         return 0
     if args.command == "span":
         _print_span(args.work, args.locator)

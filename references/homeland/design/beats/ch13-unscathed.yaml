@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch13-unscathed
 type: beats
 work: references/homeland/work
@@ -10,13 +9,11 @@ beats:
   paragraph_start: 60
   paragraph_end: 60
   beat_type: reflection
-  function: Trade pride in the rank for trust in the blades alone.
   participants:
   - Drizzt Do'Urden
   action: He takes little pride in that second-year win and great satisfaction in the skill's growth. He practices every waking hour outside the serving duties. Those duties shrink as the years pass, because the youngest are worked hardest, and private training increases. He revels in the dance and the harmony. The scimitars become his only friends and the only things he dares trust.
   information: The easing of duties is a rule of age-cohort, not a favor.
   emotional_change: Public victory is discounted. Private trust narrows to the weapons.
-  tension_change: The championship's political sting is set aside for the practice.
   state_change: He is more alone, and more free to train, as the years move.
   related_beats: []
   confidence: observed
@@ -25,13 +22,11 @@ beats:
   paragraph_start: 61
   paragraph_end: 62
   beat_type: gain
-  function: Report the later melees without playing them.
   participants:
   - Drizzt Do'Urden
   action: He wins the grand melee in the third year and the year after, despite many conspiracies. The masters see that no one in his class will ever defeat him. The next year they place him in the melee of students three years older. He wins that one too.
   information: The conspiracies and the senior melee are results. No blow is described.
   emotional_change: The narration does not give him a new feeling for these wins. The fact of them is the beat.
-  tension_change: Classmates cease to be credible opponents. The school answers by moving him up, not by ending his term.
   state_change: He is a champion beyond his year. The class barrier has been officially abandoned for competition and kept for tenure.
   related_beats:
   - references/homeland/design/beats/ch13-unscathed#1
@@ -41,13 +36,11 @@ beats:
   paragraph_start: 63
   paragraph_end: 68
   beat_type: exposition
-  function: Fix the ten-year structure the prowess cannot shorten.
   participants:
   - Drizzt Do'Urden
   action: The Academy is the structured place of Menzoberranzan. His skill defies that structure in battle and does not shorten his tenure. A fighter spends ten years. A wizard endures thirty in Sorcere. A budding priestess spends fifty in Arach-Tinilith. Fighters begin at twenty, wizards at twenty-five, clerics at forty. The first four fighter years are single weapons, and the masters have little to add to Zaknafein. Then the lessons involve more. Two years are group tactics with other warriors. Three years put those tactics into warfare beside and against wizards and clerics. The final year rounds the education out with six months in Sorcere on the basics of magic, and six months, the prelude to graduation, under the priestesses of Arach-Tinilith. All the while the rhetoric continues, the precepts the Spider Queen holds dear, called lies of hatred that keep the drow in controllable chaos.
   information: The starting ages are the schools' rules. The scene does not apply the age of twenty to Drizzt as a stated birthday. The damaged opening of the next paragraph is not part of this curriculum.
   emotional_change: The calendar is impersonal. The lies are the narrator's name for the rhetoric he has been under since the oval room.
-  tension_change: A personal excellence is put back inside an institution that will not bend.
   state_change: The remaining education is mapped. Early graduation is refused.
   related_beats: []
   confidence: inferred
@@ -56,13 +49,11 @@ beats:
   paragraph_start: 69
   paragraph_end: 70
   beat_type: decision
-  function: Promise a private immunity and admit that the fights are already breaking it.
   participants:
   - Drizzt Do'Urden
   action: For him the Academy becomes a personal challenge, a private classroom inside the womb of the whirling scimitars. A missing word at the front of that sentence is read as the ordinary opening, not as a second speaker. Inside the adamantite walls those blades form, he can ignore the injustices around him and somewhat insulate his heart from words that would poison it. The place is constant ambition and deceit, a breeding ground for the ravenous hunger for power that marks drow life. He promises himself he will survive it unscathed. As the years pass and the battles take on brutal reality, he is caught time and again in heated situations he cannot so easily brush away.
   information: The walls are a figure for the blades. The situations are not narrated. The promise and the failure to keep it easy are both in this ending.
   emotional_change: A willed insulation meets the heat it cannot shed.
-  tension_change: The summary's safety is withdrawn in the final sentence.
   state_change: The promise has been made. It is already unreliable. No particular later battle has been shown.
   related_beats:
   - references/homeland/design/beats/ch13-unscathed#3

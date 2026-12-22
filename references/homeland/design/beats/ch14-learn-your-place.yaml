@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch14-learn-your-place
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 63
   paragraph_end: 71
   beat_type: confrontation
-  function: Turn the tunnel accusation into blows and drawn steel.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
   action: Drizzt insists the child was a plant and that they sacrificed him for the drill. Dinin smacks him, then swings. Drizzt catches the punch and says Dinin knew all along. Dinin tells the secondboy to learn his place in the Academy and the family and pulls away. Drizzt curses the Academy, in damaged wording paraphrased here, and starts to include the family. Dinin has sword and dirk. Drizzt draws and says he will not attack, and that only one of them leaves if Dinin does.
   information: The sacrifice is still Drizzt's charge. Dinin answers with rank and weapons, not with a yes.
   emotional_change: Insistence becomes open threat on both sides.
-  tension_change: A smack becomes a duel waiting on one decision.
   state_change: Both brothers are armed. Neither has attacked with the blade yet.
   related_beats: []
   confidence: inferred
@@ -26,13 +23,11 @@ beats:
   paragraph_start: 72
   paragraph_end: 73
   beat_type: decision
-  function: Show why the elderboy does not strike.
   participants:
   - Dinin Do'Urden
   action: Dinin weighs the end of a rival. Malice would not question punishment of an impertinent younger brother. He has also seen the two hook horrors, a victory he thinks would hard-press Zaknafein. Backing down might give Drizzt confidence and feed the treachery he has always expected from the secondboy.
   information: Dinin reads Drizzt as a future threat either way. Zaknafein is the standard he uses for the cul-de-sac.
   emotional_change: Calculation replaces the first heat.
-  tension_change: The attack stays possible and becomes less sure.
   state_change: No blow has been chosen. The pause is long enough for the door.
   related_beats:
   - references/homeland/design/beats/ch14-learn-your-place#1
@@ -42,7 +37,6 @@ beats:
   paragraph_start: 74
   paragraph_end: 76
   beat_type: reversal
-  function: Stop the duel with the house's cost, not with a winner.
   participants:
   - Vierna Do'Urden
   - Dinin Do'Urden
@@ -50,7 +44,6 @@ beats:
   action: Vierna speaks from the doorway, a mistress of Arach-Tinilith. She orders the weapons away. House Do'Urden cannot afford the infighting. Dinin is glad of the exit and complies. Drizzt does too. She will not tell Malice, who would not be merciful.
   information: She treats the duel as stupidity the matron would punish, and she chooses silence toward Malice.
   emotional_change: Dinin's danger drops into relief. The scolding still stands.
-  tension_change: A life-or-death pause becomes a family order.
   state_change: The weapons are put away. Malice is unwarned. Vierna is in the room for a reason she has not given.
   related_beats:
   - references/homeland/design/beats/ch14-learn-your-place#2

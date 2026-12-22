@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch16-ceremony-of-graduation
 type: beats
 work: references/homeland/work
@@ -10,13 +9,11 @@ beats:
   paragraph_start: 1
   paragraph_end: 6
   beat_type: reflection
-  function: Set the six months and the fear that the ceremony might succeed.
   participants:
   - Drizzt Do'Urden
   action: He dresses for the last day with relief. Sorcere was the best of the final year. Arach-Tinilith was the worst, endless praise of Lloth and no hint of love. He takes the females' servitude as selfish slavery toward the power of a high priestess. It is wrong in his heart. He has kept his eyes low. Vierna promised that graduation would show Lloth's true glory. He fears the day is his trial, and he fears, in a tighter coil, that the promise might be kept.
   information: The six months are summary. The word he cannot find in the school is love. The wrongness is his judgment, stated before the rite.
   emotional_change: Relief sours into a fear of being convinced.
-  tension_change: A finished school day becomes a test he cannot decline in advance.
   state_change: He leaves his bare room toward the hall, already expecting not to understand and afraid he might.
   related_beats: []
   confidence: observed
@@ -25,7 +22,6 @@ beats:
   paragraph_start: 7
   paragraph_end: 22
   beat_type: exposition
-  function: Perform the summons up to the moment the creature is in the room.
   participants:
   - the matron mistress of Arach-Tinilith
   - the graduating cleric
@@ -34,7 +30,6 @@ beats:
   action: Fire burns in the spider brazier. The matron mistress, Vierna, and the other instructors sit. Fighters line the wall. A command silences them. The finest cleric of the year enters, sheds her robe, and stands naked before the flames, back to the mistress. Drizzt is embarrassed and a little excited. Classmates match him. A whispered invocation brings red smoke, sweet and heavy, and he wonders if he will leave the floor. Flames roar. The chant uses words he does not know. The mistress moans the denizen's name and holds a snake whip. He realizes he has spoken aloud and finds his classmates mumbling too. She tells the student to call. The student does, then louder, then in a scream that cuts the males. A goat-horned dog's head forms in the fire. The whip snaps again. The glabrezu steps through, nine feet, pincers, and a smaller pair of arms.
   information: Highest honors in the ceremony go to the first graduate of Lloth's school. The smoke is inhaled. The damaged verb for its color is paraphrased. He does not know where the whip was hidden.
   emotional_change: Embarrassment and a swoon. The scream reaches him as something primal.
-  tension_change: A formal silence becomes a summons that has succeeded.
   state_change: The glabrezu is in the hall. The priestesses are urging, not fleeing.
   related_beats:
   - references/homeland/design/beats/ch16-ceremony-of-graduation#1
@@ -44,14 +39,12 @@ beats:
   paragraph_start: 23
   paragraph_end: 31
   beat_type: decision
-  function: Get him out before he joins what the hall has become.
   participants:
   - Drizzt Do'Urden
   - a mistress of the school
   action: Instinct says attack the monster and rescue the student. The mistress and the teachers are chanting with an excited edge, so there is no support. The incense, in a damaged word paraphrased as tantalizing, fights his rage. His hands find the scimitars. A mistress's hand brushes his leg. She is reclined and beckoning, and the same scene has become general. The smoke keeps at him. Her nails scrape his leg. He hates the lost edge of his reflexes. He hates the wrongness more. He pulls free, stumbles over forms too busy to notice, and leaves as fast as the wobble allows, shutting the door on purpose. Only the student's screams follow. No stone blocks them. He leans on the cool wall and holds his stomach. He did not pause to price the leaving. He had to be out of the room.
   information: The joining is general and not described act by act. He does not watch its end. The exit is a choice under the swoon, not a planned protest.
   emotional_change: Rage and disgust outrun the haze enough to carry him through the door.
-  tension_change: A rite he might have drawn on becomes a flight.
   state_change: He is in the corridor. The ceremony continues without him. The door is closed.
   related_beats:
   - references/homeland/design/beats/ch16-ceremony-of-graduation#2

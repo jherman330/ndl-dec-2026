@@ -1,0 +1,57 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch21-within-ten-days
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch21-within-ten-days
+status: draft
+beats:
+- id: references/homeland/design/beats/ch21-within-ten-days#1
+  order: 1
+  paragraph_start: 22
+  paragraph_end: 28
+  beat_type: reveal
+  function: Turn the praised raid into a secret fall from favor.
+  participants:
+  - Matron SiNafay Hun'ett
+  - Masoj Hun'ett
+  - Alton DeVir
+  action: Alton gawks at being ordered from his own room, remembers who rules the house, and backs out with awkward bows. Masoj watches, afraid the agitation is anger at him or at Alton. When she turns, the face is glee. House Do'Urden has erred and lost the Spider Queen's favor. He knows the sons came back from a raid the whole city is praising. She does not know the details. One of them, perhaps a son, displeased Lloth. A handmaiden told her. It must be true. He reasons that Malice will correct it quickly, and asks how long they have. She says the displeasure will not be revealed to Malice soon. The Spider Queen knows the plan to attack. Only an accident tells Malice how desperate the house is before it is crushed.
+  information: The handmaiden's content is the loss of favor and a guess at a son. The glade and the sun are not in the message as she tells it.
+  emotional_change: His caution flips to her excitement. The city's praise becomes his confusion.
+  tension_change: A private room becomes the news that the clock has started.
+  state_change: Hun'ett holds a divine grievance Do'Urden has not been given.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch21-within-ten-days#2
+  order: 2
+  paragraph_start: 29
+  paragraph_end: 39
+  beat_type: decision
+  function: Name the favored son and fence the extra kill.
+  participants:
+  - Matron SiNafay Hun'ett
+  - Masoj Hun'ett
+  action: They must move quickly. Within ten cycles of Narbondel the first strike falls. One vowel in the clock's name is damaged and paraphrased. The full battle begins soon after, before Do'Urden can link the loss to Hun'ett. He asks what the sudden loss is, hoping he has guessed. She purrs the name. Drizzt, the favored son. A missing stop between the name and his reaction is paraphrased as two sentences. He leans back, fingers laced, considering. She warns him not to fail. He promises. Drizzt is young and already a powerful foe, and the brother, former master of Melee-Magthere, is rarely far off. He asks to kill the brother too. She tells him to be cautious and to concentrate on Drizzt. He bows. She likes the unquestioning heed and starts out confident. At the door she turns and gives him Dinin only if Dinin gets in the way. His face shows too much eagerness for that second task. She repeats the warning as an open threat and takes some of the wind out of him. Drizzt must die within ten days. He forces Dinin out of his thoughts.
+  information: Ten cycles and ten days are both spoken. The brother is permitted, not assigned.
+  emotional_change: The guess fulfilled, then eagerness checked by a threat.
+  tension_change: A campaign deadline becomes one body.
+  state_change: Drizzt is the ordered death. Dinin is a circumstance.
+  related_beats:
+  - references/homeland/design/beats/ch21-within-ten-days#1
+  confidence: inferred
+- id: references/homeland/design/beats/ch21-within-ten-days#3
+  order: 3
+  paragraph_start: 40
+  paragraph_end: 40
+  beat_type: setup
+  function: Leave the method unsaid and the hope of a chance standing.
+  participants:
+  - Masoj Hun'ett
+  action: Long after she is gone he whispers the death over and over. He already knows how he wants to do it. He can only hope the opportunity comes soon.
+  information: The how is not spoken in the room.
+  emotional_change: The threat settles into repetition and a private readiness.
+  tension_change: The order is complete. The chance is not.
+  state_change: He is waiting on an opportunity and a method he has already chosen.
+  related_beats:
+  - references/homeland/design/beats/ch21-within-ten-days#2
+  confidence: observed

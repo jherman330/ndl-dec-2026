@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/seven-centuries-of-searching
 type: beats
 work: references/homeland/work
@@ -10,13 +9,11 @@ beats:
   paragraph_start: 81
   paragraph_end: 87
   beat_type: reflection
-  function: Count the sixteen years as a wasted youth.
   participants:
   - Alton DeVir
   action: The view does not distract him. Sixteen years of a single search have failed. He asks how long the charade can last once Masoj, more than halfway through his studies, goes home to Hun'ett. He jokes aloud about centuries of the same fraud, a student murdering him as he and Masoj murdered the Faceless One, another disfigured master, a perpetual facelessness that might outlast the city. He drops his face and calls the joke ridiculous. He is not a real master. Perhaps the crossbow should have finished him in the web.
   information: The Matron Mistress of the Academy is the authority who would eventually notice. He has just passed seventy and is called young. A tenth of his life behind him is the narration's bleak arithmetic, and it is not a comfort.
   emotional_change: Failure deepens into the wish to have died.
-  tension_change: The handmaiden is gone. The life span is the new pressure.
   state_change: The night is being reinterpreted as one more miss in a long fraud.
   related_beats: []
   confidence: observed
@@ -25,13 +22,11 @@ beats:
   paragraph_start: 88
   paragraph_end: 89
   beat_type: reveal
-  function: Name what a noble without a house is.
   participants:
   - Alton DeVir
   action: He asks how long until the madness consumes him, looks at the city, and whispers that the Faceless One should have killed him. He is Alton of no house worth mentioning. The narration gives the title's history. On the morning after the fall, with a crossbow on him, he did not understand it. The city is a collection of houses. A commoner might latch on. A rogue noble will not be accepted. Discovery of the master's murder leaves Masoj a house and leaves Alton the rogue.
   information: The title is Masoj's. The legal difference between commoner and noble rogue is the narration's.
   emotional_change: Self-pity becomes a social fact.
-  tension_change: The identity he wears is a stay of execution, not a home.
   state_change: He understands the title at last.
   related_beats:
   - references/homeland/design/beats/seven-centuries-of-searching#1
@@ -41,13 +36,11 @@ beats:
   paragraph_start: 90
   paragraph_end: 92
   beat_type: decision
-  function: Turn the hours on the stair into a vow.
   participants:
   - Alton DeVir
   action: He leans back and watches Narbondel rise. Minutes become hours. Despair changes. He looks at houses one by one and their secrets. One of them ended House DeVir. The night with Ginafae and the wish for an early death drop away. Sixteen years is not so long. He reckons perhaps seven centuries left in his frame and is prepared to spend every minute searching. He growls "vengeance" so he can hear the reason he is still breathing.
   information: The guilty house is not identified. The seven centuries are his "perhaps."
   emotional_change: Pity feeds on the spoken word and becomes resolve.
-  tension_change: A closed night opens into a life.
   state_change: The search is renewed without a name.
   related_beats:
   - references/homeland/design/beats/seven-centuries-of-searching#2

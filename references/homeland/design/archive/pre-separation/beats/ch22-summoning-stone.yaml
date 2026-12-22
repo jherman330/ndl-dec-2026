@@ -1,0 +1,118 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch22-summoning-stone
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch22-summoning-stone
+status: draft
+beats:
+- id: references/homeland/design/beats/ch22-summoning-stone#1
+  order: 1
+  paragraph_start: 37
+  paragraph_end: 38
+  beat_type: pursuit
+  function: Spend the darkness as the way through the guards.
+  participants:
+  - Drizzt Do'Urden
+  - Guenhwyvar
+  - svirfnebli guards
+  action: Drizzt peeks at the guards, still silent and unaware. He draws, pats Guenhwyvar for luck, calls the innate magic of his race, and drops a globe of darkness in the corridor. Squeals run through the tunnels. He dives into the darkness between the unseen guards, rolls up on the far side, two strides from the small chamber. About a dozen gnomes scramble to prepare. Few notice him. Battle is already erupting from side corridors.
+  information: The opening spell is darkness, as ordered. The other passages have already engaged. The chamber's first answer is scramble, not a formed defense against him.
+  emotional_change: The unbelieving wait becomes the charge.
+  tension_change: A signal becomes contact on several sides at once.
+  state_change: Drizzt is inside the work area, ahead of his own patrol, with the guards behind a darkness.
+  related_beats:
+  - references/homeland/design/beats/ch22-might-we-parley#6
+  confidence: observed
+- id: references/homeland/design/beats/ch22-summoning-stone#2
+  order: 2
+  paragraph_start: 39
+  paragraph_end: 41
+  beat_type: decision
+  function: Spend the spare where the kill was available.
+  participants:
+  - Drizzt Do'Urden
+  - a svirfneblin guard
+  action: One gnome chops a heavy pick at his shoulder. He gets a blade up and is amazed at the strength in the diminutive arms. He could then kill the attacker with the other scimitar. Doubts and memories haunt the action. He kicks the gnome in the belly and sends the creature sprawling.
+  information: The kill is possible and refused. The source names doubts and memories and does not name which memory in this paragraph. The surface tragedy is the fear the muster already put on him. That link is the reading, not a label printed here.
+  emotional_change: Battle-readiness snags on memory.
+  tension_change: A lethal exchange becomes a shove out of the line.
+  state_change: The first gnome he meets is down and alive. Drizzt has not taken a kill.
+  related_beats:
+  - references/homeland/design/beats/ch22-as-wicked-as-surface-elves#2
+  confidence: inferred
+- id: references/homeland/design/beats/ch22-summoning-stone#3
+  order: 3
+  paragraph_start: 42
+  paragraph_end: 46
+  beat_type: reveal
+  function: Answer the fallen fighter with the stone, and remove the wizard from Drizzt's sight.
+  participants:
+  - Belwar Dissengulp
+  - Drizzt Do'Urden
+  - Masoj Hun'ett
+  - Guenhwyvar
+  - drow patrol
+  action: Belwar, next in line, notes how easily the young drow dispatched one of his finest and decides the time has come for his most powerful magic. He pulls the emerald summoning stone from his neck and throws it at Drizzt's feet. Drizzt jumps back from the emanations. Behind him the companions overpower the shocked guards and rush the chamber. His attention goes to the floor. Grayish heat-lines waver as if the stone were coming alive. The other drow roar past him at the gnome leader and his charges. He does not follow. He guesses the event at his feet is more critical than the general battle. A monster of living stone rises, fifteen feet tall and seven wide, angry. Someone to the side screams "Elemental." It is Masoj, Guenhwyvar at his side, fumbling a spellbook for a dweomer. To Drizzt's dismay the wizard mumbles a couple of words and vanishes.
+  information: The reader sees a kick. Belwar reports a dispatch of one of his finest. The scene does not give Belwar the spare. The emerald is the summoning stone from the camp, and the body it raises is an earth elemental. Masoj vanishes from Drizzt's view with the cat last seen at his side. The spell he finds is not shown as an attack.
+  emotional_change: A private mercy is answered by panic in the burrow-warden, then by dismay when the wizard disappears.
+  tension_change: A brawl opens into a monster the patrol runs past.
+  state_change: An elemental stands in front of Drizzt. The patrol is on the gnomes. Masoj is gone from sight.
+  related_beats:
+  - references/homeland/design/beats/ch22-plucking-gems#3
+  - references/homeland/design/beats/ch22-summoning-stone#2
+  confidence: observed
+- id: references/homeland/design/beats/ch22-summoning-stone#4
+  order: 4
+  paragraph_start: 47
+  paragraph_end: 51
+  beat_type: confrontation
+  function: Let the invisible wizard assign the murder to the elemental.
+  participants:
+  - Drizzt Do'Urden
+  - Masoj Hun'ett
+  - the earth elemental
+  action: Drizzt sets his feet and measures the monster, ready to spring. He senses the raw strength of the earth in its limbs. A lumbering arm whooshes over his duck and slams the wall, crushing rock to dust. He whispers, in a disbelieving gasp, that it must not hit him. He pokes a scimitar as the arm recoils, chips a small chunk, and the elemental grimaces. The enchanted weapons can hurt it. Invisible, still in the same spot, Masoj holds his next spell and watches, waiting for both to weaken. Perhaps the elemental will destroy Drizzt altogether. Invisible shoulders shrug. He decides to let the gnomish power do his dirty work. The monster launches more blows. Drizzt dives and scrambles through the stone pillar legs. A stomp barely misses and sends branching cracks across the floor. Drizzt comes up slashing the backside, then springs out as another blow leads the turn.
+  information: Enchanted blades can wound the elemental. Masoj is still in the chamber, unseen, and chooses not to help. The dirty work is the elemental killing Drizzt. No blast is cast yet.
+  emotional_change: Dismay at the wizard's exit becomes a private gasp, while the wizard settles into patience.
+  tension_change: A measuring duel acquires a hidden audience waiting for a death.
+  state_change: Drizzt is fighting alone in his own knowledge. Masoj is present and withholding.
+  related_beats:
+  - references/homeland/design/beats/ch22-might-we-parley#4
+  - references/homeland/design/beats/ch22-summoning-stone#3
+  confidence: observed
+- id: references/homeland/design/beats/ch22-summoning-stone#5
+  order: 5
+  paragraph_start: 52
+  paragraph_end: 55
+  beat_type: confrontation
+  function: Strip the duel down to Drizzt and the stone.
+  participants:
+  - Drizzt Do'Urden
+  - the earth elemental
+  action: Battle sounds grow distant. Living gnomes have taken flight. Drow are in full pursuit. A broken "war. riors" is warriors. Drizzt is left facing the elemental. It stomps, nearly knocking him down, then falls, using its tonnage as a weapon. Only perfect reflexes keep him from being crushed. He gets to the side of the bulk and takes a glancing blow from a swinging arm. Dust rushes up. Walls and ceiling crack and drop stone. As it regains its feet he backs away, overwhelmed by strength he calls unconquerable.
+  information: The main fight has left this chamber. He believes he is alone against the elemental. The fall would have killed him if he had been slightly surprised.
+  emotional_change: Skill holds, and then the scale overwhelms him.
+  tension_change: A duel of chips becomes a body trying to flatten him, and then a retreat.
+  state_change: Drizzt is alone in the chamber with the elemental, backing off, alive.
+  related_beats:
+  - references/homeland/design/beats/ch22-summoning-stone#4
+  confidence: observed
+- id: references/homeland/design/beats/ch22-summoning-stone#6
+  order: 6
+  paragraph_start: 56
+  paragraph_end: 59
+  beat_type: loss
+  function: Bring the cat back into the duel and take both bodies into the floor.
+  participants:
+  - Guenhwyvar
+  - Drizzt Do'Urden
+  - Masoj Hun'ett
+  - the earth elemental
+  action: He thinks he is alone. A ball of hot fury envelops the elemental's head, claws raking the face. Drizzt and Masoj shout "Guenhwyvar" together, Drizzt in elation that an ally has been found, Masoj in rage. The wizard will not launch magical attacks at Drizzt or at the elemental with the precious cat in the way. Drizzt cries for the wizard to do something, recognizing the shout and now understanding that Masoj is still around. The elemental bellows, a sound like boulders down a mountain. As Drizzt moves back in to help, the monster spins, impossibly quick, and dives headfirst at the floor. Drizzt cries "No," sure the cat will be crushed. Cat and elemental sink into the stone instead of slamming on it.
+  information: Guenhwyvar was not gone with the vanishing. Masoj is audible and still refusing magic because of the cat. The dive is a passage into the stone, not an impact. Whether the cat survives is not answered.
+  emotional_change: Elation at the ally turns into the cry of a crushing, then into the shock of a floor that opens.
+  tension_change: A rescued duel vanishes into the ground.
+  state_change: Guenhwyvar and the elemental are inside the stone. Drizzt is on the floor without them. Masoj has still not cast.
+  related_beats:
+  - references/homeland/design/beats/ch22-summoning-stone#5
+  confidence: observed

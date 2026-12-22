@@ -1,0 +1,42 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch16-to-become-a-drider
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch16-to-become-a-drider
+status: draft
+beats:
+- id: references/homeland/design/beats/ch16-to-become-a-drider#1
+  order: 1
+  paragraph_start: 93
+  paragraph_end: 102
+  beat_type: reversal
+  function: Replace the execution with the matron's arrival.
+  participants:
+  - Vierna Do'Urden
+  - Matron Malice Do'Urden
+  - Drizzt Do'Urden
+  action: He is lifted and slammed to the wall. The face is Vierna's. She says he lives and that they must tend the wounds quickly. Another figure moves in. Vierna says she thought this the best way. The reply is unemotional. They cannot afford to lose him. The voice is from his past. He forces the blur into focus and whispers mother. Malice's punch clears his mind. She demands Matron Malice, an inch from his face, and tells him not to forget it. The cold rivals the poison. The relief floods out as fast as it came.
+  information: Both women are present. The retrieval is not staged for him. Vierna is apologizing to Malice, not to him. The name mother is the mistake.
+  emotional_change: Blank survival becomes relief and then the loss of it.
+  tension_change: A death already in progress stops so a scolding can start.
+  state_change: He is awake and held. The killing is over. The title has been corrected.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch16-to-become-a-drider#2
+  order: 2
+  paragraph_start: 103
+  paragraph_end: 106
+  beat_type: decision
+  function: Keep the body and name the next offense.
+  participants:
+  - Matron Malice Do'Urden
+  - Vierna Do'Urden
+  - Drizzt Do'Urden
+  action: She roars that he must learn his place, the command that has haunted his young life. He hears. Vierna brought him here to have him killed and showed mercy. Malice's glance at her daughter is disappointed. Malice understands Lloth's will better. If he speaks ill of the goddess again, Malice herself will bring him back, not to kill him, because that would be too easy. She jerks his head toward the grotesque remains of the drider he killed. He will come back to become a drider.
+  information: The intention to kill is Malice's statement about Vierna, not a confession replayed from the goodbye. Mercy is Malice's word for whatever stopped the death. The sentence is conditional and future.
+  emotional_change: Her fury is the lesson. His part is to see the corpse as a mirror.
+  tension_change: A survived ambush becomes a standing transformation.
+  state_change: He is kept. The next ill word against Lloth is priced at this body. Vierna is disappointed in, and he is not saved into favor.
+  related_beats:
+  - references/homeland/design/beats/ch16-to-become-a-drider#1
+  confidence: observed

@@ -26,12 +26,12 @@ def load_schema() -> dict:
 
 def sample(**overrides: object) -> dict:
     doc = {
-        "id": "domain/anvernish/book1/evaluations/cold-open-evaluate-prose",
+        "id": "domain/anvernish/book1/evaluations/000-cold-open-evaluate-prose",
         "type": "literary-evaluation",
         "work": "domain/anvernish/book1/work",
         "status": "draft",
-        "scene_id": "domain/anvernish/book1/scenes/cold-open",
-        "prose_ref": "domain/anvernish/book1/scenes/cold-open",
+        "scene_id": "domain/anvernish/book1/scenes/000-cold-open",
+        "prose_ref": "domain/anvernish/book1/scenes/000-cold-open",
         "prose_hash": prose_hash("body"),
         "evaluator": "test",
         "skill": "evaluate-prose",

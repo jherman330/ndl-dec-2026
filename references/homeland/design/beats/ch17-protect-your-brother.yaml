@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch17-protect-your-brother
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 88
   paragraph_end: 89
   beat_type: recognition
-  function: Split one exit into two opposite meanings.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: Zak leaves first, with a spring. Another war is not the cause, though killing more clerics of the Spider Queen would please him. Drizzt's naivete, his continued misconception of the common weal, is what gives the hope. Drizzt watches and reads the strides as a desire to kill. He has not chosen whether to follow and confront or to shrug it away when Malice steps in front of him and keeps him in the chapel.
   information: Both readings are on the page. The reader's is Zak's motive. Drizzt's is the error. The clerical pleasure is admitted and then set aside as this exit's cause.
   emotional_change: Hope in the weapon master, suspicion in the son.
-  tension_change: An open door becomes a blocked one.
   state_change: Zak is gone. The misread is locked because the talk cannot happen. Drizzt is alone with Malice.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 90
   paragraph_end: 94
   beat_type: decision
-  function: Price Dinin's life at the drider.
   participants:
   - Matron Malice Do'Urden
   - Drizzt Do'Urden
   action: Alone, she says the mission is on his shoulders and she will not tolerate failure. He shrinks from the voice. Protect the brother, or she gives him to Lloth for judgment. He already understands. She takes the pleasure of spelling it. He would not enjoy his life as a drider.
   information: The sentence is conditional on the patrol. The body is the one he has seen. No new creature is introduced.
   emotional_change: Understanding arrives before the specification, and the specification is for her pleasure.
-  tension_change: A group order becomes a private doom.
   state_change: Failure to bring Dinin through the patrol is priced at transformation. He has heard it twice in so many days, for two different offenses.
   related_beats:
   - references/homeland/design/beats/ch17-protect-your-brother#1

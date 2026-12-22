@@ -14,15 +14,16 @@ source_spans:
   paragraph_start: 108
   paragraph_end: 123
 word_count: 491
-description: The chapter ends before the burn. What it records is the moment a trapped noble prefers a ruined face to a clean death, and can say why.
-narrative_intent: Set the price of the disguise as Alton's face, and give him revenge as the reason to pay it.
 pov: Alton DeVir, Masoj Hun'ett
-scene_objective: Make Alton order the acid while the crossbow is still aimed at his eyes.
-reader_knowledge:
+transition: The chapter stops before the acid arrives, and the next chapter leaves the tower for a Baenre disk at House Do'Urden.
+beats_id: references/homeland/design/beats/get-the-acid
+summary: The chapter ends before the burn. What it records is the moment a trapped noble prefers a ruined face to a clean death, and can say why.
+literary_intent: Set the price of the disguise as Alton's face, and give him revenge as the reason to pay it.
+reader_learning:
 - Masoj claims a small onyx hunting panther, payment from a lower-planar being for help he gave, which the master took the credit for. Everything else in the cabinet can go to Alton. Masoj says he knows most of the remaining magic.
 - The disguise needs the dead face as its template. Masoj goes for acid so the web can hold Alton still. He then offers the dart as the easier death, because the other masters despised the Faceless One and a friendless student will find no allies.
 - Alton chooses the acid and names revenge. He calls Masoj his young student. Masoj lowers the bow, with respect close to fear. The acid is ordered and has not been brought.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/will-masoj-take-the-ally
   text: Will Masoj take the ally or loose the dart?
   state: resolved
@@ -44,12 +45,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/will-masoj-keep-the-panther-and-the-right
   text: Will Masoj keep both the panther and the right to kill the new master?
   state: introduced
-reader_emotion: Survival narrowed until the victim is eager for the mutilation.
-reader_emotion_entering: A cramped hope of getting free.
-reader_emotion_leaving: Eagerness for the mutilation.
-reader_emotion_transition: The figurine and the cabinet give way to acid, and revenge makes the trapped noble ask for the burn.
-transition: The chapter stops before the acid arrives, and the next chapter leaves the tower for a Baenre disk at House Do'Urden.
-beats_id: references/homeland/design/beats/get-the-acid
+observed:
+  reader_emotion: Survival narrowed until the victim is eager for the mutilation.
+  reader_emotion_entering: A cramped hope of getting free.
+  reader_emotion_leaving: Eagerness for the mutilation.
+  reader_emotion_transition: The figurine and the cabinet give way to acid, and revenge makes the trapped noble ask for the burn.
 ---
 
 The chapter ends before the burn. What it records is the moment a trapped noble prefers a ruined face to a clean death, and can say why.

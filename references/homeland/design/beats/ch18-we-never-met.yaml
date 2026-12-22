@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch18-we-never-met
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 53
   paragraph_end: 62
   beat_type: arrival
-  function: Seat the charge in front of the eight.
   participants:
   - Matron SiNafay Hun'ett
   - Alton DeVir
@@ -18,7 +16,6 @@ beats:
   action: The matrons enter and belittle the male. SiNafay, beside him, squeezes his knee and winks. She would not have summoned them without news she trusts. Baenre, ancient and unsmiling at the head, asks the reason. SiNafay says a punishment. Baenre is confused. The years have been quiet since the conflict that ended with Freth, and she knows of nothing blatant enough to force the council. The damaged name of the other house in that conflict is paraphrased as the house already studied, not as a new one. SiNafay says the punished party is a house, and she gives Do'Urden's formal name. Gasps answer, as she expected.
   information: Two instructors from Do'Urden have been in the Academy, which is part of Baenre's surprise. The formal name is spoken with a damaged extra letter and paraphrased.
   emotional_change: Alton's discomfort sits under her wink. The room's pomp turns to disbelief.
-  tension_change: A guest chair becomes an accusation.
   state_change: House Do'Urden is charged in front of the eight.
   related_beats: []
   confidence: inferred
@@ -27,7 +24,6 @@ beats:
   paragraph_start: 63
   paragraph_end: 75
   beat_type: reversal
-  function: Make the perfect crime a compliment.
   participants:
   - Matron Baenre
   - Matron SiNafay Hun'ett
@@ -35,7 +31,6 @@ beats:
   action: Baenre asks if these are words of fear. Other matrons have worried about Do'Urden. Malice wants a seat, and the house looks destined for it. SiNafay insists she has cause. Baenre tells her to explain quickly if she values her reputation. SiNafay knows a false accusation ranks with murder. She begins from the fall of House DeVir. Seven of them sat beside Matron Ginafae. Baenre says House DeVir is no more. SiNafay says that is because of Do'Urden. Anger answers. One matron asks how she dares. Another says thirty years have passed and the issue was forgotten. Baenre quiets them before the noise becomes the violence this room is used to. She tells SiNafay the rules. An accusation of that age cannot be discussed. If Do'Urden did it and carried it through to perfection, the act deserves compliments. House DeVir does not exist. Alton shifts between rage and despair. SiNafay is pleased. This is the shape she wanted.
   information: The thirty years and the nonexistence are spoken here. They are not reconciled with any earlier count of the ruse.
   emotional_change: Ceremony breaks into anger, then into Baenre's dry sneer. Alton's despair is the cost of hearing his house denied.
-  tension_change: A punishment hearing becomes a lecture in which the crime is praise.
   state_change: The council's custom has refused the charge before the proof is offered.
   related_beats:
   - references/homeland/design/beats/ch18-we-never-met#1
@@ -45,7 +40,6 @@ beats:
   paragraph_start: 76
   paragraph_end: 83
   beat_type: reveal
-  function: Put the erased house in the guest chair.
   participants:
   - Matron SiNafay Hun'ett
   - Alton DeVir
@@ -53,7 +47,6 @@ beats:
   action: She stands, pulls his hood, and says the house exists in this person. Baenre asks if he is Gelroos. SiNafay says Gelroos Hun'ett died the night House DeVir died. This male is Alton DeVir. He took Gelroos's identity and position to hide from further Do'Urden attacks. Baenre whispers to the matron on her right and waits while that matron works a spell. One word for the casting is damaged and paraphrased as the spell itself. Baenre sits SiNafay and commands Alton to speak his name. He says he is Alton DeVir, son of Ginafae, a student of Sorcere on the night of the attack. The matron assures Baenre that he speaks the truth. Whispers of amusement move around the table.
   information: The spell's result is the matron's assurance. The acid that made the face is not shown. His strength is the name he has waited to say.
   emotional_change: Despair flips into the strength of the proclamation. The room's anger becomes amusement.
-  tension_change: A denied house becomes a verified survivor.
   state_change: The council knows the Faceless One is Alton DeVir.
   related_beats:
   - references/homeland/design/beats/ch18-we-never-met#2
@@ -63,7 +56,6 @@ beats:
   paragraph_start: 84
   paragraph_end: 93
   beat_type: decision
-  function: Ask for closed eyes instead of a sentence.
   participants:
   - Matron SiNafay Hun'ett
   - Matron Baenre
@@ -71,7 +63,6 @@ beats:
   action: Baenre compliments his resourcefulness, courage, and wisdom, for a male, and refuses punishment for a deed so old. Malice sits in the Spider Queen's favor. The house shows promise. SiNafay needs a greater cause if she wants punishment. She says she does not want it. The matter is no longer the council's. She praises the same promise, counts four high priestesses and a host of other weapons, and names Drizzt, second boy and first graduate, on purpose. The name is meant to wound. Baenre's prized son has spent nine years ranked behind him. The son's name is split in the source and read here as one person. Baenre asks why they were bothered, with an edge. SiNafay asks them to close their eyes. Alton is Hun'ett now, under her protection. He demands vengeance and, as a survivor, holds the right of accusation. She confirms that Hun'ett will stand beside him and is therefore bound. Another matron calls it fear more than vengeance, a pitiful DeVir used because Malice wants this table and Do'Urden's climb threatens Hun'ett. SiNafay answers that vengeance or prudence, the claim is legitimate, to their mutual gain, and perhaps to the gain of their sons.
   information: The four priestesses are her count, not a roll call. Ninth is the rank Baenre is about to think past, not a number SiNafay argues.
   emotional_change: Amusement cools into Baenre's edge, then into SiNafay's purr and the other matron's mockery.
-  tension_change: A refused punishment becomes a request to look away.
   state_change: Hun'ett is bound to the survivor's claim in front of the eight.
   related_beats:
   - references/homeland/design/beats/ch18-we-never-met#3
@@ -81,14 +72,12 @@ beats:
   paragraph_start: 94
   paragraph_end: 97
   beat_type: payoff
-  function: Give the war a permission that denies the meeting.
   participants:
   - Matron Baenre
   - Matron SiNafay Hun'ett
   action: Baenre's chuckle sounds like a cough. She agrees, and she does not agree with SiNafay's forecast. A war may profit everyone. Malice is powerful, and the family deserves better than ninth. If the fight comes, Malice probably takes the council seat and replaces SiNafay. Baenre looks around and reads the same hope on the other faces. Let the two houses fight. Either outcome ends the threat of Malice. She hopes, further, that the young Do'Urden male falls and lifts her own son. Then she says the words SiNafay came for. The matter is settled. It is good that they never met this day. Every matron at the table nods.
   information: The permission is the agreement that the day did not happen. Baenre's preferred result is private and then shared by the faces she reads.
   emotional_change: SiNafay's wicked pleasure meets a drier, larger pleasure that expects her to lose.
-  tension_change: The hearing ends by erasing itself.
   state_change: The war is licensed and unofficial.
   related_beats:
   - references/homeland/design/beats/ch18-we-never-met#4

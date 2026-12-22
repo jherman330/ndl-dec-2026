@@ -1,0 +1,79 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch29-not-likely
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch29-not-likely
+status: draft
+beats:
+- id: references/homeland/design/beats/ch29-not-likely#1
+  order: 1
+  paragraph_start: 74
+  paragraph_end: 78
+  beat_type: reversal
+  function: Let her take the smile as a yes.
+  participants:
+  - Drizzt Do'Urden
+  - Matron Malice
+  action: A smile spreads when he looks into her cold eyes, and she takes the grin as acceptance. He echoes "Weapon master?" and answers "Not likely." She misunderstands again. She has seen him in battle, two wizards, and says he underestimates himself. He nearly laughs at the irony. She thinks he will fail where Zaknafein failed, fall into her trap as the former weapon master fell, and never climb back out. With threatening calm he says that she is the one who underestimates him, and he calls her Malice.
+  information: The first misunderstanding is the smile. The second is the phrase "Not likely," which she hears as doubt of his own skill. Her thought about the trap is narrated. The title she is denied in his address is matron.
+  emotional_change: Her satisfaction in the grin breaks toward argument. His irony nearly becomes a laugh, then a calm threat.
+  tension_change: An accepted bargain turns out to be a refusal she has not heard.
+  state_change: He has rejected the title. She has not yet understood the rejection as a rejection.
+  related_beats:
+  - references/homeland/design/beats/ch29-you-killed-him#3
+  confidence: observed
+- id: references/homeland/design/beats/ch29-not-likely#2
+  order: 2
+  paragraph_start: 79
+  paragraph_end: 86
+  beat_type: confrontation
+  function: Call the people, the rules, and the spider a lie.
+  participants:
+  - Briza
+  - Drizzt Do'Urden
+  - Matron Malice
+  action: Briza demands the title matron and holds back, seeing that Drizzt and everyone else are ignoring her as the drama plays. He says Malice asks him to serve her evil designs. He knows, and does not care, that all of them are fingering weapons or preparing spells, waiting for the moment to strike the blasphemous fool dead. Childhood memories of the agony of snake whips remind him of the punishment. His fingers close around a circular object, and that closure adds to his courage. He says the designs are a lie, as are the people, and he corrects "our" to "your." She reminds him that his skin is as dark as hers and that he is a drow who has never learned what that means. He says he does know. She demands that he act by the rules. He growls that her rules are a damned lie as well, as great a lie as the filthy spider she claims as a deity.
+  information: The verb after the courage is the garbled "contii1ued," and it is not restored. The circular object is not yet named. The skin argument is hers. The spider is his phrase for what she claims as a deity, and he does not use the name Lloth in this beat.
+  emotional_change: Ignoring Briza, he moves from a private refusal into blasphemy. She answers with the skin and the rules.
+  tension_change: A misunderstood no becomes a public insult the room is already arming against.
+  state_change: The family is waiting to strike. His hand is closed on the circular object. The refusal is now about the goddess.
+  related_beats:
+  - references/homeland/design/beats/ch29-not-likely#1
+  confidence: inferred
+- id: references/homeland/design/beats/ch29-not-likely#3
+  order: 3
+  paragraph_start: 87
+  paragraph_end: 90
+  beat_type: payoff
+  function: Spend Zak's globe before the whip can fall.
+  participants:
+  - Briza
+  - Drizzt Do'Urden
+  - Matron Malice
+  - Vierna
+  action: Briza cries him an insolent slug and raises the snake whip. He strikes first. He pulls the tiny ceramic globe from Zaknafein's pouch, cries a true god to damn them all, shuts his eyes, and slams the ball on the stone. The pebble inside, enchanted by a powerful light-emanating dweomer, erupts into his kin's sensitive eyes. He damns the Spider Queen as well. Malice reels and takes the great throne over in a heavy crash. Cries of agony and rage come from every corner. Vierna manages a countering spell and returns the room to its customary gloom.
+  information: The circular object is this globe, and the pouch is Zak's. The light is a dweomer on the pebble. He shuts his own eyes. Vierna is the one who restores the dark. The true god is cried and not named.
+  emotional_change: Her whip-cry becomes the room's agony. His cry is the strike.
+  tension_change: An armed chapel is blinded, and the dark comes back by a spell.
+  state_change: The globe is broken. The throne is overturned. The room is gloomy again.
+  related_beats:
+  - references/homeland/design/beats/ch29-two-less-wizards#4
+  - references/homeland/design/beats/ch29-not-likely#2
+  confidence: observed
+- id: references/homeland/design/beats/ch29-not-likely#4
+  order: 4
+  paragraph_start: 91
+  paragraph_end: 92
+  beat_type: departure
+  function: Leave the death order behind in a room that cannot move.
+  participants:
+  - Matron Malice
+  - Drizzt Do'Urden
+  action: Malice, still trying to shake off the fall, growls to get him and says she wants him dead. The others have hardly recovered enough to heed. The one already out of the house is spelled Dmzt in the source.
+  information: The spelling Dmzt is not normalized into a repaired printing. The order, the unrecovered family, and the escape from the house are the intact events around that spelling. No pursuit is shown catching him.
+  emotional_change: Her agony settles into a killing order that has no one ready to run it.
+  tension_change: The restored dark arrives after the quarry is gone.
+  state_change: She wants him dead. He is already out of the house.
+  related_beats:
+  - references/homeland/design/beats/ch29-not-likely#3
+  confidence: inferred

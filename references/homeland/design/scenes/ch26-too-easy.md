@@ -14,17 +14,18 @@ source_spans:
   paragraph_start: 20
   paragraph_end: 35
 word_count: 439
-description: Solitude looks like a completed errand to a wizard who has failed at this kill before. The panther resists, goes, and a second watcher saves his wand for the rest of the house.
-narrative_intent: Launch the kill command and show that Hun'ett's other weapon is aimed past Drizzt.
 pov: Masoj Hun'ett, then Alton DeVir
-scene_objective: Put Guenhwyvar on Drizzt's scent under orders to kill, and leave Alton's wand unspent.
-reader_knowledge:
+transition: The panther is already on the scent, so the chapter can return to the reel and arrive as a rescue the wizard did not order.
+beats_id: references/homeland/design/beats/ch26-too-easy
+summary: Solitude looks like a completed errand to a wizard who has failed at this kill before. The panther resists, goes, and a second watcher saves his wand for the rest of the house.
+literary_intent: Launch the kill command and show that Hun'ett's other weapon is aimed past Drizzt.
+reader_learning:
 - Masoj has failed before to destroy the secondboy of House Do'Urden. Matron SiNafay will be displeased if he fails again. He sees Drizzt leave alone and calls the chance unwitnessed and too easy.
 - The reader has already seen the hour of walking that ends on the angler's line, and can see Alton watching from behind a stalagmite mound. Masoj's count of no witnesses misses Alton. The fisher is still ahead of this gate.
 - Guenhwyvar hears the intent in the voice before the order to kill. The cat holds out, then the command and the hunt take it past the enchanted statues onto Drizzt's scent.
 - An extra word in the companion phrase is not taken as a rank. A damaged phrase around the resistance is not repaired. The resistance and the departure are plain.
 - Alton was given a powerful wand by Matron SiNafay when he set out after Masoj. He is disappointed the cat will do the killing and he will not see it. He keeps the wand for the rest of House Do'Urden.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/does-anyone-but-the-reader-hold-the-kill
   text: Does anyone but the reader and the wizard hold the intention to kill Drizzt with his own hand?
   state: resolved
@@ -46,12 +47,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/what-is-the-wand-being-saved-to-do
   text: What is the wand being saved to do if this kill succeeds?
   state: introduced
-reader_emotion: Masoj's ease is unpleasant, because the cat does not want the errand and the reader has just left Drizzt stuck and unarmed.
-reader_emotion_entering: Unease.
-reader_emotion_leaving: Dread.
-reader_emotion_transition: The reader begins uneasy at an easy chance and leaves in dread, because the cat does not want the errand and the quarry is stuck and unarmed.
-transition: The panther is already on the scent, so the chapter can return to the reel and arrive as a rescue the wizard did not order.
-beats_id: references/homeland/design/beats/ch26-too-easy
+observed:
+  reader_emotion: Masoj's ease is unpleasant, because the cat does not want the errand and the reader has just left Drizzt stuck and unarmed.
+  reader_emotion_entering: Unease.
+  reader_emotion_leaving: Dread.
+  reader_emotion_transition: The reader begins uneasy at an easy chance and leaves in dread, because the cat does not want the errand and the quarry is stuck and unarmed.
 ---
 
 Solitude looks like a completed errand to a wizard who has failed at this kill before. The panther resists, goes, and a second watcher saves his wand for the rest of the house.

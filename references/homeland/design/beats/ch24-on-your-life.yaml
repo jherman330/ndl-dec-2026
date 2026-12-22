@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch24-on-your-life
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 64
   paragraph_end: 67
   beat_type: arrival
-  function: Meet the returning brothers with a greeting that erases the elderboy.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
@@ -18,7 +16,6 @@ beats:
   action: A short while later the brothers come in exhausted and glad the adventure is over. Barely past the entrance, on the corridor to their rooms, they bump into Zaknafein coming the other way. He calls the hero returned and looks at Drizzt. Drizzt hears the sarcasm. Dinin, perturbed at being left out, says they completed the job successfully and starts to claim that he led. Zak says he knows the battle. It has been endlessly recounted throughout the city. He tells the elderboy to leave. He has unfinished business with the brother.
   information: The city already knows the fight. Zak's business is with Drizzt alone.
   emotional_change: Relief at getting home sours into exclusion.
-  tension_change: A tired return becomes a dismissal.
   state_change: Dinin is ordered out of his own corridor.
   related_beats: []
   confidence: observed
@@ -27,7 +24,6 @@ beats:
   paragraph_start: 68
   paragraph_end: 73
   beat_type: confrontation
-  function: End a sword reach before it becomes a draw.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
@@ -35,7 +31,6 @@ beats:
   action: Dinin growls that he leaves when he chooses. Zak's glare tells him he wishes to speak to Drizzt only, so leave. Dinin's hand goes to the sword hilt. Before the hilt moves an inch from the scabbard, Zak slaps him twice in the face with one hand. The other has produced a dagger and set the tip at Dinin's throat. Drizzt watches, certain Zak will kill Dinin if this continues. Zak says leave, on his life. Dinin throws his hands up, backs away, and warns that Matron Malice will hear of this.
   information: The hierarchy in the corridor is settled by speed, not by the patrol's kills.
   emotional_change: Pride collapses into a warned retreat. Drizzt's amazement is the fear of a killing.
-  tension_change: A verbal refusal becomes a blade at the throat.
   state_change: Dinin is disarmed of the moment and backing down the corridor.
   related_beats:
   - references/homeland/design/beats/ch24-on-your-life#1
@@ -45,7 +40,6 @@ beats:
   paragraph_start: 74
   paragraph_end: 77
   beat_type: decision
-  function: Have Drizzt choose the weapon master over the brother.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
@@ -53,7 +47,6 @@ beats:
   action: Zak laughs that he will tell Malice himself. He asks if Dinin thinks she will trouble herself on his behalf. As far as she cares, the family males determine their own hierarchy. He tells the elderboy to go, and to come back when he has found the courage to challenge. Dinin tells Drizzt to come with him. Zak reminds Drizzt that they have business. Drizzt looks from one to the other, stunned by their open willingness to kill each other, and says he will stay. He does have unfinished business with the weapon master. Dinin spits the word hero and storms away.
   information: Malice's indifference to male rank is Zak's stated protection. Drizzt's stay is his own sentence.
   emotional_change: The stun of the choice settles into a decision. Dinin leaves on scorn.
-  tension_change: A three-way standoff thins to two.
   state_change: Dinin is gone. Drizzt remains with Zaknafein.
   related_beats:
   - references/homeland/design/beats/ch24-on-your-life#2

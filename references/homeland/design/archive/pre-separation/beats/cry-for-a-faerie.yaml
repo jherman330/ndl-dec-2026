@@ -1,0 +1,39 @@
+# Beats for one scene.
+id: references/homeland/design/beats/cry-for-a-faerie
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/cry-for-a-faerie
+status: draft
+beats:
+- id: references/homeland/design/beats/cry-for-a-faerie#1
+  order: 1
+  paragraph_start: 32
+  paragraph_end: 32
+  beat_type: exposition
+  function: Name the enemy the society prefers.
+  participants:
+  - Drizzt Do'Urden
+  action: The narration summarizes five more years and the lesson that surface elves explain whatever is wrong.
+  information: Female supremacy stays the whip's accent. The faerie hatred is taught from the first understood words. The narration calls the enemy fabricated.
+  emotional_change: A single chapel becomes a culture.
+  tension_change: The personal beating is given a political use.
+  state_change: The years are accounted for.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/cry-for-a-faerie#2
+  order: 2
+  paragraph_start: 33
+  paragraph_end: 33
+  beat_type: payoff
+  function: Show the conditioned cry.
+  participants:
+  - Drizzt Do'Urden
+  - Vierna Do'Urden
+  action: The fangs of the whip cut his back and he calls for a faerie's death.
+  information: The narration adds that this hatred is rarely rational.
+  emotional_change: Pain is spent as hatred.
+  tension_change: The chapter stops on the reflex.
+  state_change: The substitution is in his mouth.
+  related_beats:
+  - references/homeland/design/beats/cry-for-a-faerie#1
+  confidence: observed

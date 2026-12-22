@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch22-enemy-saved-his-life
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 60
   paragraph_end: 63
   beat_type: confrontation
-  function: State the hatred as the law of the melee Belwar is stuck in.
   participants:
   - Belwar Dissengulp
   - svirfnebli miners
@@ -18,7 +16,6 @@ beats:
   action: Faerie fire in purple outlines the gnomes for arrows and swords. The gnomes answer mostly with illusions. One soldier cries a way down and slams his face into a wall that had looked like a corridor. The tricks keep the drow somewhat confused, and still Belwar grows frightened. His elemental, strongest magic and only hope, is taking too long with the single drow far back in the main chamber. He wants the monster beside him when the main combat begins. He orders tight defensive formations and hopes they hold. Then the drow, no longer detained by the tricks, are on them, and fury steals the fear. He lashes with the heavy pick and smiles grimly when it bites drow flesh. Magic, formations, and plans dissolve into the frenzy. What matters is the pick head or the blade sinking into flesh. Above all others, deep gnomes hate the drow, and in all the Underdark there is nothing a dark elf enjoys more than slicing a svirfnebli into littler pieces.
   information: Belwar knows the elemental is occupied by one warrior and that the delay is dangerous. The mutual hatred is the narrator's summary of the brawl, not a speech. The escape-tunnel plan is not yet the action. They are still in the fight.
   emotional_change: Fright at the missing elemental turns into a grim smile at the first bite of the pick.
-  tension_change: Illusion and formation collapse into a frenzy with a stated pleasure in the cutting.
   state_change: The gnome line is in a general melee. Belwar is fighting without the elemental.
   related_beats:
   - references/homeland/design/beats/ch22-summoning-stone#6
@@ -28,7 +25,6 @@ beats:
   paragraph_start: 64
   paragraph_end: 67
   beat_type: loss
-  function: Turn the broken mist of the cat into a walk toward the elemental.
   participants:
   - Drizzt Do'Urden
   - Masoj Hun'ett
@@ -37,7 +33,6 @@ beats:
   action: Drizzt rushes to the spot and finds unbroken floor. He gasps for Masoj, the one schooled in this magic. A broken "an. swers" is answers. Before the wizard can answer, the floor erupts behind him. He spins, weapons ready, to the towering elemental. The great panther rolls off its shoulders as broken mist and breaks apart as it nears the floor. He ducks another blow without taking his eyes off the dissipating cloud. He asks if Guenhwyvar is no more, if his only friend is gone forever. A new light grows in his lavender eyes, a primal rage through the body. He looks back at the elemental unafraid, promises "You are dead," and walks in.
   information: The cat returns as mist that fails before it reaches the floor. Masoj is close enough to be asked and does not get the answer out. The promise is spoken to a creature the narration says cannot understand the words.
   emotional_change: The search for an explanation becomes helpless agony, then a rage that cancels the fear.
-  tension_change: A disappearance becomes a personal vow.
   state_change: Drizzt is advancing on the elemental in rage. Guenhwyvar is, to his eye, broken mist.
   related_beats:
   - references/homeland/design/beats/ch22-summoning-stone#6
@@ -47,7 +42,6 @@ beats:
   paragraph_start: 68
   paragraph_end: 72
   beat_type: confrontation
-  function: Let the grace of the rage clear the chamber down to three witnesses.
   participants:
   - Drizzt Do'Urden
   - Masoj Hun'ett
@@ -55,7 +49,6 @@ beats:
   action: The elemental cannot understand him. It drops an arm to squash him. He does not parry. He knows he cannot deflect it. Just as the arm would reach him he dashes forward, inside its range. The quickness surprises the monster. The flurry takes Masoj's breath. The wizard has never seen such grace or fluidity. Drizzt climbs up and down the body, hacking, digging points home, flicking off pieces of stone skin. The elemental howls its avalanche howl and spins, catching air or its own body. Blind anger brings the swordsman new expertise. Masoj mutters "Impossible" when he finds his breath, and asks himself whether the young Do'Urden can actually defeat an elemental. He scans the area. Several drow and many gnomes lie dead or grievously wounded. The main fighting moves farther off as gnomes find the tiny escape tunnels and the drow, enraged beyond good sense, follow. Guenhwyvar is gone. In this chamber the witnesses are Masoj, the elemental, and Drizzt. The invisible wizard feels his mouth draw into a smile. Now is the time to strike.
   information: Escape tunnels are in use. Pursuit is reckless. Masoj is still invisible, still the hidden witness, and he names the moment himself. Drizzt is winning.
   emotional_change: Rage becomes mastery. The wizard's awe draws up into a smile.
-  tension_change: A hopeless walk-in becomes a beating the hidden killer decides he must interrupt.
   state_change: The elemental is nearly beaten and lurching. The chamber's living witnesses are three. Masoj has chosen to strike.
   related_beats:
   - references/homeland/design/beats/ch22-enemy-saved-his-life#2
@@ -66,7 +59,6 @@ beats:
   paragraph_start: 73
   paragraph_end: 78
   beat_type: betrayal
-  function: Spend the lightning on the swordsman and let the painlessness disappoint the caster.
   participants:
   - Masoj Hun'ett
   - Drizzt Do'Urden
@@ -74,7 +66,6 @@ beats:
   action: Drizzt has the elemental lurching, nearly beaten, when the bolt roars in. Lightning blinds him and throws him into the back wall. He watches his hands twitch and his stark white hair dance before unmoving eyes. He feels nothing, no pain and no reviving breath, and hears nothing, as if his life force had been suspended. A broken "some-how" is the word somehow. The attack dispels the invisibility. Masoj comes back in view, laughing wickedly. The elemental, a broken crumbled mass, slowly slips into the floor. Masoj asks if he is dead. The voice breaks the hush of deafness in dramatic booms. Drizzt cannot answer, and does not know the answer. He hears "Too easy" and suspects the wizard means him, not the elemental. Tingling returns to fingers and bones. His lungs grab air. He gasps, then finds control, and realizes he will survive. Masoj glances for returning witnesses, sees none, and mutters "Good" as Drizzt regains his senses. He is truly glad the death was not so very painless. He thinks of another spell that would make the moment more fun.
   information: The bolt hits while Drizzt is winning. Invisibility falls because of that attack. The elemental is leaving into the floor on its own, beaten. No witness has returned. Masoj wants a more painful continuation. The scene does not name the spell he thinks of next.
   emotional_change: Mastery is suspended into a blank, then breath. The wizard's laugh wants a slower death.
-  tension_change: A finishing duel is replaced by an execution that has not quite finished.
   state_change: Drizzt is alive, down, and recovering. Masoj is visible and unwitnessed. The elemental is sinking away.
   related_beats:
   - references/homeland/design/beats/ch22-enemy-saved-his-life#3
@@ -84,7 +75,6 @@ beats:
   paragraph_start: 79
   paragraph_end: 82
   beat_type: reversal
-  function: Let the elemental's hand save the man it was supposed to kill for.
   participants:
   - the earth elemental
   - Masoj Hun'ett
@@ -92,7 +82,6 @@ beats:
   action: A gigantic stone hand reaches out of the floor, grasps Masoj's leg, and pulls his feet into the stone. His face twists in a silent scream. The narration says Drizzt's enemy saved his life. Drizzt snatches a scimitar from the ground and hacks the arm. The weapon slices in. The head reappears between Drizzt and Masoj, howls, and pulls the trapped wizard deeper. With both hands on the hilt Drizzt strikes as hard as he can and splits the head in half. This rubble does not sink back into its earthen plane. The elemental is destroyed.
   information: The beaten elemental was not gone. Its last act traps the wizard and, by interrupting him, saves Drizzt. Destruction this time is final. The body stays rubble on this plane.
   emotional_change: A silent scream replaces the laugh. Drizzt's recovery becomes a finishing blow for the monster, not for the wizard.
-  tension_change: An execution reverses into a rescue performed by the murderer Masoj had been waiting on.
   state_change: The elemental is destroyed. Masoj is being pulled into the stone. Drizzt is armed and up.
   related_beats:
   - references/homeland/design/beats/ch22-enemy-saved-his-life#4
@@ -102,14 +91,12 @@ beats:
   paragraph_start: 83
   paragraph_end: 87
   beat_type: exposition
-  function: Use the gate lecture to calm the rescuer and to move the bolt off Masoj's aim.
   participants:
   - Masoj Hun'ett
   - Drizzt Do'Urden
   action: Masoj demands to be gotten out. Drizzt looks at him, hardly believing he is alive, waist-deep in solid stone. The name is printed "Masoi" in that sentence and read as Masoj. Drizzt gasps "How?" and cannot find the words. A broken "You. ." is the unfinished you. Masoj cries to just get him out. Drizzt fumbles, not knowing where to begin. Masoj explains that elementals travel between planes, knowing he has to calm Drizzt to get out, and knowing the conversation can go a long way toward deflecting the obvious suspicion that the lightning was aimed at Drizzt. The ground an earth elemental traverses becomes a gate between the Plane of Earth and the Material Plane. The stone parted around him as the monster pulled him in, and it is quite uncomfortable. He twitches as the stone tightens on one foot. The gate is closing fast.
   information: Masoj states the suspicion he is trying to deflect, so the aim of the bolt is a live question between them and a plan in the explanation. The gate is real enough that the stone is tightening. He is alive to the waist.
   emotional_change: Amazement on Drizzt's side, pain and a managed calm on Masoj's.
-  tension_change: A burial becomes a closing gate and a race for clerics, with the murder question pushed into the lecture.
   state_change: Masoj is trapped and talking. Drizzt is the person who has to free him. The suspicion has been named by the man who wants it dropped.
   related_beats:
   - references/homeland/design/beats/ch22-enemy-saved-his-life#5
@@ -119,7 +106,6 @@ beats:
   paragraph_start: 88
   paragraph_end: 93
   beat_type: recognition
-  function: Put the figurine in Drizzt's hand and take it back unflawed.
   participants:
   - Drizzt Do'Urden
   - Masoj Hun'ett
@@ -127,7 +113,6 @@ beats:
   action: Drizzt starts, "Then Guenhwyvar might be," and does not finish. He plucks the statuette from Masoj's front pocket and inspects it for flaws in the perfect design. Masoj demands it, embarrassed and angry. Drizzt hands it over reluctantly. Masoj glances and drops it back into the pocket. Drizzt has to ask if Guenhwyvar is unharmed. Masoj snaps that it is not his concern. The wizard too is worried about the cat, but at this moment the sentence breaks, and the next paragraph says Guenhwyvar is the least of his troubles. The gate is closing. He tells Drizzt to go get the clerics.
   information: The figurine shows no flaw to Drizzt's inspection. That is not a stated return of the cat. Masoj refuses the question and is himself worried. The clerics are the errand. The paragraph break mid-sentence is kept as one thought split, not as two motives.
   emotional_change: A reach toward hope for the cat is embarrassed back into the pocket, and the wizard's worry is ranked under the closing stone.
-  tension_change: The cat's fate is deferred to an errand that has to happen now.
   state_change: Masoj still holds the figurine. Drizzt is sent for clerics. Guenhwyvar's life is unconfirmed.
   related_beats:
   - references/homeland/design/beats/ch22-enemy-saved-his-life#2
@@ -138,14 +123,12 @@ beats:
   paragraph_start: 94
   paragraph_end: 94
   beat_type: reversal
-  function: Take the swordsman before the errand starts.
   participants:
   - Belwar Dissengulp
   - Drizzt Do'Urden
   action: Before Drizzt can start off, a slab of stone in the wall behind him slides away. A broken "be. hind" is behind. The rock-hard fist of Belwar Dissengulp slams into the back of his head.
   information: The narration names the fist as Belwar's. Drizzt is hit from behind and does not receive the name in dialogue. The clerics have not been reached. What the blow does to consciousness is the chapter's last image, not a sentence of waking.
   emotional_change: The errand is cut off by a blow he does not see coming.
-  tension_change: A rescue-in-progress ends on the prisoner being taken.
   state_change: Drizzt is struck down by Belwar at a secret door. Masoj is still in the floor. The chapter stops.
   related_beats:
   - references/homeland/design/beats/ch22-enemy-saved-his-life#1

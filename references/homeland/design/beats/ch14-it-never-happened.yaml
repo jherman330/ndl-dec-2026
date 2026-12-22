@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch14-it-never-happened
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 77
   paragraph_end: 84
   beat_type: reveal
-  function: Deliver the vengeance rumor and the name DeVir.
   participants:
   - Vierna Do'Urden
   - Dinin Do'Urden
@@ -18,7 +16,6 @@ beats:
   action: Dinin asks why she came and bristles that a male master deserves respect. She checks the hall, shuts the door, and warns them of rumors of vengeance against the house. She presumes the cause is the elimination of House DeVir. Little is known. Dinin asks what penalty can still fall years later. She tells them to listen anyway. Drizzt asks if they were accused of a wrongful deed and says the family should call out the false accuser. They smile. She laughs at wrongful. He is lost.
   information: The rumor is vague. She came to raise their guard for the coming months. Drizzt still thinks a false charge is something a house denies in public.
   emotional_change: Irritation and duty on their side, confusion on his.
-  tension_change: A scolding visit becomes a war warning he does not understand.
   state_change: Both brothers have been warned. The deed has been named and not yet explained to him.
   related_beats: []
   confidence: observed
@@ -27,7 +24,6 @@ beats:
   paragraph_start: 85
   paragraph_end: 97
   beat_type: reveal
-  function: Put House Do'Urden and Zaknafein inside the elimination.
   participants:
   - Dinin Do'Urden
   - Vierna Do'Urden
@@ -35,7 +31,6 @@ beats:
   action: Dinin says that on the night Drizzt was born, House DeVir ceased to exist, and thanks him for an excellent attack. Drizzt gasps the house's name. He knew such battles happened and had hoped his family was above them. Vierna boasts that it was one of the finest eliminations, with no witness left alive. He asks if they murdered another family. Dinin warns him to watch his words. A perfect deed, in the city's eyes, never happened. Drizzt says DeVir still ceased to exist. Dinin laughs and calls him the child. One question gets out. Where was Zaknafein? In the chapel of House DeVir's clerics. Her next line, damaged on the page, is paraphrased as Zaknafein playing that part very well. Drizzt rocks back. He knew Zak had killed drow and clerics of Lloth. He had assumed necessity and self-defense.
   information: The attack is dated to his birth. No witness remains. The city's rule is that a clean elimination did not occur. Zak's place is the clerics' chapel. The damaged name is not a second person.
   emotional_change: Hope fails. Pride on their side. Bile and disbelief on his.
-  tension_change: A rumor becomes his own house's crime and his mentor's role in it.
   state_change: Drizzt knows Do'Urden destroyed DeVir and that Zak was part of it. The public story remains that it never happened.
   related_beats:
   - references/homeland/design/beats/ch14-it-never-happened#1
@@ -45,7 +40,6 @@ beats:
   paragraph_start: 98
   paragraph_end: 110
   beat_type: reveal
-  function: Name the third son, the meld, and the sword in Nalfein's back.
   participants:
   - Vierna Do'Urden
   - Dinin Do'Urden
@@ -53,7 +47,6 @@ beats:
   action: She demands respect and says he owes Dinin his life for drawing on him. Dinin is curious that she knows. She reminds him they were melded, so of course she knows. Drizzt is afraid of the answer. She says he was to be the third living son. Nalfein's name sticks in his throat. All he has ever learned is that another drow killed Nalfein. She says he will learn at Arach-Tinilith that third living sons are customarily sacrificed to Lloth, that he was promised, and that on the night of the DeVir battle Dinin became elderboy. She can speak because it is too old to punish. He demands what Dinin did. She says, calmly, that Dinin put his sword into Nalfein's back. Drizzt is on the edge of nausea. Sacrifice, murder, and a family annihilated, children included, hit him together. She demands the respect again. The life is a debt.
   information: The meld is her source. She does not describe a feeling in this room. The sacrifice custom is what she says he was promised. The stab is stated as fact between the siblings.
   emotional_change: Fear of the reply becomes nausea and panic.
-  tension_change: Family pride becomes a death he was supposed to be, avoided by another death.
   state_change: Drizzt knows who killed Nalfein and why Vierna kept it. Dinin stands proud and unpunished.
   related_beats:
   - references/homeland/design/beats/ch14-it-never-happened#2
@@ -63,7 +56,6 @@ beats:
   paragraph_start: 111
   paragraph_end: 126
   beat_type: decision
-  function: Shut his mouth once he understands Dinin wants him dead.
   participants:
   - Vierna Do'Urden
   - Dinin Do'Urden
@@ -71,7 +63,6 @@ beats:
   action: She warns them both. If the house is on a course of war and either strikes the other, the four high priestesses, Malice and the sisters, come down on him. She leaves. Drizzt wants a dark corner. Dinin says he leaves when dismissed and repeats place in Academy and family. Drizzt asks if that is how Dinin remembered his place with Nalfein. Dinin says the battle was won and the act brought the family no peril. Disgust makes Drizzt feel the floor climbing. Dinin calls the world difficult. Drizzt says they make it so. He wants to implicate the Spider Queen and the religion that sanctions the treachery. He does not. He understands Dinin wants him dead and would use the females if given the chance. Dinin tells him to accept his surroundings, know his enemies, and defeat them. Drizzt supplies the means. Dinin calls that the mark of a true warrior. Drizzt asks if their enemies are drow. Dinin says they are drow warriors and do what they must to survive. Drizzt, resigned rather than outraged, says that is what Dinin did on the night of the birth, and got away cleanly. Dinin's expected reply stings. It never happened.
   information: Four high priestesses are the enforcement. The religion is the charge he swallows. Dinin's denial is the last word and is not a new argument.
   emotional_change: Outrage burns down into resignation and a precise fear of his brother.
-  tension_change: A war warning ends as a lesson in what may be said.
   state_change: Vierna is gone. Drizzt is not dismissed into agreement. The deed remains officially unreal.
   related_beats:
   - references/homeland/design/beats/ch14-it-never-happened#3

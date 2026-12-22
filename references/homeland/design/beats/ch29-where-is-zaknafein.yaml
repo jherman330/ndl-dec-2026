@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch29-where-is-zaknafein
 type: beats
 work: references/homeland/work
@@ -10,13 +9,11 @@ beats:
   paragraph_start: 18
   paragraph_end: 20
   beat_type: setup
-  function: Walk the unnamed harm into the chapel.
   participants:
   - Drizzt Do'Urden
   action: Dread grows as he heads down the long decorated corridor to the chapel anteroom. He asks himself whether Malice or any of them brought Zak harm, and for what purpose. The notion seems illogical and still presses him every step, as if some sixth sense were warning him. There is still no sign of anyone.
   information: The purpose question has a stray comma and remains a question. The verb of the pressing is split as "it i nagged" and is not rejoined. The sixth sense is a comparison, not a named power. No harm is confirmed.
   emotional_change: A riddle thickens into dread he calls illogical.
-  tension_change: An empty corridor does the warning the people do not.
   state_change: He is at the approach to the anteroom, and the house still has not shown itself.
   related_beats: []
   confidence: inferred
@@ -25,7 +22,6 @@ beats:
   paragraph_start: 21
   paragraph_end: 23
   beat_type: arrival
-  function: Assemble everyone except the man he came for.
   participants:
   - Drizzt Do'Urden
   - Matron Malice
@@ -37,7 +33,6 @@ beats:
   action: The ornate doors swing in, magically and silently, as he raises a hand to knock. He sees Malice first, smug on her throne at the rear, her smile inviting. His discomfort does not diminish when he enters. The whole family is there, Briza, Vierna, and Maya at their matron's sides, Rizzen and Dinin unobtrusive by the left wall. The whole family, except Zak.
   information: The doors open before the knock. The smile is inviting and does not ease him. Zak's absence is the last fact of the entrance, repeated.
   emotional_change: An invitation fails against discomfort.
-  tension_change: The empty house becomes a full room with one gap.
   state_change: He is inside the anteroom with the family, and Zak is not among them.
   related_beats:
   - references/homeland/design/beats/ch29-where-is-zaknafein#1
@@ -47,7 +42,6 @@ beats:
   paragraph_start: 24
   paragraph_end: 34
   beat_type: confrontation
-  function: Trade his night outside for a threat, and withhold Zak.
   participants:
   - Matron Malice
   - Drizzt Do'Urden
@@ -55,7 +49,6 @@ beats:
   action: Malice studies his wounds and says she instructed him not to leave the house. She is not scolding, and she asks where the travels took him. He asks where Zaknafein is. Briza yells him back to the matron's question, snake whip prominent on her belt. He glares. She recoils, feeling the same bitter chill Zaknafein cast over her earlier in the night. Malice repeats the instruction, still calm, and asks why he disobeyed. He says he had urgent matters and did not wish to bother her. She explains that war is upon them, that he is vulnerable alone in the city, and that the house cannot afford to lose him now. He says the business had to be handled alone. She asks if it is completed. He says it is. She trusts, calm and even, that he will not disobey again, and he understands at once the severity of the threat.
   information: The chill is narrated as the same one Zak cast earlier in the night. That earlier casting is not in this chapter. The business is completed and unnamed. The threat is his reading of her calm.
   emotional_change: Her calm holds. His answers stay short. Briza's shout breaks into a recoil.
-  tension_change: A location question is replaced by his question, then forced back, and closed as a threat.
   state_change: The leaving is confessed as completed. Zak's location is still unasked in any answer. The whip was displayed and not used.
   related_beats: []
   confidence: observed
@@ -64,7 +57,6 @@ beats:
   paragraph_start: 35
   paragraph_end: 39
   beat_type: recognition
-  function: Hear the mission and refuse it as the truth.
   participants:
   - Drizzt Do'Urden
   - Matron Malice
@@ -72,7 +64,6 @@ beats:
   action: Malice moves to other matters. He dares the question again. Briza mumbles a curse and pulls the whip. Malice's outstretched hand stays her. They need tact, not brutality, to bring him under control at this critical time, and punishment can wait until House Hun'ett is properly defeated. She tells him not to concern himself with the weapon master's fate. Zak works for the good of the house even as they speak, on a personal mission. Drizzt does not believe a word. Zak would never have left without his weapons. The truth hovers about his thoughts, and he will not let it in.
   information: The mission is her sentence. The disbelief rests on the belt he already found. The hovering truth is not named in this scene.
   emotional_change: Daring becomes disbelief, and the disbelief stops short of the thought.
-  tension_change: A second asking brings the whip out and then a lie he can hear.
   state_change: The official account is a personal mission. He has rejected it and refused the next thought.
   related_beats:
   - references/homeland/design/beats/ch29-the-sword-belt#4

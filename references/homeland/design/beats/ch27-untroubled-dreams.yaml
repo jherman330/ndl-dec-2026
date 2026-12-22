@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch27-untroubled-dreams
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 1
   paragraph_end: 3
   beat_type: reflection
-  function: Give him the peace of a secret that is over.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: He sinks into the most comfortable rest he has known. Dreams come in a rush and only deepen the comfort. He is free of the secret and of the lie that dominated every day of his adult life. Drizzt survived. Even the Academy could not daunt the youth's spirit or his sense of morality. Zaknafein is no longer alone. The dreams show him the same possibilities that followed Drizzt out of the city. Side by side they would stand, two as one, against the perverted foundations of Menzoberranzan.
   information: The ended lie is the secret of his adult life. The son's survival of the Academy, with morality intact, is what ends the solitude. The dream repeats the partnership Drizzt carried into the tunnels.
   emotional_change: A lifetime of concealment opens into ease.
-  tension_change: The night is unthreatened inside the dream.
   state_change: He is asleep, and the partnership is real to him.
   related_beats: []
   confidence: observed
@@ -26,7 +23,6 @@ beats:
   paragraph_start: 4
   paragraph_end: 8
   beat_type: reversal
-  function: Make the deep sleep the way in.
   participants:
   - Zaknafein Do'Urden
   - Briza
@@ -35,7 +31,6 @@ beats:
   action: A sting in his foot wakes him. Briza is at the foot of the bed with the snake whip. He reaches for his sword and finds it gone. Vierna holds it. On the opposite side, Maya holds the other. He wonders how they entered so quietly and credits magical silence, and he is surprised he did not sense them. Nothing had ever caught him unawares, awake or asleep. He had never slept so peacefully. He grants that, in Menzoberranzan, such pleasant dreams may be dangerous.
   information: Both swords are already in the sisters' hands. The whip is Briza's. The failure to wake is new in his experience, and he ties it to the peace of the dream.
   emotional_change: Comfort breaks into surprise, then into a verdict on the dream.
-  tension_change: Sleep becomes an ambush.
   state_change: He is awake, unarmed, and surrounded in his own room.
   related_beats:
   - references/homeland/design/beats/ch27-untroubled-dreams#1
@@ -45,14 +40,12 @@ beats:
   paragraph_start: 9
   paragraph_end: 13
   beat_type: confrontation
-  function: Refuse him the weapons and make her lower the whip.
   participants:
   - Zaknafein Do'Urden
   - Briza
   action: Briza announces that Matron Malice will see him. He answers, casually, that he is not properly dressed, and asks for his belt and weapons. She snaps that they do not please, more at her sisters than at him, and says he will not need the weapons. He thinks otherwise. She raises the whip. He warns her to be certain of Malice's intentions before she acts so boldly. Reminded of the power of the male she is threatening, she lowers the weapon.
   information: The refusal of the weapons is a quarrel with her sisters as well as an order to him. His warning is enough to put the whip down. Malice's purpose is still unstated.
   emotional_change: His calm is a provocation. Her boldness shrinks when she remembers who he is.
-  tension_change: A raised whip is checked before a blow.
   state_change: He will go unarmed. Briza will not start the whipping here.
   related_beats:
   - references/homeland/design/beats/ch27-untroubled-dreams#2
@@ -62,7 +55,6 @@ beats:
   paragraph_start: 14
   paragraph_end: 16
   beat_type: arrival
-  function: Deliver him to a matron who is already waiting.
   participants:
   - Zaknafein Do'Urden
   - Briza
@@ -72,7 +64,6 @@ beats:
   action: He rolls out of bed and puts the same glare on Maya and on Vierna in turn, reading their reactions for Malice's reasons. They surround him on the way out, keeping a cautious, ready distance from the weapon master. He tells Briza, quietly, that it must be serious. She turns and gives him a wicked smile that does not ease the suspicion. Neither does Malice, leaning forward on her throne in anticipation even before they enter.
   information: He is still guessing the charge from the sisters' faces. The smile and the lean confirm seriousness and do not name it.
   emotional_change: Control of the room settles into suspicion.
-  tension_change: The corridor delivers him to an audience already in motion.
   state_change: He is at the throne room door, unarmed, with Malice poised to receive him.
   related_beats:
   - references/homeland/design/beats/ch27-untroubled-dreams#3

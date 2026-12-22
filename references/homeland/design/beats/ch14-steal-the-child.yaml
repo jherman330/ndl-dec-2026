@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch14-steal-the-child
 type: beats
 work: references/homeland/work
@@ -10,13 +9,11 @@ beats:
   paragraph_start: 22
   paragraph_end: 27
   beat_type: pursuit
-  function: Get him to the child without a battle he wants.
   participants:
   - Drizzt Do'Urden
   action: He takes a ledge, slips the bend, and makes out five beasts through the cool blur of their shells. Two guard the corridor. Three in a cul-de-sac toy with a crying shape. He creeps past the sentries. The child is alive in a broken heap. He means to steal her, not to fight. The patrol comes around the bend and forces him. His shout about the sentries probably saves the first four. A clawed foot rises over the child.
   information: Five monsters, a living child, and a patrol too loud for a hearing hunter. The crying shape's damaged wording is paraphrased.
   emotional_change: Passion holds, then snaps into the need to act.
-  tension_change: A theft becomes a warning and a raised foot.
   state_change: Stealth is spent. The child is one step from being crushed.
   related_beats: []
   confidence: inferred
@@ -25,13 +22,11 @@ beats:
   paragraph_start: 28
   paragraph_end: 37
   beat_type: confrontation
-  function: Spend his fury on the monster over the child.
   participants:
   - Drizzt Do'Urden
   action: Size and shell do not slow him. Two horrors rush the ledge. He leaps onto the third, beats at the beak, rides it down, trips it, and stays on it against prudence because the child screams. He drives both points through a crack into the brain. A claw opens his back. He comes up with one horror charging and the other picking up the child.
   information: The shell is too stiff for the monster to twist free. His back is cut to blood. Three stood between him and the child when he started.
   emotional_change: Fear for her becomes rage the monster can read.
-  tension_change: He wins the first body and loses the moment he needed.
   state_change: One hook horror is dead. The child is in another's hands. He is wounded.
   related_beats:
   - references/homeland/design/beats/ch14-steal-the-child#1
@@ -41,14 +36,12 @@ beats:
   paragraph_start: 38
   paragraph_end: 38
   beat_type: loss
-  function: End the screams he ran for.
   participants:
   - Drizzt Do'Urden
   - the child
   action: He starts forward and is slapped back. He watches the other hook horror end the child's screams.
   information: The rescue has failed while he is still in the fight.
   emotional_change: Determination becomes horror.
-  tension_change: The reason for the charge is gone and the monsters are not.
   state_change: The child is dead.
   related_beats:
   - references/homeland/design/beats/ch14-steal-the-child#2
@@ -58,7 +51,6 @@ beats:
   paragraph_start: 39
   paragraph_end: 45
   beat_type: confrontation
-  function: Finish the cul-de-sac after the reason is gone.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
@@ -66,7 +58,6 @@ beats:
   action: Rage replaces the rescue. He sets both blades against the wall and lets the charging horror impale itself on its own weight, then twists and shoves it down. The last one has him while his blades are stuck, until Dinin and Berg'inyon come off the same ledge. He frees one blade, ignores the ribs and the gash, and the three of them drop it in seconds. The corridor is clear. One student died against the sentries.
   information: The second patrol was close enough to enter on the ledge he used. Two of his enemies are dead by him before that help, and he helps with the third.
   emotional_change: Fury does the work. The kills do not relieve him.
-  tension_change: A corner with no escape becomes a cleared room and a counted loss.
   state_change: The monsters in the cul-de-sac are dead. One student is dead. The child's body remains.
   related_beats:
   - references/homeland/design/beats/ch14-steal-the-child#3

@@ -1,0 +1,59 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch29-you-killed-him
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch29-you-killed-him
+status: draft
+beats:
+- id: references/homeland/design/beats/ch29-you-killed-him#1
+  order: 1
+  paragraph_start: 57
+  paragraph_end: 60
+  beat_type: reveal
+  function: Let the station pronounce the death.
+  participants:
+  - Drizzt Do'Urden
+  - Matron Malice
+  action: He demands, over the chorus, where Zak is. Silence drops as quickly as the tumult began. She keeps to tact despite the impudence and says Zak is of no concern. Drizzt is the weapon master of House Do'Urden now. Lloth has forgiven his insolence. No crimes weigh against him. His career may begin anew, to glorious heights. The words cut him as his own scimitar might. He whispers aloud that she killed Zak. The truth is too awful to stay in silent thought.
+  information: The forgiveness and the clean record are her statements. The whisper is the truth he had not let in, now named as her killing of Zak. Lloth is the name she uses here.
+  emotional_change: Impudence meets tact, and the tact cuts harder than a scolding. The withheld thought breaks into a whisper.
+  tension_change: War noise collapses, and a promotion arrives as an obituary.
+  state_change: He has said that she killed Zaknafein. She has named Drizzt weapon master.
+  related_beats:
+  - references/homeland/design/beats/ch29-where-is-zaknafein#4
+  confidence: observed
+- id: references/homeland/design/beats/ch29-you-killed-him#2
+  order: 2
+  paragraph_start: 61
+  paragraph_end: 66
+  beat_type: confrontation
+  function: Return the killing and price it as the goddess's due.
+  participants:
+  - Matron Malice
+  - Drizzt Do'Urden
+  - Dinin
+  action: Her face gleams, hot with rage, and she shoots the sentence back. He killed Zak. His insolence demanded repayment to the Spider Queen. His tongue tangles behind his teeth. She relaxes in the chair and says that he lives, as the elven child lives. Dinin is not the only one who gasps. She sneers that they know of his deception, that the Spider Queen always knew, and that she demanded restitution. He can hardly get the words out. He asks if she sacrificed Zaknafein and gave him to that Spider Queen.
+  information: The opening mark on the elven-child clause is damaged. The claim kept is the pairing of his life with the elven child's life. The gasp tells the room that the deception was not common knowledge among everyone present. The restitution is her account of the Spider Queen's demand. His question uses Spider Queen, not the name Lloth.
+  emotional_change: Rage flashes and then relaxes into a sneer. He is tangled, then barely able to ask.
+  tension_change: A whispered accusation becomes a theology the whole room hears.
+  state_change: The death is now a claimed sacrifice. The elven child and the deception are in the open.
+  related_beats:
+  - references/homeland/design/beats/ch29-you-killed-him#1
+  confidence: observed
+- id: references/homeland/design/beats/ch29-you-killed-him#3
+  order: 3
+  paragraph_start: 67
+  paragraph_end: 73
+  beat_type: decision
+  function: Offer the dead man's station in exchange for the son's life.
+  participants:
+  - Matron Malice
+  - Drizzt Do'Urden
+  action: She warns him to watch how he speaks of Queen Lloth, tells him to forget Zaknafein, and points him at his own life, a warrior son with glories and a station of honor offered. What he looks at is a life of battle and of killing drow. Seeing the inward struggle, she says he has no options. She offers his life. In exchange he must do as she bids, as Zaknafein once did. He spits, sarcastic, that she kept her bargain with Zak. She protests that she did, and that Zaknafein went willingly to the altar for Drizzt's sake. The words sting for only a moment. He will not accept the guilt. He followed the only course he could, on the surface against the elves and here in the city. She calls the offer a good one, given before all the family, beneficial to both, and she names him, as a question, weapon master.
+  information: The killing life is what he sees in the offer, not a schedule she recites. Zak's willingness and the "for your sake" are her protest. His refusal of the guilt cites the surface against the elves and the city, without a further account of either. The question "Weapon Master?" is the offer still waiting.
+  emotional_change: Her warning settles into a bargain. The sting of Zak's willingness fails to become the guilt she assigns. Sarcasm is his answer to her faithfulness.
+  tension_change: A sacrifice story becomes a contract spoken in front of witnesses.
+  state_change: The offer is public and unanswered. He has refused the guilt and not yet refused the title.
+  related_beats:
+  - references/homeland/design/beats/ch29-you-killed-him#2
+  confidence: observed

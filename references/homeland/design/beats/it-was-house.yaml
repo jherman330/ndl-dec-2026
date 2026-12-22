@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/it-was-house
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 33
   paragraph_end: 43
   beat_type: reveal
-  function: Give him his mother's face and her failure to know him.
   participants:
   - Alton DeVir
   - Matron Ginafae
@@ -18,7 +16,6 @@ beats:
   action: Green smoke takes her face. She is confused and asks who he is. He says he is Alton DeVir, her son. She remembers no child so ugly. He calls it a disguise, looks back for a snicker, and finds Masoj serious. He says the disguise lets him move in the city and take revenge. She asks what city. He says Menzoberranzan. She still does not understand. A spelling of Masoj's name is damaged in this stretch. The person is Masoj.
   information: The face is unmistakable to Alton. The spirit does not share the recognition.
   emotional_change: Excitement meets a blank, then a small cruelty about the face.
-  tension_change: Success arrives already wrong.
   state_change: The spirit is present and unanchored.
   related_beats: []
   confidence: observed
@@ -27,7 +24,6 @@ beats:
   paragraph_start: 44
   paragraph_end: 48
   beat_type: recognition
-  function: Make Lloth the key that brings her memory and her terror.
   participants:
   - Alton DeVir
   - Matron Ginafae
@@ -35,7 +31,6 @@ beats:
   action: He presses the titles, Ginafae, matron of House DeVir, fourth house, high priestess of Lloth. The Spider Queen's name wakes her. She says he should not have done this. She remembers she is not in Lloth's favor and demands release. A mutter from Masoj, damaged on the page, is paraphrased as his unsurprised sense that they are in trouble.
   information: Fourth house and the priesthood are prompts Alton uses. Her disfavor is her own statement. The dialogue's broken lines are paraphrased rather than quoted.
   emotional_change: His excitement becomes her panic.
-  tension_change: The witness wants to leave at the moment she becomes useful.
   state_change: She accepts the identity and rejects the contact.
   related_beats:
   - references/homeland/design/beats/it-was-house#1
@@ -45,14 +40,12 @@ beats:
   paragraph_start: 49
   paragraph_end: 52
   beat_type: reversal
-  function: Take the name away at the syllable.
   participants:
   - Alton DeVir
   - Matron Ginafae
   action: He demands the house that destroyed DeVir and tells her to be quick. She remembers the evil night and begins the name. The smoke puffs, bends, and turns the next words into something he cannot decipher. He is on his feet. He will not accept the loss. He asks who his enemies are.
   information: The file gives the start of a house name and not the rest. This card does not fill it in.
   emotional_change: Hope snaps into a scream.
-  tension_change: The answer is present and then illegible.
   state_change: The spirit has not delivered a usable name.
   related_beats:
   - references/homeland/design/beats/it-was-house#2

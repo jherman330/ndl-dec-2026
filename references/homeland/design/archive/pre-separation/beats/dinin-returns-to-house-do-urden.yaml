@@ -1,0 +1,72 @@
+# Beats for one scene.
+id: references/homeland/design/beats/dinin-returns-to-house-do-urden
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/dinin-returns-to-house-do-urden
+status: draft
+beats:
+- id: references/homeland/design/beats/dinin-returns-to-house-do-urden#1
+  order: 1
+  paragraph_start: 60
+  paragraph_end: 61
+  beat_type: reflection
+  function: Shrink the house after the greater ones.
+  participants:
+  - Dinin Do'Urden
+  action: He looks at the famous gate and finds the compound plain.
+  information: Do'Urden is built into the wall. It is defensible and not grand.
+  emotional_change: Triumph sours into disappointment.
+  tension_change: External danger drops. Status anxiety rises.
+  state_change: He is at his own gate.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/dinin-returns-to-house-do-urden#2
+  order: 2
+  paragraph_start: 62
+  paragraph_end: 63
+  beat_type: arrival
+  function: Show access as a privilege of the body.
+  participants:
+  - Dinin Do'Urden
+  action: He ignores the soldier, crosses the court, and levitates to the noble balcony.
+  information: There is no stair. Slaves and common soldiers are meant to stay below. The courtyard already suspects his mission.
+  emotional_change: Disappointment is covered by haste.
+  tension_change: Many eyes, no challenge yet.
+  state_change: He is on the noble level.
+  related_beats:
+  - references/homeland/design/beats/dinin-returns-to-house-do-urden#1
+  confidence: observed
+- id: references/homeland/design/beats/dinin-returns-to-house-do-urden#3
+  order: 3
+  paragraph_start: 64
+  paragraph_end: 64
+  beat_type: exposition
+  function: Make the chapel's darkness a rule.
+  participants:
+  - Dinin Do'Urden
+  action: He pauses so his eyes can return to infravision before a lightless room.
+  information: Clerical rooms of the Spider Queen are not places of light. The corridor's faerie fire is deliberately dim.
+  emotional_change: Haste becomes a practiced pause.
+  tension_change: The door is a small ritual of readiness.
+  state_change: His sight is shifted for the hall.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/dinin-returns-to-house-do-urden#4
+  order: 4
+  paragraph_start: 65
+  paragraph_end: 67
+  beat_type: confrontation
+  function: Let him push a male's limit and survive it.
+  participants:
+  - Dinin Do'Urden
+  - Briza Do'Urden
+  - Maya Do'Urden
+  - Vierna Do'Urden
+  - Matron Malice Do'Urden
+  action: He shoves past the guards. The sisters' whips stir. Malice is pleased.
+  information: Females are stronger here and trained to punish. Briza is the quickest. Malice values obedience without hesitation.
+  emotional_change: Bravado meets real fear, then comfort.
+  tension_change: Punishment is imminent, then withdrawn by the matron's expression.
+  state_change: He is allowed to stand before Malice.
+  related_beats: []
+  confidence: observed

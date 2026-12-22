@@ -6,7 +6,7 @@ status: draft
 text: Why did the rock catch its attention?
 world_truth: The book does not explain what caught the presence's attention. The reason stays unresolved.
 events:
-  - scene_id: domain/anvernish/book1/scenes/cold-open
+  - scene_id: domain/anvernish/book1/scenes/000-cold-open
     state: introduced
 ---
 

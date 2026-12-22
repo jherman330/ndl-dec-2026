@@ -1,0 +1,95 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch27-final-prayers
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch27-final-prayers
+status: draft
+beats:
+- id: references/homeland/design/beats/ch27-final-prayers#1
+  order: 1
+  paragraph_start: 80
+  paragraph_end: 80
+  beat_type: arrival
+  function: Bind him where he can still watch Vierna.
+  participants:
+  - Zaknafein Do'Urden
+  - Vierna
+  - Maya
+  action: He offers no resistance as Vierna and Maya tie him to the spider-shaped altar in the chapel. He watches Vierna mostly. An edge of sympathy rims her quiet eyes. She, too, might have been like him, but whatever hope he had for that possibility was buried long ago under the preaching of the Spider Queen.
+  information: The altar is spider-shaped and in the chapel. The sympathy is what he sees. The buried hope is his judgment, dated long before this night.
+  emotional_change: The throne-room defiance quiets into a private grief for her.
+  tension_change: The struggle is over. A different loss remains in her face.
+  state_change: He is bound on the altar. Vierna is the one he is still reading.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch27-final-prayers#2
+  order: 2
+  paragraph_start: 81
+  paragraph_end: 84
+  beat_type: confrontation
+  function: Let a damaged claim earn the slap and the denial.
+  participants:
+  - Zaknafein Do'Urden
+  - Vierna
+  action: He remarks that she is sad. She straightens, tugs a bond tight enough to make him grimace, and answers with as cold a pity as she can manage. The house must give much to repay Drizzt's foolish deed. She would have enjoyed watching the two of them together in battle. He replies that House Hun'ett would not have enjoyed the sight, and he winks. The next utterance is damaged. Readable pieces include a cry and the words "my daughter," and those pieces are not smoothed into a sentence. Vierna slaps him and tells him to take his lies to the grave. He answers that she may deny it as she chooses. That is all he cares to say.
+  information: Her coldness is an effort. The battle she wanted is father and son against the coming war. The kinship wording is refused as a finished line. The slap and the grave and the instruction to deny it are plain.
+  emotional_change: A sad recognition is met with coldness, then with a blow.
+  tension_change: Tenderness at the altar becomes a public denial.
+  state_change: She has rejected the words as lies. He has left the denial with her.
+  related_beats:
+  - references/homeland/design/beats/ch27-final-prayers#1
+  confidence: observed
+- id: references/homeland/design/beats/ch27-final-prayers#3
+  order: 3
+  paragraph_start: 85
+  paragraph_end: 86
+  beat_type: setup
+  function: Bring in the rite and leave him with a different hope.
+  participants:
+  - Vierna
+  - Maya
+  - Matron Malice
+  - Briza
+  - Zaknafein Do'Urden
+  action: Vierna and Maya back away from the altar. Vierna fights to hold her scowl. Maya bites back an amused chuckle as Matron Malice and Briza enter. The matron wears her greatest ceremonial robe, black and weblike, clinging and floating about her at once. Briza carries a sacred coffer. He pays them no heed as they begin the ritual, chanting for the Spider Queen and offering their hopes for appeasement. He has hopes of his own.
+  information: Maya's amusement is suppressed. The robe and the coffer mark the ceremony as formal. His hopes are not the chant's hopes. The text does not list them yet.
+  emotional_change: The slap recedes behind a rite he will not join.
+  tension_change: The room fills with the ceremony while he withholds his attention.
+  state_change: The priestesses are in place. He is bound and elsewhere in his mind.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch27-final-prayers#4
+  order: 4
+  paragraph_start: 87
+  paragraph_end: 89
+  beat_type: reflection
+  function: Spend the last prayer on the son's life.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  - Matron Malice
+  action: Under his breath he asks the son to beat them all, to do more than survive as he himself has survived, to live, and to be true to the callings of the heart. Braziers roar. The room glows. He feels the heat and knows that contact with that darker plane has been achieved. He hears Malice begin a phrase of offering and puts the words out of his thoughts, continuing what the narration calls the final prayers of his life.
+  information: The prayer is for Drizzt's life beyond mere survival, and for fidelity to the heart. The heat is his evidence of contact with a darker plane. The chant is left unfinished in his hearing. Calling the prayers final is the narration's frame. It is not a completed death.
+  emotional_change: The rite's heat is kept outside a tenderness aimed at the son.
+  tension_change: The ceremony reaches the other plane while he refuses its words.
+  state_change: He is praying as a man spending the end of his life. The blade has not yet been named.
+  related_beats:
+  - references/homeland/design/beats/ch27-final-prayers#3
+  confidence: observed
+- id: references/homeland/design/beats/ch27-final-prayers#5
+  order: 5
+  paragraph_start: 90
+  paragraph_end: 91
+  beat_type: setup
+  function: Hold the death at the hover of the dagger.
+  participants:
+  - Matron Malice
+  - Zaknafein Do'Urden
+  action: The spider-shaped dagger hovers over his chest. Malice clenches it in bony hands. The sheen of her sweat-soaked skin catches the orange of the fires in a glow the narration calls surrealistic. The last line likens that glow to the transition from life to death.
+  information: The instrument is a spider-shaped dagger, in her hands, above his chest. The comparison to dying is the closing image. The stroke is not on the page.
+  emotional_change: His prayer meets the sight of the blade and stays unfinished as an act.
+  tension_change: The ceremony arrives at the blow and stops in the instant before it.
+  state_change: The dagger is poised. He is still the man under it. The death remains ahead.
+  related_beats:
+  - references/homeland/design/beats/ch27-final-prayers#4
+  confidence: observed

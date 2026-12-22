@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/the-parry-is-wrong
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 1
   paragraph_end: 14
   beat_type: confrontation
-  function: Stage the doctrine and the refusal.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: Low thrusts keep Drizzt on defense, hilts closer to Zak than the blades. Zak comes up under him. Drizzt starts the downward cross, abandons it, and takes a slap inside the thigh. He throws both scimitars down. Zak is sincerely confused. He says the move should not have been missed. Drizzt says the parry is wrong because it leaves the tips too low and Zak free to slip back. An even stance is all it buys. Zak says that is the point. A double thrust low is already the opponent's advantage, and removing that disadvantage is the gain. Drizzt repeats that the parry is wrong.
   information: Zak leans on a sword and remembers killing students for defiance. Drizzt quotes a partial lesson. Zak demands the whole phrase.
   emotional_change: Disgust on Drizzt's side, confusion and then matching anger on Zak's.
-  tension_change: A bout becomes an argument with the weapons on the floor.
   state_change: The technique is disputed. The blades have been thrown down.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 15
   paragraph_end: 18
   beat_type: pursuit
-  function: Make the lesson a charge.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: Zak tells him to pick up the blades and steps in. Drizzt hesitates. Zak charges. Drizzt snatches the scimitars from a crouch and meets him, unsure if this is a lesson or a true attack. The cuts drive him in circles. The pattern goes low again. He understands that Zak means to prove the point with actions, and the fury makes the limit unclear.
   information: The second assault is the same setup as the first. Split words in the defense are paraphrased. The circling and the rising hilts are clear.
   emotional_change: Stubbornness picks up fear about how far the point will go.
-  tension_change: The argument is back inside a fight.
   state_change: He is armed again and being herded into the same position.
   related_beats:
   - references/homeland/design/beats/the-parry-is-wrong#1
@@ -43,14 +38,12 @@ beats:
   paragraph_start: 19
   paragraph_end: 25
   beat_type: reversal
-  function: Let the clever counter lose, and let the claim survive it.
   participants:
   - Drizzt Do'Urden
   - Zaknafein Do'Urden
   action: Zak names the double thrust low and comes in. Drizzt catches it with the cross, smiles at the ring of metal, and frees one blade for a counter. Zak drops the near sword tip, steals his balance, takes a heel into the back of the exposed knee, and puts him on his back. The sword tip draws a drop of blood at the throat. Zak asks if he has anything more to say. Drizzt says the parry is wrong.
   information: Zak had suspected the one-hand ruse. The blood is a point, not a thrust. Damaged line-breaks in the fall and the prick are paraphrased.
   emotional_change: Smugness becomes the same refusal, under a point.
-  tension_change: The counter's success is inverted in one spin.
   state_change: Drizzt is down. The doctrine is undefeated. The student has not accepted it.
   related_beats:
   - references/homeland/design/beats/the-parry-is-wrong#2

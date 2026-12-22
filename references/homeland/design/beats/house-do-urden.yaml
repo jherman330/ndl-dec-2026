@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/house-do-urden
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 43
   paragraph_end: 49
   beat_type: decision
-  function: Spend the reprieve on the question.
   participants:
   - Alton DeVir
   - Matron SiNafay Hun'ett
   action: He can hardly breathe. The question that has haunted him nearly two decades is the one that shows. She sees the excitement and commands him to speak. He asks a high priestess for his fondest desire. She balks at a favor, sees the torment, and allows it. He growls the question and begs her to ask the nether world. She weighs the thirst as another benefit of the adoption, then says she already knows and may tell him when he has proved his value.
   information: The rite is requested and not shown. The knowledge is claimed as hers.
   emotional_change: A flood of possibility narrows to one plea.
-  tension_change: Survival becomes a negotiation.
   state_change: The favor is on the table and not yet granted.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 50
   paragraph_end: 52
   beat_type: confrontation
-  function: Let the interruption stand long enough to be useful.
   participants:
   - Alton DeVir
   - Matron SiNafay Hun'ett
   action: He cries no, then stops, knowing the interruption can mean death. She holds the anger. Foolishness on this scale means the question matters. He begs to be told even if she kills him after. She likes the courage. The obsession will be of value.
   information: The death penalty for the interruption is his knowledge, and she declines it.
   emotional_change: Recklessness, then a beggar's calm. Her anger becomes interest.
-  tension_change: A killing offense is converted into evidence of usefulness.
   state_change: She will answer.
   related_beats:
   - references/homeland/design/beats/house-do-urden#1
@@ -43,7 +38,6 @@ beats:
   paragraph_start: 53
   paragraph_end: 56
   beat_type: reveal
-  function: Say the house and close his hand.
   participants:
   - Matron SiNafay Hun'ett
   - Alton DeVir
@@ -51,7 +45,6 @@ beats:
   action: She says House Do'Urden. He echoes it, unable to believe a house so far back defeated DeVir. She forbids any action, forgives the insolence once, and tells him to remember he is a son of Hun'ett. She counts on the long deception as proof he will not disobey. She takes Masoj away so Alton can consider the new identity.
   information: The name is hers. The better part of two decades is her measure of the ruse. The scene does not show him planning a blow.
   emotional_change: Disbelief under an order.
-  tension_change: The answer arrives with a leash.
   state_change: He knows the house and may not touch it.
   related_beats:
   - references/homeland/design/beats/house-do-urden#2

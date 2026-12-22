@@ -14,16 +14,17 @@ source_spans:
   paragraph_start: 74
   paragraph_end: 92
 word_count: 423
-description: She reads the smile as the bargain. The answer is a pebble of light, and the room is blind long enough to lose him.
-narrative_intent: Refuse the station in front of the house and get him out of the chapel.
 pov: Drizzt Do'Urden and Matron Malice
-scene_objective: Have Drizzt reject the weapon master title and break Zaknafein's light globe so he can leave.
-reader_knowledge:
+transition: The order is his death, and he is already outside, so the next movement can be the summons and the last view of the city.
+beats_id: references/homeland/design/beats/ch29-not-likely
+summary: She reads the smile as the bargain. The answer is a pebble of light, and the room is blind long enough to lose him.
+literary_intent: Refuse the station in front of the house and get him out of the chapel.
+reader_learning:
 - Drizzt smiles into Malice's cold eyes. She takes the grin as acceptance. He echoes "Weapon master?" and answers "Not likely." She misunderstands again, cites the two wizards, and says he underestimates himself. He nearly laughs. The narration says she thinks he will fail where Zaknafein failed and fall into the same trap. He tells her, calm and threatening, that she is the one who underestimates him. He drops her title. Briza demands it back and holds, because the room is ignoring her.
 - He says she asks him to serve her evil designs. He knows the family is fingering weapons or preparing spells and waiting to strike him, and the memory of snake whips supplies the punishment. His fingers close on a circular object, and that closure adds to his courage. The verb after that clause is the garbled "contii1ued" and is not restored.
 - He calls her designs a lie and corrects "our people" to "your people." She says his skin is as dark as hers and that he has never learned what a drow is. He says he does know. She orders him to act by the rules. He calls her rules a lie as great as the spider she claims as a deity.
 - Briza raises the snake whip and calls him an insolent slug. He strikes first, pulling the tiny ceramic globe from Zaknafein's pouch. He cries a true god to damn them all, shuts his eyes, and breaks the ball on the stone. The pebble inside, carrying a light-emanating dweomer, erupts into their eyes. He damns the Spider Queen as well. Malice's throne goes over. Vierna gets a counterspell off and returns the gloom. Malice orders him taken and wants him dead. The others have hardly recovered. The one already out of the house is spelled Dmzt in the source. That spelling is not normalized.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/will-he-take-the-station
   text: Will he take the station if the alternative is death?
   state: resolved
@@ -54,12 +55,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/was-the-globe-zaks-exit
   text: Was the globe Zak's prepared exit, or only an object Drizzt happened to be holding?
   state: introduced
-reader_emotion: A fierce release when the light hits them, then the fear of the order that follows.
-reader_emotion_entering: Fierce release.
-reader_emotion_leaving: Fear.
-reader_emotion_transition: The reader feels a fierce release when the light hits them and leaves afraid of the order that follows.
-transition: The order is his death, and he is already outside, so the next movement can be the summons and the last view of the city.
-beats_id: references/homeland/design/beats/ch29-not-likely
+observed:
+  reader_emotion: A fierce release when the light hits them, then the fear of the order that follows.
+  reader_emotion_entering: Fierce release.
+  reader_emotion_leaving: Fear.
+  reader_emotion_transition: The reader feels a fierce release when the light hits them and leaves afraid of the order that follows.
 ---
 
 She reads the smile as the bargain. The answer is a pebble of light, and the room is blind long enough to lose him.

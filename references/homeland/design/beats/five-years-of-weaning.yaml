@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/five-years-of-weaning
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 1
   paragraph_end: 3
   beat_type: exposition
-  function: Name the upbringing as doctrine.
   participants:
   - Vierna Do'Urden
   - Drizzt Do'Urden
   action: The narration covers language, motor skills, and the precepts, especially male inferiority and silence at worship.
   information: He meets no males except at communal rites. The chapel is the whole of this part of his life.
   emotional_change: None between them. The tone is institutional.
-  tension_change: A long duty replaces the birth-night crisis.
   state_change: Five years are gone. He is old enough to obey.
   related_beats: []
   confidence: observed
@@ -26,13 +23,11 @@ beats:
   paragraph_start: 4
   paragraph_end: 5
   beat_type: reflection
-  function: Keep the teacher's ambition in the frame.
   participants:
   - Vierna Do'Urden
   action: She wishes Maya had been given the child, fears Maya may be ordained first, and puts the fear aside.
   information: About five years remain. Success with Drizzt should earn Vierna her due from Malice.
   emotional_change: Envy is suppressed by calculation.
-  tension_change: The deadline is personal.
   state_change: She recommits to finishing.
   related_beats: []
   confidence: observed

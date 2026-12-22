@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/greetings-zaknafein
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 29
   paragraph_end: 30
   beat_type: gain
-  function: Mark the rank on his body with the cloak.
   participants:
   - Briza Do'Urden
   - Drizzt Do'Urden
@@ -18,7 +16,6 @@ beats:
   action: Briza chants and lays the cloak on his shoulders. His face brightens.
   information: The cloak is magical, black, shot with purple and red. Malice has signaled the act.
   emotional_change: The bruised ceremony produces elation.
-  tension_change: The ritual is proceeding. The boy's pleasure is already too open.
   state_change: He wears the house piwafwi.
   related_beats: []
   confidence: observed
@@ -27,7 +24,6 @@ beats:
   paragraph_start: 31
   paragraph_end: 36
   beat_type: reversal
-  function: Break the silence the matron did not lift.
   participants:
   - Drizzt Do'Urden
   - Matron Malice Do'Urden
@@ -36,7 +32,6 @@ beats:
   action: He greets Zak by name, announces himself as secondboy, and says he may look at eyes rather than boots because his mother said so. Malice's scowl kills the smile on his mouth. Vierna is frozen. Briza fumbles the whip and does not strike.
   information: He was not granted leave to speak. Zak notes that the eldest daughter almost never hesitates over a punishment. The hesitation is a first.
   emotional_change: Elation collapses into a bitten lip. The room's feeling is stun, except for Zak.
-  tension_change: A finished ritual becomes an offense in progress.
   state_change: The breach is public. The whip has not fallen.
   related_beats:
   - references/homeland/design/beats/greetings-zaknafein#1
@@ -46,14 +41,12 @@ beats:
   paragraph_start: 34
   paragraph_end: 37
   beat_type: recognition
-  function: Let Zak read the eyes and move.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: Zak pinches his own lips shut. He cannot remember Malice's face so bright. He sees that the smile remains in Drizzt's eyes and that the disrespect was deliberate.
   information: The judgment is his. He has not yet spoken it.
   emotional_change: Amazement becomes a hidden laugh and a private decision.
-  tension_change: The blow that Briza did not choose is still available to Malice.
   state_change: Zak has read the breach as intent.
   related_beats:
   - references/homeland/design/beats/greetings-zaknafein#2

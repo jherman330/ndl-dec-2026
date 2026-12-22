@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch16-goodbye-little-brother
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 80
   paragraph_end: 82
   beat_type: betrayal
-  function: Remove the mask by removing the sister.
   participants:
   - Vierna Do'Urden
   - Drizzt Do'Urden
   action: She signals that she is merciful, though his eyes are on the drider, and rests flat against the wall. He spins too late and understands. She sinks into the stone. The last call is goodbye, and that this fate is better than he deserves. He claws the empty wall. An arrow takes his leg.
   information: The abandonment is spoken as mercy and as a penalty he still deserves worse than. The masking does not keep the arrow off him once she is gone.
   emotional_change: Attention on the creature snaps into refusal and then into the wound.
-  tension_change: A hidden lesson becomes an open execution.
   state_change: He is alone, leg hit, no sister in the wall.
   related_beats: []
   confidence: observed
@@ -26,13 +23,11 @@ beats:
   paragraph_start: 83
   paragraph_end: 92
   beat_type: confrontation
-  function: Make the poison and the second body beat the kill he does manage.
   participants:
   - Drizzt Do'Urden
   action: The scimitars come out. The drider aims again. The wounded leg is numb and useless before he can dive for a boulder. He deflects the second arrow and drops to a knee. He snaps the shaft, knows the cold is traveling, and defers the wound because the only goal is a sheltered place to levitate. Turning to flee, he meets another drider. An axe misses the shoulder. He blocks the return and thrusts. A second axe stops it. One numb leg still feels like a fight he can win, until an arrow cracks into his back. He lurches, parries, and goes down on his face. When the axe-drider comes in thinking him dead, he rolls under the belly and drives a scimitar up. Fluids pour over him. That drider crawls and collapses, emptied. His arms are numb. The other descends and he cannot fight it. He clings to consciousness, hunts a way out, and loses the eyelids.
   information: The poison is named when the leg fails. Two driders, bow and axes. One dies. The escape to the ledge is never reached.
   emotional_change: Stubborn composure holds through the kill and fails with the arms.
-  tension_change: A possible flight becomes a blackout under the survivor.
   state_change: One drider is dead. Drizzt is unconscious and still in the chasm. The sister is not back yet.
   related_beats:
   - references/homeland/design/beats/ch16-goodbye-little-brother#1

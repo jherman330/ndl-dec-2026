@@ -1,0 +1,41 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch20-half-a-cycle
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch20-half-a-cycle
+status: draft
+beats:
+- id: references/homeland/design/beats/ch20-half-a-cycle#1
+  order: 1
+  paragraph_start: 1
+  paragraph_end: 4
+  beat_type: exposition
+  function: Carry the party through a week of other peoples' ground.
+  participants:
+  - the patrol
+  - Drizzt Do'Urden
+  action: Fourteen of them take twisting tunnels and sudden caverns, silent in hand code, nearly unseen in piwafwis, on magical boots. The slope is mostly slight. At times they climb chimneys. They cross claimed territories. Hated gnomes and duergar keep their heads down. Few would intercept this party on purpose. By the week's end the stone's oppression feels different. They turn corners expecting the ceiling to open. Breezes replace the sulfur heat of magma. The air is moist and full of flowers and budding trees. It is spring above, and they have no seasons with which to know that. In that lure Drizzt reminds himself, again and again, that the place is wholly evil and dangerous. He considers the scents a bait into a murderous grip.
+  information: The week is summarized. The gnome hatred is the travelers' avoidance, not a fight. One split word for the ceiling is paraphrased as the stone opening.
+  emotional_change: The march is taut, and the new air is seductive enough that he has to work against it.
+  tension_change: Distance from the city becomes nearness to a world he is required to fear.
+  state_change: They are under the surface, and he is already arguing with the smell.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch20-half-a-cycle#2
+  order: 2
+  paragraph_start: 5
+  paragraph_end: 11
+  beat_type: decision
+  function: Let the priestess spend the daylight.
+  participants:
+  - the cleric of Arach-Tinilith
+  - Dinin Do'Urden
+  - the patrol
+  action: She walks a wall, face to every crack, and chooses one. A spell of seeing, and she looks again into an opening no wider than a finger. One raider signals the obvious question of how they pass. Dinin kills the silent talk with a scowl. A damaged break in the word for the raiders is paraphrased. She announces daylight above. They wait. Dinin asks how long. His patrol is on the edge of readiness. She cannot know. No more than half a cycle of Narbondel. Packs off, rest while they can. He would rather keep them busy. He does not dare speak against her. A couple of hours later she checks again and says the time has come.
+  information: The half-cycle is the limit she gives, not the length they wait. The method of passage is still unshown.
+  emotional_change: Readiness strains against a rest he hates and obeys.
+  tension_change: The climb stops on her clock.
+  state_change: Daylight has been waited out. The crack is the door she has accepted.
+  related_beats:
+  - references/homeland/design/beats/ch20-half-a-cycle#1
+  confidence: inferred

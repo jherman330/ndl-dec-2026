@@ -1,0 +1,17 @@
+id: intent.v2
+meaning: "Each requirement is achieved, partially achieved, not achieved, contradicted, or not assessable. Prose need not repeat a specification. An inference that arises from the events can succeed without being explained."
+results:
+  - achieved
+  - partially_achieved
+  - not_achieved
+  - contradicted
+  - not_assessable
+checks:
+  - literary_intent
+  - reader_learning
+  - reader_wonder
+  - required_beats
+  - flexible_beats
+  - withhold
+  - author_requirements
+  - transition

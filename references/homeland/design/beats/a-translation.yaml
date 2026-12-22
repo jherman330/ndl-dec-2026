@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/a-translation
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 19
   paragraph_end: 26
   beat_type: levity
-  function: Make the first sounds a stumble.
   participants:
   - Alton DeVir
   - Masoj Hun'ett
   action: Alton sinks into a trance, starts, stops, and clears his throat. Masoj recognizes the slip without having studied the spell. A second start also stops. Masoj groans a plea that Lloth be with them. Alton glares and calls it a translation from a human wizard's language. Masoj calls it gibberish.
   information: The syllables in the file are broken and are paraphrased as failed starts. The groan and the glare are clear.
   emotional_change: Trance becomes irritation.
-  tension_change: The dread of the dead drops into embarrassment.
   state_change: The formula has not been completed.
   related_beats: []
   confidence: inferred
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 27
   paragraph_end: 30
   beat_type: confrontation
-  function: Let the student attack the book's pedigree.
   participants:
   - Alton DeVir
   - Masoj Hun'ett
   action: Alton claims the private spellbook of a surface archmage, by the notes of an orc thief who sold it to drow agents. Masoj repeats the theft as a rhetorical joke. Alton roars that the wizard was dead and the book is authentic. Masoj asks who translated it. Alton refuses further argument and begins again.
   information: The orc and the dead wizard are Alton's account. Masoj does not grant it.
   emotional_change: Shouting, then a forced return to calm.
-  tension_change: The quarrel is louder than the spell and still delays it.
   state_change: He will try the line again.
   related_beats:
   - references/homeland/design/beats/a-translation#1
@@ -43,14 +38,12 @@ beats:
   paragraph_start: 31
   paragraph_end: 32
   beat_type: levity
-  function: Get one full attempt past the laughter.
   participants:
   - Alton DeVir
   - Masoj Hun'ett
   action: He speaks a line Masoj still takes for babble. Masoj fades into a class lesson and hopes he will not sob with laughter and earn the whole incantation from the beginning.
   information: Masoj does not believe success is possible. He also does not want to cause a restart.
   emotional_change: Rage on one side, suppressed hilarity on the other.
-  tension_change: The attempt is finally in motion, and the witness has stopped listening.
   state_change: A line has been said through. Nothing has answered.
   related_beats: []
   confidence: observed

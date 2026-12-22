@@ -14,16 +14,17 @@ source_spans:
   paragraph_start: 60
   paragraph_end: 70
 word_count: 525
-description: The price of winning is not the wire. It is a calendar that will not let a champion leave, and a promise of safety that the last sentence will not cosign.
-narrative_intent: Set the Academy's calendar around a promise to survive it unpoisoned, and crack that promise as the fighting turns real.
 pov: Drizzt Do'Urden
-scene_objective: Fix the years the prowess cannot shorten, and take the promised safety back in the closing sentence.
-reader_knowledge:
+transition: The promise is already unreliable, and no particular later battle has been shown, so the next chapter can enter the years when the fighting is no longer only practice.
+beats_id: references/homeland/design/beats/ch13-unscathed
+summary: The price of winning is not the wire. It is a calendar that will not let a champion leave, and a promise of safety that the last sentence will not cosign.
+literary_intent: Set the Academy's calendar around a promise to survive it unpoisoned, and crack that promise as the fighting turns real.
+reader_learning:
 - He takes little pride in the second-year win and great satisfaction in the skill's growth. Duties shrink because the youngest are worked hardest, not because he is favored. The scimitars become his only friends and the only things he dares trust.
 - He wins the grand melee in the third year and the year after, despite many conspiracies, then wins the melee of students three years older. No blow of those fights is shown. Classmates cease to be credible opponents. The school answers by moving him up, and it does not end his term.
 - A fighter spends ten years and begins at twenty. A wizard endures thirty in Sorcere and starts at twenty-five. A budding priestess spends fifty in Arach-Tinilith and starts at forty. The scene does not apply the age of twenty to Drizzt as a stated birthday. Four years are single weapons, and the masters have little to add to Zaknafein. Two years are group tactics. Three put those tactics beside and against wizards and clerics. The last year is six months in Sorcere and six months, the prelude to graduation, under the priestesses. The rhetoric continues. The narrator calls those precepts lies of hatred that keep the drow in controllable chaos.
 - Inside the figure of the blades he means to ignore the injustices and insulate his heart, and he promises himself he will survive unscathed. As the battles take on brutal reality, he is caught in heated situations he cannot so easily brush away. Those situations are not narrated.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/has-he-learned-their-way
   text: Has he learned their way, or only a way to survive one final?
   state: reinforced
@@ -42,12 +43,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/is-the-academy-the-ruin-or-the-only-road
   text: Is the Academy the ruin he fears, or the only road the house will allow?
   state: partially_answered
-reader_emotion: A threatened shelter. The calendar is calm, and the last sentence takes the safety back.
-reader_emotion_entering: Private calm.
-reader_emotion_leaving: A threatened shelter.
-reader_emotion_transition: Calm in the calendar and the promise to stay unscathed becomes a threatened shelter when the battles start to refuse the brush-off.
-transition: The promise is already unreliable, and no particular later battle has been shown, so the next chapter can enter the years when the fighting is no longer only practice.
-beats_id: references/homeland/design/beats/ch13-unscathed
+observed:
+  reader_emotion: A threatened shelter. The calendar is calm, and the last sentence takes the safety back.
+  reader_emotion_entering: Private calm.
+  reader_emotion_leaving: A threatened shelter.
+  reader_emotion_transition: Calm in the calendar and the promise to stay unscathed becomes a threatened shelter when the battles start to refuse the brush-off.
 ---
 
 The price of winning is not the wire. It is a calendar that will not let a champion leave, and a promise of safety that the last sentence will not cosign.

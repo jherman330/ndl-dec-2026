@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch21-as-it-once-was
 type: beats
 work: references/homeland/work
@@ -10,13 +9,11 @@ beats:
   paragraph_start: 41
   paragraph_end: 43
   beat_type: reflection
-  function: Keep the glade walking beside him.
   participants:
   - Drizzt Do'Urden
   action: The memory follows him through the halls of the house, under the formal name. He rushed from the chamber when Malice dismissed him and slipped his brother at the first chance, wanting only to be alone. The images stay. The broken sparkle of the girl kneeling over her mother, and the woman's face as the raider tore the life out of her. The killer's name is damaged in this memory and paraphrased as the man the hall already named. The elves walk beside him as real as the song his group descended on. He wonders if he will ever be alone again. Eyes down, empty with loss, he does not watch the path.
   information: The haunting is the spared girl's eyes and the mother's death, carried as loss. He does not, in this walk, rehearse the trick for Zak.
   emotional_change: The hall's dismissal opens into a grief that takes his attention off the floor.
-  tension_change: A finished audience becomes a haunting he cannot outwalk.
   state_change: He is alone and not alone. The surface party is still with him.
   related_beats: []
   confidence: inferred
@@ -25,14 +22,12 @@ beats:
   paragraph_start: 44
   paragraph_end: 58
   beat_type: confrontation
-  function: Spend a polite meeting on two false portraits.
   participants:
   - Drizzt Do'Urden
   - Zaknafein Do'Urden
   action: He turns a corner, bumps someone, and jumps back. It is Zak. The weapon master says he is home, blank-faced, the tumult unshown. Drizzt wonders if his own grimace is hidden. For a day, he answers, just as nonchalant, though the rage at Zak is as strong as ever. Having seen drow wrath himself, he finds the reputed deeds worse than they were. The group goes at Narbondel's first light. Zak is genuinely surprised it is so soon. They are summoned. Drizzt starts past. Zak catches the arm. General patrol? Focused. Activity in the eastern tunnels. Zak chuckles that the heroes are summoned. Drizzt waits on the tone. Sarcasm, or jealousy that the sons go out while Zak remains the house's instructor, or a hunger for blood so deep that the assigned duty is an insult. Zak trained the brothers and hundreds of others, and turned them into living weapons, into murderers. How long out? A week at the longest. And then? Home. Zak says he will be pleased to see him back inside the walls. The house name in that sentence is damaged and paraphrased. Drizzt believes none of it.
   information: The eastern tunnels and the week are the facts. The jealousy and the blood hunger are Drizzt's candidates, not Zak's confession.
   emotional_change: Startle, then a managed blankness over rage. Zak's surprise is real and unreadable to him.
-  tension_change: A blind corner becomes an interrogation made of short answers.
   state_change: The next absence is scheduled. The pleasure Zak claims is refused.
   related_beats:
   - references/homeland/design/beats/ch21-as-it-once-was#1
@@ -42,14 +37,12 @@ beats:
   paragraph_start: 59
   paragraph_end: 63
   beat_type: setup
-  function: Make the gym a date with two identical thoughts under it.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: Zak slaps his shoulder, a sudden test of reflex. Surprised more than threatened, Drizzt accepts the pat and does not answer it. He is not sure of the intent. Zak offers the gym, the two of them as it once was. Impossible, Drizzt wants to shout. It will never be that again. He keeps the shout and nods. He would enjoy it, he says, and secretly wonders how much satisfaction he would take from cutting Zak down. He knows his people now and knows he cannot change them. A private change might be available. Destroying Zak, the greatest disappointment, might lift him out of the wrongness. Zak says he would enjoy it too. The friendly tone hides a thought identical to Drizzt's. In a week, then. Drizzt pulls away. He cannot continue with the drow who was his dearest friend and who, he has come to learn, is as devious and evil as the rest.
   information: The identical thoughts are the narration's. Neither hears the match. The nod is the assent.
   emotional_change: A test that does not provoke him settles into secret satisfaction and then into the need to leave.
-  tension_change: A reunion is agreed in the voice of the old days.
   state_change: The gym is set. Each intends the other's death and has not said so.
   related_beats:
   - references/homeland/design/beats/ch21-as-it-once-was#2

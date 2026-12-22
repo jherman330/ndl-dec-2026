@@ -1,0 +1,60 @@
+# Beats for one scene.
+id: references/homeland/design/beats/the-report-and-the-meld
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/the-report-and-the-meld
+status: draft
+beats:
+- id: references/homeland/design/beats/the-report-and-the-meld#1
+  order: 1
+  paragraph_start: 68
+  paragraph_end: 71
+  beat_type: payoff
+  function: Deliver the reconnaissance.
+  participants:
+  - Dinin Do'Urden
+  - Matron Malice Do'Urden
+  action: He reports DeVir huddled, Alton at Sorcere, and a quiet meeting.
+  information: Malice checks that the contract was accepted.
+  emotional_change: Readiness, with a chuckle he should not have spent.
+  tension_change: The errand feels complete for a moment.
+  state_change: The council has the tactical facts.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/the-report-and-the-meld#2
+  order: 2
+  paragraph_start: 72
+  paragraph_end: 74
+  beat_type: reversal
+  function: Turn his own improvement of the plan into a threat.
+  participants:
+  - Dinin Do'Urden
+  action: He remembers the delay and the priestesses' mind-reading, then says only that Alton dies tonight.
+  information: The reader knows this sentence hides the zenith timing.
+  emotional_change: Relish collapses into hurry.
+  tension_change: A successful report becomes a narrow escape.
+  state_change: The discrepancy remains, but it is no longer on his tongue.
+  related_beats:
+  - references/homeland/design/beats/the-report-and-the-meld#1
+  confidence: observed
+- id: references/homeland/design/beats/the-report-and-the-meld#3
+  order: 3
+  paragraph_start: 75
+  paragraph_end: 77
+  beat_type: setup
+  function: Convert counsel into deployment.
+  participants:
+  - Matron Malice Do'Urden
+  - Dinin Do'Urden
+  - Briza Do'Urden
+  - Zaknafein
+  - Nalfein Do'Urden
+  - Rizzen
+  action: Briza accepts the answer. The males kneel to the four females for the meld. Malice sends them out through a contraction.
+  information: Each male is tuned to one priestess. The pain does not postpone the order.
+  emotional_change: Dinin's fear eases. Malice's pain is visible and unused as a reason to wait.
+  tension_change: Personal danger drops. The battle tension starts.
+  state_change: The force is ritually loosed.
+  related_beats:
+  - references/homeland/design/beats/the-report-and-the-meld#2
+  confidence: observed

@@ -1,0 +1,76 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch10-do-not-send-him
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch10-do-not-send-him
+status: draft
+beats:
+- id: references/homeland/design/beats/ch10-do-not-send-him#1
+  order: 1
+  paragraph_start: 67
+  paragraph_end: 73
+  beat_type: confrontation
+  function: Spend his daring on a delay of two years.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  - Maya Do'Urden
+  action: From below the throne, with the daughters obedient beside her, he says not to send the boy. She answers that a drow fighter must go, that it is their way. He hates the room and the sculptures. He shakes that off and growls that they will ruin Drizzt. Before her anger breaks, he claims Drizzt is already better than half the Academy and would be the finest swordsman in Menzoberranzan with two more years.
+  information: She eases, because what she has seen of the boy's progress does not let her deny the claim. She still says he goes. Other lessons remain.
+  emotional_change: Helplessness hardens into a plea, then into a boast she partly grants.
+  tension_change: The request is heard and refused. Her hands had clenched and then relaxed.
+  state_change: The departure stands. The skill is not the point she will argue.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch10-do-not-send-him#2
+  order: 2
+  paragraph_start: 74
+  paragraph_end: 76
+  beat_type: reveal
+  function: Name the day's lesson as treachery and show that he understands the cost.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice Do'Urden
+  action: He spits that the other lessons are treachery. He is too angry to guard the consequence. Drizzt has told him what she and her daughters did. He reads the lesson as something that nearly broke the boy and may have stolen the ideals, knocking out the pedestal of purity. A stray closing mark sits on that sentence in the print. She warns him to watch his tongue. He answers that he wins because he fights with passion, that Drizzt does too, and that the Academy's conforming ways must not take it.
+  information: The account of the farce reached him from Drizzt, not from a confession in this room. The card does not invent a second version of the fight.
+  emotional_change: Anger outruns caution. Her control becomes a warning.
+  tension_change: The argument touches the crime. She does not deny it. She caps his speech.
+  state_change: Both of them know the other knows. Nothing is retracted.
+  related_beats:
+  - references/homeland/design/beats/ch10-do-not-send-him#1
+  confidence: inferred
+- id: references/homeland/design/beats/ch10-do-not-send-him#3
+  order: 3
+  paragraph_start: 77
+  paragraph_end: 79
+  beat_type: decision
+  function: Price any further interference at his heart.
+  participants:
+  - Matron Malice Do'Urden
+  - Maya Do'Urden
+  - Briza Do'Urden
+  - Zaknafein Do'Urden
+  action: She sends the daughters out. Maya rushes. Briza goes more slowly and looks back with suspicion. He does not return the look. He entertains a fantasy of his sword and her smile. Alone, Malice says she has tolerated his blasphemies because of his skill, his training of her soldiers, and his love of killing drow, especially Spider Queen clerics, which helped the house rise. She says she has not been ungrateful. Then she warns him for the last time. Drizzt is her son, not his sire's. He will go and learn a prince's place. If Zaknafein interferes with what must be, she will stop turning her eyes away, and his heart will be given to Lloth.
+  information: The value she puts on him is usefulness and that particular hatred. The blindness toward his acts is something she can choose to end.
+  emotional_change: His private joke at Briza dies under a formal warning. Her tone is the end of tolerance, not a loss of temper.
+  tension_change: A family argument becomes a stated death sentence for the next act.
+  state_change: He is forbidden to interfere. The penalty is named.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch10-do-not-send-him#4
+  order: 4
+  paragraph_start: 80
+  paragraph_end: 80
+  beat_type: reflection
+  function: Leave him without an option he can say, and with a comparison to the dead.
+  participants:
+  - Zaknafein Do'Urden
+  action: He stamps, bows shortly, and leaves, looking for an option in a picture he finds hopeless. In the main corridor the screams of House DeVir's dying children come back. They never got the chance to see the Academy. He thinks perhaps they were better off dead.
+  information: The memory is his. The scene does not replay the raid. The destroyed house is still the one he can remember, even if the city does not speak of it.
+  emotional_change: Formal obedience empties into a hopeless search, then into that comparison.
+  tension_change: The audience is over. The pressure stays in his head.
+  state_change: He is out of the anteroom. No plan has been chosen.
+  related_beats:
+  - references/homeland/design/beats/ch10-do-not-send-him#3
+  confidence: inferred

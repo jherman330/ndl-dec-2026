@@ -1,0 +1,69 @@
+# Beats for one scene.
+id: references/homeland/design/beats/view-from-tier-breche
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/view-from-tier-breche
+status: draft
+beats:
+- id: references/homeland/design/beats/view-from-tier-breche#1
+  order: 1
+  paragraph_start: 12
+  paragraph_end: 12
+  beat_type: exposition
+  function: Deliver the city and the Academy as one held view.
+  participants:
+  - Dinin Do'Urden
+  action: Dinin pauses and looks across the cavern.
+  information: Three schools, heat-color, magic-glow, and faerie fire are three different ways the city is visible.
+  emotional_change: Wariness opens into wonder.
+  tension_change: The stealth pressure drops while the view holds.
+  state_change: None physical. The reader now has a map.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/view-from-tier-breche#2
+  order: 2
+  paragraph_start: 13
+  paragraph_end: 14
+  beat_type: exposition
+  function: Put a rank on the wonder.
+  participants:
+  - Dinin Do'Urden
+  action: He picks out House Baenre and the candlelit windows.
+  information: Baenre is first house, ancient, and almost entirely lit. Candles are a clerical or wizardly nuisance.
+  emotional_change: Wonder narrows into assessment.
+  tension_change: Little change. Rank replaces scenery.
+  state_change: None.
+  related_beats:
+  - references/homeland/design/beats/view-from-tier-breche#1
+  confidence: observed
+- id: references/homeland/design/beats/view-from-tier-breche#3
+  order: 3
+  paragraph_start: 15
+  paragraph_end: 16
+  beat_type: reveal
+  function: Poison the awe.
+  participants:
+  - Dinin Do'Urden
+  action: He smiles at the thought of soldiers who will fall tonight.
+  information: The population line is corrupted in the source, but the intent of the sentence is a city of soldiers.
+  emotional_change: Wonder becomes malice.
+  tension_change: The vista becomes a promise of deaths.
+  state_change: Dinin is emotionally aligned with the attack.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/view-from-tier-breche#4
+  order: 4
+  paragraph_start: 17
+  paragraph_end: 18
+  beat_type: setup
+  function: Start the clock.
+  participants:
+  - Dinin Do'Urden
+  action: He reads the dark pillar as midnight.
+  information: The archmage relights Narbondel each day. Heat climbs the stone and is the only calendar.
+  emotional_change: Malice becomes punctuality.
+  tension_change: An open night becomes an appointed hour.
+  state_change: The attack is now on a clock.
+  related_beats:
+  - references/homeland/design/beats/view-from-tier-breche#3
+  confidence: observed

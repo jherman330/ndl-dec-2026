@@ -14,17 +14,18 @@ source_spans:
   paragraph_start: 76
   paragraph_end: 84
 word_count: 327
-description: The glow is a beacon and a grave. The only thing he lifts is warm and lessened, and the call he wants is the one he will not make.
-narrative_intent: Replace the search for a body with the figurine and an untested hope.
 pov: Drizzt Do'Urden
-scene_objective: Have Drizzt find the onyx figurine and put it in his pocket without calling the cat.
-reader_knowledge:
+transition: The figurine is pocketed and the cat is uncalled. The next chapter can open on the corpse and the vow, with that hope still untested.
+beats_id: references/homeland/design/beats/ch28-the-figurine-was-warm
+summary: The glow is a beacon and a grave. The only thing he lifts is warm and lessened, and the call he wants is the one he will not make.
+literary_intent: Replace the search for a body with the figurine and an untested hope.
+reader_learning:
 - Drizzt limps, finds the other scimitar, and looks over the crest. The back of the mound glows with leftover heat, a beacon for the waking city. He takes the glow as the end of stealth.
 - Pieces of Alton DeVir lie at the bottom among smoldering robes. Drizzt asks the Faceless One if he has found peace, and he remembers an Academy assault from years ago that the faceless master and Masoj explained as a test. He speaks the hate to the scattered corpse and then sets Alton aside.
 - No sign of the cat remains. In that sentence the name is spelled GuenhwyYar, and one word is only the letters hmt. Those are not repaired into a reading or into a second name. What remains is that nothing of the cat is there to find.
 - He tells himself there is no hope, and his steps hurry anyway. On the other mound, where he and Masoj stood when the wand exploded, the onyx figurine is in plain sight. It is warm. He senses that its magic has diminished. He wants to call the cat and does not, because he holds that the travel between planes taxes it and that an injury would want time. The name in that taxing sentence is again spelled GuenhwyYar.
 - He moans the name, spelled Guenhwyvar in this line, calls the cat his friend, and drops the figurine into his pocket. The chapter ends on the hope that Guenhwyvar survived.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/is-alton-dead-or-scattered
   text: Is Alton dead, or only scattered into the fire?
   state: resolved
@@ -52,12 +53,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/what-does-the-waking-city-do
   text: What does the waking city do with the beacon he just made?
   state: introduced
-reader_emotion: Tenderness held inside a refusal to hope.
-reader_emotion_entering: Tenderness.
-reader_emotion_leaving: Suspended hope.
-reader_emotion_transition: The reader begins in tenderness and leaves holding a hope that the page itself refuses to settle.
-transition: The figurine is pocketed and the cat is uncalled. The next chapter can open on the corpse and the vow, with that hope still untested.
-beats_id: references/homeland/design/beats/ch28-the-figurine-was-warm
+observed:
+  reader_emotion: Tenderness held inside a refusal to hope.
+  reader_emotion_entering: Tenderness.
+  reader_emotion_leaving: Suspended hope.
+  reader_emotion_transition: The reader begins in tenderness and leaves holding a hope that the page itself refuses to settle.
 ---
 
 The glow is a beacon and a grave. The only thing he lifts is warm and lessened, and the call he wants is the one he will not make.

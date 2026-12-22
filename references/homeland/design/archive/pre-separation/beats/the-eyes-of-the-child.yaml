@@ -1,0 +1,57 @@
+# Beats for one scene.
+id: references/homeland/design/beats/the-eyes-of-the-child
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/the-eyes-of-the-child
+status: draft
+beats:
+- id: references/homeland/design/beats/the-eyes-of-the-child#1
+  order: 1
+  paragraph_start: 27
+  paragraph_end: 28
+  beat_type: reveal
+  function: Make the anomaly visible.
+  participants:
+  - Vierna Do'Urden
+  - Drizzt Do'Urden
+  action: They examine eyes that already track, less than an hour after birth.
+  information: The red infrared glow is tinted blue, a violet hue.
+  emotional_change: Routine inspection becomes surprise.
+  tension_change: A strange body enters a house that kills strangeness.
+  state_change: The color is known to the sisters.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/the-eyes-of-the-child#2
+  order: 2
+  paragraph_start: 29
+  paragraph_end: 30
+  beat_type: confrontation
+  function: Test the death sentence before it is applied.
+  participants:
+  - Maya Do'Urden
+  - Vierna Do'Urden
+  - Briza Do'Urden
+  action: Maya suggests he might still be given to Lloth. Vierna passes a hand over him and says he follows it. Briza is anxious.
+  information: Deficiency means death. Tracking means he is not blind.
+  emotional_change: Eagerness is checked by anger.
+  tension_change: The sacrifice reopens and then the easy proof fails.
+  state_change: Blindness is rejected.
+  related_beats:
+  - references/homeland/design/beats/the-eyes-of-the-child#1
+  confidence: observed
+- id: references/homeland/design/beats/the-eyes-of-the-child#3
+  order: 3
+  paragraph_start: 31
+  paragraph_end: 31
+  beat_type: setup
+  function: Leave the mystery larger than the defect.
+  participants:
+  - Maya Do'Urden
+  - Drizzt Do'Urden
+  action: Maya leans in and asks what he sees that the rest cannot.
+  information: She speaks softly so Malice, resting by the idol, will not wake.
+  emotional_change: The question is hunger, not tenderness.
+  tension_change: A closed test becomes an open wonder.
+  state_change: None physical.
+  related_beats: []
+  confidence: observed

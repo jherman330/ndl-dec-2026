@@ -1,0 +1,69 @@
+# Beats for one scene.
+id: references/homeland/design/beats/crossing-to-the-mushroom-grove
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/crossing-to-the-mushroom-grove
+status: draft
+beats:
+- id: references/homeland/design/beats/crossing-to-the-mushroom-grove#1
+  order: 1
+  paragraph_start: 34
+  paragraph_end: 35
+  beat_type: pursuit
+  function: Change entrances and show the labor under the city.
+  participants:
+  - Dinin Do'Urden
+  action: He rides in from the east, past Donigarten's slaves and rothe, toward the mushroom grove.
+  information: The produce quarter is where a Do'Urden can re-enter unseen by drow families.
+  emotional_change: The relish of the bargain settles into urgency.
+  tension_change: Exposure is relocated from the Academy to the city floor.
+  state_change: He is inside the cavern on a different route.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/crossing-to-the-mushroom-grove#2
+  order: 2
+  paragraph_start: 36
+  paragraph_end: 38
+  beat_type: exposition
+  function: Teach noble rank as something other bodies can read.
+  participants:
+  - Dinin Do'Urden
+  action: Four bugbears make way too slowly.
+  information: Haircut and cloak pattern identify a noble. About a thousand of twenty thousand drow are nobles.
+  emotional_change: Urgency snags on insult.
+  tension_change: A travel beat becomes social danger.
+  state_change: None yet.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/crossing-to-the-mushroom-grove#3
+  order: 3
+  paragraph_start: 39
+  paragraph_end: 41
+  beat_type: confrontation
+  function: Let pride spend a small violence.
+  participants:
+  - Dinin Do'Urden
+  action: He charges and drops a globe of darkness on the fleeing bugbears.
+  information: The globe blocks infravision and ordinary sight.
+  emotional_change: Anger spends itself in satisfaction.
+  tension_change: A short spike, then release. He knows the noise was unwise.
+  state_change: The bugbears are blinded and stumbling. Dinin is more visible than the mission allows.
+  related_beats:
+  - references/homeland/design/beats/crossing-to-the-mushroom-grove#2
+  confidence: observed
+- id: references/homeland/design/beats/crossing-to-the-mushroom-grove#4
+  order: 4
+  paragraph_start: 42
+  paragraph_end: 43
+  beat_type: recognition
+  function: Name the rule he is about to break.
+  participants:
+  - Dinin Do'Urden
+  action: He takes a more careful route and remembers Malice's ban on the grove.
+  information: Tenth house may roam the cavern. The grove is the exception. The higher rule is not getting caught.
+  emotional_change: Satisfaction cools into calculation.
+  tension_change: The petty fight is over. The real exposure is ahead.
+  state_change: He proceeds toward the banned quarter.
+  related_beats:
+  - references/homeland/design/beats/crossing-to-the-mushroom-grove#3
+  confidence: observed

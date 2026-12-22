@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch19-a-surface-raid
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 1
   paragraph_end: 9
   beat_type: reflection
-  function: Spend the quiet on the question the city does not ask.
   participants:
   - Drizzt Do'Urden
   - Guenhwyvar
   action: The trail is gone. He sheathes the scimitar, kneels with an arm on the cat, and recalls Dinin's name for the gnomes at the pool, wicked and stupid. He calls them smart enough to elude the patrol. A week ago Dinin put Guenhwyvar at the point, and Masoj's claim that the cat was his ended when Dinin answered that Masoj was his. Whenever the figurine allows, the cat is summoned from the Astral Plane and sent ahead. Drizzt has outrun the advised distance. He trusts the two of them, and he uses the minutes to talk. This week they have defeated a dozen monsters that might have harmed the city. He wonders the worth of the end. The cat's eyes give him the sympathy he treats as understanding. He may still not know who he is, or who his people are. Every clue leads onto a path he will not walk, to conclusions he cannot accept.
   information: The gnome encounter is already over. The dozen monsters are his count of the week's value.
   emotional_change: The body's ease with the cat opens into the old confusion.
-  tension_change: A finished hunt becomes a private inquiry.
   state_change: The doubt is spoken, with only the panther meant to hear it.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 10
   paragraph_end: 22
   beat_type: exposition
-  function: Put the faerie lesson back in his mouth.
   participants:
   - Dinin Do'Urden
   - Drizzt Do'Urden
   action: Dinin answers from behind them. You are drow. His concern is grave. Drizzt tries to deflect with the fled gnomes. Dinin asks if he has learned what a drow is, the course of the history and the promise of the future. Drizzt knows the history as the Academy's first lessons. The future, and the place they live now, he does not understand. Prompted, he sighs that the enemies are countless and waiting in the Underdark, and that the guard will not drop. Dinin smiles. The true enemies are not in those caverns. Their world is strange and evil. Drizzt knows the referent and suspects something hidden. He says the faeries. The word opens the jumble. All his life he has been told of the evil cousins who forced the drow down. He does not think of them often. When he does, their name is the litany against everything he hates. If he could blame the surface elves, as every other drow seems to, he could hope for his people. Rationally he dismisses the war legends as one more lie. In his heart he clings. He says the word again, whatever they may be. Dinin chuckles at sarcasm that has become commonplace, and begins the recital of worthlessness, banishment, and torment. Drizzt cuts him off, alarmed at the volume, and says this tunnel is too dangerous for the talk. They should rejoin the others closer to the city.
   information: Dinin has been near enough to hear the doubt. The hiding Drizzt suspects is not named yet.
   emotional_change: Private musing is caught. Alarm at Dinin's excitement replaces the cat's calm.
-  tension_change: A safe wait becomes a discussion he wants moved.
   state_change: The faerie hope and the faerie suspicion are both on the table between the brothers.
   related_beats:
   - references/homeland/design/beats/ch19-a-surface-raid#1
@@ -43,14 +38,12 @@ beats:
   paragraph_start: 23
   paragraph_end: 30
   beat_type: reveal
-  function: Name the privilege that will test the hope.
   participants:
   - Dinin Do'Urden
   - Drizzt Do'Urden
   action: Dinin says the place he will soon lead is more dangerous, and smiles. Drizzt stops. They were selected as the finest patrol, and Drizzt's part in that honor is certain. In a fortnight they leave the city, many days and many miles. Asked how long, Dinin says two weeks, maybe three, and worth the time. They will be the ones who take revenge on the most hated foes and strike a blow for the Spider Queen. The notion is too large for Drizzt to trust his guess. Dinin beams. The elves. They have been chosen for a surface raid. A damaged letter in the question is paraphrased as Drizzt's.
   information: The fortnight is the departure. The two or three weeks are the duration. Both figures are Dinin's.
   emotional_change: Curiosity replaces the attempt to end the talk. Dinin's pride is open.
-  tension_change: A dangerous conversation becomes an assignment.
   state_change: The patrol is selected. The target is the surface elves.
   related_beats:
   - references/homeland/design/beats/ch19-a-surface-raid#2
@@ -60,13 +53,11 @@ beats:
   paragraph_start: 31
   paragraph_end: 31
   beat_type: reflection
-  function: Refuse him the brother's excitement.
   participants:
   - Drizzt Do'Urden
   action: He is not openly excited. At last he will see the surface elves and face the truth of the hope. The disappointment of years tempers it. The truth might give his kin an excuse, or it might take away something more important. He does not know how to feel.
   information: The outcome he fears is the loss of the excuse, and he does not rank the two results.
   emotional_change: Elation and the old disappointment stand together.
-  tension_change: The announcement ends. The feeling does not.
   state_change: He is going, without a feeling he can trust.
   related_beats:
   - references/homeland/design/beats/ch19-a-surface-raid#3

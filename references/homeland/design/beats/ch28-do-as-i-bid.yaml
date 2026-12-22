@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch28-do-as-i-bid
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 1
   paragraph_end: 3
   beat_type: setup
-  function: Hold the assassin on the corpse he expects.
   participants:
   - Masoj Hun'ett
   - Guenhwyvar
   action: Masoj paces the gap between the stalagmite mounds, close to the tunnel Drizzt took and the cat followed. He grumbles that the cat should have returned. A bloodied black head comes around the tunnel edge behind a displacer beast statue, and he asks if it is done, if Drizzt Do'Urden is dead.
   information: An hour or two is the wait he is counting. The word after statue is split in the source and is not restored. The word for the end of his waiting is also split, and it is not restored. The blood is fresh and on the fur around the maw.
   emotional_change: Impatience floods into relief and a shout he barely holds.
-  tension_change: A late return becomes the result he wanted.
   state_change: The cat is back in sight, and he believes the assassination succeeded.
   related_beats: []
   confidence: observed
@@ -26,7 +23,6 @@ beats:
   paragraph_start: 4
   paragraph_end: 6
   beat_type: reversal
-  function: Put the living target in the assassin's relief.
   participants:
   - Drizzt Do'Urden
   - Masoj Hun'ett
@@ -34,7 +30,6 @@ beats:
   action: Drizzt answers that it is hardly done. He admits a tinge of pleasure as dread cools the elation in Masoj's face. Masoj demands that the cat do as bid and kill Drizzt now. Guenhwyvar stares blankly and lies at Drizzt's feet.
   information: The pleasure is small and admitted. The order is a second command, not the one the cat already carried out. No weapon is drawn in this beat.
   emotional_change: Masoj's elation collapses. Drizzt's pleasure is a tinge, not a triumph.
-  tension_change: The expected corpse becomes a man who can enjoy the miss.
   state_change: The kill order has failed. The cat is at Drizzt's feet.
   related_beats:
   - references/homeland/design/beats/ch28-do-as-i-bid#1
@@ -44,14 +39,12 @@ beats:
   paragraph_start: 7
   paragraph_end: 7
   beat_type: confrontation
-  function: Make Masoj measure the man he failed to have killed.
   participants:
   - Drizzt Do'Urden
   - Masoj Hun'ett
   action: Drizzt asks if Masoj admits the attempt on his life. Masoj measures ten feet, thinks of getting one spell off, and has little wish to try the attack if another way out of the predicament exists. Drizzt has not drawn. His hands rest on the hilts.
   information: The distance is Masoj's. The blades are named deadly and are still sheathed. A stray period sits in the line about trying the attack and is not used as extra meaning.
   emotional_change: Drizzt stays on the question. Masoj's calculation replaces the shout.
-  tension_change: A refused order becomes a space in which a spell might still fit.
   state_change: The attempt is in the open between them. Neither has struck.
   related_beats:
   - references/homeland/design/beats/ch28-do-as-i-bid#2
@@ -61,14 +54,12 @@ beats:
   paragraph_start: 8
   paragraph_end: 10
   beat_type: reveal
-  function: Have the assassin confirm the war by accident.
   participants:
   - Drizzt Do'Urden
   - Masoj Hun'ett
   action: Drizzt says he understands that House Hun'ett and House Do'Urden are to battle. Masoj blurts the question of how he knew, too shocked to consider that he might be being goaded. Drizzt says he knows much but cares little, that Hun'ett wishes to wage war on his family, and that he cannot guess the reason.
   information: The confirmation is the blurt, not a formal confession. Drizzt's ignorance of the reason is stated by him and left standing.
   emotional_change: Shock pulls the admission out of Masoj. Drizzt remains calm and indifferent to the houses.
-  tension_change: A private attempt widens into a war, and the cause is still missing.
   state_change: Both of them are now speaking of a battle between the houses. The reason is unguessed.
   related_beats:
   - references/homeland/design/beats/ch28-do-as-i-bid#3

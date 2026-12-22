@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/zaknafein-leaves-the-balcony
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 78
   paragraph_end: 79
   beat_type: exposition
-  function: Launch the army and reveal Zak's restraint.
   participants:
   - Zaknafein
   - Briza Do'Urden
   action: They watch the brigades leave. Zak wants a dagger in Briza's spine and does not use it.
   information: Dinin's force, including a hundred goblin slaves, has already gone. Briza expects Baenre to notice a tenth house that struck DeVir.
   emotional_change: Public ambition beside a private murderous calm.
-  tension_change: The march lowers the planning tension and raises the chance of Zak breaking.
   state_change: Two brigades are on their paths. Zak's hand stays put.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 80
   paragraph_end: 80
   beat_type: exposition
-  function: Define how a male killer is allowed to matter.
   participants:
   - Zaknafein
   - Briza Do'Urden
   action: Briza asks if he has the articles and treats him carefully once Malice is absent.
   information: He is a commoner permitted the name, sometimes a patron, and feared as a swordsman. The house's trump is two priestesses plus his blade.
   emotional_change: Briza's contempt is mixed with fear.
-  tension_change: Respect is shown as caution, not warmth.
   state_change: None.
   related_beats:
   - references/homeland/design/beats/zaknafein-leaves-the-balcony#1
@@ -43,14 +38,12 @@ beats:
   paragraph_start: 81
   paragraph_end: 82
   beat_type: setup
-  function: Plant tools and a pleasure.
   participants:
   - Zaknafein
   - Briza Do'Urden
   action: He shows a black hood and ceramic spheres. Both smile about Ginafae and about killing drow clerics.
   information: The articles are for Ginafae. Zak's pleasure is killing drow, especially Lloth's clerics.
   emotional_change: Shared nastiness, with different targets underneath.
-  tension_change: The raid gains a personal appetite.
   state_change: The tools are confirmed present. Their function is still hidden.
   related_beats: []
   confidence: observed
@@ -59,14 +52,12 @@ beats:
   paragraph_start: 83
   paragraph_end: 85
   beat_type: exposition
-  function: Make stealth physical and unpleasant.
   participants:
   - Zaknafein
   - Briza Do'Urden
   action: Briza chills him with a wand until he reads as stone to infravision.
   information: Uniform cold defeats heat-sight. He experiences it as a rehearsal of death.
   emotional_change: Pleasure is interrupted by revulsion.
-  tension_change: Preparation is vulnerable and slow.
   state_change: Zak is thermally camouflaged.
   related_beats: []
   confidence: observed
@@ -75,13 +66,11 @@ beats:
   paragraph_start: 86
   paragraph_end: 86
   beat_type: reveal
-  function: Give him the clerics as a gift from Malice.
   participants:
   - Zaknafein
   action: He waits through the summoning and thinks about the clerics left to him.
   information: The second spell takes time. He considers the assignment thoughtful.
   emotional_change: Revulsion returns to anticipation.
-  tension_change: Waiting, aimed at a slaughter.
   state_change: His role is specific.
   related_beats:
   - references/homeland/design/beats/zaknafein-leaves-the-balcony#3
@@ -91,14 +80,12 @@ beats:
   paragraph_start: 87
   paragraph_end: 93
   beat_type: departure
-  function: End on motion and a divided motive.
   participants:
   - Zaknafein
   - Briza Do'Urden
   action: An air elemental arrives. He leaps into it. Briza wishes him good fighting. He agrees, thinking he would as happily kill her house's clerics.
   information: The elemental is a living current from another plane. His sword is adamantite and edged with killing magic.
   emotional_change: Her salute is sincere on her terms and ironic on his.
-  tension_change: The chapter releases him into the city and keeps the hatred coiled.
   state_change: Zak is airborne and unseen. The raid is in motion.
   related_beats:
   - references/homeland/design/beats/zaknafein-leaves-the-balcony#1

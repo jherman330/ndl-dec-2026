@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/alton-charges-the-mirror
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 9
   paragraph_end: 12
   beat_type: reversal
-  function: Break the clean kill.
   participants:
   - Alton DeVir
   - the Faceless One
@@ -18,7 +16,6 @@ beats:
   action: The doors explode. Alton rolls into the next room. The master curses the misfire and orders the mess swept.
   information: Masoj thinks the bruise was worth the expression on Alton's face.
   emotional_change: Terror replaces readiness. Masoj is delighted.
-  tension_change: The execution becomes a pursuit.
   state_change: Alton is wounded and one room lower. The door is gone.
   related_beats: []
   confidence: observed
@@ -27,13 +24,11 @@ beats:
   paragraph_start: 13
   paragraph_end: 19
   beat_type: pursuit
-  function: Make light the trap.
   participants:
   - Alton DeVir
   action: He flees through the bright library toward a single candle and a magically held door.
   information: The master sees by light after decades of candles. Alton still sees by heat. His opening spell will not come to him in time.
   emotional_change: Hope of the courtyard collapses at the latch.
-  tension_change: An exit appears and throws him back.
   state_change: He is sealed in the entry hall.
   related_beats:
   - references/homeland/design/beats/alton-charges-the-mirror#1
@@ -43,13 +38,11 @@ beats:
   paragraph_start: 20
   paragraph_end: 23
   beat_type: reveal
-  function: Teach the object by destroying it.
   participants:
   - Alton DeVir
   action: He forces his eyes into the light spectrum and recognizes a mirror.
   information: He is fifty-five and has only heard masters speak of such devices.
   emotional_change: Confusion, then desperate invention.
-  tension_change: A possible door appears inside a dead end.
   state_change: He understands what he is looking at and still charges it.
   related_beats: []
   confidence: observed
@@ -58,13 +51,11 @@ beats:
   paragraph_start: 24
   paragraph_end: 26
   beat_type: levity
-  function: Punish the fantasy.
   participants:
   - Alton DeVir
   action: He imagines a gate to another plane and hits stone.
   information: There is glass and a wall and nothing else.
   emotional_change: Adventure collapses into impact.
-  tension_change: The chase is over. The master is still coming.
   state_change: The mirror is shattered. Alton is on the floor.
   related_beats:
   - references/homeland/design/beats/alton-charges-the-mirror#3

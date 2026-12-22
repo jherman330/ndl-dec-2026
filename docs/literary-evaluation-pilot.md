@@ -4,7 +4,7 @@ Date: 21 December 2026
 
 ## Pilot A: Cold open
 
-Prose exists at `domain/anvernish/book1/scenes/cold-open.md`. Evaluators run: blind reader, compare reader, prose quality, pattern audit, intent, canon, observed-heatmap comparison, synthesis. Dialogue and combat were not applicable.
+The evaluated prose is archived at `domain/anvernish/book1/scenes/archive/000-cold-open.md`. Evaluators run: blind reader, compare reader, prose quality, pattern audit, intent, canon, observed-heatmap comparison, synthesis. Dialogue and combat were not applicable.
 
 Result: withholds held. No canon contradiction. Two minor restraint notes. Ready for author review. Not approved. Prose was not rewritten.
 

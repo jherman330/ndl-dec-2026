@@ -1,0 +1,41 @@
+# Beats for one scene.
+id: references/homeland/design/beats/onlookers-not-witnesses
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/onlookers-not-witnesses
+status: draft
+beats:
+- id: references/homeland/design/beats/onlookers-not-witnesses#1
+  order: 1
+  paragraph_start: 1
+  paragraph_end: 12
+  beat_type: exposition
+  function: Name the lights as a raid and give the rules.
+  participants:
+  - Zaknafein Do'Urden
+  - Briza Do'Urden
+  - Maya Do'Urden
+  - Drizzt Do'Urden
+  action: He catches Zak on the balcony where Maya and Briza already stand. Lights burst and fade. A pillar of fire rises and goes out. Briza calls it a raid of minor houses, of no concern. Zak explains a climb, or revenge, and the missing rings of darkness. Maya agrees the attackers are not doing well. Zak adds that no witnesses may survive, or the council will answer. Drizzt says they are witnesses. Zak corrects him to onlookers. Only the defending nobles may accuse. Briza adds, if any are left, and enjoys it.
+  information: The battle has been long. The defender may have been ready. The legal distinction is Zak's.
+  emotional_change: Urgency in the summons, then a calm in the elders that alarms him.
+  tension_change: A private evening opens onto a war the house will not enter.
+  state_change: He has the rules and not the names.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/onlookers-not-witnesses#2
+  order: 2
+  paragraph_start: 13
+  paragraph_end: 14
+  beat_type: recognition
+  function: Let him feel the wrongness and the thrill together.
+  participants:
+  - Drizzt Do'Urden
+  action: The compound is awake, soldiers and slaves hunting a better view and shouting rumors of the perpetrators. He is not sure he likes the revelation. He cannot stop looking. The night seems ultimately wrong in his heart, and he cannot deny the excitement, or the pleasure on the three faces with him.
+  information: The perpetrators are rumors, not a revealed house.
+  emotional_change: Alarm and excitement occupy the same gaze.
+  tension_change: The lesson has landed as a feeling, not as a decision.
+  state_change: He is a spectator who knows he is not a witness.
+  related_beats:
+  - references/homeland/design/beats/onlookers-not-witnesses#1
+  confidence: observed

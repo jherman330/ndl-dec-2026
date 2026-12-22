@@ -4,16 +4,16 @@ type: article
 work: domain/anvernish/book1/work
 subtype: other
 title: Narrative voice
-status: draft
+status: approved
 ---
 
 # Narrative voice
 
-Draft for review. This file is the source of truth for how Anvernish prose is written. Raw talk stays in `domain/anvernish/raw/raw-voice.md`. Locks stay in `domain/anvernish/raw/decisions.md`. Where raw disagrees with this file, this file stands until a clearance item is decided.
+Approved 21 December 2026. This file is the source of truth for how Anvernish prose is written. Raw talk stays in `domain/anvernish/raw/raw-voice.md`. Locks stay in `domain/anvernish/raw/decisions.md`. Where raw disagrees with this file, this file stands until a clearance item is decided.
 
 This file holds writing instruction. World knowledge, character journeys, scene order, and reader knowledge live elsewhere.
 
-This is Draft v0.1. Locked 21 December 2026: it stands until it is calibrated against actual Anvernish prose.
+This is v0.1. Approved 21 December 2026. It can still be calibrated against actual Anvernish prose.
 
 ## Clear up
 

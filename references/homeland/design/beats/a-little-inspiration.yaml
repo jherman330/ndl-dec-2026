@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/a-little-inspiration
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 18
   paragraph_end: 23
   beat_type: confrontation
-  function: Offer cruelty as technique.
   participants:
   - Briza Do'Urden
   - Vierna Do'Urden
   action: Briza tells her to whip him when he fails and lets a snake head writhe on her face. Vierna orders the whip away and cites Malice when Briza threatens her.
   information: Briza calls it inspiration. The snakes are extensions of her thoughts. Malice's name ends the interference.
   emotional_change: Scolding between sisters. Vierna is quick and angry.
-  tension_change: A family weapon is aimed at the teacher, then lowered.
   state_change: Briza is warned off the task.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 24
   paragraph_end: 26
   beat_type: decision
-  function: Let the teacher take the advice she rejected.
   participants:
   - Vierna Do'Urden
   - Drizzt Do'Urden
   action: Briza leaves a scornful last word. Vierna stops the tired child. He snaps that he will do it. She draws the whip.
   information: She likes the determination and not the tone. She grants Briza a piece of truth.
   emotional_change: Approval flips into punishment.
-  tension_change: The lesson ends. The beating is about to start.
   state_change: Her whip is out. His attempt is stopped.
   related_beats:
   - references/homeland/design/beats/a-little-inspiration#1

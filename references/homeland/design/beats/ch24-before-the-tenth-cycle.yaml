@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch24-before-the-tenth-cycle
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 113
   paragraph_end: 117
   beat_type: confrontation
-  function: Make the failed kill explainable without making it forgiven.
   participants:
   - Matron SiNafay Hun'ett
   - Masoj Hun'ett
   action: SiNafay roars that he let Drizzt escape, and that he will learn not to disappoint her. The protest spells the son Masoi. He says he hit Drizzt squarely with a lightning bolt, that Drizzt never suspected the blow was aimed at him, and that he could not finish because the monster caught him in the gate to its own plane. A digit stands in the source where a pronoun would. It is not restored. She bites her lip and is forced to accept the reasoning. She knows the mission was difficult. The narration adds that Drizzt is a powerful foe and that killing him without an obvious trail will not be easy.
   information: The bolt is his account of the help during the elemental. The gate to the monster's plane is his reason the kill stopped. Masoi is the spelling in the protest and is not a second person.
   emotional_change: Her roar meets a determination she has to credit.
-  tension_change: A failure becomes a constrained excuse.
   state_change: The first attempt is over. He is still alive in front of her.
   related_beats: []
   confidence: inferred
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 118
   paragraph_end: 122
   beat_type: decision
-  function: Bind the second attempt to his life and to a trophy.
   participants:
   - Matron SiNafay Hun'ett
   - Masoj Hun'ett
   action: He promises he will get Drizzt. Determination shows on his face. A mark is missing before the claim that the weapon is readied and that Drizzt will be dead before the tenth cycle, as she commanded. She asks why she should grant another chance, and why the next try should fare better. He cries that he wants Drizzt dead more than she does. He wants to tear the life out, then rip out the heart and display it as a trophy. She cannot deny the obsession. She says granted. On his life, he is to strike the first blow against House Do'Urden and kill its secondboy. He bows, the grimace never leaving, and sweeps out.
   information: The deadline he cites is the tenth cycle, and he calls it her command. The weapon is readied and unnamed. The first blow of the house war is this kill.
   emotional_change: Her doubt is answered by an obsession she accepts.
-  tension_change: A scolding ends as a commission.
   state_change: Masoj is sent again, under pain of his life, to kill the secondboy.
   related_beats:
   - references/homeland/design/beats/ch24-before-the-tenth-cycle#1

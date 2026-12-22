@@ -1,0 +1,57 @@
+# Beats for one scene.
+id: references/homeland/design/beats/your-home
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/your-home
+status: draft
+beats:
+- id: references/homeland/design/beats/your-home#1
+  order: 1
+  paragraph_start: 69
+  paragraph_end: 73
+  beat_type: exposition
+  function: Shrink the complex to one room.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  action: Zak locks the hall door and corrects three rooms to one. The east way leads toward the balcony. The south door is his chamber, and being found there is the threat. The other door is the tactics room, invitation only, years off. The hall, with a sweep of his arm, is home.
+  information: Colored lights keep the high room dim. Drizzt reads the locks as a long stay.
+  emotional_change: Arrival sours into a growl.
+  tension_change: The new rank starts to look like the old imprisonment.
+  state_change: Two doors are forbidden. One exit is locked.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/your-home#2
+  order: 2
+  paragraph_start: 74
+  paragraph_end: 88
+  beat_type: confrontation
+  function: Meet every demand for a life outside the hall with the same answer, then with a blow.
+  participants:
+  - Drizzt Do'Urden
+  - Zaknafein Do'Urden
+  action: Sleep, meals, and the next question are all "your home." Drizzt calls it messy. Zak says it had better not be. Drizzt asks the purpose and says Zak pulled him from his mother. Zak warns him, across a line the source splits, to say Matron Malice. Drizzt repeats the forbidden word. The next interruption is a curled fist. He wakes about twenty minutes later.
+  information: Zak calls it the first lesson, for the boy's own good, and leans on the wall as if the wait were casual. A modifier on the later fist is damaged in the source. The paraphrase is that Drizzt understands the curled hand as a promise of another blow.
+  emotional_change: Heat in the face and a planted stance become a reeling head.
+  tension_change: A verbal game ends in a knockout.
+  state_change: He has been struck unconscious for a title.
+  related_beats:
+  - references/homeland/design/beats/your-home#1
+  confidence: observed
+- id: references/homeland/design/beats/your-home#3
+  order: 3
+  paragraph_start: 89
+  paragraph_end: 97
+  beat_type: decision
+  function: Make him yield the word and keep the stubbornness.
+  participants:
+  - Drizzt Do'Urden
+  - Zaknafein Do'Urden
+  action: Zak hauls him up, compares the miss to catching coins, and tells him to agree. Drizzt growls "Secondboy" with his arms crossed. Asked if he needs another nap, he concedes that secondboys can be children. Zak calls the prospect interesting and offers enjoyment if the tongue learns control.
+  information: Drizzt does not remember a blow. Zak names it as a parry he failed.
+  emotional_change: Defiance narrows into a wiser concession. Zak's disbelief is almost pleased.
+  tension_change: The second blow is declined.
+  state_change: The title Matron Malice has been accepted under threat. The rank "secondboy" has been put back in its place as still a child.
+  related_beats:
+  - references/homeland/design/beats/your-home#2
+  confidence: observed

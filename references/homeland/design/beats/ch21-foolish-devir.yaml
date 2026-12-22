@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch21-foolish-devir
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 64
   paragraph_end: 72
   beat_type: confrontation
-  function: Refuse him the target and show him the attempt she already holds.
   participants:
   - Alton DeVir
   - Matron SiNafay Hun'ett
   action: He begs. It is his right. She tells the foolish DeVir to rest. There is pity in the voice, seldom felt and almost never shown. He has waited. She says the time is almost on him, and the tone grows threatening. She asks if he has tried for this one before. His grotesque gawk makes her smile. She knows the bungled attempt on Drizzt's life. If Masoj had not arrived, the young warrior would probably have slain him. He growls that he would have destroyed Drizzt. She does not argue. Perhaps he would have won, and then been exposed as a murderous impostor with the whole city's wrath on his head. He says he did not care. She sneers that he would have cared. He would have forfeited the greater revenge. Trust her. His victory and hers is at hand. Damaged marks at the ends of several speeches are paraphrased as the questions and the answers they carry.
   information: The attempt is reported, not staged. His denial of the loss is left standing beside her version. She does not pick a winner of the duel. She picks the cost of winning.
   emotional_change: A whimper, a rare pity, then a threat, a gawk, a growl, and her sneer.
-  tension_change: A begged right becomes a known failure and a warning.
   state_change: The old attempt is on the table. Drizzt is still not his assignment.
   related_beats: []
   confidence: inferred
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 73
   paragraph_end: 75
   beat_type: setup
-  function: Trade the son for the priestesses.
   participants:
   - Alton DeVir
   - Matron SiNafay Hun'ett
   action: He grumbles that Masoj will kill Drizzt, and maybe Dinin. She promises other Do'Urden for his hand, the high priestesses. He cannot dismiss the disappointment. He wanted this one. Drizzt brought him embarrassment that day in the Sorcere chambers. The young drow should have died quickly and quietly. One damaged word for the people is paraphrased. He wants to repair the mistake. He also cannot ignore the promise. Killing one or more of the house's high priestesses does not displease him.
   information: The day in the chambers is his summary. This scene does not replay it. The priestesses are a promise, not a date.
   emotional_change: Disappointment stays, and the new target takes enough of the sting that he holds.
-  tension_change: A refusal opens into a postponed vengeance.
   state_change: Alton is aimed at the priestesses. The sons remain Masoj's.
   related_beats:
   - references/homeland/design/beats/ch21-foolish-devir#1

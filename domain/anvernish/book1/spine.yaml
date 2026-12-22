@@ -1,4 +1,3 @@
-# Spine of one book. Each point is the card. Not beats.
 id: domain/anvernish/book1/spine
 type: spine
 work: domain/anvernish/book1/work
@@ -6,235 +5,105 @@ title: Book One
 status: draft
 summary: Draft for approval. Reconstructed from locked author decisions. It does not invent major plot events to fill gaps. Locked events whose placement is still open sit in the gaps, not as guessed points. Acts, scenes, and beats stay empty until this spine is approved.
 points:
-  - order: 1
-    title: Cold open
-    statement: The dragon looks upon the earth rock and makes a sun. The page does not name the dragon. The reader is not told the rock is Avernesh or that the flame is the sun. He moves on.
-    serves: Open the book on cosmological scale, then drop into ordinary life with no bridge.
-    narrative_intent: Wonder and indifference. The later story is mortal. This scene does not explain magic, destiny, or the demon.
-    reader_knowledge:
-      - An unidentified, incomprehensibly powerful presence looks upon an earth rock and leaves a little fire.
-      - The fire is left with almost no attention.
-    reader_questions:
-      - What is this presence?
-      - Why did the rock catch its attention?
-      - What will that fire become?
-  - order: 2
-    title: Ordinary life
-    statement: After an abrupt cut, ordinary life in the agricultural outskirts of Highmere. People are occupied with ordinary problems. Kimmi then returns from patrol.
-    serves: Put the story on mortal ground after the cold open, and bring Kimmi in from work she already does.
-    narrative_intent: Contrast. The reader has just seen a star born. Now the story is a farm, a road, and a woman coming back from patrol.
-    reader_knowledge:
-      - The story is now in ordinary life around Highmere, eons later.
-      - Kimmi returns from patrol.
-    reader_questions:
-      - Who is Kimmi in this ordinary life?
-      - What does her patrol mean for the people around Highmere?
-  - order: 3
-    title: The watch tavern
-    statement: Kimmi owns the watch tavern in Highmere. The troops love her. She is a captain. Kaelin sits with his head down. A messenger brings trouble at Stonehollow. Creatures from the wood are hitting the settlement. Her superior says take four. She names three. The take-four talk stays inside the tavern.
-    serves: Start the life the ending will spend, and give the watch a job that puts them on the road.
-    narrative_intent: Who they are before what they are. Withhold the weave. The banter is the watch.
-    reader_knowledge:
-      - Kimmi is a captain. She owns the watch tavern in Highmere.
-      - Her superior gives the take-four order.
-      - Kaelin is in the room, head down.
-      - Trouble has come from Stonehollow. Creatures are coming out of the wood.
-    reader_questions:
-      - What was Kaelin looking at with his head down?
-      - What is driving the creatures out of the wood?
-      - Why does she name three when her superior said four?
-  - order: 4
-    title: Outside the tavern
-    statement: Kimmi meets Kaelin waiting outside. He is already at the horses. She counted him without looking.
-    serves: Show the partnership already working before the road.
-    narrative_intent: The empty chair is the bond already in place. The page still does not explain what he was seeing.
-    reader_knowledge:
-      - He is the fourth she does not have to fetch.
-      - The partnership is already easy.
-    reader_questions:
-      - How long have they worked this way?
-      - What does he see that the room does not?
-  - order: 5
-    title: Childhood
-    statement: A childhood flashback. Kaelin is 12. Kimmi is 8. They are in a classroom in Highmere, the town they serve in. Monsters attack. He saves her. Time opens in that attack. Both families die in that attack. The classroom is not a mage school. Monsters and exact beats wait for scenes.
-    serves: Show that they have known each other since childhood, and that Time is already his.
-    narrative_intent: The adult partnership has a root. The page can show the save without teaching the weave as a lesson.
-    reader_knowledge:
-      - They have known each other since childhood.
-      - He saved her when monsters attacked a classroom.
-      - Something about time opened for him then.
-    reader_questions:
-      - What were those monsters?
-      - What did he do that an ordinary boy could not?
-      - What has that childhood made between them?
-  - order: 6
-    title: Stonehollow
-    statement: They travel to Stonehollow and fight inside the mine. After the aftermath they go deeper into the woods. Exact path from Highmere stays open. Intermediate settlements are not required.
-    serves: Answer the messenger's trouble, and put them where the panther is.
-    narrative_intent: The job is real combat. Life is already fleeing. The page does not yet say what they are fleeing.
-    reader_knowledge:
-      - The watch fights inside the Stonehollow mine.
-      - After the fight they go deeper into the woods.
-    reader_questions:
-      - What attacked Stonehollow?
-      - Why are they going deeper after the job is done?
-      - What is wrong in the wood?
-  - order: 7
-    title: The panther
-    statement: A panther mortally wounds Kimmi. She does not die there. They meet Sylvan. Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves her. That awakens Kimmi's inner weave. He does not restore her with a vitality of his own. She comes back stronger and more rugged.
-    serves: Put his refusal to spend a life against Sylvan's order, and start the body the later fight will test.
-    narrative_intent: The save is his act on her weave. Kimmi lives, and something in her has changed.
-    reader_knowledge:
-      - Sylvan is a formidable weaver they meet at the panther.
-      - She would have ended Kimmi's pain.
-      - Kaelin saved Kimmi by manipulating Sylvan's weave.
-      - Kimmi now has an inner weave she did not have before.
-    reader_questions:
-      - Why would Sylvan spend Kimmi?
-      - What exactly woke in Kimmi?
-      - Can they trust the woman who was about to end her?
-      - Whether this panther is the Dreadstalker stays open.
-  - order: 8
-    title: The road to the temple
-    statement: After the panther the party travels a fair amount to the mountains. Kimmi is seen alive and already changing. Sylvan takes them because she is seeking answers to see whether Kaelin is a multi-weaver. The journey world-builds. Exact path, elapsed time, and any intermediate settlement stay open. Verdant Hollow is not a required stop. Yigoryl's Canyon is not an outbound stop.
-    serves: Give the temple a real road, and let Sylvan's question carry them there.
-    narrative_intent: The journey is long enough to show the country and the people. It does not hand Kaelin Power on the way.
-    reader_knowledge:
-      - Kimmi is alive and already changing after the panther.
-      - Sylvan is taking them toward a temple in the mountains.
-      - She wants to know whether Kaelin is a multi-weaver.
-    reader_questions:
-      - What will the temple show about Kaelin?
-      - What is Sylvan not telling them?
-      - How far is this road, and what country does it cross?
-  - order: 9
-    title: The archer
-    statement: During the journey to the temple, cut scenes introduce the Veiled Accord and the archer. Her name is Nysera. She is told, in a mysterious way, to monitor Kaelin. She does not meet the party in those first scenes. A separate cut scene shows a somewhat mundane mission. She is tracking someone. Bad people are using a lesser person and intend to kill that person. They see her or trap her. She fights back and kills. The names of those people, the exact crime, and the mission place stay unnamed. Her initial mission stays geographically separate from Kaelin and Kimmi.
-    serves: Put the Accord and the archer on the spine without joining her to the party yet.
-    narrative_intent: The reader sees a severe woman with morals, and an order that watches. The party does not yet know they are being watched.
-    reader_knowledge:
-      - An order watches unusual weavers.
-      - A woman of that order is told to monitor Kaelin.
-      - She can kill, and she does not kill for sport.
-    reader_questions:
-      - Who is she, and what does the order want with Kaelin?
-      - Will she help them or hinder them?
-      - When will she meet the party?
-  - order: 10
-    title: The Sanctum
-    statement: The party arrives at the Sanctum of Embers in the Ashen Peaks. The entrance is dilapidated and overgrown. Kaelin follows a weave he has never felt. Sylvan slips off. She does not vanish by magic. Power is his second dimension. Hits land harder, then bolts. Aurex, Vael, and Solis wake there.
-    serves: Give him his second dimension by his own sight, and wake the dragon's attention without a quest.
-    narrative_intent: He finds the door. The lizards are the sign that a multi-weaver has not been seen in a long time.
-    reader_knowledge:
-      - Power is his second dimension.
-      - The lizards woke because he touched that weave.
-      - Sylvan left them to follow it. She did not hand him the power.
-    reader_questions:
-      - Where did Sylvan go, and did she mean them to find this?
-      - What are the lizards?
-      - What can Power do besides a harder hit and a bolt?
-  - order: 11
-    title: The Underhollow
-    statement: After the temple they travel down. They meet the demon at the Underhollow, a new cave entrance lower on the Hollow Mountain. He is still caged, only stretched and weaker, after water eroded a crack and he dug down. They fight and lose. He could finish them. The cage yanks him back, or it thrashes him until he is weak enough to retreat. He laughs and tears off. That is not mercy. Nhaleth needs a replacement host. Kaelin is that host, or the troublesome hero it would like to kill so it can move to him.
-    serves: Take the old plan away. What they brought is the wrong size.
-    narrative_intent: The rescue is not mercy. They come off the field as people who lost.
-    reader_knowledge:
-      - The thing they fought is far beyond them.
-      - He left a fight he was winning.
-      - A harder swing will not be the win.
-    reader_questions:
-      - Why did he flee?
-      - Was that mercy, sickness, or a leash?
-      - What kind of answer is even possible?
-  - order: 12
-    title: Yigoryl
-    statement: After the wreck they retreat to Yigoryl's Canyon to heal. The grotto is a feature of that canyon. Yigoryl, the mythic tree of all life, gives the staff. About six feet, about forty pounds, gold inlaid, close to indestructible. Sylvan's face is horror. The staff connects with Kimmi. She knows it is special and does not yet know how. Yigoryl is sorry for the responsibility. Kimmi is built for it. The page does not say that Yigoryl is the planet's life energy.
-    serves: Put the weapon in her hands as a cost to the tree and to Sylvan, after the wreck and later than the temple.
-    narrative_intent: The wonder is Kimmi's. The grief is Sylvan's. The gift is not a prize.
-    reader_knowledge:
-      - The staff is a piece of Yigoryl's heart.
-      - Sylvan did not want the tree to give it up.
-      - The staff connects with Kimmi. She knows it is special and does not yet know how.
-    reader_questions:
-      - Why did the tree choose her?
-      - What is Sylvan afraid the staff will do?
-      - Will it be enough against the thing that just wrecked them?
-  - order: 13
-    title: The choosing
-    statement: In later scenes in the same canyon, they rest and choose each other. The waterfall, the lake, and the feeling of being held live there. Timing lives in scenes and beats. The mountain is not the morning after.
-    serves: Make the bond a fact the last fight can spend.
-    narrative_intent: Safety is the canyon. The choice is theirs. The reader has them together before the book can take her.
-    reader_knowledge:
-      - They chose each other in Yigoryl's Canyon.
-      - The place is a retreat, not a new spell invented for the night.
-    reader_questions:
-      - Will this hold once they leave the canyon?
-      - Does he understand what he is inside, or only that he wants her?
-  - order: 14
-    title: The bite
-    statement: Before the cliff, the staff bites some other aberrant creature harder than the weight explains. The creature, the place, and the scene stay unnamed. The reason can stay unnamed.
-    serves: Plant the staff's extra bite before the last fight.
-    narrative_intent: The reader feels the extra bite and is not handed the explanation.
-    reader_knowledge:
-      - The staff does more than hit hard, against this kind of thing.
-      - They do not yet know why.
-    reader_questions:
-      - Why does the staff bite that creature?
-      - Will it bite the demon the same way?
-  - order: 15
-    title: The cage
-    statement: They lure the demon to the original prison at the Hollow Mountain cage. The automatic leash is gone. Many people beat on the demon. Kaelin notices the thread and weakly tries to bind. The mountain wakes and binds hard. Aldemar breaks free of the venom-like symbiote. They realize he is still alive. Sylvan learns it here. She is outraged and ashamed. He stumbles out, coughing black liquid. Aldemar and Sylvan kill it, mainly Aldemar, with the mountain's help. They defeat the demon. They do not imprison him again. Kimmi dies only in this last battle. Aldemar brings her back as his last gesture. He gives Kaelin one nod. His death stays.
-    serves: Reveal the man, hold the demon on the old ground, and end him. The breath is still the ending.
-    narrative_intent: A person is alive inside the thing they have been fighting. The bind is desperation. The kill is the weaver's. The breath is the end. The nod is for Kaelin.
-    reader_knowledge:
-      - A man was inside the demon, and he is still alive.
-      - Sylvan had believed the demon consumed him. She learns otherwise here.
-      - They bound the demon so it could be killed. They did not lock it away again.
-      - Kimmi died, and she came back. His death stays.
-    reader_questions:
-      - Is the man in there still himself?
-      - Will the bind hold long enough?
-      - Is she actually dead?
-      - Will she breathe?
+- order: 1
+  title: Cold open
+  statement: The dragon looks upon the earth rock and makes a sun. The page does not name the dragon. The reader is not told the rock is Avernesh or that the flame is the sun. He moves on.
+  serves: Open the book on cosmological scale, then drop into ordinary life with no bridge.
+- order: 2
+  title: Ordinary life
+  statement: After an abrupt cut, ordinary life in the agricultural outskirts of Highmere. People are occupied with ordinary problems. Kimmi then returns from patrol.
+  serves: Put the story on mortal ground after the cold open, and bring Kimmi in from work she already does.
+- order: 3
+  title: The watch tavern
+  statement: Kimmi owns the watch tavern in Highmere. The troops love her. She is a captain. Kaelin sits with his head down. A messenger brings trouble at Stonehollow. Creatures from the wood are hitting the settlement. Her superior says take four. She names three. The take-four talk stays inside the tavern.
+  serves: Start the life the ending will spend, and give the watch a job that puts them on the road.
+- order: 4
+  title: Outside the tavern
+  statement: Kimmi meets Kaelin waiting outside. He is already at the horses. She counted him without looking.
+  serves: Show the partnership already working before the road.
+- order: 5
+  title: Childhood
+  statement: A childhood flashback. Kaelin is 12. Kimmi is 8. They are in a classroom in Highmere, the town they serve in. Monsters attack. He saves her. Time opens in that attack. Both families die in that attack. The classroom is not a mage school. Monsters and exact beats wait for scenes.
+  serves: Show that they have known each other since childhood, and that Time is already his.
+- order: 6
+  title: Stonehollow
+  statement: They travel to Stonehollow and fight inside the mine. After the aftermath they go deeper into the woods. Exact path from Highmere stays open. Intermediate settlements are not required.
+  serves: Answer the messenger's trouble, and put them where the panther is.
+- order: 7
+  title: The panther
+  statement: A panther mortally wounds Kimmi. She does not die there. They meet Sylvan. Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves her. That awakens Kimmi's inner weave. He does not restore her with a vitality of his own. She comes back stronger and more rugged.
+  serves: Put his refusal to spend a life against Sylvan's order, and start the body the later fight will test.
+- order: 8
+  title: The road to the temple
+  statement: After the panther the party travels a fair amount to the mountains. Kimmi is seen alive and already changing. Sylvan takes them because she is seeking answers to see whether Kaelin is a multi-weaver. The journey world-builds. Exact path, elapsed time, and any intermediate settlement stay open. Verdant Hollow is not a required stop. Yigoryl's Canyon is not an outbound stop.
+  serves: Give the temple a real road, and let Sylvan's question carry them there.
+- order: 9
+  title: The archer
+  statement: During the journey to the temple, cut scenes introduce the Veiled Accord and the archer. Her name is Nysera. She is told, in a mysterious way, to monitor Kaelin. She does not meet the party in those first scenes. A separate cut scene shows a somewhat mundane mission. She is tracking someone. Bad people are using a lesser person and intend to kill that person. They see her or trap her. She fights back and kills. The names of those people, the exact crime, and the mission place stay unnamed. Her initial mission stays geographically separate from Kaelin and Kimmi.
+  serves: Put the Accord and the archer on the spine without joining her to the party yet.
+- order: 10
+  title: The Sanctum
+  statement: The party arrives at the Sanctum of Embers in the Ashen Peaks. The entrance is dilapidated and overgrown. Kaelin follows a weave he has never felt. Sylvan slips off. She does not vanish by magic. Power is his second dimension. Hits land harder, then bolts. Aurex, Vael, and Solis wake there.
+  serves: Give him his second dimension by his own sight, and wake the dragon's attention without a quest.
+- order: 11
+  title: The Underhollow
+  statement: After the temple they travel down. They meet the demon at the Underhollow, a new cave entrance lower on the Hollow Mountain. He is still caged, only stretched and weaker, after water eroded a crack and he dug down. They fight and lose. He could finish them. The cage yanks him back, or it thrashes him until he is weak enough to retreat. He laughs and tears off. That is not mercy. Nhaleth needs a replacement host. Kaelin is that host, or the troublesome hero it would like to kill so it can move to him.
+  serves: Take the old plan away. What they brought is the wrong size.
+- order: 12
+  title: Yigoryl
+  statement: After the wreck they retreat to Yigoryl's Canyon to heal. The grotto is a feature of that canyon. Yigoryl, the mythic tree of all life, gives the staff. About six feet, about forty pounds, gold inlaid, close to indestructible. Sylvan's face is horror. The staff connects with Kimmi. She knows it is special and does not yet know how. Yigoryl is sorry for the responsibility. Kimmi is built for it. The page does not say that Yigoryl is the planet's life energy.
+  serves: Put the weapon in her hands as a cost to the tree and to Sylvan, after the wreck and later than the temple.
+- order: 13
+  title: The choosing
+  statement: In later scenes in the same canyon, they rest and choose each other. The waterfall, the lake, and the feeling of being held live there. Timing lives in scenes and beats. The mountain is not the morning after.
+  serves: Make the bond a fact the last fight can spend.
+- order: 14
+  title: The bite
+  statement: Before the cliff, the staff bites some other aberrant creature harder than the weight explains. The creature, the place, and the scene stay unnamed. The reason can stay unnamed.
+  serves: Plant the staff's extra bite before the last fight.
+- order: 15
+  title: The cage
+  statement: They lure the demon to the original prison at the Hollow Mountain cage. The automatic leash is gone. Many people beat on the demon. Kaelin notices the thread and weakly tries to bind. The mountain wakes and binds hard. Aldemar breaks free of the venom-like symbiote. They realize he is still alive. Sylvan learns it here. She is outraged and ashamed. He stumbles out, coughing black liquid. Aldemar and Sylvan kill it, mainly Aldemar, with the mountain's help. They defeat the demon. They do not imprison him again. Kimmi dies only in this last battle. Aldemar brings her back as his last gesture. He gives Kaelin one nod. His death stays.
+  serves: Reveal the man, hold the demon on the old ground, and end him. The breath is still the ending.
 hinges:
-  - The childhood flashback sits after the tavern in the working order. Exact placement can still move in scenes, so long as it stays a memory and not a country they travel back to.
-  - Kimmi is a captain. The officer who says take four is her superior. That superior is the local leader. The superior's name stays open.
-  - The prison confession is locked and is not given a guessed place on this draft. What they have been fighting has a name. The cage is failing and has not failed. Sylvan tells them she helped imprison the demon. She believes the demon consumed the man. She does not say a man is inside. The man stays hidden until the cage fight.
-  - The imprisonment flashback is locked and is not given a guessed place. Sylvan and other weavers fight the demon. She accepts that the human is consumed. She asks the mountain for a sacrifice. They imprison a howling, thrashing, wounded demon. The flashback does not tell the reader the man is still alive. When it sits in the book is open.
-  - Nysera's first appearance is the cut scenes during the journey to the temple. When she joins the party is open. She is not the unnamed person at the cage. Her part in the last fight is open. She is not locked as indispensable there.
-  - The lizards privately tease Kimmi about Nysera watching Kaelin. Nysera is not pursuing him. There is no love triangle. When that teasing sits in the book is open. The sample dialogue stays in raw.
-  - The staff bite happens before the cliff. Where it sits between the staff gift and the last fight is open. This draft places the card after the choosing only so the locked "before the cliff" order is visible.
-  - Alpine Lions live and guard the cage. When and where the party encounters them waits for scenes.
-  - Kaelin does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open. The specific scenes that show that multi-weaving wait for narrative development.
-  - Kimmi's body holds two weaves after the panther. Meditation is the lasting weave. Whether Book One shows that teaching on the page, and when, is not locked as a spine event.
+- The childhood flashback sits after the tavern in the working order. Exact placement can still move in scenes, so long as it stays a memory and not a country they travel back to.
+- Kimmi is a captain. The officer who says take four is her superior. That superior is the local leader. The superior's name stays open.
+- The prison confession is locked and is not given a guessed place on this draft. What they have been fighting has a name. The cage is failing and has not failed. Sylvan tells them she helped imprison the demon. She believes the demon consumed the man. She does not say a man is inside. The man stays hidden until the cage fight.
+- The imprisonment flashback is locked and is not given a guessed place. Sylvan and other weavers fight the demon. She accepts that the human is consumed. She asks the mountain for a sacrifice. They imprison a howling, thrashing, wounded demon. The flashback does not tell the reader the man is still alive. When it sits in the book is open.
+- Nysera's first appearance is the cut scenes during the journey to the temple. When she joins the party is open. She is not the unnamed person at the cage. Her part in the last fight is open. She is not locked as indispensable there.
+- The lizards privately tease Kimmi about Nysera watching Kaelin. Nysera is not pursuing him. There is no love triangle. When that teasing sits in the book is open. The sample dialogue stays in raw.
+- The staff bite happens before the cliff. Where it sits between the staff gift and the last fight is open. This draft places the card after the choosing only so the locked "before the cliff" order is visible.
+- Alpine Lions live and guard the cage. When and where the party encounters them waits for scenes.
+- Kaelin does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open. The specific scenes that show that multi-weaving wait for narrative development.
+- Kimmi's body holds two weaves after the panther. Meditation is the lasting weave. Whether Book One shows that teaching on the page, and when, is not locked as a spine event.
 gaps:
-  - between: cold open and ordinary life
-    statement: An abrupt cut. No bridge explains the time that has passed.
-  - between: Stonehollow and the panther
-    statement: After the aftermath they go deeper into the woods. That movement is locked. The flight of life is what sends the watch into the wood, and the page does not yet say what they are fleeing. What on-page motive carries them past the finished Stonehollow job remains open.
-  - between: the tavern and the choosing
-    statement: Their shared history and established partnership are locked. At the start of Book One they have not yet chosen each other as romantic partners. They choose each other in Yigoryl's Canyon. The experiences that deepen the relationship between the tavern and that choosing wait for narrative development.
-  - between: the panther and the Sanctum
-    statement: A fair journey. Cut scenes for the Accord and the archer belong here. Cryptic scenes of the demon stretching against the cage belong on this journey. Whether the party visits Verdant Hollow is open. Exact path and elapsed time stay open.
-  - between: the panther and the Sanctum
-    statement: Sylvan wants to determine whether Kaelin is a multi-weaver. That motive is locked. Kaelin continues from curiosity about what he did to Sylvan's weave, attachment to Kimmi and what she is becoming, and a growing sense of responsibility. Kimmi continues to understand the changes in her body, explore her growing capabilities, remain alongside Kaelin, protect people threatened by the disturbances, and because she can confront dangers ordinary soldiers cannot.
-  - between: Stonehollow and the lower cave
-    statement: The progressive establishment of the demon's presence and threat remains open. The disturbances in the world should build toward the first confrontation. The imprisoned human stays hidden until the cage fight. Whether the demon is named before the lower cave depends on where the prison confession sits, and that placement is still open.
-  - between: the Sanctum and the lower cave
-    statement: They travel down from the temple. How they come to the lower cave, and whether the prison confession or the imprisonment flashback sits here, is open.
-  - between: the lower cave and Yigoryl
-    statement: They are wrecked and retreat to the canyon to heal. Whether the prison confession sits in this stretch is open.
-  - between: the lower cave and the cage
-    statement: How the party develops a credible strategy to defeat the demon after their initial defeat remains open. They do return to the original prison. That last fight is locked. Their decision to confront him again needs sufficient motivation and justification.
-  - between: Yigoryl and the choosing
-    statement: Same canyon. More than one scene. Not the same hour required. Timing lives in scenes and beats.
-  - between: the choosing and the cage
-    statement: The staff bite sits somewhere in this stretch, before the cliff. The path back to the cage stays open. Whether the prison confession or the imprisonment flashback sits here is open. The unnamed extra fighter at the cage stays unnamed.
-  - between: the choosing and the cage
-    statement: The narrative development between recovery and the final confrontation remains incomplete. Opportunities for preparation, discovery, setbacks, character development, and mastery of emerging abilities remain open. Kaelin does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open.
-  - between: the Sanctum and the cage
-    statement: Kaelin's weave-sight and structural perception are the foundation for recognizing the thread. He notices the thread and weakly tries to bind. That act is locked. He cannot complete the bind alone. The specific preparatory experiences that establish that recognition remain open. The climax should build upon previously established capabilities without requiring premature mastery.
-  - between: the panther and the cage
-    statement: The setup for Kimmi's return in the final battle remains open. She dies only in that last battle. Aldemar sees the bond and tries to do one good thing to amend the demon's damage. The restoration is not guaranteed. He brings her back as his last gesture. That ending is locked.
-  - between: the choosing and the cage
-    statement: The contributions of Kaelin, Kimmi, Sylvan, and the other participants to the final victory remain open. Nysera's part in the last fight is open. She is not locked as indispensable there. The human and Sylvan kill the demon, mainly the human, with the mountain's help. That ending is locked. Ancient powers may assist, and they must not independently resolve the central conflict or take away the protagonists' agency.
+- between: cold open and ordinary life
+  statement: An abrupt cut. No bridge explains the time that has passed.
+- between: Stonehollow and the panther
+  statement: After the aftermath they go deeper into the woods. That movement is locked. The flight of life is what sends the watch into the wood, and the page does not yet say what they are fleeing. What on-page motive carries them past the finished Stonehollow job remains open.
+- between: the tavern and the choosing
+  statement: Their shared history and established partnership are locked. At the start of Book One they have not yet chosen each other as romantic partners. They choose each other in Yigoryl's Canyon. The experiences that deepen the relationship between the tavern and that choosing wait for narrative development.
+- between: the panther and the Sanctum
+  statement: A fair journey. Cut scenes for the Accord and the archer belong here. Cryptic scenes of the demon stretching against the cage belong on this journey. Whether the party visits Verdant Hollow is open. Exact path and elapsed time stay open.
+- between: the panther and the Sanctum
+  statement: Sylvan wants to determine whether Kaelin is a multi-weaver. That motive is locked. Kaelin continues from curiosity about what he did to Sylvan's weave, attachment to Kimmi and what she is becoming, and a growing sense of responsibility. Kimmi continues to understand the changes in her body, explore her growing capabilities, remain alongside Kaelin, protect people threatened by the disturbances, and because she can confront dangers ordinary soldiers cannot.
+- between: Stonehollow and the lower cave
+  statement: The progressive establishment of the demon's presence and threat remains open. The disturbances in the world should build toward the first confrontation. The imprisoned human stays hidden until the cage fight. Whether the demon is named before the lower cave depends on where the prison confession sits, and that placement is still open.
+- between: the Sanctum and the lower cave
+  statement: They travel down from the temple. How they come to the lower cave, and whether the prison confession or the imprisonment flashback sits here, is open.
+- between: the lower cave and Yigoryl
+  statement: They are wrecked and retreat to the canyon to heal. Whether the prison confession sits in this stretch is open.
+- between: the lower cave and the cage
+  statement: How the party develops a credible strategy to defeat the demon after their initial defeat remains open. They do return to the original prison. That last fight is locked. Their decision to confront him again needs sufficient motivation and justification.
+- between: Yigoryl and the choosing
+  statement: Same canyon. More than one scene. Not the same hour required. Timing lives in scenes and beats.
+- between: the choosing and the cage
+  statement: The staff bite sits somewhere in this stretch, before the cliff. The path back to the cage stays open. Whether the prison confession or the imprisonment flashback sits here is open. The unnamed extra fighter at the cage stays unnamed.
+- between: the choosing and the cage
+  statement: The narrative development between recovery and the final confrontation remains incomplete. Opportunities for preparation, discovery, setbacks, character development, and mastery of emerging abilities remain open. Kaelin does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open.
+- between: the Sanctum and the cage
+  statement: Kaelin's weave-sight and structural perception are the foundation for recognizing the thread. He notices the thread and weakly tries to bind. That act is locked. He cannot complete the bind alone. The specific preparatory experiences that establish that recognition remain open. The climax should build upon previously established capabilities without requiring premature mastery.
+- between: the panther and the cage
+  statement: The setup for Kimmi's return in the final battle remains open. She dies only in that last battle. Aldemar sees the bond and tries to do one good thing to amend the demon's damage. The restoration is not guaranteed. He brings her back as his last gesture. That ending is locked.
+- between: the choosing and the cage
+  statement: The contributions of Kaelin, Kimmi, Sylvan, and the other participants to the final victory remain open. Nysera's part in the last fight is open. She is not locked as indispensable there. The human and Sylvan kill the demon, mainly the human, with the mountain's help. That ending is locked. Ancient powers may assist, and they must not independently resolve the central conflict or take away the protagonists' agency.

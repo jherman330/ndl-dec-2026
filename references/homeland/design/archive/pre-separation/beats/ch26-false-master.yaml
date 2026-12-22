@@ -1,0 +1,112 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch26-false-master
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch26-false-master
+status: draft
+beats:
+- id: references/homeland/design/beats/ch26-false-master#1
+  order: 1
+  paragraph_start: 57
+  paragraph_end: 58
+  beat_type: recognition
+  function: Name the command, not the wound, as the enemy.
+  participants:
+  - Drizzt Do'Urden
+  - Guenhwyvar
+  action: At first he thinks pain has blinded the cat. A quick look dispels that. Guenhwyvar has one injury, and it is not serious. He has seen the cat hurt worse. The panther keeps retreating and growling as the command hammers at its heart again after the instant of terror. A damaged spelling of the master's name is not taken as a second person. The cat fights the urges and tries to see Drizzt as an ally rather than prey. The sentence stops on the urges and is not finished for it.
+  information: The wound count is one, and minor by his experience. The pressure is the returned command. The broken ending is refused as a further fact.
+  emotional_change: Concern for a wound becomes concern for a compulsion.
+  tension_change: A mystery growl acquires a cause he has not yet spoken.
+  state_change: He knows the cat is not striking from pain.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch26-false-master#2
+  order: 2
+  paragraph_start: 59
+  paragraph_end: 60
+  beat_type: decision
+  function: Meet the spring with an empty hand.
+  participants:
+  - Drizzt Do'Urden
+  - Guenhwyvar
+  action: He asks, softly, what is wrong, and whether the cat does not know him after all the times they have fought together. He resists the urge to draw the remaining blade and drops to one knee. Guenhwyvar crouches and tamps its hind legs, preparing, as he knows, to spring. He still does not draw and does nothing threatening. He has to trust that the panther is what he believes it to be. He asks himself what could be guiding these reactions, and what brought the cat out at this hour.
+  information: One scimitar remains. He chooses not to use it. The crouch is a spring he recognizes.
+  emotional_change: Fear of the spring is held inside a decision to trust.
+  tension_change: The instant before a pounce is refused as a duel.
+  state_change: He is kneeling, unarmed in practice, inside the cat's leap.
+  related_beats:
+  - references/homeland/design/beats/ch26-false-master#1
+  confidence: observed
+- id: references/homeland/design/beats/ch26-false-master#3
+  order: 3
+  paragraph_start: 61
+  paragraph_end: 62
+  beat_type: reveal
+  function: Answer the hour with Malice's warning.
+  participants:
+  - Drizzt Do'Urden
+  - Guenhwyvar
+  - Masoj Hun'ett
+  action: He finds the answers when he remembers Matron Malice's warnings about leaving House Do'Urden. He says, bluntly, that Masoj sent the cat to kill him. The tone confuses Guenhwyvar, and the cat relaxes a little, not yet ready to spring.
+  information: The link he makes is between the errand and Malice's confinement. He names Masoj Hun'ett as the sender. The tone, not a threat, is what eases the crouch.
+  emotional_change: Private dread becomes a spoken accusation the cat can hear.
+  tension_change: The spring hesitates.
+  state_change: Masoj's command has been said aloud between them.
+  related_beats:
+  - references/homeland/design/beats/ch26-false-master#2
+  confidence: observed
+- id: references/homeland/design/beats/ch26-false-master#4
+  order: 4
+  paragraph_start: 63
+  paragraph_end: 66
+  beat_type: confrontation
+  function: Argue the rescue against the ownership.
+  participants:
+  - Drizzt Do'Urden
+  - Guenhwyvar
+  - Masoj Hun'ett
+  action: He says the cat saved him and resisted the command. The growl sounds like a protest. He answers that the cat could have let the fisher do the killing and did not. It charged in. He tells it to fight the urges and to remember him as a friend and a better companion than Masoj Hun'ett could be. The cat backs another step, caught in a pull it cannot yet resolve. He watches the ears come up and knows he is winning. He goes on, confident that some intelligence he cannot know still takes his meaning. Masoj claims ownership. He claims friendship. He will not fight the cat. He leaps forward with arms wide and face and chest exposed, even at the cost of his life.
+  information: His evidence is the rescue itself. The ears are his sign that the contest is turning. The exposed chest is the proof he offers.
+  emotional_change: Argument becomes a wager of his body.
+  tension_change: A retreat becomes a test the cat can pass only by not striking.
+  state_change: He is inside the spring's range on purpose, claiming the cat as friend.
+  related_beats:
+  - references/homeland/design/beats/ch26-false-master#3
+  confidence: observed
+- id: references/homeland/design/beats/ch26-false-master#5
+  order: 5
+  paragraph_start: 67
+  paragraph_end: 69
+  beat_type: payoff
+  function: Let the same feeling that broke the magic finish as play.
+  participants:
+  - Drizzt Do'Urden
+  - Guenhwyvar
+  action: Guenhwyvar does not strike. Emotions pull harder than any spell, the same emotions that moved the cat when it first saw him in the fisher's clutches. The panther rears and leaps, knocks him onto his back, and buries him in playful slaps and mock bites. The two friends have won again. The narration says they defeated two foes this day and does not name the pair.
+  information: The play and the earlier break are given the same cause. The count of foes is the narration's, and the names are not supplied.
+  emotional_change: Mortal risk breaks into play.
+  tension_change: The spring lands as greeting.
+  state_change: The kill command has lost this contest. They are on the ground as friends.
+  related_beats:
+  - references/homeland/design/beats/ch26-false-master#4
+  confidence: observed
+- id: references/homeland/design/beats/ch26-false-master#6
+  order: 6
+  paragraph_start: 70
+  paragraph_end: 75
+  beat_type: decision
+  function: Aim the friendship at the false master.
+  participants:
+  - Drizzt Do'Urden
+  - Guenhwyvar
+  - Masoj Hun'ett
+  - Zaknafein Do'Urden
+  action: When he pauses, one victory is still unfinished. The cat is his in spirit and still held by another, someone who does not deserve it and who keeps it in a life he can no longer stand to witness. A stray mark in that sentence adds nothing. The confusion that followed him out of Menzoberranzan is gone. For the first time he sees the road he must follow, the path to his own freedom. He remembers Zaknafein's warnings and the same impossible alternatives, still without a resolution, and asks again where a drow could go. He whispers that it is worse to be trapped inside a lie. The panther cocks its head, sensing that the words matter. His returning stare goes grim. He demands to be taken to the cat's master, and he calls that master false.
+  information: Freedom is declared in the same breath as the old closed roads. The lie he names is the enslavement he will not keep watching. The demand identifies the master as false and does not yet show the meeting.
+  emotional_change: Joy in the play hardens into a grim errand.
+  tension_change: A won contest opens a harder one.
+  state_change: He is committed to being led to Masoj. The cat has been asked to take him there.
+  related_beats:
+  - references/homeland/design/beats/ch26-false-master#5
+  confidence: observed

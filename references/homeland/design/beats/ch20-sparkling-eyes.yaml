@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch20-sparkling-eyes
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 32
   paragraph_end: 35
   beat_type: reversal
-  function: Turn his refusal into the cry that starts his part of the kill.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
@@ -19,7 +17,6 @@ beats:
   action: The bows thrum. The song holds a moment, then several elves drop. He screams a denial he does not understand in himself. To the raiders it is one more war cry. Before the camp can react, Dinin and the others are on them. He leaps in with weapons drawn and no next move, wanting only to stop what he is watching. The elves are unarmed and at ease. The drow slice them down and hack the bodies after the life has gone.
   information: The scream's meaning is private. The patrol's reading is the cry of the charge.
   emotional_change: The rooted silence breaks into a rage he cannot name.
-  tension_change: A dance becomes a slaughter in the time of a song's last line.
   state_change: He is inside the ring, armed, and opposed to the fight he appears to have joined.
   related_beats: []
   confidence: observed
@@ -28,7 +25,6 @@ beats:
   paragraph_start: 36
   paragraph_end: 40
   beat_type: loss
-  function: Make him watch the mother and hear the child.
   participants:
   - Drizzt Do'Urden
   - the elven mother
@@ -37,7 +33,6 @@ beats:
   action: A terrified woman dodges into his reach. He lowers the blade tips, looking for a comfort to offer. A sword takes her in the back and comes through. The warrior behind her grips the hilt in both hands and twists. She looks straight at Drizzt, asking mercy with her eyes, and her voice is blood. The warrior's face is the joy of the kill. One damaged spelling of that joy is paraphrased. He tears the sword free, takes her head, cries vengeance at Drizzt, hacks the body again, and goes looking for another. A young girl breaks out and runs at Drizzt, one word repeated in a dialect he does not know. Her eyes are on the corpse. Her anguish is larger than her terror. He understands the cry as mother. Rage, horror, anguish, and more hit him at once. He wants to escape into the frenzy and throw the conscience away. It would have been easy.
   information: The translation is his, from her face and the body at his feet. The warrior is not named in this chapter.
   emotional_change: The search for a comfort becomes horror, then the temptation to go numb with the others.
-  tension_change: A general massacre gains a mother and the child who saw her.
   state_change: The woman is dead at his feet. The girl is coming, and he has not yet moved for her.
   related_beats:
   - references/homeland/design/beats/ch20-sparkling-eyes#1
@@ -47,7 +42,6 @@ beats:
   paragraph_start: 41
   paragraph_end: 48
   beat_type: decision
-  function: Find himself in the mirror of her eyes and spend the blow on the air.
   participants:
   - Drizzt Do'Urden
   - the elven child
@@ -55,7 +49,6 @@ beats:
   action: She reaches him hardly seeing him, her gaze on her mother, the back of her neck open to one clean stroke. He raises the scimitar and cannot tell mercy from murder. Dinin, covered in blood among a hacked cluster, shouts that yes, this is the moment, and that today he knows the glory of being a drow, today they appease the Spider Queen. The call lands like an accusation. Drizzt answers in kind, snarls, and rears back. He almost does it. In the outrage he almost becomes his kin and almost takes the life from her eyes. At the last moment she looks up. Those eyes are a dark mirror of his blackening heart. In the reverse of the rage, he finds himself. The scimitar sweeps past her, harmless, while he watches Dinin from the corner of his eye. His other hand catches her tunic and pulls her face-down. She screams, unharmed and terrified. Dinin punches the air again and spins away.
   information: The agreement he shows Dinin is performed. The spare is hidden in the same motion. A split in the harmless pass is paraphrased.
   emotional_change: The easy numbness fails. Finding himself is the turn, and her terror remains.
-  tension_change: The killing blow is raised in public and spent in private.
   state_change: She is alive on the ground. Dinin has counted a victory.
   related_beats:
   - references/homeland/design/beats/ch20-sparkling-eyes#2
@@ -65,7 +58,6 @@ beats:
   paragraph_start: 49
   paragraph_end: 63
   beat_type: betrayal
-  function: Sell a death to the patrol so the child can keep her life.
   participants:
   - Drizzt Do'Urden
   - the elven child
@@ -74,7 +66,6 @@ beats:
   action: He works quickly. The fight is nearly over. He cuts the clothing above her back and does not scratch the skin. He masks the trick with the mother's blood, and takes a grim satisfaction that the dead woman would be glad to have saved her daughter by dying. He whispers to the child to stay down. She cannot understand the language. He tries to make the tone something she can guess. He hopes it is enough when Dinin and several others come. Dinin is trembling with the success. A score dead, not one of them hurt, the matrons pleased, and no plunder from this lot. He claps Drizzt's shoulder, roars at the pile, and credits two kills. Another raider protests. One kill. Drizzt sets his hands on the hilts. If the deception has been guessed, he will fight the companions, his brother included, until he himself is dead, so he does not have to watch them finish the girl. The guess never comes. The protester says Drizzt got the child and he himself got the elder woman, the sword through her back before the scimitars were ready. The punch is a reflex Drizzt does not recognize until the boaster is on his back, clutching his face. The pain in the hand and the blood on the knuckles and the hilt tell him what he did. Dinin demands to know what he is about. He does not answer his brother. He puts the rage into a curse the others can respect. Steal a kill of his again, and the head that was taken off those shoulders will be replaced by the thief's. The sincerity is performed. The false words are the cover. The child has begun to shudder with sobs. He will not press the luck. He growls that they should leave. The stench of the surface fills his mouth with bile. He storms off. The others laugh, lift the dazed raider, and follow.
   information: The mother's gladness is his grim satisfaction, not a voice from the corpse. The compound scorn Dinin uses for the dead is left as contempt, not as a bestiary fact. The fight against his own party remains a decision he does not have to carry out.
   emotional_change: Grim care, then a rage that disguises itself as pride, then the need to be gone.
-  tension_change: The exposed child becomes a counted kill, and the boast becomes a lesson in ownership.
   state_change: The patrol believes he killed the child and chastised a thief. The child is alive under the blood.
   related_beats:
   - references/homeland/design/beats/ch20-sparkling-eyes#3
@@ -84,13 +75,11 @@ beats:
   paragraph_start: 64
   paragraph_end: 65
   beat_type: recognition
-  function: Give Dinin the wrong graduation.
   participants:
   - Dinin Do'Urden
   action: Watching the tense strides, Dinin whispers that his brother has at last learned what it is to be a drow warrior. His blindness will never understand the irony of the sentence.
   information: The irony is the narration's. Dinin is satisfied.
   emotional_change: Pride, on his side, and a closed case.
-  tension_change: The glade is over. The lesson is filed.
   state_change: Dinin carries a completed education home in his brother.
   related_beats:
   - references/homeland/design/beats/ch20-sparkling-eyes#4

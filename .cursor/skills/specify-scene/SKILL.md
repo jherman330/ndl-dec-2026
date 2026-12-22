@@ -1,6 +1,6 @@
 ---
 name: specify-scene
-description: Write or revise one original scene card, its beats, and its prescribed heatmap. Use when the author asks to specify, plan, or iterate a Book One scene before prose. Does not write prose, an observed heatmap, or a critique.
+description: Write or revise one original scene card and its prescribed heatmap. Use when the author asks to specify, plan, or iterate a Book One scene before prose. Does not write beats, prose, an observed heatmap, or a critique.
 disable-model-invocation: true
 ---
 
@@ -12,14 +12,17 @@ One scene slug, and the spine point it serves. Read only the locks, bios, and wo
 
 ## Write
 
-- Scene card at `domain/<world>/book1/scenes/<slug>.md`. Front matter holds the specification. The body repeats the description. Do not write prose.
-- Beats at `domain/<world>/book1/beats/<slug>.yaml`, linked both ways.
-- Prescribed heatmap at `domain/<world>/book1/heatmaps/<slug>.yaml`, `intent: prescribed`, rubric `fantasy.v1`.
-- A question file for each new reader question, with `world_truth` when the answer is known and must stay off the page.
+The slug starts with a three-digit order so the folders sort. The cold open, before Chapter One, is `000`. Chapter One starts at `100` and steps by 10: `100`, `110`, `120`. Chapter Two starts at `200`. A later insertion takes a free number, such as `105`. Use the same slug on the scene, the beats, and the heatmaps.
+
+- Scene card at `domain/<world>/book1/scenes/<slug>.md`. Front matter holds literary intent, reader learning, and reader wonder. The body repeats the summary until prose exists. Do not write prose.
+- Prescribed heatmap at `domain/<world>/book1/heatmaps/<slug>.yaml`, `intent: prescribed`, rubric `fantasy.v2`.
+- A question file for each new reader-wonder item, with `world_truth` when the answer is known and must stay off the page.
 
 `origin` is `authored`. `status` is `draft`. Omit `chapter_id` and `source_spans` until prose is aligned to a chapter. Heatmap locators are the scene id. Do not invent paragraph ranges.
 
-`reader_knowledge` is what the page will state. `reader_inference` is what the reader should conclude. `withhold` is what the scene must not reveal. A beat may set `reader_change` and leave `state_change` empty when only the reader moves.
+`literary_intent` is why the scene exists. `reader_learning` is what the reader should understand, not the event list. `reader_wonder` is intended curiosity. `summary` is navigation metadata. `withhold`, `pov`, `transition`, and `author_requirements` are narrow controls. Populate a control only when the scene needs it. Do not put physical progression on the scene. Beats are captured by `capture-beats`.
+
+Keep an author-approved sentence exact in `author_requirements`. Do not paraphrase it into `reader_learning`.
 
 ## Done
 

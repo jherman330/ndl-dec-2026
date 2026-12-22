@@ -1,0 +1,67 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch13-eyeing-the-title
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch13-eyeing-the-title
+status: draft
+beats:
+- id: references/homeland/design/beats/ch13-eyeing-the-title#1
+  order: 1
+  paragraph_start: 35
+  paragraph_end: 35
+  beat_type: reflection
+  function: Leave the truth ambiguous and name the one fact he cannot shake.
+  participants:
+  - Drizzt Do'Urden
+  action: Disappointments fill the first year. Realities Zaknafein barely hinted at stay at the edge of his understanding and will not be dismissed. He weighs the lectures of hatred and mistrust in both hands, one holding the masters' context, the other bending the same words into Zaknafein's very different logic. Truth stays hard to define. Through all of it he cannot escape one fact. In his young life, the only treachery he has witnessed, and often, has been at the hands of drow. Weapons and stealth let him set the questions down.
+  information: The two-handed weighing is the narrator's figure for his thinking. No single lecture is quoted.
+  emotional_change: Confusion that he survives by preferring the physical hours.
+  tension_change: A philosophical pressure finds a refuge and is not solved.
+  state_change: He has a standing fact about treachery and a chosen way to stop turning it over.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch13-eyeing-the-title#2
+  order: 2
+  paragraph_start: 36
+  paragraph_end: 36
+  beat_type: gain
+  function: Widen the gap by invention, not only by the head start.
+  participants:
+  - Drizzt Do'Urden
+  action: He excels. Whatever advantage he brought into the Academy grows as the months pass. He looks past the accepted attacks and defenses and makes his own methods, which almost always at least equal and usually outdo the standard techniques.
+  information: The masters' routines are the baseline he leaves. Particular inventions are not listed.
+  emotional_change: The summary's pleasure is competence, stated without a scene of triumph.
+  tension_change: Skill becomes a larger difference, which the next beat will treat as danger.
+  state_change: He is further ahead than he was at entry.
+  related_beats:
+  - references/homeland/design/beats/ch13-eyeing-the-title#1
+  confidence: observed
+- id: references/homeland/design/beats/ch13-eyeing-the-title#3
+  order: 3
+  beat_type: reversal
+  function: Turn Dinin's pride into a watch on the title.
+  participants:
+  - Dinin Do'Urden
+  - Drizzt Do'Urden
+  action: At first Dinin listens with increasing pride while his peers exalt the younger brother's prowess. The compliments grow so glowing that Malice's eldest son becomes wary. He is elderboy because he eliminated Nalfein. Drizzt, with the potential to be one of the finest swordsmen in Menzoberranzan, is secondboy and is eyeing, perhaps, Dinin's title. Classmates also see the dance, often from too close. Jealousy makes them wonder if they can ever measure up. Pragmatism wins. They have watched elders twist situations to a favorable light. All of them see the value of Drizzt as an ally. A missing space prints "every one" as a single word.
+  information: The elimination is stated as the means of the title. The knife, the meld, and the chapel are not retold. "Perhaps" keeps the eyeing as a fear, not as Drizzt's declared intent.
+  emotional_change: Pride curdles into nervous wariness. Jealousy in the class turns calculating.
+  tension_change: A family's compliment becomes a succession threat.
+  state_change: Dinin is watching his brother as a possible claimant. The class is ready to bargain.
+  related_beats:
+  - references/homeland/design/beats/ch13-eyeing-the-title#2
+  confidence: inferred
+- id: references/homeland/design/beats/ch13-eyeing-the-title#4
+  order: 4
+  beat_type: setup
+  function: Open the next melee as a market for partners.
+  participants:
+  - Drizzt Do'Urden
+  action: When the grand melee comes around the next year, he is inundated with offers of partnership.
+  information: The sentence crosses from the year's summary into the day of the melee. The particular offers, except that they are many, belong to the following scene.
+  emotional_change: The summary does not give his feeling at the flood.
+  tension_change: The political reading of his skill is about to be tested in person.
+  state_change: He enters the next melee as someone others want to bind.
+  related_beats:
+  - references/homeland/design/beats/ch13-eyeing-the-title#3
+  confidence: observed

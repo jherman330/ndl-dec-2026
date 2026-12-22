@@ -1,0 +1,78 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch10-never-strike-a-female
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch10-never-strike-a-female
+status: draft
+beats:
+- id: references/homeland/design/beats/ch10-never-strike-a-female#1
+  order: 1
+  paragraph_start: 53
+  paragraph_end: 56
+  beat_type: confrontation
+  function: Force a second fight before he can put the weapons down.
+  participants:
+  - Maya Do'Urden
+  - Drizzt Do'Urden
+  - Matron Malice Do'Urden
+  action: Maya knocks him down and demands a fight for her champion. He rolls away with no intention of fighting. Malice reads that thought and warns that Maya will kill him if he does not. His protest is lost under the first parry.
+  information: She is reading his mind closely enough to catch the intention to drop the blades.
+  emotional_change: Shock becomes a protest no one answers.
+  tension_change: Refusal is redefined as suicide.
+  state_change: He is in the fight.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch10-never-strike-a-female#2
+  order: 2
+  paragraph_start: 57
+  paragraph_end: 60
+  beat_type: pursuit
+  function: Show the skill Malice has already counted on, and the limit he is trying to keep.
+  participants:
+  - Drizzt Do'Urden
+  - Maya Do'Urden
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  action: Maya is skilled and stronger. He is Zaknafein's prime student and, once he admits there is no exit, uses every maneuver he has, still defensively. He wants her stumbling and helpless, and he has to believe they will not compel him to kill her as they compelled him with the slave. She overreaches. His second blade only nicks her breast and drives her back.
+  information: Malice hardly watches the blades. She is inside another great spell, and she never doubted he could beat his sister.
+  emotional_change: Awe in the sisters. In him, hope that sanity is still available.
+  tension_change: He is winning on the terms he chose. The spell is already aimed at the weapon.
+  state_change: Maya is nicked. He has struck a female of the house.
+  related_beats:
+  - references/homeland/design/beats/ch10-never-strike-a-female#1
+  confidence: observed
+- id: references/homeland/design/beats/ch10-never-strike-a-female#3
+  order: 3
+  paragraph_start: 61
+  paragraph_end: 64
+  beat_type: reversal
+  function: Make the killing blade the instrument of his punishment.
+  participants:
+  - Matron Malice Do'Urden
+  - Drizzt Do'Urden
+  - Briza Do'Urden
+  action: The spell catches the stained blade in mid-thrust and turns it into a fanged viper. It spits venom into his eyes. Briza's whip hits with all six heads, through the new armor, and she beats him to unconsciousness while screaming that he must never strike a drow female.
+  information: The venom blinds him before the whip. The armor does not stop the heads.
+  emotional_change: Hope collapses into pain and blackness.
+  tension_change: The duel is over. The beating is not a fight.
+  state_change: He is unconscious, blinded, and torn across the back.
+  related_beats:
+  - references/homeland/design/beats/ch10-never-strike-a-female#2
+  confidence: observed
+- id: references/homeland/design/beats/ch10-never-strike-a-female#4
+  order: 4
+  paragraph_start: 65
+  paragraph_end: 66
+  beat_type: payoff
+  function: Collect the title from the lesson without cleaning the blade.
+  participants:
+  - Matron Malice Do'Urden
+  - Drizzt Do'Urden
+  action: An hour later he wakes in his bed. She has tended the wounds. The sting remains, and the blood on the scimitar is the more vivid reminder. She says the armor will be replaced, calls him a drow warrior, says he has earned it, and leaves.
+  information: Healing has happened off the page between the blackness and the waking. The scene does not show the spells.
+  emotional_change: Pain and the sight of the stain replace the fight.
+  tension_change: The crisis is over. The shame is what she leaves in the room.
+  state_change: He is named a drow warrior. The innocence is called fallen. The blade is still stained.
+  related_beats:
+  - references/homeland/design/beats/ch10-never-strike-a-female#3
+  confidence: observed

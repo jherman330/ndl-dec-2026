@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch11-this-is-the-world
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 68
   paragraph_end: 69
   beat_type: departure
-  function: Leave the training room without the master.
   participants:
   - Dinin Do'Urden
   - Drizzt Do'Urden
   action: Dinin comes early. Drizzt leaves the training room slowly, looking back every few steps for another attack or a farewell. He knows in his heart that Zaknafein will not come.
   information: The knowledge is his conclusion, confirmed by the night, not by a new message.
   emotional_change: Hope is checked on each look and then dropped.
-  tension_change: The possibility of a last meeting dies before they reach the balcony.
   state_change: He is out of the hall. Zaknafein has not appeared.
   related_beats: []
   confidence: observed
@@ -26,13 +23,11 @@ beats:
   paragraph_start: 70
   paragraph_end: 70
   beat_type: loss
-  function: Name the friendship as something the teacher will not answer.
   participants:
   - Drizzt Do'Urden
   action: He had thought them friends, beyond lessons and swordplay. The questions keep spinning, and the person who taught him for the last five years has nothing left to offer.
   information: Five years is the teaching span stated here. The scene does not give his age.
   emotional_change: The loss is stated after the hope is already gone.
-  tension_change: Grief replaces the chance of a farewell.
   state_change: He classes the bond as finished.
   related_beats:
   - references/homeland/design/beats/ch11-this-is-the-world#1
@@ -42,14 +37,12 @@ beats:
   paragraph_start: 71
   paragraph_end: 73
   beat_type: recognition
-  function: Let the brother define the city as the lesson.
   participants:
   - Dinin Do'Urden
   - Drizzt Do'Urden
   action: On the balcony Dinin says the heat is growing in Narbondel and they must not be late. Drizzt looks at the colors and shapes and whispers what this place is, realizing how little he knows beyond the house. Zaknafein's words and rage press on him. The print jams those phrases together. Dinin answers a question that was rhetorical. This is the world. He laughs, calls him Secondboy, and tells him not to worry. The Academy will teach him Menzoberranzan and who he and his people are. Dinin steps onto the rail.
   information: The question was not asked to be answered. The answer is what unsettles him.
   emotional_change: Ignorance becomes dread of the promised knowledge.
-  tension_change: A clock problem becomes the dark path's definition.
   state_change: He has seen the city as a stranger and heard his people promised as a curriculum.
   related_beats: []
   confidence: inferred
@@ -58,14 +51,12 @@ beats:
   paragraph_start: 74
   paragraph_end: 74
   beat_type: departure
-  function: Take the first step down.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
   action: Remembering the last bitter meeting with the drow he had most trusted, he fears that the knowledge Dinin offers is exactly what he is afraid of. A missing space joins that memory to the sentence. He shrugs in resignation and follows Dinin over the balcony in a magical descent to the compound floor.
   information: The descent is magical. The scene does not name the house emblem or a new spell.
   emotional_change: Fear settles into resignation.
-  tension_change: The argument is over. The path is being walked.
   state_change: He has left the balcony. The narration calls the descent the first steps of the dark path.
   related_beats:
   - references/homeland/design/beats/ch11-this-is-the-world#3

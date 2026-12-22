@@ -1,0 +1,76 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch13-so-i-have-learned
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch13-so-i-have-learned
+status: draft
+beats:
+- id: references/homeland/design/beats/ch13-so-i-have-learned#1
+  order: 1
+  paragraph_start: 46
+  paragraph_end: 46
+  beat_type: payoff
+  function: Spend the refused alliance on the first combination.
+  participants:
+  - Drizzt Do'Urden
+  - Kelnozz of House Kenafin
+  action: Luck gives him Kelnozz as first opponent and first victim. He finds him in the corridor they used as a defense the year before and takes him down with the first attack combination. He holds the winning thrust. He truly wants to jab the pole into the ribs with all his strength, and he does not.
+  information: The hold is stated. The reason beyond desire and restraint is not.
+  emotional_change: Justice arrives and is not allowed to become the cruel stroke.
+  tension_change: The declared enmity is over in one combination. The melee is not.
+  state_change: Kelnozz is down. Drizzt has denied himself the full thrust.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch13-so-i-have-learned#2
+  order: 2
+  paragraph_start: 47
+  paragraph_end: 48
+  beat_type: pursuit
+  function: Thin the field alone until the Baenre is the other finalist.
+  participants:
+  - Drizzt Do'Urden
+  - Berg'inyon of House Baenre
+  action: He goes into the shadows and picks carefully while the survivors dwindle. His reputation makes early elimination a common advantage, so he scopes every fight for hidden companions before he engages. This is the arena where he is comfortable, and he is up to it. In two hours five remain. After two more hours of cat and mouse, two remain, Drizzt and Berg'inyon Baenre.
+  information: The other eliminations are not shown. The time is the scene's count.
+  emotional_change: The summary is competence and wariness, not gloating.
+  tension_change: A crowded melee becomes a final he has had to earn by not being ambushed.
+  state_change: The final pair is set. He has worked alone.
+  related_beats:
+  - references/homeland/design/beats/ch13-so-i-have-learned#1
+  confidence: observed
+- id: references/homeland/design/beats/ch13-so-i-have-learned#3
+  order: 3
+  paragraph_start: 49
+  paragraph_end: 58
+  beat_type: reversal
+  function: Appear to give the advantage away, and win with a wire.
+  participants:
+  - Drizzt Do'Urden
+  - Berg'inyon of House Baenre
+  - Hatch'net
+  - Dinin Do'Urden
+  action: He steps into an open stretch and calls Berg'inyon out to settle it openly and with honor. Dinin shakes his head. Hatch'net says the better swordsman had the Baenre worried and unsure, and has now relinquished all advantage by showing his position. A stray space opens that sentence. Dinin mutters that he is still a fool. Hatch'net sees Berg'inyon slipping behind a mound a few yards back and expects a quick end. Drizzt asks if he is afraid and tells him to prove the boasts or never speak them again. The rush from behind sends Drizzt into a sidelong roll. Berg'inyon cries that fighting is more than swordplay, eyes gleaming at the advantage. He trips on a wire Drizzt had set and falls flat. Drizzt is on him with the pole at the throat and answers, grimly, that he has learned.
+  information: The wire was set before the stumble. The page does not show the setting, so a claim that the speech was planned around it is inferred and not required. The catwalk's reading, that he has surrendered the advantage, is what the rush punishes.
+  emotional_change: The masters' disbelief. Berg'inyon's gleam. Drizzt's answer is grim rather than triumphant.
+  tension_change: An honorable call looks like a mistake and becomes a trap.
+  state_change: Berg'inyon is down with a blade at the throat. The lesson-sentence has been returned.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch13-so-i-have-learned#4
+  order: 4
+  paragraph_start: 59
+  paragraph_end: 59
+  beat_type: recognition
+  function: Name the champion and aim that fact at the elderboy.
+  participants:
+  - Hatch'net
+  - Dinin Do'Urden
+  - Berg'inyon of House Baenre
+  action: Hatch'net observes that a Do'Urden is thus the champion and puts the blue light on the Baenre's face. He steals Dinin's widening smile with a reminder that elderboys should beware secondboys with such skills.
+  information: The championship is the master's sentence. The warning is spoken to Dinin, not to Drizzt.
+  emotional_change: The smile starts and is taken. The reminder is prudent, not congratulatory.
+  tension_change: A school victory becomes a house threat in one line.
+  state_change: Drizzt is champion. Dinin has been warned in public by the master of Lore.
+  related_beats:
+  - references/homeland/design/beats/ch13-so-i-have-learned#3
+  confidence: observed

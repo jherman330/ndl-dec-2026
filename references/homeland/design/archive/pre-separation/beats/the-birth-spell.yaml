@@ -1,0 +1,72 @@
+# Beats for one scene.
+id: references/homeland/design/beats/the-birth-spell
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/the-birth-spell
+status: draft
+beats:
+- id: references/homeland/design/beats/the-birth-spell#1
+  order: 1
+  paragraph_start: 36
+  paragraph_end: 37
+  beat_type: reversal
+  function: Let the winning spell falter.
+  participants:
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  action: A lesser DeVir priestess is already dead at Ginafae's feet, then Malice loses the chant and the circle weakens.
+  information: Lloth is favoring Do'Urden's prayers. The birth is the reason the momentum stops.
+  emotional_change: Dominance becomes strain.
+  tension_change: A sure clerical win becomes even.
+  state_change: One enemy priestess is dead. The assault is stalling.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/the-birth-spell#2
+  order: 2
+  paragraph_start: 38
+  paragraph_end: 39
+  beat_type: setup
+  function: Aim the body at the spell.
+  participants:
+  - Briza Do'Urden
+  - Matron Malice Do'Urden
+  action: Briza reads the contractions and feeds her mother a deadly incantation.
+  information: This use of birth is legendary, not practiced. Timing is the whole risk.
+  emotional_change: Calculation, then fear of the last rune.
+  tension_change: The stall becomes a countdown.
+  state_change: The final words are in Malice's mouth.
+  related_beats:
+  - references/homeland/design/beats/the-birth-spell#1
+  confidence: observed
+- id: references/homeland/design/beats/the-birth-spell#3
+  order: 3
+  paragraph_start: 40
+  paragraph_end: 46
+  beat_type: confrontation
+  function: Make the birth the attack.
+  participants:
+  - Matron Malice Do'Urden
+  action: She repeats the spell, bites through her lip, and screams the end as the child comes.
+  information: Her daughters see her as a blur of heat. The release knocks even her own clerics down.
+  emotional_change: Agony becomes exultation.
+  tension_change: The countdown breaks into a blast.
+  state_change: The child is born. The spell is spent.
+  related_beats:
+  - references/homeland/design/beats/the-birth-spell#2
+  confidence: observed
+- id: references/homeland/design/beats/the-birth-spell#4
+  order: 4
+  paragraph_start: 47
+  paragraph_end: 47
+  beat_type: payoff
+  function: Show the result in the other chapel.
+  participants:
+  - Matron Ginafae
+  action: The dweomer shatters the idol, ruins the doors, and throws Ginafae's circle to the floor.
+  information: The blow is carried on Malice's exultation, not on a second cast.
+  emotional_change: The attackers' fury lands as the victims' collapse.
+  tension_change: The clerical contest is over.
+  state_change: The chapel is open and the idol is destroyed.
+  related_beats:
+  - references/homeland/design/beats/the-birth-spell#3
+  confidence: observed

@@ -14,16 +14,17 @@ source_spans:
   paragraph_start: 68
   paragraph_end: 74
 word_count: 275
-description: The morning is short because the fight already ended. What remains is a boy who looks back, a brother who laughs, and a city he cannot read.
-narrative_intent: Take him out of the house without a farewell, and let Dinin name the city as the world that will teach him who his people are.
 pov: Drizzt Do'Urden
-scene_objective: Get him from the training room to the compound floor with the farewell unanswered.
-reader_knowledge:
+transition: They are on the compound floor, so another pair of eyes can take the same departure from outside the house.
+beats_id: references/homeland/design/beats/ch11-this-is-the-world
+summary: The morning is short because the fight already ended. What remains is a boy who looks back, a brother who laughs, and a city he cannot read.
+literary_intent: Take him out of the house without a farewell, and let Dinin name the city as the world that will teach him who his people are.
+reader_learning:
 - Dinin comes early. Drizzt looks back for another attack or a goodbye and concludes Zaknafein will not come. The night has already confirmed it. No new message arrives.
 - He had thought them friends beyond lessons and swordplay. The teacher of the last five years has nothing left to offer. The scene does not give his age.
 - On the balcony the question about the city is rhetorical. Dinin answers it, laughs, calls him Secondboy, and says the Academy will teach him Menzoberranzan and who he and his people are. Zaknafein's words and rage are pressing on him as he looks.
 - He follows Dinin over the rail in a magical descent. The narration calls those the first steps of the dark path.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/which-of-the-two-dooms
   text: Which of the two dooms will the Academy deliver?
   state: reinforced
@@ -39,12 +40,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/what-life-has-the-spared-boy
   text: What life has the spared boy actually been given?
   state: partially_answered
-reader_emotion: Exposure. The city is bright and unread, and the reassurance is the line that unsettles.
-reader_emotion_entering: Abandonment.
-reader_emotion_leaving: Exposure.
-reader_emotion_transition: Abandonment when Zak does not come out becomes exposure when Dinin calls the unread city the world and Drizzt follows him down.
-transition: They are on the compound floor, so another pair of eyes can take the same departure from outside the house.
-beats_id: references/homeland/design/beats/ch11-this-is-the-world
+observed:
+  reader_emotion: Exposure. The city is bright and unread, and the reassurance is the line that unsettles.
+  reader_emotion_entering: Abandonment.
+  reader_emotion_leaving: Exposure.
+  reader_emotion_transition: Abandonment when Zak does not come out becomes exposure when Dinin calls the unread city the world and Drizzt follows him down.
 ---
 
 The morning is short because the fight already ended. What remains is a boy who looks back, a brother who laughs, and a city he cannot read.

@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/the-hunett-bargain
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 77
   paragraph_end: 89
   beat_type: reveal
-  function: Give the shooter a house and a grievance.
   participants:
   - Masoj Hun'ett
   - Alton DeVir
   action: Masoj says he is a prince of the sixth house, forced to clean for a master who meant to keep him out of Sorcere.
   information: Four years of boots and salve. The twenty-fifth birthday would have sent him to Melee-Magthere. He calls Hun'ett fifth now. Alton says not yet.
   emotional_change: Insulted pride spills out. He is talking to himself.
-  tension_change: The dart waits while the motive is spent.
   state_change: Alton knows who has him.
   related_beats: []
   confidence: observed
@@ -26,13 +23,11 @@ beats:
   paragraph_start: 90
   paragraph_end: 92
   beat_type: setup
-  function: Show the alibi Masoj already likes.
   participants:
   - Masoj Hun'ett
   action: He thanks Alton for a convenient mutual killing and bows to a house worth not mentioning.
   information: Such deaths have happened before and are not questioned.
   emotional_change: Rage cools into sarcasm.
-  tension_change: The thanks is a preface to the shot.
   state_change: None yet.
   related_beats:
   - references/homeland/design/beats/the-hunett-bargain#1
@@ -42,14 +37,12 @@ beats:
   paragraph_start: 93
   paragraph_end: 103
   beat_type: decision
-  function: Replace the corpse's name.
   participants:
   - Alton DeVir
   - Masoj Hun'ett
   action: Alton offers to become the Faceless One and to let the burned body be Alton DeVir.
   information: A dead master causes questions. A dead student from a dead house does not. Alton claims thirty years of study can cover basic teaching. The hermit master helps the disguise.
   emotional_change: Desperation becomes a plan.
-  tension_change: The shot is delayed by interest.
   state_change: The identity swap is proposed.
   related_beats: []
   confidence: observed
@@ -58,14 +51,12 @@ beats:
   paragraph_start: 104
   paragraph_end: 107
   beat_type: alliance
-  function: Make the alliance a pair of hostages.
   participants:
   - Alton DeVir
   - Masoj Hun'ett
   action: Each names what he gains, including the right to kill the witness. Alton answers that he cannot anger fifth house with no family behind him.
   information: Masoj wants a mentor who can ease Sorcere. Alton wants Hun'ett's rank as his shield.
   emotional_change: Slyness on both sides.
-  tension_change: Murder is postponed into a standing threat.
   state_change: Masoj is weighing the ally.
   related_beats:
   - references/homeland/design/beats/the-hunett-bargain#3

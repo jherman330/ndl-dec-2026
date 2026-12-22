@@ -1,0 +1,75 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch28-they-will-heal
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch28-they-will-heal
+status: draft
+beats:
+- id: references/homeland/design/beats/ch28-they-will-heal#1
+  order: 1
+  paragraph_start: 58
+  paragraph_end: 59
+  beat_type: confrontation
+  function: Aim the grief at the sneer.
+  participants:
+  - Masoj Hun'ett
+  - Drizzt Do'Urden
+  action: Masoj sneers that Guenhwyvar now belongs to no one and tosses the figurine to the ground. The closer of that line is a stray mark, not another word. Drizzt growls that no DeVir remains to claim vengeance on House Do'Urden. Anger holds off despair. Masoj becomes the focus, and the mocking laughter leads Drizzt toward him in a furious rush.
+  information: The sneer claims the cat for nobody and is answered with the end of DeVir's vengeance. Despair is present and deferred, not gone.
+  emotional_change: Despair is held off by anger. The laugh pulls the rush.
+  tension_change: The blast's quiet becomes a charge.
+  state_change: The figurine is on the ground again. Drizzt is rushing Masoj.
+  related_beats:
+  - references/homeland/design/beats/ch28-the-broken-wand#4
+  confidence: observed
+- id: references/homeland/design/beats/ch28-they-will-heal#2
+  order: 2
+  paragraph_start: 60
+  paragraph_end: 62
+  beat_type: reversal
+  function: Take the body out of the rush.
+  participants:
+  - Masoj Hun'ett
+  - Drizzt Do'Urden
+  action: Just as Drizzt gets in range, Masoj snaps his fingers and is gone. Drizzt roars that he is invisible and slices the empty air. The effort takes the edge from the blind rage, and he realizes Masoj is no longer in front of him. He knows how foolish he must seem, and how vulnerable.
+  information: The vanishing is a finger-snap, named invisible by Drizzt. No spell words are shown. The vulnerability is his own judgment of the picture he makes.
+  emotional_change: Blind rage dulls into exposure.
+  tension_change: A reached target becomes an empty circle.
+  state_change: Masoj is unseen. Drizzt is cutting air.
+  related_beats:
+  - references/homeland/design/beats/ch28-they-will-heal#1
+  confidence: observed
+- id: references/homeland/design/beats/ch28-they-will-heal#3
+  order: 3
+  paragraph_start: 63
+  paragraph_end: 70
+  beat_type: pursuit
+  function: Climb the loss the lightning was meant to stop.
+  participants:
+  - Drizzt Do'Urden
+  - Masoj Hun'ett
+  action: Drizzt crouches and hears distant chanting on the cavern wall. Instinct says dive aside. His new sense of wizards says Masoj will expect that, so he feints left, hears the spell finish, and sprints as the lightning blasts the wrong side. Masoj understands the feint as he fires. Rage becomes terror. He sees Drizzt sprinting, leaping the rubble, and crossing the mounds with the grace of a hunting cat, then fumbles for components on a narrow ledge twenty feet up. The ground does not register for Drizzt. The wall would have seemed unclimbable in a calmer mind. Guenhwyvar is lost to him, and gone. He springs, one hand free, and catches a hold his mind will not let his fingers refuse. The narration says he must have discarded one scimitar. That discard is not shown. Ten feet remain. Energy bolts hammer the top of his head. He cries, defiant, asking how many spells remain, and ignores the pain.
+  information: The feint is a correction of his own first instinct. The twenty feet and the ten feet are the source's measures. The discarded blade is a guess in the narration, kept as a guess. The loss of the cat is what he is climbing on.
+  emotional_change: Calculation becomes a climb that will not hear the body. Masoj's rage flips into terror.
+  tension_change: A missed lightning bolt opens a straight sprint, and the wall does not stop it.
+  state_change: Drizzt is on the wall, ten feet from the ledge, hit and still coming. Masoj is above him, short of the next spell.
+  related_beats:
+  - references/homeland/design/beats/ch28-they-will-heal#2
+  confidence: inferred
+- id: references/homeland/design/beats/ch28-they-will-heal#4
+  order: 4
+  paragraph_start: 71
+  paragraph_end: 75
+  beat_type: payoff
+  function: Put the blade through the protest about the hand.
+  participants:
+  - Masoj Hun'ett
+  - Drizzt Do'Urden
+  action: Masoj falls back when the lavender eyes hit him like a pronouncement of doom. He has seen Drizzt fight many times, and that sight haunted the planning of the assassination. He has never seen the rage. If he had, he would not have agreed to try the kill, and he would have told Matron SiNafay to go sit on a stalagmite. He cannot find the spell that would slow what he now calls a monster. A hand, glowing with the heat of anger, takes the lip of the ledge. He stomps it with his boot heel and knows the fingers are broken. Drizzt is up beside him anyway, and a scimitar is through the wizard's ribs. The dying gasp protests that the fingers are broken. Drizzt looks at the hand, feels the pain for the first time, and says that perhaps they will heal.
+  information: SiNafay is the person he would have refused. She is not on the ledge. The broken fingers are what Masoj knows and what he dies protesting. Drizzt says perhaps they will heal, and he says it absently.
+  emotional_change: Terror becomes the protest of a dying man. Drizzt's rage thins into an absent reply.
+  tension_change: The last spell fails to exist, and the kill is already done when the hand is discussed.
+  state_change: Masoj is dying on the ledge with the scimitar through his ribs. Drizzt is beside him and has just noticed the hand.
+  related_beats:
+  - references/homeland/design/beats/ch28-they-will-heal#3
+  confidence: observed

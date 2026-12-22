@@ -1,0 +1,39 @@
+# Beats for one scene.
+id: references/homeland/design/beats/steal-that-smile
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/steal-that-smile
+status: draft
+beats:
+- id: references/homeland/design/beats/steal-that-smile#1
+  order: 1
+  paragraph_start: 51
+  paragraph_end: 54
+  beat_type: exposition
+  function: Account for the years of the hall.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  action: They fight until exhaustion and return as soon as they can. By the third year, at nineteen, Drizzt holds for hours and often takes the offensive. Zak enjoys a potential equal. Laughter and adamantite together are new in his memory. He watches the boy grow tall, straight, attentive, eager, and intelligent, and he thinks the Academy's masters would be hard put to stalemate him even in the first year.
+  information: Time is called unimportant. The age nineteen is stated.
+  emotional_change: The half-told death gives way to a reported joy.
+  tension_change: The daily pressure of the bouts is summarized as pleasure.
+  state_change: Three years have passed. He is a match for long stretches.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/steal-that-smile#2
+  order: 2
+  paragraph_start: 55
+  paragraph_end: 55
+  beat_type: reflection
+  function: Price the joy at the Academy's door.
+  participants:
+  - Zaknafein Do'Urden
+  action: The thrill lasts only until he remembers the Academy's principles, the precepts of drow life, and what they will do to this student. They will steal the smile from the lavender eyes.
+  information: The theft is his forecast, not a scene of the Academy.
+  emotional_change: Joy shortens into dread.
+  tension_change: The happy summary acquires a cost.
+  state_change: The years are framed as temporary.
+  related_beats:
+  - references/homeland/design/beats/steal-that-smile#1
+  confidence: observed

@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch20-under-the-stars
 type: beats
 work: references/homeland/work
@@ -11,7 +10,6 @@ beats:
   paragraph_end: 17
   beat_type: other
   beat_type_label: transformation
-  function: Pass the first body through a finger's width of stone.
   participants:
   - Drizzt Do'Urden
   - the cleric of Arach-Tinilith
@@ -20,7 +18,6 @@ beats:
   action: Dinin sends him first. He cannot imagine the passage. The cleric holds a many-holed orb, tells him to walk on, speaks the command, and holds the orb over his head. Black flakes drift down. A shudder crosses his spine. The others watch him narrow to a hair and become a flat image of himself. He does not understand. The crack widens to his new form. He slips in, moves by will, and drifts the bends. He comes out in a long cave, across from its single exit. The rest follow, the cleric last. He is first to feel the shudder of his body returning. In a few moments they are checking weapons.
   information: The magic is shown as sensation and result. The command word is spoken and not recorded.
   emotional_change: Incredulity becomes a shudder, then the simple readiness of weapons.
-  tension_change: An impossible crack becomes a cave.
   state_change: The party is above the crack, in their own shapes, armed.
   related_beats: []
   confidence: observed
@@ -29,7 +26,6 @@ beats:
   paragraph_start: 18
   paragraph_end: 19
   beat_type: departure
-  function: Leave the cave under the Spider Queen's eye.
   participants:
   - the cleric of Arach-Tinilith
   - Dinin Do'Urden
@@ -37,7 +33,6 @@ beats:
   action: She will remain. Hunt well. The Spider Queen is watching. Dinin warns them once more of the surface, moves to the small hole in the rocky spur, and says the hunt is for the Spider Queen. He steadies himself and leads them out under the open sky.
   information: The cleric's second purpose is not yet told. She knows it alone, and this beat does not.
   emotional_change: Eagerness at the weapons, then his steadied breath at the lip.
-  tension_change: The cave's safety is left behind on a dedication.
   state_change: The hunters are outside. The cleric is not.
   related_beats:
   - references/homeland/design/beats/ch20-under-the-stars#1
@@ -47,14 +42,12 @@ beats:
   paragraph_start: 20
   paragraph_end: 24
   beat_type: recognition
-  function: Let the sky fail the lesson, and leave him unable to say which failure it is.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
   action: The others are nervous under the stars. His gaze is pulled up to the points of light. The starlight lifts his heart. He does not even notice the singing on the wind, it fits so well. Dinin knows the song as the elves' eldritch calling, crouches, and finds one fire in the wooded valley. He nudges the wonder off his brother's eyes and starts the troops. Drizzt sees their anxiety against his own serenity and suspects that something is wrong with the whole situation. From the first step out of the tunnel, this is not the vile world the masters worked to describe. No ceiling feels unusual, and it does not feel uncomfortable. If the stars are Hatch'net's reminder of tomorrow, then tomorrow cannot be so terrible. The confusion is the remaining burden. Either he is trapped in a false comfort, or his companions, brother included, see through tainted eyes. Weakness or truth of heart. He has no answer.
   information: The song is identified by Dinin. Drizzt's missing it is part of the fit he feels.
   emotional_change: Joy and serenity arrive, and the burden arrives on top of them.
-  tension_change: A night sky becomes a private trial before the enemy is reached.
   state_change: He is in doubt about the world and about himself, and the patrol is moving on the fire.
   related_beats:
   - references/homeland/design/beats/ch20-under-the-stars#2

@@ -1,0 +1,55 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ninth-house-and-the-warning
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ninth-house-and-the-warning
+status: draft
+beats:
+- id: references/homeland/design/beats/ninth-house-and-the-warning#1
+  order: 1
+  paragraph_start: 56
+  paragraph_end: 61
+  beat_type: reveal
+  function: Perform the erasure and the promotion together.
+  participants:
+  - Matron Baenre
+  - Matron Malice Do'Urden
+  action: Malice asks "of what house?" Baenre laughs and calls her matron of the ninth. Malice answers that eighth would be better.
+  information: By drow reckoning DeVir is gone and was never there. Ninth is one place from the council. Baenre is also prodding her onward. Malice takes Baenre's pleasure as Lloth's.
+  emotional_change: Pointed denial becomes brightness.
+  tension_change: The crime is complimented in code.
+  state_change: The rank has been said by the first matron.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ninth-house-and-the-warning#2
+  order: 2
+  paragraph_start: 62
+  paragraph_end: 67
+  beat_type: exposition
+  function: Define how much rule Lloth allows.
+  participants:
+  - Matron Baenre
+  - Matron Malice Do'Urden
+  action: Baenre calls the council meddling old females. Malice is appalled, then eased when the speech turns to diversity and to pouncing on the out of favor.
+  information: The city has no choice about Baenre's rule, and Lloth would not want that rule to become total. Conquest was possible long ago and is not the way. The DeVir reference is tied directly to the goddess's pleasure. The rest of the talk lasts about two hours and is not shown.
+  emotional_change: Pride, offense, then enjoyment.
+  tension_change: Arrogance is explained into doctrine.
+  state_change: Malice accepts the meeting as pleasant.
+  related_beats:
+  - references/homeland/design/beats/ninth-house-and-the-warning#1
+  confidence: observed
+- id: references/homeland/design/beats/ninth-house-and-the-warning#3
+  order: 3
+  paragraph_start: 68
+  paragraph_end: 68
+  beat_type: payoff
+  function: Leave the second purpose on her face.
+  participants:
+  - Matron Malice Do'Urden
+  action: She rides out through the compound and does not smile.
+  information: She reads the summons as a cryptic congratulations and a vivid reminder not to become too ambitious.
+  emotional_change: Enjoyment drains in front of the display.
+  tension_change: The audience is over. The limit remains.
+  state_change: She is leaving with the rank and the warning.
+  related_beats: []
+  confidence: observed

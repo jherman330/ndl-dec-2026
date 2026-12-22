@@ -25,8 +25,8 @@ This skill does not replace the pass skills. It decides which one pass runs next
 |---|---|---|---|---|
 | 1 | outline | book | `python -m ndl outline` | `source/outline.yaml` lists the chapters |
 | 2 | segment | chapter | `segment-chapter` | Scene cards exist for the chapter. Stop for a human check of the cuts before analyze. |
-| 3 | analyze | chapter | `analyze-scene` | Each scene has a description, a narrative intent, and a beat file |
-| 4 | enrich | chapter | `enrich-scene` | Each scene has reader knowledge |
+| 3 | analyze | chapter | `analyze-scene` | Each scene has a summary, a literary intent, and a beat file |
+| 4 | enrich | chapter | `enrich-scene` | Each scene has reader learning |
 | 5 | score | chapter | `score-scene` | Each scene has an observed heatmap |
 | 6 | challenge | chapter | `validate-analysis` | `evaluations/chapter-NN.md` exists. An enrich check is a separate file and is not this proof |
 | 7 | knowledge | chapter | `extract-knowledge` | Each scene has a journal file. Bios, places, and articles are updated |

@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch17-claws-and-fangs
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 116
   paragraph_end: 120
   beat_type: reflection
-  function: Hold both wishes in one watch.
   participants:
   - Zaknafein Do'Urden
   - Matron Malice Do'Urden
   action: He looks over Menzoberranzan while the patrol is out, torn between sneaking to Drizzt's side and hoping the group returns with news of his death. He cannot leave. Malice keeps a close eye. She senses the anguish and does not approve. He is often her lover and they share little else. He thinks of the battles they fought over Vierna, centuries ago, another child of common concern. She was female, fate sealed at birth, and he could not halt the Spider Queen's religion. He wonders if Malice fears he might do better with a male. Apparently she does. He is not sure the fear is justified, because he cannot measure his influence. He watches for the return, waiting for safety, and secretly hoping a lurking monster's claws and fangs end the dilemma. A comma in that hope is damage, not a second hope.
   information: The confinement is his reading of her attention. The Vierna history is memory, centuries old, not a scene played here. Both outcomes remain live.
   emotional_change: The tear stays. Secrecy is the only action left to the darker wish.
-  tension_change: A patrol the reader just saw survive is, from the house, a watch with no result.
   state_change: He has not gone. He has not chosen. The city has not answered.
   related_beats: []
   confidence: inferred

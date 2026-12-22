@@ -1,0 +1,56 @@
+# Beats for one scene.
+id: references/homeland/design/beats/two-circles-of-eight
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/two-circles-of-eight
+status: draft
+beats:
+- id: references/homeland/design/beats/two-circles-of-eight#1
+  order: 1
+  paragraph_start: 8
+  paragraph_end: 8
+  beat_type: exposition
+  function: Place the attack's power in the chapel, not the street.
+  participants:
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  - Vierna Do'Urden
+  action: Eight Do'Urden clerics ring the idol. Malice sits angled for birth. Briza holds her hand.
+  information: The circle is calling on Lloth for the struggle.
+  emotional_change: The march's swagger cools into ritual.
+  tension_change: A second front opens.
+  state_change: The clerics are gathered and linked.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/two-circles-of-eight#2
+  order: 2
+  paragraph_start: 9
+  paragraph_end: 9
+  beat_type: setup
+  function: Tie the spell to the scout.
+  participants:
+  - Vierna Do'Urden
+  - Dinin Do'Urden
+  action: When Vierna feels that Dinin is in position, the circle sends the first mental wave.
+  information: The meld is a tactical trigger, not only a blessing.
+  emotional_change: Chant becomes attack.
+  tension_change: The waiting army is now a signal.
+  state_change: The offensive spell is loosed.
+  related_beats:
+  - references/homeland/design/beats/two-circles-of-eight#1
+  confidence: observed
+- id: references/homeland/design/beats/two-circles-of-eight#3
+  order: 3
+  paragraph_start: 10
+  paragraph_end: 12
+  beat_type: reveal
+  function: Give the victim the recognition the attacker already has.
+  participants:
+  - Matron Ginafae
+  action: Ginafae stutters, feels the chill, and tells her circle they are under attack.
+  information: She has prayed for forgiveness every night since losing Lloth's favor. About twenty houses might dare this.
+  emotional_change: Anxiety becomes certainty and pain.
+  tension_change: The unseen wave becomes a named emergency.
+  state_change: DeVir's clerics know the night has turned.
+  related_beats: []
+  confidence: observed

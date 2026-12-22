@@ -1,0 +1,43 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch25-so-now-we-know
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch25-so-now-we-know
+status: draft
+beats:
+- id: references/homeland/design/beats/ch25-so-now-we-know#1
+  order: 1
+  paragraph_start: 70
+  paragraph_end: 72
+  beat_type: reveal
+  function: Match the overheard confession to the displeasure.
+  participants:
+  - Briza Do'Urden
+  - Matron Malice Do'Urden
+  - Drizzt Do'Urden
+  - Zaknafein Do'Urden
+  action: Briza stares into the scrying bowl, watching the conclusion of the battle and hearing every word. She says that now they know. It was Drizzt who angered the Spider Queen. Malice replies that Briza suspected him all along, as she did, though they both hoped differently. The close of that sentence is damaged and is not patched. Briza laments how much promise there was, and wishes he had learned his place and his values. She trails into perhaps.
+  information: The bowl carries both the fight and the words. The suspicion is older than the scrying. The hope was that the suspicion was wrong.
+  emotional_change: Recognition comes with a lament for the use he might have been.
+  tension_change: A distant watching becomes a named perpetrator.
+  state_change: Drizzt is the one who angered Lloth, in their account.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch25-so-now-we-know#2
+  order: 2
+  paragraph_start: 73
+  paragraph_end: 76
+  beat_type: decision
+  function: Refuse mercy because the war requires appeasement.
+  participants:
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  - Zaknafein Do'Urden
+  action: Malice snaps the word mercy and asks if Briza would show a mercy that further invokes the Spider Queen's displeasure. Briza says no. She had only hoped Drizzt could be used in the future, as Malice has used Zaknafein all these years. Zaknafein is growing older. Malice reminds her they are about to fight a war. Lloth must be appeased. The brother brought his fate upon himself. His actions were his own to decide. Briza says he decided wrongly.
+  information: The rejected future is Zak's role, repeated in a younger body. Age is the reason that future was tempting. The decision against mercy is Malice's, and the last word is Briza's.
+  emotional_change: A hope of use is corrected into a judgment.
+  tension_change: Lament hardens into policy.
+  state_change: Mercy is refused. His fate is called his own decision, wrongly made.
+  related_beats:
+  - references/homeland/design/beats/ch25-so-now-we-know#1
+  confidence: observed

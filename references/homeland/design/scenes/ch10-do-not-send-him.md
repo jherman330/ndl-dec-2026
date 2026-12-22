@@ -14,16 +14,17 @@ source_spans:
   paragraph_start: 67
   paragraph_end: 80
 word_count: 581
-description: She does not debate the farce. She dates his usefulness and tells him the boy is hers. The chapter ends on children who died before they could be taught.
-narrative_intent: Stop the Academy from finishing what the farce started, and hear the price of interfering.
 pov: Zaknafein Do'Urden
-scene_objective: Keep the departure, price the next interference at his heart, and send him out among the remembered screams.
-reader_knowledge:
+transition: He is out of the anteroom with the picture still hopeless, so the next chapter can open on the sword he treats as an answer.
+beats_id: references/homeland/design/beats/ch10-do-not-send-him
+summary: She does not debate the farce. She dates his usefulness and tells him the boy is hers. The chapter ends on children who died before they could be taught.
+literary_intent: Stop the Academy from finishing what the farce started, and hear the price of interfering.
+reader_learning:
 - From below the throne he asks for two more years and claims Drizzt is already better than half the Academy. What Malice has seen does not let her deny the skill. She still says he goes, because other lessons remain.
 - Drizzt has already told him what Malice and her daughters did. She does not deny it. She tells him to watch his tongue. He answers that both of them win by passion, and that the Academy's conforming ways must not take it.
 - Alone, she prices him at his skill, the soldiers he has trained, and his love of killing drow, especially Spider Queen clerics. If he interferes, she will stop turning her eyes away, and his heart will be given to Lloth.
 - He leaves with no plan he can say. In the corridor the screams of House DeVir's dying children return. They never reached the Academy, and he thinks they may have been better off dead.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/will-zak-learn-the-farce-from-the-boy-or-the-chapel
   text: Will Zaknafein learn the farce from the boy or from the chapel?
   state: resolved
@@ -48,12 +49,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/what-life-has-the-spared-boy
   text: What life has the spared boy actually been given?
   state: partially_answered
-reader_emotion: Trapped grief. The warning sounds like law, and the memory makes obedience feel like a second cruelty.
-reader_emotion_entering: Desperate courage.
-reader_emotion_leaving: Trapped grief.
-reader_emotion_transition: Desperate courage in the plea becomes trapped grief when she names his heart for Lloth and the dead DeVir children sound luckier than a boy sent to the Academy.
-transition: He is out of the anteroom with the picture still hopeless, so the next chapter can open on the sword he treats as an answer.
-beats_id: references/homeland/design/beats/ch10-do-not-send-him
+observed:
+  reader_emotion: Trapped grief. The warning sounds like law, and the memory makes obedience feel like a second cruelty.
+  reader_emotion_entering: Desperate courage.
+  reader_emotion_leaving: Trapped grief.
+  reader_emotion_transition: Desperate courage in the plea becomes trapped grief when she names his heart for Lloth and the dead DeVir children sound luckier than a boy sent to the Academy.
 ---
 
 She does not debate the farce. She dates his usefulness and tells him the boy is hers. The chapter ends on children who died before they could be taught.

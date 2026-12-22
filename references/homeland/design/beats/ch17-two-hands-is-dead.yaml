@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch17-two-hands-is-dead
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 20
   paragraph_end: 26
   beat_type: recognition
-  function: Let Zak mishear the bow as the end of the boy.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
@@ -18,7 +16,6 @@ beats:
   action: Drizzt meets Briza's praise with a second bow and the words that it should be so. Zak has been behind them, pricing the decade. The customary smile is gone. He supposes the innocence that kept this one apart from Menzoberranzan is gone too. He leans in a side passage. He caught only portions, and most clearly the accord with Lloth. He asks himself what he has done. The anteroom door is already shut. Looking at the drow warrior who was his most treasured, he shames his own cowardice and asks what was lost that he might have saved.
   information: The accord is what he heard, not the narrator's ambiguity. The smile's absence is his observation.
   emotional_change: Study becomes shame.
-  tension_change: A successful bow becomes a verdict he cannot check.
   state_change: Zak believes the Academy has taken the boy. The door is closed on a correction.
   related_beats: []
   confidence: observed
@@ -27,14 +24,12 @@ beats:
   paragraph_start: 27
   paragraph_end: 32
   beat_type: loss
-  function: Prefer the killing he did not do, and bind that collapse to the next day's belief.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: He draws and runs a finger on the edge. A finer blade, if it had tasted Drizzt's blood, would have denied the world another soul and freed that one from life's torments. He lowers the tip and calls himself a coward who failed the one meaningful act. The secondboy lives. Two-hands is long dead. The emptiness where Drizzt stood gets a grimace. This pretender lives. A drow warrior. The sword clangs. His head drops into his hands, the only shield he has had. The same paragraph puts Drizzt through the next day in his room, avoiding the family. Malice dismissed him without a word at the first meeting. He will not face her again, nor Briza and Maya, in case they catch the blasphemy in his ongoing answers. Most of all he will not see Zak, the mentor he had thought a salvation and the one light in Menzoberranzan. That, too, he now believes, was a lie.
   information: The killing is a wish, not an attempt. The silent meeting is reported, not shown. The day of hiding shares the paragraph with the clang and cannot be cut free of it.
   emotional_change: Shame hardens into grief, and on the other side of the night into a closed belief.
-  tension_change: A sword that could have ended the dilemma is dropped, and the dilemma is then avoided for a day.
   state_change: Zak has collapsed in the passage. Drizzt has reclassified him as a lie and has kept to his room. The family has not corrected either reading.
   related_beats:
   - references/homeland/design/beats/ch17-two-hands-is-dead#1

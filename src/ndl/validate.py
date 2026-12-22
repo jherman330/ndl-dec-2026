@@ -36,19 +36,37 @@ SCHEMA_FOR_TYPE = {
 }
 
 ROOTS = ("references", "domain", "patterns")
-RUBRIC_DIMENSIONS = (
-    "pacing",
-    "action_intensity",
-    "dramatic_tension",
-    "emotional_intensity",
-    "character_development",
-    "character_revelation",
-    "worldbuilding",
-    "mystery_and_intrigue",
-    "stakes",
-    "humor_and_levity",
-    "narrative_progression",
-)
+RUBRIC_DIMENSIONS = {
+    "fantasy.v1": (
+        "pacing",
+        "action_intensity",
+        "dramatic_tension",
+        "emotional_intensity",
+        "character_development",
+        "character_revelation",
+        "worldbuilding",
+        "mystery_and_intrigue",
+        "stakes",
+        "humor_and_levity",
+        "narrative_progression",
+    ),
+    "fantasy.v2": (
+        "pacing",
+        "action_intensity",
+        "dramatic_tension",
+        "emotional_intensity",
+        "character_development",
+        "character_revelation",
+        "worldbuilding",
+        "mystery_and_intrigue",
+        "stakes",
+        "humor_and_levity",
+        "narrative_progression",
+        "wonder_and_awe",
+        "intimacy",
+        "discovery",
+    ),
+}
 
 
 def validate_repo(root: Path | None = None) -> list[str]:
@@ -151,12 +169,17 @@ def _heatmap_errors(label: str, doc: dict) -> list[str]:
     scores = doc.get("scores") or []
     if not isinstance(scores, list):
         return errors
+    rubric = doc.get("rubric")
+    allowed = RUBRIC_DIMENSIONS.get(rubric) if isinstance(rubric, str) else None
+    if allowed is None:
+        errors.append(f"{label}: unknown rubric {rubric!r}")
+        allowed = ()
     seen: set[str] = set()
     for index, score in enumerate(scores):
         if not isinstance(score, dict):
             continue
         dimension = score.get("dimension")
-        if dimension not in RUBRIC_DIMENSIONS:
+        if dimension not in allowed:
             errors.append(f"{label}: scores/{index}: unknown dimension {dimension!r}")
         elif dimension in seen:
             errors.append(f"{label}: scores/{index}: duplicate dimension {dimension}")
@@ -165,8 +188,8 @@ def _heatmap_errors(label: str, doc: dict) -> list[str]:
         value = score.get("value")
         if isinstance(value, int) and not 0 <= value <= 10:
             errors.append(f"{label}: scores/{index}: value {value} is outside 0-10")
-    if doc.get("status") == "approved" and set(RUBRIC_DIMENSIONS) - seen:
-        missing = ", ".join(sorted(set(RUBRIC_DIMENSIONS) - seen))
+    if doc.get("status") == "approved" and set(allowed) - seen:
+        missing = ", ".join(sorted(set(allowed) - seen))
         errors.append(f"{label}: approved heatmap is missing {missing}")
     return errors
 
@@ -211,7 +234,6 @@ def _reference_errors(documents: dict[str, dict]) -> list[str]:
             errors.append(f"{identifier}: work {work} does not resolve")
         if doc.get("type") == "scene":
             errors.extend(_scene_reference_errors(identifier, doc, documents))
-            errors.extend(_emotion_intent_errors(identifier, doc))
             errors.extend(_scene_question_errors(identifier, doc, documents))
         if doc.get("type") == "question":
             errors.extend(_question_file_errors(identifier, doc, documents))
@@ -280,36 +302,27 @@ def _world_state_errors(identifier: str, doc: dict, documents: dict[str, dict]) 
     return errors
 
 
-def _emotion_intent_errors(identifier: str, doc: dict) -> list[str]:
-    keys = ("reader_emotion_entering", "reader_emotion_leaving", "reader_emotion_transition")
-    present = [key for key in keys if key in doc]
-    if present and len(present) != len(keys):
-        missing = ", ".join(key for key in keys if key not in present)
-        return [f"{identifier}: reader emotional intent is missing {missing}"]
-    return []
-
-
 def _scene_question_errors(identifier: str, doc: dict, documents: dict[str, dict]) -> list[str]:
     errors = []
     seen: set[str] = set()
-    for index, item in enumerate(doc.get("reader_questions") or []):
+    for index, item in enumerate(doc.get("reader_wonder") or []):
         if not isinstance(item, dict):
             continue
         question_id = item.get("question_id")
         if not isinstance(question_id, str):
             continue
         if question_id in seen:
-            errors.append(f"{identifier}: reader_questions/{index}: duplicate question {question_id}")
+            errors.append(f"{identifier}: reader_wonder/{index}: duplicate question {question_id}")
             continue
         seen.add(question_id)
         question = documents.get(question_id)
         if question is None:
             continue
         if question.get("type") != "question":
-            errors.append(f"{identifier}: reader_questions/{index}: {question_id} is not a question")
+            errors.append(f"{identifier}: reader_wonder/{index}: {question_id} is not a question")
             continue
         if question.get("text") != item.get("text"):
-            errors.append(f"{identifier}: reader_questions/{index}: text does not match {question_id}")
+            errors.append(f"{identifier}: reader_wonder/{index}: text does not match {question_id}")
         state = item.get("state")
         matched = any(
             isinstance(event, dict) and event.get("scene_id") == identifier and event.get("state") == state
@@ -317,7 +330,7 @@ def _scene_question_errors(identifier: str, doc: dict, documents: dict[str, dict
         )
         if not matched:
             errors.append(
-                f"{identifier}: reader_questions/{index}: {question_id} has no {state} event for this scene"
+                f"{identifier}: reader_wonder/{index}: {question_id} has no {state} event for this scene"
             )
     return errors
 
@@ -341,7 +354,7 @@ def _question_file_errors(identifier: str, doc: dict, documents: dict[str, dict]
             errors.append(f"{identifier}: events/{index}: {scene_id} is not a scene")
             continue
         matched = False
-        for item in scene.get("reader_questions") or []:
+        for item in scene.get("reader_wonder") or []:
             if not isinstance(item, dict) or item.get("question_id") != identifier:
                 continue
             if item.get("text") != doc.get("text"):

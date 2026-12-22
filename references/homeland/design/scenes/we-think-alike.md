@@ -14,16 +14,17 @@ source_spans:
   paragraph_start: 26
   paragraph_end: 40
 word_count: 606
-description: The laugh is the reward for losing. Kinship is declared, and the parry is not rewritten to flatter it.
-narrative_intent: Turn a refused parry into a kinship, and still require the parry.
 pov: Zaknafein Do'Urden and Drizzt Do'Urden
-scene_objective: Name the likeness and leave the cross-down standing on a perhaps.
-reader_knowledge:
+transition: Both is left hanging in the count of students, so the next scene can say the name the house never bothered to tell.
+beats_id: references/homeland/design/beats/we-think-alike
+summary: The laugh is the reward for losing. Kinship is declared, and the parry is not rewritten to flatter it.
+literary_intent: Turn a refused parry into a kinship, and still require the parry.
+reader_learning:
 - Drizzt has trained only a few months and has mastered nearly every weapon in the house armory. The scimitars suit the sweeping style. Zak thinks half the Academy would lose to him now.
 - Zak sees innocence, a lack of malice, and the same unusual principles he holds. Drizzt calls him Uncle Zak. The dark elves Drizzt has met are his own family and a few dozen soldiers. Zak is the first drow laugh he has heard, and Zak can smile where no one is hurt.
 - The other student who tried the same counter is not named. Zak watched that failure from the same angle. They agree that they think alike. Four centuries of experience are set against a life that has not reached a score of years.
 - Zak has trained the army of House Do'Urden, ten times that number at Melee-Magthere, Rizzen, the sisters, and both brothers. The second brother is news to Drizzt. The cross-down stands until a better counter is found. The answer to the request for trust is perhaps.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/is-the-difference-real
   text: Is the difference real, or only the sentence the dream is already attacking?
   state: partially_answered
@@ -42,12 +43,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/what-does-the-house-do-with-a-laugh
   text: What does the house do with a drow who can laugh without anyone being hurt?
   state: introduced
-reader_emotion: Warmth that does not relax, because the affection is real and the doctrine is still in the older man's hands.
-reader_emotion_entering: A laugh.
-reader_emotion_leaving: Warmth that does not relax.
-reader_emotion_transition: The laugh and the shared principles make a kinship, and the cross-down still stands on a perhaps.
-transition: Both is left hanging in the count of students, so the next scene can say the name the house never bothered to tell.
-beats_id: references/homeland/design/beats/we-think-alike
+observed:
+  reader_emotion: Warmth that does not relax, because the affection is real and the doctrine is still in the older man's hands.
+  reader_emotion_entering: A laugh.
+  reader_emotion_leaving: Warmth that does not relax.
+  reader_emotion_transition: The laugh and the shared principles make a kinship, and the cross-down still stands on a perhaps.
 ---
 
 The laugh is the reward for losing. Kinship is declared, and the parry is not rewritten to flatter it.

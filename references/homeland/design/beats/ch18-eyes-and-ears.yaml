@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch18-eyes-and-ears
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 1
   paragraph_end: 10
   beat_type: exposition
-  function: Give the resigned priestess a reason to hire him.
   participants:
   - Vierna Do'Urden
   - Alton DeVir
   action: She comes in, no longer a mistress, and says Malice has brought the family home. War is stirring. He claims the rumors never named Do'Urden until she did. She tells him to listen harder. With her brother and herself gone, he is to be the house's eyes and ears in the Academy.
   information: He already knew Dinin had resigned. She treats that as the same withdrawal. A detection spell is his fear, not a shown casting.
   emotional_change: Fear stays in the voice he is managing. Her sharpness eases when the explanation lands.
-  tension_change: A private visit becomes an employment.
   state_change: The Faceless One is Do'Urden's assigned spy.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 11
   paragraph_end: 12
   beat_type: reveal
-  function: Let the old payment explain itself to the wrong man.
   participants:
   - Vierna Do'Urden
   - Alton DeVir
   action: She bows, which a high priestess rarely does to a male, and delivers Malice's apology. The unguent sent for the assassination of Alton did not restore the Faceless One's face. He understands the cloaked messenger of thirty years ago. He never tried the salve. His luck, as he figures it, is that the salve might have worked and put Alton DeVir's face back on him.
   information: The failed transaction is theirs. The jar was never opened. The damaged wording of the apology is paraphrased here.
   emotional_change: Managed fear breaks into a choke he keeps inside the mask.
-  tension_change: The courtesy is more dangerous than the errand.
   state_change: He knows who paid the Faceless One, and she still does not know who answered the door.
   related_beats:
   - references/homeland/design/beats/ch18-eyes-and-ears#1
@@ -43,14 +38,12 @@ beats:
   paragraph_start: 13
   paragraph_end: 17
   beat_type: decision
-  function: Price the spy work with the dead brother's staff.
   participants:
   - Vierna Do'Urden
   - Alton DeVir
   action: She goes on while he is caught in the irony. This payment cannot fail. The house holds a wizard's staff and has no wizard worthy to wield it. The staff was Nalfein's, who died in the victory over DeVir. If Alton can discern which house plots against Do'Urden, the staff is his. She calls that a treasure for a small act. He says he will do what he can. She answers that this is all Malice asks, and leaves certain of the agent.
   information: He wants to strike her and does not. The staff is promised, not handed over.
   emotional_change: The irony sits on him while she finishes the bargain as if he were listening.
-  tension_change: The visit ends on her certainty.
   state_change: He has accepted. The staff remains conditional.
   related_beats:
   - references/homeland/design/beats/ch18-eyes-and-ears#2

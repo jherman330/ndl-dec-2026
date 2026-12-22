@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch25-my-son
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 77
   paragraph_end: 80
   beat_type: reversal
-  function: Drop the swords and greet the survivor of the Academy.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: The words hit Zaknafein harder than the boot. The scene is the gym again. What he can be answering is the confession just spoken there. The judgment spoken over the bowl is not brought into his hearing. He throws his swords to the ends of the room and rushes in. The hug is so intense that Drizzt needs a long moment to know what has happened. Zak says he has survived, survived the Academy, where all the others died. The word for the tears is split by a line break and is read only as weeping. Drizzt returns the embrace tentatively and still does not guess the depth of the elation.
   information: Survival is measured against the others who died in the Academy. The cause of those deaths is not given. The swords are discarded.
   emotional_change: The overwhelm of the confession breaks into weeping and a grip. Drizzt's answer is cautious.
-  tension_change: A killing floor becomes an embrace.
   state_change: The weapons are at the ends of the room. Zak is holding him as someone who lived.
   related_beats: []
   confidence: inferred
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 81
   paragraph_end: 82
   beat_type: recognition
-  function: Say the sonship and let Drizzt find he is not alone.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: Zak says my son. Drizzt nearly faints. The admission is what he always suspected, and the heavier knowledge is that he is not the only one in his dark world angered by the ways of the drow. He is not alone.
   information: The sonship is spoken here, after the corridor only let him suspect that Rizzen was not his father. The shared anger is Drizzt's conclusion from the admission and from the lament he just heard.
   emotional_change: Elation he could not read becomes a near-faint and then the relief of company.
-  tension_change: A private suspicion is answered in one phrase.
   state_change: Zak has claimed him. Drizzt holds that he is not alone.
   related_beats:
   - references/homeland/design/beats/ch25-my-son#1

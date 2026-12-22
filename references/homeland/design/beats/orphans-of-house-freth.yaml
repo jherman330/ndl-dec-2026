@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/orphans-of-house-freth
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 101
   paragraph_end: 102
   beat_type: arrival
-  function: Place Do'Urden at the council's shoulder.
   participants:
   - Matron Malice Do'Urden
   - Matron Baenre
   action: The guilty house is barricaded in a two-stalagmite home. More than a thousand nobles wait, Baenre and the other seven ruling matrons at their head. The three schools surround the compound. Malice brings her group to the front line behind those matrons. As ninth, one step from the council, she is given room.
   information: The spelling of the barricaded house wobbles in these paragraphs. The card follows the spelling the destruction will settle on, Teken'duis.
   emotional_change: A march becomes a crowd with a hierarchy.
-  tension_change: The destination is surrounded before the speech.
   state_change: Do'Urden is placed by rank, not by a new title.
   related_beats: []
   confidence: inferred
@@ -26,7 +23,6 @@ beats:
   paragraph_start: 103
   paragraph_end: 111
   beat_type: reveal
-  function: Hear the rehearsed name and the adoption.
   participants:
   - Matron Baenre
   - Zaknafein Do'Urden
@@ -36,7 +32,6 @@ beats:
   action: Baenre proclaims that the house has angered the Spider Queen. Zak whispers that this is only because they failed. Briza glares. Three young drow, two female and one male, are all that remain of House Freth. Asked who attacked them, they shout the guilty house together. Zak says it was rehearsed. Briza demands silence. He slaps the back of Drizzt's head and agrees that Drizzt should be quiet. The smile is too wide to argue with. The council's will is that the guilty house suffer the consequences. From the crowd, someone asks about the Freth orphans. Baenre strokes the eldest, a cleric just out of the Academy. Nobles they were born and remain. Baenre accepts them. They bear that name now.
   information: The accusation is uniform. Zak marks it as rehearsed. The adoption is immediate.
   emotional_change: Piety, undercut by the whisper, then by a joke that uses Drizzt as the shield.
-  tension_change: A verdict is also a transfer of children.
   state_change: Freth's nobles are Baenre. The guilty house is sentenced.
   related_beats: []
   confidence: observed
@@ -45,14 +40,12 @@ beats:
   paragraph_start: 112
   paragraph_end: 119
   beat_type: reflection
-  function: Count the prize and the leftover soldiers.
   participants:
   - Briza Do'Urden
   - Matron Malice Do'Urden
   action: Whispers dislike the adoption. Three young nobles, two female, are a prize any house would take. Briza says the first house hardly needs more clerics. Malice answers with sixteen high priestesses, in a line the source breaks. Briza expects Baenre to take the surviving soldiers too. Malice is less sure. Even the nobles are a thin line. Too much power and Lloth would take exception. Common soldiers from a near-erasure are normally bid out. She means to watch for the auction. They are expensive. She would still like magic-users among them.
   information: Sixteen is the figure in the damaged reply. The auction custom is her knowledge. The exception Lloth might take is her inference.
   emotional_change: Disgruntled greed, then her caution about Baenre and her appetite for troops.
-  tension_change: The ceremony's pause is a marketplace.
   state_change: The orphans are settled. The soldiers are a hope, not a purchase.
   related_beats:
   - references/homeland/design/beats/orphans-of-house-freth#2

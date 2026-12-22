@@ -1,0 +1,60 @@
+# Beats for one scene.
+id: references/homeland/design/beats/show-her
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/show-her
+status: draft
+beats:
+- id: references/homeland/design/beats/show-her#1
+  order: 1
+  paragraph_start: 56
+  paragraph_end: 65
+  beat_type: setup
+  function: Define the test Zak cannot let be a conversation.
+  participants:
+  - Maya Do'Urden
+  - Zaknafein Do'Urden
+  - Matron Malice Do'Urden
+  - Drizzt Do'Urden
+  action: Maya announces her. Zak warns Drizzt about respect and steps out to greet Malice privately, with a low bow she laughs through. She has come because they spend so much time here, to see the benefit. He calls the boy a fine fighter and, at her mutter that he will have to be, growls that the Academy has never seen a finer swordsman. She has a year. She tells Drizzt she does not doubt the blade, looks slyly back at Zak, and says he has the proper blood. The rest is the heart and the attitude of a warrior. Drizzt has seen her only a few times in three years and has exchanged no words. He does not know how to answer.
+  information: The Academy date is hers. The bloodline claim does not name Zak. A lowercase slip in Zak's greeting is in the source. The sense is a formal greeting he does not mean.
+  emotional_change: Courtesy is a facade she punctures. Drizzt's feeling is confusion.
+  tension_change: An inspection becomes a question the boy is unfit to answer safely.
+  state_change: The terms of readiness are no longer the blade alone.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/show-her#2
+  order: 2
+  paragraph_start: 66
+  paragraph_end: 67
+  beat_type: decision
+  function: Choose the charge.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice Do'Urden
+  - Drizzt Do'Urden
+  action: Zak sees the confusion and the excuse it would give her to pull the boy from him, dishonor him, and hand the training to Dinin or some other passionless killer. The blade is no longer the lack. She wants him emotionally hardened. Zak values the time too much to risk the slip. He draws and charges past her, shouting for the young warrior to show her.
+  information: Dinin is the named alternative. A damaged join in the sentence about the slip is paraphrased. The motive is Zak's fear of losing the tutelage.
+  emotional_change: Fear of a conversation becomes the decision to be violent.
+  tension_change: Talk is canceled by a rush.
+  state_change: The inspection is now a fight he started.
+  related_beats:
+  - references/homeland/design/beats/show-her#1
+  confidence: inferred
+- id: references/homeland/design/beats/show-her#3
+  order: 3
+  paragraph_start: 68
+  paragraph_end: 72
+  beat_type: confrontation
+  function: Make the first blood look like warrior's rage.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  action: Drizzt's eyes flare and the scimitars are in his hands as if willed there. The fury is worse than the day of the cross-down. Sparks and aching arms. A cut he barely dodges would have killed him. Zak slaps both blades wide and kicks him in the nose. Cartilage crackles. Blood runs. Drizzt rolls, and from his knees sees Zak coming, growling the same demand with every step.
+  information: Confusion keeps Drizzt defensive. The kick is the unexpected weapon. A damaged pause in the sight of Zak is paraphrased. The nose and the demand are clear.
+  emotional_change: Confusion and pain. Zak's face, as Drizzt reads it, is anger.
+  tension_change: A demonstration has drawn blood and has not stopped.
+  state_change: The nose is broken. The boy is kneeling and the teacher is still advancing.
+  related_beats:
+  - references/homeland/design/beats/show-her#2
+  confidence: observed

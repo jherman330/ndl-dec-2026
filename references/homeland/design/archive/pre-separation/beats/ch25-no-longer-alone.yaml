@@ -1,0 +1,75 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch25-no-longer-alone
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch25-no-longer-alone
+status: draft
+beats:
+- id: references/homeland/design/beats/ch25-no-longer-alone#1
+  order: 1
+  paragraph_start: 83
+  paragraph_end: 86
+  beat_type: reveal
+  function: Close the exits and leave both of them trapped.
+  participants:
+  - Drizzt Do'Urden
+  - Zaknafein Do'Urden
+  action: Drizzt asks why, and pushes Zak out to arm's length. Zak looks incredulous at the question of why he stayed, and asks where he would go. A digit stands in the source where a pronoun would. It is not restored. No one, not even a drow weapon master, would survive for long in the caverns of the Underdark. The next sentence opens on a garbled token and then the monsters and other races that hunger for the sweet blood of dark elves. Drizzt says surely there were options. Zak answers with the surface, then a second garbled opening, then the painful inferno every day. The tokens are not turned into a route. He says no, my son. He is trapped, as Drizzt is trapped. Drizzt had feared that statement. He finds no solution from his newfound father to the dilemma of his life. Perhaps there are no answers.
+  information: The caverns and the surface are the two exits named, and both are refused through damaged openings. Father is now the word in the narration for the man who just claimed him.
+  emotional_change: The why is hopeful enough to ask, and the answer is the fear he already had.
+  tension_change: An embrace loosens into a closed map.
+  state_change: Both are named as trapped. No road has been offered.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch25-no-longer-alone#2
+  order: 2
+  paragraph_start: 87
+  paragraph_end: 92
+  beat_type: confrontation
+  function: Set a place in the house against a refusal to kill drow.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  - Matron Malice Do'Urden
+  action: Zak offers comfort. Drizzt will do well in Menzoberranzan. He is strong, and Matron Malice will find an appropriate place for his talents, whatever his heart may desire. Drizzt asks if that is a life of assassinations, as Zak has lived, and tries futilely to keep the rage out of the words. Zak asks what choice is before them, eyes seeking the unjudging stone of the floor. Drizzt declares flatly that he will not kill drow. Zak's eyes snap back. He assures his son that he will. In Menzoberranzan he will kill or be killed. Drizzt looks away. The words pursue him and cannot be blocked out.
+  information: The place Zak offers is Malice's to assign. The refusal is absolute in the declaration, and the answer is the city's rule as Zak states it.
+  emotional_change: Comfort is met with rage, then with a flat refusal, then with a pursuit he cannot shut out.
+  tension_change: A father's reassurance becomes a sentence.
+  state_change: Drizzt has refused to kill drow. Zak has said the city will force the killing anyway.
+  related_beats:
+  - references/homeland/design/beats/ch25-no-longer-alone#1
+  confidence: observed
+- id: references/homeland/design/beats/ch25-no-longer-alone#3
+  order: 3
+  paragraph_start: 93
+  paragraph_end: 96
+  beat_type: exposition
+  function: Call the killings salvation, and take the children back out of that mercy.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  action: There is no other way. The line is missing its closing mark before the narration says the weapon master continued softly. The mark is not patched. Such is their world. Such is their life. Drizzt has escaped this long, and his luck will change. Zak grabs the chin and forces the look. He wishes it could be different, and says so honestly. He does not lament killing dark elves. He perceives their deaths as salvation from this wicked existence. If they care so dearly for their Spider Queen, let them go and visit her. The growing smile washes away. Except for the children. He whispers that he has often heard the cries of dying children, and he promises he has never caused them. He has always wondered if they too are evil, born evil, or if the weight of the dark world bends them to fit its foul ways.
+  information: Luck is the name of Drizzt's survival so far. The children are the exception to a salvation Zak claims for adult drow. The promise is that he has not caused those cries. The born-or-bent question is left open.
+  emotional_change: A soft certainty loses its smile at the children.
+  tension_change: An inescapable rule develops one mercy and then a doubt inside the mercy.
+  state_change: Drizzt is looking at him because the chin was forced. The children's question is unanswered.
+  related_beats:
+  - references/homeland/design/beats/ch25-no-longer-alone#2
+  confidence: inferred
+- id: references/homeland/design/beats/ch25-no-longer-alone#4
+  order: 4
+  paragraph_start: 97
+  paragraph_end: 102
+  beat_type: alliance
+  function: Spend the blasphemy as the thing they can share.
+  participants:
+  - Drizzt Do'Urden
+  - Zaknafein Do'Urden
+  action: Drizzt agrees about the ways of the demon Lloth. The quotation on that agreement, and on Zak's chuckle of the same name, is broken, and the breaks are not rewritten. They pause for many heartbeats, each weighing his own dilemma. Zak speaks next, having long ago come to terms with the life offered to him. He chuckles that she is a vicious queen and that he would sacrifice everything for a chance at her ugly face. Drizzt whispers that he almost believes it, and finds his smile. Zak jumps back, laughs that he would indeed, and that so would Drizzt. Drizzt flips his lone scimitar, lets it spin over twice, and catches it by the hilt. He cries true enough, and that no longer would he be alone.
+  information: The shared target is Lloth's face. One scimitar is still in his hand, the other having been knocked across the room. The chapter's last claim is that he would not be alone.
+  emotional_change: A private pause warms into a smile and a hearty laugh.
+  tension_change: The trap stays, and the blasphemy gives them a moment of company inside it.
+  state_change: They are agreed about the queen. The lone blade is back in his hand, spinning, caught.
+  related_beats:
+  - references/homeland/design/beats/ch25-no-longer-alone#3
+  confidence: inferred

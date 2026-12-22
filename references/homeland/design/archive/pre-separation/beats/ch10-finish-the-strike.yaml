@@ -1,0 +1,62 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch10-finish-the-strike
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch10-finish-the-strike
+status: draft
+beats:
+- id: references/homeland/design/beats/ch10-finish-the-strike#1
+  order: 1
+  paragraph_start: 25
+  paragraph_end: 33
+  beat_type: gain
+  function: Pay him in noble gear before telling him the price.
+  participants:
+  - Matron Malice Do'Urden
+  - Maya Do'Urden
+  - Drizzt Do'Urden
+  action: Malice greets him more like a mother than he has heard, and calls the day a simple task for Melee-Magthere. Maya declares a challenge as the youngest beside him, opens the chest, and gives him silent boots, drow chain, and a jeweled belt for two blades. He has no shield because he fights with two weapons. Malice says the gifts must be earned.
+  information: He has never heard of the right she claims. He already knows what the boots do. The mail's praise is the narrator's.
+  emotional_change: Confusion gives way to eagerness, then to the warning in Malice's line.
+  tension_change: Wonder is the bait. The price is named before the opponent is.
+  state_change: He is dressed as a noble of the house, and the outfit is still conditional.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch10-finish-the-strike#2
+  order: 2
+  paragraph_start: 34
+  paragraph_end: 41
+  beat_type: confrontation
+  function: Let him win a match that was never the test.
+  participants:
+  - Drizzt Do'Urden
+  - Byuchyuch
+  - Maya Do'Urden
+  - Matron Malice Do'Urden
+  action: Maya introduces the false soldier as her champion, using the hyphenated print of the name. Drizzt agrees, thinking it is sparring. Malice nods the goblin in with sword and shield. Drizzt fights cautiously because the clumsiness is hard to believe in a drow, then slaps the sword away and stops his point at the chest.
+  information: The slave has already realized this is not a simple task, then believes again when Malice says the items will be his if he kills Drizzt. He cannot imagine losing.
+  emotional_change: Drizzt's confidence sours into suspicion and then into contempt for an easy win.
+  tension_change: The danger seems to pass. The scene says the true test has only begun.
+  state_change: Byuchyuch is disarmed and held at a stopped blade. Drizzt has not killed him.
+  related_beats:
+  - references/homeland/design/beats/ch10-finish-the-strike#1
+  confidence: observed
+- id: references/homeland/design/beats/ch10-finish-the-strike#3
+  order: 3
+  paragraph_start: 42
+  paragraph_end: 52
+  beat_type: reversal
+  function: Turn a stopped blow into a commanded murder.
+  participants:
+  - Briza Do'Urden
+  - Matron Malice Do'Urden
+  - Drizzt Do'Urden
+  - Byuchyuch
+  action: Briza freezes the goblin, who is still aware and trying to dive. Malice tells Drizzt to finish. Briza says Maya's champion must be killed. He says he cannot. Both women put magical commands on the hand. He holds them off for seconds and cannot pull the weapon back. Further commands break him. The blade slips between the ribs.
+  information: The holding spell is Briza's. The command is a weight on the hand, not a persuasion he accepts.
+  emotional_change: Disgust and strain become the break. The slave's last look is agony, which Briza releases the spell in time for him to see.
+  tension_change: A practice halt becomes a heart-thrust he is not allowed to refuse.
+  state_change: Byuchyuch is dead. Drizzt is staring at his own stained scimitar and cannot find his breath.
+  related_beats:
+  - references/homeland/design/beats/ch10-finish-the-strike#2
+  confidence: observed

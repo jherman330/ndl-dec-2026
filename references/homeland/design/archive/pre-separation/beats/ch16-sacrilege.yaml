@@ -1,0 +1,57 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch16-sacrilege
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch16-sacrilege
+status: draft
+beats:
+- id: references/homeland/design/beats/ch16-sacrilege#1
+  order: 1
+  paragraph_start: 32
+  paragraph_end: 42
+  beat_type: reversal
+  function: Correct her reading of the exit.
+  participants:
+  - Vierna Do'Urden
+  - Drizzt Do'Urden
+  action: His head clears. Her face is not scorn. She thinks he prefers privacy, says she understands, and does not close the open robe. He pulls her arm away and asks what insanity this is. She understands, snarls that he refused a high priestess, and says the law lets that priestess kill him. He does not know the woman and will not be expected to do as instructed without the rest of the sentence. She says instruction is enough. He cares nothing for the mistress. His hands will not stay steady. She asks if he thinks Zaknafein cared for Matron Malice, and the hero reference stings as she meant. She softens, takes his arm, and tells him there is still time to come back. His glare stops her like a blade point.
+  information: The first reading of his exit was modesty, not blasphemy. The death penalty is her statement of the law. Zak and Malice are an analogy, not a memory played here. Her invitation back into the room is cut off on the page before a closed quote, and the sense is the return.
+  emotional_change: Confusion becomes scorn on her side and a cold refusal on his.
+  tension_change: A misread privacy becomes a capital insolence.
+  state_change: She knows he is not coming back for desire. He has been told he could be killed for the refusal.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch16-sacrilege#2
+  order: 2
+  paragraph_start: 43
+  paragraph_end: 54
+  beat_type: confrontation
+  function: Let him damn Lloth and take the name of the crime.
+  participants:
+  - Drizzt Do'Urden
+  - Vierna Do'Urden
+  action: She reminds him the Spider Queen is their deity and that she speaks the will. He says he would not be proud of that, holding the anger above a real fear. She slaps him and orders him back. He tells her to kiss a spider and hopes the pincers take her tongue. Her hands shake. She warns him about speech to a high priestess. He damns the Spider Queen and adds that Lloth found damnation long ago. She shrieks that Lloth brings power. He screams that Lloth steals everything that makes them worth more than the stone. She sneers the crime. A damaged letter does not hide the word sacrilege. A climactic scream breaks from the room. He looks away and calls it an evil union. She is quickly controlled again and says there is a gain.
+  information: The power claim is her answer to the theft claim. The scream is the rite, heard and not watched.
+  emotional_change: Fear and principle trade blows. Her temper spikes and is pulled back.
+  tension_change: A return order becomes a named sacrilege with the ceremony still climaxing.
+  state_change: The offense is spoken. She has not killed him. The gain is asserted and not described.
+  related_beats:
+  - references/homeland/design/beats/ch16-sacrilege#1
+  confidence: inferred
+- id: references/homeland/design/beats/ch16-sacrilege#3
+  order: 3
+  paragraph_start: 55
+  paragraph_end: 59
+  beat_type: decision
+  function: Turn the argument into an errand after he asks the cost.
+  participants:
+  - Drizzt Do'Urden
+  - Vierna Do'Urden
+  action: He asks if she has had the similar experience. She answers that she is a high priestess. Outrage nearly drops him. He asks if it pleased her. She says it brought power and that he cannot understand the value. He asks what it cost. Her slap nearly knocks him down. She grabs the robe and says there is a place she wants to show him.
+  information: Her union is fact, by her reply. Pleasure is refused. Cost is refused. The place is not named.
+  emotional_change: His outrage peaks. Her control becomes purpose.
+  tension_change: A corridor argument becomes a journey with a hidden end.
+  state_change: He is in her grip, headed away from the hall, still not back inside it.
+  related_beats:
+  - references/homeland/design/beats/ch16-sacrilege#2
+  confidence: observed

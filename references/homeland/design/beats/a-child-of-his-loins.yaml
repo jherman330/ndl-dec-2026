@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/a-child-of-his-loins
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 22
   paragraph_end: 24
   beat_type: exposition
-  function: Put Vierna's evidence in Zak's hands.
   participants:
   - Vierna Do'Urden
   - Zaknafein Do'Urden
   action: She slows as the antechamber door comes in sight. She calls him as intelligent as any male child she has known, says he levitated at five, and says the floor-gaze took weeks of punishment, as if the act ran against his constitution.
   information: Zak has liked her better than the others. Ordination has made her too eager for his comfort. He tries to keep the questions professional.
   emotional_change: A report becomes a puzzle he wants.
-  tension_change: The door is in sight while the classification fails.
   state_change: The gaze training and the early levitation are now Zak's information.
   related_beats: []
   confidence: observed
@@ -26,13 +23,11 @@ beats:
   paragraph_start: 25
   paragraph_end: 25
   beat_type: recognition
-  function: Turn her word unnatural into his hope.
   participants:
   - Zaknafein Do'Urden
   action: He lets her go ahead and whispers the word back to himself. Unusual for a drow, he decides, and exactly what he would expect and hope for from a child of his blood.
   information: The hope is private. He does not say it to her.
   emotional_change: Professional curiosity breaks into a wish.
-  tension_change: The meeting ahead now carries a personal stake he will not show.
   state_change: He has framed the boy as possibly his.
   related_beats:
   - references/homeland/design/beats/a-child-of-his-loins#1
@@ -42,7 +37,6 @@ beats:
   paragraph_start: 26
   paragraph_end: 28
   beat_type: arrival
-  function: Place him in the formal room and on the boy.
   participants:
   - Zaknafein Do'Urden
   - Vierna Do'Urden
@@ -51,7 +45,6 @@ beats:
   action: Vierna presents him in her most reverent voice. He nods to Malice and looks at Drizzt, bare to the waist beside the throne.
   information: The other chairs are against the walls. Only the matron sits. The whole family is present. The scene does not name every face.
   emotional_change: The hope acquires a body to look at.
-  tension_change: The private walk is over. The audience can see him.
   state_change: Zak is in the ceremony, attention already off the matron.
   related_beats: []
   confidence: observed

@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch22-plucking-gems
 type: beats
 work: references/homeland/work
@@ -10,13 +9,11 @@ beats:
   paragraph_start: 1
   paragraph_end: 1
   beat_type: exposition
-  function: Name the deep gnomes before any drow speaks of them.
   participants:
   - svirfnebli
   action: The narration follows the svirfnebli through the tunnel mazes, silent, surviving and thriving where it says they are out of place. It withholds both kind and evil. It gives them haughty fighting, craft in weapons and armor, a stone-sense beyond the evil gray dwarves, and the ongoing work of plucking gems and precious metals in spite of perils at every turn.
   information: Deep gnomes are a people with a craft and a neutrality the narrator states outright. No city and no named leader yet.
   emotional_change: The essay settles into a stubborn continuance rather than a threat.
-  tension_change: Peril is named as the condition of the work, not as a battle beginning.
   state_change: The svirfnebli are established as miners who already live with enemies.
   related_beats: []
   confidence: observed
@@ -25,14 +22,12 @@ beats:
   paragraph_start: 2
   paragraph_end: 3
   beat_type: decision
-  function: Award the vein to Belwar and set the city's nearness beside the award.
   participants:
   - Belwar Dissengulp
   - svirfnebli miners
   action: News of a rich vein reaches Blingdenstone. Belwar Dissengulp climbs over a dozen burrow-wardens of his rank for the privilege of leading the expedition. The paragraph that awards him also says that forty miles east, as the rockworm burrowed, would put them dangerously close to Menzoberranzan, and that the way would be about a week through the territories of a hundred other enemies. Fear is no measure against the gnomes' love of gems, and every day in the Underdark is already a risk. He and forty miners reach the small cavern the scouts described and marked. The claims are not exaggerated. He refuses the excitement. He knows twenty thousand drow, the svirfnebli's most hated and feared enemy, live fewer than five miles away.
   information: The vein is reported at twenty miles to the east, as the thoqqua burrows. The danger line in that same paragraph is forty miles. The arrival puts twenty thousand drow fewer than five miles off. Those three figures stay side by side. The jammed "eastas" is read as "to the east, as," not as a separate place.
   emotional_change: Ambition for the privilege cools into a care he will not call excitement.
-  tension_change: A prize becomes a camp inside the enemy's reach, on distances the source does not make one journey.
   state_change: Belwar is the leader of forty miners at a marked, rich cavern near Menzoberranzan.
   related_beats:
   - references/homeland/design/beats/ch22-plucking-gems#1
@@ -42,14 +37,12 @@ beats:
   paragraph_start: 4
   paragraph_end: 5
   beat_type: setup
-  function: Spend the first hours on escape, guard, and the stone.
   participants:
   - Belwar Dissengulp
   - svirfnebli miners
   action: Escape tunnels come before true mining. They wind high enough for a three-foot gnome and not for a taller pursuer. Breaker walls along them are meant to deflect a lightning bolt or blunt a fireball. When the mining begins, Belwar keeps a full third of the crew on guard and walks the work with one hand on the magical emerald, the summoning stone, chained at his neck.
   information: The camp expects drow battle-magic and a taller chase. The stone is a held object, not yet a summoned body. What it summons is not shown.
   emotional_change: Caution becomes procedure.
-  tension_change: Preparation raises the sense that the camp already expects the blow.
   state_change: The expedition can flee through gnome-height tunnels, and Belwar is armed with the summoning stone.
   related_beats:
   - references/homeland/design/beats/ch22-plucking-gems#2

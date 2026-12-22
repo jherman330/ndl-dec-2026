@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch14-of-no-consequence
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 46
   paragraph_end: 55
   beat_type: reveal
-  function: Take the princess out of the story and the child out of the tally.
   participants:
   - Berg'inyon Baenre
   - Master Hatch'net
@@ -18,7 +16,6 @@ beats:
   action: One student names House Barrison'del'armgo. Another says they were told Baenre. Berg'inyon checks, is relieved, and laughs that it is not his house and not a princess. Another student sees a boy and asks the house. Hatch'net empties a neck purse, shows a lesser emblem, tosses the purse, pockets the contents, and calls him a lost waif of no consequence. Dinin adds that it was a fine fight with only one loss. Drizzt rings his scimitars together. Hatch'net ignores it.
   information: The alert's house and sex are both wrong. The emblem is a lesser house. Drizzt is watching the callousness more than the purse.
   emotional_change: Curiosity sours into protest. The patrol's mood is relief and laughter.
-  tension_change: A mystery of identity closes into a joke, and his protest is skipped.
   state_change: The child is officially nothing. The class is told to be proud.
   related_beats: []
   confidence: observed
@@ -27,7 +24,6 @@ beats:
   paragraph_start: 56
   paragraph_end: 62
   beat_type: confrontation
-  function: Blame the breach and stop the accusation.
   participants:
   - Master Hatch'net
   - Drizzt Do'Urden
@@ -35,7 +31,6 @@ beats:
   action: Hatch'net praises the class, stops Drizzt, and excepts him. Two horrors and help on a third do not cancel the bravado, the missing command, or the dead student, whose blood he puts on Drizzt's hands. Drizzt says he meant to save the child. Hatch'net says they all did. Drizzt does not believe it. Alone in the corridors, a rare beast, and real patrols farther out make the day too convenient, in a line whose wording is damaged and paraphrased. He tells Hatch'net he knew what was around the bend. Dinin slaps a blade across the back wound and whispers that he will cut the tongue out.
   information: The plant is Drizzt's conclusion. Hatch'net claims a shared rescue. Dinin does not confirm the staging.
   emotional_change: Anger meets scorn, then pain and a shut mouth.
-  tension_change: A debate about method becomes a threat of mutilation.
   state_change: Drizzt is publicly at fault. The accusation has been spoken once and stopped.
   related_beats:
   - references/homeland/design/beats/ch14-of-no-consequence#1

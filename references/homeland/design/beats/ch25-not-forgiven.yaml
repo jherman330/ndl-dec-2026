@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch25-not-forgiven
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 1
   paragraph_end: 4
   beat_type: confrontation
-  function: Answer the second summons with wrath and a pardon withheld.
   participants:
   - Matron Malice Do'Urden
   - Briza Do'Urden
@@ -19,7 +17,6 @@ beats:
   action: The yochlol growls impudence. The fire in the brazier puffs, and the creature stands behind Malice again, draping dangerous tentacles over her. It asks if she dares summon it again. She and her daughters glance around on the edge of panic. They know it is not toying with them. It answers their unspoken thoughts. House Do'Urden pleased the Spider Queen, and that one act does not dispel the displeasure the family brought in the recent past. She is told not to think all is forgiven. Malice feels small and vulnerable. Her power pales before the wrath of one of Lloth's personal servants.
   information: The pleasing act and the earlier displeasure are both affirmed. The act that caused the displeasure is not named.
   emotional_change: Panic at the edge becomes her private sense of how small she is.
-  tension_change: A communion opens as a threat.
   state_change: The second audience is hostile. Forgiveness is refused.
   related_beats: []
   confidence: observed
@@ -28,7 +25,6 @@ beats:
   paragraph_start: 5
   paragraph_end: 8
   beat_type: reversal
-  function: Spend the last asking on the same refusal, then break the audience.
   participants:
   - Matron Malice Do'Urden
   - Briza Do'Urden
@@ -37,7 +33,6 @@ beats:
   action: She dares to whisper, asking how the family displeased the Spider Queen, and by what act. The handmaiden's laughter erupts in a spout of flames and flying spiders. The high priestesses hold their positions and take the heat and the crawling things as penance. With its droopy mouth it snarls that it has told her before and tells her one final time. The Spider Queen does not reply to questions whose answers are already known. A blast of explosive energy sends the four females tumbling. A stray mark clings to the word for the blast, and the sentence breaks across two paragraphs after House. The mark is not made into another event. The handmaiden is gone.
   information: This is called the final telling. The answer remains "already known." The gate's violence knocks them down.
   emotional_change: A dared question is answered with penance and a fall.
-  tension_change: The audience ends in a blast.
   state_change: The yochlol has left. The four are on the floor.
   related_beats:
   - references/homeland/design/beats/ch25-not-forgiven#1
@@ -47,14 +42,12 @@ beats:
   paragraph_start: 9
   paragraph_end: 13
   beat_type: recognition
-  function: Read the warning as extinction in the coming war, and clear the daughters by the creature's restraint.
   participants:
   - Briza Do'Urden
   - Matron Malice Do'Urden
   action: Briza recovers first, rushes to the brazier, and smothers the remaining flames, closing the gate to the Abyss. Malice, the matriarch again, screams for the name of whoever in the family invoked Lloth's wrath. Then she appears small again. The house is about to go to war with a powerful family. Without Lloth's favor, House Do'Urden likely would cease to exist. She instructs the daughters to find the perpetrator and is certain none of them is involved. They are high priestesses. A misdeed in the Spider Queen's eyes would have been punished on the spot. By itself the handmaiden could have leveled the house. Briza pulls the snake whip from her belt and promises the information.
   information: The war is treated as imminent. The daughters are cleared by Malice's reading of the yochlol's restraint, not by a confession. The Abyss is named as the handmaiden's home plane.
   emotional_change: Command returns for a scream, then smallness returns with the implication.
-  tension_change: A closed gate opens onto a war the house may not survive.
   state_change: The search has a target class, someone other than the high priestesses, and Briza has offered the whip.
   related_beats:
   - references/homeland/design/beats/ch25-not-forgiven#2
@@ -64,14 +57,12 @@ beats:
   paragraph_start: 14
   paragraph_end: 16
   beat_type: decision
-  function: Hide the search and discard torture.
   participants:
   - Matron Malice Do'Urden
   - Briza Do'Urden
   action: Malice says no. They must not reveal the search. Whether the guilty one is a soldier or a member of the house, that person is trained and hardened against pain. Torture will not pull a confession from someone who knows the consequences. They must discover the cause immediately and punish the criminal properly. The Spider Queen must stand behind them. Briza asks how they are to discern the perpetrator, and reluctantly puts the snake whip back on her belt.
   information: Concealment is the condition of the search. Pain is judged useless against this kind of guilt.
   emotional_change: Briza's readiness is checked into a complaint.
-  tension_change: A promised beating is withdrawn, and the method is suddenly missing.
   state_change: The whip is sheathed. The search is secret, and still without a tool.
   related_beats:
   - references/homeland/design/beats/ch25-not-forgiven#3

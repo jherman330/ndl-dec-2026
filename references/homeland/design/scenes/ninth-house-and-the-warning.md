@@ -14,15 +14,16 @@ source_spans:
   paragraph_start: 56
   paragraph_end: 68
 word_count: 483
-description: Baenre's technique is to congratulate a crime in the grammar that denies the victim ever lived. The ride home is the other half of the message.
-narrative_intent: Confirm the new rank in the first matron's mouth, and send Malice home with a limit.
 pov: Matron Malice Do'Urden
-scene_objective: Get the ninth house said aloud, and take the smile off the ride home.
-reader_knowledge:
+transition: She leaves with the rank and the warning, and the next chapter leaves the audience for the years Vierna spends on the child.
+beats_id: references/homeland/design/beats/ninth-house-and-the-warning
+summary: Baenre's technique is to congratulate a crime in the grammar that denies the victim ever lived. The ride home is the other half of the message.
+literary_intent: Confirm the new rank in the first matron's mouth, and send Malice home with a limit.
+reader_learning:
 - Asked about House DeVir, Malice answers as if no such house exists. By drow reckoning it is gone and was never there. Baenre calls her matron of the ninth house. Eighth would be higher. Ninth is one seat from the ruling council.
 - Malice hears congratulations and a prod, and she takes Baenre's pleasure as Lloth's. Baenre calls the council meddling old females and says the city has no choice about her rule. Conquest was possible long ago and is not the way. Houses should balance, stand together in a common need, and pounce on any that fall out of favor. Malice hears DeVir in that last clause.
 - The rest of the meeting lasts about two hours and is not shown. She finds it enjoyable. Riding back out through the compound, she does not smile. She takes the summons as a cryptic congratulations and a reminder not to become too ambitious.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/is-lloth-content
   text: Is Lloth content, or has the house only decided that she is?
   state: partially_answered
@@ -41,12 +42,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/what-was-said-in-the-two-hours
   text: What was said in the two hours the chapter does not show?
   state: introduced
-reader_emotion: Pride that cools as soon as the compound is in front of her again.
-reader_emotion_entering: Pride.
-reader_emotion_leaving: A pride that has cooled.
-reader_emotion_transition: Ninth house and Baenre's pleasure warm her, and the ride back out through the compound takes the smile off.
-transition: She leaves with the rank and the warning, and the next chapter leaves the audience for the years Vierna spends on the child.
-beats_id: references/homeland/design/beats/ninth-house-and-the-warning
+observed:
+  reader_emotion: Pride that cools as soon as the compound is in front of her again.
+  reader_emotion_entering: Pride.
+  reader_emotion_leaving: A pride that has cooled.
+  reader_emotion_transition: Ninth house and Baenre's pleasure warm her, and the ride back out through the compound takes the smile off.
 ---
 
 Baenre's technique is to congratulate a crime in the grammar that denies the victim ever lived. The ride home is the other half of the message.

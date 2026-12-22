@@ -14,16 +14,17 @@ source_spans:
   paragraph_start: 57
   paragraph_end: 73
 word_count: 379
-description: The station is pronounced over a man who is not in the room. She gives the killing back to the son, then offers him the dead man's work.
-narrative_intent: Make Zaknafein's death the price and the premise of the weapon master offer.
 pov: Drizzt Do'Urden and Matron Malice
-scene_objective: Have Malice claim the sacrifice and offer Drizzt Zaknafein's place in front of the family.
-reader_knowledge:
+transition: The offer is spoken in front of the family, and the smile he gives her is the answer she is ready to misread.
+beats_id: references/homeland/design/beats/ch29-you-killed-him
+summary: The station is pronounced over a man who is not in the room. She gives the killing back to the son, then offers him the dead man's work.
+literary_intent: Make Zaknafein's death the price and the premise of the weapon master offer.
+reader_learning:
 - Drizzt demands Zak again, and the plotting stops. Malice says Zak is of no concern. She names Drizzt weapon master of House Do'Urden, says Lloth has forgiven his insolence, and offers a career begun anew. The words cut him. He whispers that she killed Zak. That is the truth he names, the one the previous scene would not let in.
 - Her face goes hot. She returns the sentence. His insolence, she says, demanded repayment to the Spider Queen. His tongue tangles. She relaxes and says he lives as the elven child lives. The line's opening mark is damaged. The claim is still that pairing. Dinin is not the only one who gasps. She says the house knows the deception, that the Spider Queen always knew, and that she demanded restitution.
 - He asks if she sacrificed Zaknafein and gave him to the Spider Queen. She warns him about how he speaks of Queen Lloth, tells him to forget Zaknafein, and offers glories and a station of honor. What he sees in the offer is a life of battle and of killing drow.
 - She says he has no options. The exchange is his life for doing as she bids, as Zaknafein once did. He answers, sarcastic, that she kept her bargain with Zak. She protests that she did, and that Zaknafein went willingly to the altar for Drizzt's sake. The sting lasts a moment. He refuses the guilt and holds that he followed the only course he could, on the surface against the elves and here in the city. Before the whole family she calls the offer good for them both and names him, as a question, weapon master.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/how-long-can-zak-serve-priestesses
   text: How long can he keep serving priestesses he wants dead?
   state: partially_answered
@@ -54,12 +55,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/will-he-take-the-station
   text: Will he take the station if the alternative is death?
   state: introduced
-reader_emotion: Grief arriving as an accusation, and anger that the house calls it a promotion.
-reader_emotion_entering: Grief.
-reader_emotion_leaving: Anger.
-reader_emotion_transition: The reader begins in grief that arrives as an accusation and leaves angry that the house calls the same death a promotion.
-transition: The offer is spoken in front of the family, and the smile he gives her is the answer she is ready to misread.
-beats_id: references/homeland/design/beats/ch29-you-killed-him
+observed:
+  reader_emotion: Grief arriving as an accusation, and anger that the house calls it a promotion.
+  reader_emotion_entering: Grief.
+  reader_emotion_leaving: Anger.
+  reader_emotion_transition: The reader begins in grief that arrives as an accusation and leaves angry that the house calls the same death a promotion.
 ---
 
 The station is pronounced over a man who is not in the room. She gives the killing back to the son, then offers him the dead man's work.

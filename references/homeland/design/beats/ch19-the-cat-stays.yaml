@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch19-the-cat-stays
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 47
   paragraph_end: 49
   beat_type: exposition
-  function: Drill the lies and the route until they are the same lesson.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
@@ -19,7 +17,6 @@ beats:
   action: For a week they stay day and night in a Melee-Magthere barrack and huddle at an oval table. Hatch'net spins the vile elves over and over. Drizzt listens and forces himself into the web. The tales have to be true. He does not know what would hold his principles if they were not. Dinin drills the tunnel maps until the route is memorized. The others, except Drizzt, fight to keep the excitement from a cheer.
   information: His forcing is conscious. The principles are what the tales are protecting.
   emotional_change: Eagerness in the room, and a willed attention in him.
-  tension_change: A journey becomes a curriculum.
   state_change: The route and the enemy are the official story of the week.
   related_beats: []
   confidence: observed
@@ -28,7 +25,6 @@ beats:
   paragraph_start: 50
   paragraph_end: 53
   beat_type: reveal
-  function: Answer the empty chair.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
@@ -36,7 +32,6 @@ beats:
   action: He notices Masoj has not been attending. He had reasoned that the wizard was learning his part back in Sorcere. As the plans take shape he understands Masoj is not coming. Late in one session he asks. Dinin glares at the interruption and says Masoj will not join, aware that the others may catch the worry. Hatch'net explains the decree. No wizards travel to the surface. Masoj waits in the city. The loss is real, and the master says Masoj has proved his worth many times. A cleric of Arach-Tinilith will go instead. The approving whispers rise. Drizzt starts a further question. A damaged word in Dinin's glare is paraphrased as the interruption.
   information: The decree is the public reason. The private refusal in Hun'ett is not spoken here.
   emotional_change: A private guess becomes a worry the leader does not want shared.
-  tension_change: The drill breaks on an absence.
   state_change: The party has a cleric and no wizard.
   related_beats:
   - references/homeland/design/beats/ch19-the-cat-stays#1
@@ -46,14 +41,12 @@ beats:
   paragraph_start: 54
   paragraph_end: 57
   beat_type: loss
-  function: Keep the panther in the city.
   participants:
   - Dinin Do'Urden
   - Drizzt Do'Urden
   action: Dinin cuts the thought off and says the cat belongs to Masoj, so the cat stays. Drizzt pleads that he could talk to Masoj. The glance is the answer. To the whole group, Dinin changes the tactics. The surface is distance, not blind tunnels. They will surround and close. He looks at his brother. There is no need of a point guard, and a spirited cat could be more trouble than aid. Drizzt has to accept it. Argument would not move Masoj, and he knows that in his heart. He puts the brooding down and listens. This is the greatest challenge of his young life, and the greatest danger.
   information: The tactical reason is Dinin's. The knowledge that Masoj would refuse the loan is Drizzt's own.
   emotional_change: The plea dies under the glance. Danger replaces the sulk as the thing he is willing to hold.
-  tension_change: A missing friend is redefined as a tactical surplus.
   state_change: Guenhwyvar is off the raid. Drizzt is listening again.
   related_beats:
   - references/homeland/design/beats/ch19-the-cat-stays#2

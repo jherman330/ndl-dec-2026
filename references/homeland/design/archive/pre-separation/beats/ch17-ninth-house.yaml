@@ -1,0 +1,88 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch17-ninth-house
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch17-ninth-house
+status: draft
+beats:
+- id: references/homeland/design/beats/ch17-ninth-house#1
+  order: 1
+  paragraph_start: 33
+  paragraph_end: 47
+  beat_type: arrival
+  function: Gather the house and explain why the Academy pair is home.
+  participants:
+  - Briza Do'Urden
+  - Drizzt Do'Urden
+  - Matron Malice Do'Urden
+  - Rizzen
+  - Maya Do'Urden
+  - Zaknafein Do'Urden
+  - Dinin Do'Urden
+  - Vierna Do'Urden
+  action: A thousand punishments cross his mind on the way. He eyes the spider carvings and will not think the retorts. Briza says the chapel is the place of their highest glories. Inside, Rizzen, Maya, and Zak are expected. Dinin and Vierna are not. Briza takes her place. Malice orders them to kneel and paces. She stops at Drizzt and names his confusion. Survival's subtle method is the recall. He thought they would stay at the Academy. She says that would separate the power. Mistresses and masters there do bring a house strength. He has heard only hints of trouble, nothing tangible, and he looks at Vierna. She is angry that a hint is more than most houses hear before the blade. She tells the group the rumors are true.
+  information: The first meeting's silence is not this audience. Narbondel has just begun the cycle. The carvings are a discomfort he hides, including from his own thoughts.
+  emotional_change: Private dread of punishment becomes the family's formal fear.
+  tension_change: A summons becomes a declaration of war without an enemy's name.
+  state_change: All of them are kneeling. Dinin and Vierna are back. The rumor is now her truth.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch17-ninth-house#2
+  order: 2
+  paragraph_start: 48
+  paragraph_end: 60
+  beat_type: reveal
+  function: Argue that only a house above them would need them gone.
+  participants:
+  - Briza Do'Urden
+  - Dinin Do'Urden
+  - Matron Malice Do'Urden
+  - Vierna Do'Urden
+  - Zaknafein Do'Urden
+  action: Briza asks which house conspires. Dinin answers unbidden that none behind them in rank could. She lets it pass because she wants his value. He reasons from ninth place, four high priestesses, two of them former mistresses of Arach-Tinilith, and he looks at Zak. He adds two former masters of Melee-Magthere, Drizzt's laurels, and nearly four hundred battle-tested soldiers, a figure that is his claim in the argument. Few houses claim more. Briza asks the point. He laughs that they are ninth and few above could defeat them. She finishes it. None behind. His judgment matches hers. Vierna concludes that a great house needs them gone to protect its place. Malice agrees. The usual war starts from below, for a better rank. Briza says they must take great care. Drizzt watches Zak, who kneels as if he is not listening, and wonders if a war would thrill him for the chance to kill more drow.
+  information: The look at Zak is not an identification of the two masters. The soldier count is not reconciled with any earlier figure. Zak gives no outward clue.
+  emotional_change: Dinin's pleasure in the arithmetic. Drizzt's suspicion of the weapon master stays unanswered.
+  tension_change: An open who narrows to the houses above them and still has no name.
+  state_change: The threat is from ahead in rank, not behind. The family's strength has been recited as the reason.
+  related_beats:
+  - references/homeland/design/beats/ch17-ninth-house#1
+  confidence: observed
+- id: references/homeland/design/beats/ch17-ninth-house#3
+  order: 3
+  paragraph_start: 61
+  paragraph_end: 70
+  beat_type: confrontation
+  function: Crush the offer of exposure and reason, and replace it with the climb.
+  participants:
+  - Drizzt Do'Urden
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  - Zaknafein Do'Urden
+  action: Briza hopes it is not Baenre. They are not yet a threat to that house, she pleads. Malice, remembering a tour of the ruling house that this scene does not replay, says they must hope so. More likely a weaker house above them. She has nothing incriminating on any one house, so they prepare for the worst, which is why the pair was recalled. Drizzt starts to ask, if they learn the enemy, and every eye hits him. Unbidden speech from the new secondboy can be blasphemy. She lets it pass and tells him to continue. He asks if they could expose the plot. Briza says conspiracy without action is no crime. He asks, against every glare except Zak's, if they could use reason. Let the weaker house submit, rank Do'Urden properly, and end the threat without battle. Malice hauls him up by the cloak, says she forgives the foolish thoughts this time, and drops him. The siblings' silent reprimand follows. Zak covers a smile. He dares to hope a bit of the old Drizzt remains and that the Academy has not fully tainted him. Malice turns on the rest with fury and lust. This is the time to dream. She gives the formal name, claims power beyond the great houses' understanding, and calls them the unknown of this war, holding every advantage. Ninth, she laughs, and in a short time only seven houses will remain ahead of them.
+  information: Baenre is the fear, not the finding. Exposure fails because an unacted conspiracy is not a crime. The seven-ahead line is her ambition, not a count of bodies already chosen. Zak's hope is hidden from the room and visible to the reader.
+  emotional_change: His attempt at reason is humiliation. Her anger opens into appetite. Zak's grief flickers into amusement.
+  tension_change: A strategy meeting becomes a personal correction and then a boast.
+  state_change: Peace by rank has been forgiven once and closed. The climb is the plan. Zak's hope is back, unspoken.
+  related_beats:
+  - references/homeland/design/beats/ch17-ninth-house#2
+  confidence: observed
+- id: references/homeland/design/beats/ch17-ninth-house#4
+  order: 4
+  paragraph_start: 71
+  paragraph_end: 87
+  beat_type: decision
+  function: Make the patrol the net and leash the assassin.
+  participants:
+  - Briza Do'Urden
+  - Matron Malice Do'Urden
+  - Dinin Do'Urden
+  - Vierna Do'Urden
+  - Drizzt Do'Urden
+  action: Briza asks if the secondboy should go out alone and exposed. Malice says the patrol is the advantage. His group will include a member of at least four houses above them. Briza fears one will strike. Malice says the enemy will not reveal itself that early, and an appointed assassin would have to beat two Do'Urdens. Vierna asks why two. Lloth has shown favor. Dinin will lead the group. His eyes light. He and Drizzt might be the assassins. Her smile dies. He will not strike without consent. The cold covers the past disobedience, the wording damaged by a doubled mark and paraphrased as the past he already knows. Drizzt does not miss Nalfein. She knew, and she did nothing. He hides horror behind his hand. Dinin is there to learn and to protect Drizzt, as Drizzt is there to protect him. One kill must not destroy the advantage. Her smile returns. If they learn the enemy, and if the opportunity presents, Briza finishes the wicked thought and receives approval. The narration marks her as a fine successor. Dinin's smile goes wide. Nothing pleases him more than the chance of an assassination. She dismisses them. Unfriendly eyes are watching for the time to strike.
+  information: Two Do'Urdens on the patrol are the deterrent. Consent is required. The Nalfein reading is Drizzt's and the narration confirms he does not miss it. The opportunity is left open on purpose.
+  emotional_change: Dinin's appetite is checked and then fed. Drizzt's horror stays hidden. Malice's approval of Briza is the warmth in the room.
+  tension_change: A defensive patrol becomes a licensed hunt with the license still in her hand.
+  state_change: Dinin leads. The strike waits on consent and on a revealed enemy. The family is sent out under surveillance they cannot see.
+  related_beats:
+  - references/homeland/design/beats/ch17-ninth-house#3
+  confidence: inferred

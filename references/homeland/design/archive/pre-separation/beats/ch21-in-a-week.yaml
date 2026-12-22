@@ -1,0 +1,38 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch21-in-a-week
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch21-in-a-week
+status: draft
+beats:
+- id: references/homeland/design/beats/ch21-in-a-week#1
+  order: 1
+  paragraph_start: 76
+  paragraph_end: 82
+  beat_type: reflection
+  function: Set Zak beside the child and find the house wanting.
+  participants:
+  - Drizzt Do'Urden
+  action: Another ghost rises over the surface carnage. Zak. Dinin and Vierna have told him the weapon master's role in the fall of House DeVir, and how Zak enjoys slaughtering other drow who did nothing to deserve it. So Zak also plays the game, the endless quest to please the Spider Queen. One damaged word for the goddess is paraphrased. Drizzt cannot help the mutter. As he so pleased her on the surface? The sarcasm is a small comfort. Saving the child seems minor against what the party did to her people. Malice loved the bloody recounting. He remembers the child's horror at her mother. Would he, or any dark elf, be that devastated? Unlikely. He hardly shares a loving bond with Malice, and most drow would be busy measuring what her death did to their station. Would she have cared if he or Dinin had fallen? He knows the answer. She cared how the raid moved her power, and she reveled in children who had pleased the evil goddess.
+  information: The DeVir role and the enjoyment are what he was told, and he takes them as the truth of the man. This bed does not show the fall. The mutter is spoken.
+  emotional_change: Pain the bed cannot touch, then a small comfort in sarcasm, then the bleakness of a house that would not grieve.
+  tension_change: Two hauntings compete, and the teacher overtakes the camp.
+  state_change: Zak is filed with the evil of the raid. The child's horror is the standard the drow fail.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch21-in-a-week#2
+  order: 2
+  paragraph_start: 83
+  paragraph_end: 85
+  beat_type: decision
+  function: Accept the goddess as a risk and choose the gym.
+  participants:
+  - Drizzt Do'Urden
+  action: He asks what favor Lloth would show the house if she knew the truth of his actions. He cannot measure whether she took any interest. She remains a mystery he will not explore. He asks if she would be enraged by the truth of the raid, or by the truth of his thoughts now. He shudders at the punishments he may be calling down. The course is already firm, whatever those consequences are. He returns in a week. He goes to the gym for the reunion with the old teacher. He kills Zaknafein in a week.
+  information: The interest and the rage are questions. The decision is not. The punishments stay unnamed.
+  emotional_change: The shudder does not loosen the choice. Heartfelt danger settles into a date.
+  tension_change: A private measurement ends on a killing he has scheduled.
+  state_change: Zak's death is his plan for the reunion.
+  related_beats:
+  - references/homeland/design/beats/ch21-in-a-week#1
+  confidence: observed

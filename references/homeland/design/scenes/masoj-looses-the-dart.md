@@ -14,14 +14,15 @@ source_spans:
   paragraph_start: 52
   paragraph_end: 54
 word_count: 155
-description: Three paragraphs reverse the execution. The reader, like Alton, is invited to hear a spell and then shown a dart.
-narrative_intent: Kill the master with the weapon he owned, and put a boy between Alton and death.
 pov: Alton DeVir
-scene_objective: Replace the spell with the master's own dart and leave a second one fitted.
-reader_knowledge:
+transition: The second dart is fitted, and the chapter cuts back to Malice over the child.
+beats_id: references/homeland/design/beats/masoj-looses-the-dart
+summary: Three paragraphs reverse the execution. The reader, like Alton, is invited to hear a spell and then shown a dart.
+literary_intent: Kill the master with the weapon he owned, and put a boy between Alton and death.
+reader_learning:
 - Alton hears the convulsions as a spell. They are the poison. The Faceless One falls dead with a dart in his back.
 - The shooter is Masoj, the cleaning attendant, holding the master's two-handed crossbow. He praises the weapon and fits another dart.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/will-the-raised-spell-finish
   text: Will the raised spell finish?
   state: resolved
@@ -34,12 +35,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/why-would-an-attendant-kill-a-master
   text: Why would an attendant kill a master of Sorcere?
   state: introduced
-reader_emotion: The execution stalls, and a closer killer takes the master's place.
-reader_emotion_entering: The stalled execution.
-reader_emotion_leaving: A closer killer in the master's place.
-reader_emotion_transition: What sounds like a spell is a dart in the back, and the boy with the broom fits another.
-transition: The second dart is fitted, and the chapter cuts back to Malice over the child.
-beats_id: references/homeland/design/beats/masoj-looses-the-dart
+observed:
+  reader_emotion: The execution stalls, and a closer killer takes the master's place.
+  reader_emotion_entering: The stalled execution.
+  reader_emotion_leaving: A closer killer in the master's place.
+  reader_emotion_transition: What sounds like a spell is a dart in the back, and the boy with the broom fits another.
 ---
 
 Three paragraphs reverse the execution. The reader, like Alton, is invited to hear a spell and then shown a dart.

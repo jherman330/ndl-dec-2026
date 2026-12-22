@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch20-a-thousand-suns
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 66
   paragraph_end: 69
   beat_type: reveal
-  function: Name the horror they were also sent to see.
   participants:
   - the cleric of Arach-Tinilith
   - Drizzt Do'Urden
@@ -19,7 +17,6 @@ beats:
   action: At the cave mouth she explains the last duty. Only she knew the raid's second purpose. The matrons want them to witness the ultimate horror of the surface, so they can warn their kindred. His answering thought is sarcasm. The horror of the surface, as far as he can see, has already been witnessed, and it was themselves. Broken words in that musing are paraphrased. Dinin cries out and points east. The smallest shading outlines distant mountains. A surface dweller might miss it. The drow see it, and all of them, Drizzt included, recoil.
   information: The second purpose is new to the party. His sarcasm is inward.
   emotional_change: The march's taut pride meets an instinctive flinch, and his private answer is already bitter.
-  tension_change: A finished hunt opens into another ordeal.
   state_change: They know why the dawn was part of the mission.
   related_beats: []
   confidence: inferred
@@ -28,7 +25,6 @@ beats:
   paragraph_start: 70
   paragraph_end: 73
   beat_type: confrontation
-  function: Say the dawn is beautiful inside a group that is stripping for safety.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
@@ -37,7 +33,6 @@ beats:
   action: After a moment he dares to call it beautiful. Dinin's glare is icy. The cleric's is colder. She orders cloaks, equipment, even armor off, quickly, and placed in the cave's shadow so the light will not affect them. A damaged space in the order is paraphrased. When the gear is in, she leads them out. Her command is to watch.
   information: The sentence is spoken. The punishment is the look, not a blow.
   emotional_change: Recoil, then a daring softness that the two authorities freeze.
-  tension_change: A spectacle becomes insubordination.
   state_change: They are unarmored in the growing light, under orders to keep their eyes open.
   related_beats:
   - references/homeland/design/beats/ch20-a-thousand-suns#1
@@ -47,7 +42,6 @@ beats:
   paragraph_start: 74
   paragraph_end: 80
   beat_type: reflection
-  function: Stay in the fire and aim it downward.
   participants:
   - Drizzt Do'Urden
   - the cleric of Arach-Tinilith
@@ -55,7 +49,6 @@ beats:
   action: The sky goes purplish pink, then pink. They squint. He wants to file the dawn with the same anger that refuses Hatch'net's elves. Then the sun's rim clears the horizon. The world wakes to warmth. The same rays hit drow eyes like fire. She cries at them to watch and to see the depth of the horror. One by one they cry out and fall back into the cave, until he is alone with her. The light hurts him as keenly as it hurts them. He basks anyway, taking it as purgatory, a fire that exposes him and cleans the soul. At length she says they have borne witness and may return to their homeland. She does not understand why he is still there. He repeats the word homeland, subdued. She cries the city's name, thinking him confused past reason, and tells him to come before the inferno burns the skin off his bones. Let the surface cousins suffer the flames, a fitting punishment for evil hearts. He chuckles, hopeless. A fitting punishment. He wishes he could pull a thousand such suns and set them, eternal, in every chapel of Menzoberranzan.
   information: The wish is not spoken to her in the wording of the chapels. The chuckle and the beauty were. He is hurt and not blinded. The stay is finite.
   emotional_change: Pain, acceptance, and a hopeless laugh that turns the lesson around.
-  tension_change: Obedience to the watch becomes a private reversal of the punishment.
   state_change: He has a wish against the chapels, and he has outlasted the patrol in the light.
   related_beats:
   - references/homeland/design/beats/ch20-a-thousand-suns#2
@@ -65,7 +58,6 @@ beats:
   paragraph_start: 81
   paragraph_end: 81
   beat_type: departure
-  function: Take the point back into the gloom.
   participants:
   - Drizzt Do'Urden
   - the cleric of Arach-Tinilith
@@ -73,7 +65,6 @@ beats:
   action: He can take no more. He scrambles in, dizzy, and dresses. She has the orb. He is first through the crack again. When the party is together in the tunnel, he takes the point and leads them down the descending path, into the deepening gloom of the life waiting below.
   information: The return order is his by position, the point the surface plan had said they would not need.
   emotional_change: The cleansing ends in dizziness and a resumed dark.
-  tension_change: The light is behind them.
   state_change: The raid is over. He is leading the descent.
   related_beats:
   - references/homeland/design/beats/ch20-a-thousand-suns#3

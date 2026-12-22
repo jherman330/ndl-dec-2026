@@ -14,16 +14,17 @@ source_spans:
   paragraph_start: 38
   paragraph_end: 68
 word_count: 1125
-description: The test is fair and the room is not. She loses the school and recovers the rank in a sentence aimed at Zak's back. The patron's flinch is the chapter's other result, and it names no father.
-narrative_intent: Make Malice test the boy, then make her give him to the blade.
 pov: Matron Malice Do'Urden, Drizzt Do'Urden
-scene_objective: Make the coin catches force the fighter's posting, then give Malice the last sentence.
-reader_knowledge:
+transition: The school is conceded and the sarcasm has landed, so the next scene can lock him into the hall where the training starts.
+beats_id: references/homeland/design/beats/two-hands
+summary: The test is fair and the room is not. She loses the school and recovers the rank in a sentence aimed at Zak's back. The patron's flinch is the chapter's other result, and it names no father.
+literary_intent: Make Malice test the boy, then make her give him to the blade.
+reader_learning:
 - Malice lets the anger go. If Drizzt is to replace Nalfein, she wants Sorcere, with Rizzen teaching magic she calls limited. The house needs a wizard. The snarl is for Baenre's archmage son, sixteen years after that meeting. Drizzt has never been told a profession or the name Sorcere.
 - Zak tests him with coins, one, then two, then four, then six, then ten in two stacks of five. Any drow might catch two. The ease is the point, and only the arms move. Zak says he needed a dozen tries for ten coins. Drizzt catches ten on the attempt the room is watching. He can read the intensity and only half knows the stake. The phrase "two-hands" is said three times. Malice concedes. The secondboy is a fighter.
 - The narration records that Zak was once her proclaimed husband and often her lover since, spared on more than a dozen occasions for sensual skill, and that his contempt for the Spider Queen has put the house in trouble. He is the finest weapon master in the city. She cannot ignore that, and she has seen wizards match the early catches.
 - As he turns back to the boy, she says this one may soon be weapon master. The sarcasm stops him. Rizzen shifts. The paragraph states that Rizzen is not the father, and that everyone, down to the slaves, knows that negative. It does not name the father.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/will-malice-punish-the-greeting
   text: Will Malice still punish the greeting once the stun breaks?
   state: resolved
@@ -42,12 +43,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/what-does-drizzt-think-the-coins-decided
   text: What does Drizzt think the coins decided?
   state: introduced
-reader_emotion: Pleasure in a fair test, then the chill of a joke aimed at the winner's back.
-reader_emotion_entering: Pleasure in a fair test.
-reader_emotion_leaving: The chill of a joke aimed at the winner's back.
-reader_emotion_transition: The coins force the fighter's posting, and the weapon-master joke recovers the rank she just lost.
-transition: The school is conceded and the sarcasm has landed, so the next scene can lock him into the hall where the training starts.
-beats_id: references/homeland/design/beats/two-hands
+observed:
+  reader_emotion: Pleasure in a fair test, then the chill of a joke aimed at the winner's back.
+  reader_emotion_entering: Pleasure in a fair test.
+  reader_emotion_leaving: The chill of a joke aimed at the winner's back.
+  reader_emotion_transition: The coins force the fighter's posting, and the weapon-master joke recovers the rank she just lost.
 ---
 
 The test is fair and the room is not. She loses the school and recovers the rank in a sentence aimed at Zak's back. The patron's flinch is the chapter's other result, and it names no father.

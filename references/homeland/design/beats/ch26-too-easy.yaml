@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch26-too-easy
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 20
   paragraph_end: 20
   beat_type: decision
-  function: Read the lone exit as the finished chance.
   participants:
   - Masoj Hun'ett
   - Drizzt Do'Urden
   action: Masoj watches Drizzt leave the city and smiles at his own patience. Time is short. Matron SiNafay will be displeased if he fails again to destroy the secondboy of House Do'Urden. Drizzt has come out alone. Masoj counts no witnesses and calls it too easy.
   information: This is a repeated mission, already failed at least once. The target is named as the secondboy. He believes the exit is unwitnessed. Alton is already hidden nearby. The cave fisher is still ahead of Drizzt on the road, not a witness at this gate.
   emotional_change: Anxiety about another failure flips into smugness.
-  tension_change: A deadline becomes an opportunity he thinks is safe.
   state_change: He commits to the kill on the spot, outside the city.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 21
   paragraph_end: 22
   beat_type: setup
-  function: Summon the panther for an end he finds ironic.
   participants:
   - Masoj Hun'ett
   - Guenhwyvar
   action: He drops the onyx figurine and calls Guenhwyvar, as loudly as he dares, glancing at the nearest stalagmite house. Smoke becomes the panther. He congratulates himself on a devious, ironic end to Drizzt's heroics.
   information: The figurine is onyx. The summon is quiet enough that he fears the neighboring house. The irony is his own reading of the method.
   emotional_change: Smugness becomes delight in the method.
-  tension_change: The plan acquires its instrument.
   state_change: Guenhwyvar is present and not yet ordered.
   related_beats:
   - references/homeland/design/beats/ch26-too-easy#1
@@ -43,14 +38,12 @@ beats:
   paragraph_start: 23
   paragraph_end: 31
   beat_type: betrayal
-  function: Dress a murder order as concern, then drop the disguise.
   participants:
   - Masoj Hun'ett
   - Guenhwyvar
   action: He tells the cat he has a job it will not enjoy. The panther slumps and yawns. He points down the tunnel and says the cat's companion has gone out alone, that it is too dangerous, that Drizzt should not be out there, that he could get killed. An extra word in the companion phrase is not taken as a rank. The inflection gives the intent away before the plain order. He studies the horror he thinks he has laid on the cat. Guenhwyvar goes rigid, still as the statue that summons it. He orders the kill, claims he is the master, and scolds the beast for forgetting that fact.
   information: The false concern and the kill order are the same errand. Drizzt is the companion in the speech. The cat's stillness is the measured reaction.
   emotional_change: Masoj's pleasure depends on the cat's horror. The cat goes from bored to rigid.
-  tension_change: A lie of protection becomes an explicit command to kill.
   state_change: Guenhwyvar is under a spoken order to find Drizzt and kill him.
   related_beats:
   - references/homeland/design/beats/ch26-too-easy#2
@@ -60,14 +53,12 @@ beats:
   paragraph_start: 32
   paragraph_end: 32
   beat_type: pursuit
-  function: Let the command outlast the refusal.
   participants:
   - Guenhwyvar
   - Masoj Hun'ett
   action: Guenhwyvar resists for a long moment. A damaged phrase calls that hold a heroic act and is not repaired into a cleaner word. The magic's pull outweighs whatever instinct the panther has. Reluctance gives way to the hunt. The cat passes the enchanted statues and finds Drizzt's scent.
   information: The resistance is on the page. The broken wording around it is refused. The statues mark the tunnel mouth. The scent is found at once.
   emotional_change: Refusal thins into the appetite of the hunt.
-  tension_change: A moral pause becomes a chase.
   state_change: The panther is on Drizzt's trail under the kill command.
   related_beats:
   - references/homeland/design/beats/ch26-too-easy#3
@@ -77,14 +68,12 @@ beats:
   paragraph_start: 33
   paragraph_end: 35
   beat_type: loss
-  function: Park the second weapon on the rest of the house.
   participants:
   - Alton DeVir
   - Masoj Hun'ett
   action: Alton slumps behind the largest stalagmite mound, disappointed in the tactic. The cat will do the work, and he will not even see Drizzt die. He fingers the wand Matron SiNafay gave him when he set out after Masoj that night. It seems the wand will have no role in this death. He comforts himself that he will have ample use for it against the remainder of House Do'Urden.
   information: SiNafay armed him and sent him after Masoj. His disappointment is that the death will be unwitnessed by him. The wand's next target, in his mind, is the rest of the house.
   emotional_change: Eagerness sours into disappointment, then into a postponed satisfaction.
-  tension_change: This kill leaves his weapon idle and aims it onward.
   state_change: Alton remains hidden, armed, and unused against Drizzt.
   related_beats:
   - references/homeland/design/beats/ch26-too-easy#1

@@ -1,0 +1,69 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch29-the-sword-belt
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch29-the-sword-belt
+status: draft
+beats:
+- id: references/homeland/design/beats/ch29-the-sword-belt#1
+  order: 1
+  paragraph_start: 5
+  paragraph_end: 5
+  beat_type: arrival
+  function: Bring him through the dangerous day to his own gate.
+  participants:
+  - Drizzt Do'Urden
+  action: A thousand possibilities whirl and he pushes them aside so they will not dull him. Narbondel's light is general, the drow day is beginning, and the city is active. The narration sets the surface day as the safer time, when light exposes assassins, and sets the drow daytime, inside Menzoberranzan's eternal darkness, as more dangerous than the night. He rolls wide of the mushroom fence of the noblest houses, where House Hun'ett lies, meets no other adversary, and reaches the Do'Urden compound. He rushes the gate, passes surprised soldiers without a word of explanation, and shoves aside the guards below the balcony.
+  information: The surface comparison is his. No attack lands on the walk. The soldiers are surprised and uninformed. A hyphen splits the word for passing them, and the passage itself is clear.
+  emotional_change: Whirling possibilities are pushed down into alertness.
+  tension_change: The open city is the danger, and the compound is reached without a fight.
+  state_change: He is inside House Do'Urden, unexplained, past the balcony guards.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch29-the-sword-belt#2
+  order: 2
+  paragraph_start: 6
+  paragraph_end: 8
+  beat_type: reflection
+  function: Rehearse the leaving in front of a closed door.
+  participants:
+  - Drizzt Do'Urden
+  action: The house is strangely quiet for a battle he expected everyone to be up for. He gives the stillness little thought and goes straight to the training gym and Zaknafein's quarters. Outside the stone door he pauses, hand clenched on the handle, and tries the proposal he would make. He and Zaknafein would take the perilous trails of the Underdark, fight when they must, and escape the guilt of living under drow rule. He likes the thought and is no longer certain, standing there, that he can convince Zak. Zak could have left in any of the centuries of his life. When Drizzt asked why he remained, the heat drained from the weapon master's face. Drizzt asks himself whether they are trapped in the life Matron Malice and her cohorts offer. He grimaces the worries away. Zak is only a few steps off, and arguing with himself is useless.
+  information: The drained heat is the whole of Zak's remembered answer. The centuries are not numbered. The trapping question is Drizzt's and is not settled. Malice is named as the one who offers the life, and she is not in this room.
+  emotional_change: A liked escape cools at the door into uncertainty, then into a grimace that shelves it.
+  tension_change: The quiet house is set aside for a private argument, and the argument is refused.
+  state_change: He is still outside the gym door, decided only that he will not settle the plan alone.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch29-the-sword-belt#3
+  order: 3
+  paragraph_start: 9
+  paragraph_end: 12
+  beat_type: reveal
+  function: Show the room emptied of the man and not of his swords.
+  participants:
+  - Drizzt Do'Urden
+  action: The gym is as quiet as the rest of the house. He had not expected Zak to be there, and something more than his father is absent. The father's presence is gone. Each step toward the private door quickens into a run. He bursts in and is not surprised that the bed is empty. He reasons that Malice sent Zak out to search for him, damns the trouble he has caused, and turns to leave. The sword belt catches his eye and holds him. He recalls that Zak would never leave the room, even for duties inside the safety of the house, without his swords, and the lesson that the weapon is the most trusted companion and should be kept ever at one's side.
+  information: The words after the gym's quiet are the damaged "Tho quiet," not restored. The absence of the presence is the intact claim. A stray period joins the burst to the knock he does not give. The bed is empty. The search story is his reasoning, not a report.
+  emotional_change: Ordinary quiet becomes wrongness, then a run, then the catch of the belt.
+  tension_change: An expected absence becomes evidence that the leaving was not Zak's kind.
+  state_change: He is in the private room. The bed is empty. The sword belt is still there.
+  related_beats:
+  - references/homeland/design/beats/ch29-the-sword-belt#2
+  confidence: inferred
+- id: references/homeland/design/beats/ch29-the-sword-belt#4
+  order: 4
+  paragraph_start: 13
+  paragraph_end: 17
+  beat_type: recognition
+  function: Retire the attack story and take the pouch.
+  participants:
+  - Drizzt Do'Urden
+  action: He whispers a guess that House Hun'ett attacked by magic in the night while he fought Alton and Masoj. The soldiers would have known if that had happened. He inspects the belt. There is no blood, and the clasp is neatly unbuckled. No enemy tore it away. The pouch beside it is intact. He asks aloud what, then. He puts the belt back beside the bed, slings the pouch across his neck, and does not know where to go. Before he is through the door he realizes he has to see the rest of the family, and that the riddle about Zak might become clearer there.
+  information: The calm of the compound is the split word "se. rene," not rejoined. The soldiers' knowledge, the clean clasp, and the lack of blood are intact. The pouch's contents are not shown. Alton and Masoj are the fight he places in the same night.
+  emotional_change: A whispered alarm fails. The question becomes naked, then turns into a next errand.
+  tension_change: An outside attack is retired, and the riddle moves inside the house.
+  state_change: The belt is back by the bed. The pouch is on Drizzt. He is going to the family.
+  related_beats:
+  - references/homeland/design/beats/ch29-the-sword-belt#3
+  confidence: inferred

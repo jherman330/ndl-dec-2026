@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch24-it-is-our-way
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 98
   paragraph_end: 104
   beat_type: reveal
-  function: Let the whip correct Rizzen's children in Drizzt's hearing.
   participants:
   - Drizzt Do'Urden
   - Briza Do'Urden
@@ -18,7 +16,6 @@ beats:
   action: A whip pulls Drizzt out of his thoughts. He hears Rizzen claim to be patron, and Briza answer that the title is of no consequence. He slips to the corner of the next intersection and peeks. Rizzen is unarmed. Briza holds the snake-headed whip. She laughs that patron is meaningless. He is a male lending seed to the matron, and of no more importance. He says he has sired four. She corrects him to three with a snap of the whip. The correction spells a daughter Viema and calls that daughter Zaknafein's. It says Nalfein is dead, leaving only two, one of them female and above Rizzen, and only Dinin truly under his rank. The count is left as spoken. Drizzt sinks back against the wall and looks down the empty corridor. He had always suspected Rizzen was not his true father. The male never paid him mind, never scolded or praised him, never offered advice or training. To hear Briza say it, and to hear Rizzen not deny it, is the landing.
   information: Viema is the spelling in the parentage sentence and is not rewritten. The sentence does not name Drizzt. His suspicion that Rizzen is not his father is his own, confirmed for him by the non-denial.
   emotional_change: Curiosity at a whip becomes the private shock of a suspicion spoken.
-  tension_change: A domestic sneer becomes news about his blood.
   state_change: Drizzt has heard Rizzen contradicted and has taken it as his own case. He is still hidden.
   related_beats: []
   confidence: inferred
@@ -27,7 +24,6 @@ beats:
   paragraph_start: 105
   paragraph_end: 108
   beat_type: exposition
-  function: State daughter-succession as the ordinary future of the throne.
   participants:
   - Drizzt Do'Urden
   - Briza Do'Urden
@@ -35,7 +31,6 @@ beats:
   action: Rizzen fumbles for a retort and asks whether Malice knows her eldest daughter seeks the title. Briza laughs that every eldest daughter does, and that Malice would be a fool to suspect otherwise. She says Malice is no fool, and neither is she. She will get the title when Malice is weak with age. Malice knows and accepts it. The closing mark on that claim is damaged. Rizzen asks if she admits she will kill Malice. Briza says if not herself, then Vierna, and if not Vierna, then Maya. It is their way. It is the word of Lloth. Rage burns in Drizzt. He remains silent at the corner.
   information: The succession list that uses the spelling Vierna is Briza, then Vierna, then Maya. Age is the method she claims. The closing quotes are damaged and the claims are taken from the tagged speech.
   emotional_change: His shock at parentage flares into rage he does not spend.
-  tension_change: A private correction becomes an open plan for the matron's death.
   state_change: Drizzt knows the daughters' account of how the throne moves, and he has not moved.
   related_beats:
   - references/homeland/design/beats/ch24-it-is-our-way#1
@@ -45,7 +40,6 @@ beats:
   paragraph_start: 109
   paragraph_end: 112
   beat_type: reflection
-  function: Find the void under the urge to stop the whip.
   participants:
   - Drizzt Do'Urden
   - Briza Do'Urden
@@ -53,7 +47,6 @@ beats:
   action: Rizzen snarls that Briza will not wait for age to steal the power, not when a dagger will expedite the transfer, and that she hungers for the throne. His next words become an indecipherable scream as the six-headed whip works again and again. Drizzt wants to rush out and cut them both down, and he cannot. He reads Briza as doing what she was taught, following Lloth in asserting dominance. He believes she will not kill Rizzen. Then he asks himself what happens if the frenzy carries her over. In the empty void beginning to grow in his heart, he wonders if he would even care.
   information: The whip is six-headed in this passage. Rizzen's answer is lost in the scream. Drizzt's belief that she will stop short of killing is his, and the doubt about his own caring is the new fact.
   emotional_change: Rage drains toward a void and a question about indifference.
-  tension_change: A beating he might stop becomes a beating he may not care to stop.
   state_change: He is still at the corner. The will to intervene has been questioned from inside.
   related_beats:
   - references/homeland/design/beats/ch24-it-is-our-way#2

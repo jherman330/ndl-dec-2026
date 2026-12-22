@@ -1,0 +1,57 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch15-panther-claws
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch15-panther-claws
+status: draft
+beats:
+- id: references/homeland/design/beats/ch15-panther-claws#1
+  order: 1
+  paragraph_start: 57
+  paragraph_end: 64
+  beat_type: alliance
+  function: Trade silence for the war's pretext, with nothing else paid.
+  participants:
+  - Masoj Hun'ett
+  - Alton DeVir
+  action: Masoj says SiNafay would not understand. Alton assumes he will tell her and hardly cares, he is so frustrated at the miss. Masoj says she need not know. Alton smiles on the disfigured face and asks what a master can still do for a student whose tenure is ending. Masoj wants nothing from him. Alton refuses a debt following his paths and wants the incident done. The broken word is paraphrased. Masoj says it is done. Alton is unconvinced. Masoj asks what he would gain by telling. She would likely kill Alton, and the war with House Do'Urden would have no basis. Alton is the link that justifies the attack. Masoj wants the battle and will not risk it for the pleasure of Alton's demise.
+  information: The silence is not a favor for sale. The war's excuse is Alton's continued life. Drizzt is not present.
+  emotional_change: Alton's careless frustration becomes wary bargaining, then a somber admission.
+  tension_change: A report that could kill a master becomes a shared interest in keeping him.
+  state_change: SiNafay will not hear of the bolts from Masoj. The incident is closed between them.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch15-panther-claws#2
+  order: 2
+  paragraph_start: 65
+  paragraph_end: 75
+  beat_type: reveal
+  function: Name the hatred as something other than the house.
+  participants:
+  - Alton DeVir
+  - Masoj Hun'ett
+  action: Alton admits he had not planned the kill. He summoned Drizzt to watch and savor, and the sight of an unprotected Do'Urden broke that. Masoj says he has had the same feelings toward that one. Not toward the house. He has watched nearly a decade, the movements and the attitudes, and likes them less after six months beside him than before. No ambition, and nine years of the grand melee, unprecedented. A strong grasp of magic, enough to have been a powerful wizard. Masoj clenches on the ease and the lack of sacrifice, the gains without scars. Alton says the gift is real and the training, by all accounts, is as hard as any. Masoj says that is not the problem. The narration supplies what he cannot recognize, because he has not seen it in a drow and it is foreign to his own makeup. What bothers him and others is that Drizzt excels at the skills drow treasure and has not given up his passion in return. He has not paid the price the other children were made to sacrifice before the Academy. After fruitless minutes Masoj says it is not important. He will learn more in time.
+  information: The nine-year melee and the magical aptitude are Masoj's claims. The passion and the unpaid price are the narration explaining the irritation he cannot name. They are not Drizzt's self-description.
+  emotional_change: A shared hunger to kill narrows into Masoj's frustration at a trait without a word.
+  tension_change: The missed murder becomes a standing personal grievance.
+  state_change: Masoj's target is the person, not House Do'Urden. The trait is stated and deferred.
+  related_beats:
+  - references/homeland/design/beats/ch15-panther-claws#1
+  confidence: observed
+- id: references/homeland/design/beats/ch15-panther-claws#3
+  order: 3
+  paragraph_start: 76
+  paragraph_end: 83
+  beat_type: setup
+  function: Place them on the same future patrol through the cat.
+  participants:
+  - Masoj Hun'ett
+  - Alton DeVir
+  action: Alton thought the tutelage finished. Arach-Tinilith's last six months are inaccessible. Masoj says they graduate together and will share indenture in the patrols. Alton notes that dozens of groups may never meet. Masoj has already arranged the same group and produces the onyx figurine. Alton calls it a mutual agreement and smiles. Masoj chuckles that Drizzt has become quite fond of the pet. Alton warns him to watch his back for scimitars. Masoj laughs that Do'Urden should watch his for panther claws.
+  information: The posting is fixed before Drizzt asks for it. The fondness is the reason Masoj expects him to accept.
+  emotional_change: The unnamed irritation settles into a practical joke that is a threat.
+  tension_change: A separation of six months is already bridged.
+  state_change: They are assigned, in Masoj's account, to one patrol. The cat is the bait.
+  related_beats:
+  - references/homeland/design/beats/ch15-panther-claws#2
+  confidence: observed

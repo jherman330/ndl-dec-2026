@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/cleanup-of-house-devir
 type: beats
 work: references/homeland/work
@@ -10,13 +9,11 @@ beats:
   paragraph_start: 76
   paragraph_end: 77
   beat_type: exposition
-  function: Turn victory into evidence removal.
   participants:
   - Zaknafein
   action: He walks through while clerics heal their own and animate the rest. The zombie line lengthens. He shudders and turns away.
   information: The tenth house has taken the fourth. Bodies must leave the scene. Some will be raised and put back to work.
   emotional_change: The chapel's pleasure is gone.
-  tension_change: Battle noise fades into a procession he hates.
   state_change: The dead are being made to walk.
   related_beats: []
   confidence: observed
@@ -25,13 +22,11 @@ beats:
   paragraph_start: 78
   paragraph_end: 80
   beat_type: loss
-  function: Spend the noble children as the last legal requirement.
   participants:
   - Zaknafein
   action: A cleric's detection spell finds a cubby. Soldiers tear it open and kill the children. Zak runs.
   information: They are nobles, so they cannot be taken alive.
   emotional_change: Distaste becomes flight.
-  tension_change: The screams hold him, then he is past them.
   state_change: Those children are dead. He is running.
   related_beats: []
   confidence: observed
@@ -40,7 +35,6 @@ beats:
   paragraph_start: 81
   paragraph_end: 83
   beat_type: reveal
-  function: Put the murder in front of the one man likely to doubt it.
   participants:
   - Zaknafein
   - Rizzen
@@ -48,7 +42,6 @@ beats:
   action: Rizzen reports Nalfein's death. Zak looks at Dinin. Dinin says he killed the DeVir who did it, and he smiles.
   information: Zak remembers that the brothers were behind their own lines, and that most surviving DeVir soldiers had already switched sides.
   emotional_change: Flight becomes suspicion.
-  tension_change: A family announcement becomes an unbelievable alibi.
   state_change: Zak does not believe Dinin. He does not accuse him.
   related_beats:
   - references/homeland/design/beats/cleanup-of-house-devir#2
@@ -58,14 +51,12 @@ beats:
   paragraph_start: 84
   paragraph_end: 85
   beat_type: departure
-  function: Refuse the praise and the patron.
   participants:
   - Zaknafein
   - Rizzen
   action: Rizzen praises the prayer room. Zak glares and leaves the darkness.
   information: Rizzen is one patron in a line. Malice can return him to the common ranks or kill him. Zak owes him no respect.
   emotional_change: Suspicion widens into contempt.
-  tension_change: The conversation is closed by walking away.
   state_change: Zak is outside the blot.
   related_beats: []
   confidence: observed

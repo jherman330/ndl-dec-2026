@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch29-never-again
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 1
   paragraph_end: 2
   beat_type: reflection
-  function: Set the guilt beside the necessity.
   participants:
   - Drizzt Do'Urden
   - Masoj Hun'ett
   action: Drizzt walks back around the stalagmite to Masoj's body. He had no choice, because Masoj drew the battle lines, and the fact does little to dispel the guilt of having killed another drow, one of his own people. He asks whether he is trapped, as Zaknafein has been trapped for so many years, in a cycle of violence that will know no end.
   information: The necessity is his grant to himself. Zak's cycle is the comparison he reaches for. The years are "so very many," not a number. The question is not answered in these paragraphs.
   emotional_change: A settled necessity fails to lift the guilt.
-  tension_change: The finished kill opens a life of further kills.
   state_change: He is standing over Masoj's corpse and measuring himself against Zaknafein's cycle.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 3
   paragraph_end: 3
   beat_type: decision
-  function: Speak the refusal to the man it did not save.
   participants:
   - Drizzt Do'Urden
   - Masoj Hun'ett
   action: He vows to the corpse that never again will he kill a drow elf.
   information: The vow is spoken to Masoj's body. It names drow elves, not every killing.
   emotional_change: The question hardens into a promise.
-  tension_change: A private guilt becomes a rule.
   state_change: The vow is spoken. Nothing in the scene has tested it yet.
   related_beats:
   - references/homeland/design/beats/ch29-never-again#1
@@ -43,13 +38,11 @@ beats:
   paragraph_start: 4
   paragraph_end: 4
   beat_type: recognition
-  function: Price the vow as unsurvivable in the city.
   participants:
   - Drizzt Do'Urden
   action: He turns away, disgusted. As soon as he looks back at the silent, sinister mounds, he knows he will not survive long in Menzoberranzan if he holds to the promise.
   information: The phrase beside the mounds is the damaged "vast draw city." It is not read as a repaired word. The survival judgment and the name Menzoberranzan are intact in the same sentence.
   emotional_change: The vow's cleanliness sours into disgust and a short expectation of life.
-  tension_change: A moral decision becomes a death sentence he expects the city to carry out.
   state_change: He is bound to a promise he believes will kill him if he stays.
   related_beats:
   - references/homeland/design/beats/ch29-never-again#2

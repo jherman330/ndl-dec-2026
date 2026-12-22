@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch25-i-kill-drow
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 53
   paragraph_end: 58
   beat_type: reveal
-  function: Rename enjoyment as the killing of drow.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: Zak echoes enjoy. Drizzt grimaces the question of pleasure. Zak corrects it to satisfaction. He kills. Yes, he kills. Drizzt says he teaches others to kill. Zak roars that it is to kill drow, and he is back in Drizzt's face, weapons up, waiting for the next move. The words tangle Drizzt. He does not know who this drow is.
   information: Pleasure is refused. Satisfaction and the killing of drow are the terms he offers. The teaching charge is Drizzt's.
   emotional_change: A killing question stalls in confusion about the man.
-  tension_change: The pause after the kicks becomes a definition.
   state_change: Zak has named his killings as drow killings and is waiting.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 59
   paragraph_end: 63
   beat_type: recognition
-  function: Offer service and hatred of the life as the reason, then lose the reason to the children's screams.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: Zak cries that Malice would not let him live if he did not serve her evil designs. Drizzt does not understand. Zak says she hates him, despises him for what he knows. Drizzt cocks his head. Zak yells, asking if he is blind to the evil around him or consumed as all of them are consumed, in the murderous frenzy they call life. Drizzt retorts that the frenzy holds Zak, with little conviction. If Zak kills because he hates what the drow have become, the most Drizzt can blame him for is cowardice. Zak says no frenzy holds him. He lives as best he can. The next clause is missing the pronoun that would carry it, and a later pair of refusals names a world that is not his own and not his heart. The gaps are not filled. The lament and the droop of his head strike a familiar chord. He kills drow to serve Matron Malice and to placate the rage in his soul. When he hears the children scream, the sentence breaks into an ellipsis, his gaze snaps up, and he rushes in with the fury returned tenfold.
   information: Malice's hatred is for what Zak knows. The damaged lament is not rewritten into a clean credo. The children's screams are the trigger that ends the explanation.
   emotional_change: Drizzt's blame softens toward a charge of cowardice, then the familiar chord is cut by fury.
-  tension_change: A confession of entrapment lunges back into attack.
   state_change: The reason has been spoken, and the body has refused to stay with it.
   related_beats:
   - references/homeland/design/beats/ch25-i-kill-drow#1
@@ -43,7 +38,6 @@ beats:
   paragraph_start: 64
   paragraph_end: 69
   beat_type: reveal
-  function: Buy the child's survival at the sword point.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
@@ -51,7 +45,6 @@ beats:
   action: Drizzt tries to get the scimitars up. Zak knocks one across the room, drives the other aside, and pins him to a wall. The tip draws a droplet of blood from the throat. Drizzt gasps that the child lives and swears he did not kill the elven child. Zak relaxes a bit and still holds him, sword to throat. He starts a line, Dinin said, and it breaks off. The line is not completed. Drizzt answers frantically that Dinin was mistaken, fooled by him. He knocked the child down only to spare her, and covered her with the blood of her murdered mother to mask his own cowardice. Zak leaps back, overwhelmed. Drizzt says he killed no elves that day. The only times he desired to kill were his own companions.
   information: Dinin is the source Zak was about to cite, and the citation is cut off. The mother's murder and the blood used as cover are Drizzt's account. The desired victims that day were his companions.
   emotional_change: The gasp of a pinned man becomes Zak's overwhelm.
-  tension_change: A killing hold breaks into a leap backward.
   state_change: The child is declared alive. Zak is no longer on him. One scimitar is still across the room.
   related_beats:
   - references/homeland/design/beats/ch25-i-kill-drow#2

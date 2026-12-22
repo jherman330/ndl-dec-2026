@@ -14,14 +14,15 @@ source_spans:
   paragraph_start: 86
   paragraph_end: 90
 word_count: 202
-description: The edge and the mercy are the same demand. He laments the decade, hears the lament fail, and keeps the stroke that the lament was asking him to have spent already.
-narrative_intent: Commit the weapon master to the mercy he calls a decade late.
 pov: Zaknafein Do'Urden
-scene_objective: Finish the edge and close the lament so the sword will not be stayed.
-reader_knowledge:
+transition: The choice is closed in an empty room, and the next chapter receives a weapon master who has already refused to stay the sword.
+beats_id: references/homeland/design/beats/ch21-a-clean-blow
+summary: The edge and the mercy are the same demand. He laments the decade, hears the lament fail, and keeps the stroke that the lament was asking him to have spent already.
+literary_intent: Commit the weapon master to the mercy he calls a decade late.
+reader_learning:
 - Zak runs the whetstone and hardly hears it. The edge must have no jags or burrs, and the deed no malice or anger. A clean blow would clear the demons of his failures and return him to the sanctuary of his chambers. He dates the missed act at a decade.
 - The lament for the strength he lacked, and for the pain the Academy gave the boy, rings hollow in an empty room. He has already decided Drizzt is past reason, a drow warrior in every wicked sense of the title. If he wants any pretense of value in his existence, he cannot stay the sword. He has to kill Drizzt.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/was-the-mercy-for-himself
   text: Was the mercy he skipped for Drizzt, or for himself?
   state: partially_answered
@@ -40,12 +41,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/is-a-clean-blow-still-mercy
   text: Is a blow without anger still the mercy he is calling it, once the lie about the child is in the room?
   state: introduced
-reader_emotion: Grief that has already agreed with the stone.
-reader_emotion_entering: Grief.
-reader_emotion_leaving: Resolve.
-reader_emotion_transition: Grief for the decade he missed agrees with the stone, and the reader leaves in the resolve of a sword that will not be stayed.
-transition: The choice is closed in an empty room, and the next chapter receives a weapon master who has already refused to stay the sword.
-beats_id: references/homeland/design/beats/ch21-a-clean-blow
+observed:
+  reader_emotion: Grief that has already agreed with the stone.
+  reader_emotion_entering: Grief.
+  reader_emotion_leaving: Resolve.
+  reader_emotion_transition: Grief for the decade he missed agrees with the stone, and the reader leaves in the resolve of a sword that will not be stayed.
 ---
 
 The edge and the mercy are the same demand. He laments the decade, hears the lament fail, and keeps the stroke that the lament was asking him to have spent already.

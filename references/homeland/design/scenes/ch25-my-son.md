@@ -14,16 +14,17 @@ source_spans:
   paragraph_start: 77
   paragraph_end: 82
 word_count: 126
-description: The confession hits harder than the boot. The swords go to the ends of the room, and the hold that follows is the admission Drizzt almost cannot stay upright under.
-narrative_intent: Turn the weapon master from executioner into the father who thinks the Academy failed to kill this one.
 pov: alternating between Zaknafein Do'Urden and Drizzt Do'Urden
-scene_objective: Have Zak claim Drizzt as his son after the child is declared alive.
-reader_knowledge:
+transition: The admission leaves one question standing between them at arm's length. Why he stayed.
+beats_id: references/homeland/design/beats/ch25-my-son
+summary: The confession hits harder than the boot. The swords go to the ends of the room, and the hold that follows is the admission Drizzt almost cannot stay upright under.
+literary_intent: Turn the weapon master from executioner into the father who thinks the Academy failed to kill this one.
+reader_learning:
 - The words hit Zaknafein harder than Drizzt's boot. The return is to the gym. The words in reach of him are Drizzt's confession that the child lived and that the only desire to kill that day was for his companions. The matrons' sentence in the previous room is not given to him.
 - He throws his swords to the ends of the room and buries Drizzt in a hug so intense that it takes a long moment to recognize. A line break splits the word for his tears. He says Drizzt has survived, survived the Academy, where all the others died.
 - Drizzt returns the embrace tentatively and still does not guess the depth of the elation.
 - Zak says my son. Drizzt nearly faints, overwhelmed by the admission of what he always suspected, and by the knowledge that he is not the only one in his dark world angered by the ways of the drow. He is not alone.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/does-the-viema-correction-reach-drizzt
   text: Does the correction that spells a daughter Viema also reach Drizzt, or only the child it names?
   state: resolved
@@ -48,12 +49,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/how-long-has-zak-known
   text: How long has Zak known the suspicion Drizzt only now hears confirmed?
   state: introduced
-reader_emotion: Relief so sudden it feels like a fall, shared with a man the last scene has already condemned.
-reader_emotion_entering: Shock.
-reader_emotion_leaving: Relief.
-reader_emotion_transition: The reader begins in shock at words that hit harder than the boot and leaves in a relief that feels like a fall.
-transition: The admission leaves one question standing between them at arm's length. Why he stayed.
-beats_id: references/homeland/design/beats/ch25-my-son
+observed:
+  reader_emotion: Relief so sudden it feels like a fall, shared with a man the last scene has already condemned.
+  reader_emotion_entering: Shock.
+  reader_emotion_leaving: Relief.
+  reader_emotion_transition: The reader begins in shock at words that hit harder than the boot and leaves in a relief that feels like a fall.
 ---
 
 The confession hits harder than the boot. The swords go to the ends of the room, and the hold that follows is the admission Drizzt almost cannot stay upright under.

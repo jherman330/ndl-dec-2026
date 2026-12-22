@@ -14,16 +14,17 @@ source_spans:
   paragraph_start: 22
   paragraph_end: 40
 word_count: 569
-description: The handmaiden supplies the secret, and the matron supplies the name. The city is still applauding the raid she has just scheduled as the reason to strike.
-narrative_intent: Set the first strike on Drizzt while Lloth's displeasure is still a secret from his mother.
 pov: Masoj Hun'ett and Matron SiNafay Hun'ett
-scene_objective: Name Drizzt as the first death, fence Dinin as a circumstance, and leave the method unsaid.
-reader_knowledge:
+transition: He is left hoping for a chance, and the next scene returns to the son on that clock, still walking the glade through the halls.
+beats_id: references/homeland/design/beats/ch21-within-ten-days
+summary: The handmaiden supplies the secret, and the matron supplies the name. The city is still applauding the raid she has just scheduled as the reason to strike.
+literary_intent: Set the first strike on Drizzt while Lloth's displeasure is still a secret from his mother.
+reader_learning:
 - Alton is ordered out of his own room. SiNafay's news is glee. House Do'Urden has lost the Spider Queen's favor. A handmaiden told her. She does not know the details and guesses at a son. The city is still praising the raid. Malice will not be told soon, because Lloth already knows the attack is planned.
 - The first strike falls within ten cycles of Narbondel. Drizzt, the favored son, must die within ten days. Both clocks are spoken. The full battle follows before Do'Urden can link the loss to Hun'ett.
 - Dinin, former master of Melee-Magthere, is rarely far from Drizzt. He may be killed only if he gets in the way. Masoj's eagerness for that second death draws an open threat.
 - After she is gone he repeats the death. He already knows how he wants to do it, and he does not say how. He hopes the chance comes soon.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/is-lloth-content
   text: Is Lloth content, or has the house only decided that she is?
   state: partially_answered
@@ -45,12 +46,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/will-the-ten-days-run-out
   text: Will the ten days run out before Malice learns the favor is gone?
   state: introduced
-reader_emotion: The city's applause and the secret clock share the room, and the pleasure belongs to the wrong house.
-reader_emotion_entering: Suspense.
-reader_emotion_leaving: Dread.
-reader_emotion_transition: Suspense at her glee becomes dread when the city's applause and a ten-day clock share the room, and the pleasure belongs to the wrong house.
-transition: He is left hoping for a chance, and the next scene returns to the son on that clock, still walking the glade through the halls.
-beats_id: references/homeland/design/beats/ch21-within-ten-days
+observed:
+  reader_emotion: The city's applause and the secret clock share the room, and the pleasure belongs to the wrong house.
+  reader_emotion_entering: Suspense.
+  reader_emotion_leaving: Dread.
+  reader_emotion_transition: Suspense at her glee becomes dread when the city's applause and a ten-day clock share the room, and the pleasure belongs to the wrong house.
 ---
 
 The handmaiden supplies the secret, and the matron supplies the name. The city is still applauding the raid she has just scheduled as the reason to strike.

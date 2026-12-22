@@ -6,7 +6,7 @@ status: draft
 text: What is this presence?
 world_truth: The presence is the primordial dragon. The page does not name him.
 events:
-  - scene_id: domain/anvernish/book1/scenes/cold-open
+  - scene_id: domain/anvernish/book1/scenes/000-cold-open
     state: introduced
 ---
 

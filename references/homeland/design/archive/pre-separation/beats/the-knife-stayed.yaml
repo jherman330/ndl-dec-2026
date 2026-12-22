@@ -1,0 +1,72 @@
+# Beats for one scene.
+id: references/homeland/design/beats/the-knife-stayed
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/the-knife-stayed
+status: draft
+beats:
+- id: references/homeland/design/beats/the-knife-stayed#1
+  order: 1
+  paragraph_start: 62
+  paragraph_end: 63
+  beat_type: reveal
+  function: Give the child the name the ritual demanded.
+  participants:
+  - Matron Malice Do'Urden
+  - Drizzt Do'Urden
+  action: Malice names him Drizzt.
+  information: The name arrives before she understands Briza's urgency.
+  emotional_change: Incoherence flickers into a word.
+  tension_change: The legal block is removed. The knife can fall.
+  state_change: The child has a name.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/the-knife-stayed#2
+  order: 2
+  paragraph_start: 64
+  paragraph_end: 70
+  beat_type: reversal
+  function: Let the meld bring the murder into the chapel.
+  participants:
+  - Maya Do'Urden
+  - Briza Do'Urden
+  - Vierna Do'Urden
+  action: Maya says Nalfein is dead and the baby is no longer the third living son. Vierna has felt Dinin's elation and keeps a finger to her lips. Briza argues that a battlefield death is not a sacrifice.
+  information: The meld's break means death. Vierna's guess is not spoken aloud.
+  emotional_change: Ritual certainty splits into doubt, suspicion, and insistence.
+  tension_change: The falling knife becomes a theological argument.
+  state_change: The chapel knows Nalfein is dead. Dinin is not accused.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/the-knife-stayed#3
+  order: 3
+  paragraph_start: 71
+  paragraph_end: 73
+  beat_type: decision
+  function: Let the matron overrule the priestess.
+  participants:
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  action: Briza starts again. Malice commands her to stop, declares Lloth content, and welcomes the boy. Briza calls him just a male and walks away.
+  information: Malice is propped up and clear enough to command.
+  emotional_change: Briza's hunger sours into disgust. Malice is grimly pleased.
+  tension_change: The death stroke is canceled.
+  state_change: Drizzt is accepted into the house.
+  related_beats:
+  - references/homeland/design/beats/the-knife-stayed#2
+  confidence: observed
+- id: references/homeland/design/beats/the-knife-stayed#4
+  order: 4
+  paragraph_start: 74
+  paragraph_end: 75
+  beat_type: reflection
+  function: Put a life span under the reprieve.
+  participants:
+  - Matron Malice Do'Urden
+  action: She jokes about doing better next time, doubts there will be one, and sleeps.
+  information: She is near five hundred. Briza was born when Malice was one hundred. Five other children followed in almost four centuries. Drizzt was a surprise.
+  emotional_change: Command softens into exhaustion and ambition.
+  tension_change: The chapel crisis ends.
+  state_change: Malice is asleep. The boy is alive.
+  related_beats: []
+  confidence: observed

@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch17-so-i-am-home
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 1
   paragraph_end: 8
   beat_type: arrival
-  function: Set the return against the lair and the sisters' nerves.
   participants:
   - Drizzt Do'Urden
   - Briza Do'Urden
@@ -18,7 +16,6 @@ beats:
   action: He suspects Malice whispered the indiscretion smooth, or that the ceremony simply forgot he left. Soldiers stare. Under the balcony he calls it home and asks himself what that means. After the lair he may never see it as home. He will not be late. The lateness is damaged on the page and paraphrased. Briza says it is good he is home. The entryway is as unfamiliar as his first Academy day. The decade is damaged and paraphrased as ten years, not long in a drow life and still a separation. Maya greets the prince, cites the honors, and chuckles that she is glad he did not become drider food. His glare takes her smile. The sisters know Vierna's punishment and Malice's scolding. Their hands go to the snake whips.
   information: Highest honors stand. The drider is known to Maya as a fate he avoided. The house's welcome is armed.
   emotional_change: A flat arrival tightens into their fear of him and his refusal of the joke.
-  tension_change: A gate becomes a corridor where the priestesses are ready to strike.
   state_change: He is inside, on time, and already measured as dangerous.
   related_beats: []
   confidence: inferred
@@ -27,13 +24,11 @@ beats:
   paragraph_start: 9
   paragraph_end: 11
   beat_type: reflection
-  function: Aim his real dread at Zak rather than at the women.
   participants:
   - Drizzt Do'Urden
   action: Malice and the sisters are not the steps he is measuring. He knows how to keep his mother appeased. Zaknafein is the kin who pretended to be what he was not, and the one who brings both confusion and anger. He checks every side passage on the way to the chapel. Maya asks how long until patrol. Two days. His eyes keep moving. At the anteroom door, Zak is still absent. He may be inside with Malice.
   information: The patrol date is two days. The pretender is his conclusion about Zak, carried from the birth-night telling and not reargued here.
   emotional_change: Managed caution toward the women, and a sharper dread of the mentor.
-  tension_change: A social return grows a private search of the shadows.
   state_change: He expects Zak at the meeting and has not found him yet.
   related_beats:
   - references/homeland/design/beats/ch17-so-i-am-home#1
@@ -43,7 +38,6 @@ beats:
   paragraph_start: 12
   paragraph_end: 19
   beat_type: decision
-  function: Let a bowed ambiguity pass as obedience.
   participants:
   - Briza Do'Urden
   - Maya Do'Urden
@@ -51,7 +45,6 @@ beats:
   action: Briza, suddenly cold, says they know the indiscretions as her hand hits the latch. The tag is damaged and the line is hers. He expects the explosion. Maya asks why he could not enjoy the ceremony and says the mistresses were too busy to note him. Shame would have hit the whole house. Briza adds that he might have put Malice in Lloth's disfavor. His best private answer is that such disfavor would be the best thing he could do for her, and he kills the thought because Briza reads minds. Maya hopes he did not. One of the two, in an untagged line, says the tides of war hang thick. He bows and says he has learned his place, asks forgiveness, and promises the truth of the drow world is opening and he will not disappoint the house in such a way again. They are pleased. The ambiguity slips past. He does not press it. He goes through. Zak is not there. Briza shouts all praises to the Spider Queen after him.
   information: The war is asserted, not detailed. The ambiguity is the narrator's mark. The card does not translate it into a second speech. The disfavor thought is private and dismissed.
   emotional_change: Their concern relaxes into pleasure. His relief is that the mentor is absent and that the thought stayed uncaught.
-  tension_change: An accusation at the latch becomes a successful bow.
   state_change: The sisters have their compliance. He is in the anteroom without Zak. The praise is behind him, unanswered in this stretch.
   related_beats:
   - references/homeland/design/beats/ch17-so-i-am-home#2

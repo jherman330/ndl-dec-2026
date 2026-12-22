@@ -1,0 +1,60 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch15-guenhwyvar
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch15-guenhwyvar
+status: draft
+beats:
+- id: references/homeland/design/beats/ch15-guenhwyvar#1
+  order: 1
+  paragraph_start: 19
+  paragraph_end: 36
+  beat_type: confrontation
+  function: Turn a private lesson into an attempted killing.
+  participants:
+  - Alton DeVir
+  - Drizzt Do'Urden
+  action: Alton, unnamed to Drizzt except as the Faceless One, praises the progress and asks how the warrior perceives magic. Drizzt says the art is beyond him and the sword is his talent, in a line whose lower-case letter is left as tact rather than a second meaning. Alton snarls that weapons might not beat magical power, then bites the sneer down. Drizzt says each has its place and the individuals decide. Alton cites the first rank, year after year, and the masters of Melee-Magthere. Drizzt is embarrassed and curious that Sorcere knows him so well. Alton asks if he could stand against a master. Before the answer, the Faceless One looses lightning. Drizzt dives before the wand discharges. The bolt ruins the door and the next room. He comes up with scimitars out, unsure of the intent. Alton taunts about dodging and about mind spells. Drizzt warns that the blades are not practice. A second bolt drives him back. Alton asks if it seems like practice, asks if Drizzt knows who he is, and decides the revenge will not wait on SiNafay. He is about to reveal the truth.
+  information: Drizzt does not receive the name DeVir or the motive. The first-in-class claim is Alton's report of what he has heard. The damaged letter in the sword sentence is not a different claim.
+  emotional_change: Courtesy and embarrassment become alarm.
+  tension_change: An interview becomes two real bolts and a confession that does not arrive.
+  state_change: Alton has broken the order. Drizzt is armed and unhit. The truth is still unsaid.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch15-guenhwyvar#2
+  order: 2
+  paragraph_start: 37
+  paragraph_end: 52
+  beat_type: reversal
+  function: Stop the reveal with the panther and a lesson that is a lie.
+  participants:
+  - Guenhwyvar
+  - Masoj Hun'ett
+  - Alton DeVir
+  - Drizzt Do'Urden
+  action: A dark form knocks Alton flat and pins him. It is a huge black panther. Drizzt lowers his points, lost. Masoj calls Guenhwyvar off and enters. The cat pauses to consider Drizzt. He is caught by the muscles and the intelligence in the eyes and barely tracks Alton, who is unhurt, up, and upset. Masoj calls it his pet and sends the body back into the onyx statuette. Drizzt asks where such a companion comes from. Masoj says not to underestimate magic and then scowls at Alton. Drizzt finds it impossibly odd that a student attacked a master. Alton knows the price if he cannot get out. Masoj asks if the lesson was learned, and Alton hears the question aimed at himself too. Drizzt says he is not certain of the point. Masoj explains a display of magic's weakness, the intensity of casting, the vulnerability of an obsessed wizard, and looks at Alton on that word. Drizzt knows the lie and cannot find the motives. Masoj takes him to the practice hall to see more of the cat, the offer's damaged digit paraphrased. Alton, fearing SiNafay, tells them to go and says he is confident the lesson was learned, eyes on Masoj. Drizzt lets it go because he wants Guenhwyvar.
+  information: The panther obeys Masoj and can be dismissed into the figurine, back to its own plane. The lesson is a cover. Drizzt marks it as a lie and does not uncover the war or the name.
+  emotional_change: Combat readiness gives way to wonder, and the master's fury is left behind the lie.
+  tension_change: A killing is pinned, explained, and declined.
+  state_change: Alton is alive and exposed only to Masoj. Drizzt has chosen the cat over the question.
+  related_beats:
+  - references/homeland/design/beats/ch15-guenhwyvar#1
+  confidence: inferred
+- id: references/homeland/design/beats/ch15-guenhwyvar#3
+  order: 3
+  paragraph_start: 53
+  paragraph_end: 56
+  beat_type: gain
+  function: Let the hours with the cat replace the attack.
+  participants:
+  - Drizzt Do'Urden
+  - Masoj Hun'ett
+  - Guenhwyvar
+  action: In Masoj's room the figurine calls Guenhwyvar back. Drizzt does not speak of Alton again. He senses a strength and dignity that belie the enchantment, and he thinks the cat's movement could teach his own. They play and spar for hours. Masoj is grateful the cat can smooth what Alton did. By the end Drizzt has put the meeting far behind him. The word for the master in that sentence is damaged and paraphrased.
+  information: The cat can be recalled as well as dismissed. Drizzt's interest is craft and admiration, not ownership.
+  emotional_change: Suspicion drains into delight and study.
+  tension_change: The chamber's danger is set down on purpose.
+  state_change: Guenhwyvar and Drizzt have hours between them. The incident is buried for the fighter and not for the wizards.
+  related_beats:
+  - references/homeland/design/beats/ch15-guenhwyvar#2
+  confidence: inferred

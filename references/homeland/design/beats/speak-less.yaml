@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/speak-less
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 107
   paragraph_end: 109
   beat_type: reflection
-  function: Record the glance and the broken line.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: Zak says that speaking less will let the jaw heal faster. Drizzt looks at him with open vileness. Zak shakes his head and starts a sentence. The words in the file say that they have become. The predicate is not there.
   information: Nothing after that fragment is in the chapter. This beat does not supply it.
   emotional_change: A teacher's advice meets disgust. The rest is absent.
-  tension_change: The political scene is over. What remains is personal and cut off.
   state_change: The injury is acknowledged. The relationship's new name is not.
   related_beats: []
   confidence: observed

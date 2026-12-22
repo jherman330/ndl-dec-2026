@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/house-devir-is-no-more
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 32
   paragraph_end: 40
   beat_type: confrontation
-  function: Trap him and assign a ridiculous motive.
   participants:
   - the Faceless One
   - Alton DeVir
   action: Webbing pins Alton. The master rages about the door and the mirror, then says the kill is for the mirror.
   information: The mirror broke after the first attack. Alton knows the reason does not have to make sense.
   emotional_change: Terror under a spite that pretends to be the cause.
-  tension_change: The chase is replaced by helplessness.
   state_change: He is stuck. His face is barely clear of the web.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 41
   paragraph_end: 46
   beat_type: reveal
-  function: Deliver the massacre as mockery.
   participants:
   - the Faceless One
   - Alton DeVir
   action: Alton invokes Matron Ginafae and fourth house. The master laughs and says the house is nothing, and that Ginafae sees Lloth more clearly.
   information: Everyone is dead except Alton, who was left alive to hear it. That oversight will be corrected.
   emotional_change: Indignation collapses into horror. The master is pleased.
-  tension_change: A school quarrel becomes the end of a family.
   state_change: Alton knows he is the last.
   related_beats: []
   confidence: observed
@@ -42,14 +37,12 @@ beats:
   paragraph_start: 47
   paragraph_end: 51
   beat_type: reversal
-  function: Offer the name and take it back.
   participants:
   - the Faceless One
   - Alton DeVir
   action: Alton asks which house. The master agrees he should know, smiles, then refuses because of the mirror.
   information: The right to know is acknowledged and canceled in the same breath.
   emotional_change: A last hope of meaning is slapped down.
-  tension_change: The spell is coming with the secret intact.
   state_change: The attacker remains unnamed. The cast begins.
   related_beats:
   - references/homeland/design/beats/house-devir-is-no-more#2

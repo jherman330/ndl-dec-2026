@@ -1,0 +1,57 @@
+# Beats for one scene.
+id: references/homeland/design/beats/a-feint-within-a-feint
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/a-feint-within-a-feint
+status: draft
+beats:
+- id: references/homeland/design/beats/a-feint-within-a-feint#1
+  order: 1
+  paragraph_start: 73
+  paragraph_end: 80
+  beat_type: confrontation
+  function: Turn the beating into a mutual fight.
+  participants:
+  - Drizzt Do'Urden
+  - Zaknafein Do'Urden
+  action: Faerie fire makes him easy to see. He drops darkness over them both and scrambles out low, which is what saves him from the blades Zak sweeps at face height after levitating. Anger replaces confusion. A pirouette and a deceptive stab push Zak, then a series of short pokes drives him back into the dark, and a kick blasts the breath out of him. They exit the globe both outlined in fire. Zak settles into defense and lets the fury wear itself down, offering openings that are not there.
+  information: The low scramble is wise. Zak would have cut him apart otherwise. The hatred on the student's face sickens him. He decides the ugliness was required.
+  emotional_change: Pain becomes rage. Zak's feeling is sickness held inside a rhythm.
+  tension_change: A one-sided beating becomes a fight that can touch the master.
+  state_change: Both are marked by faerie fire. The globe is still on the floor.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/a-feint-within-a-feint#2
+  order: 2
+  paragraph_start: 81
+  paragraph_end: 88
+  beat_type: reversal
+  function: End it with a nest of feints.
+  participants:
+  - Zaknafein Do'Urden
+  - Drizzt Do'Urden
+  - Matron Malice Do'Urden
+  action: She watches and cannot deny the physical readiness. Zak still needs her kept from any long talk, because she would not approve of the attitudes. He sees a tiredness that is partly deception and gives the boy a twisted ankle and a wide right arm. The thrust comes. His left hand slaps that scimitar away. Drizzt's second ruse goes over the shoulder and high, because Zak is already on his knees and rising with a hilt into the face. Drizzt stands a moment, glossed and unblinking, then the remaining blade drops. Zak names a feint within a feint within a feint. Drizzt slumps, unconscious.
+  information: Malice has seen the body and not the opinions. The knockout is the end of the risk of speech.
+  emotional_change: Fury spends itself. The last look is a blank.
+  tension_change: The nested trick cancels the student's trick.
+  state_change: Drizzt is unconscious on the floor.
+  related_beats:
+  - references/homeland/design/beats/a-feint-within-a-feint#1
+  confidence: observed
+- id: references/homeland/design/beats/a-feint-within-a-feint#3
+  order: 3
+  paragraph_start: 89
+  paragraph_end: 90
+  beat_type: payoff
+  function: Take her verdict and refuse to share it.
+  participants:
+  - Matron Malice Do'Urden
+  - Zaknafein Do'Urden
+  action: She nods as he walks back and says the boy is ready for the Academy. His face turns sour. He does not answer.
+  information: The approval is for what she saw. His silence is the disagreement.
+  emotional_change: Her satisfaction, his sourness.
+  tension_change: The fight ends. The verdict stands without his voice.
+  state_change: Readiness has been declared by the matron.
+  related_beats: []
+  confidence: observed

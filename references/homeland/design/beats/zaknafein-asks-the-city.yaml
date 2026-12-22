@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/zaknafein-asks-the-city
 type: beats
 work: references/homeland/work
@@ -10,13 +9,11 @@ beats:
   paragraph_start: 86
   paragraph_end: 88
   beat_type: exposition
-  function: Count the profit of the raid.
   participants:
   - Zaknafein
   action: He watches patron, son, soldiers, clerics, and two dozen zombies leave. He understands the new recruits will pass every test.
   information: Almost all the fodder slaves died. Captured slaves replaced them twice over. Fifty or more common DeVir troops joined. They will be interrogated, renamed, and hidden until the fall is an old story. The source line is damaged around the number fifty.
   emotional_change: Amazement, without pride.
-  tension_change: The battle is departing.
   state_change: The army is on the road home. He is not in it.
   related_beats: []
   confidence: observed
@@ -25,13 +22,11 @@ beats:
   paragraph_start: 89
   paragraph_end: 90
   beat_type: reflection
-  function: Choose speech over the prudent silence.
   participants:
   - Zaknafein
   action: He sits alone in a dell and cannot keep the objection in.
   information: Witnesses may include the same drow who enjoyed watching DeVir fall. The plea is aimed past any god he knows.
   emotional_change: Containment breaks.
-  tension_change: A private pause becomes a risk.
   state_change: He is about to speak in the open quarter.
   related_beats: []
   confidence: observed
@@ -40,13 +35,11 @@ beats:
   paragraph_start: 91
   paragraph_end: 93
   beat_type: reveal
-  function: State the refusal as identity.
   participants:
   - Zaknafein
   action: He whispers the old disclaimer. The source text of the speech is corrupted, so the wording is not clean. The discernible claims are that he asks what place this is, that he wishes he could leave or stand against his kin, and that he is called Zaknafein Do'Urden and is not a drow by choice or by deed.
   information: He invites them to discover him and punish the shoulders already burdened by the city.
   emotional_change: The private rage becomes a confession.
-  tension_change: Saying it is the danger.
   state_change: The refusal has been spoken.
   related_beats:
   - references/homeland/design/beats/zaknafein-asks-the-city#2
@@ -56,13 +49,11 @@ beats:
   paragraph_start: 94
   paragraph_end: 95
   beat_type: confrontation
-  function: Address the city and receive nothing.
   participants:
   - Zaknafein
   action: He stands and yells, asking Menzoberranzan what hell it is. Nothing answers. He shakes off the last of the magical chill and pats the whip.
   information: The whip is the instrument that took a matron mother's tongue. That fact is his comfort.
   emotional_change: The plea ends in bleak satisfaction.
-  tension_change: The expected punishment does not come.
   state_change: He is unanswered and still armed.
   related_beats:
   - references/homeland/design/beats/zaknafein-asks-the-city#3

@@ -1,0 +1,85 @@
+# Beats for one scene.
+id: references/homeland/design/beats/zaknafein-drops-to-the-terrace
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/zaknafein-drops-to-the-terrace
+status: draft
+beats:
+- id: references/homeland/design/beats/zaknafein-drops-to-the-terrace#1
+  order: 1
+  paragraph_start: 21
+  paragraph_end: 23
+  beat_type: exposition
+  function: Show the battle turning from a vantage the fighters lack.
+  participants:
+  - Zaknafein
+  action: He watches Dinin's troops beaten at the doors, Nalfein's lightning and acid, then Do'Urden's strikes becoming faster and truer.
+  information: He can see through the darkness and hear through the silence. The fight is inside the pillars within minutes.
+  emotional_change: Comfortable watching becomes readiness.
+  tension_change: A bad start reverses into a blessed assault.
+  state_change: The battle has left the courtyards.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/zaknafein-drops-to-the-terrace#2
+  order: 2
+  paragraph_start: 24
+  paragraph_end: 27
+  beat_type: confrontation
+  function: Introduce him as a killer the house has not heard of.
+  participants:
+  - Zaknafein
+  action: He drops to the terrace and kills three guards before they can sort out his gray shape.
+  information: Whip and sword finish them in one movement. They do not know his name.
+  emotional_change: Waiting becomes the pleasure of craft.
+  tension_change: A short, one-sided clash.
+  state_change: The terrace is clear and he is inside.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/zaknafein-drops-to-the-terrace#3
+  order: 3
+  paragraph_start: 28
+  paragraph_end: 30
+  beat_type: pursuit
+  function: Keep him aimed at the clerics while the house falls around him.
+  participants:
+  - Zaknafein
+  action: He ignores the soldiers and follows a unified chant.
+  information: The lowest level of every structure is already lost, and two pillars are taken.
+  emotional_change: Craft narrows to concentration.
+  tension_change: The general noise drops out of his attention.
+  state_change: He is at a spider-carved corridor and the chapel doors.
+  related_beats:
+  - references/homeland/design/beats/zaknafein-drops-to-the-terrace#2
+  confidence: observed
+- id: references/homeland/design/beats/zaknafein-drops-to-the-terrace#4
+  order: 4
+  paragraph_start: 31
+  paragraph_end: 33
+  beat_type: confrontation
+  function: Prove the door by its guardian.
+  participants:
+  - Zaknafein
+  action: A giant spider rushes him. He kills it, hides the body, and hides with it.
+  information: He treats the spider as confirmation, not as a detour.
+  emotional_change: A brief struggle, then satisfaction.
+  tension_change: Noise he hopes nobody heard.
+  state_change: The guardian is dead and he is concealed.
+  related_beats:
+  - references/homeland/design/beats/zaknafein-drops-to-the-terrace#3
+  confidence: observed
+- id: references/homeland/design/beats/zaknafein-drops-to-the-terrace#5
+  order: 5
+  paragraph_start: 34
+  paragraph_end: 35
+  beat_type: setup
+  function: Hand the timing back to the matron.
+  participants:
+  - Zaknafein
+  - Matron Malice Do'Urden
+  action: He hears the defense stiffen and asks Briza, through the meld, that Malice not be late.
+  information: DeVir is finally holding this floor.
+  emotional_change: Confidence becomes impatience.
+  tension_change: His position is perfect and perishable.
+  state_change: The raid is waiting on the birth.
+  related_beats: []
+  confidence: observed

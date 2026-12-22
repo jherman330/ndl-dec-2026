@@ -12,7 +12,7 @@ The scene prose. Earlier scene prose the author has already accepted for reading
 
 ## Forbidden
 
-Scene card, beats, prescribed heatmap, questions, `world_truth`, bios, world files, spine, and any explanation of intent.
+Scene card, beats, prescribed heatmap, questions, `world_truth`, bios, world files, spine, the assembled creative brief, and any explanation of intent.
 
 ## Write
 

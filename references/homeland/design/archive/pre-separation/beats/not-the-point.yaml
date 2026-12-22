@@ -1,0 +1,40 @@
+# Beats for one scene.
+id: references/homeland/design/beats/not-the-point
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/not-the-point
+status: draft
+beats:
+- id: references/homeland/design/beats/not-the-point#1
+  order: 1
+  paragraph_start: 91
+  paragraph_end: 99
+  beat_type: exposition
+  function: Name the postings and the class.
+  participants:
+  - Matron Malice Do'Urden
+  - Zaknafein Do'Urden
+  action: She says Vierna is already a mistress in Arach-Tinilith, a high honor. He keeps the thought that it is a laurel. Dinin will leave soon. He is surprised that two children will serve as masters at once and dares to say she worked for the accommodation. Favors owed, favors called in. He asks if the end is protection for Drizzt. She laughs that Drizzt would more likely protect the other two. He bites down on that. Dinin is still twice the fighter and ten times the heartless killer. Three of the first eight houses will have at least four children in the Academy over two decades, and Baenre's own son starts in Drizzt's class.
+  information: The motive he suspects is not the one she laughs at. The numbers are hers.
+  emotional_change: Surprise, then a bitten objection.
+  tension_change: A family announcement becomes a map of rivals.
+  state_change: The Academy plan is political and dated.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/not-the-point#2
+  order: 2
+  paragraph_start: 100
+  paragraph_end: 106
+  beat_type: confrontation
+  function: Set his warning against her smile.
+  participants:
+  - Zaknafein Do'Urden
+  - Matron Malice Do'Urden
+  action: He asks how high the house will climb under her. She prices sarcasm at his tongue. Fools would miss the chance to learn about rivals. He tells her to watch the lesser houses. DeVir once failed that way. She sneers that no attack will come from behind. They are ninth and boast more power than a handful. Easier targets sit higher up. He says that is all to their gain. She asks if that is the point, with an evil smile. He does not answer. She knows his feeling. That is not the point.
+  information: Ninth house and the power boast are her account. DeVir is his cautionary name, not a retelling. His real disagreement stays unspoken and, the narration says, known to her.
+  emotional_change: Sarcasm against a threat, then a silent refusal.
+  tension_change: A strategy debate ends with the tongue still in his mouth and the disagreement intact.
+  state_change: The plan stands. His dissent is registered without a speech.
+  related_beats:
+  - references/homeland/design/beats/not-the-point#1
+  confidence: observed

@@ -1,0 +1,56 @@
+# Beats for one scene.
+id: references/homeland/design/beats/what-more-could-he-become
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/what-more-could-he-become
+status: draft
+beats:
+- id: references/homeland/design/beats/what-more-could-he-become#1
+  order: 1
+  paragraph_start: 27
+  paragraph_end: 28
+  beat_type: payoff
+  function: Show the lesson completed and the price visible.
+  participants:
+  - Drizzt Do'Urden
+  - Vierna Do'Urden
+  action: He polishes the statue at twenty feet and does not look down to smile. She sees the whip lines.
+  information: Infrared makes the stripped skin glow with warmth. She is disappointed by the missing smile.
+  emotional_change: Pride in the success is refused. Regret starts.
+  tension_change: The task is over. The body remains.
+  state_change: Levitation is achieved. The scars are part of the picture.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/what-more-could-he-become#2
+  order: 2
+  paragraph_start: 29
+  paragraph_end: 29
+  beat_type: recognition
+  function: Ask the question the training forbids.
+  participants:
+  - Vierna Do'Urden
+  action: She admits the social gain of beating males and asks aloud how much is lost, and what Drizzt might have become.
+  information: Males rarely attack a female except under a female's order.
+  emotional_change: Understanding becomes a dangerous wonder.
+  tension_change: A private heresy is spoken.
+  state_change: The sentence exists in the chapel air.
+  related_beats:
+  - references/homeland/design/beats/what-more-could-he-become#1
+  confidence: observed
+- id: references/homeland/design/beats/what-more-could-he-become#3
+  order: 3
+  paragraph_start: 30
+  paragraph_end: 31
+  beat_type: reversal
+  function: Punish the inspiration instead of the doubt.
+  participants:
+  - Vierna Do'Urden
+  - Drizzt Do'Urden
+  action: She brushes the thought away, glares at him, and takes the whip out to beat him for inspiring it.
+  information: Such thoughts do not fit a future high priestess of Lloth the Merciless.
+  emotional_change: Guilt is converted into anger at him.
+  tension_change: The heresy is closed by a decision to strike.
+  state_change: Another whipping is chosen.
+  related_beats:
+  - references/homeland/design/beats/what-more-could-he-become#2
+  confidence: observed

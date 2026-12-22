@@ -1,0 +1,40 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch13-as-opponents
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch13-as-opponents
+status: draft
+beats:
+- id: references/homeland/design/beats/ch13-as-opponents#1
+  order: 1
+  paragraph_start: 39
+  paragraph_end: 42
+  beat_type: confrontation
+  function: Let the deceiver offer friendship as tactics.
+  participants:
+  - Kelnozz of House Kenafin
+  - Drizzt Do'Urden
+  action: On the way down the tunnel Kelnozz asks if they join again, this time to the top of the class. He stands in front of Drizzt like a best friend, forearms on the hilts, smile too friendly. A damaged spelling of Drizzt's name marks the boy who cannot even answer. Drizzt turns and walks, eye kept over one shoulder. Kelnozz keeps up and asks why the amazement. Drizzt spins and asks how he could join again with someone who so deceived him. He has not forgotten the trick.
+  information: The shoulder is caution, not an attack. The trick is last year's blow, not a new one.
+  emotional_change: Kelnozz's ease meets a snarl.
+  tension_change: An offer of alliance reopens the betrayal and does not heal it.
+  state_change: The approach has been rejected once. Kelnozz is still beside him.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch13-as-opponents#2
+  order: 2
+  paragraph_start: 43
+  paragraph_end: 45
+  beat_type: decision
+  function: Close the partnership and name the meeting as a fight.
+  participants:
+  - Drizzt Do'Urden
+  - Kelnozz of House Kenafin
+  action: Kelnozz says the wariness is the point. Drizzt is more careful this year, so a repeat would be foolish. Drizzt asks how else Kelnozz could win, and says he cannot win in the open. It is not a boast. Kelnozz accepts it as readily as Drizzt does. Kelnozz calls second rank highly honored. Drizzt glares, knowing Kelnozz will not settle for less than ultimate victory. He says, with cold finality, that if they meet in the melee it will be as opponents. He walks off. Kelnozz does not follow.
+  information: The limit on Kelnozz's ambition is Drizzt's knowledge, not a confession in this tunnel.
+  emotional_change: Argument becomes cold finality. The pursuit stops.
+  tension_change: A recruitment ends as a declared enmity.
+  state_change: They will not fight as partners. A meeting, if it happens, is opposed.
+  related_beats:
+  - references/homeland/design/beats/ch13-as-opponents#1
+  confidence: observed

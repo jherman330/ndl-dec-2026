@@ -1,0 +1,90 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch13-who-was-left-standing
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch13-who-was-left-standing
+status: draft
+beats:
+- id: references/homeland/design/beats/ch13-who-was-left-standing#1
+  order: 1
+  paragraph_start: 1
+  paragraph_end: 4
+  beat_type: confrontation
+  function: Ask the reason in a room that is supposed to be asleep.
+  participants:
+  - Drizzt Do'Urden
+  - Kelnozz of House Kenafin
+  action: That night Drizzt says he was deceived. The others sleep, exhausted from fighting and from serving older students. Kelnozz expected the visit. He had guessed the naivete when Drizzt asked about rules of engagement. An experienced drow, especially a noble, should have known that the only rule is the pursuit of victory. A damaged join prints an extra word into that certainty. He believes this Do'Urden will not strike him, because vengeance fueled by anger is not one of Drizzt's traits. Drizzt asks why. The volume makes Kelnozz glance around. They are supposed to be sleeping.
+  information: The belief about anger is Kelnozz's and has not been tested by a blow in this room.
+  emotional_change: Drizzt's accusation meets a smugness that already feels safe.
+  tension_change: A moral question becomes a risk of being heard.
+  state_change: The argument is open. No master has entered.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch13-who-was-left-standing#2
+  order: 2
+  paragraph_start: 5
+  paragraph_end: 9
+  beat_type: reveal
+  function: Replace honor with the standing and the cost of a high place.
+  participants:
+  - Kelnozz of House Kenafin
+  - Drizzt Do'Urden
+  action: Kelnozz switches to the hand code. His fingers' warmth is clear to Drizzt's heat-sensing eyes. He says he acted as he had to, and that he should have waited longer, so that a few more of Drizzt's wins might have lifted him above third. Drizzt answers, sharply, that the agreement might have given Kelnozz the win or at least second. Kelnozz says second was the ceiling, because Drizzt is the finest swordsman he has seen. Drizzt grumbles aloud that the masters' standing does not say so. Kelnozz whispers that eighth is not so low. The opening mark on that sentence is missing. Berg'inyon, of the ruling house, is only tenth. Drizzt should be glad not to be envied. A shuffle outside returns them to silence. Higher rank, Kelnozz signals, only means more daggers aimed at the back.
+  information: Third, eighth, and tenth are the standing. The dagger rule is offered as practical fact.
+  emotional_change: Anger moves into the hands. Kelnozz is pleased with third and nervous about the door.
+  tension_change: The mystery of the blow is answered with arithmetic. A new risk, envy, is waved aside by Drizzt.
+  state_change: The official order is known to both of them. Drizzt has refused to consider the daggers.
+  related_beats:
+  - references/homeland/design/beats/ch13-who-was-left-standing#1
+  confidence: inferred
+- id: references/homeland/design/beats/ch13-who-was-left-standing#3
+  order: 3
+  paragraph_start: 10
+  paragraph_end: 13
+  beat_type: recognition
+  function: Split skill from rank in both of their mouths.
+  participants:
+  - Drizzt Do'Urden
+  - Kelnozz of House Kenafin
+  action: Drizzt lets the dagger implication pass. He will not consider that kind of treachery in the Academy. He signals that Berg'inyon was the finest he saw, and had Kelnozz beaten until Drizzt stepped in. Kelnozz smiles it off and, quieter still because the Baenre bunk is yards away, consigns Berg'inyon to cooking in a low house. A damaged sound sits in "all I care." Kelnozz of Kenafin is third. Drizzt says he is eighth, with an edge that is anger rather than jealousy, and that he could defeat Kelnozz with any weapon. The shrug blurs in infrared. Kelnozz signals that Drizzt did not win their encounter.
+  information: The finest-fighter judgment is Drizzt's, against the standing. The cook line is an insult, not a posted assignment.
+  emotional_change: Anger sharpens. Kelnozz is airy and cautious about the neighbor.
+  tension_change: Skill and rank are now openly different facts.
+  state_change: Drizzt has claimed he would win a fair fight. Kelnozz has claimed the past encounter instead.
+  related_beats:
+  - references/homeland/design/beats/ch13-who-was-left-standing#2
+  confidence: inferred
+- id: references/homeland/design/beats/ch13-who-was-left-standing#4
+  order: 4
+  paragraph_start: 14
+  paragraph_end: 18
+  beat_type: confrontation
+  function: State the rule and let a master cut the voices off.
+  participants:
+  - Drizzt Do'Urden
+  - Kelnozz of House Kenafin
+  action: Drizzt gasps that it was deceit, not an encounter. Kelnozz asks who was left standing and who wore the blue light. Drizzt growls that honor demands rules of engagement. Kelnozz snaps that the rule is to do whatever you can get away with. He won, and he holds the higher rank. That is all that matters. Their voices have grown too loud. A master fills the doorway, outlined by the hall's blue lights. Both roll over and close their eyes and mouths.
+  information: No punishment is shown. The interruption is enough to stop the talk.
+  emotional_change: The argument peaks and then performs sleep.
+  tension_change: A moral clash almost becomes a disciplinary one, and does not.
+  state_change: The rule has been said. The room is officially quiet.
+  related_beats:
+  - references/homeland/design/beats/ch13-who-was-left-standing#3
+  confidence: observed
+- id: references/homeland/design/beats/ch13-who-was-left-standing#5
+  order: 5
+  paragraph_start: 19
+  paragraph_end: 19
+  beat_type: loss
+  function: End the friendship, including its past tense.
+  participants:
+  - Drizzt Do'Urden
+  action: Kelnozz's last statement rocks him into a prudent observation. The friendship has ended. Perhaps he and Kelnozz were never friends. A damaged join prints "end and" as one word.
+  information: The "perhaps" is his conclusion in the dark, not a proof about Kelnozz's first bow.
+  emotional_change: Anger cools into a revised history of the bond.
+  tension_change: The argument is over. The loss is private.
+  state_change: He no longer counts Kelnozz as a friend, and he doubts that he ever could have.
+  related_beats:
+  - references/homeland/design/beats/ch13-who-was-left-standing#4
+  confidence: inferred

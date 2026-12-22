@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/the-fence-comes-down
 type: beats
 work: references/homeland/work
@@ -10,13 +9,11 @@ beats:
   paragraph_start: 13
   paragraph_end: 15
   beat_type: confrontation
-  function: Spend the fodder and release the drow.
   participants:
   - Dinin Do'Urden
   action: Slaves cut the fence and die on glyphs while the drow laugh. The warriors charge before Dinin finishes the command, then halt for one last task.
   information: The slaves exist to trigger traps. Secrecy is discarded once the fence is open.
   emotional_change: Sarcasm and battle-lust.
-  tension_change: A quiet penetration becomes a clash.
   state_change: The courtyard is invaded and DeVir soldiers have met the slaves.
   related_beats: []
   confidence: observed
@@ -25,13 +22,11 @@ beats:
   paragraph_start: 16
   paragraph_end: 17
   beat_type: setup
-  function: Hide the battle in the approved way.
   participants:
   - Dinin Do'Urden
   action: Sixty darkness globes blot out the perimeter.
   information: Witnesses are expected and will not identify the attacker. Custom still requires the attempt.
   emotional_change: Glee is put inside a rule.
-  tension_change: The fight is concealed rather than stopped.
   state_change: House DeVir is a dark blot on the city.
   related_beats:
   - references/homeland/design/beats/the-fence-comes-down#1
@@ -41,14 +36,12 @@ beats:
   paragraph_start: 18
   paragraph_end: 20
   beat_type: payoff
-  function: Hand the entry to the other commanders.
   participants:
   - Dinin Do'Urden
   - Rizzen
   action: Rizzen praises him and reports that Nalfein is in through the back. Dinin calls it easy if the clerics are held. Rizzen answers with trust in Malice and goes in.
   information: Three groups are now placed. The clerics are the remaining variable.
   emotional_change: Cockiness meets a father's brief approval.
-  tension_change: The entry is going well and is still conditional.
   state_change: Rizzen's troops are inside the fence.
   related_beats: []
   confidence: observed

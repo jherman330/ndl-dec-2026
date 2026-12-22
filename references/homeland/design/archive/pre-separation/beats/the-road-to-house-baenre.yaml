@@ -1,0 +1,38 @@
+# Beats for one scene.
+id: references/homeland/design/beats/the-road-to-house-baenre
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/the-road-to-house-baenre
+status: draft
+beats:
+- id: references/homeland/design/beats/the-road-to-house-baenre#1
+  order: 1
+  paragraph_start: 20
+  paragraph_end: 23
+  beat_type: exposition
+  function: Show the care as a rank.
+  participants:
+  - Matron Malice Do'Urden
+  action: She recognizes the four point guards as Baenre's own daughters and watches the street flee an open insignia.
+  information: The first matron spent high priestesses on a guest's safety. Malice hopes to know that kind of power.
+  emotional_change: Assessment, then a private wish.
+  tension_change: Personal danger drops. Status pressure rises.
+  state_change: She is publicly Baenre's guest.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/the-road-to-house-baenre#2
+  order: 2
+  paragraph_start: 24
+  paragraph_end: 28
+  beat_type: exposition
+  function: Make the compound the event.
+  participants:
+  - Matron Malice Do'Urden
+  action: She is carried past the stalagmites, the hanging stalactites, and the web fence, which opens in a spiral.
+  information: Some stalactites join the mounds and some hang like spears. The web's strands are said to be as thick as an arm and willed by the matron.
+  emotional_change: She performs indifference.
+  tension_change: Awe is present and refused.
+  state_change: She is inside the fence.
+  related_beats:
+  - references/homeland/design/beats/the-road-to-house-baenre#1
+  confidence: observed

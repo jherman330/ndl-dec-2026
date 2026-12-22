@@ -1,0 +1,58 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch24-finish-the-deed
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch24-finish-the-deed
+status: draft
+beats:
+- id: references/homeland/design/beats/ch24-finish-the-deed#1
+  order: 1
+  paragraph_start: 123
+  paragraph_end: 128
+  beat_type: setup
+  function: Open a second conversation the son at the door must not hear.
+  participants:
+  - Matron SiNafay Hun'ett
+  - Alton DeVir
+  action: When the door has closed, she signals, asking if he heard everything. She knows Masoj might have an ear to the door and does not want him to know this talk. Alton replies in the silent code and steps out from behind a curtain. He did. Her hands ask if he concurs. He is at a loss. He must abide by her decisions, and he does not think she was wise to send Masoj back after Drizzt. The silence grows long. She motions, bluntly, that he does not approve.
+  information: The code is the protection against the door. Alton was present for the excuse and the grant.
+  emotional_change: His obedience strains into a silence she reads at once.
+  tension_change: A dismissed room becomes a hidden council.
+  state_change: Alton is in the open. His disapproval has been named.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch24-finish-the-deed#2
+  order: 2
+  paragraph_start: 129
+  paragraph_end: 134
+  beat_type: reveal
+  function: Withdraw the second chance in private while leaving it intact in the hall.
+  participants:
+  - Matron SiNafay Hun'ett
+  - Alton DeVir
+  action: He starts a plea and a denial. She says he is forgiven, and that she is not certain she should have allowed Masoj a second opportunity. Too much could go wrong. He dares to ask why. She did not grant him a second chance, though he desires Drizzt Do'Urden's death as fiercely as any. Her scornful glare sends him back on his heels. She asks if he doubts her judgment. He cries no aloud, slaps a hand over his mouth, and drops to his knees. In silence he says never, and that he simply does not see the problem as clearly as she does. He asks forgiveness for his ignorance. Her laughter sounds like the hiss of a hundred angry snakes. She assures him they see together. She would no more give Masoj a second chance than she gave him.
+  information: The grant Masoj just received is, in this room, a chance she says she is not truly giving. Alton's earlier denial of a second chance is her comparison.
+  emotional_change: Terror at having spoken aloud is met with a laugh and a shared view.
+  tension_change: A kneeling apology becomes the clue to the real order.
+  state_change: The second chance has been privately revoked as a trust.
+  related_beats:
+  - references/homeland/design/beats/ch24-finish-the-deed#1
+  confidence: observed
+- id: references/homeland/design/beats/ch24-finish-the-deed#3
+  order: 3
+  paragraph_start: 135
+  paragraph_end: 137
+  beat_type: decision
+  function: Put Alton behind Masoj as the one who finishes the kill.
+  participants:
+  - Matron SiNafay Hun'ett
+  - Alton DeVir
+  - Masoj Hun'ett
+  action: Alton starts to protest. She explains that Masoj will go back after Drizzt and will not be alone. Alton DeVir will follow him, keep him safe, and finish the deed, on his life. Alton beams at the news that he will finally taste vengeance. Her final threat does not concern him. A word in that indifference is split across a line and is not used. His hands ask, casually, whether it could ever be any other way.
+  information: His assignment is guard and finisher. The price is his life. Masoj is not told.
+  emotional_change: Terror flips into pleasure. The threat does not land.
+  tension_change: A secret council ends as an errand.
+  state_change: Two hunters are aimed at Drizzt. Only one of them knows both roles.
+  related_beats:
+  - references/homeland/design/beats/ch24-finish-the-deed#2
+  confidence: inferred

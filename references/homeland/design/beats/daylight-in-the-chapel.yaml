@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/daylight-in-the-chapel
 type: beats
 work: references/homeland/work
@@ -10,13 +9,11 @@ beats:
   paragraph_start: 48
   paragraph_end: 48
   beat_type: arrival
-  function: Turn the blast into an entrance.
   participants:
   - Zaknafein
   action: He laughs at the kick, steps in, and counts seven living clerics.
   information: Their robes are tattered and they are trying to stand. He pulls the hood down.
   emotional_change: Impatience becomes grim amusement.
-  tension_change: The waiting ends inside the room.
   state_change: He is among them and they are not ready.
   related_beats: []
   confidence: observed
@@ -25,13 +22,11 @@ beats:
   paragraph_start: 49
   paragraph_end: 50
   beat_type: confrontation
-  function: Replace heat-sight with pain.
   participants:
   - Zaknafein
   action: He breaks the daylight pellet and kills by the sound of their cries.
   information: Eyes tuned to heat cannot bear the radiance. The whip crack is his only explanation.
   emotional_change: Amusement becomes pleasure each time the sword bites.
-  tension_change: Their pain guides him. One of them is still dangerous.
   state_change: The room is lit and the systematic killing is underway.
   related_beats:
   - references/homeland/design/beats/daylight-in-the-chapel#1
@@ -41,14 +36,12 @@ beats:
   paragraph_start: 51
   paragraph_end: 51
   beat_type: payoff
-  function: Stop the one spell that could answer.
   participants:
   - Zaknafein
   - Matron Ginafae
   action: Hearing a spell, he takes Ginafae's tongue with the whip.
   information: He does not need his eyes to aim.
   emotional_change: Pleasure stays. The threat is cut off mid-word.
-  tension_change: The last clerical danger in the room is specifically ended.
   state_change: Ginafae cannot speak.
   related_beats:
   - references/homeland/design/beats/daylight-in-the-chapel#2

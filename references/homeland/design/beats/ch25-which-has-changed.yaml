@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch25-which-has-changed
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 24
   paragraph_end: 28
   beat_type: reflection
-  function: Set the old joy against the scowl and leave the question unheard.
   participants:
   - Drizzt Do'Urden
   - Zaknafein Do'Urden
   action: Drizzt steps onto the floor for the first time in more than a decade and feels he has come home. The best years were almost wholly here. He will not forget the brief sparkle of innocence and the joy of being a student in this gym, whatever disappointments have come and will come. Zak enters and faces him. Drizzt sees nothing familiar or comforting. A perpetual scowl has replaced the once common smile, an angry demeanor that hates everything around it, perhaps Drizzt most of all. He wonders if Zak always wore the grimace, if nostalgia glossed those years, and if the mentor of the lighthearted chuckle is the cold lurking monster now in front of him. He asks aloud which has changed, Zaknafein, the memories, or his perceptions. The question breaks across two paragraphs. Zak seems not even to hear the whisper.
   information: The decade away is the measure of the absence. The chuckle and the scowl are Drizzt's two memories of the same man. The question is not answered because it is not heard.
   emotional_change: Homecoming warmth cools into doubt about his own memory.
-  tension_change: A private return becomes a whisper the other man misses.
   state_change: Both are on the floor. The question is already behind them.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 29
   paragraph_end: 32
   beat_type: confrontation
-  function: Replace the unheard question with real blades and no rules.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: Zak says the young hero has returned, the warrior with exploits beyond his years. Drizzt protests the mockery. The protest spells his name Dnzzt, and that spelling is not taken as another person. Zak goes on to the one who killed the hook horrors. His swords are out. Drizzt draws his scimitars. There is no need to ask the rules of engagement or the choice of weapons. Drizzt knew before he came that there would be no rules this time. The weapons are the ones each prefers, the blades each has used to kill so many foes.
   information: Hook horrors are Zak's item in the mockery. The no-rules condition is something Drizzt carried in with him. Both are on the weapons they use to kill.
   emotional_change: The unheard doubt is shoved aside by insult.
-  tension_change: Speech becomes a drawn fight.
   state_change: The practice has started on killing blades, with the rules already declined.
   related_beats:
   - references/homeland/design/beats/ch25-which-has-changed#1

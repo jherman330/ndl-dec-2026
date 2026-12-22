@@ -14,15 +14,16 @@ source_spans:
   paragraph_start: 43
   paragraph_end: 56
 word_count: 354
-description: The name is a gift that removes his freedom to use it. She answers because the obsession is a tool, and then she leaves him alone with the tool.
-narrative_intent: Put the name Do'Urden into his mouth, and forbid him to use it.
 pov: Alton DeVir and Matron SiNafay Hun'ett
-scene_objective: Answer the two-decade question and take the reprisal off the table.
-reader_knowledge:
+transition: She leaves him alone with the identity and the order, so the next scene can tell the son what the adoption is actually for.
+beats_id: references/homeland/design/beats/house-do-urden
+summary: The name is a gift that removes his freedom to use it. She answers because the obsession is a tool, and then she leaves him alone with the tool.
+literary_intent: Put the name Do'Urden into his mouth, and forbid him to use it.
+reader_learning:
 - The question is which house destroyed his family. He asks a high priestess of Lloth to ask the nether world. The rite is requested and not shown. She says she already knows, and may tell him when he has proved his value.
 - Interrupting a matron can mean death. She does not take it. She likes the courage, and the obsession will be of value.
 - She says House Do'Urden. He cannot believe a house so far back defeated DeVir. She forbids any action, forgives the insolence once, and tells him he is a son of Hun'ett. The better part of two decades of the ruse is her proof he will obey. She takes Masoj away. The scene does not show him planning a blow.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/will-alton-learn-his-houses-fate
   text: Will Alton learn his house's fate before he dies?
   state: resolved
@@ -41,12 +42,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/how-does-a-house-that-far-back-destroy-a-fourth
   text: How does a house that far back destroy a fourth house?
   state: resolved
-reader_emotion: The jolt of the right name arriving as a leash rather than a weapon he is allowed to lift.
-reader_emotion_entering: Torment.
-reader_emotion_leaving: Caged shock.
-reader_emotion_transition: Torment while he begs for the name becomes caged shock when Do'Urden arrives as a leash he is forbidden to use.
-transition: She leaves him alone with the identity and the order, so the next scene can tell the son what the adoption is actually for.
-beats_id: references/homeland/design/beats/house-do-urden
+observed:
+  reader_emotion: The jolt of the right name arriving as a leash rather than a weapon he is allowed to lift.
+  reader_emotion_entering: Torment.
+  reader_emotion_leaving: Caged shock.
+  reader_emotion_transition: Torment while he begs for the name becomes caged shock when Do'Urden arrives as a leash he is forbidden to use.
 ---
 
 The name is a gift that removes his freedom to use it. She answers because the obsession is a tool, and then she leaves him alone with the tool.

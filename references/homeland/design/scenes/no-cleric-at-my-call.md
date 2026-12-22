@@ -14,17 +14,18 @@ source_spans:
   paragraph_start: 1
   paragraph_end: 18
 word_count: 826
-description: The scene's work is the law. A clean massacre cannot be named, so a male with a stolen face goes looking for a cleric's kind of witness.
-narrative_intent: Show why a wizard is about to do a cleric's work.
 pov: Alton DeVir and Masoj Hun'ett
-scene_objective: Keep Masoj at the table for a summoning no cleric will perform.
-reader_knowledge:
+transition: The objection is spent and the book is the method, so the next scene can spend the dread on the sounds of the spell.
+beats_id: references/homeland/design/beats/no-cleric-at-my-call
+summary: The scene's work is the law. A clean massacre cannot be named, so a male with a stolen face goes looking for a cleric's kind of witness.
+literary_intent: Show why a wizard is about to do a cleric's work.
+reader_learning:
 - Masoj is Alton's only tie to the outside, and the only one of them with a powerful family. Alton has let the contempt pass for sixteen years.
 - A year ago an ice devil froze the room, smashed the equipment, and would have killed them if Masoj's cat had not distracted it.
 - A clean raid such as House DeVir's leaves an accuser more exposed than the killers. A discovered botched raid is extinguished. Public embarrassment turns the wheels of justice.
 - Only Lloth's clerics are supposed to deal with the dead. Alton has a surface wizard's tome from the Sorcere library and believes he has translated enough to try a spirit.
 - Masoj's hand is on the onyx cat from the day the Faceless One's identity was assumed. He has used it sparingly, unsure of the limits.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/will-alton-learn-his-houses-fate
   text: Will Alton learn his house's fate before he dies?
   state: partially_answered
@@ -46,12 +47,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/how-long-does-masoj-stay
   text: How long does Masoj stay if the casting turns on them?
   state: introduced
-reader_emotion: Cramped, sarcastic dread, two people agreeing to a rite neither of them trusts.
-reader_emotion_entering: Sarcastic dread.
-reader_emotion_leaving: Agreement to a rite neither trusts.
-reader_emotion_transition: The ice devil and the city's rule against naming a successful raid leave them the surface book, and the shudder stays in the robes.
-transition: The objection is spent and the book is the method, so the next scene can spend the dread on the sounds of the spell.
-beats_id: references/homeland/design/beats/no-cleric-at-my-call
+observed:
+  reader_emotion: Cramped, sarcastic dread, two people agreeing to a rite neither of them trusts.
+  reader_emotion_entering: Sarcastic dread.
+  reader_emotion_leaving: Agreement to a rite neither trusts.
+  reader_emotion_transition: The ice devil and the city's rule against naming a successful raid leave them the surface book, and the shudder stays in the robes.
 ---
 
 The scene's work is the law. A clean massacre cannot be named, so a male with a stolen face goes looking for a cleric's kind of witness.

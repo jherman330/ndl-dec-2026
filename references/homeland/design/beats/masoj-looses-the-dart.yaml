@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/masoj-looses-the-dart
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 52
   paragraph_end: 53
   beat_type: reversal
-  function: Turn the spell into a death throes.
   participants:
   - the Faceless One
   - Alton DeVir
   action: Alton misreads the convulsions as a vile spell until the master falls and a dart shows in his back.
   information: The language was not a cast. It was the poison.
   emotional_change: Terror stalls into stun.
-  tension_change: The raised hands never finish.
   state_change: The Faceless One is dead.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 54
   paragraph_end: 54
   beat_type: reveal
-  function: Name the shooter and keep the threat.
   participants:
   - Masoj Hun'ett
   - Alton DeVir
   action: Masoj praises the weapon, smiles, and fits another dart.
   information: He is the cleaning attendant. The crossbow is the master's.
   emotional_change: Stun becomes a new fear.
-  tension_change: One killer is replaced by a closer one.
   state_change: Alton is alive and still a target.
   related_beats:
   - references/homeland/design/beats/masoj-looses-the-dart#1

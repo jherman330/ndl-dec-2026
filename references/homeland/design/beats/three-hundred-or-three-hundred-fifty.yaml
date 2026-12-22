@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/three-hundred-or-three-hundred-fifty
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 42
   paragraph_end: 46
   beat_type: exposition
-  function: Put age and fertility beside beauty.
   participants:
   - Matron Malice Do'Urden
   - Matron Baenre
   action: Malice hides contempt while she catalogs the body in front of her.
   information: Malice is nearly five hundred and still vibrant. Baenre is withered, should be dead by Malice's judgment, is pregnant, and has out-born the city. The millennium claim is hedged as "by some accounts."
   emotional_change: Politeness over disgust.
-  tension_change: The danger is social and physical only as a puzzle.
   state_change: None.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 47
   paragraph_end: 54
   beat_type: confrontation
-  function: Confess the raid by correcting a number.
   participants:
   - Matron Baenre
   - Matron Malice Do'Urden
   action: Baenre asks the soldier count, offers 350, and accepts 300 the second time. Malice asks about Baenre's thousand.
   information: The extra fifty are the troops taken from DeVir. Malice grimaces in spite of herself.
   emotional_change: Control slips for a grimace, then hardens.
-  tension_change: A census becomes an accusation that is not spoken.
   state_change: Both women have agreed to the public number.
   related_beats: []
   confidence: observed
@@ -42,13 +37,11 @@ beats:
   paragraph_start: 55
   paragraph_end: 55
   beat_type: reflection
-  function: Ask why the ruling house does not eat itself.
   participants:
   - Matron Malice Do'Urden
   action: She wonders why the daughters have neither killed Baenre nor left to found houses.
   information: A daughter past her fifth century normally leaves. Children born under Baenre are commoners, not nobles.
   emotional_change: The tease fades into calculation.
-  tension_change: The scene rests on an unanswered custom.
   state_change: None.
   related_beats:
   - references/homeland/design/beats/three-hundred-or-three-hundred-fifty#2

@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/the-baenre-disk
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 1
   paragraph_end: 6
   beat_type: arrival
-  function: Deliver a message that will not explain itself.
   participants:
   - Zaknafein
   - Briza Do'Urden
@@ -18,7 +16,6 @@ beats:
   action: The family gathers. Zak levitates down, names the Baenre standard, and lets the disk in.
   information: It hovered patiently. It shows no hostility.
   emotional_change: Curiosity tightens.
-  tension_change: An object becomes a house.
   state_change: The disk is inside the gate.
   related_beats: []
   confidence: observed
@@ -27,14 +24,12 @@ beats:
   paragraph_start: 7
   paragraph_end: 8
   beat_type: reveal
-  function: Say the fear the whole house shares.
   participants:
   - Briza Do'Urden
   - Matron Malice Do'Urden
   action: Briza asks in hand-code whether they know of the attack. Malice answers aloud that every house knows, and that the question is whether the evidence forces the council.
   information: DeVir fell only a few days ago. A call from the first matron does not look like chance.
   emotional_change: Dread becomes a problem she will handle.
-  tension_change: The unspoken accusation is now the subject.
   state_change: The family is aligned on the danger and not on the response.
   related_beats: []
   confidence: observed
@@ -43,7 +38,6 @@ beats:
   paragraph_start: 9
   paragraph_end: 16
   beat_type: decision
-  function: Separate the matron from her protectors.
   participants:
   - Matron Malice Do'Urden
   - Briza Do'Urden
@@ -52,7 +46,6 @@ beats:
   action: She pulls free, refuses a Do'Urden escort, and sits on the disk. Rizzen's worry is for himself if Briza inherits. Zak nearly snickers at her wording.
   information: One disk means one passenger. She believes Baenre will not openly harm a guest. Rizzen is younger than Briza and not her father.
   emotional_change: Their fear annoys her. His concern does not fool her.
-  tension_change: The house's anxiety is dismissed. The journey remains.
   state_change: She is committed to going alone.
   related_beats:
   - references/homeland/design/beats/the-baenre-disk#2
@@ -62,14 +55,12 @@ beats:
   paragraph_start: 17
   paragraph_end: 19
   beat_type: departure
-  function: Send her off and follow anyway.
   participants:
   - Matron Malice Do'Urden
   - Zaknafein
   action: The disk greets her. She refuses to talk to a magical mouth. Zak shuts the gate and starts the spies.
   information: She signals that she has never sat in audience with Baenre. The spies will track the sled to the ruling compound.
   emotional_change: Impatience. Zak's obedience is partial.
-  tension_change: She leaves the family's sight under covert watch.
   state_change: The disk is gone. The network is in motion.
   related_beats: []
   confidence: observed

@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch17-another-enemy-defeated
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 95
   paragraph_end: 101
   beat_type: confrontation
-  function: Win the peninsula by a plan the cat already knows.
   participants:
   - Drizzt Do'Urden
   - Guenhwyvar
   action: Lightning sears the approaching scrags. Battle echoes. He has one cornered on a peninsula, cut off from the water. An even fight would be the usual outcome. The patrol has learned he is not usual. The scrag comes on. One move takes the reaching arms. He drives at the torso because regeneration is the danger, and he has expected the second scrag slipping out behind him. He does not show that he has seen it. When the claws are about to land he drops and calls the moment. Guenhwyvar, crouched at the peninsula's base, crosses in one stride and tears the life out before the scrag can answer. He finishes his own and offers a hand. The cat nuzzles. He thinks how well the two fighters know each other.
   information: The back attack was planned. The cat was placed. Regeneration is why the maimed one is not left. Weeks of patrol sit behind the partnership.
   emotional_change: Controlled violence, then affection for the partner.
-  tension_change: A two-sided trap closes into a moment of ease.
   state_change: Both peninsula scrags are dead. The cat has chosen his side of the fight in public.
   related_beats: []
   confidence: observed
@@ -26,7 +23,6 @@ beats:
   paragraph_start: 102
   paragraph_end: 109
   beat_type: reversal
-  function: Take the cat back and withhold the bolt.
   participants:
   - Masoj Hun'ett
   - Guenhwyvar
@@ -35,7 +31,6 @@ beats:
   action: A nearer lightning bolt blinds him. Masoj calls Guenhwyvar to his side. The cat manages a brush along the leg as it obeys. When sight returns, Drizzt walks the other way rather than watch the scolding their teamwork always draws. Masoj watches the back and wants a third bolt between the shoulders. He does not miss Dinin off to the side, watching more than casually. He snarls at the cat to learn its loyalties. A damaged word is paraphrased. Too often it leaves him to fight with Drizzt. He knows a fighter complements the cat, and he knows a casting wizard's vulnerability. He wants the cat guarding him from enemies and from friends, and the glance at Dinin is the friend. He throws the figurine down and orders it gone. In the distance Drizzt has already made short work of another scrag. Masoj shakes his head. Every day the swordsmanship grows. He whispers that Matron SiNafay should give the kill order soon. He does not know how much longer he can carry the task, and he wonders if he could win even now.
   information: The third bolt is a want, not a cast. Dinin's presence is the restraint. The kill still needs SiNafay's order. The cat is dismissed, not killed.
   emotional_change: Partnership is cut by a command. Masoj's resentment tightens into doubt.
-  tension_change: A finished skirmish reveals the wizard who is not on the patrol's side.
   state_change: Guenhwyvar is gone. Drizzt is alive because the order has not come and the brother is watching. Masoj is less sure of the eventual fight.
   related_beats:
   - references/homeland/design/beats/ch17-another-enemy-defeated#1
@@ -45,14 +40,12 @@ beats:
   paragraph_start: 110
   paragraph_end: 115
   beat_type: reflection
-  function: Put the chapel back under a day he is willing to call a victory.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
   action: He shields his eyes and burns a dead troll's wounds. Only fire keeps them down, even from the grave. The other fights are over. Torches bloom along the bank. He wonders if all twelve drow companions survived, and whether he cares. Others would replace them. The only companion who matters, the cat, is safe at home on the Astral Plane. Dinin orders a guard. Slaves, goblins, and orcs search for treasure and salvage the scrags. When his fire is done he dips the torch. A damaged stutter in the pause is paraphrased. He calls it another day and another defeated enemy. He likes the edge, the danger, and the use of weapons on vile monsters. Lethargy still marks every step. These are necessary kills, and he has not forgotten the chapel. He knows the scimitars will soon be put to drow flesh.
   information: Twelve is his count of the other drow. The Astral Plane is this chapter's name for the cat's home. The chapel is memory, not a new order. No drow is struck.
   emotional_change: The day's satisfaction thins into resignation.
-  tension_change: A cleared bank opens onto the use he is already expecting.
   state_change: The trolls are finished with fire. The patrol's real prey, in his mind, is unchanged. The cat is elsewhere.
   related_beats:
   - references/homeland/design/beats/ch17-another-enemy-defeated#2

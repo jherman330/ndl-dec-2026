@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/nineteen-years-inside
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 83
   paragraph_end: 87
   beat_type: departure
-  function: Get him past the fence.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
@@ -18,7 +16,6 @@ beats:
   action: Zak wakes him. They are bid to go out. Sleep goes. In nineteen years he has never walked beyond the fence. The balcony was the outside. He grabs boots and piwafwi and asks if there is no lesson. Zak says they shall see, and thinks of a failed raid and a council that wants every noble to feel the weight of justice. Briza hurries them. Malice will not be among the last.
   information: The revelation is Zak's private forecast. The failed raid is what he believes they are going to see.
   emotional_change: Sleep to a rush of disbelief and hurry.
-  tension_change: A morning call becomes a civic duty he does not understand yet.
   state_change: He is dressed to leave. The lesson is unconfirmed.
   related_beats: []
   confidence: observed
@@ -27,7 +24,6 @@ beats:
   paragraph_start: 88
   paragraph_end: 89
   beat_type: arrival
-  function: Show the street arranging itself around a matron.
   participants:
   - Matron Malice Do'Urden
   - Briza Do'Urden
@@ -38,7 +34,6 @@ beats:
   action: She floats out the grand gate on the blue disk. The ranks follow. Vierna and Dinin have gone with another group. The city rumbles with the failed raid. Drizzt stares at the houses up close. Slaves of lesser races get out of the way. Commoners go silent as the family passes. They are heading northwest, toward the guilty house.
   information: Academy duty is why the other two are absent. The disk is how a matron travels. The guilty house is the destination, not yet the scene.
   emotional_change: Wonder, wide-eyed, inside a procession that does not share it.
-  tension_change: The first freedom is a road with a verdict at the end.
   state_change: He is in the city on foot. The house has a place in the march.
   related_beats:
   - references/homeland/design/beats/nineteen-years-inside#1

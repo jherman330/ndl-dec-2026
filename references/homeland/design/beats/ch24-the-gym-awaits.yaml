@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch24-the-gym-awaits
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 78
   paragraph_end: 85
   beat_type: reveal
-  function: Name succession as the reason Dinin would want Drizzt dead.
   participants:
   - Drizzt Do'Urden
   - Zaknafein Do'Urden
   action: Drizzt says Zak has made an enemy. Zak laughs that he has made many and will make many more before the day ends. Drizzt's actions have inspired jealousy in the older brother, and Drizzt is the one who should be wary. Drizzt reasons that Dinin hates Zak openly. Zak answers that Dinin would gain nothing from his death. Zak is no threat to Dinin. Drizzt is, and Zak lets the word hang. Drizzt protests that Dinin has nothing he desires. Zak says Dinin has power. He is the elderboy now and was not always. Drizzt says Dinin killed Nalfein, the brother he never met. Zak asks if he knows of this. Perhaps Dinin suspects that another secondboy will follow the same course to the elderboy's place.
   information: Nalfein's death at Dinin's hand is treated as something Drizzt already knows. Zak offers the suspicion as Dinin's, not as a plan Drizzt holds.
   emotional_change: A warning about Zak's new enemy turns into a warning about Drizzt's brother.
-  tension_change: An open hate is set aside for a quieter one.
   state_change: Drizzt has been told he threatens Dinin's rank.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 86
   paragraph_end: 93
   beat_type: confrontation
-  function: Answer the elemental with mockery and a claim of centuries.
   participants:
   - Drizzt Do'Urden
   - Zaknafein Do'Urden
   action: Drizzt growls enough. He is tired of the system of ascension. He thinks that Zak knows it well, and asks himself how many Zak murdered to attain the position. Zak names the earth elemental, whistles, calls it a powerful foe defeated this day, and bows in mockery beyond any doubt. He asks what is next for the young hero, a daemon or a demigod, and starts a line about there being nothing that can stop him. Drizzt says he has never heard such senseless words from Zak's mouth, and asks if he has inspired jealousy in someone besides his brother. Zak cries jealousy, tells him to wipe his nose, calls him a sniveling little boy, and claims a dozen earth elementals have fallen to his blade, and daemons too. He tells Drizzt not to overestimate deeds or abilities. He is one warrior among a race of warriors, and forgetting that will prove fatal. The line ends in a pointed sneer. Drizzt begins to consider how real their appointed practice in the gym will become. He says he knows his abilities and his limitations. A digit stands in the source where a pronoun would, in the claim that he has learned to survive. The digit is not restored. Zak shoots back that he has survived for so many centuries.
   information: The dozen elementals and the daemons are Zak's claim. The murder count in Drizzt's thought is unnumbered. The practice is already appointed and now in doubt.
   emotional_change: Weariness with the system flares into sarcasm on both sides.
-  tension_change: A lesson about rank becomes a preview of a lethal practice.
   state_change: The gym is the unfinished business, and both of them are treating it as possibly real.
   related_beats:
   - references/homeland/design/beats/ch24-the-gym-awaits#1
@@ -43,14 +38,12 @@ beats:
   paragraph_start: 94
   paragraph_end: 97
   beat_type: setup
-  function: Postpone the blades because Malice has already summoned the family.
   participants:
   - Drizzt Do'Urden
   - Zaknafein Do'Urden
   action: Drizzt says, calmly, that the gym awaits. Zak corrects him. His mother awaits. She bids them all to the chapel. He tells Drizzt not to fear, because there will be time for their meeting. Drizzt walks past without another word, suspecting the blades will finish the conversation. He wonders what has become of Zaknafein, and whether this is the teacher from the years before the Academy. He cannot sort the feelings. Either the stories of Zak's exploits have changed how he sees the man, or something harder has entered the weapon master's demeanor since the return.
   information: The chapel summons from the priestesses reaches the corridor here, through Zak. The gym is deferred, not cancelled.
   emotional_change: Calm challenge gives way to a private confusion he does not voice.
-  tension_change: An immediate fight is delayed into a question about the man.
   state_change: Both are bound for the chapel, with the gym still appointed.
   related_beats:
   - references/homeland/design/beats/ch24-the-gym-awaits#2

@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch20-unlike-the-stories
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 25
   paragraph_end: 27
   beat_type: exposition
-  function: Teach the forest as a nervous system the drow do not have.
   participants:
   - Dinin Do'Urden
   - the patrol
   action: Under the boughs he assures them the trees are akin to the mushroom groves, neither sentient nor harmful. The younger fighters still bring weapons up for a squirrel on a branch, an unseen bird, a cricket. One word for the branch is damaged and paraphrased as overhead. Their world is silent. This one chatters with spring. At home, almost everything that lives will harm what enters its lair. His course holds. The song drowns the other sounds. The fire shows through the boughs.
   information: The assurance does not calm the flinch. The course is accurate.
   emotional_change: Tentative movement, and a startle at every small life.
-  tension_change: Open night narrows into a wood that is hunting them with noise.
   state_change: They are close enough that the song covers the forest.
   related_beats: []
   confidence: inferred
@@ -26,7 +23,6 @@ beats:
   paragraph_start: 28
   paragraph_end: 30
   beat_type: recognition
-  function: Replace the wretches with the dance.
   participants:
   - Drizzt Do'Urden
   - the surface elves
@@ -34,7 +30,6 @@ beats:
   action: Surface elves are the most alert of races, and an ordinary stalker would not have arrived unheard. The drow line the glade unnoticed. A score of faeries dance and sing. He is transfixed by the joy and hardly notices Dinin's silent orders. Children dance among them, known by size, as free as the adults. They seem innocent, full of life, wistful, and bound by a friendship deeper than any he knew in the city. They are unlike the hating wretches of Hatch'net's tales. He senses, more than watches, the group fanning to improve the advantage. His eyes stay on the glade.
   information: The count is a score. They are not described as armed. The commands are the hand code he misses.
   emotional_change: Startle at the woods gives way, in him, to a transfixed tenderness.
-  tension_change: A stalk becomes a recognition the line does not share.
   state_change: He has a true picture of the camp and has not reported it.
   related_beats:
   - references/homeland/design/beats/ch20-unlike-the-stories#1
@@ -45,14 +40,12 @@ beats:
   paragraph_end: 31
   beat_type: other
   beat_type_label: paralysis
-  function: Spend the moment he would have used to stop them.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
   action: Dinin taps his shoulder, points to the small crossbow at his belt, and slips into the brush. Drizzt wants to stop them and make them observe the people they are ready to call enemies. His feet stay rooted. His tongue is heavy in a sudden dryness. He looks to Dinin and can only hope the labored breath is mistaken for battle-lust.
   information: No word gets out. The hope about Dinin's reading is his.
   emotional_change: Tenderness locks into dryness and a hope that his body is lying successfully.
-  tension_change: The last chance to halt the line passes in silence.
   state_change: He is placed, and he has not refused the place.
   related_beats:
   - references/homeland/design/beats/ch20-unlike-the-stories#2

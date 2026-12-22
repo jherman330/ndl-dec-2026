@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch22-as-wicked-as-surface-elves
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 6
   paragraph_end: 9
   beat_type: exposition
-  function: Let Dinin answer the wickedness and miss the raid inside the question.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
@@ -19,7 +17,6 @@ beats:
   action: Drizzt counts three full patrol groups on the eastern field, dozens of anxious drow where few stalagmites usually leave the city open. Dinin says gnomes are not to be taken lightly, that they are wicked and powerful. Drizzt interrupts to ask if they are as wicked as surface elves, and covers the sarcasm with false exuberance. Dinin warns "Almost," grimly, and misses the connotations. He points to a contingent of female drow joining, clerics, one of them a high priestess. The rumors of activity must have been confirmed.
   information: The muster includes priestesses, so the rumors have official weight. Dinin's "almost" ranks gnomes just under surface elves and does not pick up the challenge in the comparison.
   emotional_change: Anxious assembly on Dinin's side, a sarcasm Drizzt has to hide.
-  tension_change: A gathering becomes a confirmed expedition with clerics in it.
   state_change: The patrol is committed, and a high priestess is present. She is not named.
   related_beats: []
   confidence: observed
@@ -28,14 +25,12 @@ beats:
   paragraph_start: 10
   paragraph_end: 13
   beat_type: reflection
-  function: Open a refusal, close it as absurd, and announce the relief before the cat is shown.
   participants:
   - Drizzt Do'Urden
   - Masoj Hun'ett
   action: A shudder runs through Drizzt, prebattle excitement lessened by fear of a repeat of the surface tragedy, not by fear of harm or of the gnomes. He shakes the black thoughts away and tells himself that this time, unlike the surface expedition, his home is being invaded, that the gnomes crossed the boundaries, and that the city has no choice if they are as evil as Dinin and the others claim. The paragraph ends on "If." His celebrated patrol is selected to lead. He takes the point, unsure and unthrilled, and contemplates leading them astray or warning the gnomes to flee. He calls the notion absurd. He cannot stop Menzoberranzan's course or hinder the two score impatient warriors at his back. He is trapped again, on the edge of despair. Masoj appears and, in the narration's phrase, makes everything better.
   information: The surface expedition is the prior tragedy he is afraid of repeating. The "If" keeps the wickedness conditional. The warning fantasy is thought, then discarded. Two score is the force he says he cannot hinder.
   emotional_change: Excitement thins into fear, then into a despair the wizard's arrival is said to lift.
-  tension_change: A moral opening is shut by the size of the patrol, and the shut door is immediately offered a companion.
   state_change: Drizzt is point of the leading patrol, still doubting, and Masoj is on the expedition.
   related_beats:
   - references/homeland/design/beats/ch22-as-wicked-as-surface-elves#1
@@ -45,7 +40,6 @@ beats:
   paragraph_start: 14
   paragraph_end: 16
   beat_type: arrival
-  function: Spend the relief as a reunion the line can see.
   participants:
   - Drizzt Do'Urden
   - Guenhwyvar
@@ -53,7 +47,6 @@ beats:
   action: Masoj calls Guenhwyvar. The panther comes bounding. He leaves the cat beside Drizzt and heads back toward his place. Neither Drizzt nor Guenhwyvar can hide the elation. The surface raid and the time at home have kept them apart for the interval printed as "mere than a month." The cat thumps his side hard enough to nearly knock him down. He answers with a heavy pat, rubbing the ear.
   information: The cat is Masoj's to call and to station. The absence is tied to the surface raid and to time at home. "Mere than" is read as the discernible "more than," not as a second number.
   emotional_change: Despair breaks into a smile neither of them will hide.
-  tension_change: The public joy is a risk, because the wizard who stationed the cat is still in the line.
   state_change: Guenhwyvar is beside the point, on loan from Masoj.
   related_beats:
   - references/homeland/design/beats/ch22-as-wicked-as-surface-elves#2
@@ -63,7 +56,6 @@ beats:
   paragraph_start: 17
   paragraph_end: 19
   beat_type: confrontation
-  function: Put the murder mutter in the same paragraph as the scowl Drizzt can interpret.
   participants:
   - Drizzt Do'Urden
   - Guenhwyvar
@@ -71,7 +63,6 @@ beats:
   action: Drizzt and the cat turn together, conscious of an unhappy glare. Masoj stands with arms crossed and a scowl heating his face. One paragraph then places his mutter, that he shall not use the cat to kill Drizzt and that he wants the pleasure for himself, against Drizzt's wonder whether jealousy prompted the scowl. The wonder the paragraph continues is jealousy of Drizzt and the cat, or of everything, and the pain of being left behind on the surface raid, a spectator when the party returned in glory. Drizzt backs away from Guenhwyvar, sensitive to that pain. The mutter is not given an answer. Once Masoj moves farther down the line, Drizzt drops to a knee and throws a headlock on the cat.
   information: Masoj's intention to kill Drizzt himself, and not by the cat, is in the paragraph. The scene does not show Drizzt hearing those words. What Drizzt acts on is the pain of exclusion. The missing break between mutter and wonder is left as a join, not cleaned into a heard threat or a tidy aside.
   emotional_change: Shared elation pulls back into deference, then into a private headlock once the wizard is gone.
-  tension_change: A scowl becomes a stated murder plan for the reader, while the swordsman is shown managing a jealousy.
   state_change: Masoj is down the line, still intent on the killing for himself. Drizzt has the cat in his arms.
   related_beats:
   - references/homeland/design/beats/ch22-as-wicked-as-surface-elves#3

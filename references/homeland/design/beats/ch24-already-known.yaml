@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch24-already-known
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 13
   paragraph_end: 16
   beat_type: arrival
-  function: Bring the handmaiden into the anteroom in a form small enough to question.
   participants:
   - Matron Malice Do'Urden
   - Briza Do'Urden
@@ -19,7 +17,6 @@ beats:
   action: A short while later the four high priestesses gather at the spider idol. Sacred incense burns in a bowl of the deepest onyx, described as sweet, deathlike, and favored by the yochlol. The flame shifts from orange to green to brilliant red, takes shape, and answers the beckons and the urgency in Malice's voice. It becomes a hairless head, stretches, and consumes itself into a half-melted image with elongated eyes and a drooping mouth. The small figure demands, telepathically, who has summoned it. The thoughts boom in their heads.
   information: The incense and the bowl are the gate. No name has been asked yet.
   emotional_change: Ceremony tightens into the shock of a voice too large for the image.
-  tension_change: A private rite becomes an audience.
   state_change: A handmaiden is present in the anteroom.
   related_beats: []
   confidence: observed
@@ -28,7 +25,6 @@ beats:
   paragraph_start: 17
   paragraph_end: 22
   beat_type: confrontation
-  function: Make Malice justify a summons the handmaiden can punish.
   participants:
   - Matron Malice Do'Urden
   - Briza Do'Urden
@@ -37,7 +33,6 @@ beats:
   action: Malice claims the summons aloud so her daughters can hear, names herself a loyal servant, and bows. The yochlol vanishes in smoke and reappears full size behind her. Briza, Vierna, and Maya hold their breath as two sickly tentacles settle on their mother's shoulders. Malice accepts them and stays confident. The handmaiden asks why she dares the disturbance. Malice replies silently that she asks a simple question. The next line has no speaker tag. The yochlol then asks whether the question interests her enough to risk dire consequences. She says the answer is imperative. The daughters hear the handmaiden and only guess the silent replies.
   information: The untagged line is not assigned to a speaker. Silent speech is the method with a handmaiden, and the daughters are outside it.
   emotional_change: Confidence holds under the tentacles while the daughters freeze.
-  tension_change: A greeting becomes a risk of consequences.
   state_change: The summons is accepted as a body behind her, still unsatisfied.
   related_beats:
   - references/homeland/design/beats/ch24-already-known#1
@@ -47,7 +42,6 @@ beats:
   paragraph_start: 23
   paragraph_end: 28
   beat_type: reveal
-  function: Establish that the day's victory has made her worth a spoken greeting.
   participants:
   - Matron Malice Do'Urden
   - Briza Do'Urden
@@ -56,7 +50,6 @@ beats:
   action: The handmaiden asks whether Lloth would already have given an answer known to the handmaidens and thus to the Spider Queen, if she had chosen to. Malice says that before this day she may not have been deemed worthy, and that things have changed. The creature rolls its eyes back as if speaking to a distant plane. It then greets Matron Malice Do'Urden aloud, in a voice calm and overly smooth for the face. She returns greetings to it and to the Queen of Spiders, gives her daughters a wry smile, and does not turn around. The narration takes the spoken greeting as confirmation of her guess. The handmaiden says Daermon N'a'shezbaernon has pleased Lloth, that the males won the day even above the females who journeyed with them, and that the summons must be accepted. The tentacles slide off. It stands rigid, awaiting commands.
   information: The house's formal name in this greeting is Daermon N'a'shezbaernon. The males' victory is ranked above the females'. A few words are split by line breaks and are read only as the surrounding sentence.
   emotional_change: A risk becomes a private, wry satisfaction she shares with a look.
-  tension_change: Divine irritation loosens into permission.
   state_change: The audience is granted. She may command a question.
   related_beats:
   - references/homeland/design/beats/ch24-already-known#2
@@ -66,14 +59,12 @@ beats:
   paragraph_start: 29
   paragraph_end: 36
   beat_type: reveal
-  function: Trade the rumor for an unnamed house at war, and still lack the name.
   participants:
   - Matron Malice Do'Urden
   - Maya Do'Urden
   action: She says she begs only a simple answer and hunts for the phrasing. The yochlol tells her to ask, in a mocking tone that shows it already knows the question. She says the rumors say her house is threatened. It laughs at the word rumors. She replies that she trusts her sources. The next clause is missing its opening and its subject. What remains is that she would not have called if she did not believe the threat. The yochlol, amused, tells her to continue. An untagged line then addresses her by title, says they are more than rumors, and says another house plans war upon her. Maya gasps and takes scorn from her mother and sisters. Malice pleads for the name. If the house has pleased the Spider Queen this day, she bids Lloth to reveal the enemies so Do'Urden might destroy them.
   information: War is confirmed by a line with no speaker tag. The enemy house is still unnamed. The damaged clause is not completed with a supplied subject.
   emotional_change: Careful pleading breaks into Maya's fear and Malice's bid.
-  tension_change: A rumor becomes a declared war with no target.
   state_change: The family knows a house plans war. They do not know which.
   related_beats:
   - references/homeland/design/beats/ch24-already-known#3
@@ -83,13 +74,11 @@ beats:
   paragraph_start: 37
   paragraph_end: 41
   beat_type: confrontation
-  function: Refuse salvation and ask only for an equal chance to prove the house.
   participants:
   - Matron Malice Do'Urden
   action: The handmaiden muses that the other house may also have pleased the Spider Queen, and asks whether Lloth would then betray it. Malice protests that the enemies hold every advantage. They know Do'Urden, watch every day, and lay plans. She asks Lloth for knowledge equal to theirs, then to let the houses prove which is more worthy. One token in that plea is printed as Qnly and is not taken as a word. The handmaiden asks whether she would beg Lloth to intervene and save a pitiful house if the enemy is greater. Malice cries no. They would use the powers Lloth has given. Even if the enemy is stronger, that enemy will suffer great pain for the attack.
   information: She explicitly declines a rescue. The garbled token is refused as vocabulary.
   emotional_change: Protest hardens into a vow of pain.
-  tension_change: A request for a name becomes a test of whether she will beg.
   state_change: The house has promised to fight without asking Lloth to save it.
   related_beats:
   - references/homeland/design/beats/ch24-already-known#4
@@ -99,7 +88,6 @@ beats:
   paragraph_start: 42
   paragraph_end: 46
   beat_type: reversal
-  function: Give a hedged favor and then call the question already answered.
   participants:
   - Matron Malice Do'Urden
   - Briza Do'Urden
@@ -108,7 +96,6 @@ beats:
   action: The handmaiden sinks inward toward a home plane darker than Menzoberranzan. Malice clenches Briza's hand on her right and Vierna's on her left. They pass the bond on to Maya at the foot of the circle. At length the creature says the Spider Queen is pleased and that she will favor House Do'Urden more than the enemies when battle rings out, then adds perhaps. Malice flinches and accepts that Lloth never promises. She dares to protest that the question was the reason for the summons. A flash blinds the four. Sight returns on the yochlol, tiny again, glaring from the flames. It proclaims that the Spider Queen does not give an answer already known. The voice cuts the ears. A second flash, and the yochlol is gone. The bowl is sundered into a dozen pieces.
   information: The favor is real and hedged. The name is refused because it is already known. The precious bowl is destroyed.
   emotional_change: A linked hope breaks into flinch and then into the shock of the flash.
-  tension_change: Permission collapses into a riddle pointed back at the family.
   state_change: The audience is over. The bowl is ruined. The secret is declared to be already inside the house.
   related_beats:
   - references/homeland/design/beats/ch24-already-known#5

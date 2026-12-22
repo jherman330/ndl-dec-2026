@@ -1,0 +1,74 @@
+# Beats for one scene.
+id: references/homeland/design/beats/purple-in-both-worlds
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/purple-in-both-worlds
+status: draft
+beats:
+- id: references/homeland/design/beats/purple-in-both-worlds#1
+  order: 1
+  paragraph_start: 55
+  paragraph_end: 57
+  beat_type: exposition
+  function: Put the child in the matron's hands as a replacement.
+  participants:
+  - Matron Malice Do'Urden
+  - Drizzt Do'Urden
+  action: She studies him and finds the body in place.
+  information: Nalfein is called the dead elderboy, and this boy will have trouble replacing him.
+  emotional_change: Practical assessment, not tenderness.
+  tension_change: The deficiency question is still open.
+  state_change: Malice has accepted the body's fitness except the eyes.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/purple-in-both-worlds#2
+  order: 2
+  paragraph_start: 58
+  paragraph_end: 67
+  beat_type: reveal
+  function: Test the color in the other spectrum.
+  participants:
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  - Drizzt Do'Urden
+  action: Briza alone fetches the sacred candle. The baby does not cry when the flame comes near. Malice sees purple in both worlds.
+  information: She has never heard of such eyes. Vierna gasps at the lavender orbs. The source uses violet, purple, and lavender for the same eyes.
+  emotional_change: Startlement, then a warning.
+  tension_change: The defect is confirmed as real and not blindness.
+  state_change: The color is Malice's knowledge, not only the sisters'.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/purple-in-both-worlds#3
+  order: 3
+  paragraph_start: 68
+  paragraph_end: 71
+  beat_type: confrontation
+  function: Show the cost of a thought.
+  participants:
+  - Vierna Do'Urden
+  - Matron Malice Do'Urden
+  action: Vierna almost answers the warning with gossip about her mother's lovers, bites it back, and fears she was read.
+  information: Malice's exploits are nearly legendary. Thinking that gossip can get you executed. Malice's narrowed eyes are the scare. The next sentence is the assignment, not an accusation.
+  emotional_change: Resentment becomes fear.
+  tension_change: A private thought feels like a detected crime.
+  state_change: The insult is unsaid.
+  related_beats:
+  - references/homeland/design/beats/purple-in-both-worlds#2
+  confidence: inferred
+- id: references/homeland/design/beats/purple-in-both-worlds#4
+  order: 4
+  paragraph_start: 72
+  paragraph_end: 76
+  beat_type: decision
+  function: Bind the sister to the child.
+  participants:
+  - Matron Malice Do'Urden
+  - Vierna Do'Urden
+  - Briza Do'Urden
+  action: She refuses Briza, orders Vierna to wean him as a page prince, and says the task can aid her or destroy her.
+  information: Maya is younger. Vierna hopes for high priestess in a few years. The chore will take at least ten years.
+  emotional_change: Protest dies into grim acceptance.
+  tension_change: The threat replaces the argument.
+  state_change: Vierna is responsible for Drizzt.
+  related_beats: []
+  confidence: observed

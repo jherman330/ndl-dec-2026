@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch23-cut-off-the-gnomes-hands
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 51
   paragraph_end: 54
   beat_type: reversal
-  function: Stop the retreat with paralysis and bury the cat's return under the slaughter.
   participants:
   - Belwar Dissengulp
   - Drizzt Do'Urden
@@ -21,7 +19,6 @@ beats:
   action: Belwar stops talking and stops moving, too suddenly. The drow clerics have led in with paralyzing spells. Belwar and another gnome are held. The rest, realizing it, scramble wildly for the rear exit. The warriors, Guenhwyvar leading, charge in. Any relief Drizzt might have felt at seeing the cat unharmed is buried under the slaughter. Dinin and his troops cut into the disorganized gnomes with typical drow savagery. In seconds that seem like hours to Drizzt, only Belwar and the other gnome in the clerical spell remain alive in the chamber. Several svirfnebli manage the back corridor. Most of the patrol is off in pursuit.
   information: The cat is alive and leading the charge. Drizzt registers that and loses it under the killing. Paralysis, not the clean blow, is what stops Belwar. Most of the pursuers leave. Two paralyzed gnomes and a smaller drow group remain.
   emotional_change: The flight's urgency collapses. Relief at the cat is buried. The seconds stretch.
-  tension_change: A retreat becomes a finished slaughter with two bodies still held up.
   state_change: The chamber's living gnomes are the two in the spell. Drizzt is still there to see it. Guenhwyvar is with the attackers.
   related_beats:
   - references/homeland/design/beats/ch23-a-single-clean-blow#5
@@ -31,7 +28,6 @@ beats:
   paragraph_start: 55
   paragraph_end: 57
   beat_type: arrival
-  function: Return the brother, the blades, and the order to finish the held gnomes.
   participants:
   - Masoj Hun'ett
   - Guenhwyvar
@@ -40,7 +36,6 @@ beats:
   action: Masoj comes in last, thoroughly wretched in mud-covered clothing. "Thorougly" is the spelling. He stays at the tunnel exit and does not look Drizzt's way except to note that the panther stands protectively beside the secondboy of House Do'Urden. Dinin tells Drizzt he has again found his measure of luck, and more, and cuts the bonds. Looking at the carnage, Drizzt is not so sure. Dinin hands back the scimitars, turns to the drow watching the two paralyzed gnomes, and instructs him to finish them.
   information: Masoj's mud matches the spell that pulled him out. He sees the cat's choice of place and does not greet Drizzt. Dinin reads survival as luck. Drizzt's answer is the room. The scimitars are restored. The two gnomes are ordered killed.
   emotional_change: A brother's congratulation meets a look at the dead. The wizard's silence is a note, not a speech.
-  tension_change: Rescue arrives already aimed at an execution.
   state_change: Drizzt is free, armed, and present for the finishing. Guenhwyvar is beside him. Masoj is at the exit.
   related_beats:
   - references/homeland/design/beats/ch23-the-gnomes-took-him#3
@@ -50,7 +45,6 @@ beats:
   paragraph_start: 58
   paragraph_end: 60
   beat_type: confrontation
-  function: Make the victim's understanding the pleasure of the spell.
   participants:
   - a drow warrior
   - the high priestess
@@ -58,7 +52,6 @@ beats:
   action: A wide smile spreads. The warrior pulls a jagged knife and holds it up in front of a gnome's face, teasing the helpless creature. He asks the high priestess if they can see it. She replies that that is the fun of the spell. The svirfneblin understands what is about to happen. Even now he is struggling to break the hold.
   information: The paralysis leaves sight and understanding. The priestess names that remainder as the fun. The knife has not yet struck.
   emotional_change: Teasing delight on the warrior's side, a struggle inside a body that cannot answer it.
-  tension_change: An order to finish becomes a performance of the victim's knowledge.
   state_change: One paralyzed gnome is faced with the knife and knows it. The stroke is still withheld.
   related_beats:
   - references/homeland/design/beats/ch23-cut-off-the-gnomes-hands#2
@@ -68,7 +61,6 @@ beats:
   paragraph_start: 61
   paragraph_end: 65
   beat_type: loss
-  function: Spend the slave-argument on one gnome and leave the leader for the next plea.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
@@ -79,7 +71,6 @@ beats:
   action: Drizzt blurts "Prisoners!" The paragraph prints "Dillin" where the brother turns with the others, and "the draw with the dagger" for the scowling fighter. Both are read as Dinin and the drow already holding the knife, not as a second brother or a new verb. The scowl is angry and disappointed. Drizzt asks Dinin, hopefully, if the captives might be for House Do'Urden, if the house could benefit. Dinin replies that svirfnebli do not make good slaves. The high priestess agrees. A damaged quote opens her "No." She moves beside the fighter and nods. His smile returns tenfold. He strikes hard. Only Belwar remains.
   information: House profit is the argument Drizzt uses, not mercy. Dinin and the priestess refuse the gnome as a slave. One of the two paralyzed gnomes is killed. Belwar is still held. The letter-errors are not a new person and not a separate action called a draw.
   emotional_change: A blurt of hope hits disappointment, then a smile that widens for the strike.
-  tension_change: A stay of execution fails, and the room narrows to the leader.
   state_change: One gnome is dead under the knife. Belwar is the remaining prisoner. Drizzt's slave-reason has been refused.
   related_beats:
   - references/homeland/design/beats/ch23-cut-off-the-gnomes-hands#3
@@ -89,7 +80,6 @@ beats:
   paragraph_start: 66
   paragraph_end: 73
   beat_type: decision
-  function: Buy the life with a story of reputation, and let Dinin price it at the hands.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
@@ -99,7 +89,6 @@ beats:
   action: The warrior waves the blood-stained dagger and moves in front of the gnome leader. Drizzt protests "Not that one!" He wants to say Belwar can do them no harm and that killing the defenseless gnome would be cowardly and vile. He knows appealing to his kin for mercy would be a waste of time. He cannot bear any more. Dinin's expression is anger more than curiosity. Drizzt grasps the slim hope he can find. If the leader is killed, no gnome remains to return and tell of drow strength. Send him back to tell of the folly of entering the drow domain. Dinin looks to the high priestess. She says it seems proper reasoning, and nods. A damaged quote mark sits on that agreement. Dinin is not certain of his brother's motives. Eyes still on Drizzt, he tells the warrior to cut off the gnome's hands.
   information: The mercy speech is withheld. The speech that is used is deterrence and reputation. The priestess accepts that reasoning. Dinin accepts the life and adds the hands, as a test aimed at Drizzt rather than as a plan he had before the plea. He does not trust the motive.
   emotional_change: Protest that cannot bear more is forced into a cold reason. Dinin's anger stays on his brother.
-  tension_change: A second execution pauses, then renames itself as a mutilation.
   state_change: Belwar is to live and to lose his hands. Drizzt has been identified as the reason for the change.
   related_beats:
   - references/homeland/design/beats/ch23-a-single-clean-blow#2
@@ -110,7 +99,6 @@ beats:
   paragraph_start: 74
   paragraph_end: 81
   beat_type: loss
-  function: Take the hands without the scream, and let Belwar read the apology.
   participants:
   - Drizzt Do'Urden
   - Dinin Do'Urden
@@ -120,7 +108,6 @@ beats:
   action: Drizzt does not flinch. He realizes that if he does, Dinin will slaughter Belwar. The warrior puts the dagger away and takes out his heavy sword. Dinin says to wait, still eyeing Drizzt, and to release the spell first. He wants to hear the screams. Several drow put sword tips at Belwar's neck while the high priestess releases the hold. Belwar makes no moves. He holds both arms straight out and motionless. The narration calls him brave. Drizzt averts his gaze, unable to watch, awaiting and fearing the cry. Belwar notes the reaction and asks himself if it was compassion. The sword swings. Belwar never takes his stare off Drizzt as the blade cuts across the wrists, lighting a million fires of agony. He does not scream. He will not give Dinin the satisfaction. He looks back to Drizzt one final time as two fighters usher him out, and he recognizes the true anguish, and the apology, behind the feigned impassive facade.
   information: The flinch would have killed Belwar, by Drizzt's reading of Dinin, so the face is a performance. Belwar sees the look-away as a possible compassion and, at the door, sees anguish and apology under the impassive facade. The scream Dinin wanted is refused. The hands are gone. Belwar is being led out alive. The clean blow he promised is not the stroke he receives.
   emotional_change: Held stillness on both sides. Agony without the cry. Recognition, on Belwar's side, of an apology.
-  tension_change: A staged scream fails, and the mutilation leaves with the victim.
   state_change: Belwar is handless and leaving. Drizzt has watched without a flinch and has been seen doing it. Dinin does not get the sound he ordered.
   related_beats:
   - references/homeland/design/beats/ch23-cut-off-the-gnomes-hands#5

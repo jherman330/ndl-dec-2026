@@ -1,0 +1,77 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch10-this-farce
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch10-this-farce
+status: draft
+beats:
+- id: references/homeland/design/beats/ch10-this-farce#1
+  order: 1
+  paragraph_start: 1
+  paragraph_end: 3
+  beat_type: setup
+  function: Clear the weapon master out of the farce.
+  participants:
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  action: Briza reports that Zaknafein and Rizzen were sent to the Academy with a message for Vierna and will not return for many hours.
+  information: The errand is timed to Narbondel's light. The word for the message is printed damaged and is read here as a message.
+  emotional_change: Malice's question settles into satisfaction.
+  tension_change: The plot can start because its likeliest witness is gone.
+  state_change: Zaknafein and Rizzen are away. Vierna is at the Academy to be reached.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch10-this-farce#2
+  order: 2
+  paragraph_start: 4
+  paragraph_end: 12
+  beat_type: exposition
+  function: Put the test in the family's history before it is used on the boy.
+  participants:
+  - Briza Do'Urden
+  - Maya Do'Urden
+  - Matron Malice Do'Urden
+  action: Maya has never heard of such a deception. Briza says it was planned for another of the house nearly four centuries ago. Malice says it was to be done to Zaknafein until Matron Vartha's death broke the plan. Duties kept them from attempting it on him. Maya concludes they will try it on Drizzt.
+  information: Vartha was Malice's mother. Malice was still in training at the priestess school, the name printed with a broken mark, and had not passed her first century. Nalfein and Briza became nobles when Vartha died. Malice calls that time unpleasant and Briza answers that they survived.
+  emotional_change: Maya's doubt becomes a reason. Malice's agreement is flat.
+  tension_change: An old unfinished cruelty becomes today's duty.
+  state_change: Drizzt replaces Zaknafein as the subject of the test.
+  related_beats: []
+  confidence: inferred
+- id: references/homeland/design/beats/ch10-this-farce#3
+  order: 3
+  paragraph_start: 13
+  paragraph_end: 19
+  beat_type: decision
+  function: Choose stain over sacrifice, and aim the stain at Zaknafein as well as at Drizzt.
+  participants:
+  - Matron Malice Do'Urden
+  - Briza Do'Urden
+  - Maya Do'Urden
+  action: Malice says the punishment of the house whose name is printed damaged convinced her. Briza and Maya agree that Drizzt looked revolted through the execution. He will leave for the Academy soon, so they must stain his hands with drow blood and steal his innocence. Briza calls it too much trouble for a male and asks why they do not give him to Lloth. Malice answers that she will bear no more children and that every member matters if the house is to rise. The narrator adds that she hates Zaknafein as much as she desires him, and that a heartless Drizzt would distress him.
+  information: The damaged house-name is tied, in the next lines, to the execution they watched. It is not treated as a second, different house. The secret about Zaknafein is not spoken to the daughters.
+  emotional_change: Briza's grumble meets a growl. Malice's public need and her private spite sit together.
+  tension_change: Sacrifice is refused. A staged murder is ordered.
+  state_change: The day's work is to convert him, not to kill him.
+  related_beats:
+  - references/homeland/design/beats/ch10-this-farce#2
+  confidence: inferred
+- id: references/homeland/design/beats/ch10-this-farce#4
+  order: 4
+  paragraph_start: 20
+  paragraph_end: 24
+  beat_type: setup
+  function: Build the victim the practice room will believe is a drow.
+  participants:
+  - Matron Malice Do'Urden
+  - Maya Do'Urden
+  - Briza Do'Urden
+  - Byuchyuch
+  action: Malice claps and a chest walks in on eight spider legs, with a nervous goblin behind it. She calls him by name in a comforting tone and casts a long spell. His features bulge, his skin darkens, and he looks like a male drow, pleased and unaware. Maya names him her champion and promises a free commoner's place if he kills one inferior fighter. After ten years indentured, he is eager. Malice leads them out of the anteroom.
+  information: One printed form of his name is split by a hyphen. The card treats that as the same slave. The transformation is appearance only.
+  emotional_change: The sisters admire the spell. The slave's happiness is ignorance.
+  tension_change: The farce has a body and is walking toward Drizzt.
+  state_change: Byuchyuch wears a drow shape and a false bargain.
+  related_beats:
+  - references/homeland/design/beats/ch10-this-farce#3
+  confidence: inferred

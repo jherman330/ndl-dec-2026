@@ -18,6 +18,6 @@ Write `references/homeland/design/heatmaps/<scene-slug>.yaml`:
 
 Each score has `dimension`, `value`, `rationale`, `locator` (`<chapter-id>#p<start>-p<end>`), and `confidence` of high, medium, or low. The rationale says what that level of presence does for the reader. A quiet scene may score low on action and high on emotion.
 
-`character_development` is how much a person changes. `character_revelation` is how much the reader's understanding of a person changes. A scene can reveal a nature that was already there and still score low on development. Score them apart. `emotional_intensity` is how strongly feeling is present. The scene's emotional-intent fields name what the reader is meant to feel.
+`character_development` is how much a person changes. `character_revelation` is how much the reader's understanding of a person changes. A scene can reveal a nature that was already there and still score low on development. Score them apart. `emotional_intensity` is how strongly feeling is present. Observed reader feeling, when recorded, lives under the scene's `observed` block and is not a heatmap score.
 
 A score with no locator is invalid. Set `status` to `draft`. Do not edit the scene card in this pass.

@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch11-claim-your-second-kill
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 11
   paragraph_end: 17
   beat_type: confrontation
-  function: Strip the friendly reading off the first exchange.
   participants:
   - Drizzt Do'Urden
   - Zaknafein Do'Urden
   action: Drizzt turns ready and laughs about a final fight. Zaknafein notes the smile and does not care whether it is a facade or real forgiveness for Maya's champion. He says nothing and attacks in a flurry. Drizzt promises to remember the teaching, to carve his name in Melee-Magthere, and to make him proud. The scowl surprises him. The next attack is a straight stab at the heart. He barely slips it. Zaknafein calls his certainty a lie and calls him a dancer and a pretender to a title he cannot understand. Lavender eyes and a new strength answer. Zaknafein keeps the lesson going.
   information: A damaged break splits the word "cannot" in the pretender line. The sense is the refusal of the title. Drizzt does not yet know this is more than custom.
   emotional_change: Pride and laughter break into confusion, then into fire.
-  tension_change: A farewell spar becomes a thrust meant to impale.
   state_change: Drizzt is on notice that the bout is hostile. He has claimed the title of drow warrior and been refused it.
   related_beats: []
   confidence: inferred
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 18
   paragraph_end: 24
   beat_type: reveal
-  function: Define murder as the feeling the title would require.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: Zaknafein asks if Drizzt knows the emotions of murder and has reconciled the act he committed. The answer is a growl and another attack. Zaknafein taunts with the pleasure of killing a high priestess and asks if he has heard the screams of dying children. A broken print splits that word. Drizzt lets up. Zaknafein will not. He aims every thrust at a vital spot, says the screams echo for centuries, then stops and spreads his arms.
   information: The children's screams are the same kind of memory he carried out of the anteroom. This scene does not say they are the DeVir children. That link is the reader's, and it is marked inferred.
   emotional_change: Fury meets a taunt that asks for shame. The pause is offered so the words can weigh.
-  tension_change: The fight halts on an open body. The next move is a choice, not a parry.
   state_change: The lesson has been stated. Drizzt has not answered it in words.
   related_beats:
   - references/homeland/design/beats/ch11-claim-your-second-kill#1
@@ -43,14 +38,12 @@ beats:
   paragraph_start: 25
   paragraph_end: 30
   beat_type: decision
-  function: Invite the second kill and record the refusal.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: He taps his stomach and tells Drizzt to claim a second kill where the pain is greatest, so the screams will echo, and thus prove the title. He laughs at the hesitation and describes the reputation of the boy who slew Menzoberranzan's most honored weapon master. Drizzt damns him and does not attack. Zaknafein repeats that he should not claim a title he cannot understand. Drizzt comes on in a new fury whose purpose is to defeat the teacher and steal the taunts, not to kill.
   information: The whispered name in the halls is Zaknafein's picture of what Drizzt is supposed to desire. The print breaks the name's punctuation.
   emotional_change: The smile is gone. Shame and anger choose a display instead of a murder.
-  tension_change: An easy kill is refused. A harder fight begins with a limit on it.
   state_change: Drizzt has declined the second murder. He is trying to win without it.
   related_beats:
   - references/homeland/design/beats/ch11-claim-your-second-kill#2
@@ -60,14 +53,12 @@ beats:
   paragraph_start: 31
   paragraph_end: 40
   beat_type: gain
-  function: Give him the throat and show that Zaknafein is delaying.
   participants:
   - Drizzt Do'Urden
   - Zaknafein Do'Urden
   action: Drizzt is brilliant and keeps the initiative for many minutes. Zaknafein is on his heels, dreading the conclusion, an outcome he has already decided is the most preferable. He can no longer stand the delay. A lazy thrust loses him a sword. His empty hand finds a ceramic ball of the kind that has aided him before. A damaged join prints the ball and the word "one" as a single token. Drizzt, remembering old reversals, will not rush. He works the advantage, pins the remaining sword to the floor, and stops the other scimitar an inch from the throat.
   information: The preferable outcome is not glossed. Zaknafein fingers the ball and cannot come to terms with what he must do. That duty is also unnamed here.
   emotional_change: Drizzt's fury becomes controlled confidence. Zaknafein's dread is in the delay, not in a speech.
-  tension_change: The student holds the kill and does not take it. The hidden ball is the unfinished answer.
   state_change: One sword is lost. The throat is available. The trick is in Zaknafein's hand and unused.
   related_beats:
   - references/homeland/design/beats/ch11-claim-your-second-kill#3

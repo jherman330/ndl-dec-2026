@@ -1,0 +1,56 @@
+# Beats for one scene.
+id: references/homeland/design/beats/ch29-for-zaknafein
+type: beats
+work: references/homeland/work
+scene_id: references/homeland/design/scenes/ch29-for-zaknafein
+status: draft
+beats:
+- id: references/homeland/design/beats/ch29-for-zaknafein#1
+  order: 1
+  paragraph_start: 93
+  paragraph_end: 94
+  beat_type: arrival
+  function: Answer the call before the city is seen again.
+  participants:
+  - Guenhwyvar
+  action: Carried on the silent winds of the Astral Plane, the call comes. The entity of the panther stands, ignoring its pains, and takes note of a familiar, comforting voice. The cat runs with all its heart and strength to answer the summons of its new master.
+  information: The words of the call are not given. The pains are present and ignored. "New master" is the narration's name for the summoner, and the summoner is not shown in these two paragraphs.
+  emotional_change: Pain is set aside for a voice that comforts.
+  tension_change: The chapel's order is left behind. The plane answers something else.
+  state_change: Guenhwyvar is running toward the summons.
+  related_beats: []
+  confidence: observed
+- id: references/homeland/design/beats/ch29-for-zaknafein#2
+  order: 2
+  paragraph_start: 95
+  paragraph_end: 97
+  beat_type: reflection
+  function: Refuse the kin and keep Zak as the lesson.
+  participants:
+  - Drizzt Do'Urden
+  - Guenhwyvar
+  action: A short while later he creeps from a little tunnel with Guenhwyvar beside him, crosses the Academy courtyard, and looks down on Menzoberranzan for the last time. He asks the cat, quietly, what place this is that he calls home. These are his people by skin and by heritage, and he is no kin to them. They are lost and ever will be. He wonders, whispering, how many others are like him. He names Zaknafein a doomed soul, poor Zak, and says he does this for him. He leaves as Zak could not. Zak's life has been his lesson, a dark scroll etched by the heavy price of Matron Malice's evil promises.
+  information: The last look is stated as the last. The kin refusal keeps skin and heritage and drops kinship. The number of others is a wonder, not a count. The lesson is the price of Malice's promises, as he says it to the cat.
+  emotional_change: The arrival beside the cat settles into a quiet indictment and a whispered debt.
+  tension_change: Escape pauses on a view he is already calling final.
+  state_change: He and Guenhwyvar are above the city, and he has named the leaving as Zak's untaken exit.
+  related_beats:
+  - references/homeland/design/beats/ch29-for-zaknafein#1
+  confidence: observed
+- id: references/homeland/design/beats/ch29-for-zaknafein#3
+  order: 3
+  paragraph_start: 98
+  paragraph_end: 100
+  beat_type: departure
+  function: Step out of the city behind the cat.
+  participants:
+  - Drizzt Do'Urden
+  - Guenhwyvar
+  action: His voice rises. He cries the goodbye to Zak, his father, and asks him to take heart, as Drizzt does, that when they meet again in a life after this one it will surely not be in the hellfire their kin are doomed to endure. He motions the cat back into the tunnel, the entrance to the untamed Underdark. The cat's easy movements show him again how fortunate he is in a companion of like spirit, a true friend. Beyond the guarded borders the way will not be easy. They will be unprotected and alone, and by his estimation better off than they ever could be amid the evilness of the drow. He steps into the tunnel behind Guenhwyvar and leaves Menzoberranzan behind.
+  information: The narration's word for the rising cry is split, and a quote mark before the taking-heart clause is stray. Those marks are not repaired. The goodbye, the father, the later meeting, and the hellfire claim are the readable speech. Alone is his estimation of the road, and better-off is his estimation beside it. Zak is addressed and is not present.
+  emotional_change: A quiet look rises into defiance, then into the fortune of the friend.
+  tension_change: The last view ends. The unguarded dark is chosen over the city.
+  state_change: Both of them are in the tunnel. Menzoberranzan is behind him.
+  related_beats:
+  - references/homeland/design/beats/ch29-for-zaknafein#2
+  confidence: inferred

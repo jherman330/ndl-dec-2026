@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/house-devir-from-the-grove
 type: beats
 work: references/homeland/work
@@ -10,13 +9,11 @@ beats:
   paragraph_start: 44
   paragraph_end: 45
   beat_type: arrival
-  function: Put the target in view without approaching.
   participants:
   - Dinin Do'Urden
   action: He studies the five pillars, the gargoyles, and the shrieker ring.
   information: This is House DeVir, fourth house. Malice will handle the wards.
   emotional_change: Disobedience becomes hunter's attention.
-  tension_change: Distance keeps him safe and keeps the house on display.
   state_change: The target is identified in the geography.
   related_beats: []
   confidence: observed
@@ -25,13 +22,11 @@ beats:
   paragraph_start: 46
   paragraph_end: 47
   beat_type: reveal
-  function: Explain why a lesser house may strike.
   participants:
   - Dinin Do'Urden
   action: He reads the parapets as nervous and late.
   information: Matron Ginafae has lost Lloth's favor and was the last to know. DeVir has nearly four hundred soldiers and not enough time to fortify.
   emotional_change: Attention becomes expectation.
-  tension_change: The hush is the city's shared knowledge that a house will fall.
   state_change: DeVir is established as already selected.
   related_beats:
   - references/homeland/design/beats/house-devir-from-the-grove#1
@@ -41,13 +36,11 @@ beats:
   paragraph_start: 48
   paragraph_end: 49
   beat_type: gain
-  function: Let the watcher spend the victory early.
   participants:
   - Dinin Do'Urden
   action: He recites his sisters, his wizard brother, Zaknafein, and three hundred soldiers, then says ninth house aloud.
   information: The chapter has called Do'Urden tenth. Ninth is Dinin's line, not a completed fact.
   emotional_change: Assessment becomes pleasure.
-  tension_change: The danger remains. His feeling resolves toward triumph.
   state_change: No rank has changed. His intention is spoken.
   related_beats:
   - references/homeland/design/beats/house-devir-from-the-grove#2

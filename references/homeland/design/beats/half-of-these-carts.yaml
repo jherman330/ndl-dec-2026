@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/half-of-these-carts
 type: beats
 work: references/homeland/work
@@ -10,7 +9,6 @@ beats:
   paragraph_start: 90
   paragraph_end: 95
   beat_type: confrontation
-  function: Turn a jam into an audience with a matron.
   participants:
   - Briza Do'Urden
   - Matron Malice Do'Urden
@@ -18,7 +16,6 @@ beats:
   action: Two groups have locked the lane, neither yielding. Briza clears a few with the whip. Malice floats up to the leaders. They turn on her until her station shows. One begs pardon in a crude register. Another calls it an unfortunate accident. She looks at the crab legs and the other delicacies and says they have slowed her journey. They came to trade. She understands they are rivals, likely selling the same goods to the same house.
   information: The pardon's dialect is paraphrased as crude pleading. The goods and the rivalry are clear.
   emotional_change: Dwarven anger collapses into pleading. Her tone stays calm.
-  tension_change: A roadblock becomes a negotiation they cannot win.
   state_change: She has their attention and their inventory.
   related_beats: []
   confidence: observed
@@ -27,7 +24,6 @@ beats:
   paragraph_start: 96
   paragraph_end: 100
   beat_type: levity
-  function: Let Zak name the dinner inside the forgiveness.
   participants:
   - Matron Malice Do'Urden
   - Zaknafein Do'Urden
@@ -36,7 +32,6 @@ beats:
   action: She will forgive the insolence if half the carts reach the Do'Urden gate that night. They start to protest and drop it. They hate dealing with drow. The compensation will be appropriate. The house is not poor. Between the two caravans, enough remains for the customer they came to see. They know the pay will be thin and call it a business risk. They bow and clear the way. Zak winks. They eat well tonight. She would not let the chance slip without a gain.
   information: The delivery is ordered, not received. The wink is the interpretation he wants Drizzt to share.
   emotional_change: Their resentment settles into resigned politeness. Zak's feeling is a sly pleasure.
-  tension_change: The jam dissolves into a toll.
   state_change: Half the goods are promised to the gate. The road is open.
   related_beats:
   - references/homeland/design/beats/half-of-these-carts#1

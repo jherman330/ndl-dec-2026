@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/ch16-behold-a-drider
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 60
   paragraph_end: 66
   beat_type: departure
-  function: Get him out of the Academy on her say-so.
   participants:
   - Vierna Do'Urden
   - Drizzt Do'Urden
   action: He stops at the Tier Breche pillars. He has not graduated Melee-Magthere and believes he cannot pass. She calls it a formality and claims a mistress of Arach-Tinilith can graduate him. He is not sure, and he follows because he fears her anger and the Academy's edicts more than the doubt. They take the wide stairs into the city. He asks if they are going home. Not yet. He drops it.
   information: The graduation power is her claim. This walk does not show the ceremony completing. Home is refused in one word.
   emotional_change: Hesitation yields to a wary obedience.
-  tension_change: An Academy boundary is crossed without a rite he can see.
   state_change: He is in the city with her, unofficially or not, and not going home.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 67
   paragraph_end: 74
   beat_type: arrival
-  function: Bring them unseen onto the chasm floor.
   participants:
   - Vierna Do'Urden
   - Drizzt Do'Urden
   action: They cross to the eastern end, opposite the wall of the house. The name there is damaged and paraphrased as Do'Urden. Three tunnels, glowing scorpion statues, the smallest one. An hour. She knows the catacombs. He loses the way back. A low arch opens on a ledge and a wide chasm. She concentrates, speaks a few commands, taps both foreheads, and they levitate to the floor. Mist hugs the stone. He senses danger and evil. Wickedness hangs as thick as the mist. She signals that a masking spell hides them. They cannot see the pair. His hands ask who they are, and a scuttle answers before she does.
   information: Levitation and masking are her spells, not his. The return path is already gone from his memory. The damaged house name is not a second house.
   emotional_change: A long walk's uncertainty settles into dread.
-  tension_change: City streets become a hidden floor under something that is hunting without seeing.
   state_change: They are on the chasm floor, masked, with at least one creature nearby.
   related_beats:
   - references/homeland/design/beats/ch16-behold-a-drider#1
@@ -43,14 +38,12 @@ beats:
   paragraph_start: 75
   paragraph_end: 79
   beat_type: reveal
-  function: Name the drider and let him misread the moral.
   participants:
   - Drizzt Do'Urden
   - Vierna Do'Urden
   action: On a distant boulder a thing he first takes for a drow waits with a bow, confused, unable to find what entered. From the waist up it is a bloated pale drow. Below, a spider's body on eight legs. She is pleased by his disgust and tells him to look well. This is the fate of those who anger the Spider Queen. He asks what it is. She whispers drider, then signals that Lloth is not merciful. He watches it shift and search. Gender is impossible to tell and would not matter. It will leave no descendants. It is a tormented body that probably hates itself more than it hates them.
   information: The fate is her doctrine. The self-hatred is his inference, marked as probability. The masking is why the bow has no target yet.
   emotional_change: Disgust, which she wanted, and then a pity that stays on the creature.
-  tension_change: An unseen threat becomes a sentence displayed at a safe distance.
   state_change: He knows the name and the doctrine. The drider does not know them. She has the reaction she came for.
   related_beats:
   - references/homeland/design/beats/ch16-behold-a-drider#2

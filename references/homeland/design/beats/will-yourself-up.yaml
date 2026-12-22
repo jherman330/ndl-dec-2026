@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/will-yourself-up
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 6
   paragraph_end: 11
   beat_type: setup
-  function: Give an impossible climb that is actually a spell.
   participants:
   - Vierna Do'Urden
   - Drizzt Do'Urden
   action: He reaches for a handhold. She stops him and tells him to will himself up by the house emblem.
   information: He is to earn nobility. The coin's power has been only a raw sensation until now.
   emotional_change: Confusion under the fear of hesitation.
-  tension_change: A chore becomes a test.
   state_change: The task is named as levitation.
   related_beats: []
   confidence: observed
@@ -26,13 +23,11 @@ beats:
   paragraph_start: 12
   paragraph_end: 13
   beat_type: gain
-  function: Let the power work for a second.
   participants:
   - Drizzt Do'Urden
   action: He attunes to the emblem, rises onto a toe with no weight, smiles at her, and falls.
   information: Elation broke the concentration.
   emotional_change: Amazement, then self-blame.
-  tension_change: Success flickers and fails.
   state_change: He has levitated once and lost it.
   related_beats:
   - references/homeland/design/beats/will-yourself-up#1
@@ -42,14 +37,12 @@ beats:
   paragraph_start: 14
   paragraph_end: 17
   beat_type: confrontation
-  function: Answer the failure with another try and a threat.
   participants:
   - Vierna Do'Urden
   - Drizzt Do'Urden
   action: She calls him a foolish male, tells him to try a thousand times, and reaches for the whip. He continues through smaller successes and a fall from nearly ten feet without crying out.
   information: She thinks his mind as sharp as the females' and his stubbornness strong enough to outlast hunger. She flinches at the fall and does not stop him.
   emotional_change: His fear of the whip is less than his refusal. Her expectation replaces the scold.
-  tension_change: Injury is real. He steps back into place.
   state_change: The lesson is ongoing. He is unbroken.
   related_beats: []
   confidence: observed

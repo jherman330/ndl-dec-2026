@@ -14,16 +14,17 @@ source_spans:
   paragraph_start: 76
   paragraph_end: 85
 word_count: 565
-description: The raid's aftermath is told through a man who will not look at it. The children's deaths are heard, not staged as heroism.
-narrative_intent: Show the victory as corpse-magic and child-killing, and let Zak hear a lie he does not believe.
 pov: Zaknafein Do'Urden
-scene_objective: Make Zak pass the animated dead and the murdered children, then hear Dinin's claim about Nalfein.
-reader_knowledge:
+transition: He walks out alone into the dark dawn, so the last scene can keep him outside the procession home.
+beats_id: references/homeland/design/beats/cleanup-of-house-devir
+summary: The raid's aftermath is told through a man who will not look at it. The children's deaths are heard, not staged as heroism.
+literary_intent: Show the victory as corpse-magic and child-killing, and let Zak hear a lie he does not believe.
+reader_learning:
 - Clerics heal wounded Do'Urdens and animate the rest so the bodies can leave the crime. Some will be resurrected at home.
 - A detection spell finds the noble children of House DeVir in a wall cubby. They cannot be taken alive. Soldiers kill them. Zak hears it and runs.
 - Rizzen says Nalfein is dead. Zak looks at Dinin. Dinin says he killed the DeVir who did it, and he smiles. Zak does not believe the brothers were placed where they would meet a real enemy.
 - Rizzen praises the prayer room. Zak leaves him. Rizzen is a temporary patron and owed nothing.
-reader_questions:
+reader_wonder:
 - question_id: references/homeland/knowledge/questions/can-they-kill-every-devir-noble
   text: Can they kill every DeVir noble before one escapes to accuse them?
   state: partially_answered
@@ -39,12 +40,11 @@ reader_questions:
 - question_id: references/homeland/knowledge/questions/what-does-zak-do-with-the-victory
   text: What does he do with a victory he will not join?
   state: introduced
-reader_emotion: Shame and disgust, set against a triumph the army is still performing.
-reader_emotion_entering: Shame.
-reader_emotion_leaving: Disgust.
-reader_emotion_transition: Shame at the marching zombies becomes disgust when the soldiers finish the children and Dinin smiles at the lie.
-transition: He walks out alone into the dark dawn, so the last scene can keep him outside the procession home.
-beats_id: references/homeland/design/beats/cleanup-of-house-devir
+observed:
+  reader_emotion: Shame and disgust, set against a triumph the army is still performing.
+  reader_emotion_entering: Shame.
+  reader_emotion_leaving: Disgust.
+  reader_emotion_transition: Shame at the marching zombies becomes disgust when the soldiers finish the children and Dinin smiles at the lie.
 ---
 
 The raid's aftermath is told through a man who will not look at it. The children's deaths are heard, not staged as heroism.

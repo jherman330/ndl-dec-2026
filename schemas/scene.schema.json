@@ -3,7 +3,7 @@
   "title": "Scene",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "type", "work", "status", "origin", "description", "narrative_intent"],
+  "required": ["id", "type", "work", "status", "origin"],
   "properties": {
     "id": { "type": "string" },
     "type": { "const": "scene" },
@@ -30,27 +30,15 @@
       }
     },
     "word_count": { "type": "integer", "minimum": 0 },
-    "description": { "type": "string", "minLength": 1 },
-    "narrative_intent": { "type": "string", "minLength": 1 },
     "beats_id": { "type": "string" },
-    "pov": { "type": "string", "minLength": 1 },
-    "scene_objective": { "type": "string", "minLength": 1 },
-    "reader_knowledge": {
+    "summary": { "type": "string", "minLength": 1 },
+    "literary_intent": { "type": "string", "minLength": 1 },
+    "reader_learning": {
       "type": "array",
       "minItems": 1,
       "items": { "type": "string", "minLength": 1 }
     },
-    "reader_inference": {
-      "type": "array",
-      "minItems": 1,
-      "items": { "type": "string", "minLength": 1 }
-    },
-    "withhold": {
-      "type": "array",
-      "minItems": 1,
-      "items": { "type": "string", "minLength": 1 }
-    },
-    "reader_questions": {
+    "reader_wonder": {
       "type": "array",
       "minItems": 1,
       "items": {
@@ -71,13 +59,37 @@
         ]
       }
     },
-    "reader_emotion": { "type": "string", "minLength": 1 },
-    "reader_emotion_entering": { "type": "string", "minLength": 1 },
-    "reader_emotion_leaving": { "type": "string", "minLength": 1 },
-    "reader_emotion_transition": { "type": "string", "minLength": 1 },
-    "transition": { "type": "string", "minLength": 1 }
+    "pov": { "type": "string", "minLength": 1 },
+    "withhold": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "transition": { "type": "string", "minLength": 1 },
+    "author_requirements": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "observed": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "reader_emotion": { "type": "string", "minLength": 1 },
+        "reader_emotion_entering": { "type": "string", "minLength": 1 },
+        "reader_emotion_leaving": { "type": "string", "minLength": 1 },
+        "reader_emotion_transition": { "type": "string", "minLength": 1 }
+      }
+    }
   },
   "allOf": [
+    {
+      "if": {
+        "properties": { "status": { "enum": ["draft", "reviewed", "approved"] } },
+        "required": ["status"]
+      },
+      "then": { "required": ["literary_intent"] }
+    },
     {
       "if": { "properties": { "status": { "const": "approved" } }, "required": ["status"] },
       "then": {

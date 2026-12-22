@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/get-the-acid
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 108
   paragraph_end: 113
   beat_type: gain
-  function: Let the apprentice take his payment first.
   participants:
   - Masoj Hun'ett
   - Alton DeVir
   action: He finds the onyx panther and declares it his. Everything else in the cabinet can go to Alton.
   information: A lower-planar being paid him. The master stole the credit. Masoj knows most of the remaining magic and will sort it.
   emotional_change: Alton's hope of survival makes the statue unimportant.
-  tension_change: A side claim inside the larger deal.
   state_change: The figurine is Masoj's again, by declaration.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 113
   paragraph_end: 117
   beat_type: reversal
-  function: Turn freedom into a mutilation.
   participants:
   - Masoj Hun'ett
   - Alton DeVir
   action: Masoj leaves for acid so the web can hold Alton still for the disguise.
   information: A dead master's face is the template. Alton hides his panic.
   emotional_change: Hope breaks into a new fear.
-  tension_change: Survival now has a bodily price.
   state_change: The acid is the next action.
   related_beats: []
   confidence: observed
@@ -42,14 +37,12 @@ beats:
   paragraph_start: 118
   paragraph_end: 121
   beat_type: confrontation
-  function: Offer the dart as mercy.
   participants:
   - Masoj Hun'ett
   - Alton DeVir
   action: Masoj raises the crossbow and asks what Alton has to live for.
   information: The other masters despised the Faceless One, so a friendless student will find no allies.
   emotional_change: Teasing cruelty.
-  tension_change: The bargain can still end as a shot.
   state_change: None.
   related_beats:
   - references/homeland/design/beats/get-the-acid#2
@@ -59,14 +52,12 @@ beats:
   paragraph_start: 122
   paragraph_end: 123
   beat_type: decision
-  function: Choose pain and name the purpose.
   participants:
   - Alton DeVir
   - Masoj Hun'ett
   action: Alton says revenge, and says it again with a smile until Masoj lowers the bow.
   information: He calls Masoj his young student. The tone sets Masoj back. The acid is ordered, not yet fetched on the page.
   emotional_change: Wrath becomes a frightening eagerness. Masoj feels respect close to fear.
-  tension_change: The dart drops. The acid remains.
   state_change: Alton has chosen the disguise.
   related_beats:
   - references/homeland/design/beats/get-the-acid#3

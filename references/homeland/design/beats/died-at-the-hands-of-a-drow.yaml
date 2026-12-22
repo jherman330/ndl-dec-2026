@@ -1,4 +1,3 @@
-# Beats for one scene.
 id: references/homeland/design/beats/died-at-the-hands-of-a-drow
 type: beats
 work: references/homeland/work
@@ -10,14 +9,12 @@ beats:
   paragraph_start: 41
   paragraph_end: 43
   beat_type: reveal
-  function: Put Nalfein into Drizzt's life.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: Zak sees that they never told him, pauses over whether it is his place, and decides Malice likely omitted the story because she did not think it worth telling. He says there were two brothers at the birth, Dinin and an older wizard, Nalfein, killed in battle the night Drizzt drew breath.
   information: Dinin is named as the brother Drizzt knows. He is not named as the killer. The decision to speak is Zak's.
   emotional_change: A curious glance becomes a teacher's choice.
-  tension_change: A casual list of students opens a death.
   state_change: Drizzt has a dead brother he had not heard of.
   related_beats: []
   confidence: observed
@@ -26,14 +23,12 @@ beats:
   paragraph_start: 44
   paragraph_end: 48
   beat_type: reversal
-  function: Deny every outside monster.
   participants:
   - Drizzt Do'Urden
   - Zaknafein Do'Urden
   action: Drizzt asks if it was dwarves or gnomes, a defense against conquerors or rogue monsters, then something fouler, then wicked elves from the surface. Zak says no, laments under his breath that the young are buried in lies, and snaps that Nalfein died at the hands of a drow. The eagerness leaves Drizzt's eyes. He slumps. Zak can hardly watch the confusion.
   information: The guesses are the child's map. The answer is a people, not a name.
   emotional_change: Story-hunger becomes bewilderment.
-  tension_change: A thrilling question becomes an accusation of the reader's own kind, from Drizzt's point of view.
   state_change: The heroic frame is broken. The killer's identity is not given.
   related_beats:
   - references/homeland/design/beats/died-at-the-hands-of-a-drow#1
@@ -43,14 +38,12 @@ beats:
   paragraph_start: 49
   paragraph_end: 50
   beat_type: decision
-  function: Leave a wrong guess in place.
   participants:
   - Zaknafein Do'Urden
   - Drizzt Do'Urden
   action: Drizzt asks if it was war with another city. He did not know. Zak lets the guess stand, turns, and goes toward his chamber. He will let Malice or one of her subordinates destroy the innocent logic. Drizzt holds the next questions. He understands that the lesson is over and that something important happened.
   information: Another city is not confirmed. It is abandoned. The scene does not add the raid, the house, or the brother's hand.
   emotional_change: Zak's frustration becomes refusal. Drizzt's confusion becomes a held silence.
-  tension_change: The answer is declined by an exit.
   state_change: A partial truth is the one Drizzt is allowed to keep.
   related_beats:
   - references/homeland/design/beats/died-at-the-hands-of-a-drow#2
