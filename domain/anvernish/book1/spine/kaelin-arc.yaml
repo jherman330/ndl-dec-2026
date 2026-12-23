@@ -52,7 +52,7 @@ scenes:
   happens: A panther mortally wounds Kimmi. She does not die there. They meet Sylvan. Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves her. That awakens Kimmi's inner weave. He does not restore her with a vitality of his own. She comes back stronger and more rugged. His flaw is difficulty accepting that something cannot be understood, changed, or fixed. That refusal is part of why he will not accept her impending death. Proposed internal movement. His inability to accept an apparently final limit collides with Sylvan's judgment. Love and refusal are present before he can name or explain them.
   learn: He can touch a weave Sylvan opened. He will not spend Kimmi's life. She comes back changed.
   wonder: What he did to Sylvan's weave, and what Kimmi is becoming.
-  intent: Make the panther the turn from ordinary watch work into a larger power he does not yet understand. Possible embedded beat. The disagreement is urgent and sincere, not an intellectual debate during the rescue. Afterward he can acknowledge how frightened he was without claiming Kimmi as someone he is entitled to protect against her wishes.
+  intent: Make the panther the turn from ordinary watch work into a larger power he does not yet understand. Possible embedded beat. The disagreement is urgent and sincere, not an intellectual debate during the rescue. Afterward his fear can remain apparent through his behavior even as he withdraws emotionally, without claiming Kimmi as someone he is entitled to protect against her wishes.
 - order: 9
   title: After the panther
   happens: After the panther the party travels a fair amount to the mountains. Kimmi is seen alive and already changing. Sylvan takes them because she is seeking answers to see whether Kaelin is a multi-weaver. Kaelin continues from curiosity about what he did to Sylvan's weave, attachment to Kimmi and what she is becoming, and a growing sense of responsibility. Exact path, elapsed time, and any intermediate settlement stay open. Proposed internal movement. He wants knowledge and the means to protect others, not power for status. Sylvan's caution challenges his confidence that an answer can always be found.
@@ -95,3 +95,207 @@ scenes:
   learn: His perception exceeds his ability to finish the bind. The mountain finishes what he starts. Aldemar's nod is for him.
   wonder: What that nod means, and what responsibility now sits on him.
   intent: End his Book One line on capability, understanding, and responsibility, still recognizably the same man. Possible embedded beat. Pay off his prior curiosity and limits through action rather than a speech. Aldemar's nod leaves open the meaning of the parallel between them.
+tracks:
+- id: protection-and-responsibility
+  title: Protection, responsibility and control
+  kind: internal
+  participants:
+  - domain/anvernish/world/bios/kaelin
+  milestones:
+  - id: understimulated-childhood
+    title: A curious mind looking for more
+    delta: >-
+      Kaelin is a clever, intellectually understimulated child whose
+      attention turns toward interesting questions rather than routine
+      schoolwork. He solves the classroom problem and watches the spiderweb,
+      interested in what others overlook.
+    before: Ordinary childhood before the attack and magical awakening.
+    after: >-
+      Established intellectual curiosity, independence of thought and easy
+      boredom with tasks he already understands.
+    disclosure: >-
+      The existing schoolhouse and spiderweb moment expresses this baseline.
+      His boredom is not contempt for other people or a permanent adult
+      dissatisfaction with ordinary life. No new magical ability is implied.
+  - id: protection-becomes-purpose
+    title: Protection becomes personal
+    delta: >-
+      The childhood attack, the loss of both families and their subsequent
+      life in the community deepen his protective instinct. He looks out for
+      Kimmi, and she looks out for him. Keeping someone safe becomes a
+      meaningful responsibility rather than an abstract notion of duty.
+    before: Curious boy with an existing childhood friendship.
+    after: >-
+      A young person whose sense of purpose includes protecting Kimmi and
+      the people he cares about; maintaining control increasingly feels
+      like a way to prevent further hurt or loss.
+    disclosure: >-
+      Do not make their childhood bond romantic from his perspective or
+      describe Kimmi as his sister. Their shared history also contains
+      ordinary happiness, humor and mutual support. The loss need not be
+      discussed explicitly each time his protective instinct appears.
+  - id: protection-changes-shape
+    title: The protector learns to keep up
+    delta: >-
+      Kimmi's developing strength soon surpasses his despite his own
+      athleticism and competence. His astonishment is affectionate and
+      funny rather than resentful. As she becomes increasingly precocious,
+      takes risks and gets into fistfights, he often finds himself trying
+      to keep her out of trouble rather than being her physical defender.
+      She continues to protect him in turn.
+    before: Accustomed to looking out for Kimmi when she is smaller and younger.
+    after: >-
+      A reciprocal partnership in which his judgment, composure and
+      protective instinct complement her extraordinary strength and boldness.
+    disclosure: >-
+      Historical development may be revealed in recollection, banter or
+      shared anecdotes. He is not intimidated by her strength and does not
+      resent her independence. Exact incidents and their reader placement
+      remain open.
+  - id: chosen-duty
+    title: Protection becomes chosen service
+    delta: >-
+      He develops a strong sense of duty to the military watch and the
+      communities it protects. Their shared values give him and Kimmi
+      another reason to stand together. He becomes a dependable, reserved
+      soldier who values the work rather than rank or recognition.
+    before: Protective loyalty rooted in childhood and personal relationships.
+    after: >-
+      Adult purpose rooted in service, practical responsibility and
+      protecting ordinary people, alongside a full life of his own.
+    disclosure: >-
+      His quieter temperament contrasts with Kimmi's larger-than-life
+      presence without implying weakness, passivity or resentment.
+      Adult baseline can be demonstrated in existing scenes.
+  - id: control-meets-mortality
+    title: The limits of protection become real
+    delta: >-
+      Kimmi's mortal wound at the panther confronts Kaelin with the prospect
+      that someone he loves may be beyond his ability to save. His refusal
+      to accept an apparently final limit helps drive his intervention.
+      Although he saves her, the experience exposes the fear underneath
+      his need to understand, control and fix things.
+    before: >-
+      Usually able to meet danger through competence, judgment and an
+      expectation that he can find a solution.
+    after: >-
+      Newly aware of how vulnerable his attachment makes him; his impulse
+      to regain emotional control persists even after the immediate danger passes.
+    disclosure: >-
+      Locked panther anchor. Kimmi is mortally wounded, not dead. He
+      manipulates Sylvan's weave and does not independently weave Vitality.
+      This emotional shift does not resolve his need for control.
+  - id: responsibility-beyond-control
+    title: Responsibility without guaranteed outcomes
+    delta: >-
+      As the threat expands beyond familiar watch duties, the defeat at
+      the Underhollow and later events force him to reckon with the fact
+      that understanding and personal effort cannot guarantee success.
+      He learns to accept help, respect Kimmi's decisions and act
+      responsibly even when he cannot control the result.
+    before: Protective duty closely tied to finding and executing a solution himself.
+    after: >-
+      A growing ability to distinguish responsibility from the need to
+      personally guarantee everyone's safety.
+    disclosure: >-
+      This is a continuing development, not a sudden abandonment of
+      curiosity or the wish to protect. The first demon defeat and
+      incomplete final bind are existing anchors; no new scenes are required.
+- id: romantic-vulnerability
+  title: Attachment, restraint and choosing to live
+  kind: relational
+  participants:
+  - domain/anvernish/world/bios/kaelin
+  - domain/anvernish/world/bios/kimmi
+  milestones:
+  - id: mutual-childhood-bond
+    title: A lifelong foundation
+    delta: >-
+      A friendship built through ordinary childhood, shared loss, looking
+      after one another, humor and growing up together becomes central
+      to Kaelin's life.
+    before: Childhood familiarity.
+    after: Deep, mutual trust and affection that precede adult romance.
+    disclosure: >-
+      Childhood affection from Kaelin's perspective is nonromantic.
+      Kimmi's childhood crush is tracked on her own arc. Avoid imposing
+      an adult interpretation on childhood behavior.
+  - id: compartmentalized-attraction
+    title: Attraction kept in a separate compartment
+    delta: >-
+      As they mature, Kaelin recognizes that his feelings for Kimmi are
+      romantic as well as affectionate, but deliberately sets them aside.
+      His protective instinct runs deeper than simple reserve: after
+      losing people he loved, he finds security in self-control and fears
+      that acting on his feelings could hurt her or damage their existing
+      bond. He mistakes restraint for a way of protecting what matters.
+    before: Longstanding trust and attachment.
+    after: >-
+      Conscious adult attraction which he chooses not to pursue; he
+      remains content in the partnership and has interests and dignity
+      outside it.
+    disclosure: >-
+      Established adult baseline, not a secret resentment or a claim to
+      Kimmi. He may respond to her flirtation with dry humor or restraint.
+      Do not invent jealousy, a romantic rival or prior relationships for him.
+  - id: attachment-breaks-through
+    title: The panther breaks his emotional restraint
+    delta: >-
+      The prospect of losing Kimmi brings the feelings he has
+      compartmentalized to the surface. Fear and love break through his
+      usual composure, becoming harder for him to deny even after she survives.
+    before: Attraction kept separate from his practical protective role.
+    after: >-
+      Confronted with the depth of his attachment and the emotional stakes
+      of losing her, without yet being willing to discuss or act on it.
+    disclosure: >-
+      Tied to the panther encounter, not a requirement for an explicit
+      romantic declaration during the emergency.
+  - id: emotional-withdrawal
+    title: He retreats into restraint
+    delta: >-
+      After the panther, Kaelin tries to restore his emotional control by
+      becoming markedly colder and less forthcoming with Kimmi. She may
+      seek answers or closeness, but he deflects her questions rather than
+      discussing the feelings that have surfaced.
+    before: Emotional restraint has failed under the pressure of nearly losing her.
+    after: >-
+      Guarded and emotionally distant despite continuing care, trust and
+      shared obligations; his avoidance may create tension between them.
+    disclosure: >-
+      Coldness is defensive repression, not cruelty, punishment, jealousy
+      or abandonment. He remains a competent and caring partner in their
+      duties. Exact exchanges, intensity and duration are open; avoid
+      forcing him into premature emotional candor.
+  - id: chooses-vulnerability
+    title: The choosing at the grotto
+    delta: >-
+      Kaelin comes to understand that avoiding intimacy cannot guarantee
+      that Kimmi will remain safe or that neither of them will be hurt.
+      Living fully entails the risk of hurting others and being hurt.
+      He stops treating emotional self-denial as protection and freely
+      chooses connection with Kimmi.
+    before: Love acknowledged inwardly but withheld to preserve control.
+    after: >-
+      Mutual romantic commitment, with willingness to be vulnerable
+      instead of continually repressing what he feels.
+    disclosure: >-
+      Locked choosing at Yigoryl's Canyon, after recovery and the staff
+      gift. It is mutual and earned through their history. No prescribed
+      confession, dialogue or physical sequence is required.
+  - id: accepts-the-risk-of-living
+    title: A life worth living despite uncertainty
+    delta: >-
+      Their new connection allows him to live more honestly and accept
+      uncertainty rather than attempting to eliminate every emotional
+      risk. The danger ahead, including Kimmi's death in the final battle,
+      makes the stakes of that choice real without invalidating it.
+    before: Has chosen intimacy despite years of restraint.
+    after: >-
+      More emotionally open while still recognizably reserved, curious,
+      duty-bound and protective.
+    disclosure: >-
+      The grotto is the major emotional resolution; later moments may
+      reinforce it without inventing a new conflict or a personality
+      reversal. The final battle retains Kimmi's agency and Aldemar's
+      one-off restoration. No post-battle emotional reaction is prescribed.
