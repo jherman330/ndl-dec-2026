@@ -109,16 +109,164 @@ scenes:
   intent: End her Book One line on the last fight, the death, and the return. Possible embedded beat. Keep her an active participant in the last fight with her own judgment; neither her death nor her return erases her agency.
 tracks:
 - id: vitality
-  title: Vitality
+  title: Vitality and physical mastery
   kind: capability
   participants:
   - domain/anvernish/world/bios/kimmi
   milestones:
+  - id: exceptional-childhood
+    title: Exceptional childhood
+    delta: >-
+      Unusual athletic ability, physical resilience and resistance to illness
+      become apparent in childhood. Kaelin, after weave-sight emerges in him,
+      notices threads and woven structures within her. They begin trying to
+      understand her abilities together without meaningful success.
+    before: A child with no deliberate access to Vitality.
+    after: >-
+      An exceptionally athletic and resilient child whose unusual qualities
+      are largely taken for natural talent; Kaelin has seen evidence of
+      magic within her, but neither understands how to control it.
+    disclosure: >-
+      Historical development; need not be a separate childhood scene. It can
+      become known through later recollection or conversation. Do not reveal
+      conscious Vitality access or a definitive latent-weave mechanism here.
+  - id: adolescent-strength
+    title: Extraordinary adolescent strength
+    delta: >-
+      Around sixteen or seventeen she realizes she is stronger than the
+      young men around her. By eighteen she surpasses even exceptionally
+      large, muscular men, comparable in size to a six-foot-four,
+      260-pound adult man. Endurance and recovery also exceed the ordinary
+      without yet becoming spectacular.
+    before: Unusually athletic, tough and resilient.
+    after: >-
+      Extraordinarily strong, with better-than-normal endurance and healing;
+      military service consolidates or modestly improves this baseline.
+    disclosure: >-
+      Historical progression and adult watch baseline; exact strength
+      measurements are not locked. Adult demonstrations such as the mine
+      fight reinforce existing ability, not a new power unlock.
   - id: vitality-awakens
     title: Vitality awakens
-    delta: Her inherent strength becomes something she can develop deliberately.
-    disclosure: The panther awakening is locked. Later deliberate development stays progressive and open.
+    delta: >-
+      Following the mortal wound at the panther encounter and Kaelin's
+      intervention in Sylvan's weave, Kimmi's inner Vitality weave awakens.
+      Her preexisting extraordinary physical abilities become a baseline
+      she can deliberately develop beyond.
+    before: Extraordinary innate strength and resilience without conscious internal weaving.
+    after: >-
+      Able to begin deliberate development of her physical capabilities
+      through meditation and internal Vitality weaving.
+    disclosure: >-
+      Panther awakening is locked. Kimmi does not die here. Kaelin
+      manipulates Sylvan's weave, not an independent Vitality weave of his
+      own. Full mechanism remains open.
   - id: first-deliberate-weave
-    title: First deliberate weave
-    delta: She consciously develops her internal Vitality weave.
-    disclosure: Placement stays unmapped in this engineering pilot.
+    title: First deliberate internal weave
+    delta: >-
+      Kimmi starts deliberately strengthening her body through meditation,
+      discovering that she can become stronger rather than merely possess
+      an exceptional natural baseline.
+    before: Newly awakened internal weave without practiced control.
+    after: Can intentionally develop muscular strength through internal weaving.
+    disclosure: >-
+      Initial exhilaration and experimentation. Increased strength is
+      progressive, not an immediate increase in every physical attribute.
+      Exact realization and timing remain unplaced.
+  - id: unbalanced-growth
+    title: Unbalanced growth and injury
+    delta: >-
+      Strength outpaces the supporting structures and control of her body.
+      She develops core instability and ligament or other strain-related
+      injuries despite becoming stronger, and initially cannot understand
+      why increasing power is making her feel worse.
+    before: Exhilarated by strength gains and focusing on muscular power.
+    after: >-
+      Stronger but physically unbalanced and vulnerable to injuries from
+      exertion; she needs a different approach.
+    disclosure: >-
+      Genuine setback, not a loss of intelligence or bravery. Injury
+      severity, frequency and recovery are open for scene design.
+  - id: structural-mastery
+    title: Balanced bodily development
+    delta: >-
+      Kimmi and Kaelin investigate her internal weave together. Kaelin's
+      weave-sight helps identify imbalance; after the awakening he may
+      influence existing structures in small ways and help her learn to
+      correct them. Kimmi learns to develop her core, tendons, ligaments
+      and other supporting structures alongside muscular strength.
+    before: Growing power outruns bodily support and causes injuries.
+    after: >-
+      Deliberate internal weaving becomes more balanced and her expanding
+      strength is better supported by the rest of her body.
+    disclosure: >-
+      The ability to adjust an existing weave is limited and does not
+      establish independent Vitality weaving for Kaelin. Kimmi's own
+      meditation and experimentation drive her mastery. An optional humorous
+      closeness moment during their practice may also express a relational
+      track; no scene, beat or dialogue is assigned here.
+  - id: enhanced-durability
+    title: Increased durability
+    delta: >-
+      As she develops a more balanced internal weave, her body becomes
+      increasingly resilient to physical impact, and her skin becomes
+      tougher and increasingly difficult to cut.
+    before: Exceptional strength with less developed structural and physical protection.
+    after: >-
+      More durable and resistant to injury without becoming invulnerable
+      or requiring a larger body.
+    disclosure: >-
+      Progressive development. The exact thresholds and time at which she
+      gains them remain open. Pain, fatigue, penetration and mortal injury
+      remain possible.
+  - id: accelerated-recovery
+    title: Accelerated healing
+    delta: >-
+      Her already superior natural recovery accelerates as her internal
+      Vitality weave develops. Later, minor scratches may heal within
+      roughly an hour.
+    before: Faster-than-ordinary natural healing.
+    after: >-
+      Noticeably accelerated healing and recovery, especially for minor
+      wounds; serious trauma still requires time and may kill her.
+    disclosure: >-
+      The hour is an example for minor scratches rather than a universal
+      healing rate. No instant regeneration, general healing of others or
+      immunity to lethal wounds is established.
+  - id: staff-of-yigoryl
+    title: Receives the Staff of Yigoryl
+    delta: >-
+      After the first demon defeat and recovery in Yigoryl's Canyon, Kimmi
+      receives the staff, an artifact connected to her Vitality and the
+      struggle against aberrant magic. She begins exploring its capabilities
+      and accepting the responsibility it represents.
+    before: Her internal bodily enhancement and established combat training.
+    after: >-
+      Has the staff and can begin developing an understanding of its
+      exceptional properties without yet deliberately channeling through it.
+    disclosure: >-
+      Gift timing and established artifact properties remain locked. An
+      earlier unusual bite against an aberrant creature can be demonstrated
+      without implying active channeling. Exact attunement and mechanics
+      remain open.
+  - id: first-staff-channel
+    title: First deliberate channeling
+    delta: >-
+      In the final fight, Kimmi deliberately channels through the staff for
+      the first time. Her freely chosen love and commitment to Kaelin and
+      desire to protect what that bond means help her focus and express her
+      developed power. She meaningfully weakens Nhaleth.
+    before: >-
+      Skilled in bodily Vitality weaving and wielding the staff, but has
+      not deliberately channeled through it.
+    after: >-
+      Has realized a new way to use her power through the staff and made a
+      significant contribution to the final confrontation.
+    disclosure: >-
+      Convergence of emotional and capability journeys. Foreshadow
+      conviction and the staff's response where appropriate; exact mechanics
+      remain open. Love does not establish a new dimension or generate
+      unlimited magical energy. She does not defeat the demon alone and
+      remains mortal: she dies in the final battle and Aldemar restores her
+      as his last act. Preserve the established roles of Kaelin, Sylvan,
+      Aldemar and Oruun.
