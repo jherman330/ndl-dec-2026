@@ -3,7 +3,7 @@ type: arc
 work: domain/anvernish/book1/work
 title: Aldemar
 status: draft
-summary: Draft for review. Aldemar is the hero of his age, Sylvan's companion, and the other multi-weaver. The arc shows him before the fall, the accidental rift, a possible hidden struggle inside the demon, then the last fight where he breaks free, kills the demon with Sylvan, and saves Kimmi. He stays hidden until the cage fight. The Demon Lord stays off the page. His death stays. Which dimensions he held stays open. The inside-the-demon cut scene is proposed, because showing him alive before the cage fight would spend the hidden man.
+summary: Draft for review. Aldemar is the hero of his age, Sylvan's companion, and the other multi-weaver. The arc shows him before the fall, the accidental rift (shown only through the clawed hand and his horror), a possible hidden struggle inside the demon, then the last fight where he breaks free, kills the demon with Sylvan, and saves Kimmi. He stays hidden until the cage fight. The Demon Lord stays off the page. His death stays. Which dimensions he held stays open. The inside-the-demon cut scene is proposed, because showing him alive before the cage fight would spend the hidden man.
 scenes:
 - order: 1
   title: Before the fall
@@ -13,10 +13,39 @@ scenes:
   intent: Show the hero before the fall, fighting beside Sylvan, so the later ruin has a man to measure against.
 - order: 2
   title: The rift
-  happens: Aldemar always pushed boundaries. He accidentally opened a rift into the Demon Lord's dimension. He is terrified. He cannot close it in time. He battles that presence until it absorbs him. The opening is an accident. The reach is the pushed boundary. The Demon Lord stays off the page. We never meet the lord. What else he was studying stays open. Nhaleth, the venom-like symbiote, captures him. People later believe it consumed him.
-  learn: The demon entered through a rift he opened by accident after reaching too far. He fought, and he lost himself.
-  wonder: What came through, and whether any part of him remains.
-  intent: Show the first rift and the fall, without putting the Demon Lord on the page.
+  happens: >-
+    Early historical interlude, centuries before the book-present narrative.
+    Aldemar is still the great weaver of his age. Establish his calm competence
+    and show him deliberately perceiving and manipulating the same kinds of
+    threads Kaelin sees, but across multiple dimensions and with vastly greater
+    precision and complexity. He pushes the boundaries of his understanding
+    and accidentally opens a rift into the Demon Lord's dimension. Something
+    reaches through. A clawed hand emerges from the opening. Genuine horror
+    crosses Aldemar's face. Cut the scene immediately. Do not show the ensuing
+    battle, the creature's face, the absorption, or the outcome.
+  learn: >-
+    The threads Kaelin perceives are part of a much larger magical reality.
+    Aldemar can grasp and weave across multiple disciplines, demonstrating
+    possibilities beyond Kaelin's current ability. Even a master of this
+    magnitude can encounter something that terrifies him.
+  wonder: >-
+    What is on the other side of the rift? What became of this master?
+    Could Kaelin eventually learn to wield the threads he can see but cannot
+    yet manipulate? Is Aldemar a glimpse of what Kaelin could become?
+  intent: >-
+    Establish the aspirational ceiling of threadweaving and the danger of
+    reaching beyond one's knowledge. Let the reader experience magic through
+    the act of weaving, not an explanation of its taxonomy. The hand and the
+    master's horror are the final image; the abrupt cut creates the mystery.
+    Later encounters can echo the hand so the reader makes the connection.
+    Pay off the master as a person, not merely lore, in the cage fight.
+    Author-only truth remains that Aldemar cannot close the rift in time,
+    battles Nhaleth, and is captured by the symbiote. The Demon Lord is not
+    Nhaleth and never appears on the page. Aldemar's survival inside the demon
+    remains withheld until the cage fight. Exact dimensions, study, location,
+    and rift mechanics remain open. Proposed book placement is Act 1 after
+    Kaelin has demonstrated deliberate weave-sight and Time weaving, with
+    the precise cut point subject to pacing review.
 - order: 3
   title: Inside the demon
   happens: Proposed, and only as a maybe. A cut scene of someone struggling inside, battling the demon's impossible power and mental strength. The human is proud and desperate. He is a tormented shell who has been in hell. Nhaleth has dominated him and can control him to a little extent. He stays hidden until the cage fight. People believe the demon consumed him. Sylvan believes that. This cut scene cannot tell the reader that the man is still alive. If it is used, the struggle has to stay unreadable as Aldemar until the last fight. Whether it is used at all stays open.

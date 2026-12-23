@@ -333,6 +333,14 @@ These stay in the raw text. The lock above is the later decision. Items already 
 - Locked 22 December 2026. Biography facts may name the temporal scope or scene in which they become true. Future facts stay out of the novelist projection. See `docs/decisions/0042-temporal-biography-projection.md`.
 - Locked 22 December 2026. Approved observations are the journal of scene-derived contributions. Foundational biographies and world files remain independently authored. See `docs/decisions/0044-observations-as-contribution-journal.md`.
 
+## 23 December 2026 — Aldemar rift interlude
+
+The author chose the ending of the early historical scene: a clawed hand reaches through the rift, a look of horror crosses the master weaver's face, and the scene cuts. The battle and absorption remain fictional truth but are not shown here. The Demon Lord stays off the page, and Aldemar's survival inside Nhaleth stays hidden until the cage fight.
+
+The scene is intended to demonstrate mastery against the reader's earlier experience of Kaelin's weave-sight. Kaelin can perceive threads across magical disciplines and formed weaves without necessarily understanding or manipulating them; his initial deliberate access is Time. Perception is not unlimited, and exact range and visibility limits remain open. Repeated early experiences of threads and weaving should make the reader curious about what more he might someday grasp. Aldemar's flashback shows a potential future for Kaelin, without guaranteeing that he will become Aldemar.
+
+The scene is recorded in `domain/anvernish/book1/spine/aldemar-arc.yaml`. Proposed placement is Act 1, after a clear demonstration of Kaelin's deliberate weaving; the exact cut point is not locked.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

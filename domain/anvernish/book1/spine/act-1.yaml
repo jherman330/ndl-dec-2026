@@ -70,10 +70,14 @@ scenes:
   status: proposed
   note: After the mine fight they go deeper into the woods. Not yet written.
 - order: 14
+  title: The rift
+  status: proposed
+  note: Historical Aldemar interlude, provisionally after the Stonehollow aftermath and before the hunt. Following Kaelin's deliberate Time weaving, show the master manipulating multiple kinds of threads, accidentally opening a rift, then a clawed hand reaching through. Cut on his horror. Do not depict the battle or capture. Exact placement remains open. See Aldemar's arc.
+- order: 15
   title: The hunt
   status: proposed
   note: Sylvan hunting what she thinks is a panther, then coming upon the panther and the party.
-- order: 15
+- order: 16
   title: The panther
   status: proposed
   note: Act 1 ends here. Kimmi is mortally wounded. They meet Sylvan. Kaelin saves her.
