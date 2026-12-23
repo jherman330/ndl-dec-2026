@@ -138,7 +138,7 @@ Deviations:
 - No chronology inference from presentation order.
 - Did not start NDL-002, NDL-002.5, or NDL-003.
 
-SHA: recorded after commit.
+SHA: `50dd08887f971a71af84a4af50553d0f9f32c7fe`
 
 ## Definition of done
 
