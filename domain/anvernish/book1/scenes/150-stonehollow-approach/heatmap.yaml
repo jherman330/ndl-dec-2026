@@ -1,0 +1,124 @@
+id: domain/anvernish/book1/heatmaps/150-stonehollow-approach
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: >
+      Purposeful travel with room for meaningful discovery,
+      accelerating as the destination approaches.
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+
+  - dimension: action_intensity
+    value: 2
+    rationale: >
+      Physical travel and increasing readiness without
+      a required combat encounter.
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+
+  - dimension: dramatic_tension
+    value: 7
+    rationale: >
+      Gradually increasing concern as abnormal conditions
+      become more apparent.
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+
+  - dimension: emotional_intensity
+    value: 5
+    rationale: >
+      Quiet childhood resonance followed by concern
+      for the threatened settlement.
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: medium
+
+  - dimension: character_development
+    value: 2
+    rationale: >
+      No major internal transformation is required.
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+
+  - dimension: character_revelation
+    value: 6
+    rationale: >
+      Regional knowledge and professional judgment
+      reveal additional dimensions of the soldiers.
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: medium
+
+  - dimension: worldbuilding
+    value: 9
+    rationale: >
+      Substantial opportunity to reveal distinctive
+      regional history, economics, ecology, culture,
+      and the relationship between magic and civilization.
+      Prioritize meaningful discovery over generic
+      environmental description.
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+
+  - dimension: mystery_and_intrigue
+    value: 8
+    rationale: >
+      Regional discoveries and increasingly abnormal
+      conditions invite questions without resolving
+      the underlying threat.
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+
+  - dimension: stakes
+    value: 7
+    rationale: >
+      The threatened settlement and its inhabitants
+      become increasingly immediate.
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+
+  - dimension: humor_and_levity
+    value: 3
+    rationale: >
+      Established camaraderie remains present but
+      gradually yields to professional concern.
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: medium
+
+  - dimension: narrative_progression
+    value: 7
+    rationale: >
+      Advance the party to Stonehollow while developing
+      the regional and narrative context of the mission.
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+
+  - dimension: wonder_and_awe
+    value: 6
+    rationale: >
+      Reveal intriguing and distinctive aspects of
+      Avernesh without requiring spectacular magic.
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: medium
+
+  - dimension: intimacy
+    value: 4
+    rationale: >
+      Preserve the emotional resonance of the childhood
+      flashback without extending the romantic progression.
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+
+  - dimension: discovery
+    value: 9
+    rationale: >
+      The reader learns meaningful things about the
+      region, its history, inhabitants, environment,
+      and emerging disturbances.
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high

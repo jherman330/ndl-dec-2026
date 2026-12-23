@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/56-specify-scene-160-stonehollow-investigation
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/160-stonehollow-investigation
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/160-stonehollow-investigation
+outputs:
+  - domain/anvernish/book1/heatmaps/160-stonehollow-investigation
+  - domain/anvernish/book1/questions/what-awaits-the-soldiers-inside-the-mine
+  - domain/anvernish/book1/questions/why-have-creatures-become-so-disruptive
+  - domain/anvernish/book1/questions/can-the-soldiers-protect-those-still-in-danger
+next_action: Author review of the scene card and prescribed heatmap. Do not write prose until the author says the scene is ready.

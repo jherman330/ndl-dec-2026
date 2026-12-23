@@ -1,0 +1,282 @@
+id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 170
+temporal_scope: book-present
+
+literary_intent: >
+  Deliver the first substantial combat spectacle of
+  the novel through an urgent rescue mission while
+  revealing the distinctive capabilities of Kimmi
+  and Kaelin.
+
+  Establish threadweaving as a fascinating and
+  distinctive magical system. Make the reader
+  experience the wonder of perceiving and manipulating
+  the magical structure of reality, rather than merely
+  witnessing the resulting supernatural effects.
+
+  The reader should be excited by what Kaelin can
+  already accomplish and intrigued by the extraordinary
+  possibilities suggested by the magical patterns
+  he perceives but cannot yet comprehend.
+
+  Magical spectacle should arise from the beauty,
+  precision, complexity, and visceral experience
+  of weaving, not simply from the magnitude of
+  its effects.
+
+  Continue immediately from the preceding scene.
+  Renn and the children are in imminent danger.
+  The soldiers' primary objective is their rescue,
+  not exploration or extermination of the creatures.
+
+  Establish the mine as an interesting, functional,
+  three-dimensional environment. Reveal its infrastructure,
+  machinery, lighting, confined spaces, and excavated
+  chambers naturally through movement, rescue, and combat.
+
+  Demonstrate Kaelin's considerable swordsmanship
+  enhanced by deliberate Time weaving.
+
+  Allow the reader to experience his mental perception
+  and manipulation of threads, the formation of a
+  weave, its manifestation, and the resulting temporal
+  advantage. Establish that a simple, practiced weave
+  can be formed in mere fractions of a second.
+
+  Contrast Kaelin's internal experience of weaving
+  with the extraordinary appearance of his actions
+  to an external observer.
+
+  His fighting should exhibit unnerving composure,
+  economical movement, exceptional precision, and
+  seemingly impossible certainty. He willingly moves
+  within astonishing proximity to lethal danger
+  because he knows where that danger will be.
+
+  His extraordinary appearance arises from temporal
+  knowledge combined with accomplished swordsmanship,
+  not supernatural physical speed or invulnerability.
+
+  Demonstrate Kimmi's exceptional physical strength
+  through direct combat and imaginative use of the
+  environment. Establish that ordinary equipment can
+  struggle to withstand the forces she generates.
+
+  Briefly reveal the magical foundation of Kimmi's
+  physical capabilities through Kaelin's weave-sight.
+  Her extraordinary exertion produces a fleeting
+  manifestation of an intricate internal weave
+  that appears to reinforce and support her body.
+
+  Contrast Kaelin's deliberate formation of weaves
+  with the instinctive manifestation of magic
+  within Kimmi. Preserve the mystery surrounding
+  her abilities and their underlying nature.
+
+  Allow the other soldiers to contribute meaningfully
+  through conventional military skill, experience,
+  courage, rescue efforts, and teamwork.
+
+  Deliver inventive, visceral combat with genuine danger,
+  moments of spectacle, reversals, and physical consequences.
+
+  Make magical exertion tangible. Kaelin's diminishing
+  temporal advantage should progressively affect
+  both his internal experience and the extraordinary
+  composure of his fighting.
+
+  The protagonists should emerge as formidable but
+  decidedly mortal individuals whose abilities have
+  meaningful limitations.
+
+reader_learning:
+  - The mine is a sophisticated working environment
+    shaped by regional mining practices.
+  - Cavern crawlers are physically dangerous creatures
+    adapted to underground environments.
+  - Weave-sight allows Kaelin to mentally perceive
+    an intricate magical structure beyond ordinary
+    physical reality.
+  - Threads are the constituents of magic, and
+    weaves are patterns formed through their
+    manipulation.
+  - Kaelin perceives magical patterns far beyond
+    his current understanding and ability to manipulate.
+  - Kaelin can mentally form simple, familiar
+    Time weaves in fractions of a second.
+  - Kaelin is an accomplished swordsman independently
+    of his magical abilities.
+  - Kaelin uses immediate temporal foreknowledge
+    to achieve extraordinary precision, timing,
+    and composure during combat.
+  - His seemingly impossible movements arise from
+    knowing where danger and opportunities will
+    be rather than from supernatural physical speed.
+  - Weaving produces tangible exertion and becomes
+    increasingly difficult as fatigue accumulates.
+  - Kimmi possesses physical strength far beyond
+    ordinary human capability.
+  - Kimmi's extraordinary physical strength has
+    a magical foundation.
+  - An intricate weave within Kimmi responds
+    instinctively to exceptional physical exertion.
+  - Kimmi's current magical expression differs
+    fundamentally from Kaelin's deliberate weaving.
+  - Ordinary weapons can struggle to withstand the
+    forces Kimmi generates.
+  - Garrick, Brenna, and Torven are capable soldiers
+    whose contributions matter.
+  - Protecting vulnerable people complicates combat
+    and influences military decisions.
+  - Extraordinary individuals remain vulnerable to
+    dangerous circumstances.
+
+reader_wonder:
+  - question_id: domain/anvernish/book1/questions/can-the-soldiers-reach-and-protect-renn-and-the-children
+    text: Can the soldiers reach and protect Renn and the children?
+    state: introduced
+  - question_id: domain/anvernish/book1/questions/what-is-kaelin-doing-when-he-fights
+    text: How much more is possible through the manipulation of the extraordinary magical patterns Kaelin perceives?
+    state: introduced
+  - question_id: domain/anvernish/book1/questions/how-extensive-are-kaelins-temporal-abilities
+    text: How extensive are Kaelin's temporal abilities, and what might greater mastery allow him to accomplish?
+    state: introduced
+  - question_id: domain/anvernish/book1/questions/what-are-the-true-limits-of-kimmis-strength
+    text: What is the intricate magic within Kimmi, and what are the true limits of her capabilities?
+    state: introduced
+  - question_id: domain/anvernish/book1/questions/why-are-cavern-crawlers-behaving-so-aggressively
+    text: Why are cavern crawlers behaving so aggressively near human settlements?
+    state: introduced
+  - question_id: domain/anvernish/book1/questions/what-larger-disturbance-might-explain-the-creatures
+    text: What larger disturbance might explain the creatures' presence and behavior?
+    state: introduced
+
+reader_withhold:
+  - The underlying cause of the regional disturbances.
+  - A comprehensive explanation of Time weaving.
+  - The full structure, possibilities, and limitations
+    of the magic system.
+  - The full nature, origin, and significance of
+    Kimmi's internal magical weave.
+  - The mechanisms through which Kimmi might develop
+    conscious control over her magical capabilities.
+  - Future developments in either protagonist's abilities.
+  - The larger significance of the encounter.
+
+beats_id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter
+
+summary: >
+  The soldiers enter the mine in response to Renn's
+  voice and evidence of immediate danger.
+
+  Their objective is to reach the old tally room,
+  protect Renn and the children, and return them
+  to safety.
+
+  The party encounters cavern crawlers and becomes
+  engaged in a dangerous underground battle.
+
+  The mine's distinctive industrial environment
+  becomes apparent through the developing rescue
+  and combat.
+
+  Kaelin deliberately forms Time weaves through
+  mental perception and manipulation of magical
+  threads. The reader experiences the act of weaving,
+  its extraordinary speed, and its resulting
+  temporal advantage.
+
+  Kaelin combines temporal foreknowledge with skilled
+  swordsmanship, displaying extraordinary precision
+  and unnerving composure that attract the attention
+  of his experienced companions.
+
+  Kimmi demonstrates exceptional physical strength,
+  including propelling a heavily loaded ore cart into
+  one or more creatures. Her strength also causes
+  significant damage to her own sword during combat.
+
+  During Kimmi's extraordinary exertion, Kaelin
+  perceives a fleeting manifestation of an intricate
+  internal weave that appears to reinforce her
+  physical form.
+
+  The soldiers exploit the mine's physical environment
+  for offensive and defensive purposes while confronting
+  creatures adapted to that environment.
+
+  Accumulating magical fatigue progressively diminishes
+  Kaelin's temporal advantage, increasing his vulnerability.
+
+  The need to protect civilians influences the
+  soldiers' decisions and available options.
+
+  The party overcomes the immediate threat through
+  extraordinary abilities, conventional military
+  competence, and cooperation, securing the opportunity
+  to evacuate the endangered civilians.
+
+transition: >
+  Conclude with the immediate combat threat overcome
+  and the rescue sufficiently secured to permit withdrawal.
+
+  Leave extended medical assessment, civilian reunions,
+  injuries, consequences, unresolved questions, and the
+  party's next course of action for the aftermath scene.
+
+cast:
+  appearing:
+    - name: Kimmi
+      id: domain/anvernish/world/bios/kimmi
+      familiarity: personal
+      name_known: true
+    - name: Kaelin
+      id: domain/anvernish/world/bios/kaelin
+      familiarity: personal
+      name_known: true
+    - name: Garrick
+      id: domain/anvernish/world/bios/garrick
+      familiarity: personal
+      name_known: true
+    - name: Brenna
+      id: domain/anvernish/world/bios/brenna
+      familiarity: personal
+      name_known: true
+    - name: Torven
+      id: domain/anvernish/world/bios/torven
+      familiarity: personal
+      name_known: true
+    - name: Renn
+      familiarity: stranger
+      name_known: true
+    - name: Trapped children
+      familiarity: stranger
+      name_known: false
+    - name: Cavern crawlers
+      id: domain/anvernish/world/bios/monsters/cavern-crawler
+      familiarity: reputation
+      name_known: true
+  impacting: []
+
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/kaelin
+    - domain/anvernish/world/bios/garrick
+    - domain/anvernish/world/bios/brenna
+    - domain/anvernish/world/bios/torven
+  locations:
+    - the-northern-frontier
+  factions:
+    - watch
+  entities:
+    - domain/anvernish/world/bios/monsters/cavern-crawler
+  artifacts:
+    - domain/anvernish/world/world
+    - domain/anvernish/world/geography
+    - domain/anvernish/world/politics
+    - domain/anvernish/world/magic-system

@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/runs/53-specify-scene-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+outputs:
+  - domain/anvernish/book1/heatmaps/150-stonehollow-approach
+  - domain/anvernish/book1/questions/what-has-disturbed-the-creatures-near-stonehollow
+  - domain/anvernish/book1/questions/how-much-do-ordinary-inhabitants-understand-about-magic
+  - domain/anvernish/book1/questions/what-has-happened-to-stonehollow-and-its-inhabitants
+  - domain/anvernish/book1/questions/will-kimmi-find-the-missing-miner
+next_action: Author review of the scene card and prescribed heatmap. Do not write prose until the author says the scene is ready. Preserve the existing 130-childhood prose.

@@ -1,0 +1,16 @@
+id: domain/anvernish/book1/runs/60-specify-scene-170-stonehollow-mine-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+outputs:
+  - domain/anvernish/book1/heatmaps/170-stonehollow-mine-encounter
+  - domain/anvernish/book1/questions/what-is-kaelin-doing-when-he-fights
+  - domain/anvernish/book1/questions/how-extensive-are-kaelins-temporal-abilities
+  - domain/anvernish/book1/questions/what-are-the-true-limits-of-kimmis-strength
+  - domain/anvernish/book1/questions/why-are-cavern-crawlers-behaving-so-aggressively
+  - domain/anvernish/book1/questions/what-larger-disturbance-might-explain-the-creatures
+next_action: Author review of the scene card and prescribed heatmap. Do not write prose until the author says the scene is ready.

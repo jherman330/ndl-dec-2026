@@ -1,0 +1,16 @@
+id: domain/anvernish/book1/runs/59-write-scene-160-stonehollow-investigation
+type: run
+work: domain/anvernish/book1/work
+skill: write-scene
+target: domain/anvernish/book1/scenes/160-stonehollow-investigation
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/160-stonehollow-investigation
+  - domain/anvernish/book1/beats/160-stonehollow-investigation
+  - domain/anvernish/book1/heatmaps/160-stonehollow-investigation
+  - domain/anvernish/voice
+  - domain/anvernish/book1/scenes/160-stonehollow-investigation/context/selection
+outputs:
+  - domain/anvernish/book1/scenes/160-stonehollow-investigation
+prompt: Fresh brief assembled from a current context selection. Voice loaded. Previous prose omitted. Scene card and prose.md not opened for generation. Novelist received only the creative prompt. A Cursor subagent still inherited runtime context. Childhood prose was not regenerated. Prose persisted with write-prose.
+next_action: Author review of the Stonehollow-investigation prose. Do not evaluate until the author asks. Preserve the existing 130-childhood prose.

@@ -1,0 +1,119 @@
+id: domain/anvernish/book1/heatmaps/160-stonehollow-investigation
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+
+scores:
+  - dimension: pacing
+    value: 8
+    rationale: >
+      Focused investigation progressing rapidly toward
+      a necessary decision.
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+
+  - dimension: action_intensity
+    value: 3
+    rationale: >
+      Active investigation and military movement without
+      requiring a substantive combat encounter.
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: medium
+
+  - dimension: dramatic_tension
+    value: 9
+    rationale: >
+      Convert uncertainty into immediate danger and
+      increasing pressure to act.
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+
+  - dimension: emotional_intensity
+    value: 6
+    rationale: >
+      Reveal the human consequences of the disturbances
+      without requiring prolonged emotional reflection.
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: medium
+
+  - dimension: character_development
+    value: 2
+    rationale: >
+      No substantial internal transformation is required.
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+
+  - dimension: character_revelation
+    value: 6
+    rationale: >
+      Reveal competence, judgment, responsibility,
+      and behavior under pressure.
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+
+  - dimension: worldbuilding
+    value: 4
+    rationale: >
+      Develop Stonehollow through details relevant to
+      the investigation. Avoid extended regional exposition.
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+
+  - dimension: mystery_and_intrigue
+    value: 8
+    rationale: >
+      Provide actionable discoveries while preserving
+      uncertainty about the deeper threat.
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+
+  - dimension: stakes
+    value: 9
+    rationale: >
+      Establish meaningful human consequences and
+      credible reasons why immediate action matters.
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+
+  - dimension: humor_and_levity
+    value: 1
+    rationale: >
+      The developing emergency dominates the scene.
+      Natural character humor remains permissible.
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: medium
+
+  - dimension: narrative_progression
+    value: 9
+    rationale: >
+      Move decisively from arrival and uncertainty
+      toward the underground encounter.
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+
+  - dimension: wonder_and_awe
+    value: 2
+    rationale: >
+      Reserve substantial magical spectacle for
+      subsequent scenes.
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+
+  - dimension: intimacy
+    value: 2
+    rationale: >
+      Established relationships remain present without
+      requiring private or romantic moments.
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+
+  - dimension: discovery
+    value: 7
+    rationale: >
+      Discover information that materially changes
+      the soldiers' understanding and immediate objective.
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high

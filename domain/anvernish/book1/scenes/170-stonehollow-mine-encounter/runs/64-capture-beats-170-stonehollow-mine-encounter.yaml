@@ -1,0 +1,11 @@
+id: domain/anvernish/book1/runs/64-capture-beats-170-stonehollow-mine-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/beats/170-stonehollow-mine-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+outputs:
+  - domain/anvernish/book1/beats/170-stonehollow-mine-encounter
+next_action: Author review of the revised beats. Propose adding Dain to the scene cast if the author wants that continuity named on the card. Do not write prose until the author says the scene is ready.

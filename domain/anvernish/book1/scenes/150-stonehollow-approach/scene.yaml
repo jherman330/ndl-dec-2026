@@ -1,0 +1,140 @@
+id: domain/anvernish/book1/scenes/150-stonehollow-approach
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 150
+temporal_scope: book-present
+
+literary_intent: >
+  Return naturally to the present following the childhood
+  flashback and continue the party's journey toward
+  Stonehollow. Allow the reader's newly acquired understanding
+  of Kimmi and Kaelin's shared history to enrich their
+  present-day companionship without explicitly explaining
+  the emotional connection.
+
+  Reveal the distinctive regional identity of this part
+  of Avernesh. Develop the reader's understanding of the
+  relationship between civilization, commerce, history,
+  the wilderness, and magic.
+
+  Worldbuilding should provide discovery as well as
+  immersion. The reader should learn interesting things
+  about this world, not merely observe ordinary medieval
+  life within it.
+
+  Gradually transform the atmosphere from companionship
+  and curiosity into apprehension as the party encounters
+  increasingly abnormal conditions near Stonehollow.
+
+reader_learning:
+  - Kimmi and Kaelin's present companionship carries
+    the weight of their shared childhood.
+  - Stonehollow exists for reasons connected to the
+    region's resources, history, and economic activity.
+  - The surrounding wilderness has a distinctive ecology
+    and relationship with nearby human settlements.
+  - Civilization in Avernesh has developed in response
+    to a world containing magic and dangerous creatures.
+  - The soldiers possess practical regional knowledge
+    beyond their immediate military responsibilities.
+  - The disturbances near Stonehollow appear increasingly
+    abnormal.
+
+reader_wonder:
+  - question_id: domain/anvernish/book1/questions/what-has-disturbed-the-creatures-near-stonehollow
+    text: What has disturbed the natural behavior of the creatures inhabiting the surrounding wilderness?
+    state: introduced
+  - question_id: domain/anvernish/book1/questions/how-much-do-ordinary-inhabitants-understand-about-magic
+    text: How much do ordinary inhabitants understand about the magical world in which they live?
+    state: introduced
+  - question_id: domain/anvernish/book1/questions/what-has-happened-to-stonehollow-and-its-inhabitants
+    text: What has happened to Stonehollow and its inhabitants?
+    state: introduced
+  - question_id: domain/anvernish/book1/questions/will-kimmi-find-the-missing-miner
+    text: Will Kimmi find the missing miner whose sister she encountered on the road?
+    state: introduced
+
+reader_withhold:
+  - The underlying cause of the disturbances.
+  - The precise nature and number of the attackers.
+  - The fate of the missing miner.
+  - The outcome of the Stonehollow investigation.
+  - Future developments in Kimmi and Kaelin's abilities
+    and relationship.
+
+beats_id: domain/anvernish/book1/beats/150-stonehollow-approach
+
+summary: >
+  The narrative returns to the present at the roadside
+  resting place where Kimmi and Kaelin share an apple.
+  The party resumes its journey toward Stonehollow.
+
+  As they travel, the reader discovers more about the
+  region's history, economy, ecology, and distinctive
+  relationship with the wider magical world.
+
+  Evidence of disrupted conditions becomes increasingly
+  apparent. The soldiers interpret what they encounter
+  through their different experiences and competencies.
+  Kimmi gradually transitions the party from ordinary
+  mounted travel to operational readiness.
+
+  The scene concludes at the immediate approach to
+  Stonehollow, with the reader anticipating what the
+  soldiers will discover inside.
+
+transition: >
+  Lead directly into the Stonehollow arrival and
+  investigation scene. Do not resolve the settlement's
+  situation or initiate the mine encounter.
+
+author_requirements:
+  - Return to the present after the existing childhood flashback.
+  - Preserve the existing 130-childhood prose without modification.
+  - Do not resolve the settlement's situation or initiate the mine encounter.
+
+cast:
+  appearing:
+    - name: Kimmi
+      id: domain/anvernish/world/bios/kimmi
+      familiarity: personal
+      name_known: true
+    - name: Kaelin
+      id: domain/anvernish/world/bios/kaelin
+      familiarity: personal
+      name_known: true
+    - name: Garrick
+      id: domain/anvernish/world/bios/garrick
+      familiarity: personal
+      name_known: true
+    - name: Brenna
+      id: domain/anvernish/world/bios/brenna
+      familiarity: personal
+      name_known: true
+    - name: Torven
+      id: domain/anvernish/world/bios/torven
+      familiarity: personal
+      name_known: true
+  impacting: []
+
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/kaelin
+    - domain/anvernish/world/bios/garrick
+    - domain/anvernish/world/bios/brenna
+    - domain/anvernish/world/bios/torven
+  locations:
+    - the-northern-frontier
+    - the-elderwood
+    - the-silverrun-and-travel
+  factions:
+    - watch
+  entities: []
+  artifacts:
+    - domain/anvernish/world/world
+    - domain/anvernish/world/geography
+    - domain/anvernish/world/politics
+    - domain/anvernish/world/magic-system

@@ -1,0 +1,194 @@
+id: domain/anvernish/book1/heatmaps/170-stonehollow-mine-encounter
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+
+scores:
+  - dimension: pacing
+    value: 9
+    rationale: >
+      Immediate movement into an urgent rescue followed
+      by escalating combat, reversals, and decisive action.
+      Allow brief changes in rhythm to sustain tension.
+      Detailed experiences of rapid magical perception
+      and manipulation may expand narrative time without
+      implying prolonged execution within the battle.
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+
+  - dimension: action_intensity
+    value: 10
+    rationale: >
+      The first major sustained combat encounter,
+      featuring extraordinary abilities, dangerous
+      creatures, environmental interactions, rescue
+      efforts, and conventional military action.
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+
+  - dimension: dramatic_tension
+    value: 10
+    rationale: >
+      Maintain immediate danger to civilians and
+      soldiers, uncertainty, physical vulnerability,
+      and meaningful reversals throughout the encounter.
+      Kaelin's unnerving proximity to lethal danger
+      and diminishing temporal advantage should
+      contribute to the tension.
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+
+  - dimension: emotional_intensity
+    value: 8
+    rationale: >
+      Fear, determination, concern for companions,
+      responsibility for endangered children,
+      exhilaration, and the consequences of danger.
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+
+  - dimension: character_development
+    value: 4
+    rationale: >
+      Characters encounter meaningful limitations
+      and challenges without requiring major
+      transformations in their abilities or identities.
+      Magical revelations expose existing capabilities
+      rather than introducing new mastery.
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: medium
+
+  - dimension: character_revelation
+    value: 10
+    rationale: >
+      Reveal the fundamentally different magical
+      expressions and extraordinary combat identities
+      of both protagonists.
+
+      Kaelin exhibits impossible certainty through
+      deliberate weaving and accomplished swordsmanship.
+      Kimmi exhibits extraordinary physical force
+      supported by an instinctive internal weave.
+
+      Reveal their commitment to protecting others
+      and the individual competence of their companions.
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+
+  - dimension: worldbuilding
+    value: 7
+    rationale: >
+      Reveal distinctive mining infrastructure,
+      underground ecology, creature behavior, and
+      the intricate magical structure underlying
+      ordinary physical reality.
+
+      Integrate these discoveries with the urgent
+      rescue and combat rather than interrupting
+      the action with extended exploration or
+      magical exposition.
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+
+  - dimension: mystery_and_intrigue
+    value: 7
+    rationale: >
+      Raise questions about the magical patterns
+      beyond Kaelin's comprehension, the unexplained
+      nature of Kimmi's internal weave, and the
+      wider significance of the creatures' behavior.
+
+      Provide compelling glimpses of magical
+      possibilities without resolving their
+      underlying mysteries.
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+
+  - dimension: stakes
+    value: 10
+    rationale: >
+      Immediate danger to the soldiers, Renn, and
+      the trapped children. Combat decisions have
+      direct consequences for vulnerable people.
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+
+  - dimension: humor_and_levity
+    value: 3
+    rationale: >
+      Permit brief natural expressions of character,
+      including frustration, dry humor, or incredulity,
+      without undermining the seriousness of the rescue.
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: medium
+
+  - dimension: narrative_progression
+    value: 9
+    rationale: >
+      Overcome the immediate combat threat, advance
+      the rescue toward resolution, and establish
+      important character capabilities and magical
+      foundations.
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+
+  - dimension: wonder_and_awe
+    value: 10
+    rationale: >
+      Make threadweaving itself a principal source
+      of fascination and spectacle.
+
+      Allow the reader to experience the beauty
+      and complexity of magical threads, deliberate
+      pattern formation, rapid execution, and the
+      extraordinary consequences of a simple
+      practiced weave.
+
+      Contrast Kaelin's limited understanding
+      with the immense magical structure he perceives.
+
+      Make his temporal precision and unnerving
+      composure visually extraordinary without
+      increasing his established power.
+
+      Reveal Kimmi's innate magic through a fleeting,
+      intricate structural weave supporting her
+      exceptional physical exertion.
+
+      Generate wonder through magical identity,
+      sensory expression, precision, and unexplored
+      possibilities rather than overwhelming
+      destructive power.
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+
+  - dimension: intimacy
+    value: 3
+    rationale: >
+      Reveal trust, familiarity, and concern through
+      cooperation under pressure without requiring
+      romantic progression or private reflection.
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: medium
+
+  - dimension: discovery
+    value: 10
+    rationale: >
+      The reader discovers the practical and
+      experiential nature of threadweaving through
+      direct perception, mental manipulation,
+      pattern formation, manifestation, effect,
+      and magical cost.
+
+      Reveal two fundamentally different relationships
+      with magic through Kaelin's deliberate Time
+      weaving and Kimmi's instinctive internal weave.
+
+      Establish extraordinary possibilities and
+      meaningful limitations while preserving
+      the mystery of greater magical mastery.
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high

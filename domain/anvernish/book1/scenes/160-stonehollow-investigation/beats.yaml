@@ -1,0 +1,83 @@
+id: domain/anvernish/book1/beats/160-stonehollow-investigation
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
+status: draft
+
+beats:
+  - id: domain/anvernish/book1/beats/160-stonehollow-investigation#1
+    order: 1
+    beat_type: arrival
+    action: >
+      Continue directly from the preceding scene as
+      the soldiers enter Stonehollow.
+
+      Establish the immediate condition of the settlement
+      through a small number of meaningful details.
+
+      Allow the soldiers' behavior to reflect their
+      training and the uncertainty of the situation.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/160-stonehollow-investigation#2
+    order: 2
+    beat_type: other
+    beat_type_label: discovery
+    action: >
+      The soldiers investigate and obtain actionable
+      information about the disturbances and their
+      consequences for the inhabitants.
+
+      Account for previously established reports and
+      civilian concerns where relevant.
+
+      The novelist may introduce survivors, witnesses,
+      physical evidence, or other appropriate means
+      of discovery.
+
+      Avoid resolving every outstanding question merely
+      because the party has reached its destination.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/160-stonehollow-investigation#3
+    order: 3
+    beat_type: reveal
+    action: >
+      Reveal a situation that makes entering the mine
+      both necessary and urgent.
+
+      Establish meaningful consequences of delay.
+
+      The circumstances must provide a credible
+      justification for Kimmi to expose herself and
+      her soldiers to the dangers underground.
+
+      Allow the novelist to determine the specific
+      circumstances consistent with established canon.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/160-stonehollow-investigation#4
+    order: 4
+    beat_type: decision
+    action: >
+      Kimmi assesses the available information and
+      determines a course of action.
+
+      Allow Kaelin and the other soldiers to contribute
+      observations or practical judgment where natural.
+
+      Demonstrate professional competence without
+      requiring extended tactical discussion.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/160-stonehollow-investigation#5
+    order: 5
+    beat_type: departure
+    action: >
+      The party proceeds toward or across the threshold
+      of the mine with a clear immediate objective.
+
+      End with forward momentum and unresolved danger.
+      Reserve the substantive underground encounter
+      for the following scene.
+    flexibility: required

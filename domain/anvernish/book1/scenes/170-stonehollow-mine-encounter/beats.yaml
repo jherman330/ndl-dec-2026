@@ -1,0 +1,372 @@
+id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+status: draft
+
+beats:
+  - id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#1
+    order: 1
+    beat_type: arrival
+    action: >
+      Continue immediately from the preceding scene.
+
+      Kimmi and Kaelin advance toward the old tally
+      room in response to Renn's voice and the sounds
+      of immediate danger.
+
+      Preserve the established positions, instructions,
+      equipment, and responsibilities of the other
+      soldiers as they enter the mine.
+
+      Reveal interesting and functional mining
+      infrastructure through urgent movement rather
+      than deliberate exploration.
+
+      Potential features include ore carts, rails,
+      chains, lifting machinery, timber supports,
+      lamps, drainage channels, loading platforms,
+      excavation chambers, and intersecting galleries.
+
+      Establish sufficient spatial understanding
+      without interrupting the urgency of the rescue.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#2
+    order: 2
+    beat_type: recognition
+    action: >
+      Establish the immediate circumstances of Renn
+      and the trapped children.
+
+      Reveal the danger threatening them and the
+      obstacles preventing their safe withdrawal.
+
+      Preserve continuity with the testimony and
+      directions provided by Dain.
+
+      Allow the novelist to determine the precise
+      circumstances consistent with the preceding
+      scene and established fictional truth.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#3
+    order: 3
+    beat_type: confrontation
+    action: >
+      The party encounters cavern crawlers.
+
+      Establish the creatures' distinctive appearance,
+      physical capabilities, movement, and threatening
+      presence through their observable behavior.
+
+      Develop the encounter into a dangerous battle
+      requiring the soldiers to adapt to both the
+      creatures and the underground environment.
+
+      The presence of endangered civilians influences
+      the soldiers' priorities and available options.
+
+      Allow the novelist to determine the number,
+      positioning, and sequence of creatures consistent
+      with established fictional truth.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#4
+    order: 4
+    beat_type: reveal
+    action: >
+      Kaelin demonstrates exceptional swordsmanship
+      enhanced by deliberate Time weaving.
+
+      During an early application of Time, allow
+      the reader to directly experience the act
+      of weaving from Kaelin's perspective.
+
+      Kaelin reaches with his mind beyond the
+      fabric of the world, perceiving an intricate
+      magical lattice of threads and patterns
+      interwoven throughout his surroundings.
+
+      The complexity and beauty of this magical
+      structure should be apparent. Kaelin recognizes
+      only a small portion of what he perceives.
+
+      He mentally selects and manipulates a small
+      number of familiar threads, arranging them
+      into a practiced Time weave.
+
+      Make the formation and activation of the weave
+      visually and sensorially compelling through
+      his weave-sight. Allow the reader to distinguish
+      the individual threads, their arrangement,
+      and the resulting magical pattern.
+
+      A simple three-thread weave provides an
+      appropriate example of the scale of this
+      early, practiced capability.
+
+      Establish that the entire act of forming
+      the weave occurs in mere fractions of a
+      second. Its description may occupy several
+      sentences without implying a corresponding
+      passage of time within the encounter.
+
+      The completed weave provides Kaelin with
+      immediate knowledge of an impending event.
+
+      Establish a clear causal relationship between
+      the temporal glimpse, his physical actions,
+      and the subsequent realization of the event
+      he perceived.
+
+      His temporal knowledge enables extraordinary
+      timing, anticipation, precision, evasions,
+      slashes, thrusts, and exploitation of brief
+      vulnerabilities.
+
+      His physical fighting skill remains apparent
+      independently of his magic.
+
+      Demonstrate the extraordinary external
+      appearance of his fighting through at least
+      one meaningful action witnessed by an
+      experienced companion.
+
+      Kaelin moves with unnerving composure and
+      economy. He may willingly bring his head
+      or body within inches of enormous snapping
+      jaws or another immediately lethal threat,
+      without flinching or hesitating.
+
+      He may commit to a sword thrust before the
+      opening becomes apparent, knowing precisely
+      where the vulnerable flesh will be.
+
+      These movements should appear almost
+      incomprehensible to a conventionally trained
+      soldier, despite occurring at ordinary
+      physical speed.
+
+      Establish the initial tangible cost of weaving,
+      such as familiar pressure gathering behind
+      Kaelin's eyes.
+
+      The first substantial demonstration should
+      establish the magical experience clearly
+      enough that subsequent applications can be
+      expressed more economically.
+
+      Do not repeatedly describe the complete
+      formation of every weave.
+
+      Preserve the urgency of the rescue and allow
+      the magical demonstration to emerge naturally
+      through the developing combat.
+
+      The precise thread arrangement, sensory
+      imagery, sword movements, observer reactions,
+      and literary execution remain the novelist's
+      responsibility within established capabilities.
+
+      The reader should experience fascination
+      with the magic itself as well as admiration
+      for Kaelin's martial competence.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#5
+    order: 5
+    beat_type: confrontation
+    action: >
+      Kimmi demonstrates her extraordinary physical
+      strength through direct combat.
+
+      During a forceful encounter with a cavern
+      crawler, her sword bends, breaks, or otherwise
+      sustains significant structural damage as a
+      consequence of the forces involved.
+
+      Establish naturally that ordinary weapons can
+      struggle to withstand the strength she possesses.
+
+      Treat this as an immediate practical complication
+      rather than an extended explanation or a major
+      narrative revelation.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#6
+    order: 6
+    beat_type: reversal
+    action: >
+      Kimmi uses her extraordinary physical strength
+      to propel a heavily loaded ore cart into one
+      or more cavern crawlers.
+
+      Moving the cart in this manner should be visibly
+      beyond ordinary human capability.
+
+      Establish its substantial weight through the
+      environment, prior observation, physical
+      resistance, character reactions, or other
+      appropriate literary means.
+
+      As Kimmi exerts extraordinary physical force,
+      Kaelin briefly perceives a colored magical
+      manifestation within her through his weave-sight.
+
+      Threads flare and interlace into an intricate
+      structural pattern that appears to support
+      and reinforce her physical form.
+
+      The manifestation may resemble a magical
+      girdle woven around her torso and extending
+      through her shoulders and limbs.
+
+      Emphasize the interwoven structural nature
+      of the magic rather than depicting it merely
+      as glowing veins or flowing magical energy.
+
+      The pattern responds instinctively to the
+      physical demands placed upon her body.
+
+      Its manifestation should be fleeting,
+      visually compelling, and closely associated
+      with the extraordinary force she generates.
+
+      Kaelin recognizes the phenomenon from prior
+      familiarity with Kimmi but cannot comprehend
+      the complexity or operation of the weave.
+
+      Kimmi does not consciously form, manipulate,
+      or activate this magical pattern.
+
+      Do not imply that ordinary observers can
+      perceive the threads without weave-sight.
+
+      Establish the magical foundation of her
+      strength without explaining its origin,
+      complete nature, or future potential.
+
+      Preserve the physical spectacle of the cart
+      resisting her effort, beginning to move,
+      and becoming an improvised weapon.
+
+      The collision materially alters the battle.
+
+      The novelist determines the circumstances,
+      execution, physical consequences, sensory
+      expression, and reactions of the participants.
+
+      Preserve consistency with Kimmi's existing,
+      unawakened capabilities.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#7
+    order: 7
+    beat_type: confrontation
+    action: >
+      Develop inventive combat that makes meaningful
+      use of the mine's physical environment.
+
+      Characters may exploit machinery, obstacles,
+      narrow spaces, elevation changes, darkness,
+      structural features, or other environmental
+      opportunities.
+
+      The environment should provide defensive
+      opportunities as well as offensive possibilities.
+
+      Allow moments of genuine vulnerability in
+      which characters must evade, take cover,
+      retreat, reposition, or seek protection.
+
+      Garrick, Brenna, and Torven contribute materially
+      through conventional military competence,
+      experience, rescue efforts, and cooperation.
+
+      Protecting and moving endangered civilians
+      should remain part of the developing situation
+      rather than becoming irrelevant once combat begins.
+
+      The creatures should remain dangerous rather
+      than serving merely as targets for demonstrations
+      of the protagonists' abilities.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#8
+    order: 8
+    beat_type: reversal
+    action: >
+      The physical and magical demands of the encounter
+      accumulate.
+
+      Kaelin experiences meaningful Time-weaving
+      fatigue consistent with his established
+      limitations.
+
+      Develop the tangible sensations of magical
+      exertion established during his earlier weaving.
+
+      Familiar pressure behind his eyes may become
+      increasingly uncomfortable, concentration
+      may become more difficult, and familiar
+      patterns may become harder to grasp or sustain.
+
+      His temporal advantage progressively diminishes.
+
+      Make the consequences apparent through both
+      his internal experience and the changing
+      external appearance of his fighting.
+
+      The extraordinary certainty and economical
+      movements demonstrated earlier become less
+      reliable as his temporal advantage declines.
+
+      A glimpse of the immediate future may arrive
+      too late for him to exploit it effectively.
+
+      His vulnerability increases, requiring him
+      to rely increasingly upon conventional fighting
+      skill, judgment, and assistance.
+
+      Preserve his competence as a swordsman.
+      Magical exhaustion does not erase his
+      conventional training or experience.
+
+      Kimmi remains physically formidable but is not
+      invulnerable.
+
+      Do not imply that her internal magical weave
+      prevents all injury or makes her strength
+      inexhaustible.
+
+      Allow the developing circumstances to demonstrate
+      the limits of extraordinary individual abilities
+      without diminishing the wonder of their
+      earlier manifestations.
+    flexibility: required
+
+  - id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#9
+    order: 9
+    beat_type: payoff
+    action: >
+      The soldiers overcome the immediate combat
+      threat through a combination of extraordinary
+      abilities, individual competence, and teamwork.
+
+      Secure Renn and the children sufficiently to
+      permit their withdrawal from the mine.
+
+      The soldiers' victory should be measured by
+      accomplishing the rescue objective rather than
+      destroying every creature underground.
+
+      Preserve meaningful consequences of the encounter
+      without requiring predetermined injuries,
+      fatalities, or specific damage beyond the
+      established required events.
+
+      Conclude before the extended medical assessment,
+      civilian reunions, and reflection reserved for
+      the aftermath scene.
+    flexibility: required
