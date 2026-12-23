@@ -1,0 +1,24 @@
+# NDL work orders
+
+A work order is a repository-native engineering handoff from the author/designer to the implementation agent. It is not fictional canon, a narrative artifact, or an automatic command to execute.
+
+## Operating agreement
+
+- The author can create or revise a work order in this folder and commit it to Git. The implementation agent pulls the latest branch, reads `AGENTS.md`, relevant skills, the order, and its dependencies, then checks the current repository before making changes.
+- Status is `proposed`, `approved`, `in_progress`, `blocked`, or `completed`. Proposed orders are reviewable, not automatically executable. An explicit author instruction to implement a named order authorizes starting it; record that instruction and transition its status to in_progress. Do not self-approve work or fictional facts.
+- Do not implement a dependent order until its predecessor's acceptance criteria have passed, unless the author explicitly approves a different plan. Record blockers and any decision needed from the author.
+- Before implementing, inspect the latest branch, preserve unrelated work, report the baseline validation/test state, and reconcile any mismatch between the order and current code. Build the smallest compatible solution; do not invent missing narrative decisions.
+- On completion, update the order with implementation references, tests and results, deviations, remaining risks and completion status. Commit a coherent change set. Never mark a failing or partially implemented order completed.
+- This is a manual handoff, not an installed automated worker. A later watcher may consume only explicitly approved orders, with a reviewed branch/PR policy, exclusive claim, idempotency, bounded permissions, and failure reporting. Automation is not part of these orders.
+
+## Current queue
+
+| Order | Status | Depends on |
+|---|---|---|
+| [NDL-001 — Journey tracks and scene placements](0001-journey-tracks-and-placements.md) | proposed | None |
+| [NDL-002 — Book-wide journey overlay](0002-book-journey-overlay.md) | proposed | NDL-001 |
+| [NDL-003 — Authoring integration and Anvernish pilot](0003-journey-authoring-pilot.md) | proposed | NDL-001, NDL-002 |
+
+The status in each work order is authoritative; this table is a navigation aid.
+
+Suggested manual Cursor instruction: "Pull latest from main. Read AGENTS.md and work-orders/README.md. Implement NDL-001, then NDL-002 and NDL-003 in sequence only after each dependency passes its acceptance criteria. Stop on a material unresolved decision or conflict. Commit the implementation and report tests, deviations, and open items. Do not rewrite existing prose or approve novel canon."
