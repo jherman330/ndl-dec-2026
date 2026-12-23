@@ -9,6 +9,7 @@ import json
 import yaml
 from jsonschema import Draft202012Validator
 
+from ndl.journeys import journey_errors
 from ndl.repo import load_document, repo_root
 from ndl.resolve import (
     discover_runs,
@@ -136,6 +137,7 @@ def validate_repo(root: Path | None = None) -> list[str]:
         if doc_type == "act":
             errors.extend(_act_errors(_rel(path, root), loaded))
     errors.extend(_reference_errors(documents, root))
+    errors.extend(journey_errors(documents, root))
     errors.extend(_coverage_errors(documents))
     errors.extend(_run_number_errors(root))
     return errors

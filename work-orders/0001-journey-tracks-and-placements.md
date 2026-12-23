@@ -1,6 +1,7 @@
 # NDL-001 — Journey tracks, milestones and tags
 
-Status: proposed  
+Status: completed  
+Authorization: 2026-12-23. The author asked to study the work-order README, make an implementation plan, check it against this work order, and implement NDL-001. That instruction authorizes this engineering pass.  
 Depends on: none  
 Requested: 2026-12-23; revised after author review  
 Owner: implementation agent (Cursor); creative journey design is deferred to NDL-002.5
@@ -92,14 +93,52 @@ Field names may be refined once if technically necessary; preserve the milestone
 
 ## Acceptance criteria
 
-- [ ] Existing validation and test suites pass to baseline, with pre-existing issues evidenced; no new failures. Run `python -m ndl validate` and the repository test runner; add focused architecture tests.
-- [ ] Legacy arc and act records work unchanged; a character can have zero or multiple tracks in one arc file.
-- [ ] Stable milestone/track refs resolve; duplicate IDs, malformed/unknown refs, cross-work links and dangling real scene or beat targets yield useful diagnostics.
-- [ ] A planned row can be tagged without a full scene. Reordering/renaming/moving it between acts or binding an actual scene preserves IDs and tags.
-- [ ] A tag can be refined to a valid existing same-scene beat ID; cannot bind to a different scene's beat or an imaginary beat. A stale historical beat target is diagnosed, not remapped automatically. Optional beat tagging is not required to plan a scene.
-- [ ] Delta vs reinforce/texture is represented distinctly; a demonstration is never interpreted as another unlock/state change. Planned tags are not an observation or approved fact. Existing written alignment vs planned enrichment can be distinguished.
-- [ ] Multiple tracks intersect at a scene; unplaced milestones are valid and visible. Nonlinear Aldemar reveal and chronological progression remain distinct.
-- [ ] No fictional canon, prose, approvals, worldstate or reference corpus is changed by the engineering pass.
+- [x] Existing validation and test suites pass to baseline, with pre-existing issues evidenced; no new failures. Run `python -m ndl validate` and the repository test runner; add focused architecture tests.
+- [x] Legacy arc and act records work unchanged; a character can have zero or multiple tracks in one arc file.
+- [x] Stable milestone/track refs resolve; duplicate IDs, malformed/unknown refs, cross-work links and dangling real scene or beat targets yield useful diagnostics.
+- [x] A planned row can be tagged without a full scene. Reordering/renaming/moving it between acts or binding an actual scene preserves IDs and tags.
+- [x] A tag can be refined to a valid existing same-scene beat ID; cannot bind to a different scene's beat or an imaginary beat. A stale historical beat target is diagnosed, not remapped automatically. Optional beat tagging is not required to plan a scene.
+- [x] Delta vs reinforce/texture is represented distinctly; a demonstration is never interpreted as another unlock/state change. Planned tags are not an observation or approved fact. Existing written alignment vs planned enrichment can be distinguished.
+- [x] Multiple tracks intersect at a scene; unplaced milestones are valid and visible. Nonlinear Aldemar reveal and chronological progression remain distinct.
+- [x] No fictional canon, prose, approvals, worldstate or reference corpus is changed by the engineering pass.
+
+## Implementation record
+
+Completed: 2026-12-23
+
+References:
+- `schemas/arc.schema.json`, `schemas/act.schema.json`
+- `src/ndl/journeys.py`, `src/ndl/validate.py`
+- `docs/journeys.md`
+- `tests/architecture/test_journeys.py`
+- Pilot: `domain/anvernish/book1/spine/act-1.yaml` through `act-4.yaml`, `kimmi-arc.yaml`, `nysera-arc.yaml`
+
+Checks:
+- `python -m ndl validate`: 2 errors, unchanged from baseline (`prose-v1.md` unexpected path; missing YAML front matter). Left in place.
+- `python -m pytest -q`: 10 failed, 94 passed. Baseline was 10 failed, 82 passed. The 12 new journey tests passed. The same 10 pre-existing failures remain: 8 `validate_repo(ROOT) == []` from `prose-v1.md`, and 2 observation status `approved` vs expected `draft` in `tests/architecture/test_continuity.py`.
+- `python -m ndl index`: catalog unchanged.
+- Childhood prose hash remains `495a042f160af5fad940fec66287d88b11123c639fa003fbfb769b9ea640e6e2`.
+
+Compatibility:
+- Legacy arcs keep required `scenes`. Optional `tracks` may be omitted or empty.
+- Legacy act rows need no `plan_id`, tags, or dummy `scene_id`.
+- Homeland threads untouched.
+- Tags live only on act plan rows. Proposed/accepted tags are planning intent, not observed canon.
+- Book order is read from act `order` and act scene lists.
+
+Pilot, proposed only:
+- Stable `plan_id`s on current Anvernish act rows. Scene folders and scene ids unchanged.
+- Act 3 rift `alternative_to: act1-rift`.
+- Kimmi capability track `vitality` with `vitality-awakens` tagged as a proposed delta on the Act 1 panther row. `first-deliberate-weave` left unplaced.
+- Mine-fight reinforce tag on existing strength, with real beat `.../170-stonehollow-mine-encounter#5` and `alignment: existing`.
+- Nysera track `acknowledged-cooperation` with `cooperate-without-trust` tagged on the Act 3 meeting. `fear-of-unassessable-power` left unplaced. No temple-journey meeting invented.
+
+Deviations:
+- No journey CLI. NDL-002 owns the HTML overlay.
+- No chronology inference from presentation order.
+- Did not start NDL-002, NDL-002.5, or NDL-003.
+
+SHA: recorded after commit.
 
 ## Definition of done
 

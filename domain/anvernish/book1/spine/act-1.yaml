@@ -21,67 +21,96 @@ scenes:
   title: Cold open
   status: written
   scene_id: domain/anvernish/book1/scenes/000-cold-open
+  plan_id: act1-cold-open
 - order: 2
   title: Ordinary life
   status: written
   scene_id: domain/anvernish/book1/scenes/100-ordinary-life
+  plan_id: act1-ordinary-life
 - order: 3
   title: The tavern
   status: written
   scene_id: domain/anvernish/book1/scenes/110-tavern
+  plan_id: act1-tavern
   note: Character beat already present in the written scene. Kimmi's camaraderie and command and Kaelin's quiet duty establish their starting positions. Preserve existing prose.
 
 - order: 4
   title: Outside the tavern
   status: written
   scene_id: domain/anvernish/book1/scenes/120-outside-tavern
+  plan_id: act1-outside-tavern
 - order: 5
   title: The road to Stonehollow
   status: written
   scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
+  plan_id: act1-road-to-stonehollow
   note: Existing banter, civilian assistance and watch competence establish shared duty, personal lives and the leads' easy partnership. Candidate for additional private conversation or a brief familiar weave-sight moment only in a reviewed future revision.
 
 - order: 6
   title: Childhood
   status: written
   scene_id: domain/anvernish/book1/scenes/130-childhood
+  plan_id: act1-childhood
 - order: 7
   title: Ordinary life after
   status: maybe
+  plan_id: act1-ordinary-life-after
   note: Second flashback of Kaelin and Kimmi trying to live a normal life. Whether it is used stays open.
 - order: 8
   title: Still young
   status: maybe
+  plan_id: act1-still-young
   note: Kimmi still young after the childhood attack. Whether it is used stays open.
 - order: 9
   title: Joining the watch
   status: maybe
+  plan_id: act1-joining-the-watch
   note: Kimmi just joining the watch. Whether it is used stays open.
 - order: 10
   title: Stonehollow approach
   status: written
   scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
+  plan_id: act1-stonehollow-approach
 - order: 11
   title: Stonehollow investigation
   status: written
   scene_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
+  plan_id: act1-stonehollow-investigation
 - order: 12
   title: The mine fight
   status: written
   scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  plan_id: act1-mine-fight
+  journey_tags:
+  - track_ref: domain/anvernish/book1/spine/kimmi-arc#vitality
+    role: reinforce
+    status: proposed
+    alignment: existing
+    beat_id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#5
+    note: Existing strength demonstration in the written mine fight. This is not a new Vitality unlock.
 - order: 13
   title: Aftermath
   status: proposed
+  plan_id: act1-aftermath
   note: After the mine fight they go deeper into the woods. Not yet written. Proposed embedded character beats. Let the soldiers react to the rescue and Kaelin's unsettling combat certainty; their personal concerns and shared duty inform the decision to go deeper. Kimmi and Kaelin can disagree about what they owe the settlement without either becoming careless or selfish.
 - order: 14
   title: The rift
   status: proposed
+  plan_id: act1-rift
   note: Historical Aldemar interlude, provisionally after the Stonehollow aftermath and before the hunt. Following Kaelin's deliberate Time weaving, show the master manipulating multiple kinds of threads, accidentally opening a rift, then a clawed hand reaching through. Cut on his horror. Do not depict the battle or capture. Exact placement remains open. See Aldemar's arc.
 - order: 15
   title: The hunt
   status: proposed
+  plan_id: act1-hunt
   note: Sylvan hunting what she thinks is a panther, then coming upon the panther and the party.
 - order: 16
   title: The panther
   status: proposed
+  plan_id: act1-panther
   note: Act 1 ends here. Kimmi is mortally wounded. They meet Sylvan. Kaelin saves her. Kaelin's refusal to accept a limit collides with Sylvan's compassionate judgment; let the action itself expose their philosophies. Kimmi's later emotional response belongs in recovery or on the road, not during the immediate crisis.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#vitality/vitality-awakens
+    role: delta
+    status: proposed
+    alignment: planned
+    note: Locked panther awakening. Proposed planning intent only.

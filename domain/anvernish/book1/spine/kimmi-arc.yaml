@@ -107,3 +107,18 @@ scenes:
   learn: She spends herself in the last fight. She dies there, and she is brought back.
   wonder: Whether she will live, and what the choosing now means.
   intent: End her Book One line on the last fight, the death, and the return. Possible embedded beat. Keep her an active participant in the last fight with her own judgment; neither her death nor her return erases her agency.
+tracks:
+- id: vitality
+  title: Vitality
+  kind: capability
+  participants:
+  - domain/anvernish/world/bios/kimmi
+  milestones:
+  - id: vitality-awakens
+    title: Vitality awakens
+    delta: Her inherent strength becomes something she can develop deliberately.
+    disclosure: The panther awakening is locked. Later deliberate development stays progressive and open.
+  - id: first-deliberate-weave
+    title: First deliberate weave
+    delta: She consciously develops her internal Vitality weave.
+    disclosure: Placement stays unmapped in this engineering pilot.

@@ -47,3 +47,19 @@ scenes:
   learn: Participation, respect and trust are distinct.
   wonder: What evidence or future decision will be enough to change her judgment, if anything?
   intent: Prefer an embedded action, conversation or small gesture over a standalone reconciliation scene. No romantic competition, no obligatory defiance of the Accord, and no premature trust. Her final-battle contribution stays open.
+tracks:
+- id: acknowledged-cooperation
+  title: Acknowledged fear and cooperation
+  kind: relational
+  participants:
+  - domain/anvernish/world/bios/nysera
+  - domain/anvernish/world/bios/kaelin
+  milestones:
+  - id: fear-of-unassessable-power
+    title: Fear of unassessable power
+    delta: She treats Kaelin as a threat she cannot confidently assess or control.
+    disclosure: No meeting during the temple journey. Observation location stays open.
+  - id: cooperate-without-trust
+    title: Cooperate without trust
+    delta: She acknowledges his good actions and cooperates on aligned aims without trusting him.
+    disclosure: Whether the meeting is the joining stays open. Full trust does not arrive.

@@ -27,6 +27,41 @@
           "intent": { "type": "string", "minLength": 1 }
         }
       }
+    },
+    "tracks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "kind", "milestones"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "kind": {
+            "enum": ["external", "capability", "internal", "relational", "discovery", "threat"]
+          },
+          "participants": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "milestones": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["id", "title", "delta"],
+              "properties": {
+                "id": { "type": "string", "minLength": 1 },
+                "title": { "type": "string", "minLength": 1 },
+                "delta": { "type": "string", "minLength": 1 },
+                "before": { "type": "string", "minLength": 1 },
+                "after": { "type": "string", "minLength": 1 },
+                "disclosure": { "type": "string", "minLength": 1 }
+              }
+            }
+          }
+        }
+      }
     }
   }
 }

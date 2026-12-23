@@ -52,8 +52,8 @@ Shared files stay outside the scene directory:
 
 - `domain/<world>/book1/questions/<question-slug>.md`
 - `domain/<world>/book1/spine/spine.yaml`
-- `domain/<world>/book1/spine/<name>-arc.yaml`
-- `domain/<world>/book1/spine/act-<n>.yaml` — draft act. May list the proposed scenes for that act. A written scene sets `act_id` to that act.
+- `domain/<world>/book1/spine/<name>-arc.yaml` — character arc. Optional `tracks` hold journey milestones. Legacy `scenes` notes stay intact.
+- `domain/<world>/book1/spine/act-<n>.yaml` — draft act. May list the proposed scenes for that act. Optional `plan_id` and `journey_tags` locate milestones or reinforcement on a planned or written row. Tags are planning intent, not canon. A written scene sets `act_id` to that act. See `docs/journeys.md`.
 - `domain/<world>/book1/worldstate/initial.yaml`
 - `domain/<world>/voice.md`
 
