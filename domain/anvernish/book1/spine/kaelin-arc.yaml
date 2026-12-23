@@ -299,3 +299,249 @@ tracks:
       reinforce it without inventing a new conflict or a personality
       reversal. The final battle retains Kimmi's agency and Aldemar's
       one-off restoration. No post-battle emotional reaction is prescribed.
+- id: magical-mastery
+  title: Weave-sight, Time, Power and multi-weaving
+  kind: capability
+  participants:
+  - domain/anvernish/world/bios/kaelin
+  milestones:
+  - id: first-sight-and-time
+    title: First weave-sight and Time
+    delta: >-
+      During the childhood attack, Kaelin first perceives magical threads
+      and instinctively senses where the attackers are about to be. His
+      newly opened Time helps him escape with Kimmi. He has no explanation
+      for what he sees or how he does it.
+    before: A clever child with no previous magical perception or weaving experience.
+    after: An involuntary glimpse of weave-sight and first practical use of Time.
+    disclosure: >-
+      Locked childhood attack anchor. His survival and rescue arise from
+      perception and action rather than teleportation, superhuman physical
+      speed or stopping time. The precise sensory presentation is open.
+  - id: intermittent-childhood-sight
+    title: Sporadic perception and experimentation
+    delta: >-
+      In the years following the attack, Kaelin occasionally perceives
+      threads and weaves. At first the experience is rare, fleeting and
+      difficult to enter on purpose. He tries grasping and arranging Time
+      threads and begins to connect their patterns with things about to
+      happen, without understanding the underlying magic.
+    before: A single extraordinary childhood experience.
+    after: >-
+      Inconsistent access to weave-sight and rudimentary, limited Time
+      weaving; growing familiarity through repeated experimentation.
+    disclosure: >-
+      Historical development; may remain author knowledge or emerge
+      through recollection or brief demonstrations. His ability to see
+      threads is not limited to Time, but seeing them does not confer
+      access to their dimensions.
+  - id: deliberate-weave-sight
+    title: Deliberate weave-sight
+    delta: >-
+      By approximately eighteen, Kaelin can enter weave-sight almost
+      whenever he chooses. He notices more threads and their arrangements
+      throughout the world, including weaves he cannot explain or touch.
+      This increasingly reliable perception gives him a distinctive view
+      of magic and reveals possibilities beyond his own abilities.
+    before: Rare, unreliable episodes of magical perception.
+    after: >-
+      Deliberately accessible weave-sight, with increasing perceptual
+      breadth but limited understanding and manipulation.
+    disclosure: >-
+      Establish early in the adult narrative and reinforce it in several
+      situations so the reader experiences magic permeating the world
+      through Kaelin. Seeing does not mean seeing every weave, seeing
+      across arbitrary distances, sustaining perception indefinitely or
+      touching what he sees. Exact range, clarity and duration stay open.
+      Do not reveal a definitive taxonomy of all threads or imply that all
+      other weavers lack weave-sight; its prevalence remains unresolved.
+  - id: recognizes-kimmi-inner-weave
+    title: Recognizing magic in Kimmi
+    delta: >-
+      Over their years together, Kaelin sees threads and woven structure
+      in Kimmi that he associates with her extraordinary physical
+      qualities. They experiment with attention, meditation and trying to
+      understand what he can see, initially without meaningful control
+      or explanation.
+    before: Can perceive some magical threads without understanding them.
+    after: >-
+      Familiarity with Kimmi's unusual inner structure but no ability
+      to awaken or deliberately modify it at will.
+    disclosure: >-
+      Historical development overlaps the growth of his weave-sight;
+      its exact onset is open. Align with Kimmi's exceptional-childhood
+      and adolescent-strength milestones. Their early experiments are not
+      successful conscious Vitality weaving and do not establish a
+      definitive latent-weave mechanism.
+  - id: practiced-combat-time
+    title: Time becomes a practiced combat skill
+    delta: >-
+      Kaelin learns to grasp and arrange Time threads quickly enough
+      to anticipate immediate actions. Sword training and practice
+      integrate that brief warning into economical movement, positioning,
+      dodges and strikes begun before their openings become obvious.
+      Deliberate concentration can extend his perception for a few seconds.
+    before: Limited and uncertain practical Time.
+    after: >-
+      Reliable practiced Combat Time of roughly half a second when fresh,
+      with a separate short, demanding Focused Time mode.
+    disclosure: >-
+      Adult watch baseline, not a new unlock at Stonehollow. Show the
+      physical consequences of correctly reading Time, and the weave
+      itself early and repeatedly. A proposed visual language is tension,
+      curvature, displacement or bulging in Time threads before the
+      corresponding physical event, gradually learned and interpreted
+      by Kaelin. Exact imagery and whether the future is fixed or
+      conditional remain open. Fatigue shortens foresight; perception
+      grants neither speed nor guaranteed escape. No time travel,
+      stopping time or changing history is established.
+  - id: touches-sylvan-weave
+    title: Reaching into Sylvan's weave
+    delta: >-
+      At the panther, frightened for Kimmi and in a half-conscious or
+      otherwise impaired state, Kaelin perceives a thread within the
+      weave Sylvan has opened to end Kimmi's pain. He reaches for it
+      and manipulates the existing weave, saving Kimmi and precipitating
+      the awakening of her internal Vitality weave. Sylvan recognizes
+      that what she has witnessed should not be possible for an ordinary
+      single-dimension weaver and begins to suspect his wider potential.
+    before: >-
+      Practical Time and broad weave-sight, without deliberate access
+      to another dimension or mastery of other people's weaves.
+    after: >-
+      An exceptional, not-yet-understood intervention in an existing
+      weave; evidence of multi-weaver potential, not reproducible
+      independent Vitality or Nature weaving.
+    disclosure: >-
+      Locked panther anchor: Kimmi is mortally wounded, not dead; Sylvan
+      opens the weave and Kaelin changes it. No premature confirmation
+      of a second independent dimension, no general resurrection and
+      no explanation of the exact thread mechanics. Sylvan's disbelief
+      may be shown through her reaction or private thought if appropriate
+      to the scene's perspective; exact presentation stays open.
+  - id: helps-kimmi-balance-weave
+    title: Investigating and influencing an existing weave
+    delta: >-
+      Following Kimmi's awakening, their earlier experiments gain practical
+      value. Kaelin uses weave-sight to examine her changing internal
+      weave, identify imbalances and help her learn to develop her body
+      more evenly. He may make small adjustments to existing structures
+      as his understanding improves.
+    before: >-
+      Longstanding familiarity with Kimmi's magic and one extraordinary
+      intervention he cannot fully explain.
+    after: >-
+      Increasing ability to reason about and potentially influence
+      existing weaves in a limited, collaborative setting.
+    disclosure: >-
+      Cross-track link to Kimmi's unbalanced-growth and structural-mastery
+      milestones. She remains the active Vitality weaver; Kaelin is
+      not granted independent Vitality, general counterweaving or the
+      ability to alter every weave. Exact interventions and placement
+      remain open, including optional humorous closeness during practice.
+  - id: power-awakens
+    title: Power opens at the Sanctum
+    delta: >-
+      At the Sanctum of Embers, Kaelin perceives and follows an unfamiliar
+      weave. He discovers that he can independently grasp and weave
+      Power threads, opening his second dimension and confirming that
+      he is a multi-weaver.
+    before: >-
+      Independent practical Time and evidence of exceptional manipulation
+      of an existing weave.
+    after: Independent access to both Time and Power, with little mastery of Power.
+    disclosure: >-
+      Locked temple anchor. The Sanctum facilitates discovery rather
+      than making him immediately proficient. Power is raw extraordinary
+      energy that can be imparted, concentrated and released. Independent
+      access to two dimensions is distinct from integrating them.
+  - id: amplified-strikes
+    title: Power concentrated at contact
+    delta: >-
+      Kaelin learns to impart extraordinary energy to a physical strike,
+      especially through his sword at the moment of contact. Initially
+      he can deliver only a few such blows before exhausting himself.
+      Practice brings greater control and economy.
+    before: Newly opened Power without practiced combat applications.
+    after: >-
+      A formidable but limited augmentation of conventional swordsmanship
+      and close-range impact.
+    disclosure: >-
+      First practical Power application. Exact number of blows, damage
+      thresholds and pacing remain open. Time and Power draw from
+      distinct dimensions but consume his available capacity; neither
+      application permanently increases his physical strength.
+  - id: projected-power
+    title: Projecting bolts of Power
+    delta: >-
+      Kaelin learns to release concentrated Power away from his body,
+      creating direct ranged bolts of extraordinary energy. This expands
+      his combat options beyond contact and sword range.
+    before: Power principally applied to his own physical strikes.
+    after: A limited ranged attack in addition to contact augmentation.
+    disclosure: >-
+      Keep the projectiles distinct from elemental magic or elaborate
+      constructs. Their appearance, range, rate and cost remain open.
+      Ranged Power does not remove the need for close combat skill.
+  - id: precise-power-discharge
+    title: Concentration and directed impact
+    delta: >-
+      Proposed next step after projected bolts: rather than only making
+      larger attacks, Kaelin learns to concentrate a release into a
+      smaller area or direct its impulse more precisely. Possible
+      expressions include a close-range concussive discharge that
+      throws a larger foe backward, and a narrow, penetrating lance
+      of concentrated Power that may appear lightning-like.
+    before: Basic contact strikes and projected bolts.
+    after: >-
+      Potential for more efficient or penetrating releases and
+      greater control of impact, without a new magical dimension.
+    disclosure: >-
+      Proposed development, not a locked list of Book One abilities.
+      Choose the form and timing during scene design; the lance is raw
+      Power, not confirmed electricity or elemental lightning. Exact
+      penetration, cost and scale stay open. Do not automatically grant
+      wide-area waves or the broader Power repertoire in Book One.
+  - id: compound-time-and-power
+    title: First true compound weaving
+    delta: >-
+      Kaelin progresses from using Time and Power separately or
+      alternating between them toward coordinating and ultimately
+      integrating their threads into a single compound weave. A possible
+      signature is a precisely timed strike: Time reveals an opening
+      before it appears, and Power is concentrated into the exact
+      instant of contact.
+    before: Independent access to Time and Power with early practical control.
+    after: >-
+      First genuine multi-weaving, with a new way of coordinating
+      dimensions rather than merely accumulating larger spells.
+    disclosure: >-
+      He does multi-weave before the demon; preserve this established
+      ordering. Alternation, simultaneous separate weaves and genuinely
+      integrated weaves are distinct. The precise compound technique,
+      visual presentation, success rate and order relative to optional
+      advanced Power applications remain open. Timing is not confirmed
+      manipulation of time itself. Multi-weaving remains demanding and
+      does not equal Aldemar's mastery.
+  - id: ancient-binding-attempt
+    title: Perceiving and attempting the ancient binding
+    delta: >-
+      At the final confrontation, Kaelin recognizes a thread or
+      structural feature of the original prison binding and reaches
+      for it. He attempts a weak bind, beyond his capacity to complete
+      unaided. Oruun wakes and binds the demon with vastly greater force.
+    before: >-
+      Emerging multi-weaver with broad perception, limited experience
+      and incomplete understanding of complex ancient magic.
+    after: >-
+      Has demonstrated the ability to perceive and act on a structure
+      far beyond his mastery, but cannot finish the binding himself.
+    disclosure: >-
+      Locked final battle anchor. Do not assign Fortune, Continuity
+      or any other unconfirmed dimensional mechanism to the binding.
+      Whether he multi-weaves during the final battle remains open.
+      Aldemar and Sylvan defeat the demon, principally Aldemar with the
+      mountain's help. Kaelin has not reached Aldemar's level or
+      surpassed Sylvan's centuries of single-dimension mastery.
+      Aldemar's earlier demonstration and final emergence establish
+      a ceiling and leave readers wondering what Kaelin may become.
