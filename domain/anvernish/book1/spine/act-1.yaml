@@ -29,6 +29,8 @@ scenes:
   title: The tavern
   status: written
   scene_id: domain/anvernish/book1/scenes/110-tavern
+  note: Character beat already present in the written scene. Kimmi's camaraderie and command and Kaelin's quiet duty establish their starting positions. Preserve existing prose.
+
 - order: 4
   title: Outside the tavern
   status: written
@@ -37,6 +39,8 @@ scenes:
   title: The road to Stonehollow
   status: written
   scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
+  note: Existing banter, civilian assistance and watch competence establish shared duty, personal lives and the leads' easy partnership. Candidate for additional private conversation or a brief familiar weave-sight moment only in a reviewed future revision.
+
 - order: 6
   title: Childhood
   status: written
@@ -68,7 +72,7 @@ scenes:
 - order: 13
   title: Aftermath
   status: proposed
-  note: After the mine fight they go deeper into the woods. Not yet written.
+  note: After the mine fight they go deeper into the woods. Not yet written. Proposed embedded character beats. Let the soldiers react to the rescue and Kaelin's unsettling combat certainty; their personal concerns and shared duty inform the decision to go deeper. Kimmi and Kaelin can disagree about what they owe the settlement without either becoming careless or selfish.
 - order: 14
   title: The rift
   status: proposed
@@ -80,4 +84,4 @@ scenes:
 - order: 16
   title: The panther
   status: proposed
-  note: Act 1 ends here. Kimmi is mortally wounded. They meet Sylvan. Kaelin saves her.
+  note: Act 1 ends here. Kimmi is mortally wounded. They meet Sylvan. Kaelin saves her. Kaelin's refusal to accept a limit collides with Sylvan's compassionate judgment; let the action itself expose their philosophies. Kimmi's later emotional response belongs in recovery or on the road, not during the immediate crisis.

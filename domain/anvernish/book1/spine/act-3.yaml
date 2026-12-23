@@ -16,19 +16,19 @@ scenes:
 - order: 1
   title: The cage visit
   status: proposed
-  note: After the temple, Sylvan visits the Hollow Mountain cage with the group.
+  note: After the temple, Sylvan visits the Hollow Mountain cage with the group. Show Sylvan's old grief and sense of responsibility through restraint, action or conversation; no hint that she knows Aldemar survives.
 - order: 2
   title: The prison confession
   status: maybe
-  note: Sylvan tells them she helped imprison the demon. She does not say a man is inside. Placement stays open.
+  note: Sylvan tells them she helped imprison the demon. She does not say a man is inside. Placement stays open. Use conversation to expose Sylvan's protective idealism and regret while respecting the locked disclosure. Kaelin may question the limits of control; Kimmi may ask what is at stake for people now.
 - order: 3
   title: Before the fall
   status: maybe
-  note: Aldemar fights with Sylvan while he is still himself. Placement stays open.
+  note: Aldemar fights with Sylvan while he is still himself. Placement stays open. Show Aldemar and Sylvan as people with shared ideals, familiarity and possible disagreements about inquiry, before his fall in their chronology. This may appear later than the rift in book order.
 - order: 4
   title: The rift
   status: maybe
-  note: Aldemar accidentally opens the rift and is absorbed. The Demon Lord stays off the page. Placement stays open.
+  note: Aldemar accidentally opens the rift. The Demon Lord stays off the page. Placement stays open. Alternate placement only if the Act 1 interlude moves here; do not repeat it. The page cuts on a clawed hand and Aldemar's horror. The battle and absorption occur afterward in fictional history but are not shown in this interlude.
 - order: 5
   title: The imprisonment
   status: maybe
@@ -36,7 +36,7 @@ scenes:
 - order: 6
   title: The Underhollow
   status: proposed
-  note: First demon fight. They lose. The demon laughs and tears off. That is not mercy.
+  note: First demon fight. They lose. The demon laughs and tears off. That is not mercy. Their first defeat tests Kaelin's confidence that he can solve the problem, Kimmi's physical courage and Sylvan's self-reliance. Save longer processing for recovery.
 - order: 7
   title: Fully free
   status: proposed
@@ -48,8 +48,8 @@ scenes:
 - order: 9
   title: The meeting
   status: proposed
-  note: Larger scene with the group. Kimmi is present. Nysera is distrustful and still goes along. Whether this is the joining stays open.
+  note: Larger scene with the group. Kimmi is present. Nysera is distrustful and still goes along. Whether this is the joining stays open. Proposed embedded Nysera movements. Before joining she has credible evidence of Kaelin's frightening potential and also of his good actions; she can begrudgingly acknowledge those actions. Her objectives align with theirs for now, so she cooperates without trust. Let her questions and Kimmi's response make both viewpoints understandable. Joining mechanics stay open.
 - order: 10
   title: Recovery in the grotto
   status: proposed
-  note: Act 3 ends here. They retreat to Yigoryl's Canyon to heal. The grotto is in that canyon.
+  note: Act 3 ends here. They retreat to Yigoryl's Canyon to heal. The grotto is in that canyon. Proposed embedded beats of fear, frustration, ordinary warmth, and accepting help after failure; allow the group to disagree honestly about the next decision. If Nysera is present she can reassess observable actions but remains cautious. No forced reconciliation.

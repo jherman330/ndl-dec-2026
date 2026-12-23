@@ -3,35 +3,47 @@ type: arc
 work: domain/anvernish/book1/work
 title: Nysera
 status: draft
-summary: Draft for review. Nysera moves from observer to participant. At the end she still distrusts Kaelin, because he is or could be the multi-weaver. Her first scenes happen during the journey to the temple, and she does not meet the party there. When she joins the party stays open. The Accord hall is not on the map. Named ranks stay unnamed.
+summary: Draft for review. Nysera moves from observer to participant. At the end she still distrusts Kaelin, because he is or could be the multi-weaver. Her first scenes happen during the journey to the temple, and she does not meet the party there. When she joins the party stays open. The Accord hall is not on the map. Named ranks stay unnamed. Internal journey from Accord duty and general distrust through fear of an unassessable multi-weaver, grudging acknowledgment of good actions, and contingent cooperation. Shared objectives and respect are not full trust. Where that relationship eventually lands beyond Book One stays open.
 scenes:
 - order: 1
   title: The Accord
-  happens: A cut scene during the journey to the temple. The Veiled Accord appears as a mysterious order with leaders and a headquarters. They speak of beings and events across the east and the mountains. The hall is not placed on the map. Named ranks stay unnamed. Nysera need not be the focus of this first look.
+  happens: A cut scene during the journey to the temple. The Veiled Accord appears as a mysterious order with leaders and a headquarters. They speak of beings and events across the east and the mountains. The hall is not placed on the map. Named ranks stay unnamed. Nysera need not be the focus of this first look. Proposed internal movement. The institution provides purpose and a framework for assessing danger; she believes in its duty to protect ordinary people.
   learn: An order is watching more of the world than the party can see. It is informed, secretive, and already aware of trouble beyond Highmere.
   wonder: Who these people are, what they want, and why they are watching the east and the mountains.
   intent: Introduce the Veiled Accord as mysterious and informed before Nysera is shown at work.
 - order: 2
   title: Nysera at work
-  happens: A separate cut scene, geographically apart from Kaelin and Kimmi. Nysera tracks someone. Bad people are using a lesser person and intend to kill that person. They see her or trap her. She fights with the bow, shimmer, and close fighting, and she kills. The method is brutal. The purpose is to restore or keep order. The names of those people, the exact crime, and the mission place stay unnamed.
+  happens: A separate cut scene, geographically apart from Kaelin and Kimmi. Nysera tracks someone. Bad people are using a lesser person and intend to kill that person. They see her or trap her. She fights with the bow, shimmer, and close fighting, and she kills. The method is brutal. The purpose is to restore or keep order. The names of those people, the exact crime, and the mission place stay unnamed. Proposed internal movement. She acts on duty and moral judgment rather than cruelty. Her severe methods reflect the perceived risk, not a desire to harm.
   learn: She is a severe, competent fighter. She has morals. She does not kill for sport. The Accord's work can look brutal and still be aimed at order.
   wonder: Who she is, what she serves, and how far she will go.
-  intent: Show her bow, shimmer, and fighting, and show that the severity has a purpose.
+  intent: Show her bow, shimmer, and fighting, and show that the severity has a purpose. Possible embedded beat. Let a restrained interaction or decision about the endangered person show a moral boundary before she is seen judging Kaelin.
 - order: 3
   title: The dispatch
-  happens: A short callback. The Accord sends Nysera to follow Kaelin. They need not name him. She is told, in a mysterious way, to monitor him. She does not meet the party in this scene.
+  happens: A short callback. The Accord sends Nysera to follow Kaelin. They need not name him. She is told, in a mysterious way, to monitor him. She does not meet the party in this scene. Proposed internal movement. She accepts the assignment out of loyalty and her own conviction that dangerous weaving deserves attention. She does not assume good intent is sufficient protection.
   learn: The Accord has noticed someone on the party's road, and Nysera is the one they send.
   wonder: Who she is following, why the Accord wants him watched, and what she has been told.
-  intent: Give her the watch without joining her to the party yet.
+  intent: Give her the watch without joining her to the party yet. Possible embedded beat. A brief question to her superior or a private decision about what evidence she needs can show independent judgment within loyalty.
 - order: 4
+  title: Observation and fear
+  happens: Proposed character movement after the dispatch and before meaningful cooperation. From a distance or through credible evidence, Nysera recognizes that Kaelin's capabilities are beyond what she can confidently assess or control. He frightens her as a potential threat, not because she knows him to be evil. Later observations of his actions for others create a first contradiction in that assessment. Neither a meeting nor a precise observation location is fixed.
+  learn: Her fear is professional and personal in the sense that uncertainty matters to her; her distrust is not malice. She can notice a good act without treating it as proof of safety.
+  wonder: Will she distinguish the man from the danger his capabilities represent?
+  intent: Can be embedded in a watcher cutaway around the temple journey or before the later meeting, provided she has credible access to the evidence and does not meet the party early. Her awareness must not outrun what she could observe or learn.
+- order: 5
   title: The meeting
-  happens: A later, larger scene with the group. Kimmi is present. Nysera meets them. She is distrustful and still goes along, keeping them close rather than walking away. Whether this is the joining stays open.
+  happens: A later, larger scene with the group. Kimmi is present. Nysera meets them. She is distrustful and still goes along, keeping them close rather than walking away. Whether this is the joining stays open. Proposed internal movement. After evidence that Kaelin has helped people, she begrudgingly recognizes that he may be doing good. She sees a common objective for now and chooses cooperation without trusting him.
   learn: She is not only a distant watcher. She can stand with the party and still withhold trust.
   wonder: Whether she is an ally, a spy, or both, and what she already knows about Kaelin.
-  intent: Put her with the group under distrust, with keep-your-friends-close as the pressure.
-- order: 5
+  intent: Put her with the group under distrust, with keep-your-friends-close as the pressure. Possible embedded beat. Let her question his judgment or the limits of his abilities. Kimmi can defend him without demanding blind faith. Nysera should have a valid concern, and the party can accept practical alignment without resolving it.
+- order: 6
   title: The report
-  happens: Later she learns more of the demon and of multi-weaving. She reports to the Accord. They tell her to stick with the group. She stays through greater risk. At the end she still distrusts Kaelin, because he is or could be the multi-weaver. She may come to respect him, Kimmi, or the shared danger. Full trust in Kaelin does not arrive.
+  happens: Later she learns more of the demon and of multi-weaving. She reports to the Accord. They tell her to stick with the group. She stays through greater risk. At the end she still distrusts Kaelin, because he is or could be the multi-weaver. She may come to respect him, Kimmi, or the shared danger. Full trust in Kaelin does not arrive. Proposed internal movement. Experience complicates her assessment. Good actions can earn respect without making his future capabilities safe; she follows the Accord's instructions and keeps exercising her own judgment.
   learn: The danger is larger than a watch. The Accord wants her near the group. Kaelin remains a risk she cannot fully assess.
   wonder: Whether Kaelin can be trusted, and what the Accord will do if he cannot.
-  intent: Move her from observer to participant, and leave distrust of Kaelin unresolved.
+  intent: Move her from observer to participant, and leave distrust of Kaelin unresolved. Possible embedded beat. Her report can distinguish observable good actions from unknown risks. She may voluntarily help the group on the return road because the present goal aligns with hers, not because she has renounced the Accord or fully trusts Kaelin.
+- order: 7
+  title: Shared adversity
+  happens: Proposed movement after practical cooperation. After her report, on the return road or in an existing later danger, seeing Kaelin's choices can further challenge her original assessment. She can acknowledge good intentions and accept help while maintaining caution about evolving power. Whether friendship, loyalty conflict or greater trust develops later is not fixed. The Book One endpoint remains unresolved distrust.
+  learn: Participation, respect and trust are distinct.
+  wonder: What evidence or future decision will be enough to change her judgment, if anything?
+  intent: Prefer an embedded action, conversation or small gesture over a standalone reconciliation scene. No romantic competition, no obligatory defiance of the Accord, and no premature trust. Her final-battle contribution stays open.
