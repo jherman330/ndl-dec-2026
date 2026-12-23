@@ -1,0 +1,37 @@
+id: domain/anvernish/book1/spine/nysera-arc
+type: arc
+work: domain/anvernish/book1/work
+title: Nysera
+status: draft
+summary: Draft for review. Nysera moves from observer to participant. At the end she still distrusts Kaelin, because he is or could be the multi-weaver. Her first scenes happen during the journey to the temple, and she does not meet the party there. When she joins the party stays open. The Accord hall is not on the map. Named ranks stay unnamed.
+scenes:
+- order: 1
+  title: The Accord
+  happens: A cut scene during the journey to the temple. The Veiled Accord appears as a mysterious order with leaders and a headquarters. They speak of beings and events across the east and the mountains. The hall is not placed on the map. Named ranks stay unnamed. Nysera need not be the focus of this first look.
+  learn: An order is watching more of the world than the party can see. It is informed, secretive, and already aware of trouble beyond Highmere.
+  wonder: Who these people are, what they want, and why they are watching the east and the mountains.
+  intent: Introduce the Veiled Accord as mysterious and informed before Nysera is shown at work.
+- order: 2
+  title: Nysera at work
+  happens: A separate cut scene, geographically apart from Kaelin and Kimmi. Nysera tracks someone. Bad people are using a lesser person and intend to kill that person. They see her or trap her. She fights with the bow, shimmer, and close fighting, and she kills. The method is brutal. The purpose is to restore or keep order. The names of those people, the exact crime, and the mission place stay unnamed.
+  learn: She is a severe, competent fighter. She has morals. She does not kill for sport. The Accord's work can look brutal and still be aimed at order.
+  wonder: Who she is, what she serves, and how far she will go.
+  intent: Show her bow, shimmer, and fighting, and show that the severity has a purpose.
+- order: 3
+  title: The dispatch
+  happens: A short callback. The Accord sends Nysera to follow Kaelin. They need not name him. She is told, in a mysterious way, to monitor him. She does not meet the party in this scene.
+  learn: The Accord has noticed someone on the party's road, and Nysera is the one they send.
+  wonder: Who she is following, why the Accord wants him watched, and what she has been told.
+  intent: Give her the watch without joining her to the party yet.
+- order: 4
+  title: The meeting
+  happens: A later, larger scene with the group. Kimmi is present. Nysera meets them. She is distrustful and still goes along, keeping them close rather than walking away. Whether this is the joining stays open.
+  learn: She is not only a distant watcher. She can stand with the party and still withhold trust.
+  wonder: Whether she is an ally, a spy, or both, and what she already knows about Kaelin.
+  intent: Put her with the group under distrust, with keep-your-friends-close as the pressure.
+- order: 5
+  title: The report
+  happens: Later she learns more of the demon and of multi-weaving. She reports to the Accord. They tell her to stick with the group. She stays through greater risk. At the end she still distrusts Kaelin, because he is or could be the multi-weaver. She may come to respect him, Kimmi, or the shared danger. Full trust in Kaelin does not arrive.
+  learn: The danger is larger than a watch. The Accord wants her near the group. Kaelin remains a risk she cannot fully assess.
+  wonder: Whether Kaelin can be trusted, and what the Accord will do if he cannot.
+  intent: Move her from observer to participant, and leave distrust of Kaelin unresolved.

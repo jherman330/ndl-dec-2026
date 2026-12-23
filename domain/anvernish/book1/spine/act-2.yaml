@@ -1,0 +1,46 @@
+id: domain/anvernish/book1/spine/act-2
+type: act
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+confidence: inferred
+order: 2
+label: The larger world
+premise: Draft for review. Act 2 runs from the temple road through the Sanctum. It ends when Kaelin takes Power and the lizards wake. The reader learns that Sylvan is real and ancient, that Kimmi is changing, that the Veiled Accord and Nysera are watching, that Kaelin is a multi-weaver, and that the dragon's attention is awake. Spine points 9 through 11 belong here. Nysera's first cut scenes belong on this journey. She does not meet the party in those first scenes.
+evidence:
+- The road to the temple
+- The archer
+- The Sanctum
+scenes:
+- order: 1
+  title: After the panther
+  status: proposed
+  note: The fair journey to the mountains. Kimmi is alive and already changing. Sylvan takes them to see whether Kaelin is a multi-weaver.
+- order: 2
+  title: The Accord
+  status: proposed
+  note: Cut scene. The Veiled Accord is mysterious and informed. The hall is not on the map.
+- order: 3
+  title: Nysera at work
+  status: proposed
+  note: Separate cut scene. Bow, shimmer, fighting. Brutal method, aimed at order.
+- order: 4
+  title: The dispatch
+  status: proposed
+  note: The Accord sends Nysera to follow Kaelin. They need not name him. She does not meet the party.
+- order: 5
+  title: Imprisoned
+  status: proposed
+  note: Cryptic stretching. Can be shared. The man inside stays hidden.
+- order: 6
+  title: The slow break
+  status: proposed
+  note: The cage is failing. Life flees. The demon is still caged.
+- order: 7
+  title: Inside the demon
+  status: maybe
+  note: Proud, desperate struggle inside. Cannot reveal that Aldemar is still alive.
+- order: 8
+  title: The temple
+  status: proposed
+  note: Act 2 ends here. Kaelin follows a weave he has never felt. Power is his second dimension. The lizards wake.

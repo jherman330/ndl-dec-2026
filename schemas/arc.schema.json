@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Arc",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "work", "title", "status", "scenes"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "type": { "const": "arc" },
+    "work": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "status": { "enum": ["proposed", "draft", "reviewed", "approved", "superseded"] },
+    "summary": { "type": "string" },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["order", "title", "happens", "learn", "wonder", "intent"],
+        "properties": {
+          "order": { "type": "integer", "minimum": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "happens": { "type": "string", "minLength": 1 },
+          "learn": { "type": "string", "minLength": 1 },
+          "wonder": { "type": "string", "minLength": 1 },
+          "intent": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

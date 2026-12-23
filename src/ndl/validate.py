@@ -35,6 +35,7 @@ SCHEMA_FOR_TYPE = {
     "relationship": "relationship.schema.json",
     "thread": "thread.schema.json",
     "spine": "spine.schema.json",
+    "arc": "arc.schema.json",
     "pattern": "pattern.schema.json",
     "evaluation": "evaluation.schema.json",
     "literary-evaluation": "literary-evaluation.schema.json",
@@ -130,6 +131,10 @@ def validate_repo(root: Path | None = None) -> list[str]:
             errors.extend(_outline_errors(_rel(path, root), loaded))
         if doc_type == "spine":
             errors.extend(_spine_errors(_rel(path, root), loaded))
+        if doc_type == "arc":
+            errors.extend(_arc_errors(_rel(path, root), loaded))
+        if doc_type == "act":
+            errors.extend(_act_errors(_rel(path, root), loaded))
     errors.extend(_reference_errors(documents, root))
     errors.extend(_coverage_errors(documents))
     errors.extend(_run_number_errors(root))
@@ -234,6 +239,47 @@ def _spine_errors(label: str, doc: dict) -> list[str]:
     return []
 
 
+def _arc_errors(label: str, doc: dict) -> list[str]:
+    scenes = doc.get("scenes")
+    if not isinstance(scenes, list):
+        return []
+    orders = [scene.get("order") for scene in scenes if isinstance(scene, dict)]
+    expected = list(range(1, len(orders) + 1))
+    if orders != expected:
+        return [f"{label}: scenes must be ordered 1 through {len(orders)}"]
+    return []
+
+
+def _act_errors(label: str, doc: dict) -> list[str]:
+    scenes = doc.get("scenes")
+    if not isinstance(scenes, list):
+        return []
+    orders = [scene.get("order") for scene in scenes if isinstance(scene, dict)]
+    expected = list(range(1, len(orders) + 1))
+    if orders != expected:
+        return [f"{label}: scenes must be ordered 1 through {len(orders)}"]
+    return []
+
+
+def _act_reference_errors(identifier: str, doc: dict, documents: dict[str, dict]) -> list[str]:
+    errors = []
+    for index, scene in enumerate(doc.get("scenes") or []):
+        if not isinstance(scene, dict):
+            continue
+        scene_id = scene.get("scene_id")
+        if isinstance(scene_id, str) and scene_id not in documents:
+            errors.append(f"{identifier}: scenes/{index} scene_id {scene_id} does not resolve")
+        elif isinstance(scene_id, str) and documents.get(scene_id, {}).get("type") != "scene":
+            errors.append(f"{identifier}: scenes/{index} scene_id {scene_id} is not a scene")
+        elif isinstance(scene_id, str):
+            scene_act = documents.get(scene_id, {}).get("act_id")
+            if isinstance(scene_act, str) and scene_act != identifier:
+                errors.append(
+                    f"{identifier}: scenes/{index} scene_id {scene_id} belongs to {scene_act}"
+                )
+    return errors
+
+
 def _outline_errors(label: str, doc: dict) -> list[str]:
     errors = []
     if doc.get("prose_included") is not False:
@@ -265,6 +311,8 @@ def _reference_errors(documents: dict[str, dict], root: Path) -> list[str]:
             errors.extend(_scene_reference_errors(identifier, doc, documents))
             errors.extend(_scene_question_errors(identifier, doc, documents))
             errors.extend(_scene_withhold_errors(identifier, doc))
+        if doc.get("type") == "act":
+            errors.extend(_act_reference_errors(identifier, doc, documents))
         if doc.get("type") == "question":
             errors.extend(_question_file_errors(identifier, doc, documents))
         if doc.get("type") == "literary-evaluation":
@@ -292,6 +340,19 @@ def _scene_reference_errors(identifier: str, doc: dict, documents: dict[str, dic
         value = doc.get(key)
         if isinstance(value, str) and value not in documents:
             errors.append(f"{identifier}: {key} {value} does not resolve")
+    act_id = doc.get("act_id")
+    if isinstance(act_id, str) and act_id in documents:
+        act_doc = documents[act_id]
+        if act_doc.get("type") != "act":
+            errors.append(f"{identifier}: act_id {act_id} is not an act")
+        else:
+            listed = [
+                item.get("scene_id")
+                for item in act_doc.get("scenes") or []
+                if isinstance(item, dict) and item.get("scene_id")
+            ]
+            if listed and identifier not in listed:
+                errors.append(f"{identifier}: act_id {act_id} does not list this scene")
     beats_id = doc.get("beats_id")
     if isinstance(beats_id, str) and beats_id in documents:
         beats_doc = documents[beats_id]

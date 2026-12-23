@@ -1,0 +1,37 @@
+id: domain/anvernish/book1/spine/aldemar-arc
+type: arc
+work: domain/anvernish/book1/work
+title: Aldemar
+status: draft
+summary: Draft for review. Aldemar is the hero of his age, Sylvan's companion, and the other multi-weaver. The arc shows him before the fall, the accidental rift, a possible hidden struggle inside the demon, then the last fight where he breaks free, kills the demon with Sylvan, and saves Kimmi. He stays hidden until the cage fight. The Demon Lord stays off the page. His death stays. Which dimensions he held stays open. The inside-the-demon cut scene is proposed, because showing him alive before the cage fight would spend the hidden man.
+scenes:
+- order: 1
+  title: Before the fall
+  happens: An early scene, before the fall. Aldemar fights with Sylvan while he is still himself. He is the champion people loved, the great weaver of his age, and her companion. The foe, the place, and whether this is a war, a hunt, or another danger stay open. He is not yet absorbed.
+  learn: He was a hero people loved, and he stood with Sylvan. His power and hers belonged to the same age.
+  wonder: Who he was to her, and what later broke that companionship.
+  intent: Show the hero before the fall, fighting beside Sylvan, so the later ruin has a man to measure against.
+- order: 2
+  title: The rift
+  happens: Aldemar always pushed boundaries. He accidentally opened a rift into the Demon Lord's dimension. He is terrified. He cannot close it in time. He battles that presence until it absorbs him. The opening is an accident. The reach is the pushed boundary. The Demon Lord stays off the page. We never meet the lord. What else he was studying stays open. Nhaleth, the venom-like symbiote, captures him. People later believe it consumed him.
+  learn: The demon entered through a rift he opened by accident after reaching too far. He fought, and he lost himself.
+  wonder: What came through, and whether any part of him remains.
+  intent: Show the first rift and the fall, without putting the Demon Lord on the page.
+- order: 3
+  title: Inside the demon
+  happens: Proposed, and only as a maybe. A cut scene of someone struggling inside, battling the demon's impossible power and mental strength. The human is proud and desperate. He is a tormented shell who has been in hell. Nhaleth has dominated him and can control him to a little extent. He stays hidden until the cage fight. People believe the demon consumed him. Sylvan believes that. This cut scene cannot tell the reader that the man is still alive. If it is used, the struggle has to stay unreadable as Aldemar until the last fight. Whether it is used at all stays open.
+  learn: If the scene stays veiled, the reader may feel a will still fighting inside the demon, without being told whose will it is.
+  wonder: Whether anything human remains in the demon, and who is struggling.
+  intent: Hold the proud, desperate fight inside the demon as a possible cut, without revealing the hidden man before the cage.
+- order: 4
+  title: The escape
+  happens: At the final fight, which the main spine covers, they lure the demon to the original prison. Many people beat on the demon. The mountain wakes and binds hard. Aldemar breaks free of the venom-like symbiote. He stumbles out, coughing black liquid. He is broken down, gaunt, haunted, and weak, and still regal. They realize he is still alive. Sylvan learns it here. He and Sylvan kill the demon, mainly him, with the mountain's help. He uses emotion to weave in glory for a short stint. They do not imprison the demon again. He gives Kaelin one nod. The nod is for Kaelin, not for Sylvan. His death stays.
+  learn: The hero was inside all along. He can still fight. He and Sylvan end the demon. He does not survive.
+  wonder: What those centuries cost him, and what the nod to Kaelin means.
+  intent: Reveal the hidden man, let him escape the demon, and let him kill it.
+- order: 5
+  title: Saving Kimmi
+  happens: Kimmi dies only in this last battle. Aldemar sees the bond and tries to do one good thing to amend the damage the demon did. The restoration is not guaranteed. He brings her back as his last gesture. His death stays.
+  learn: His last act is to return Kimmi. The hero spends what remains on that one good thing.
+  wonder: Whether she will live, and what his death leaves Kaelin and Sylvan.
+  intent: End the hero's arc on the rescue of Kimmi, after the demon is killed.

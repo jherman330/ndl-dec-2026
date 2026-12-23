@@ -3,6 +3,7 @@ type: scene
 work: domain/anvernish/book1/work
 status: draft
 origin: authored
+act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: primordial
 literary_intent: >
   Evoke wonder at the incomprehensible scale of primordial

@@ -15,6 +15,21 @@
     "label": { "type": "string" },
     "premise": { "type": "string" },
     "evidence": { "type": "array", "items": { "type": "string" } },
-    "sequence_ids": { "type": "array", "items": { "type": "string" } }
+    "sequence_ids": { "type": "array", "items": { "type": "string" } },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["order", "title", "status"],
+        "properties": {
+          "order": { "type": "integer", "minimum": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "status": { "enum": ["written", "proposed", "maybe"] },
+          "scene_id": { "type": "string", "minLength": 1 },
+          "note": { "type": "string" }
+        }
+      }
+    }
   }
 }

@@ -51,7 +51,9 @@ For slug `<slug>`, the scene directory is `domain/<world>/book1/scenes/<slug>/`:
 Shared files stay outside the scene directory:
 
 - `domain/<world>/book1/questions/<question-slug>.md`
-- `domain/<world>/book1/spine.yaml`
+- `domain/<world>/book1/spine/spine.yaml`
+- `domain/<world>/book1/spine/<name>-arc.yaml`
+- `domain/<world>/book1/spine/act-<n>.yaml` — draft act. May list the proposed scenes for that act. A written scene sets `act_id` to that act.
 - `domain/<world>/book1/worldstate/initial.yaml`
 - `domain/<world>/voice.md`
 

@@ -83,6 +83,8 @@ def logical_id(path: Path, root: Path | None = None) -> str:
         raise ResolveError(f"{path} is literary content, not an artifact")
     if is_scene_centric_path(path):
         return _scene_centric_id(path, root)
+    if path.name == "spine.yaml" and path.parent.name == "spine" and not is_archive(path):
+        return path.parent.relative_to(root).as_posix()
     return artifact_id(path, root)
 
 
@@ -205,7 +207,18 @@ def _candidates(root: Path, identifier: str) -> list[Path]:
         if path.is_file() and not is_archive(path):
             found.append(path)
     found.extend(_scene_centric_candidates(root, identifier))
+    found.extend(_spine_folder_candidates(root, identifier))
     return found
+
+
+def _spine_folder_candidates(root: Path, identifier: str) -> list[Path]:
+    parts = identifier.split("/")
+    if len(parts) < 3 or parts[-1] != "spine":
+        return []
+    path = root.joinpath(*parts) / "spine.yaml"
+    if path.is_file() and not is_archive(path):
+        return [path]
+    return []
 
 
 def _scene_centric_candidates(root: Path, identifier: str) -> list[Path]:

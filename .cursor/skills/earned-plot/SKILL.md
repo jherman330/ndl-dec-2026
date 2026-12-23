@@ -17,7 +17,7 @@ Do not invent a list of twenty primitives. Add a test when a real scene stumbles
 
 ## What to read
 
-For Anvernish, read only the piece under test, plus `domain/anvernish/raw/decisions.md`. If a rebuilt `domain/anvernish/book1/spine.yaml` or `domain/anvernish/book1/scene-test.md` exists, read that file. Until then, the archived drafts are `domain/anvernish/raw/archive/from-real/book1/spine.yaml` and `domain/anvernish/raw/archive/from-real/book1/scene-test.md`. Do not load the whole riff. Do not load a reference novel. Do not rewrite the scene unless asked. If the event fails, the fix has to use a cause already planted.
+For Anvernish, read only the piece under test, plus `domain/anvernish/raw/decisions.md`. If a rebuilt `domain/anvernish/book1/spine/spine.yaml` or `domain/anvernish/book1/scene-test.md` exists, read that file. Until then, the archived drafts are `domain/anvernish/raw/archive/from-real/book1/spine.yaml` and `domain/anvernish/raw/archive/from-real/book1/scene-test.md`. Do not load the whole riff. Do not load a reference novel. Do not rewrite the scene unless asked. If the event fails, the fix has to use a cause already planted.
 
 ## The test
 

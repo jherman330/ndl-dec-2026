@@ -1,0 +1,43 @@
+id: domain/anvernish/book1/spine/nhaleth-arc
+type: arc
+work: domain/anvernish/book1/work
+title: Nhaleth
+status: draft
+summary: Draft for review. Nhaleth is the venom-like demon that wears Aldemar. The arc shows the prison from the demon's side, the slow break, the Underhollow fight, then a full break after that first fight. After the full break it ravages. One draft has it hit an army. Another has it still recovering while defenders fend it off at heavy cost. Then the last fight. At the Underhollow it is still caged, only stretched and weaker. The full break comes after that fight and before the last fight. The imprisoned man stays hidden until the last fight. The Demon Lord stays off the page. Shared cut scenes with Aldemar's inside struggle stay veiled. Which army, the place, and the casualty count stay open.
+scenes:
+- order: 1
+  title: Imprisoned
+  happens: A cut scene, and it can be shared. Nhaleth is still in the failing cage. Cryptic stretching belongs on the journey to the temple. Water eroded a crack. It exploited the crack, dug down, and is still caged, only stretched and weaker. The man inside stays hidden. If this cut is shared with Aldemar's struggle, the struggle stays unreadable as Aldemar. The Demon Lord stays off the page.
+  learn: Something old is working against the prison. The cage is failing and has not failed.
+  wonder: What is in the mountain, and how close it is to getting out.
+  intent: Show the imprisonment from the demon's side, without revealing the hidden man.
+- order: 2
+  title: The slow break
+  happens: Proposed. A scene of Nhaleth breaking farther free. The cage is failing. Life notices, and life flees. Creatures leave the deep wood and come toward the settlements. How the failing cage disturbs the weave stays open. At this point it is still caged. The full break comes after the Underhollow fight.
+  learn: The prison is losing. The flight of life is the first pressure the watch feels.
+  wonder: What is driving the creatures out, and whether the cage can still hold.
+  intent: Show the slow break as a world event, before the party meets the demon.
+- order: 3
+  title: The Underhollow
+  happens: After the temple the party travels down and meets Nhaleth at the Underhollow. It is still caged, only stretched and weaker. They fight and lose. It could finish them. The cage yanks it back, or it thrashes it until it is weak enough to retreat. From its perspective, the fight is a test of the stretched cage and of the party. It laughs and tears off. That is not mercy. Nhaleth needs a replacement host. Kaelin is that host, or the troublesome hero it would like to kill so it can move to him. After this fight, and before the last fight, it breaks free fully.
+  learn: The demon can fight, and it is still too strong. What they brought is the wrong size. It wants Kaelin.
+  wonder: Why it left them alive, and what it will do once the cage no longer holds.
+  intent: Give the first fight from both sides, then let the full break follow.
+- order: 4
+  title: Fully free
+  happens: After the Underhollow fight and before the last fight, Nhaleth breaks free fully. The automatic leash no longer holds it. The man inside stays hidden. Exact moment and place of the full break stay open.
+  learn: The first fight was not the end of the prison's failure. The demon is now loose.
+  wonder: Where it will go, and who can stand in its way.
+  intent: Mark the full break as its own turn, after the first loss and before the ravaging.
+- order: 5
+  title: The ravaging
+  happens: Draft. Fully free, Nhaleth ravages. One draft has it hit an army. Another has it still recovering, and defenders fend it off at heavy casualties. Which of those happens, or whether both happen, stays open. The army, if used, stays unnamed. The Royal Army is a proposal, not a lock. Place, casualty count, and whether the party is present stay open. The man inside stays hidden. It still needs a replacement host. Kaelin is that host, or the troublesome hero it would like to kill so it can move to him.
+  learn: A loose demon is a disaster beyond the party. Ordinary force can bleed and still fail to end it.
+  wonder: How many die, whether the party arrives in time, and whether this is the fight that proves the last plan.
+  intent: Show the cost of the full break on the world, before the lure back to the old prison.
+- order: 6
+  title: The final fight
+  happens: They lure Nhaleth to the original prison. It is already fully free. Many people beat on the demon. Kaelin notices the thread and weakly tries to bind. The mountain wakes and binds hard. Aldemar breaks free of the venom-like symbiote. Aldemar and Sylvan kill Nhaleth, mainly Aldemar, with the mountain's help. They defeat it. They do not imprison it again. Destroying Nhaleth does not defeat the Demon Lord. The lord stays off the page.
+  learn: The demon can be ended. The old prison is the ground for that ending. The man was inside.
+  wonder: What remains of the lord beyond this plane, and what the mountain's help cost.
+  intent: End Nhaleth on the old ground, after the full break and the ravaging.

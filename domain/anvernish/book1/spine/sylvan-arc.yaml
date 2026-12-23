@@ -1,0 +1,79 @@
+id: domain/anvernish/book1/spine/sylvan-arc
+type: arc
+work: domain/anvernish/book1/work
+title: Sylvan
+status: draft
+summary: Draft for review. Sylvan is shown first as a fighter who helped imprison the demon, then as the weaver who meets the party at the panther and takes them toward the temple. After the temple she visits the cage with the group, fights the escaping demon and loses, and retreats with them to Yigoryl's Canyon to recover. The staff gift and the choosing live there. Then the road back to the demon, and the final fight. Her redemption sits at that last fight. The imprisonment flashback and the prison confession stay locked, and their placement stays open. The flashback does not reveal that the man is still alive. Other weavers in that fight stay unnamed. What she hunts before the panther is draft. The heal is at Yigoryl's Canyon, the locked retreat. Verdant Hollow remains her home and is not that retreat.
+scenes:
+- order: 1
+  title: The imprisonment
+  happens: A flashback. Sylvan and other weavers fight the demon. She is already a formidable fighter. She finally accepts that the human is consumed. She asks the mountain for a sacrifice. They imprison a howling, thrashing, wounded demon. The other weavers are not multi-weavers. Their names stay open. What the sacrifice is stays open. The flashback does not tell the reader the man is still alive. When this flashback sits in the book stays open.
+  learn: Sylvan once stood against the demon and helped cage it. She believes the man she cared for was consumed. The prison was a desperate victory, not a clean one.
+  wonder: Who the other weavers were, what she sacrificed, and whether the cage can hold.
+  intent: Show her as a hero of that older fight, and foreshadow the demon, the prison, and the wound she still carries.
+- order: 2
+  title: The hunt
+  happens: Sylvan is in the wood, hunting what she thinks is a panther. She comes upon the panther and the party. This meeting sits with the locked panther encounter. Exact approach, and whether she arrives before or as the wound lands, stay draft.
+  learn: She is already tracking the trouble in the wood. The party is not the first to notice it.
+  wonder: What she has been hunting, and why she is here when the party needs her.
+  intent: Bring her onto the party's road as a hunter, not as a chance rescue from nowhere.
+- order: 3
+  title: The panther
+  happens: A panther mortally wounds Kimmi. She does not die there. They meet Sylvan. Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves her. That awakens Kimmi's inner weave. He does not restore her with a vitality of his own. She comes back stronger and more rugged.
+  learn: Sylvan will end pain she judges past saving. Kaelin can touch a weave she opened. Kimmi comes back changed.
+  wonder: What Kaelin did to her weave, and what Kimmi is becoming.
+  intent: Put Sylvan's order against Kaelin's refusal to spend a life, and start the question she will carry to the temple.
+- order: 4
+  title: The road to the temple
+  happens: Sylvan takes the party a fair way into the mountains, toward the Sanctum of Embers. Kimmi is seen alive and already changing. Sylvan is seeking answers to see whether Kaelin is a multi-weaver. The journey world-builds. Exact path, elapsed time, and any intermediate settlement stay open. Verdant Hollow is not a required stop.
+  learn: She stays with them because Kaelin did something she cannot readily explain. Her interest is scholarly as well as practical.
+  wonder: What she expects to learn at the temple, and what she already suspects.
+  intent: Keep her with the party as a guide and a question, through the road the main spine already holds.
+- order: 5
+  title: The temple
+  happens: The party arrives at the Sanctum of Embers with Sylvan. The entrance is dilapidated and overgrown. Kaelin follows a weave he has never felt. Sylvan slips off. She does not vanish by magic. Power is his second dimension. Hits land harder, then bolts. Aurex, Vael, and Solis wake there.
+  learn: The temple answers part of her question. Kaelin's power is larger than the weave he touched at the panther. She does not stay at his side for that waking.
+  wonder: Why she slips off, what the lizards are, and what Kaelin has become.
+  intent: Put her at the temple as the one who brought them, then let his second dimension arrive by his own sight.
+- order: 6
+  title: The cage visit
+  happens: Draft. After the temple, Sylvan visits the Hollow Mountain cage with the group. Alpine Lions live and guard that cage. The cage is failing and has not failed. Whether the prison confession sits here stays open. If it does, she tells them she helped imprison the demon. She believes the demon consumed the man. She does not say a man is inside. The man stays hidden until the last fight.
+  learn: The old prison is real, failing, and still holding. Sylvan knows this ground.
+  wonder: What is still inside, how long the cage will last, and what she has not told them.
+  intent: Let the group see the prison with her before the demon is met in the lower cave.
+- order: 7
+  title: The Underhollow
+  happens: After the temple they travel down. They meet the demon at the Underhollow, a new cave entrance lower on the Hollow Mountain. He is still caged, only stretched and weaker, after water eroded a crack and he dug down. Sylvan battles him with the group as he is escaping. They fight and lose badly. He could finish them. The cage yanks him back, or it thrashes him until he is weak enough to retreat. He laughs and tears off. That is not mercy. This fight is on the main spine.
+  learn: The demon is loose enough to fight, and still too strong. Sylvan cannot end him here. The old plan is the wrong size.
+  wonder: How they can face him again, and why the cage still pulls him back.
+  intent: Break the first attempt, including Sylvan's, and send them toward healing.
+- order: 8
+  title: The retreat
+  happens: After the wreck they retreat to Yigoryl's Canyon to recover and heal. The grotto is a feature of that canyon. The canyon is protected from evil, not entirely. Verdant Hollow remains Sylvan's home in the Elderwood. Yigoryl is not in her home. The locked heal is this canyon.
+  learn: They are wrecked, and this canyon is where they can recover. Sylvan brings them to the life she tends.
+  wonder: Whether they can heal in time, and what this place will ask of them.
+  intent: Give the loss a recovery, and put Sylvan on home ground that is still not her Hollow.
+- order: 9
+  title: Yigoryl
+  happens: In that canyon, Yigoryl, the mythic tree of all life, gives the staff. About six feet, about forty pounds, gold inlaid, close to indestructible. Sylvan's face is horror. The staff connects with Kimmi. She knows it is special and does not yet know how. Yigoryl is sorry for the responsibility. Kimmi is built for it. The page does not say that Yigoryl is the planet's life energy.
+  learn: The tree gives Kimmi a weapon, and the gift costs Yigoryl and Sylvan. Kimmi is chosen for a burden she does not yet understand.
+  wonder: Why Sylvan is horrified, and what the staff will become in Kimmi's hands.
+  intent: Put the weapon in Kimmi's hands as a cost to the tree and to Sylvan, after the wreck.
+- order: 10
+  title: The grotto
+  happens: In a later scene in the same canyon, they rest. Kaelin and Kimmi choose each other. The love scene lives in the grotto, with the waterfall, the lake, and the feeling of being held. Timing lives in scenes and beats. The mountain is not the morning after. Sylvan is with the recovery. The choosing is theirs.
+  learn: Kaelin and Kimmi have chosen each other. The bond the last fight will spend is now a fact.
+  wonder: What that choosing will cost them at the cage, and how Sylvan sees it.
+  intent: Make the love scene the rest after healing and the staff, in the grotto of that canyon.
+- order: 11
+  title: The road to the demon
+  happens: After the canyon they take the road back toward the demon and the original prison. The path stays open. Whether the prison confession or the imprisonment flashback sits here stays open. Before the cliff, the staff bites some other aberrant creature harder than the weight explains. The creature, the place, and that scene stay unnamed.
+  learn: They are going back to finish what the Underhollow could not. Kimmi now carries the staff.
+  wonder: Whether they are ready, and what the staff will do when it bites.
+  intent: Carry the recovered group from the canyon to the last fight.
+- order: 12
+  title: The final fight
+  happens: They lure the demon to the original prison at the Hollow Mountain cage. Sylvan fights with the group. The automatic leash is gone. Many people beat on the demon. Kaelin notices the thread and weakly tries to bind. The mountain wakes and binds hard. Aldemar breaks free of the venom-like symbiote. They realize he is still alive. Sylvan learns it here. She is outraged and ashamed. He stumbles out, coughing black liquid. Aldemar and Sylvan kill it, mainly Aldemar, with the mountain's help. They defeat the demon. They do not imprison him again. Kimmi dies only in this last battle. Aldemar brings her back as his last gesture. He gives Kaelin one nod. His death stays. This fight is on the main spine. This scene records Sylvan's redemption and her honor.
+  learn: The man she believed consumed was alive. She was wrong, and she still fights with the group. The older prison fight was not the end of that bond.
+  wonder: What she will do with that shame, and what remains between her and Aldemar.
+  intent: Pay the imprisonment flashback. Her honor is the last fight with the group, and the demon is ended rather than caged again.

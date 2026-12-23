@@ -19,7 +19,7 @@ The slug starts with a three-digit order so the folders sort. The cold open, bef
 - A question file for each new reader-wonder item, at `domain/<world>/book1/questions/`, with `world_truth` when the answer is known. `world_truth` is author knowledge. It is not a substitute for `reader_withhold`.
 - Create only the scene directory and the files this pass needs. Do not create empty `evaluations/`, `runs/`, or observed-heatmap files.
 
-`origin` is `authored`. `status` is `draft`. Omit `chapter_id` and `source_spans` until prose is aligned to a chapter. Heatmap locators are the scene id. Do not invent paragraph ranges.
+`origin` is `authored`. `status` is `draft`. Set `act_id` to the draft act in `domain/<world>/book1/spine/` that the scene belongs to, when that act is known. Omit `chapter_id` and `source_spans` until prose is aligned to a chapter. Heatmap locators are the scene id. Do not invent paragraph ranges.
 
 `literary_intent` is why the scene exists. `reader_learning` is what the reader should understand, not the event list. `reader_wonder` is intended curiosity. `reader_withhold` is an optional list of fictional truths that should not yet be explicitly revealed to the reader. Capture a withhold only when the author intends one. Write the truth itself, not a prohibition such as "do not name the dragon." `summary` is navigation metadata. `withhold`, `pov`, `transition`, and `author_requirements` remain available for older cards. Prefer `reader_withhold` for new reader-facing secrets. `pov`, `transition`, and `author_requirements` are narrow controls. Populate a control only when the scene needs it. Do not put physical progression on the scene. Beats are captured by `capture-beats`.
 

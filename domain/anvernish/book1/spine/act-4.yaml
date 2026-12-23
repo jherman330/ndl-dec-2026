@@ -1,0 +1,39 @@
+id: domain/anvernish/book1/spine/act-4
+type: act
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+confidence: inferred
+order: 4
+label: The canyon and the cage
+premise: Draft for review. Act 4 runs from Yigoryl and the choosing through the last fight. It ends at the cage. The man is revealed, the demon is killed, Kimmi dies and is brought back, and Aldemar dies. The reader learns that the staff is a cost, that Kaelin and Kimmi choose each other, that the hidden man was alive, that Sylvan was wrong, that Kaelin can start the bind and cannot finish it alone, and that the breath is still the ending. Spine points 13 through 16 belong here. A few scenes after Yigoryl are still needed.
+evidence:
+- Yigoryl
+- The choosing
+- The bite
+- The cage
+scenes:
+- order: 1
+  title: Yigoryl
+  status: proposed
+  note: The tree gives Kimmi the staff. Sylvan's face is horror.
+- order: 2
+  title: The choosing
+  status: proposed
+  note: Later in the same canyon, Kaelin and Kimmi choose each other.
+- order: 3
+  title: The report
+  status: proposed
+  note: Nysera learns more of the demon and multi-weaving, reports, and is told to stick with the group. She still distrusts Kaelin.
+- order: 4
+  title: The road to the demon
+  status: proposed
+  note: After the canyon they take the road back toward the original prison.
+- order: 5
+  title: The bite
+  status: proposed
+  note: Before the cliff, the staff bites some other aberrant creature harder than the weight explains. Creature and place stay unnamed.
+- order: 6
+  title: The final fight
+  status: proposed
+  note: Act 4 ends here. Aldemar breaks free. He and Sylvan kill the demon, mainly Aldemar. Kimmi dies and is brought back. Aldemar's death stays.

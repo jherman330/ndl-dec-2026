@@ -29,7 +29,7 @@ def _copy_live_world(root: Path) -> None:
     for relative in (
         "domain/anvernish/world",
         "domain/anvernish/book1/work.yaml",
-        "domain/anvernish/book1/spine.yaml",
+        "domain/anvernish/book1/spine/spine.yaml",
         "domain/anvernish/book1/questions",
         "domain/anvernish/voice.md",
         "domain/anvernish/book1/scenes/000-cold-open/scene.yaml",

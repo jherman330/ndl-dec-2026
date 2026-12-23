@@ -4,6 +4,7 @@ work: domain/anvernish/book1/work
 status: draft
 origin: authored
 order: 120
+act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
 
 literary_intent: >

@@ -1,0 +1,55 @@
+id: domain/anvernish/book1/spine/act-3
+type: act
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+confidence: inferred
+order: 3
+label: The wrong-size fight
+premise: Draft for review. Act 3 runs from the Underhollow through the full break, the ravaging, and the retreat. It ends when they reach Yigoryl's Canyon to heal. The reader learns that the demon is loose enough to fight and still too strong at the first meeting, that Kaelin is marked as host or target, that the old plan fails, that the demon then breaks free fully, and that survival now depends on healing and a new weapon. Spine point 12 belongs here, with the later demon-arc break and ravaging. Flashbacks of the older demon fight and the prison confession may sit in this stretch. Their placement stays open.
+evidence:
+- The Underhollow
+- Fully free
+- The ravaging
+- The retreat to Yigoryl's Canyon
+scenes:
+- order: 1
+  title: The cage visit
+  status: proposed
+  note: After the temple, Sylvan visits the Hollow Mountain cage with the group.
+- order: 2
+  title: The prison confession
+  status: maybe
+  note: Sylvan tells them she helped imprison the demon. She does not say a man is inside. Placement stays open.
+- order: 3
+  title: Before the fall
+  status: maybe
+  note: Aldemar fights with Sylvan while he is still himself. Placement stays open.
+- order: 4
+  title: The rift
+  status: maybe
+  note: Aldemar accidentally opens the rift and is absorbed. The Demon Lord stays off the page. Placement stays open.
+- order: 5
+  title: The imprisonment
+  status: maybe
+  note: Flashback of Sylvan and other weavers caging the demon. Does not reveal the man is alive. Placement stays open.
+- order: 6
+  title: The Underhollow
+  status: proposed
+  note: First demon fight. They lose. The demon laughs and tears off. That is not mercy.
+- order: 7
+  title: Fully free
+  status: proposed
+  note: After the Underhollow fight and before the last fight, the demon breaks free fully.
+- order: 8
+  title: The ravaging
+  status: proposed
+  note: Draft. An army, or defenders fend it off at heavy casualties. Which happens stays open.
+- order: 9
+  title: The meeting
+  status: proposed
+  note: Larger scene with the group. Kimmi is present. Nysera is distrustful and still goes along. Whether this is the joining stays open.
+- order: 10
+  title: Recovery in the grotto
+  status: proposed
+  note: Act 3 ends here. They retreat to Yigoryl's Canyon to heal. The grotto is in that canyon.

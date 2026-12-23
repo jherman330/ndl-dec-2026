@@ -3,7 +3,7 @@ type: spine
 work: domain/anvernish/book1/work
 title: Book One
 status: draft
-summary: Draft for approval. Reconstructed from locked author decisions. It does not invent major plot events to fill gaps. Locked events whose placement is still open sit in the gaps, not as guessed points. Acts, scenes, and beats stay empty until this spine is approved.
+summary: Draft for approval. Reconstructed from locked author decisions. It does not invent major plot events to fill gaps. Locked events whose placement is still open sit in the gaps, not as guessed points. Draft acts live beside this spine. Scenes and beats stay empty until this spine is approved.
 points:
 - order: 1
   title: Cold open
