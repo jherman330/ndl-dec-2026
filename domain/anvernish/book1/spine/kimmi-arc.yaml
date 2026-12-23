@@ -270,3 +270,218 @@ tracks:
       remains mortal: she dies in the final battle and Aldemar restores her
       as his last act. Preserve the established roles of Kaelin, Sylvan,
       Aldemar and Oruun.
+- id: courage-and-maturity
+  title: Courage, duty and maturity
+  kind: internal
+  participants:
+  - domain/anvernish/world/bios/kimmi
+  milestones:
+  - id: confidence-in-heroics
+    title: Devil-may-care confidence
+    delta: >-
+      Her extraordinary physical ability and early successes help shape a
+      flamboyant, boisterous, in-the-moment young woman. She has a genuine
+      sense of duty and protects her people, but her resilience has taught
+      her that she can often win through heroic action and personal risk.
+    before: An athletic, courageous child who develops unusual strength and resilience.
+    after: >-
+      A competent and beloved watch captain who is frequently willing to
+      take risks that others cannot or should not take.
+    disclosure: >-
+      Opening adult baseline developed over years. Her recklessness is not
+      ignorance, cruelty, incompetence or indifference to her soldiers.
+      No new childhood or joining scene is required.
+  - id: heroics-reinforced
+    title: Success validates her confidence
+    delta: >-
+      Early successes through strength, decisive action and personal
+      heroics reinforce her tendency to trust that her body and courage
+      can get her through situations that would stop other soldiers.
+    before: Confident in her exceptional strength and accustomed to acting boldly.
+    after: >-
+      Increasingly certain that willingness to risk herself is an
+      effective answer when action is needed, even when caution or
+      teamwork might serve better.
+    disclosure: >-
+      The mine encounter is a possible reinforcement opportunity, not a
+      requirement to rewrite it. Ordinary boldness, victory, banter and
+      heroics are not new milestones every time they occur.
+  - id: confronts-mortality
+    title: Confronts her own mortality
+    delta: >-
+      The panther mortally wounds her. Her strength and toughness are not
+      enough, and she survives only through intervention. The experience
+      forces her to recognize that being exceptional does not make her
+      invulnerable.
+    before: >-
+      Accustomed to relying on her body and treating extraordinary
+      personal risk as something she can usually overcome.
+    after: >-
+      Understands something of the reality of her own mortality and begins
+      reconsidering the risks she takes, without losing her courage or
+      exuberance.
+    disclosure: >-
+      The panther is the major turning point, not an instantaneous
+      personality replacement. It does not require a spoken realization
+      in the fight itself; processing may follow progressively.
+  - id: distinguishes-courage-from-recklessness
+    title: Learns the limits of heroics
+    delta: >-
+      Continued experience, including the physical setbacks of unbalanced
+      Vitality development, teaches her that courage and strength must be
+      accompanied by understanding, judgment and willingness to accept
+      help. She begins maturing in how she chooses risks.
+    before: Knows she is mortal but remains accustomed to acting on instinct.
+    after: >-
+      Increasingly able to distinguish necessary courage from needless
+      recklessness and to consider consequences without becoming timid,
+      subdued or dependent on someone else's judgment.
+    disclosure: >-
+      Can be expressed through experimentation, choices, setbacks and
+      conversations. Her boisterous humor, independence and appetite for
+      challenge survive the growth.
+  - id: accepts-individual-limits
+    title: Accepts she cannot win alone
+    delta: >-
+      The first demon fight demonstrates that her growing strength and
+      willingness to act heroically cannot overcome every threat. She
+      recognizes that even her best individual effort cannot guarantee
+      victory or the safety of the people she loves.
+    before: >-
+      Growing more discerning about her risks but still confident that
+      decisive effort and exceptional capability can solve many threats.
+    after: >-
+      Takes the danger, other people's contributions, and the possibility
+      of failure seriously; she must decide to act without certainty.
+    disclosure: >-
+      The first confrontation at Underhollow is a defeat. Her recognition
+      can develop in its aftermath and does not require surrendering her
+      optimism, agency or duty.
+  - id: mature-courage
+    title: Chooses courage without certainty
+    delta: >-
+      She accepts that she may not be able to defeat the demon or survive
+      the fight. What matters is striving with everything she has for the
+      people and life she values. Her freely acknowledged love for Kaelin
+      deepens the meaning of that choice without replacing her wider duty.
+    before: Understands the limits of strength and the possibility of failure.
+    after: >-
+      Commits fully despite the danger, not because she believes she is
+      invincible. She gives her best alongside the others, accepting that
+      a courageous effort can matter even when victory is not guaranteed.
+    disclosure: >-
+      Climax convergence with her relationship and Vitality tracks.
+      She meaningfully weakens the demon through the staff but does not
+      defeat it alone. Her death and Aldemar's restoration remain locked.
+      This is deliberate courage, not fatalism or a desire to die.
+- id: romantic-vulnerability
+  title: Romantic vulnerability and commitment
+  kind: relational
+  participants:
+  - domain/anvernish/world/bios/kimmi
+  - domain/anvernish/world/bios/kaelin
+  milestones:
+  - id: childhood-affection
+    title: Childhood affection
+    delta: >-
+      As a child she develops an innocent crush on the older Kaelin.
+      Their attachment and familiarity deepen across the years of shared
+      loss, community, friendship and growing up together.
+    before: A childhood friendship.
+    after: A longstanding personal attachment that eventually becomes adult romantic attraction.
+    disclosure: >-
+      Childhood affection is age-appropriate and not an adult romantic
+      relationship. The early history may be conveyed through memory or
+      natural conversation rather than requiring another flashback.
+  - id: lives-in-the-moment
+    title: Attraction without commitment
+    delta: >-
+      As an adult she is comfortable with flirting, playful closeness and
+      casual consensual encounters, but avoids the vulnerability of lasting
+      romantic commitment. She has trust and deeper attraction toward
+      Kaelin that she has not fully admitted or acted on.
+    before: Growing attachment to a lifelong friend.
+    after: >-
+      Comfortable with immediate affection and desire yet reluctant to
+      confront the enduring emotional significance of Kaelin.
+    disclosure: >-
+      Adult opening baseline; her past casual flings are not a moral
+      failing, source of jealousy or evidence of manipulation. She and
+      Kaelin have not yet chosen each other as romantic partners.
+  - id: wants-to-act
+    title: Impulsive desire
+    delta: >-
+      In her familiar devil-may-care way, she decides she wants to act on
+      her attraction to Kaelin. At first she can imagine treating the
+      possibility as another spontaneous expression of desire.
+    before: Attraction expressed comfortably through teasing and familiar closeness.
+    after: >-
+      Considers actively pursuing him instead of leaving the attraction
+      indefinitely unspoken.
+    disclosure: >-
+      No fixed scene, gesture, kiss or line of dialogue. Ordinary playful
+      flirtation may simply reinforce her existing attraction.
+  - id: retreats-from-vulnerability
+    title: Fear and withdrawal
+    delta: >-
+      She realizes that acting on her attraction to Kaelin is different
+      from her previous casual experiences because he genuinely matters
+      to her. The potential emotional consequences frighten her. She
+      pulls back and second-guesses herself and the relationship.
+    before: Wants to act on her attraction and expects spontaneous courage to suffice.
+    after: >-
+      Recognizes the depth of her attachment but distances herself
+      rather than risk damaging something precious.
+    disclosure: >-
+      Fear concerns emotional vulnerability and commitment, not a
+      generalized fear of physical intimacy. Do not force hostility,
+      humiliation, jealousy or a romantic rival. Exact behavior remains
+      a creative choice.
+  - id: growing-longing
+    title: Growing longing
+    delta: >-
+      Avoiding the possibility does not extinguish her feelings. She
+      increasingly wants the connection she previously feared and begins
+      confronting the cost of continuing to keep her feelings private.
+    before: Withdrawing from emotional risk despite strong affection.
+    after: >-
+      Increasingly willing to acknowledge what she wants even though
+      she remains uncertain and afraid of the consequences.
+    disclosure: >-
+      The tension can recur through ordinary closeness, humor, hesitation,
+      small gestures and conversations; not all such moments need a
+      separate milestone. Do not prescribe Kaelin's private reactions
+      or imply he lacks feelings for her.
+  - id: chooses-connection
+    title: Chooses emotional vulnerability
+    delta: >-
+      At the grotto in Yigoryl's Canyon, after healing and receiving the
+      staff, Kimmi allows herself to be honest about her love and desires.
+      She and Kaelin freely choose each other despite the uncertainty of
+      what lies ahead.
+    before: Longs for lasting connection but fears its emotional consequences.
+    after: >-
+      Their longstanding affection and trust become a mutually chosen
+      romantic commitment, without diminishing her independence.
+    disclosure: >-
+      The choosing is locked in the canyon after the gift. Exact
+      conversation, intimacy, timing and expression are for the authoring
+      pass. No manufactured rivalry or pre-grotto commitment.
+  - id: growing-peace
+    title: Growing peace in their connection
+    delta: >-
+      After choosing Kaelin, she gradually becomes more comfortable with
+      the reality of their relationship. Uncertainty, awkwardness or
+      temporary reserve may still arise, but she increasingly experiences
+      their connection as a source of peace rather than a reason to flee.
+    before: Newly committed and still adjusting to unfamiliar emotional openness.
+    after: >-
+      Increasingly at ease with mutual affection and shared commitment,
+      while remaining herself and understanding that the future is
+      uncertain.
+    disclosure: >-
+      Not instant perfect harmony. An initially reserved morning followed
+      by renewed warmth is an optional texture beat, not a required
+      setback. Her final conviction may intersect with her maturity and
+      Vitality channeling milestones; no additional plot or emotional
+      resolution beyond Book One is imposed.
