@@ -357,6 +357,16 @@ Author-directed capability progression, captured for the existing `domain/anvern
 
 Design implications: distinguish an actual upgrade or setback from demonstration of her existing strength, physical confidence or flirtatious texture. The track should contain discrete milestones sufficient for Book One, while ordinary practice or reinforcement can later be tagged at scene or beat level. The romantic connection and physical mastery are distinct tracks that may intersect at the assisted weaving and finale. No new prose, bio mechanics, scene/beat data or formal canon approvals are implied by this capture.
 
+
+## 23 December 2026 — Aldemar's mastery and final act
+
+Author-approved journey design is recorded in `domain/anvernish/book1/spine/aldemar-arc.yaml`. Show Aldemar as the immensely capable champion of his age: mastery across four or five dimensions, persistent weaves, one or more familiars, and magical items developed in his study. The exact dimensions, familiar identities and mechanics, artifact details and placement of demonstrations remain open. Preserve the locked rift cliffhanger through the clawed hand and horror; the later battle and capture are not shown there.
+
+**Locked final-act dialogue and disclosure:** Aldemar says, "I hope this helps." He perceives the bond between Kaelin and Kimmi and pours his remaining essence into the uncertain attempt to restore her. He dies without ever knowing whether it worked. Fictional truth is that Kimmi returns; the reader does not receive confirmation before Aldemar dies. The method remains exceptional and mysterious, not a repeatable resurrection rule or a new magical dimension. Preserve his nod to Kaelin and his permanent death.
+
+Aldemar remains haunted by the lives taken through him before his imprisonment. He finally breaks free with the help of the others, and killing Nhaleth is cathartic. He reassures Sylvan that neither his fall nor her necessary decision to imprison the demon was her fault before attempting to restore Kimmi, but he never forgives himself. His final act is a choice to do good, not a claim that he bears moral responsibility for Nhaleth's actions or an emotional resolution through self-absolution.
+
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

@@ -3,14 +3,14 @@ type: arc
 work: domain/anvernish/book1/work
 title: Aldemar
 status: draft
-summary: Draft for review. Aldemar is the hero of his age, Sylvan's companion, and the other multi-weaver. The arc shows him before the fall, the accidental rift (shown only through the clawed hand and his horror), a possible hidden struggle inside the demon, then the last fight where he breaks free, kills the demon with Sylvan, and saves Kimmi. He stays hidden until the cage fight. The Demon Lord stays off the page. His death stays. Which dimensions he held stays open. The inside-the-demon cut scene is proposed, because showing him alive before the cage fight would spend the hidden man. Internal journey from heroic confidence and restless curiosity to horror, loss of agency and the final choice to do good. His relationship to Sylvan is important but its exact nature stays open.
+summary: Draft for review. Aldemar is the hero of his age, Sylvan's companion, and the other multi-weaver. The arc shows him before the fall, the accidental rift (shown only through the clawed hand and his horror), a possible hidden struggle inside the demon, then the last fight where he breaks free, kills the demon with Sylvan, and saves Kimmi. He stays hidden until the cage fight. The Demon Lord stays off the page. His death stays. He demonstrates mastery across four or five dimensions, persistent weaves, familiars and artifact craft. The exact dimensions, familiar identities and artifact mechanics stay open. The inside-the-demon cut scene is proposed, because showing him alive before the cage fight would spend the hidden man. Internal journey from heroic confidence and restless curiosity to horror, loss of agency and the final choice to do good. His relationship to Sylvan is important but its exact nature stays open.
 scenes:
 - order: 1
   title: Before the fall
   happens: An early scene, before the fall. Aldemar fights with Sylvan while he is still himself. He is the champion people loved, the great weaver of his age, and her companion. The foe, the place, and whether this is a war, a hunt, or another danger stay open. He is not yet absorbed. Proposed internal movement. His confident curiosity and commitment to others coexist. His reach can be appealing rather than merely a warning.
   learn: He was a hero people loved, and he stood with Sylvan. His power and hers belonged to the same age.
   wonder: Who he was to her, and what later broke that companionship.
-  intent: Show the hero before the fall, fighting beside Sylvan, so the later ruin has a man to measure against. Possible embedded beat. Let him and Sylvan collaborate and talk like people who know and respect one another; humor or a genuine disagreement on the limits of inquiry can make the later loss personal. The exact relationship remains open.
+  intent: Show the hero before the fall, fighting beside Sylvan, so the later ruin has a man to measure against. Possible embedded beat. Let him and Sylvan collaborate and talk like people who know and respect one another; humor or a genuine disagreement on the limits of inquiry can make the later loss personal. The exact relationship remains open. Make this a showcase of advanced multi-weaving with several dimensions, layered persistent weaves and precise combinations deployed at will. His study and artifact experiments may provide another glimpse of the breadth of his work; no new required scene or exact placement is established.
 - order: 2
   title: The rift
   happens: >-
@@ -57,10 +57,158 @@ scenes:
   happens: At the final fight, which the main spine covers, they lure the demon to the original prison. Many people beat on the demon. The mountain wakes and binds hard. Aldemar breaks free of the venom-like symbiote. He stumbles out, coughing black liquid. He is broken down, gaunt, haunted, and weak, and still regal. They realize he is still alive. Sylvan learns it here. He and Sylvan kill the demon, mainly him, with the mountain's help. He uses emotion to weave in glory for a short stint. They do not imprison the demon again. He gives Kaelin one nod. The nod is for Kaelin, not for Sylvan. His death stays. Proposed internal movement. His horror and centuries of suffering do not erase the person or his capacity to choose. Once freed he chooses to fight the demon and help others.
   learn: The hero was inside all along. He can still fight. He and Sylvan end the demon. He does not survive.
   wonder: What those centuries cost him, and what the nod to Kaelin means.
-  intent: Reveal the hidden man, let him escape the demon, and let him kill it. Possible embedded beat. The cage is the first explicit revelation that he survived. Do not soften the consequences or dictate a reunion speech; his choices carry the emotional payoff.
+  intent: Reveal the hidden man, let him escape the demon with the help of the others, and let him kill it. The destruction is intensely cathartic, but he still cannot forgive himself for the lives taken through him before the imprisonment. The cage is the first explicit revelation that he survived. He reassures Sylvan that neither his fall nor her necessary choice to imprison him was her fault, before he attempts to restore Kimmi. The exact words of that reassurance stay open.
 - order: 5
   title: Saving Kimmi
-  happens: Kimmi dies only in this last battle. Aldemar sees the bond and tries to do one good thing to amend the damage the demon did. The restoration is not guaranteed. He brings her back as his last gesture. His death stays. Proposed internal movement. He sees the bond between Kaelin and Kimmi and chooses one last act to amend the damage Nhaleth did, without making the suffering his moral fault.
-  learn: His last act is to return Kimmi. The hero spends what remains on that one good thing.
+  happens: >-
+    Kimmi dies only in this last battle. Aldemar perceives the bond between
+    Kimmi and Kaelin and uses it to guide one last weave. He pours what
+    remains of his essence into the attempt to restore her. Locked author
+    dialogue: "I hope this helps." He does not know whether the attempt
+    will work, and dies without ever learning the result. It does work:
+    Kimmi returns, but the confirmation comes only after his death. This
+    is an exceptional final act, not an established repeatable resurrection
+    capability. His death stays. He chooses to do good without ever
+    forgiving himself for the harm inflicted through him.
+  learn: His last act is an uncertain attempt to return Kimmi. The hero spends what remains on that one good thing; the reader learns it succeeded only after he dies.
   wonder: Whether she will live, and what his death leaves Kaelin and Sylvan.
-  intent: End the hero's arc on the rescue of Kimmi, after the demon is killed. Possible embedded beat. Let his last gesture and nod communicate recognition without a lengthy explanation or guaranteeing Kaelin will follow the same path.
+  intent: End the hero's arc on the uncertain attempt to rescue Kimmi, after the demon is killed. Preserve the exact understated line "I hope this helps." Do not let him or the reader receive confirmation of success before he dies. His prior nod is for Kaelin. Avoid a lengthy explanation, an explicit declaration of self-forgiveness, or guaranteeing Kaelin will follow the same path. The exact weave and moment of Kimmi's subsequent return remain open.
+tracks:
+- id: master-weaver-revelation
+  title: The full measure of the master weaver
+  kind: capability
+  participants:
+  - domain/anvernish/world/bios/aldemar
+  milestones:
+  - id: full-multi-weaver-mastery
+    title: The aspirational ceiling of threadweaving
+    delta: >-
+      Historical Aldemar demonstrates the full measure of a mature
+      multi-weaver's capability. He can weave across four or five
+      dimensions largely at will, coordinate complex independent and
+      integrated weaves, keep persistent weaves active, and work with
+      one or more familiars. His study contains magical items and
+      artifact experiments he has developed through research and
+      practice. His breadth, precision and complexity are astonishing,
+      establishing what an emerging multi-weaver such as Kaelin might
+      someday approach.
+    before: Reader understands only fragments of what multi-dimensional weaving might allow.
+    after: Reader has witnessed a complete and immensely capable master of multiple dimensions.
+    disclosure: >-
+      One capability-revelation milestone, not an incremental power
+      progression. Give the early historical material a spectacular
+      showcase of multi-weaving, preferably in the existing before-the-fall
+      battle or in the study and moments preceding the rift. Demonstrate
+      abilities through action, not a catalog. Preserve the established
+      rift ending: the clawed hand reaches through, horror crosses his
+      face, cut immediately. The battle with and absorption by Nhaleth
+      after that cut are author-only truth and are not shown at this
+      point. The exact four or five dimensions, familiar species,
+      number and mechanics, artifact forms, persistent weave costs and
+      rules remain open; do not casually establish time travel or
+      unrestricted power, or take Nature mastery away from Sylvan.
+      His final exhausted burst may reinforce this milestone, not
+      constitute an additional power unlock.
+- id: horror-and-final-act
+  title: The fallen champion and one last act of good
+  kind: internal
+  participants:
+  - domain/anvernish/world/bios/aldemar
+  milestones:
+  - id: heroic-confidence
+    title: The celebrated champion
+    delta: >-
+      Aldemar is the admired hero of his age, a curious and immensely
+      capable weaver whose desire to understand the world sits beside
+      a genuine commitment to helping others. His confidence and
+      restless inquiry make him capable of crossing boundaries that
+      less accomplished weavers would never approach.
+    before: A gifted weaver before the catastrophe.
+    after: A beloved champion with extraordinary mastery and the curiosity to challenge its limits.
+    disclosure: >-
+      Let readers admire the person, not just the spectacle.
+      The exact nature of his prior relationship with Sylvan remains open.
+  - id: rift-catastrophe
+    title: The fall into horror
+    delta: >-
+      His pursuit of knowledge accidentally opens a rift into the
+      Demon Lord's dimension. Terror replaces certainty. The master
+      cannot close it in time, struggles against the emerging
+      presence, and is captured by Nhaleth.
+    before: Confident in his capabilities and driven to explore their limits.
+    after: Captive to a presence even his immense mastery could not overcome.
+    disclosure: >-
+      The early rift scene ends on the clawed hand and his horror.
+      The ensuing fight, capture and his survival are withheld until
+      the appropriate later revelation. The Demon Lord stays offpage.
+  - id: haunted-by-the-dead
+    title: Centuries of torment and unforgiven guilt
+    delta: >-
+      Before the demon is imprisoned, lives are taken through Aldemar
+      while Nhaleth controls him and exploits his weaving. He carries
+      horror, shame and guilt over that destruction and his inability
+      to stop it. During the centuries of imprisonment he remains a
+      tormented, haunted man struggling against the symbiote. He cannot
+      forgive himself even though his agency was taken from him.
+    before: Captured and subjected to Nhaleth.
+    after: >-
+      A survivor whose proud identity and desire to resist remain
+      beneath centuries of suffering and unresolved self-blame.
+    disclosure: >-
+      Author knowledge until the final cage fight. The earlier possible
+      anonymous interior struggle must not reveal that Aldemar is alive.
+      His subjective guilt is not objective moral responsibility for
+      Nhaleth's actions; do not imply he freely chose the harm. The
+      exact victims and extent of the destruction remain open.
+  - id: liberation
+    title: Breaking free
+    delta: >-
+      With the combined efforts of the companions and Oruun's hard
+      binding, Aldemar finally breaks free of Nhaleth. He emerges
+      gaunt, haunted and weak, still regal, and regains the ability
+      to act on his own will.
+    before: Centuries of captivity and severely constrained agency.
+    after: Free at last, exhausted but able to choose what he does.
+    disclosure: >-
+      First explicit revelation that he survived. Preserve Kaelin's
+      weak binding attempt, the mountain's decisive bind and the
+      other heroes' contributions. No earlier confirmation of survival.
+  - id: cathartic-destruction
+    title: Destroying his captor
+    delta: >-
+      Aldemar fights the creature that has held him for centuries
+      and, with Sylvan and the mountain, finally destroys Nhaleth.
+      His brief resurgence of mastery and the destruction of his
+      captor are fiercely cathartic. He absolves Sylvan of blame
+      for his fall and her necessary role in the imprisonment, but
+      cannot extend that forgiveness to himself.
+    before: Newly free and confronted with the source of centuries of torment.
+    after: >-
+      His captor is dead; he can reassure Sylvan and choose what
+      to do with the little life that remains, without absolving himself.
+    disclosure: >-
+      Locked final battle roles: Aldemar and Sylvan kill the demon,
+      primarily Aldemar with Oruun's help. Sylvan's reassurance
+      precedes Kimmi's restoration attempt; exact wording remains
+      open. Catharsis is not self-forgiveness or complete emotional healing.
+  - id: one-last-uncertain-act
+    title: One last uncertain act of good
+    delta: >-
+      Aldemar sees the bond between Kaelin and Kimmi and pours his
+      remaining essence into a weave guided by that connection,
+      hoping to restore her and do one final good thing. He says,
+      "I hope this helps." He dies without knowing whether he
+      succeeded. The attempt does work, but he never learns that.
+    before: Free from Nhaleth, dying, and still unable to forgive himself.
+    after: >-
+      Has freely chosen one last act of compassion in the absence
+      of certainty or personal redemption; he dies and Kimmi returns.
+    disclosure: >-
+      Author-locked dialogue: "I hope this helps." Preserve the exact
+      line and its understated tone. Do not show or imply success
+      to Aldemar or confirm it to the reader before he dies.
+      The author knows Kimmi is restored; the page withholds the
+      outcome until he is gone. The nod to Kaelin remains intact.
+      No general resurrection rule, Love dimension, exact essence
+      mechanics or guarantee that the attempt will work is established.
+      Do not give him a self-forgiveness epiphany or a second survival.
