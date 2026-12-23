@@ -76,4 +76,259 @@ scenes:
   happens: They lure the demon to the original prison at the Hollow Mountain cage. Sylvan fights with the group. The automatic leash is gone. Many people beat on the demon. Kaelin notices the thread and weakly tries to bind. The mountain wakes and binds hard. Aldemar breaks free of the venom-like symbiote. They realize he is still alive. Sylvan learns it here. She is outraged and ashamed. He stumbles out, coughing black liquid. Aldemar and Sylvan kill it, mainly Aldemar, with the mountain's help. They defeat the demon. They do not imprison him again. Kimmi dies only in this last battle. Aldemar brings her back as his last gesture. He gives Kaelin one nod. His death stays. This fight is on the main spine. This scene records Sylvan's redemption and her honor. Proposed internal movement. Aldemar's emergence overturns her centuries-old certainty. Shame and outrage are real; redemption is not a tidy removal of grief.
   learn: The man she believed consumed was alive. She was wrong, and she still fights with the group. The older prison fight was not the end of that bond.
   wonder: What she will do with that shame, and what remains between her and Aldemar.
-  intent: Pay the imprisonment flashback. Her honor is the last fight with the group, and the demon is ended rather than caged again. Possible embedded beat. Let the discovery disrupt her composure and her subsequent action demonstrate honor and renewed commitment. Her exact bond with Aldemar and future emotional resolution remain open.
+  intent: Pay the imprisonment flashback. Her honor is the last fight with the group, and the demon is ended rather than caged again. Possible embedded beat. Let the discovery disrupt her composure and her subsequent action demonstrate honor and renewed commitment. Aldemar reassures her before his attempt to restore Kimmi that neither his fall nor the necessary imprisonment was her fault. This allows Sylvan to begin forgiving herself without erasing her grief. The exact words and the nature of their earlier companionship remain open.
+tracks:
+- id: nature-revelation
+  title: Revealing Sylvan's mastery of Nature
+  kind: capability
+  participants:
+  - domain/anvernish/world/bios/sylvan
+  milestones:
+  - id: silent-hunter
+    title: The silent hunter
+    delta: >-
+      The reader first experiences the unsettling grace, speed and
+      purpose of Sylvan moving through the forest. Her skill and
+      confidence suggest a dangerous presence before her identity,
+      allegiance or full powers are clear.
+    before: The reader has not yet encountered her in the present-day woods.
+    after: The reader has a glimpse of an extraordinary, potentially dangerous figure.
+    disclosure: >-
+      This track records revelations and demonstrations of already
+      mature abilities, not new power unlocks. The unidentified hunter
+      is tracking the panther, not the protagonists. Preserve the
+      intended misdirection and withhold her name and interior purpose
+      in that introductory encounter. Exact placement of historical
+      flashbacks remains open.
+  - id: communion-with-life
+    title: Communion with the living world
+    delta: >-
+      The reader discovers Sylvan's connection to surrounding life:
+      awareness through Nature, communion with living creatures and
+      subtle direction of plants and animals. Much of this appears
+      effortless because she has practiced for centuries.
+    before: Her uncanny forest competence is apparent but not understood.
+    after: The reader understands that her environment is a living system she knows intimately.
+    disclosure: >-
+      Demonstrate through specific actions, quiet observation and
+      ordinary conversation rather than an inventory of spells.
+      Her range, awareness limits and environmental constraints
+      remain open. Nature is her only dimension; she is not a deity.
+  - id: treewalking-revealed
+    title: Passage through living trees
+    delta: >-
+      Sylvan demonstrates that she can enter one living tree and
+      emerge from another, traversing woodland with extraordinary
+      speed and apparent ease.
+    before: She has shown remarkable ordinary movement and communion with nature.
+    after: The reader has witnessed one of her distinctive supernatural mobility capabilities.
+    disclosure: >-
+      Existing Nature treewalking, not Distance weaving, unrestricted
+      teleportation or a learned Book One ability. Range and connectivity
+      rules remain open. May be revealed alongside other early
+      demonstrations without a dedicated scene.
+  - id: nature-healing-revealed
+    title: Mastery over life and the limits of judgment
+    delta: >-
+      At the panther, Sylvan judges Kimmi's mortal wound beyond saving
+      and opens a weave to end her suffering. Kaelin manipulates that
+      weave and saves Kimmi. Sylvan's astonishment reveals both her
+      knowledge of what should be possible and the limits of even
+      centuries of experience.
+    before: Reader knows her affinity with Nature, not her healing capabilities.
+    after: >-
+      The reader has witnessed Nature's reach into healing and a
+      phenomenon Sylvan herself cannot readily explain.
+    disclosure: >-
+      Locked panther encounter. Kimmi is not dead. Sylvan acts from
+      compassion rather than malice. She does not gain Vitality as
+      another dimension; Kaelin does not independently weave Vitality.
+      Exact healing mechanics stay open.
+  - id: tests-kaelin
+    title: The scholar tests the anomaly
+    delta: >-
+      Sylvan deliberately shows or opens a weave and asks Kaelin
+      whether he can perceive what she wants him to see. He cannot
+      reliably perceive that particular weave or reproduce the
+      extraordinary intervention from the panther. Her scholarly
+      curiosity and caution lead her to take the party toward the
+      Sanctum of Embers to investigate his potential.
+    before: She has witnessed an unprecedented intervention during a crisis.
+    after: >-
+      The reader understands Sylvan as a careful investigator with
+      deep expertise but no complete explanation for Kaelin.
+    disclosure: >-
+      A proposed embedded test on the post-panther journey; exact
+      weave, wording, location and circumstances remain open. This
+      does not remove Kaelin's established weave-sight or imply that
+      he cannot see any weaves. His independent second dimension is
+      confirmed at the temple, not by this test.
+  - id: underhollow-full-mastery
+    title: The terrifying depth of Nature
+    delta: >-
+      At the first demon battle, Sylvan fights ferociously and reveals
+      a scale, precision and coordination of Nature weaving the reader
+      has not yet fully experienced in the present-day story. Show her
+      using living material as formidable magical weapons, restraints
+      and attacks from multiple directions, manipulating the terrain
+      and maintaining several different Nature weaves together as the
+      environment permits. Despite that extraordinary display, the
+      group loses to the demon.
+    before: Reader has seen grace, healing, communion and restrained displays of mastery.
+    after: >-
+      Reader understands the frightening depth of her centuries of
+      expertise and the demon's ability to overcome it.
+    disclosure: >-
+      The Underhollow is the principal present-day showcase of her
+      offensive power. Draw from established capabilities such as
+      empowered roots, vines, thorns, needles, leaves, venoms, living
+      swarms, and treewalking where applicable; select actions consistent
+      with the cave's available living material and the surrounding
+      terrain. Carried seeds are an existing possibility, not a
+      requirement. Do not invent a forest in the cave, a universal
+      reserve of weapons, new dimensions or generic magical constructs.
+      Make the display visceral and varied rather than a checklist
+      of every trick. Earlier flashbacks may establish her formidable
+      reputation without exhausting the present-day spectacle.
+  - id: final-battle-nature-mastery
+    title: Nature unleashed in the last fight
+    delta: >-
+      Against the fully escaped demon, Sylvan again uses the depth
+      of her Nature mastery without restraint, coordinating her efforts
+      with the other fighters and ultimately Aldemar and the mountain.
+      Her contribution is formidable and meaningful without her
+      independently overwhelming the demon.
+    before: Her full offensive repertoire has been glimpsed, but the first fight ended in defeat.
+    after: >-
+      The reader sees her mastery applied toward a shared victory;
+      the culmination is demonstrated capability, not a new dimension
+      or a sudden increase in power.
+    disclosure: >-
+      Locked last battle: Kaelin attempts the weak bind, the mountain
+      binds hard, Aldemar breaks free, and Aldemar and Sylvan kill
+      Nhaleth, principally Aldemar with the mountain's help. Keep all
+      other heroes' contributions intact. Vary the circumstances and
+      applications rather than repeat the first fight attack for attack.
+- id: guilt-and-forgiveness
+  title: Buried guilt, renewed connection and self-forgiveness
+  kind: internal
+  participants:
+  - domain/anvernish/world/bios/sylvan
+  milestones:
+  - id: buried-guilt
+    title: Centuries of unresolved guilt
+    delta: >-
+      After Aldemar's fall and the desperate imprisonment of the
+      demon, Sylvan carries shame, grief and guilt over what happened
+      to her companion and her part in the choice to imprison him.
+      She believes Aldemar was consumed. Her idealism and protective
+      duty endure, but she becomes guarded, mistrustful and accustomed
+      to carrying responsibility herself.
+    before: A formidable Nature weaver who fought alongside a cherished companion.
+    after: >-
+      An experienced, self-reliant protector who quietly judges
+      herself for an old tragedy, while believing the person she
+      cared about is gone.
+    disclosure: >-
+      Historical emotional foundation, primarily author knowledge
+      until appropriate reveals. The exact nature of her companionship
+      with Aldemar remains open. Do not reveal his survival or suggest
+      that she secretly knows he lives inside the demon.
+  - id: curiosity-and-old-fear
+    title: Kaelin awakens curiosity and old fear
+    delta: >-
+      Kaelin's intervention at the panther and later pursuit of
+      unfamiliar magic stir both intellectual excitement and a fear
+      that the past could repeat itself. The similarity to Aldemar
+      is personally troubling, even as she wants to understand and
+      help this emerging weaver.
+    before: Her old grief is guarded and ordinarily well contained.
+    after: >-
+      Sustained curiosity and growing concern; his abilities
+      occasionally disrupt her habitual composure.
+    disclosure: >-
+      Let readers glimpse the emotional wound without explaining its
+      source. Possible small signs include a hesitation before answering
+      a question, an unexpectedly sharp warning when Kaelin reaches
+      beyond his understanding, a moment of silence, or the rare
+      loss of her usual calm. Preserve the difference between reader
+      observation and author knowledge. In any viewpoint, do not
+      prematurely connect these reactions explicitly to the full
+      history with Aldemar or disclose his survival.
+  - id: growing-attachment
+    title: Concern becomes personal
+    delta: >-
+      Time spent with Kaelin and Kimmi moves Sylvan beyond treating
+      them primarily as a magical anomaly and a responsibility.
+      Their curiosity, courage, affection and individual choices
+      matter to her. She begins to trust their judgment and accept
+      companions' help without abandoning her naturally reserved
+      manner.
+    before: Cautious interest and habitual self-reliance.
+    after: >-
+      Genuine personal attachment alongside scholarly interest and
+      protective responsibility; a growing willingness to share the burden.
+    disclosure: >-
+      Convey through ordinary conversations, dry humor, disagreement,
+      acts of care and selective moments of openness. No sudden
+      personality change or replacement of Aldemar with Kaelin.
+      Their separate journeys and choices remain their own.
+  - id: old-wound-reopened
+    title: History threatens to repeat itself
+    delta: >-
+      The failing prison, the Underhollow defeat and the burden
+      Yigoryl places on Kimmi confront Sylvan with the apparent return
+      of the disaster she has carried for centuries. Her guilt and
+      fear reemerge more strongly, but she chooses to confront the
+      demon alongside the others instead of retreating into isolation.
+    before: Growing trust and attachment coexist with unresolved guilt.
+    after: >-
+      Forced to face the old wound directly while accepting that
+      she cannot guarantee the safety of everyone she cares for.
+    disclosure: >-
+      Use restrained reactions and their escalation, including her
+      established horror at the staff gift. The existing imprisonment
+      flashback and prison confession remain available where the
+      author chooses to disclose them. She believes Aldemar was
+      consumed; his survival stays hidden until the final battle.
+      Do not unload the entire history in an explanatory speech.
+  - id: aldemar-absolution
+    title: Aldemar releases her from blame
+    delta: >-
+      Aldemar emerges alive at the final battle, shattering the
+      belief Sylvan has carried since the imprisonment. She is
+      ashamed and outraged that he endured the centuries inside
+      the demon. Before he attempts to restore Kimmi, Aldemar
+      assures Sylvan that his fall and the demon were not her
+      fault, and that helping imprison him was the necessary
+      decision, not a betrayal.
+    before: >-
+      Centuries of guilt compounded by the shocking discovery
+      that her companion survived.
+    after: >-
+      Receives forgiveness and reassurance from the very person
+      whose fate she has blamed herself for.
+    disclosure: >-
+      The final confrontation and Aldemar's brief return are the
+      anchor. Exact dialogue, gestures and moment within the battle
+      remain open, except that his reassurance precedes his attempt
+      to restore Kimmi. Keep it intimate and brief, without taking
+      away from the demon's defeat, his nod to Kaelin, or Kimmi's
+      restoration and Aldemar's death.
+  - id: self-forgiveness
+    title: Sylvan begins to forgive herself
+    delta: >-
+      Aldemar's words enable Sylvan to begin relinquishing the blame
+      she has imposed on herself. She recognizes that she acted to
+      protect life with the knowledge and choices available to her.
+      Her love, grief and memory of him may remain without requiring
+      her to carry the same burden of shame.
+    before: Receives Aldemar's reassurance but still faces the loss of her companion.
+    after: >-
+      Begins to forgive herself; retains her idealism, reserve,
+      extraordinary mastery and capacity to care for others.
+    disclosure: >-
+      Emotional culmination, not a claim that centuries of grief
+      vanish instantly. A small change in her demeanor or a later
+      moment of quiet peace may reinforce this resolution. Exact
+      aftermath remains open. Aldemar's death is unchanged.
