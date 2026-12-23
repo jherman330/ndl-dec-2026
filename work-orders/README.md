@@ -27,4 +27,15 @@ Status in each order is authoritative; this table is a navigation aid.
 
 Track = a dimension of development. Milestone = an individually identifiable intended turning point/state delta (or explicitly designated narrative revelation). Scene tag = where that milestone is intended to occur or where an existing state is demonstrated. A beat tag optionally identifies the specific realization within the scene. Distinguish true state changes from reinforcement or emotional texture. The plan is not actual truth; prose and approved narrative observations determine what became true. Existing arc files remain the home for multiple tracks, and tags reference them rather than duplicate their definitions.
 
-Suggested manual Cursor instruction: "Pull latest from main. Read AGENTS.md and work-orders/README.md. Implement NDL-001, then NDL-002 after 001 passes. Commit and report tests, deviations and open items. Stop after the overlay is working. Do not implement NDL-002.5 or NDL-003 until I explicitly authorize them. Do not alter novel prose or approve narrative canon."
+## Start here — implement the first work order only
+
+For the next implementation run, the author can simply say: "Pull latest, read work-orders/README.md and build the first work order."
+
+When given that instruction, Cursor must:
+
+1. Read AGENTS.md, this README, and [NDL-001 — Journey tracks, milestones and tags](0001-journey-tracks-and-placements.md) in full. Read the other work orders for context only; do not execute them.
+2. Confirm the current repository state and implement NDL-001 against its scope and acceptance criteria, with the explicit user instruction as authorization to begin.
+3. Run repository validation and tests; document results, deviations, blockers and implementation references in NDL-001. Commit implementation when checks pass.
+4. **Stop after NDL-001.** Report the result to the author. Do not start NDL-002, NDL-002.5 or NDL-003 without a subsequent explicit instruction. Do not alter novel prose or approve narrative canon.
+
+The default handoff is one work order at a time, not an instruction to execute the entire queue.
