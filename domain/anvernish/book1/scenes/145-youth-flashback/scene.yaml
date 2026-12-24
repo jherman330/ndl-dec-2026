@@ -46,6 +46,7 @@ cast:
     - name: Kimmi's friends
       familiarity: personal
       name_known: false
+  impacting: []
 dependencies:
   characters:
     - domain/anvernish/world/bios/kimmi
