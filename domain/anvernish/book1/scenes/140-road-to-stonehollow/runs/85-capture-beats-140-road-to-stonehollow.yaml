@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/runs/85-capture-beats-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/beats/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+outputs:
+  - domain/anvernish/book1/beats/140-road-to-stonehollow
+prompt: Author-approved enrichment of existing road beats. Adult attraction exists and is subtly perceptible through ordinary familiarity. Kaelin keeps it compartmentalized. No new beats. No prescribed gestures, dialogue, or choreography. Existing road prose is unchanged.
+next_action: Leave the existing road prose unchanged. Do not revise prose until the author asks.

@@ -1,4 +1,4 @@
-input_hash: dcb1fd4e7f23173b05134ac130daa70dead51ea5ca12ae79530fc865cc72fef1
+input_hash: 90e3745adf02cfe2a6f502cfc7c15165130e340caee76edb6e1a89dec75f96ac
 inventory_includes: []
 requested_sources: []
 selected:
@@ -430,7 +430,7 @@ projection:
   - source_id: domain/anvernish/world/politics
     section_id: 8-the-varkesh
 - kind: preceding
-  text: 'The previous presented scene is the watch tavern in Highmere. Kimmi and the returning soldiers arrived after a difficult Varkesh encounter and celebrated. A quiet fair-haired soldier, Kaelin, was already there and remained unnamed to the reader. A messenger brought news of a deteriorating situation at an outpost: repeated attacks from the wood, missing people, and uncertainty about what is still standing. The briefing did not establish that children were trapped. Commander Aldric Venn told her to take four. She named Brenna and the two men at the dice, and she did not name Kaelin. She left the tavern. The quiet soldier also left without drawing attention. Those tavern beats are preceding events. The revised tavern observation is draft and is not authoritative continuity. Preceding tavern events remain available from the tavern scene materials. Commander Aldric Venn ordered Kimmi to Stonehollow and to take four. She named Brenna and the two men at the dice. The page named Brenna. Kaelin left first and is already at the horses. Kimmi exchanged her broken-strap shield for a sound one. Those realized details are preceding continuity, not mandatory beats.'
+  text: 'The previous presented scene is the watch tavern in Highmere. Kimmi and the returning soldiers arrived after a difficult Varkesh encounter and celebrated. A quiet fair-haired soldier, Kaelin, was already there and remained unnamed to the reader. A messenger brought news of a deteriorating situation at an outpost: repeated attacks from the wood, missing people, and uncertainty about what is still standing. The briefing did not establish that children were trapped. Commander Aldric Venn told her to take four. She named Brenna and the two men at the dice, and she did not name Kaelin. She left the tavern. The quiet soldier also left without drawing attention. Those tavern beats are preceding events. The approved tavern observation is authoritative continuity. Preceding tavern events remain available from the tavern scene materials. Commander Aldric Venn ordered Kimmi to Stonehollow and to take four. She named Brenna and the two men at the dice. The page named Brenna. Kaelin left first and is already at the horses. Kimmi exchanged her broken-strap shield for a sound one. Those realized details are preceding continuity, not mandatory beats.'
   sources:
   - source_id: domain/anvernish/book1/scenes/110-tavern
     section_id: preceding-events
@@ -626,11 +626,11 @@ contradictions:
 - Kimmi's biography says she is Vitality. The same biography also says she does not start the book as a weaver who understands Vitality, and that preexisting strength largely exists as inherent qualities. Treat opening portrayal from the opening facts, and do not silently resolve the identity wording.
 - Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings; do not silently drop either.
 temporal_limitations:
-- Approved initial worldstate supplies last authoritative book-present conditions. The revised tavern observation is draft and is not authoritative continuity.
+- Approved initial worldstate and the approved tavern observation supply last authoritative book-present conditions.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Kimmi's and Kaelin's biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
 - Geography mixes persistent places with later Book One destinations. This scene stays in Highmere and does not begin the journey.
-notes: Refreshed after the tavern continuity correction. Draft tavern observation is not treated as approved continuity.
+notes: Refreshed after tavern observation approval. Outside-tavern prose unchanged. Approved tavern continuity is authoritative.
 scene_id: domain/anvernish/book1/scenes/120-outside-tavern
 work: domain/anvernish/book1/work
 type: context-selection

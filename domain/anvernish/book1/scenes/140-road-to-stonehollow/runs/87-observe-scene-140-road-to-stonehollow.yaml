@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/87-observe-scene-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/observations/120-outside-tavern
+outputs:
+  - domain/anvernish/book1/observations/140-road-to-stonehollow
+  - domain/anvernish/book1/worldstate/140-road-to-stonehollow
+prompt: Observation after promotion and approval of road prose-v1. Prior outside-tavern state is authoritative. Observation left draft. Enrichment was not accepted.
+next_action: Author review of the road observation. Do not approve it until the author asks. Do not revise downstream prose.

@@ -126,4 +126,4 @@ Garrick carried the saddles away from the water, which was quietly making mud wh
 
 An old wall ran behind the trough. Kimmi sat on a fallen length of it and dug out the last apple she’d bought at the river. It had a brown patch the shape of her thumb. Kaelin came over, wiped his knife on his sleeve, and held out his hand. She gave him the apple. He sat beside her and cut around the bruise.
 
-Kimmi took the piece he offered. He went on cutting, his shoulder against hers.
+Kimmi took the piece he offered. She ate it, watching him. He was close enough that she could see the pale stubble along his jaw and the nick on his knuckle where the knife had slipped some other day. The blade paused. He did not look at her. Then he went on cutting, his shoulder against hers, and kept his eyes on the apple.

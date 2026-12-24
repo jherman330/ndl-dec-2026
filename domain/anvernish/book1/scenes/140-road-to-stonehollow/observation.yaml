@@ -1,0 +1,410 @@
+id: domain/anvernish/book1/observations/140-road-to-stonehollow
+type: narrative-observation
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: draft
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/prose.md
+prose_hash: a1673094fd463185320cdb6afc79bffd37e581cab3463d5ce418e1e18aeacad0
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: true
+  include_draft: false
+  as_of: domain/anvernish/book1/scenes/120-outside-tavern
+events:
+- id: leave-highmere
+  summary: The party rides out of Highmere as a miller comes in. The gatekeeper holds the miller against the wall so the horses can pass.
+  basis: explicit
+  evidence:
+  - excerpt: A miller was coming into Highmere as they rode out.
+    basis: explicit
+  - excerpt: The gatekeeper made him pull in against the wall to let the horses pass.
+    basis: explicit
+- id: garrick-named-and-shield
+  summary: Kimmi names Garrick when the big lad’s shield knocks against her saddle. Garrick reties the strap. He is fair-haired and is not Kaelin.
+  basis: explicit
+  evidence:
+  - excerpt: “Garrick,” she said. “Did you tie this?”
+    basis: explicit
+  - excerpt: Garrick drew alongside and took the shield by its rim.
+    basis: explicit
+- id: night-road-kaelin-verge
+  summary: They ride through the night. Kaelin keeps to the other verge as he said he would. He speaks with an old woman carrying a milk pail.
+  basis: explicit
+  evidence:
+  - excerpt: Kaelin kept to the other verge as he’d said he would.
+    basis: explicit
+  - excerpt: An old woman with a milk pail answered him
+    basis: explicit
+- id: first-light-watering
+  summary: At first light a boy lets them water the horses. Brenna helps him fetch water and buys a knucklebone for her girl.
+  basis: explicit
+  evidence:
+  - excerpt: At first light a boy let them water the horses at his father’s trough.
+    basis: explicit
+  - excerpt: My girl’s got four and swears she can’t play with four.
+    basis: explicit
+- id: silverrun-crossing
+  summary: After five mornings they cross the Silverrun by ferry. Floodwater has marked the north bank.
+  basis: explicit
+  evidence:
+  - excerpt: By the time they crossed the Silverrun they’d worn the shine off five mornings’ worth of dew.
+    basis: explicit
+  - excerpt: The ferryman took the horses two at a time and had them stand head to tail on his deck.
+    basis: explicit
+- id: torven-reads-tracks
+  summary: Torven stops at a seep and reads deer and boar tracks crossing the road out of the timber. Nothing has come back through.
+  basis: explicit
+  evidence:
+  - excerpt: Torven drew his horse up at a seep in the road.
+    basis: explicit
+  - excerpt: “And deer, and more deer. All across the road.”
+    basis: explicit
+  - excerpt: “Not through here.”
+    basis: explicit
+- id: cart-rescue
+  summary: They find a pony cart with a wheel in the ditch. Kimmi directs the party. Kaelin finds a culvert slab and a stone against the hub. Kimmi lifts the cart while he sets the slab. The wheel comes back onto the road.
+  basis: explicit
+  evidence:
+  - excerpt: By midafternoon they came upon a pony cart with one wheel down in the ditch.
+    basis: explicit
+  - excerpt: “There’s a culvert under us,” he said.
+    basis: explicit
+  - excerpt: She set her palms under the bed of the cart and took the weight.
+    basis: explicit
+  - excerpt: The wheel came up onto the road with the wet sucking sound of a boot pulled free.
+    basis: explicit
+- id: stonehollow-testimony
+  summary: The woman says she came from Stonehollow yesterday. Creatures had been coming out of the wood after dark. She heard one in the yard at breakfast. Her brother works at the mine and did not meet her at the lower gate. She asks them to tell him she has gone on to her sister’s.
+  basis: explicit
+  evidence:
+  - excerpt: “Are you for Stonehollow?”
+    basis: explicit
+  - excerpt: They’d been coming out of it after dark, mostly.
+    basis: explicit
+  - excerpt: My brother said wait for him by the lower gate. We waited.
+    basis: explicit
+  - excerpt: Her brother worked at the mine.
+    basis: explicit
+- id: hedge-and-hair
+  summary: Beyond the bend, Torven finds more tracks and a broken hedge. A tuft of coarse dark hair hangs from a thorn. Kimmi leaves it there.
+  basis: explicit
+  evidence:
+  - excerpt: Something came through the hedge and carried half of it along.
+    basis: explicit
+  - excerpt: A tuft of coarse dark hair hung from a thorn at the height of Kimmi’s stirrup.
+    basis: explicit
+- id: trough-rest
+  summary: They halt at a stone watering trough. Kimmi gives half an hour. Torven watches from a rise. Brenna finds a folded saddlecloth. Garrick moves the saddles and takes bread to Torven.
+  basis: explicit
+  evidence:
+  - excerpt: They rode on as far as a stone watering trough fed by a spring.
+    basis: explicit
+  - excerpt: “Half an hour,” she said.
+    basis: explicit
+  - excerpt: Torven, see what you can see from that rise.
+    basis: explicit
+- id: apple-rest
+  summary: Kimmi sits on a fallen wall with the last apple. Kaelin cuts around the bruise and sits beside her. She watches him. The blade pauses. He does not look at her, then goes on cutting with his shoulder against hers.
+  basis: explicit
+  evidence:
+  - excerpt: He sat beside her and cut around the bruise.
+    basis: explicit
+  - excerpt: She ate it, watching him.
+    basis: explicit
+  - excerpt: The blade paused. He did not look at her.
+    basis: explicit
+  - excerpt: Then he went on cutting, his shoulder against hers, and kept his eyes on the apple.
+    basis: explicit
+worldstate_changes:
+- id: kimmi-location-road-halt
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  before: Kimmi is mounted with the chosen party at the mouth of the tavern yard, facing the dark, leaving for Stonehollow.
+  fact: Kimmi and the party are halted at a stone watering trough on the road toward Stonehollow. They have crossed the Silverrun and have not yet reached the settlement.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: inferred
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/world/geography
+  reused_identity: true
+  evidence:
+  - excerpt: They rode on as far as a stone watering trough fed by a spring.
+    basis: explicit
+  - excerpt: By the time they crossed the Silverrun they’d worn the shine off five mornings’ worth of dew.
+    basis: explicit
+- id: party-on-the-road
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  before: Kimmi is leaving for Stonehollow with Kaelin, Garrick, Brenna, and Torven, under orders to reach the outpost and hear out anyone coming from it. The page names Kaelin and Brenna and still calls the destination the outpost.
+  fact: Kimmi and the party are traveling toward Stonehollow and have heard out a woman coming from the settlement. She reported creatures coming from the wood and a brother at the mine who did not meet her. The party still does not know that children are trapped.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: inferred
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/world/geography
+  reused_identity: true
+  evidence:
+  - excerpt: “We are. Have you come from there?”
+    basis: explicit
+  - excerpt: They’d been coming out of it after dark, mostly.
+    basis: explicit
+  - excerpt: Her brother worked at the mine.
+    basis: explicit
+immediate_continuity:
+- id: halted-at-trough
+  summary: The party is halted at the stone trough. Kimmi has given half an hour. Torven is on the rise. The horses have been unsaddled or are being rested.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: They rode on as far as a stone watering trough fed by a spring.
+    basis: explicit
+  - excerpt: “Half an hour,” she said.
+    basis: explicit
+- id: apple-and-shoulder
+  summary: Kimmi and Kaelin are sitting at the fallen wall. He is cutting the apple. His shoulder is against hers.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: He sat beside her and cut around the bruise.
+    basis: explicit
+  - excerpt: Then he went on cutting, his shoulder against hers, and kept his eyes on the apple.
+    basis: explicit
+- id: missing-miner-message
+  summary: The woman asked them to tell her brother, if they see him, that she has gone on to her sister’s. Kimmi took his name and the sister’s. The page does not give those names.
+  duration: temporary
+  evidence:
+  - excerpt: If they saw him, would they tell him she’d gone on to her sister’s?
+    basis: explicit
+  - excerpt: Kimmi got his name and the sister’s.
+    basis: explicit
+new_facts:
+- id: stonehollow-woman-testimony
+  statement: A woman traveling south from Stonehollow left yesterday. Creatures had been coming out of the wood after dark, and she heard one in the yard at breakfast. Her brother works at the mine and did not meet her at the lower gate.
+  basis: explicit
+  proposed_destination: domain/anvernish/book1/scenes/140-road-to-stonehollow
+  evidence:
+  - excerpt: “Yesterday. As soon as I could see the road.”
+    basis: explicit
+  - excerpt: They’d been coming out of it after dark, mostly. But I heard one in the yard while I was getting breakfast.
+    basis: explicit
+  - excerpt: Her brother worked at the mine.
+    basis: explicit
+character_knowledge:
+- id: party-heard-stonehollow-woman
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi knows the woman came from Stonehollow, that creatures have been coming from the wood, and that the woman’s brother works at the mine and did not meet her.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: “Are you for Stonehollow?”
+    basis: explicit
+  - excerpt: Kimmi asked what she’d seen of the watch at the outpost.
+    basis: explicit
+  - excerpt: Her brother worked at the mine.
+    basis: explicit
+- id: kimmi-does-not-know-children
+  character: domain/anvernish/world/bios/kimmi
+  claim: Nothing on this page tells Kimmi that children are trapped. The woman’s account concerns leaving, creatures, and a missing brother.
+  stance: knowledge
+  basis: inferred
+  evidence:
+  - excerpt: My brother said wait for him by the lower gate. We waited.
+    basis: explicit
+  - excerpt: Kimmi asked what she’d seen of the watch at the outpost.
+    basis: inferred
+reader_revelations:
+- id: garrick-and-torven-named
+  statement: The reader is given Garrick’s and Torven’s names. Garrick is the fair-haired soldier who reties the shield. Torven reads the tracks and later watches from the rise.
+  basis: explicit
+  evidence:
+  - excerpt: “Garrick,” she said. “Did you tie this?”
+    basis: explicit
+  - excerpt: Torven drew his horse up at a seep in the road.
+    basis: explicit
+- id: stonehollow-named
+  statement: The reader hears the destination named Stonehollow by the woman from the settlement. The party confirms they are going there.
+  basis: explicit
+  evidence:
+  - excerpt: “Are you for Stonehollow?”
+    basis: explicit
+  - excerpt: “We are. Have you come from there?”
+    basis: explicit
+- id: supporting-cast-distinct
+  statement: The reader sees Garrick, Brenna, and Torven as distinct people through banter, practical help, and field judgment.
+  basis: explicit
+  evidence:
+  - excerpt: “I liked not having to hear about the fifth bone before breakfast.”
+    basis: explicit
+  - excerpt: “So do I,” said Brenna. “We’ll come to an understanding.”
+    basis: explicit
+  - excerpt: “See the small ones?”
+    basis: explicit
+- id: kingdom-beyond-highmere
+  statement: The reader sees farms, a ferry, flood salvage, pigs under oaks, a sawpit, and an old paved road beyond Highmere.
+  basis: explicit
+  evidence:
+  - excerpt: On the north bank, women in rolled sleeves were picking through what the river had left in the willows.
+    basis: explicit
+  - excerpt: At a sawpit a man rose out of the ground, white to the eyebrows with dust
+    basis: explicit
+- id: adult-familiarity-unresolved
+  statement: The reader sees Kimmi watch Kaelin as he cuts the apple. The blade pauses. He does not look at her, then sits with his shoulder against hers. The page does not name or resolve romantic feelings.
+  basis: explicit
+  evidence:
+  - excerpt: She ate it, watching him.
+    basis: explicit
+  - excerpt: The blade paused. He did not look at her.
+    basis: explicit
+  - excerpt: Then he went on cutting, his shoulder against hers, and kept his eyes on the apple.
+    basis: explicit
+unresolved:
+- id: missing-miner
+  question: The woman’s brother works at the mine and did not meet her at the lower gate. Whether he is alive, still at Stonehollow, or elsewhere is not established.
+  evidence:
+  - excerpt: My brother said wait for him by the lower gate. We waited.
+    basis: unresolved
+  - excerpt: Her brother worked at the mine.
+    basis: unresolved
+- id: creature-identity
+  question: The page shows fleeing deer and boar, a broken hedge, and coarse dark hair. What came through the hedge is not identified.
+  evidence:
+  - excerpt: A tuft of coarse dark hair hung from a thorn at the height of Kimmi’s stirrup.
+    basis: unresolved
+  - excerpt: Something came through the hedge and carried half of it along.
+    basis: unresolved
+- id: arrival-conditions
+  question: What the soldiers will find at Stonehollow is not established. The woman saw a coat on the gate stair and could not say whose it was.
+  evidence:
+  - excerpt: The woman had seen a coat on the gate stair before daylight; she couldn’t say whose it was.
+    basis: unresolved
+- id: kaelin-pause
+  question: The blade pauses after Kimmi watches him. Whether Kaelin noticed her watching, and what he makes of the moment, is not stated.
+  evidence:
+  - excerpt: She ate it, watching him.
+    basis: unresolved
+  - excerpt: The blade paused. He did not look at her.
+    basis: unresolved
+conflicts: []
+reconciliations:
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: borrowed-kit
+  disposition: remains
+  notes: At departure Kimmi still has the big lad’s shield. Garrick reties the strap. The later page does not say she has put it down.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: shield
+  disposition: no_recorded_update
+  notes: The page names the big lad’s shield. It does not distinguish that shield from the sound shield Kimmi exchanged outside the tavern.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: capabilities
+  key: physical-strength
+  disposition: remains
+  notes: Lifting the cart is consistent with established extraordinary strength.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-partnership
+  disposition: remains
+  notes: The cart work and the apple rest show easy partnership. The page does not change that partnership into a chosen romantic bond.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-romance
+  disposition: remains
+  notes: Attraction can be inferred from Kimmi watching him and from the pause of the blade. They still have not chosen each other as romantic partners, and the page does not resolve those feelings.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: affiliation
+  key: watch
+  disposition: remains
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: weave-sight
+  disposition: no_recorded_update
+  notes: The page does not show weave-sight.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: time
+  disposition: no_recorded_update
+  notes: The page does not show Time.
+- subject: the-watch
+  dimension: location
+  key: current
+  disposition: no_recorded_update
+  notes: The chosen party has left Highmere. The rest of the watch is not followed.
+- subject: domain/anvernish/world/world
+  dimension: ecology
+  key: flight-of-life
+  disposition: remains
+  notes: Deer and boar tracks cross the road out of the timber, and nothing has come back through. This is consistent with life leaving the wood.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: role
+  key: watch-captain
+  disposition: remains
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates:
+  - id: stonehollow-woman
+    summary: An unnamed woman traveling south from Stonehollow with a girl, a pony cart, and a hen. She left yesterday and is going to her sister’s.
+    basis: explicit
+    evidence:
+    - excerpt: Beside it a woman in a floury apron was trying to coax it forward.
+      basis: explicit
+    - excerpt: “Are you for Stonehollow?”
+      basis: explicit
+  - id: stonehollow-girl
+    summary: An unnamed girl traveling with the woman. She went back for the hen and later talks Brenna through holding it.
+    basis: explicit
+    evidence:
+    - excerpt: A girl sat on the high side of the cart clutching a basket with a shawl tied over the mouth.
+      basis: explicit
+    - excerpt: Then the girl asked if she could go back in for the hen and I let her.
+      basis: explicit
+  - id: missing-miner-brother
+    summary: The woman’s unnamed brother works at the Stonehollow mine and did not meet her at the lower gate.
+    basis: explicit
+    evidence:
+    - excerpt: Her brother worked at the mine.
+      basis: explicit
+    - excerpt: My brother said wait for him by the lower gate. We waited.
+      basis: explicit
+  character_information:
+  - id: brenna-girl-knucklebones
+    summary: Brenna has a girl who plays knucklebones and already has four. This is consistent with Brenna having a young daughter.
+    subject: domain/anvernish/world/bios/brenna
+    basis: explicit
+    support: confirm
+    claim_id: brenna-daughter
+    evidence:
+    - excerpt: My girl’s got four and swears she can’t play with four.
+      basis: explicit
+  - id: garrick-fair-haired-not-kaelin
+    summary: Garrick is fair-haired and is the soldier who reties Kimmi’s borrowed shield. He is not Kaelin.
+    subject: domain/anvernish/world/bios/garrick
+    basis: explicit
+    evidence:
+    - excerpt: “Garrick,” she said. “Did you tie this?”
+      basis: explicit
+    - excerpt: His fair hair was still flattened on one side from whatever he’d been leaning against in the tavern.
+      basis: explicit
+  proposed_canon: []
+notes: Draft observation of the promoted and approved road page. Prior outside-tavern state is authoritative. The party is halted on the road toward Stonehollow. They have heard a civilian account of creatures from the wood and a missing miner. They do not know that children are trapped. Kimmi watches Kaelin at the apple rest; romantic feelings are not named or resolved. No enrichment is accepted.
+freshness: current
+revision: 1

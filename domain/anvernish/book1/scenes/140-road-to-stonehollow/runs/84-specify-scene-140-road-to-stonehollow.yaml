@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/runs/84-specify-scene-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+outputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/questions/what-accounts-for-the-ease-between-kimmi-and-kaelin
+prompt: Author-approved road-scene integration pilot. Adult attraction exists and should be subtly perceptible through ordinary familiarity. Preserve Kaelin's compartmentalization, partnership ease, travel, worldbuilding, humor, supporting cast, competence, urgency, and childhood transition. Heatmap unchanged. Existing road prose is unchanged.
+next_action: Capture the matching road beats. Do not revise road prose.

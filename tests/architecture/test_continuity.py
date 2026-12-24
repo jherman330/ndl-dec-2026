@@ -12,7 +12,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 
-from ndl.approve import ApprovalError, approve, reject  # noqa: E402
+from ndl.approve import ApprovalError, approve, observation_is_approved, reject  # noqa: E402
 from ndl.brief import NOVELIST_ASSIGNMENT, assemble_brief, render_brief, render_inspection  # noqa: E402
 from ndl.inventory import build_inventory  # noqa: E402
 from ndl.observe import assemble_observe_brief, store_observation  # noqa: E402
@@ -68,6 +68,18 @@ def _approve_ordinary(root: Path) -> None:
     approve(INITIAL, reviewer="fixture", root=root)
     approve(ORDINARY, reviewer="fixture", root=root)
     approve(ORDINARY_OBS, reviewer="fixture", root=root)
+
+
+def _reset_fixture_observation_to_draft(root: Path) -> None:
+    observation_path = root / "domain/anvernish/book1/scenes/100-ordinary-life/observation.yaml"
+    worldstate_path = root / "domain/anvernish/book1/scenes/100-ordinary-life/worldstate.yaml"
+    observation = load_document(observation_path)
+    worldstate = load_document(worldstate_path)
+    assert isinstance(observation, dict) and isinstance(worldstate, dict)
+    observation["status"] = "draft"
+    worldstate["status"] = "draft"
+    observation_path.write_text(yaml.safe_dump(observation, sort_keys=False, allow_unicode=True), encoding="utf-8")
+    worldstate_path.write_text(yaml.safe_dump(worldstate, sort_keys=False, allow_unicode=True), encoding="utf-8")
 
 
 def _store_tavern_selection(root: Path) -> dict:
@@ -132,6 +144,7 @@ def test_explicit_approval_and_separation() -> None:
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
         _copy_live_continuity(root)
+        _reset_fixture_observation_to_draft(root)
         try:
             approve(ORDINARY_OBS, reviewer="fixture", root=root)
         except ApprovalError as exc:
@@ -161,7 +174,8 @@ def test_explicit_approval_and_separation() -> None:
         live_initial = load_document(ROOT / "domain/anvernish/book1/worldstate/initial.yaml")
         live_observation = load_document(ROOT / "domain/anvernish/book1/scenes/100-ordinary-life/observation.yaml")
         assert live_initial["status"] == "approved"
-        assert live_observation["status"] == "draft"
+        assert live_observation["status"] == "approved"
+        assert observation_is_approved(ORDINARY, root=ROOT)
 
 
 def test_rejection_stale_history_and_resolution() -> None:
@@ -290,11 +304,13 @@ def test_ordinary_observation_corrections_are_preserved() -> None:
         ROOT / "domain/anvernish/book1/scenes/100-ordinary-life/observations/history/001-observation.yaml"
     )
     assert isinstance(observation, dict) and isinstance(history, dict)
-    assert observation["status"] == "draft"
+    assert observation["status"] == "approved"
+    assert observation_is_approved(ORDINARY, root=ROOT)
     assert history["status"] == "superseded"
-    questions = {item["id"]: item["question"] for item in observation["unresolved"]}
-    assert "different shield" not in questions["borrowed-kit-damage"].lower()
-    assert "unknown" in questions["borrowed-kit-damage"].lower() or "does not establish whether" in questions["borrowed-kit-damage"].lower()
+    historical_questions = {item["id"]: item["question"] for item in history["unresolved"]}
+    assert "different shield" in historical_questions["borrowed-kit-damage"].lower()
+    current_text = str(observation).lower()
+    assert "different shield" not in current_text
     partnership = next(
         item
         for item in observation["reconciliations"]
@@ -304,8 +320,10 @@ def test_ordinary_observation_corrections_are_preserved() -> None:
     knowledge_ids = {item["id"] for item in observation["character_knowledge"]}
     assert "fair-haired-soldier-assists" not in knowledge_ids
     event_ids = {item["id"] for item in observation["events"]}
-    assert "unnamed-soldier-assists" in event_ids
+    assert "garrick-assists" in event_ids
     assert "farmers-recognize-captain" in event_ids
+    assist = next(item for item in observation["events"] if item["id"] == "garrick-assists")
+    assert "not kaelin" in assist["summary"].lower()
     assert resolve("domain/anvernish/book1/observations/history/100-ordinary-life-001").name == "001-observation.yaml"
 
 
@@ -319,8 +337,10 @@ def test_homeland_compatibility_and_live_unapproved() -> None:
     ordinary = load_document(ROOT / "domain/anvernish/book1/scenes/100-ordinary-life/observation.yaml")
     cold = load_document(ROOT / "domain/anvernish/book1/scenes/000-cold-open/observation.yaml")
     assert initial["status"] == "approved"
-    assert ordinary["status"] == "draft"
-    assert cold["status"] == "draft"
+    assert ordinary["status"] == "approved"
+    assert cold["status"] == "approved"
+    assert observation_is_approved(ORDINARY, root=ROOT)
+    assert observation_is_approved(COLD_OPEN, root=ROOT)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/runs/86-revise-prose-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/context/selection
+outputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/revisions/prose-v1
+prompt: NDL-004 live editorial revision pilot. Objective was journey integration and narrative alignment with the updated road specification. Baseline was canonical prose hash 165590186d271ff21edbc23172095b064336df1d56004c7cc4a45071c22846d3. Intervention was local enrichment of the closing rest. Candidate prose-v1 was stored. Promotion was not authorized. Canonical prose was left unchanged.
+next_action: Author review of prose-v1. Do not promote, approve, observe, or revise downstream prose until the author asks.

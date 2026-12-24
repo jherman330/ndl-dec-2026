@@ -1,4 +1,4 @@
-input_hash: 2ca1f47916048cf28e7cb354ff1be632b208493c1bd6b0e20309d40679999625
+input_hash: 4b0b0b9c327c7b771e6d53d0e906b5b8bf9ea5bd78618e39a12e110420652701
 inventory_includes: []
 requested_sources: []
 selected:
@@ -638,7 +638,7 @@ projection:
   - source_id: domain/anvernish/world/bios/torven
     section_id: 6-capabilities
 - kind: history
-  text: Author knowledge. Childhood is in a settlement in the vicinity of Highmere. Twelve years earlier Kimmi was eight and Kaelin was twelve. They already knew each other. Varkesh attacked the schoolhouse. He saved her. Both families were killed. The community raised them. The shared loss is not the subject of every conversation. This road scene must not narrate those childhood events. The existing childhood scene is inserted as written after the shoulder-to-shoulder hook.
+  text: Author knowledge. Childhood is in a settlement in the vicinity of Highmere. Twelve years earlier Kimmi was eight and Kaelin was twelve. They already knew each other. Varkesh attacked the schoolhouse. He saved her. Both families were killed. The community raised them. The shared loss is not the subject of every conversation. This road scene must not narrate those childhood events. The existing childhood scene is inserted as written after the ordinary-familiarity hook.
   sources:
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: 3-history
@@ -649,7 +649,7 @@ projection:
   - source_id: domain/anvernish/book1/spine
     section_id: point-5
 - kind: relationship
-  text: Kimmi and Kaelin have known each other since childhood. Their adult partnership is already easy, with trust, companionship, attraction, and attachment. They operate as partners. She teases him, challenges him, and enjoys his company. She has largely kept the depth of her romantic feelings private. They have not yet chosen each other as romantic partners. This scene may show ordinary familiarity, including sitting shoulder to shoulder. It must not explicitly resolve their romantic feelings.
+  text: Kimmi and Kaelin have known each other since childhood. Their adult partnership is already easy, with trust, companionship, attraction, and attachment. Adult attraction exists and should be subtly perceptible through ordinary familiarity. Kaelin keeps that attraction compartmentalized. They operate as partners. She teases him, challenges him, and enjoys his company. She has largely kept the depth of her romantic feelings private. They have not yet chosen each other as romantic partners. This scene should let that adult attraction remain perceptible through ordinary familiarity without naming or resolving it. Do not prescribe specific physical gestures, dialogue, or choreography.
   sources:
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: 5-relationships
@@ -667,7 +667,7 @@ projection:
   - source_id: domain/anvernish/book1/worldstate/resolved
     section_id: kimmi
 - kind: scene
-  text: This scene puts the five on the road from Highmere toward Stonehollow. It world-builds through landscape, infrastructure, inhabitants, and ordinary work. It establishes Garrick, Brenna, and Torven as distinct people, shows Kimmi as a field commander, and lets Kaelin exercise independent judgment. Familiarity and humor are allowed. The assignment remains serious. The party is traveling toward a deteriorating outpost and does not yet know that children are trapped. During a necessary rest, Kimmi and Kaelin sit shoulder to shoulder. That understated moment hooks into the existing childhood flashback. Do not narrate the childhood events here. Do not regenerate or rewrite the childhood prose.
+  text: This scene puts the five on the road from Highmere toward Stonehollow. It world-builds through landscape, infrastructure, inhabitants, and ordinary work. It establishes Garrick, Brenna, and Torven as distinct people, shows Kimmi as a field commander, and lets Kaelin exercise independent judgment. Familiarity and humor are allowed. The assignment remains serious. The party is traveling toward a deteriorating outpost and does not yet know that children are trapped. Adult attraction exists between Kimmi and Kaelin and should be subtly perceptible through their ordinary familiarity. Kaelin keeps that attraction compartmentalized. Their partnership remains easy. During a necessary rest, an understated moment of ordinary familiarity hooks into the existing childhood flashback. Do not narrate the childhood events here. Do not regenerate or rewrite the childhood prose. Do not prescribe specific physical gestures, dialogue, or choreography.
   sources:
   - source_id: domain/anvernish/book1/spine
     section_id: point-6
@@ -703,12 +703,12 @@ contradictions:
 - Kimmi biography says she is Vitality. The same biography also says she does not start the book as a weaver who understands Vitality. Treat opening portrayal from the opening facts.
 - Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings.
 temporal_limitations:
-- Approved initial worldstate supplies last authoritative book-present conditions. The revised tavern and outside-tavern observations are draft and are not authoritative continuity.
+- Approved initial worldstate and the approved tavern and outside-tavern observations supply last authoritative book-present conditions.
 - Childhood facts are author knowledge for the hook. They are not current road events.
 - Kimmi and Kaelin biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later panther, temple, staff, choosing, and last-battle events are omitted.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
-notes: Refreshed after the Stonehollow continuity correction. Road prose unchanged. Trapped children remain withheld.
+notes: Refreshed after the road-scene integration pilot and tavern/outside-tavern observation approval. Road prose unchanged. Adult attraction exists and should be subtly perceptible through ordinary familiarity. Trapped children remain withheld.
 scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
 work: domain/anvernish/book1/work
 type: context-selection

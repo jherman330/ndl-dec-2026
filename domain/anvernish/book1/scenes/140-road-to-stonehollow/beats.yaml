@@ -45,7 +45,12 @@ beats:
       Allow the soldiers to enjoy one another's company.
       Their familiarity permits humor, teasing, disagreement,
       and informality without undermining military competence
-      or the seriousness of their assignment.
+      or the seriousness of their assignment. The ease
+      between Kimmi and Kaelin belongs to that ordinary
+      company. Adult attraction exists between them and
+      can be subtly perceptible through that familiarity.
+      Kaelin keeps the attraction compartmentalized.
+      Neither treats the partnership as a romantic decision.
     flexibility: flexible
 
   - id: domain/anvernish/book1/beats/140-road-to-stonehollow#5
@@ -56,6 +61,7 @@ beats:
       demonstrate Kimmi's competence as a field commander
       and the party's ability to function together.
       Allow Kaelin to exercise independent judgment.
+      Their partnership remains easy while they work.
     flexibility: flexible
 
   - id: domain/anvernish/book1/beats/140-road-to-stonehollow#6
@@ -72,14 +78,15 @@ beats:
     order: 7
     beat_type: setup
     action: >
-      Kimmi and Kaelin sit beside one another, their
-      shoulders touching with the unconscious familiarity
-      of people who have shared much of their lives.
-      Neither feels the need to move away. The moment
-      provides the emotional and physical bridge into
-      their childhood memory.
+      During the rest, Kimmi and Kaelin share an ordinary
+      moment of adult familiarity. The attraction between
+      them exists and is subtly perceptible through that
+      familiarity. Kaelin keeps it compartmentalized.
+      Their partnership remains easy. Neither treats the
+      moment as a romantic decision. The moment provides
+      the transition into their childhood memory.
     information: >
-      The significance of this gesture will become apparent
-      through the existing childhood scene rather than
-      through explanation in the present.
+      The significance of this familiarity will become
+      apparent through the existing childhood scene rather
+      than through explanation in the present.
     flexibility: required

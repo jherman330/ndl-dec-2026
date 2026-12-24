@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/approvals/history/110-tavern-observation-001
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-22T21:39:57+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/observations/110-tavern
+- domain/anvernish/book1/worldstate/110-tavern
+hashes:
+  prose: 8dd8078a3a2d5b90d3c9bb0e20df4efae441889d4a7dc28181960ca522461d1b
+  observation: f149e4d66ff1be407df00c6996918d555288899c24cb0ef6729b990623674db6
+notes: Observation approved for domain/anvernish/book1/scenes/110-tavern. Derived worldstate follows this observation and was not approved independently.
+historical: true
+revision: 1

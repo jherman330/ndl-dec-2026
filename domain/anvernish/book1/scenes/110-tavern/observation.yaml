@@ -2,7 +2,7 @@ id: domain/anvernish/book1/observations/110-tavern
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/110-tavern
-status: draft
+status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/110-tavern/prose/prose.md
 prose_hash: c5b7a30fb56c90c865843108a74a0e75738a05407e43636d2da68f04f4b381d1
