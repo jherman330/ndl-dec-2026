@@ -36,7 +36,7 @@ It includes a novelist assignment, relevant fictional context, literary intent, 
 
 It excludes summary, observed feeling, evaluations, historical raw discussion, engineering inspection, and previous prose. Question `world_truth` is author knowledge. The page still honors reader withholding. Lexical context selection cannot prove semantic relevance.
 
-Fresh generation reads that brief. It does not open `scene.yaml` or `prose.md`. New prose is stored with `python -m ndl write-prose`, which writes only `prose.md` and does not print the previous body. Revision is a separate pass and uses `--revision` when the current prose is needed.
+Fresh generation reads that brief. It does not open `scene.yaml` or `prose/prose.md`. New prose is stored with `python -m ndl write-prose`, which writes only `prose/prose.md` and does not print the previous body. Revision is a separate `revise-prose` pass and uses `--revision` when the current prose is needed.
 
 The approved opening sentence is preserved exactly:
 

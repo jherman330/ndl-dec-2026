@@ -4,7 +4,7 @@ work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/100-ordinary-life
 status: approved
 scope: book-present
-prose_ref: domain/anvernish/book1/scenes/100-ordinary-life/prose.md
+prose_ref: domain/anvernish/book1/scenes/100-ordinary-life/prose/prose.md
 prose_hash: e638716433b5f0b83d3744ece4045f4c4199201cad05de03b5477769abfec293
 prior_state:
   authoritative: true

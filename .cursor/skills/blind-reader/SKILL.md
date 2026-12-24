@@ -20,4 +20,4 @@ Write the evaluation under `domain/<world>/book1/scenes/<slug>/evaluations/`. Th
 
 Fill `reader_report`: learned, inferred, believed, unclear, questions, emotions, continue_reading, misunderstandings. Distinguish productive mystery from confusion. Quote the passage that caused each strong reaction.
 
-Compute `prose_hash` as SHA-256 of the normalized `prose.md` text. Status `draft`. Do not compare with the card in this pass. Do not read `scene.yaml`.
+Compute `prose_hash` as SHA-256 of the normalized canonical prose text. Status `draft`. Do not compare with the card in this pass. Do not read `scene.yaml`. Do not read `prose/revisions/`.

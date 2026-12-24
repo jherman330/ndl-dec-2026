@@ -84,7 +84,7 @@ def test_scene_centric_write_leaves_card_unchanged() -> None:
         root = Path(tmp)
         for relative in (
             "domain/anvernish/book1/scenes/000-cold-open/scene.yaml",
-            "domain/anvernish/book1/scenes/000-cold-open/prose.md",
+            "domain/anvernish/book1/scenes/000-cold-open/prose/prose.md",
         ):
             destination = root / relative
             destination.parent.mkdir(parents=True, exist_ok=True)

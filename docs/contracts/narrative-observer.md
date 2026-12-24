@@ -12,7 +12,7 @@ The novelist creates the story. The observer understands what the story establis
 
 Assemble inputs with `python -m ndl observe-brief --scene <scene-id>`.
 
-- The scene id and current `prose.md`
+- The scene id and current canonical prose
 - The shared normalized prose hash
 - The scene `temporal_scope`
 - Resolved worldstate before the scene, including existing state identities

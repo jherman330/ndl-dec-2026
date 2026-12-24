@@ -1,6 +1,8 @@
 # NDL-004 — Prose Organization and Editorial Revisions
 
-Status: proposed
+Status: in_progress
+
+Authorization: 24 December 2026. The author instructed implementation of NDL-004, including the dedicated revise-prose skill and all applicable acceptance criteria. The live Road to Stonehollow pilot remains deferred until journey-driven narrative requirements for that scene are integrated. Deferred ROADMAP observation enhancements are out of this run.
 Priority: P0 — next engineering task before completing Act I
 Classification: NDL authoring workflow enhancement
 
@@ -131,3 +133,53 @@ Read AGENTS.md and inspect the existing repository, skills, schemas and workflow
 Report files migrated; code, skills and workflows modified; commands introduced or changed; evidence of prose preservation and approval/provenance integrity; validation and test results relative to baseline; remaining issues or limitations; and commit SHA.
 
 Do not mark NDL-004 complete until acceptance criteria have been evaluated.
+
+## Implementation record
+
+Engineering pass: 24 December 2026. Status remains `in_progress` because AC-21, the live Road to Stonehollow pilot, is deferred until journey-driven specification updates for that scene.
+
+Migrated canonical prose, without content changes:
+
+- `000-cold-open`, `100-ordinary-life`, `110-tavern`, `120-outside-tavern`, `130-childhood`, `140-road-to-stonehollow`, `150-stonehollow-approach`, `160-stonehollow-investigation`, `170-stonehollow-mine-encounter` from `prose.md` to `prose/prose.md`
+
+Migrated historical and leftover prose:
+
+- `110-tavern/prose/history/001-prose.md` → `prose/revisions/prose-v1.md`
+- `110-tavern/prose/history/002-prose.md` → `prose/revisions/prose-v2.md`
+- `120-outside-tavern/prose/history/001-prose.md` → `prose/revisions/prose-v1.md`
+- `170-stonehollow-mine-encounter/prose-v1.md` → `prose/revisions/prose-v1.md`
+
+Coherent snapshots under `revisions/001/` were left in place.
+
+Code and workflow:
+
+- Central path resolution in `src/ndl/resolve.py`
+- Archive, candidate, list, promote, and migration in `src/ndl/prose.py` and `src/ndl/history.py`
+- CLI: `write-prose --candidate`, `prose-revisions`, `promote-prose`, `migrate-prose-layout`
+- Validation, supersession restore, and journey discovery updated
+- Skills: new `revise-prose`; `author-book`, `write-scene`, `specify-scene`, `blind-reader`
+- Docs: `docs/prose-organization.md`, `AGENTS.md`, and affected workflow notes
+
+Preservation:
+
+- Pre- and post-migration `prose_hash` values matched for every canonical, historical, leftover, and coherent-snapshot prose body.
+- Childhood prose hash remains `495a042f160af5fad940fec66287d88b11123c639fa003fbfb769b9ea640e6e2`.
+- Current observation `prose_ref` values now point at `prose/prose.md`. Historical observation files keep the path recorded when they were stored.
+- Approved observation records for cold open, ordinary life, and childhood had their observation content hashes restamped because `prose_ref` changed. Reviewer, decision, decided_at, and prose hashes are unchanged. Tavern and outside-tavern observations remain draft.
+
+Checks:
+
+- Baseline before implementation: `python -m ndl validate` reported 2 errors from `170-stonehollow-mine-encounter/prose-v1.md`. `python -m pytest -q` was 10 failed, 103 passed.
+- After implementation: `python -m ndl validate` is valid. `python -m pytest -q` is 3 failed, 116 passed. The 8 previous `validate_repo(ROOT) == []` failures are gone. The remaining 3 failures are the pre-existing live observation-status checks in `tests/architecture/test_continuity.py` that still expect draft while cold-open and ordinary-life observations are approved. No new failures.
+- Six new tests in `tests/architecture/test_prose_organization.py` passed.
+
+Acceptance:
+
+- AC-01 through AC-20: met for this engineering pass.
+- AC-21: not run. Deferred by author instruction until Road to Stonehollow journey requirements are integrated.
+
+Deviations and remaining risk:
+
+- Legacy scene-root `prose.md` remains readable so older fixtures continue to resolve. New writes use `prose/prose.md`.
+- Live manuscript revision was not performed.
+- Deferred ROADMAP observation enhancements were not implemented.

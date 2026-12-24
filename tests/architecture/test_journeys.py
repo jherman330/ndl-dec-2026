@@ -36,10 +36,7 @@ OTHER_BEATS = "domain/demo/book1/beats/later"
 BIO = "domain/demo/world/bios/hero"
 CHILDHOOD = "domain/anvernish/book1/scenes/130-childhood"
 CHILDHOOD_HASH = "495a042f160af5fad940fec66287d88b11123c639fa003fbfb769b9ea640e6e2"
-BASELINE_VALIDATE = [
-    "domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose-v1.md: unexpected path in scene directory",
-    "domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose-v1.md: missing YAML front matter",
-]
+BASELINE_VALIDATE: list[str] = []
 
 
 def load_schema(name: str) -> dict:

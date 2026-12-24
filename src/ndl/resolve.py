@@ -19,6 +19,7 @@ SCENE_FILES = {
 }
 HISTORICAL_OBSERVED = re.compile(r"^heatmap\.observed\.[A-Za-z0-9._-]+\.yaml$")
 RUN_PREFIX = re.compile(r"^(\d+)-")
+PROSE_REVISION_NAME = re.compile(r"^prose-v(\d+)\.md$")
 
 
 class ResolveError(Exception):
@@ -52,10 +53,28 @@ def is_scene_directory(path: Path) -> bool:
     return path.is_dir() and (path / "scene.yaml").is_file() and not is_archive(path)
 
 
+def is_canonical_prose_path(path: Path) -> bool:
+    if path.name != "prose.md":
+        return False
+    if (path.parent / "scene.yaml").is_file():
+        return True
+    return path.parent.name == "prose" and (path.parent.parent / "scene.yaml").is_file()
+
+
+def is_editorial_prose_path(path: Path) -> bool:
+    if path.parent.name == "history" and path.parent.parent.name == "prose":
+        return True
+    return (
+        path.parent.name == "revisions"
+        and path.parent.parent.name == "prose"
+        and PROSE_REVISION_NAME.match(path.name) is not None
+    )
+
+
 def is_scene_centric_path(path: Path) -> bool:
     if is_archive(path):
         return False
-    if path.name == "prose.md" and (path.parent / "scene.yaml").is_file():
+    if is_canonical_prose_path(path):
         return True
     if path.name in SCENE_FILES and (path.parent / "scene.yaml").is_file():
         return True
@@ -69,7 +88,7 @@ def is_scene_centric_path(path: Path) -> bool:
         and (path.parent.parent.parent / "scene.yaml").is_file()
     ):
         return True
-    if path.parent.name == "history" and path.parent.parent.name == "prose":
+    if is_editorial_prose_path(path):
         return False
     if path.name == "manifest.yaml" and path.parent.parent.name == "revisions":
         return True
@@ -79,7 +98,7 @@ def is_scene_centric_path(path: Path) -> bool:
 def logical_id(path: Path, root: Path | None = None) -> str:
     root = root or repo_root()
     path = path.resolve()
-    if path.name == "prose.md" and (path.parent / "scene.yaml").is_file():
+    if is_canonical_prose_path(path) or is_editorial_prose_path(path):
         raise ResolveError(f"{path} is literary content, not an artifact")
     if is_scene_centric_path(path):
         return _scene_centric_id(path, root)
@@ -116,11 +135,40 @@ def scene_layout(scene_id: str, *, root: Path | None = None) -> str:
     return "artifact-centric"
 
 
+def canonical_prose_path(scene_dir: Path) -> Path:
+    return scene_dir / "prose" / "prose.md"
+
+
+def legacy_prose_path(scene_dir: Path) -> Path:
+    return scene_dir / "prose.md"
+
+
+def prose_revisions_dir(scene_dir: Path) -> Path:
+    return scene_dir / "prose" / "revisions"
+
+
+def existing_canonical_prose(scene_dir: Path) -> Path | None:
+    current = canonical_prose_path(scene_dir)
+    if current.is_file():
+        return current
+    legacy = legacy_prose_path(scene_dir)
+    if legacy.is_file():
+        return legacy
+    return None
+
+
+def scene_dir_from_prose(path: Path) -> Path:
+    if path.name == "prose.md" and path.parent.name == "prose":
+        return path.parent.parent
+    return path.parent
+
+
 def prose_path(scene_id: str, *, root: Path | None = None) -> Path:
     root = root or repo_root()
     scene = resolve(scene_id, root=root)
     if scene.name == "scene.yaml":
-        return scene.parent / "prose.md"
+        existing = existing_canonical_prose(scene.parent)
+        return existing or canonical_prose_path(scene.parent)
     return scene
 
 
@@ -144,8 +192,8 @@ def read_prose(scene_id: str, *, root: Path | None = None) -> str:
     root = root or repo_root()
     scene = resolve(scene_id, root=root)
     if scene.name == "scene.yaml":
-        path = scene.parent / "prose.md"
-        if not path.is_file():
+        path = existing_canonical_prose(scene.parent)
+        if path is None:
             return ""
         return normalize_prose(path.read_text(encoding="utf-8"))
     _meta, body = split_front_matter(scene.read_text(encoding="utf-8"))

@@ -16,6 +16,8 @@ Logical ids stay stable. `python -m ndl resolve --id <id>` maps a logical id to 
 
 Word count is derived from `prose.md`. Scene-centric cards do not store `word_count`. Fresh generation still uses the brief and does not open the scene files. `write-prose` writes only `prose.md`.
 
+Later prose organization moved canonical literary content to `prose/prose.md`. See `docs/prose-organization.md`.
+
 ## Consequences
 
 - Opening a scene directory shows the live authoring files for that scene.

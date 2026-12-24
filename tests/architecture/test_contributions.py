@@ -732,7 +732,7 @@ def test_prose_and_approval_history() -> None:
         root = Path(tmp)
         _install_fixture(root)
         replace_scene_prose(START, "Kimmi takes the oak staff from the watch shop and nods.\n", root=root)
-        history = list((root / "domain/demo/book1/scenes/100-start/prose/history").glob("*-prose.md"))
+        history = list((root / "domain/demo/book1/scenes/100-start/prose/revisions").glob("prose-v*.md"))
         assert len(history) == 1
         assert "from the watch shop." in history[0].read_text(encoding="utf-8")
         approve(START, reviewer="fixture", root=root)
@@ -747,11 +747,11 @@ def test_prose_and_approval_history() -> None:
 
 def test_live_anvernish_untouched_and_repo_valid() -> None:
     live_files = [
-        ROOT / "domain/anvernish/book1/scenes/000-cold-open/prose.md",
-        ROOT / "domain/anvernish/book1/scenes/100-ordinary-life/prose.md",
-        ROOT / "domain/anvernish/book1/scenes/110-tavern/prose.md",
-        ROOT / "domain/anvernish/book1/scenes/120-outside-tavern/prose.md",
-        ROOT / "domain/anvernish/book1/scenes/130-childhood/prose.md",
+        ROOT / "domain/anvernish/book1/scenes/000-cold-open/prose/prose.md",
+        ROOT / "domain/anvernish/book1/scenes/100-ordinary-life/prose/prose.md",
+        ROOT / "domain/anvernish/book1/scenes/110-tavern/prose/prose.md",
+        ROOT / "domain/anvernish/book1/scenes/120-outside-tavern/prose/prose.md",
+        ROOT / "domain/anvernish/book1/scenes/130-childhood/prose/prose.md",
         ROOT / "domain/anvernish/book1/worldstate/initial.yaml",
     ]
     before = {path: _sha(path) for path in live_files if path.is_file()}

@@ -11,7 +11,7 @@ from ndl.contributions import accepted_contributions, iter_enrichment_items, orp
 from ndl.history import archive_approval, snapshot_scene_revision
 from ndl.observe import current_observation_path, derive_worldstate, worldstate_path
 from ndl.repo import load_document, posix_rel, repo_root
-from ndl.resolve import is_scene_directory, read_prose, read_scene
+from ndl.resolve import canonical_prose_path, is_scene_directory, read_prose, read_scene
 from ndl.selection import load_current_selection
 from ndl.worldstate import resolve_state
 
@@ -295,7 +295,7 @@ def _restore_snapshots(snapshots: list[dict], scene_ids: list[str], *, root: Pat
             "scene.yaml": scene_dir / "scene.yaml",
             "beats.yaml": scene_dir / "beats.yaml",
             "heatmap.yaml": scene_dir / "heatmap.yaml",
-            "prose.md": scene_dir / "prose.md",
+            "prose.md": canonical_prose_path(scene_dir),
             "observation.yaml": scene_dir / "observation.yaml",
             "worldstate.yaml": scene_dir / "worldstate.yaml",
             "selection.yaml": scene_dir / "context" / "selection.yaml",

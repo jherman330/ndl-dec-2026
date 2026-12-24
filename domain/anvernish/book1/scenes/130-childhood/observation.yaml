@@ -4,7 +4,7 @@ work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/130-childhood
 status: approved
 scope: childhood
-prose_ref: domain/anvernish/book1/scenes/130-childhood/prose.md
+prose_ref: domain/anvernish/book1/scenes/130-childhood/prose/prose.md
 prose_hash: 495a042f160af5fad940fec66287d88b11123c639fa003fbfb769b9ea640e6e2
 prior_state:
   authoritative: true

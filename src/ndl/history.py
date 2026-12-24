@@ -8,7 +8,15 @@ from pathlib import Path
 import yaml
 
 from ndl.repo import load_document, posix_rel
-from ndl.resolve import prose_hash, prose_path, read_prose, read_scene
+from ndl.resolve import (
+    PROSE_REVISION_NAME,
+    prose_hash,
+    prose_path,
+    prose_revisions_dir,
+    read_prose,
+    read_scene,
+    scene_dir_from_prose,
+)
 
 
 def next_history_number(folder: Path, pattern: str) -> int:
@@ -18,18 +26,31 @@ def next_history_number(folder: Path, pattern: str) -> int:
     return len(existing) + 1
 
 
+def next_prose_revision_number(folder: Path) -> int:
+    highest = 0
+    if folder.is_dir():
+        for path in folder.glob("prose-v*.md"):
+            match = PROSE_REVISION_NAME.match(path.name)
+            if match:
+                highest = max(highest, int(match.group(1)))
+    return highest + 1
+
+
 def archive_prose(scene_id: str, *, root: Path) -> Path | None:
     current = prose_path(scene_id, root=root)
     if not current.is_file():
         return None
-    body = current.read_text(encoding="utf-8")
-    if not body.strip():
+    body = current.read_bytes()
+    if not body.decode("utf-8").strip():
         return None
-    folder = current.parent / "prose" / "history"
+    scene_dir = scene_dir_from_prose(current)
+    folder = prose_revisions_dir(scene_dir)
     folder.mkdir(parents=True, exist_ok=True)
-    number = next_history_number(folder, "*-prose.md")
-    destination = folder / f"{number:03d}-prose.md"
-    destination.write_text(body, encoding="utf-8")
+    number = next_prose_revision_number(folder)
+    destination = folder / f"prose-v{number}.md"
+    if destination.exists():
+        raise FileExistsError(f"refusing to overwrite prose revision {destination}")
+    destination.write_bytes(body)
     return destination
 
 
@@ -67,7 +88,7 @@ def snapshot_scene_revision(scene_id: str, *, root: Path, notes: str | None = No
         "scene": scene_dir / "scene.yaml",
         "beats": scene_dir / "beats.yaml",
         "heatmap": scene_dir / "heatmap.yaml",
-        "prose": scene_dir / "prose.md",
+        "prose": prose_path(scene_id, root=root),
         "observation": scene_dir / "observation.yaml",
         "worldstate": scene_dir / "worldstate.yaml",
         "selection": scene_dir / "context" / "selection.yaml",

@@ -19,7 +19,17 @@ from ndl.migrate_scene_layout import migrate_scene_layout
 from ndl.migrate_separation import migrate_repo
 from ndl.outline import build_outline
 from ndl.overlay import DEFAULT_GAP_THRESHOLD, write_overlay
-from ndl.prose import render_write_result, replace_scene_prose
+from ndl.prose import (
+    ProseError,
+    list_prose_revisions,
+    migrate_prose_layout,
+    promote_prose_revision,
+    render_promote_result,
+    render_revision_list,
+    render_write_result,
+    replace_scene_prose,
+    write_prose_candidate,
+)
 from ndl.repo import load_yaml, repo_root
 from ndl.resolve import ResolveError, prose_path, render_resolve
 from ndl.selection import SelectionError, store_selection
@@ -40,6 +50,11 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("migrate-separation", help="migrate scenes, beats, and spines to the separated contract")
     layout = sub.add_parser("migrate-scene-layout", help="move Anvernish Book One scenes into scene directories")
     layout.add_argument("--dry-run", action="store_true")
+    prose_layout = sub.add_parser(
+        "migrate-prose-layout",
+        help="move scene-centric prose into prose/prose.md and prose/revisions/",
+    )
+    prose_layout.add_argument("--dry-run", action="store_true")
     resolve = sub.add_parser("resolve", help="print the physical path for one logical artifact id")
     resolve.add_argument("--id", required=True)
 
@@ -138,6 +153,21 @@ def main(argv: list[str] | None = None) -> int:
     source = write_prose.add_mutually_exclusive_group(required=True)
     source.add_argument("--prose", type=Path, help="file containing only the new prose body")
     source.add_argument("--stdin", action="store_true", help="read the new prose body from stdin")
+    write_prose.add_argument(
+        "--candidate",
+        action="store_true",
+        help="store a non-canonical editorial candidate under prose/revisions/",
+    )
+
+    revisions = sub.add_parser("prose-revisions", help="list canonical prose and editorial revisions for one scene")
+    revisions.add_argument("--scene", required=True)
+
+    promote = sub.add_parser(
+        "promote-prose",
+        help="promote one editorial revision to canonical prose after archiving the current body",
+    )
+    promote.add_argument("--scene", required=True)
+    promote.add_argument("--revision", required=True, help="revision name such as prose-v2")
 
     span = sub.add_parser("span", help="print one source span to stdout")
     span.add_argument("--work", default="references/homeland")
@@ -182,6 +212,12 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.command == "migrate-scene-layout":
         print(migrate_scene_layout(dry_run=args.dry_run))
+        return 0
+    if args.command == "migrate-prose-layout":
+        try:
+            print(migrate_prose_layout(dry_run=args.dry_run))
+        except ProseError as exc:
+            raise SystemExit(str(exc)) from exc
         return 0
     if args.command == "resolve":
         try:
@@ -314,7 +350,27 @@ def main(argv: list[str] | None = None) -> int:
         if args.prose and args.prose.resolve() == destination.resolve():
             raise SystemExit("prose source must not be the destination prose file")
         prose = sys.stdin.read() if args.stdin else args.prose.read_text(encoding="utf-8")
-        sys.stdout.write(render_write_result(replace_scene_prose(args.scene, prose)))
+        try:
+            result = (
+                write_prose_candidate(args.scene, prose)
+                if args.candidate
+                else replace_scene_prose(args.scene, prose)
+            )
+        except (ProseError, ValueError, FileNotFoundError) as exc:
+            raise SystemExit(str(exc)) from exc
+        sys.stdout.write(render_write_result(result))
+        return 0
+    if args.command == "prose-revisions":
+        try:
+            sys.stdout.write(render_revision_list(list_prose_revisions(args.scene)))
+        except (ResolveError, FileNotFoundError) as exc:
+            raise SystemExit(str(exc)) from exc
+        return 0
+    if args.command == "promote-prose":
+        try:
+            sys.stdout.write(render_promote_result(promote_prose_revision(args.scene, args.revision)))
+        except (ProseError, ResolveError, FileNotFoundError) as exc:
+            raise SystemExit(str(exc)) from exc
         return 0
     if args.command == "span":
         _print_span(args.work, args.locator)

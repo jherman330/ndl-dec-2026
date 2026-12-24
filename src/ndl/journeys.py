@@ -629,6 +629,8 @@ def _artifact_paths(root: Path) -> list[Path]:
                     continue
                 if path.parent.name == "history" and path.parent.parent.name == "prose":
                     continue
+                if path.parent.name == "revisions" and path.parent.parent.name == "prose":
+                    continue
                 if "revisions" in path.parts and path.name != "manifest.yaml":
                     continue
                 found.append(path)

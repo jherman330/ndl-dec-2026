@@ -9,5 +9,5 @@ artifact_ids:
 - domain/anvernish/book1/worldstate/130-childhood
 hashes:
   prose: 495a042f160af5fad940fec66287d88b11123c639fa003fbfb769b9ea640e6e2
-  observation: 2b65ff5a61a2f3ceff87d1897891815ecfc68e09e7363b857a5e80627acf7115
-notes: Author approved the childhood observation after family-truth clarification. Objective family deaths are recorded separately from character knowledge and reader revelation.
+  observation: 63d6aac650c3c4fcb029af97b81186b7b91ac4ca15d7b01129976f81a6ead81d
+notes: Author approved the childhood observation after family-truth clarification. Objective family deaths are recorded separately from character knowledge and reader revelation. Observation content hash restamped after the canonical prose path moved; the approval decision is unchanged.

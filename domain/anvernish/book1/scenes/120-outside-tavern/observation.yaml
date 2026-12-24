@@ -4,7 +4,7 @@ work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/120-outside-tavern
 status: draft
 scope: book-present
-prose_ref: domain/anvernish/book1/scenes/120-outside-tavern/prose.md
+prose_ref: domain/anvernish/book1/scenes/120-outside-tavern/prose/prose.md
 prose_hash: 1c0515792b484d7224149b2d6db4d33a100d8ed21cb2eb01410a7467cfd00a00
 prior_state:
   authoritative: true

@@ -41,7 +41,7 @@ def load_schema(name: str) -> dict:
 
 def test_cold_open_scene_uses_separated_fields() -> None:
     meta = load_document(ROOT / "domain/anvernish/book1/scenes/000-cold-open/scene.yaml")
-    body = (ROOT / "domain/anvernish/book1/scenes/000-cold-open/prose.md").read_text(encoding="utf-8")
+    body = (ROOT / "domain/anvernish/book1/scenes/000-cold-open/prose/prose.md").read_text(encoding="utf-8")
     assert isinstance(meta, dict)
     assert "word_count" not in meta
     errors = list(Draft202012Validator(load_schema("scene.schema.json")).iter_errors(meta))
@@ -184,7 +184,7 @@ def test_write_prose_preserves_front_matter_and_hides_previous_body() -> None:
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
         scene_relative = "domain/anvernish/book1/scenes/000-cold-open/scene.yaml"
-        prose_relative = "domain/anvernish/book1/scenes/000-cold-open/prose.md"
+        prose_relative = "domain/anvernish/book1/scenes/000-cold-open/prose/prose.md"
         for relative in (scene_relative, prose_relative):
             source = ROOT / relative
             destination = root / relative

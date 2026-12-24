@@ -1,6 +1,6 @@
 ---
 name: write-scene
-description: Write prose for one original scene from the assembled creative brief. Use only when the author says the scene is ready and asks to generate or revise that scene's prose. Does not critique the prose or change the prescribed target.
+description: Write prose for one original scene from the assembled creative brief. Use only when the author says the scene is ready and asks to generate that scene's prose. Does not revise existing prose, critique the prose, or change the prescribed target.
 disable-model-invocation: true
 ---
 
@@ -20,10 +20,9 @@ The novelist receives only the assembled creative prompt. Creative invention is 
 
 ## Mode
 
-Fresh generation and revision are different.
+This skill is fresh generation. It writes the scene from the brief alone and excludes previous prose.
 
-- Fresh generation writes the scene from the brief alone. Use this when the author asks to generate or regenerate the prose.
-- Revision may use the current prose. Use this only when the author asks to revise existing prose.
+If generated prose already exists and the author asks to revise it, stop and name `revise-prose`. Full regeneration of existing prose requires explicit authorization, and even then this pass still excludes the previous body.
 
 ## Inputs
 
@@ -37,12 +36,6 @@ Fresh generation:
 python -m ndl brief --scene <scene-id>
 ```
 
-Revision:
-
-```text
-python -m ndl brief --scene <scene-id> --revision
-```
-
 Inspection, when the author wants provenance rather than the novelist prompt:
 
 ```text
@@ -51,9 +44,7 @@ python -m ndl brief --scene <scene-id> --inspect
 
 Read the creative prompt. Do not assemble context by opening the scene files yourself.
 
-On a fresh generation, do not open `scene.yaml` or `prose.md`. The brief already carries the card fields the prose needs, relevant fictional context, and it omits previous prose. Do not read archived or rejected prose.
-
-On a revision, previous prose may appear only because `--revision` put it in the brief. Still do not open `scene.yaml` or `prose.md`.
+On a fresh generation, do not open `scene.yaml` or `prose/prose.md`. The brief already carries the card fields the prose needs, relevant fictional context, and it omits previous prose. Do not read archived, candidate, or rejected prose.
 
 The brief includes fictional truth the reader is not yet meant to know. Do not reopen the whole canon. Do not open `references/homeland/`.
 
@@ -71,13 +62,13 @@ The novelist writes the complete scene. Narrative specifications are not an outl
 
 Keep every `author_requirements` sentence and every `required_text` line exact. Honor `reader_withhold` by not explicitly revealing those truths. Implication, omission, inference, and observable manifestation are allowed.
 
-Write the new prose to a temporary file that is not `prose.md`. Then persist it:
+Write the new prose to a temporary file that is not the canonical prose file. Then persist it:
 
 ```text
 python -m ndl write-prose --scene <scene-id> --prose <temp-file>
 ```
 
-That command writes only `prose.md`. It does not modify `scene.yaml` and does not print the previous prose. Do not open the scene files to paste the body or to check the result.
+That command writes only `prose/prose.md`. If canonical prose already exists, it archives that body under `prose/revisions/` before replacement. It does not modify `scene.yaml` and does not print the previous prose. Do not open the scene files to paste the body or to check the result.
 
 Do not change the prescribed heatmap. Leave `chapter_id` and `source_spans` omitted until a chapter outline exists and the prose is aligned. Do not invent paragraph ranges.
 
@@ -85,4 +76,4 @@ Newly invented details on the page are not approved canon. Do not write them int
 
 ## Done
 
-Write `domain/<world>/book1/scenes/<slug>/runs/<n>-write-scene-<slug>.yaml` with `next_action` naming the author review of the prose. Use the next unused book-wide run number. Record that the brief was assembled, whether the pass was fresh or revision, whether voice was loaded, whether previous prose was included, and whether the novelist received only the creative prompt. Validate. Stop. Do not call `critique-scene` in this pass. Show the author the prose. Do not reopen `prose.md` to quote it.
+Write `domain/<world>/book1/scenes/<slug>/runs/<n>-write-scene-<slug>.yaml` with `next_action` naming the author review of the prose. Use the next unused book-wide run number. Record that the brief was assembled, that the pass was fresh generation, whether voice was loaded, that previous prose was omitted, and whether the novelist received only the creative prompt. Validate. Stop. Do not call `critique-scene` in this pass. Show the author the prose. Do not reopen `prose/prose.md` to quote it.

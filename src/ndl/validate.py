@@ -13,6 +13,7 @@ from ndl.journeys import journey_errors
 from ndl.repo import load_document, repo_root
 from ndl.resolve import (
     discover_runs,
+    existing_canonical_prose,
     is_archive,
     is_scene_directory,
     logical_id,
@@ -835,6 +836,8 @@ def _artifact_paths(root: Path) -> list[Path]:
                     continue
                 if path.parent.name == "history" and path.parent.parent.name == "prose":
                     continue
+                if path.parent.name == "revisions" and path.parent.parent.name == "prose":
+                    continue
                 if "revisions" in path.parts and path.name != "manifest.yaml":
                     continue
                 found.append(path)
@@ -884,6 +887,13 @@ def _scene_directory_errors(scene_dir: Path, root: Path) -> list[str]:
         "worldstate.yaml",
         "observation.yaml",
     }
+    canonical = scene_dir / "prose" / "prose.md"
+    legacy = scene_dir / "prose.md"
+    if canonical.is_file() and legacy.is_file() and canonical.read_bytes() != legacy.read_bytes():
+        errors.append(f"{_rel(scene_dir, root)}: scene has two different canonical prose files")
+    prose_dir = scene_dir / "prose"
+    if prose_dir.is_dir():
+        errors.extend(_prose_directory_errors(prose_dir, root))
     for path in scene_dir.iterdir():
         if path.name in {"evaluations", "runs", "context", "observations", "prose", "revisions"} and path.is_dir():
             continue
@@ -893,13 +903,30 @@ def _scene_directory_errors(scene_dir: Path, root: Path) -> list[str]:
     return errors
 
 
+def _prose_directory_errors(prose_dir: Path, root: Path) -> list[str]:
+    errors: list[str] = []
+    for path in prose_dir.iterdir():
+        if path.name == "prose.md" and path.is_file():
+            continue
+        if path.name == "revisions" and path.is_dir():
+            for child in path.iterdir():
+                if child.is_file() and child.name.startswith("prose-v") and child.suffix == ".md":
+                    continue
+                errors.append(f"{_rel(child, root)}: unexpected path in prose revisions")
+            continue
+        if path.name == "history" and path.is_dir():
+            continue
+        errors.append(f"{_rel(path, root)}: unexpected path in prose directory")
+    return errors
+
+
 def _scene_centric_card_errors(label: str, path: Path, doc: dict) -> list[str]:
     errors: list[str] = []
     if "word_count" in doc:
         errors.append(f"{label}: scene-centric cards do not store word_count")
     if doc.get("status") == "approved":
-        prose = path.parent / "prose.md"
-        if not prose.is_file() or not prose.read_text(encoding="utf-8").strip():
+        prose = existing_canonical_prose(path.parent)
+        if prose is None or not prose.read_text(encoding="utf-8").strip():
             errors.append(f"{label}: approved scene-centric scene has no prose")
     return errors
 
@@ -907,8 +934,8 @@ def _scene_centric_card_errors(label: str, path: Path, doc: dict) -> list[str]:
 def _scene_centric_schema_doc(path: Path, doc: dict) -> dict:
     schema_doc = dict(doc)
     if doc.get("status") == "approved" and "word_count" not in schema_doc:
-        prose = path.parent / "prose.md"
-        if prose.is_file():
+        prose = existing_canonical_prose(path.parent)
+        if prose is not None and prose.is_file():
             schema_doc["word_count"] = prose_word_count(prose.read_text(encoding="utf-8"))
     return schema_doc
 

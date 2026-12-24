@@ -41,13 +41,13 @@ def _copy_live_continuity(root: Path) -> None:
         "domain/anvernish/book1/scenes/000-cold-open/scene.yaml",
         "domain/anvernish/book1/scenes/000-cold-open/beats.yaml",
         "domain/anvernish/book1/scenes/000-cold-open/heatmap.yaml",
-        "domain/anvernish/book1/scenes/000-cold-open/prose.md",
+        "domain/anvernish/book1/scenes/000-cold-open/prose/prose.md",
         "domain/anvernish/book1/scenes/000-cold-open/observation.yaml",
         "domain/anvernish/book1/scenes/000-cold-open/worldstate.yaml",
         "domain/anvernish/book1/scenes/100-ordinary-life/scene.yaml",
         "domain/anvernish/book1/scenes/100-ordinary-life/beats.yaml",
         "domain/anvernish/book1/scenes/100-ordinary-life/heatmap.yaml",
-        "domain/anvernish/book1/scenes/100-ordinary-life/prose.md",
+        "domain/anvernish/book1/scenes/100-ordinary-life/prose/prose.md",
         "domain/anvernish/book1/scenes/100-ordinary-life/observation.yaml",
         "domain/anvernish/book1/scenes/100-ordinary-life/worldstate.yaml",
     ):
@@ -186,7 +186,7 @@ def test_rejection_stale_history_and_resolution() -> None:
         assert len(history_after) == len(history_before) + 1
         current = load_document(root / "domain/anvernish/book1/scenes/100-ordinary-life/observation.yaml")
         assert current["status"] == "draft"
-        (root / "domain/anvernish/book1/scenes/100-ordinary-life/prose.md").write_text(
+        (root / "domain/anvernish/book1/scenes/100-ordinary-life/prose/prose.md").write_text(
             "The watch walks home.\n",
             encoding="utf-8",
         )
