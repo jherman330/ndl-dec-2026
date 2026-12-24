@@ -59,7 +59,235 @@ tracks:
     title: Fear of unassessable power
     delta: She treats Kaelin as a threat she cannot confidently assess or control.
     disclosure: No meeting during the temple journey. Observation location stays open.
+  - id: observes-protective-actions
+    title: Evidence contradicts her first assessment
+    delta: >-
+      Through credible observation or reports, Nysera sees indications
+      that Kaelin uses his abilities to protect other people rather than
+      seeking status or domination. This complicates her perception of
+      him as an unassessable threat, without making the threat imaginary.
+    before: Fear and suspicion dominate her assessment.
+    after: Acknowledges a distinction between his present intentions and his potential for harm.
+    disclosure: >-
+      She cannot know events she did not witness or learn from a
+      credible source. Do not insert an early meeting on the temple
+      journey. A single good action does not earn her trust.
   - id: cooperate-without-trust
     title: Cooperate without trust
     delta: She acknowledges his good actions and cooperates on aligned aims without trusting him.
     disclosure: Whether the meeting is the joining stays open. Full trust does not arrive.
+  - id: begrudging-respect
+    title: Respect grows through shared adversity
+    delta: >-
+      Working beside Kaelin and his companions exposes Nysera to their
+      competence, disagreements, care for others and willingness to
+      accept danger. She may acknowledge Kaelin's good judgment or
+      Kimmi's reliability, accept help and contribute her own skills
+      without ceasing to evaluate the risk of his expanding abilities.
+    before: Practical cooperation on aligned aims, without trust.
+    after: >-
+      A more nuanced assessment of the people she works with and
+      growing practical respect, still distinct from confidence in
+      Kaelin's future power.
+    disclosure: >-
+      Prefer small gestures, a deserved compliment, an accepted warning
+      or a moment of mutual reliance rather than a reconciliation
+      speech. Kimmi's directness and Nysera's guarded manner may
+      create friction; respect is not obligatory intimacy or friendship.
+      No romantic attraction to Kaelin or love triangle.
+  - id: chooses-shared-danger
+    title: Stands with the group by choice
+    delta: >-
+      As the danger becomes clear, Nysera willingly contributes to the
+      shared effort against Nhaleth because protecting ordinary people
+      and stopping the threat align with her own values as well as
+      her assignment. She chooses to be present in the face of
+      danger rather than behaving as a merely detached observer.
+    before: Cooperating with the group while monitoring Kaelin under Accord orders.
+    after: >-
+      Voluntary practical commitment to the shared objective, with
+      her independent judgment, loyalty to the Accord and unresolved
+      distrust of Kaelin intact.
+    disclosure: >-
+      Proposed culmination near the final confrontation. Her precise
+      battle role and whether a lasting friendship develops remain open.
+      She can believe Kaelin has acted well without believing his
+      potential is safe. Do not manufacture a break with the Accord
+      or make her indispensable to the established victory.
+- id: distance-mastery
+  title: Distance, precision and the hidden archer
+  kind: capability
+  participants:
+  - domain/anvernish/world/bios/nysera
+  milestones:
+  - id: established-hidden-hunter
+    title: The unseen hunter
+    delta: >-
+      The reader discovers an exceptionally observant, stealthy
+      infiltrator and skilled ranged combatant. Nysera notices
+      details others overlook, tracks her quarry and chooses her
+      position carefully. She is capable with her two long daggers
+      when brought to close quarters, but her preferred weapon and
+      identity are that of an archer.
+    before: Reader has not experienced her independent field work.
+    after: Established martial, observational and stealth baseline.
+    disclosure: >-
+      Reveal in early independent mission material; she is not
+      necessarily an assassin by profession. Exceptional eyesight
+      and observation are working character traits, not yet magical
+      vision powers. No extra magical discipline, enhanced vision
+      mechanics or wider sensory range is established.
+  - id: shimmer-revealed
+    title: Attacks miss where she appears to stand
+    delta: >-
+      Nysera demonstrates her established Distance shimmer when an
+      opponent attacks her apparent position and misses her actual body.
+      She exploits the misjudgment with positioning, her bow or two
+      long daggers as the circumstances require.
+    before: Reader has seen her mundane stealth and martial competence.
+    after: >-
+      Reader understands her unsettling ability to make targeting
+      unreliable, while the source and exact mechanics may remain
+      mysterious to an observer.
+    disclosure: >-
+      Shimmer is present at the start of Book One. It displaces
+      apparent position; it is not invisibility, a duplicate,
+      teleportation or physical invulnerability. This is a reader
+      revelation, not a sudden new capability. Her actual body can
+      still be hit; wide-area hazards and attacks on its real
+      position remain dangerous.
+  - id: charged-bow-revealed
+    title: The extraordinary shot
+    delta: >-
+      Her specialized bow can fire ordinary arrows, but also has a
+      limited ability to deliver exceptionally powerful charged shots.
+      Charging takes time and the opportunity is valuable; Nysera
+      chooses carefully when to use the greater shot rather than
+      defeating every opponent with a succession of magical arrows.
+    before: Reader knows her as a skilled archer.
+    after: >-
+      Reader understands the bow's unusual offensive potential and
+      the contrast between ordinary sustained archery and scarce,
+      devastating shots.
+    disclosure: >-
+      Existing weapon direction, not independent Power weaving.
+      Exact charge time, number of shots, effect, origin and name
+      remain open. Do not assign its first extraordinary shot to a
+      fixed scene or establish a universal damage threshold.
+  - id: first-blink
+    title: First true relocation
+    delta: >-
+      Nysera progresses beyond displacing her apparent position to
+      weaving a brief change of her real location. Initial blinks
+      cover only a few feet and require deliberate concentration
+      and a safe destination.
+    before: Established shimmer without reliable actual relocation.
+    after: >-
+      Initial short true blinks, with limited consistency, control
+      and range under pressure.
+    disclosure: >-
+      Early Book One progression after shimmer is established; the
+      exact first scene and timing remain open. A blink cannot
+      casually place her inside occupied solid matter. It is not a
+      portal usable by the group, a universal escape, or protection
+      against all attacks.
+  - id: combat-blink-integration
+    title: The mobile, precise combatant
+    delta: >-
+      Practice lets Nysera integrate actual short relocations with
+      archery, concealment, evasive movement and dagger work. She
+      can leave close combat, exploit an opening or reposition to
+      another firing angle, using the bow and Distance together
+      rather than treating relocation as a replacement for martial
+      skill. Her mobility and precision make her exceptionally
+      difficult to catch.
+    before: A ranged specialist with established shimmer and early short blinks.
+    after: >-
+      An effective combat-blink archer with a distinctive mobility,
+      positioning and precision advantage and limited charged bow shots.
+    disclosure: >-
+      Book One aspiration and proposed endpoint, not unlimited
+      teleportation. Fatigue reduces blink range, frequency and accuracy;
+      she remains vulnerable between relocations and cannot withstand
+      damage like Kimmi. Exact range and advanced applications remain
+      open. No full portals, group transport or long-distance portal
+      weaving in Book One; retain those as later-series possibilities.
+      Additional abilities, including magical vision, are not required
+      for this progression.
+- id: duty-and-independent-judgment
+  title: Accord duty, conscience and independent judgment
+  kind: internal
+  participants:
+  - domain/anvernish/world/bios/nysera
+  milestones:
+  - id: loyal-accord-agent
+    title: Duty to the Veiled Accord
+    delta: >-
+      Nysera's professional identity and purpose are grounded in her
+      allegiance to the Veiled Accord and its work to protect ordinary
+      people from dangerous weavers. Historical knowledge of
+      multi-weavers informs her caution; she prizes evidence,
+      preparation and control of risk.
+    before: Reader has not yet understood her service or motivations.
+    after: >-
+      Established institutional loyalty and personal conviction,
+      rather than mindless obedience or an appetite for violence.
+    disclosure: >-
+      Establish through her conduct and choices, not an explanation
+      of all Accord history. Rank, recruitment, personal background
+      and exact knowledge remain open.
+  - id: moral-boundary-revealed
+    title: Severity in service of conscience
+    delta: >-
+      Her independent early mission reveals that she has moral
+      boundaries. When confronted with people exploiting a vulnerable
+      person they intend to kill, she intervenes and fights severely
+      without taking pleasure in suffering. Her actions demonstrate
+      why she considers restoring order worthwhile.
+    before: A mysterious and potentially threatening Accord operative.
+    after: >-
+      Reader knows she has principles and actively exercises judgment
+      rather than killing for sport or merely carrying out orders.
+    disclosure: >-
+      Preserve the existing geographically separate mission. The
+      precise crime, identities and location are open. No new
+      atrocity or predetermined personal history needed. A small
+      act of care or decision can reveal her humanity as effectively
+      as a speech.
+  - id: doctrine-meets-evidence
+    title: Institutional caution meets individual evidence
+    delta: >-
+      Her assignment to monitor Kaelin challenges her ability to
+      assess the threat as his capabilities change rapidly. She
+      confronts the practical difference between the Accord's
+      historical warnings and the choices of the individual in
+      front of her, while retaining the validity of her concern.
+    before: Confident in her framework for assessing ordinary risks.
+    after: >-
+      Growing recognition that neither assumptions about danger nor
+      evidence of good intentions alone can settle this particular
+      judgment.
+    disclosure: >-
+      Recurring conversations can engage duty, accountability,
+      safeguards and uncertainty. Kaelin and Kimmi can disagree
+      without Nysera becoming an unreasonable antagonist. Do not
+      invent a specific Accord doctrine, ultimatum or defection.
+  - id: loyal-independent-judgment
+    title: Independent judgment within continuing duty
+    delta: >-
+      Through observation, shared danger and her report to the Accord,
+      Nysera becomes more willing to distinguish observed facts from
+      unresolved risk. She reports honestly, continues to weigh the
+      evidence for herself, and helps the group when their objectives
+      serve her chosen duty to protect others.
+    before: Her assignment and risk assessment largely define her relationship with the group.
+    after: >-
+      Continues to serve the Accord while taking ownership of her
+      own moral and practical judgments, neither blindly trusting
+      Kaelin nor condemning him for his potential alone.
+    disclosure: >-
+      Book One does not require conflict with orders, renunciation
+      of the Accord or a complete resolution of her general distrust.
+      Show her own priorities, dry observations and possible warmth
+      as well as professional severity. Long-term institutional
+      allegiance and personal relationships remain open.
