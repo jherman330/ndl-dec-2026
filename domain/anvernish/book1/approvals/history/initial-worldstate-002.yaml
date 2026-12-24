@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/history/initial-worldstate-002
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-22T21:39:45+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/worldstate/initial
+hashes:
+  worldstate: 4591c6dcd651a7ff7fefc85aea6639f50fca6d3f62a7a8dbaeb3d6d182ed4724
+notes: Initial worldstate approved.
+historical: true
+revision: 2

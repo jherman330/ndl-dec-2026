@@ -13,6 +13,10 @@ facts:
     confidence: observed
     stance: fact
     true_in: childhood
+  - statement: Kimmi is eighteen years old.
+    confidence: observed
+    stance: fact
+    true_in: youth
   - statement: Kimmi is twenty at the beginning of Book One.
     confidence: observed
     stance: fact

@@ -3,7 +3,7 @@ type: world-state
 work: domain/anvernish/book1/work
 kind: initial
 status: approved
-notes: 'Initial worldstate for primordial, childhood, and book-present. Conditions are drawn from established biographies, world files, scene cards, and book direction. Persistent geography, institutional description, and unresolved questions remain in their existing knowledge artifacts. Future developments are not recorded as current conditions. An empty scope would mean that no initial conditions had been recorded, not that nothing exists. The childhood scope is the baseline before the childhood attack.
+notes: 'Initial worldstate for primordial, childhood, youth, and book-present. Conditions are drawn from established biographies, world files, scene cards, and book direction. Persistent geography, institutional description, and unresolved questions remain in their existing knowledge artifacts. Future developments are not recorded as current conditions. An empty scope would mean that no initial conditions had been recorded, not that nothing exists. The childhood scope is the baseline before the childhood attack. The youth scope is the baseline two years before book-present, after the childhood attack.
 
   '
 uncertainties:
@@ -23,6 +23,9 @@ uncertainties:
 - Childhood appearance beyond the locked ages is not separately established.
 - Whether Kimmi's later extraordinary adult strength is already present at age eight is not established beyond her being unusually physically capable for her age.
 - Kaelin's childhood weave-sight and Time first manifest during the attack. They are not current conditions at the start of the childhood scope.
+- Whether Kimmi or Kaelin has already joined the watch at the youth scope is open.
+- Youth appearance beyond the locked ages is not separately established.
+- Kimmi's youth strength is recorded from the youth flashback card. Whether that strength already includes the later book-present durability and healing baseline is open.
 scopes:
 - id: primordial
   label: Primordial cold open
@@ -417,3 +420,82 @@ scopes:
     - domain/anvernish/book1/scenes/130-childhood
     - domain/anvernish/world/geography
     - docs/decisions/0038-childhood-place-and-varkesh.md
+- id: youth
+  label: Youth flashback, two years before book-present
+  notes: 'Conditions at the start of the youth scope, two years before Book One''s present-day narrative. Kimmi is eighteen and Kaelin is twenty-two. Both have survived the childhood attack and live in their community. Book-present ranks, adult watch roles, and later magical developments are not current conditions in this scope.
+
+    '
+  entries:
+  - subject: domain/anvernish/world/bios/kimmi
+    dimension: identity
+    key: age
+    fact: Kimmi is eighteen years old.
+    presence: known
+    duration: enduring
+    sources:
+    - domain/anvernish/book1/scenes/145-youth-flashback
+    - domain/anvernish/world/bios/kimmi
+  - subject: domain/anvernish/world/bios/kaelin
+    dimension: identity
+    key: age
+    fact: Kaelin is twenty-two years old.
+    presence: known
+    duration: enduring
+    sources:
+    - domain/anvernish/book1/scenes/145-youth-flashback
+    - domain/anvernish/world/bios/kaelin
+  - subject: domain/anvernish/world/bios/kimmi
+    dimension: location
+    key: home
+    fact: Kimmi and Kaelin live in their community in the vicinity of Highmere. The childhood settlement name is not established.
+    presence: known
+    duration: enduring
+    sources:
+    - domain/anvernish/book1/scenes/145-youth-flashback
+    - domain/anvernish/world/geography
+  - subject: domain/anvernish/world/bios/kimmi
+    dimension: relationship
+    key: kaelin-youth
+    fact: Kimmi and Kaelin already know each other from growing up together after the childhood attack.
+    presence: known
+    duration: enduring
+    sources:
+    - domain/anvernish/book1/scenes/145-youth-flashback
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/kaelin
+  - subject: domain/anvernish/world/bios/kimmi
+    dimension: family
+    key: living
+    fact: Kimmi's and Kaelin's families were killed in the childhood Varkesh attack. This is objective fictional truth. The youth flashback does not need to restate it to the reader.
+    presence: known
+    duration: enduring
+    sources:
+    - domain/anvernish/book1/scenes/130-childhood
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/kaelin
+  - subject: domain/anvernish/world/bios/kimmi
+    dimension: capabilities
+    key: youth-strength
+    fact: Kimmi already has extraordinary physical strength.
+    presence: known
+    duration: enduring
+    sources:
+    - domain/anvernish/book1/scenes/145-youth-flashback
+  - subject: domain/anvernish/world/bios/kaelin
+    dimension: capabilities
+    key: weave-sight
+    fact: Kaelin's weave-sight first manifested during the childhood attack. Practical adult mastery is not a youth-scope condition.
+    presence: known
+    duration: enduring
+    sources:
+    - domain/anvernish/book1/scenes/130-childhood
+    - domain/anvernish/world/bios/kaelin
+  - subject: domain/anvernish/world/bios/kaelin
+    dimension: capabilities
+    key: time
+    fact: Kaelin's Time first opened during the childhood attack. Practical combat Time is not a youth-scope condition.
+    presence: known
+    duration: enduring
+    sources:
+    - domain/anvernish/book1/scenes/130-childhood
+    - domain/anvernish/world/bios/kaelin

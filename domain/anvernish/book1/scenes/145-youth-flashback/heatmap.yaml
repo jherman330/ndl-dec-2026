@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/145-youth-flashback
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/145-youth-flashback
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    rationale: Brief social interlude with a lively rhythm.
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: action_intensity
+    value: 2
+    rationale: Playful physical activity, no combat.
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: dramatic_tension
+    value: 2
+    rationale: Light uncertainty about romantic response.
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: emotional_intensity
+    value: 5
+    rationale: Warmth and affectionate frustration.
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: character_development
+    value: 5
+    rationale: Establish enduring interests and attraction.
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: character_revelation
+    value: 8
+    rationale: Reveal independent happiness and romantic interest.
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: worldbuilding
+    value: 4
+    rationale: Everyday community life.
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 2
+    rationale: Leave his awareness ambiguous.
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: stakes
+    value: 2
+    rationale: Personal and low stakes.
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: humor_and_levity
+    value: 8
+    rationale: Friends and playful exasperation.
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: narrative_progression
+    value: 5
+    rationale: Deepen the relationship before the panther.
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 3
+    rationale: Existing unusual strength.
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: intimacy
+    value: 6
+    rationale: Familiar affection and private attraction.
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: discovery
+    value: 5
+    rationale: Reveal a happier period of shared history.
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
