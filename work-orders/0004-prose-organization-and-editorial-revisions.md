@@ -1,7 +1,7 @@
 # NDL-004 — Prose Organization and Editorial Revisions
 
 Status: proposed
-Priority: medium
+Priority: P0 — next engineering task before completing Act I
 Classification: NDL authoring workflow enhancement
 
 ## Objective
@@ -86,6 +86,37 @@ Document the standardized scene structure, canonical versus editorial prose, rev
 | AC-11 | Automated tests cover migration, path resolution, revision preservation, canonical isolation and restoration. |
 | AC-12 | No unrelated prose, narrative content or creative decisions are modified. |
 | AC-13 | No new test failures relative to the established baseline. |
+
+## Dedicated revise-prose skill
+
+Fresh generation and editorial revision are distinct skills. Fresh generation continues to exclude existing prose. The new `revise-prose` skill treats selected existing prose as a valued manuscript and primary input, alongside current scene card, beats, heatmap, scene-specific journey intent, filtered bios/world/magic context, temporal worldstate, literary voice and the author's editorial objective. Reuse existing context assembly; inspect the actual generation skill before implementation.
+
+Support narrative alignment, journey integration, continuity correction, emotional enrichment, literary refinement, pacing/compression and character/magical identity. Accept natural-language requests or changed NDL specifications.
+
+### Revision procedure
+
+1. Resolve the editorial objective and any passages or qualities the author wants preserved. Separate requested changes from unrelated improvements.
+2. Assemble scoped context and the selected baseline prose. Identify meaningful specification changes where historical inputs are available; exclude unnecessary future knowledge.
+3. Analyze gaps: already satisfied, partial, missing, contradicted or no longer applicable. Identify effective passages to preserve. A new beat or tag does not automatically require new text.
+4. Choose the least disruptive coherent intervention: no change, surgical correction, local enrichment, passage restructuring or substantial revision. Full regeneration requires explicit authorization.
+5. Produce a separate candidate, preserving effective dialogue, characterization, imagery, voice, emotional texture, humor, rhythm, worldbuilding and structure. Prefer enriching existing interactions to disconnected insertions. Avoid gratuitous paraphrasing; allow local restructuring for organic integration.
+6. Compare candidate against original and objective: intent fulfillment, literary strengths, organic integration, character consistency, continuity, reader knowledge and unintended changes. Report improvements, regressions and material assumptions concisely.
+7. Allow author comparison, acceptance, rejection or further revision. Only authorized promotion changes canonical prose; archive the previous version and reconcile observations, approvals and derived worldstate through existing mechanisms. Identify downstream impacts without automatically regenerating scenes.
+
+Keep literary judgment in the skill, not Python. Reuse existing commands and context/lifecycle mechanisms; add code only for genuine storage, retrieval, promotion, validation or context gaps.
+
+### Additional acceptance criteria
+
+| ID | Acceptance criterion |
+|---|---|
+| AC-14 | Dedicated revise-prose skill with scoped context reuse and selected baseline prose input. |
+| AC-15 | Gap analysis covers current scene intent, beats, heatmap and applicable journey tags; already satisfied requirements need no edits. |
+| AC-16 | Revision preserves effective unaffected prose and integrates missing intent organically. |
+| AC-17 | Comparative literary evaluation identifies fulfillment, preservation, regressions and material assumptions without automated scoring infrastructure. |
+| AC-18 | Author can compare, accept, reject or iterate candidates; canonical continuity changes only through authorized promotion and existing reconciliation. |
+| AC-19 | Fresh generation continues to exclude previous prose. |
+| AC-20 | Skill supports narrative alignment, emotional enrichment, continuity correction, literary refinement and compression. |
+| AC-21 | Live pilot on Road to Stonehollow after journey-driven specification updates demonstrates preservation, emotional integration, candidate isolation, comparison and continuity handling on authorized promotion. |
 
 ## Out of scope
 
