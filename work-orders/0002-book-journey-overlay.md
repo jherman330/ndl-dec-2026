@@ -71,6 +71,8 @@ Deviations:
 
 SHA: `83141a0c47e4bd0fad04d2dd328a4a9c17930568`
 
+Selection refresh: `6433bb3bd85477aaba1f0d5e0d0c6ea4dec858d6`
+
 ## Definition of done
 
 Commit the implementation and report the generated report location, test evidence, and any residual UI limitations. Record the SHA here. Stop after delivering the usable overlay. NDL-002.5 (creative journey design) is a separate author-led gate, and NDL-003 must not proceed until the author accepts that design and explicitly authorizes composition. Do not populate the complete Anvernish journeys as part of NDL-002.
