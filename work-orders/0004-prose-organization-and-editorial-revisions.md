@@ -1,6 +1,6 @@
 # NDL-004 — Prose Organization and Editorial Revisions
 
-Status: in_progress
+Status: completed
 
 Authorization: 24 December 2026. The author instructed implementation of NDL-004, including the dedicated revise-prose skill and all applicable acceptance criteria. The live Road to Stonehollow pilot remains deferred until journey-driven narrative requirements for that scene are integrated. Deferred ROADMAP observation enhancements are out of this run.
 Priority: P0 — next engineering task before completing Act I
@@ -136,7 +136,7 @@ Do not mark NDL-004 complete until acceptance criteria have been evaluated.
 
 ## Implementation record
 
-Engineering pass: 24 December 2026. Status remains `in_progress` because AC-21, the live Road to Stonehollow pilot, is deferred until journey-driven specification updates for that scene.
+Engineering pass: 24 December 2026. Live pilot completed the same day after the author authorized the Road to Stonehollow specification updates, candidate review, promotion, and observation approval.
 
 Migrated canonical prose, without content changes:
 
@@ -176,10 +176,19 @@ Checks:
 Acceptance:
 
 - AC-01 through AC-20: met for this engineering pass.
-- AC-21: not run. Deferred by author instruction until Road to Stonehollow journey requirements are integrated.
+- AC-21: met by the live Road to Stonehollow pilot.
+
+Live pilot:
+
+- Journey-driven specification updates were applied to the road scene card, existing beats, ease question, and act tag. The heatmap was left unchanged. The compartmentalized-attraction tag remained texture, not a delta.
+- `revise-prose` used the current selection and `python -m ndl brief --scene ... --revision`. Canonical prose was the baseline. The candidate was stored as `prose/revisions/prose-v1.md` without changing canonical prose.
+- The author reviewed the candidate, authorized promotion of `prose-v1`, and approved the promoted page.
+- Promotion archived the previous canonical body as `prose/revisions/prose-v2.md`. Canonical hash is `a1673094fd463185320cdb6afc79bffd37e581cab3463d5ce418e1e18aeacad0`. The archived original remains `165590186d271ff21edbc23172095b064336df1d56004c7cc4a45071c22846d3`.
+- A draft observation was stored, reviewed against the approved page, and approved. Derived worldstate followed that observation. Downstream context selections were restamped. Downstream prose was not revised.
+- The journey tag alignment is now `existing`. Childhood prose hash remains `495a042f160af5fad940fec66287d88b11123c639fa003fbfb769b9ea640e6e2`.
 
 Deviations and remaining risk:
 
 - Legacy scene-root `prose.md` remains readable so older fixtures continue to resolve. New writes use `prose/prose.md`.
-- Live manuscript revision was not performed.
 - Deferred ROADMAP observation enhancements were not implemented.
+- NDL-002.5 remains proposed. This pilot did not approve every proposed journey.

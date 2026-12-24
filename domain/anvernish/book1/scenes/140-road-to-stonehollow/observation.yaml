@@ -2,7 +2,7 @@ id: domain/anvernish/book1/observations/140-road-to-stonehollow
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
-status: draft
+status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/prose.md
 prose_hash: a1673094fd463185320cdb6afc79bffd37e581cab3463d5ce418e1e18aeacad0

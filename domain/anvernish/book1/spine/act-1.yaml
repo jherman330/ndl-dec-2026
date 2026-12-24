@@ -58,13 +58,13 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
   plan_id: act1-road-to-stonehollow
-  note: Existing banter, civilian assistance and watch competence establish shared duty, personal lives and the leads' easy partnership. Adult attraction exists and is kept compartmentalized inside that ease. Texture only. Alignment remains planned until a later prose revision carries it. Private conversation and weave-sight stay optional and are not required by this pilot.
+  note: Existing banter, civilian assistance and watch competence establish shared duty, personal lives and the leads' easy partnership. Adult attraction exists and is kept compartmentalized inside that ease. Texture only. The approved road page now carries that texture. Private conversation and weave-sight stay optional and are not required by this pilot.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/compartmentalized-attraction
     role: texture
     status: accepted
-    alignment: planned
-    note: Author-accepted planning intent for this road-scene pilot. Texture, not a delta.
+    alignment: existing
+    note: Realized as texture on the approved road page. Not a delta.
 - order: 6
   title: Childhood
   status: written

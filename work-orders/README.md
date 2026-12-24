@@ -20,7 +20,7 @@ A work order is a repository-native handoff from the author/designer to the impl
 | [NDL-002 — Book-wide journey overlay](0002-book-journey-overlay.md) | completed | NDL-001 / Cursor |
 | [NDL-002.5 — Creative journey design](0002.5-creative-journey-design.md) | proposed | NDL-001/002; author-led, assisted by AI |
 | [NDL-003 — Narrative composition and authoring integration](0003-journey-authoring-pilot.md) | proposed; gated | NDL-001/002 and explicit author approval of 002.5 / Cursor with author review |
-| [NDL-004 — Prose organization and editorial revisions](0004-prose-organization-and-editorial-revisions.md) | in_progress; engineering done, live pilot deferred | None / Cursor |
+| [NDL-004 — Prose organization and editorial revisions](0004-prose-organization-and-editorial-revisions.md) | completed | None / Cursor |
 
 Status in each order is authoritative; this table is a navigation aid.
 
