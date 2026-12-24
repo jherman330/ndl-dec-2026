@@ -69,7 +69,7 @@ Deviations:
 - Did not map author milestones, author journeys, or start NDL-002.5 or NDL-003.
 - Did not alter prose, approvals, worldstate, or the Homeland corpus.
 
-SHA: recorded after commit.
+SHA: `83141a0c47e4bd0fad04d2dd328a4a9c17930568`
 
 ## Definition of done
 
