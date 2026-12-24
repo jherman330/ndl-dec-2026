@@ -1,6 +1,7 @@
 # NDL-002 — Book-wide journey overlay
 
-Status: proposed  
+Status: completed  
+Authorization: 2026-12-24. The author asked to get latest, then move on to the next work order, same process: plan, check the plan, etc. NDL-001 is completed. That instruction authorizes NDL-002.  
 Depends on: NDL-001 passing acceptance  
 Requested: 2026-12-23
 
@@ -21,14 +22,54 @@ The view answers "where does this journey move?", "what does this scene accompli
 
 ## Acceptance criteria
 
-- [ ] One documented CLI command opens a valid self-contained HTML file in a browser with the complete Book One scene plan and currently defined tracks. Generated output can be rebuilt from repository data.
-- [ ] Main spine rows align across lanes; a single scene shows multiple nodes and a single track shows multiple scenes. A node or scene exposes linked details; filter behavior is correct; unplaced milestone list is visible.
-- [ ] Distinguishable milestone/delta, reinforcement and texture markers; beat link details when available, no fictional beat targets. A scene-level tag remains visible when no beat has been written.
-- [ ] Reordering a scene in an act updates the generated report without changing the journey identity or its intended milestone order. An unlinked planned scene works, a linked full card displays its authoritative fields.
-- [ ] No duplicate counting of alternate rift placement or archived/replaced cards. Written vs proposed distinction survives.
-- [ ] Read-only generation does not write back to source artifacts. No new source data is invented by rendering.
-- [ ] Add fixture tests for ordering, projections, filters/data, safe escaping, non-ASCII characters, and unplaced milestones. Run existing tests and validation. Visually inspect final output for all four acts, horizontal scrolling and readable labels; report browser/manual checks and screenshots or path if practical.
-- [ ] Provide the author with the launch/build command and a short note about how to change placements using the canonical source data. No requirement for visual drag/drop write-back in this work order.
+- [x] One documented CLI command opens a valid self-contained HTML file in a browser with the complete Book One scene plan and currently defined tracks. Generated output can be rebuilt from repository data.
+- [x] Main spine rows align across lanes; a single scene shows multiple nodes and a single track shows multiple scenes. A node or scene exposes linked details; filter behavior is correct; unplaced milestone list is visible.
+- [x] Distinguishable milestone/delta, reinforcement and texture markers; beat link details when available, no fictional beat targets. A scene-level tag remains visible when no beat has been written.
+- [x] Reordering a scene in an act updates the generated report without changing the journey identity or its intended milestone order. An unlinked planned scene works, a linked full card displays its authoritative fields.
+- [x] No duplicate counting of alternate rift placement or archived/replaced cards. Written vs proposed distinction survives.
+- [x] Read-only generation does not write back to source artifacts. No new source data is invented by rendering.
+- [x] Add fixture tests for ordering, projections, filters/data, safe escaping, non-ASCII characters, and unplaced milestones. Run existing tests and validation. Visually inspect final output for all four acts, horizontal scrolling and readable labels; report browser/manual checks and screenshots or path if practical.
+- [x] Provide the author with the launch/build command and a short note about how to change placements using the canonical source data. No requirement for visual drag/drop write-back in this work order.
+
+## Implementation record
+
+Completed: 2026-12-24
+
+References:
+- `src/ndl/overlay.py`, `src/ndl/cli.py`, `src/ndl/journeys.py`
+- `tests/architecture/test_overlay.py`, `tests/architecture/test_journeys.py`
+- `docs/journeys.md`, `AGENTS.md`
+- Generated live report (not committed): `journey-overlay.html`
+
+Launch:
+```text
+python -m ndl journey-overlay --work domain/anvernish/book1/work --out journey-overlay.html
+```
+Change placements by editing canonical act `journey_tags` and `plan_id` rows, then rebuild. No drag-and-drop write-back.
+
+Checks:
+- `python -m ndl validate`: 2 errors, unchanged from baseline (`prose-v1.md` unexpected path; missing YAML front matter). Left in place.
+- `python -m pytest -q tests/architecture/test_journeys.py tests/architecture/test_overlay.py`: 21 passed.
+- `python -m pytest -q`: 11 failed, 102 passed. After reconciling the two stale Kaelin-track assertions, the remaining failures are the 8 `validate_repo(ROOT) == []` leftovers from `prose-v1.md`, the 2 observation status `approved` vs expected `draft` checks, and 1 stale live context-selection freshness check in `tests/architecture/test_temporal_projection.py`. That selection hash mismatch is from later author spine/arc commits, not from overlay generation.
+- Childhood prose hash remains `495a042f160af5fad940fec66287d88b11123c639fa003fbfb769b9ea640e6e2`.
+- Live overlay: 39 primary scenes, 1 alternative, 15 tracks, 90 unplaced milestones, 3 tagged scenes. No mock placements were added.
+
+Visual inspection:
+- Served `journey-overlay.html` locally and opened it in a browser.
+- All four acts, 39 scene columns, sticky row labels, horizontal scroll, readable scene titles, filters, unplaced list, alternative rift, and diagnostics were present.
+- Selected the panther delta node: scene-level tag, planned alignment, unplaced vitality milestones.
+- Selected the mine-fight reinforce node: linked card path, existing alignment, real beat action.
+- Selected Childhood: authoritative linked literary fields.
+- Subject filter `kimmi` left 3 lanes; written-status filter hid proposed columns.
+
+Deviations:
+- Optional `--json` and `--gap-threshold` were added.
+- Projection rows now include `act_label` so the overlay can group acts without a second source.
+- Live Book One still has only the three NDL-001 pilot tags. Fixture tests cover multi-tag scenes and multi-scene tracks.
+- Did not map author milestones, author journeys, or start NDL-002.5 or NDL-003.
+- Did not alter prose, approvals, worldstate, or the Homeland corpus.
+
+SHA: recorded after commit.
 
 ## Definition of done
 

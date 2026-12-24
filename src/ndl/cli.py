@@ -18,6 +18,7 @@ from ndl.observe import ObservationError, assemble_observe_brief, render_observe
 from ndl.migrate_scene_layout import migrate_scene_layout
 from ndl.migrate_separation import migrate_repo
 from ndl.outline import build_outline
+from ndl.overlay import DEFAULT_GAP_THRESHOLD, write_overlay
 from ndl.prose import render_write_result, replace_scene_prose
 from ndl.repo import load_yaml, repo_root
 from ndl.resolve import ResolveError, prose_path, render_resolve
@@ -141,6 +142,20 @@ def main(argv: list[str] | None = None) -> int:
     span = sub.add_parser("span", help="print one source span to stdout")
     span.add_argument("--work", default="references/homeland")
     span.add_argument("--locator", required=True)
+
+    overlay = sub.add_parser(
+        "journey-overlay",
+        help="write a read-only book-wide journey overlay from the journey projection",
+    )
+    overlay.add_argument("--work", default="domain/anvernish/book1/work")
+    overlay.add_argument("--out", type=Path, help="write HTML or JSON to this path; otherwise print to stdout")
+    overlay.add_argument("--json", action="store_true", help="emit the overlay model as JSON instead of HTML")
+    overlay.add_argument(
+        "--gap-threshold",
+        type=int,
+        default=DEFAULT_GAP_THRESHOLD,
+        help="plain scene-interval count used to flag possible long gaps",
+    )
 
     args = parser.parse_args(argv)
     if args.command == "outline":
@@ -303,6 +318,19 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.command == "span":
         _print_span(args.work, args.locator)
+        return 0
+    if args.command == "journey-overlay":
+        text = write_overlay(
+            args.work,
+            out=args.out,
+            json_output=args.json,
+            root=repo_root(),
+            gap_threshold=args.gap_threshold,
+        )
+        if args.out is None:
+            sys.stdout.write(text)
+        else:
+            print(args.out)
         return 0
     return 2
 

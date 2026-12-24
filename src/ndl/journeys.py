@@ -238,6 +238,7 @@ def _project_plan_row(
         "plan_id": row.get("plan_id"),
         "act_id": act_id,
         "act_order": act.get("order"),
+        "act_label": act.get("label"),
         "order": row.get("order"),
         "title": row.get("title"),
         "status": row.get("status"),

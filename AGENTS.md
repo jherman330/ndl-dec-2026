@@ -41,6 +41,7 @@ python -m ndl approve --id domain/anvernish/book1/scenes/100-ordinary-life --rev
 python -m ndl approve --id domain/anvernish/book1/observations/100-ordinary-life --reviewer author
 python -m ndl enrich --scene domain/anvernish/book1/scenes/100-ordinary-life --accept <item-id> --reviewer author
 python -m ndl supersede --scene domain/anvernish/book1/scenes/100-ordinary-life --preview
+python -m ndl journey-overlay --work domain/anvernish/book1/work --out journey-overlay.html
 ```
 
 `outline` and `index` are generated. `span` prints one source range to the terminal. Do not save that print into the repo. Do not redirect it into a tracked file.

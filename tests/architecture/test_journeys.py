@@ -264,7 +264,7 @@ def _base_repo(root: Path, *, with_tracks: bool = True, with_scene: bool = False
 
 
 def test_legacy_arc_and_act_schemas_still_accept_old_records() -> None:
-    arc = load_document(ROOT / "domain/anvernish/book1/spine/kaelin-arc.yaml")
+    arc = _legacy_arc()
     act = {
         "id": "domain/demo/book1/spine/act-1",
         "type": "act",
@@ -279,6 +279,9 @@ def test_legacy_arc_and_act_schemas_still_accept_old_records() -> None:
     assert list(Draft202012Validator(load_schema("arc.schema.json")).iter_errors(arc)) == []
     assert "tracks" not in arc
     assert list(Draft202012Validator(load_schema("act.schema.json")).iter_errors(act)) == []
+    live_kaelin = load_document(ROOT / "domain/anvernish/book1/spine/kaelin-arc.yaml")
+    assert list(Draft202012Validator(load_schema("arc.schema.json")).iter_errors(live_kaelin)) == []
+    assert live_kaelin.get("tracks")
 
 
 def test_zero_and_multiple_tracks_are_valid() -> None:
@@ -597,7 +600,8 @@ def test_live_pilot_projection_and_legacy_arcs() -> None:
     nysera = load_document(ROOT / "domain/anvernish/book1/spine/nysera-arc.yaml")
     assert nysera["scenes"][4]["title"] == "The meeting"
     kaelin = load_document(ROOT / "domain/anvernish/book1/spine/kaelin-arc.yaml")
-    assert "tracks" not in kaelin
+    assert kaelin.get("tracks")
+    assert any(track["id"] == "protection-and-responsibility" for track in kaelin["tracks"])
     live_errors = validate_repo(ROOT)
     assert live_errors == BASELINE_VALIDATE
     assert scene_prose_hash(CHILDHOOD, root=ROOT) == CHILDHOOD_HASH

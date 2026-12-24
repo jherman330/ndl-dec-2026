@@ -42,4 +42,16 @@ Read book order from act lists, not from arc order, filenames, or scene numbers.
 
 ## Projection
 
-`ndl.journeys.project_journeys(work_id)` returns a read-only JSON-compatible view: primary plan rows, alternatives, tracks, milestones, tags, optional beat targets, unmapped milestones, untagged scenes, and diagnostics. NDL-002 owns any HTML overlay. Proposed or accepted tags are not observations and not approved facts.
+`ndl.journeys.project_journeys(work_id)` returns a read-only JSON-compatible view: primary plan rows, alternatives, tracks, milestones, tags, optional beat targets, unmapped milestones, untagged scenes, and diagnostics. Proposed or accepted tags are not observations and not approved facts.
+
+## Overlay
+
+Build a self-contained HTML report from that projection:
+
+```text
+python -m ndl journey-overlay --work domain/anvernish/book1/work --out journey-overlay.html
+```
+
+Open the HTML file in a browser. Omit `--out` to print HTML to stdout. Add `--json` to emit the overlay model instead. `--gap-threshold` sets the plain scene-interval count used to flag possible long gaps.
+
+The report is derivative. Change placements by editing canonical act `journey_tags` and `plan_id` rows, then rebuild. There is no drag-and-drop write-back. Generated overlay files are not canon.
