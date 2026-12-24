@@ -1,4 +1,4 @@
-input_hash: b347025ac198741f9073e4ec0c62522564f621aa3fa59eab1c7fa63274ac658d
+input_hash: 683ad8789d6841938a148821753fa32dba3cc090d1f60e65494beca2b4a108ca
 inventory_includes: []
 requested_sources: []
 selected:
@@ -527,24 +527,6 @@ selected:
 - source_id: domain/anvernish/book1/scenes/110-tavern
   section_id: preceding-events
   rationale: Earlier assignment circumstances. Stonehollow trouble and take-four.
-- source_id: domain/anvernish/book1/observations/120-outside-tavern
-  section_id: events
-  rationale: Approved outside-tavern events.
-- source_id: domain/anvernish/book1/observations/120-outside-tavern
-  section_id: immediate
-  rationale: Approved scene-boundary circumstances at departure.
-- source_id: domain/anvernish/book1/observations/120-outside-tavern
-  section_id: temporary
-  rationale: Approved temporary conditions at departure.
-- source_id: domain/anvernish/book1/observations/120-outside-tavern
-  section_id: unresolved
-  rationale: Messenger gave no number. Arrival conditions stay unspecified.
-- source_id: domain/anvernish/book1/observations/120-outside-tavern
-  section_id: intentions
-  rationale: Kimmi and Kaelin know the messenger gave no number.
-- source_id: domain/anvernish/book1/observations/110-tavern
-  section_id: new-details
-  rationale: Still-relevant tavern detail from the recounted Varkesh fight.
 - source_id: domain/anvernish/book1/worldstate/resolved
   section_id: kimmi
   rationale: Approved current conditions for Kimmi at the start of this scene.
@@ -680,28 +662,24 @@ projection:
 - kind: preceding
   text: The previous book-present scene ends outside the tavern at night. Kimmi, Kaelin, Brenna, Garrick, and Torven are mounted. The page has named Kaelin and Brenna. Garrick and Torven remain unnamed to the reader. Kimmi ordered that anyone coming from the outpost be heard out. Kaelin said he would take the other side of the road. Neither heard the messenger give a number. Kimmi is carrying another soldier large shield and a heavy pack, the big lad kit, and has a sound shield. The five drew up at the mouth of the yard, Kimmi and Kaelin shoulder to shoulder, facing the dark, leaving for Stonehollow. The page still called the destination the outpost. These are preceding circumstances, not mandatory beats.
   sources:
-  - source_id: domain/anvernish/book1/observations/120-outside-tavern
-    section_id: events
-  - source_id: domain/anvernish/book1/observations/120-outside-tavern
-    section_id: immediate
-  - source_id: domain/anvernish/book1/worldstate/resolved
-    section_id: kimmi
   - source_id: domain/anvernish/book1/scenes/120-outside-tavern
     section_id: preceding-events
+  - source_id: domain/anvernish/book1/worldstate/resolved
+    section_id: kimmi
 - kind: scene
-  text: This scene puts the five on the road from Highmere toward Stonehollow. It world-builds through landscape, infrastructure, inhabitants, and ordinary work. It establishes Garrick, Brenna, and Torven as distinct people, shows Kimmi as a field commander, and lets Kaelin exercise independent judgment. Familiarity and humor are allowed. The assignment remains serious. During a necessary rest, Kimmi and Kaelin sit shoulder to shoulder. That understated moment hooks into the existing childhood flashback. Do not narrate the childhood events here. Do not regenerate or rewrite the childhood prose.
+  text: This scene puts the five on the road from Highmere toward Stonehollow. It world-builds through landscape, infrastructure, inhabitants, and ordinary work. It establishes Garrick, Brenna, and Torven as distinct people, shows Kimmi as a field commander, and lets Kaelin exercise independent judgment. Familiarity and humor are allowed. The assignment remains serious. The party is traveling toward a deteriorating outpost and does not yet know that children are trapped. During a necessary rest, Kimmi and Kaelin sit shoulder to shoulder. That understated moment hooks into the existing childhood flashback. Do not narrate the childhood events here. Do not regenerate or rewrite the childhood prose.
   sources:
   - source_id: domain/anvernish/book1/spine
     section_id: point-6
   - source_id: domain/anvernish/book1/questions/what-will-the-soldiers-find-when-they-arrive
     section_id: question
 - kind: constraint
-  text: Withhold the underlying cause of the disturbances. Creatures from the wood are hitting Stonehollow. The later locked revelation is that the cage is failing. Do not invent or reveal that cause here. Withhold the true nature and extent of Kimmi latent abilities, future magical developments, and explicit resolution of Kimmi and Kaelin romantic feelings. How many attackers or survivors wait at Stonehollow is not established. The party later fights inside the mine; this scene does not arrive there. Do not name a king. Do not treat Stoneford or other intermediate settlements as required. Preserve the existing childhood prose without modification.
+  text: Withhold the underlying cause of the disturbances. Withhold that children are trapped in the Stonehollow mine. Creatures from the wood are hitting Stonehollow. The later locked revelation is that the cage is failing. Do not invent or reveal that cause here. Withhold the true nature and extent of Kimmi latent abilities, future magical developments, and explicit resolution of Kimmi and Kaelin romantic feelings. How many attackers or survivors wait at Stonehollow is not established. The party later fights inside the mine; this scene does not arrive there. Do not name a king. Do not treat Stoneford or other intermediate settlements as required. Preserve the existing childhood prose without modification.
   sources:
   - source_id: domain/anvernish/book1/questions/what-has-driven-the-creatures-toward-stonehollow
     section_id: question
-  - source_id: domain/anvernish/book1/observations/120-outside-tavern
-    section_id: unresolved
+  - source_id: domain/anvernish/book1/scenes/120-outside-tavern
+    section_id: preceding-events
   - source_id: domain/anvernish/world/geography
     section_id: 20-open
   - source_id: domain/anvernish/book1/spine
@@ -725,12 +703,12 @@ contradictions:
 - Kimmi biography says she is Vitality. The same biography also says she does not start the book as a weaver who understands Vitality. Treat opening portrayal from the opening facts.
 - Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings.
 temporal_limitations:
-- Approved initial worldstate and the approved outside-tavern observation supply current book-present conditions at the start of this scene.
+- Approved initial worldstate supplies last authoritative book-present conditions. The revised tavern and outside-tavern observations are draft and are not authoritative continuity.
 - Childhood facts are author knowledge for the hook. They are not current road events.
 - Kimmi and Kaelin biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later panther, temple, staff, choosing, and last-battle events are omitted.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
-notes: Selection for fresh road-to-Stonehollow generation. Childhood prose remains the existing 130 scene.
+notes: Refreshed after the Stonehollow continuity correction. Road prose unchanged. Trapped children remain withheld.
 scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
 work: domain/anvernish/book1/work
 type: context-selection

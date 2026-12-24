@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/runs/81-observe-scene-110-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/110-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/110-tavern
+  - domain/anvernish/book1/observations/100-ordinary-life
+  - domain/anvernish/world/geography
+outputs:
+  - domain/anvernish/book1/observations/110-tavern
+  - domain/anvernish/book1/worldstate/110-tavern
+prompt: Observation after the approved Stonehollow continuity correction. The briefing now reports a deteriorating outpost and missing people. It does not establish trapped children. Previous observation archived. Enrichment was not accepted. Observation left draft.
+next_action: Author review of the revised tavern observation. Do not approve until the author asks.

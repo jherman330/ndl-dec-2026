@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/runs/79-specify-scene-170-stonehollow-mine-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+outputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+prompt: Author-approved continuity correction. The mine scene continues from the investigation discovery that Renn and the children are in imminent danger. Existing mine prose is unchanged. Heatmap unchanged.
+next_action: Leave the existing mine prose unchanged.

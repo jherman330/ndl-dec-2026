@@ -1,4 +1,4 @@
-input_hash: 262904974b6385331c6d8262def1e393c7eaee9622f7c9e7cbea0b4a82ec3399
+input_hash: 2c805d2625becff6784621375db9067bbbddf8f2ab179b5d169a3cefb6aa4a18
 inventory_includes: []
 requested_sources: []
 selected:
@@ -509,9 +509,6 @@ selected:
 - source_id: domain/anvernish/book1/scenes/110-tavern
   section_id: preceding-events
   rationale: Assignment origin. Messenger trouble at Stonehollow.
-- source_id: domain/anvernish/book1/observations/120-outside-tavern
-  section_id: unresolved
-  rationale: Messenger gave no number. Arrival conditions stay unspecified.
 - source_id: domain/anvernish/book1/worldstate/resolved
   section_id: kimmi
   rationale: Approved current conditions for Kimmi. Resolution is incomplete after unobserved 140 and 150.
@@ -650,12 +647,10 @@ projection:
     section_id: preceding-events
   - source_id: domain/anvernish/book1/scenes/120-outside-tavern
     section_id: preceding-events
-  - source_id: domain/anvernish/book1/observations/120-outside-tavern
-    section_id: unresolved
   - source_id: domain/anvernish/book1/worldstate/resolved
     section_id: kimmi
 - kind: scene
-  text: Enter Stonehollow and investigate. Reveal human consequences of the disturbances. Obtain actionable information without resolving every outstanding question. Account for previously established reports and civilian concerns where relevant. Reveal a situation that makes entering the mine necessary and urgent, with credible consequences of delay. Kimmi assesses the information and chooses a course. The party proceeds toward or across the mine threshold with a clear immediate objective. Keep the scene concise. Do not resolve the underground threat. The party later fights inside the mine; that fight is not this scene.
+  text: Enter Stonehollow and investigate. Reveal human consequences of the disturbances. Obtain actionable information without resolving every outstanding question. Account for previously established reports and civilian concerns where relevant. This is the first discovery that children are trapped. Reveal that situation so entering the mine is necessary and urgent, with credible consequences of delay. Kimmi assesses the information and chooses a course. The party proceeds toward or across the mine threshold with a clear immediate objective. Keep the scene concise. Do not resolve the underground threat. The party later fights inside the mine; that fight is not this scene.
   sources:
   - source_id: domain/anvernish/book1/spine
     section_id: point-7
@@ -672,8 +667,8 @@ projection:
     section_id: question
   - source_id: domain/anvernish/book1/questions/can-the-soldiers-protect-those-still-in-danger
     section_id: question
-  - source_id: domain/anvernish/book1/observations/120-outside-tavern
-    section_id: unresolved
+  - source_id: domain/anvernish/book1/scenes/120-outside-tavern
+    section_id: preceding-events
   - source_id: domain/anvernish/book1/spine
     section_id: point-7
 unresolved_questions:
@@ -694,12 +689,12 @@ contradictions:
 - Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings.
 - The 160 assignment continues from the approach and asks to account for previously established civilian concerns. Road and approach prose remain draft, and no approved observation exists for 140 or 150.
 temporal_limitations:
-- Approved initial worldstate and the approved outside-tavern observation supply last authoritative book-present conditions. No approved observation exists for 140-road-to-stonehollow or 150-stonehollow-approach.
+- Approved initial worldstate supplies last authoritative book-present conditions. The revised tavern and outside-tavern observations are draft and are not authoritative continuity. No approved observation exists for 140-road-to-stonehollow or 150-stonehollow-approach.
 - Kimmi and Kaelin biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later panther, temple, staff, choosing, and last-battle events are omitted.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this investigation does not need.
-notes: Selection for fresh Stonehollow-investigation generation. Road and approach prose remain draft.
+notes: Refreshed after the Stonehollow continuity correction. Investigation prose unchanged. Trapped children are first discovered here.
 scene_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
 work: domain/anvernish/book1/work
 type: context-selection

@@ -78,13 +78,9 @@ Kimmi met the rider as he stumbled on the step down. She steadied him by the elb
 
 “What did you see?” she asked.
 
-“I took it at the relay. The man who brought it south said they’d come out of the wood two nights running. First night they got the sheep. Second night they were at the houses.” He wet his lips. “He said he could hear people on the other side of the door and they couldn’t lift the bar for them.”
+“I took it at the relay. The man who brought it south said they’d come out of the wood two nights running. First night they got the sheep. Second night they were at the houses.” He wet his lips. “He said people were still missing from the houses, and nobody knew what was still standing.”
 
-“Which door?”
-
-“The storehouse. That’s where they’d put the children.”
-
-“Is there water inside?”
+“How many of the watch are left?”
 
 The rider looked at her blankly.
 
@@ -96,7 +92,7 @@ Kimmi pulled the commander’s chair around for him. He sat stiffly, both hands 
 
 Her commander folded the dispatch along its old crease. “Get to the outpost. Find out what’s still standing and hold it if you can. Take four.”
 
-“You,” Kimmi said to Brenna. “And you two at the dice.” One had already reached down for his sword belt. The other stood with a heel on each of his cloak tails. “A sound shield apiece. Fill every skin you can carry. We won’t stop for water until we know what’s ahead of us.”
+“You,” Kimmi said to Brenna. “And you two at the dice.” One had already reached down for his sword belt. The other stood with a heel on each of his cloak tails. “A sound shield apiece. Fill every skin you can carry. We leave as soon as we’re mounted.”
 
 The woman bit through her thread and drew the glove on.
 

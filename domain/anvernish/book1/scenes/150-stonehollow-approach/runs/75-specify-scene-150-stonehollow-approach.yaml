@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/runs/75-specify-scene-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+outputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+prompt: Author-approved continuity correction. The approach still withholds the later discovery that children are trapped in the mine. Existing approach prose is unchanged.
+next_action: Capture the matching approach beats. Do not revise approach prose.

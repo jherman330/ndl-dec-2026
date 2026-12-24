@@ -1,0 +1,16 @@
+id: domain/anvernish/book1/runs/80-write-scene-110-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: write-scene
+target: domain/anvernish/book1/scenes/110-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/110-tavern
+  - domain/anvernish/book1/beats/110-tavern
+  - domain/anvernish/book1/heatmaps/110-tavern
+  - domain/anvernish/voice
+  - domain/anvernish/book1/scenes/110-tavern/context/selection
+outputs:
+  - domain/anvernish/book1/scenes/110-tavern
+prompt: Revision brief assembled from a current context selection. Voice loaded. Previous prose included by --revision. Scene card and prose.md not opened for generation. Novelist received only the creative prompt. Surgical continuity correction only. Previous prose archived by write-prose. A Cursor writing call still inherited runtime context.
+next_action: Author review of the revised tavern prose. Do not evaluate until the author asks.

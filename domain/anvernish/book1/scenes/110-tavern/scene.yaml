@@ -26,6 +26,12 @@ literary_intent: >
   arrives. Establish the instinctive awareness and readiness
   shared by Kimmi and Kaelin without explaining their relationship.
 
+  The tavern briefing establishes a deteriorating outpost
+  situation: repeated attacks from the wood, missing or
+  unaccounted-for people, and uncertainty about what is still
+  standing. It does not establish that children are currently
+  trapped.
+
   Transition naturally from ordinary military life into the
   inciting assignment that begins the central adventure.
 
@@ -41,6 +47,8 @@ reader_learning:
   - The soldiers have lives, personalities and relationships beyond
     their military assignments.
   - Kimmi names Brenna for the assignment.
+  - The outpost report describes a deteriorating situation, not a
+    known rescue of trapped children.
 
 reader_wonder:
   - Who is the quiet, fair-haired soldier seated apart from the celebration?
@@ -54,6 +62,7 @@ reader_withhold:
   - The identity of the fourth soldier Kimmi intends to take.
   - The names of Garrick, Torven, and Commander Aldric Venn.
   - The underlying cause of the dangerous incursion.
+  - That children will later be found trapped in the Stonehollow mine.
 
 beats_id: domain/anvernish/book1/beats/110-tavern
 
@@ -69,11 +78,13 @@ summary: >
   has arrived ahead of the others and quietly enjoys a drink.
   Kimmi names Brenna. Garrick and Torven are the two men at the dice.
 
-  A messenger arrives with news of a dangerous incursion at an
-  outpost. Kimmi immediately becomes focused and professional.
-  Aldric Venn orders her to take four soldiers. She selects Brenna,
-  Garrick, and Torven and departs, leaving the identity of the
-  fourth unresolved to the reader.
+  A messenger arrives with news of a deteriorating situation at an
+  outpost: repeated attacks from the wood, missing people, and
+  uncertainty about what is still standing. The briefing does not
+  establish that children are currently trapped. Kimmi immediately
+  becomes focused and professional. Aldric Venn orders her to take
+  four soldiers. She selects Brenna, Garrick, and Torven and departs,
+  leaving the identity of the fourth unresolved to the reader.
 
 transition: >
   Move from the warmth and exuberance of the tavern into the

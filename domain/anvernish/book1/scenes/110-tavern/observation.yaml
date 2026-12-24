@@ -2,10 +2,10 @@ id: domain/anvernish/book1/observations/110-tavern
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/110-tavern
-status: approved
+status: draft
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/110-tavern/prose.md
-prose_hash: 8dd8078a3a2d5b90d3c9bb0e20df4efae441889d4a7dc28181960ca522461d1b
+prose_hash: c5b7a30fb56c90c865843108a74a0e75738a05407e43636d2da68f04f4b381d1
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -50,12 +50,12 @@ events:
   - excerpt: he turned the nick in the rim away from his lip, as he did every time.
     basis: explicit
 - id: dispatch-arrives
-  summary: A rider brings a dispatch. Creatures came out of the wood two nights running; children were put in a storehouse.
+  summary: A rider brings a dispatch. Creatures came out of the wood two nights running; people are still missing from the houses, and nobody knows what is still standing.
   basis: explicit
   evidence:
   - excerpt: they’d come out of the wood two nights running.
     basis: explicit
-  - excerpt: The storehouse. That’s where they’d put the children.
+  - excerpt: people were still missing from the houses, and nobody knew what was still standing.
     basis: explicit
 - id: take-four-name-three
   summary: Commander Aldric Venn orders Kimmi to Stonehollow and to take four. She names Brenna and the two men at the dice, Garrick and Torven. The page names Brenna and does not name Garrick, Torven, or Aldric Venn.
@@ -187,13 +187,13 @@ new_facts:
 character_knowledge:
 - id: kimmi-knows-dispatch
   character: domain/anvernish/world/bios/kimmi
-  claim: Kimmi knows the relay report that creatures came out of the wood two nights running and that children were put in a storehouse.
+  claim: Kimmi knows the relay report that creatures came out of the wood two nights running, that people were still missing from the houses, and that nobody knew what was still standing.
   stance: knowledge
   basis: explicit
   evidence:
   - excerpt: What did you see?
     basis: explicit
-  - excerpt: The storehouse. That’s where they’d put the children.
+  - excerpt: people were still missing from the houses, and nobody knew what was still standing.
     basis: explicit
 - id: kimmi-remembers-varkesh
   character: domain/anvernish/world/bios/kimmi
@@ -211,7 +211,7 @@ reader_revelations:
   - excerpt: Somebody started a song about the moon coming out over the ditch.
     basis: explicit
 - id: assignment-to-outpost
-  statement: The reader learns the watch is being sent to an outpost after attacks from the wood. The page names Brenna and does not name Stonehollow, Aldric Venn, Garrick, Torven, or Kaelin.
+  statement: The reader learns the watch is being sent to an outpost after attacks from the wood, with people still missing and uncertainty about what is still standing. The page names Brenna and does not name Stonehollow, Aldric Venn, Garrick, Torven, or Kaelin. The report does not establish that children are trapped.
   basis: explicit
   evidence:
   - excerpt: Get to the outpost. Find out what’s still standing and hold it if you can.
@@ -332,6 +332,6 @@ enrichment:
     evidence:
     - excerpt: the two of them came through the door together to a roar that shook dust out of the rafters.
       basis: inferred
-notes: Draft observation for author review. Commander Aldric Venn assigns the Stonehollow mission. The three Kimmi names are Brenna, Garrick, and Torven. The fourth is Kaelin. The page names Brenna and does not name Aldric Venn, Garrick, Torven, or Kaelin. Garrick and Kaelin both have fair hair. Dice-table positions are not distinguished. Borrowed kit, storehouse water, and the messenger’s identity may remain unspecified unless they become narratively consequential. No enrichment is accepted.
+notes: Draft observation for author review after the approved Stonehollow continuity correction. Commander Aldric Venn assigns the Stonehollow mission. The three Kimmi names are Brenna, Garrick, and Torven. The fourth is Kaelin. The page names Brenna and does not name Aldric Venn, Garrick, Torven, or Kaelin. Garrick and Kaelin both have fair hair. Dice-table positions are not distinguished. The briefing reports a deteriorating outpost and does not establish trapped children. Borrowed kit and the messenger’s identity may remain unspecified unless they become narratively consequential. No enrichment is accepted.
 freshness: current
-revision: 4
+revision: 5

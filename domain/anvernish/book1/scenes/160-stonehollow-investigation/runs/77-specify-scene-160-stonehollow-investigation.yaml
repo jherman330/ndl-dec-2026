@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/runs/77-specify-scene-160-stonehollow-investigation
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/160-stonehollow-investigation
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/160-stonehollow-investigation
+outputs:
+  - domain/anvernish/book1/scenes/160-stonehollow-investigation
+prompt: Author-approved continuity correction. The trapped children are first discovered during the Stonehollow investigation. Existing investigation prose is unchanged. Heatmap unchanged.
+next_action: Capture the matching investigation beats. Do not revise investigation prose.

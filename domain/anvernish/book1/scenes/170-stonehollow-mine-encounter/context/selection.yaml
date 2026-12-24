@@ -1,4 +1,4 @@
-input_hash: 7e4b9d750cb94bc5ff8c7b418cf52972773ed2fd651fa823c14cc77d4b4c6787
+input_hash: 4e1e39b2ff19901ef4db4733d4fb7c6a2cf42f6d9804e5a205cea8c7177e5d55
 inventory_includes: []
 requested_sources: []
 selected:
@@ -566,9 +566,6 @@ selected:
 - source_id: domain/anvernish/book1/scenes/110-tavern
   section_id: preceding-events
   rationale: Assignment origin. Messenger trouble at Stonehollow.
-- source_id: domain/anvernish/book1/observations/120-outside-tavern
-  section_id: unresolved
-  rationale: Messenger gave no number. Arrival conditions stay unspecified.
 - source_id: domain/anvernish/book1/worldstate/resolved
   section_id: kimmi
   rationale: Approved current conditions for Kimmi. Resolution is incomplete after unobserved 140, 150, and 160.
@@ -762,8 +759,6 @@ projection:
     section_id: preceding-events
   - source_id: domain/anvernish/book1/scenes/120-outside-tavern
     section_id: preceding-events
-  - source_id: domain/anvernish/book1/observations/120-outside-tavern
-    section_id: unresolved
   - source_id: domain/anvernish/book1/worldstate/resolved
     section_id: kimmi
   - source_id: domain/anvernish/book1/questions/can-the-soldiers-reach-and-protect-renn-and-the-children
@@ -820,12 +815,12 @@ contradictions:
 - The 170 assignment continues from the investigation and names Renn, the children, the tally room, and Dain. Investigation prose remains draft, and no approved observation exists for 140, 150, or 160.
 - Worldstate records that Kimmi inner weave is not yet awakened. The biography places awakening of that inner weave at the later panther encounter. This scene asks Kaelin to perceive a fleeting intricate internal weave during her extraordinary exertion. Preserve the distinction. Do not silently resolve whether a visible internal pattern now is the later awakened weave, latent Vitality, or another open relationship.
 temporal_limitations:
-- Approved initial worldstate and the approved outside-tavern observation supply last authoritative book-present conditions. No approved observation exists for 140-road-to-stonehollow, 150-stonehollow-approach, or 160-stonehollow-investigation.
+- Approved initial worldstate supplies last authoritative book-present conditions. The revised tavern and outside-tavern observations are draft and are not authoritative continuity. No approved observation exists for 140-road-to-stonehollow, 150-stonehollow-approach, or 160-stonehollow-investigation.
 - Kimmi and Kaelin biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later panther, temple, staff, choosing, and last-battle events are omitted.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this mine encounter does not need.
-notes: Selection for fresh Stonehollow-mine-encounter generation after the threadweaving card, beats, and heatmap revision. Investigation, road, and approach prose remain draft.
+notes: Refreshed after the Stonehollow continuity correction. Mine prose unchanged. Rescue continues from the investigation discovery.
 scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
 work: domain/anvernish/book1/work
 type: context-selection

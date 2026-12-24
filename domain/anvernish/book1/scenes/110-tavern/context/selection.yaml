@@ -1,4 +1,4 @@
-input_hash: 33c93682bb860c4cb3c86c69259b6e14aa445e1ccb1bcbc32fab866b7a788008
+input_hash: c0fab6403de7d6ce77de3e8933aacc2cf017da12d0a341b65c59588463c292b9
 inventory_includes: []
 requested_sources: []
 selected:
@@ -744,7 +744,7 @@ unresolved_questions:
 - How common magic is in daily work is open.
 - No king is locked.
 - Varkesh appearance details, weapons, and culture stay open.
-- What has happened at the outpost remains a reader question. The scene materials do not lock the report's details beyond a dangerous incursion requiring a military response.
+- 'What has happened at the outpost remains a reader question. The approved correction establishes a deteriorating outpost report: repeated attacks, missing people, and uncertainty about what is still standing. The briefing does not establish that children are currently trapped.'
 - The particular work of the opening patrol is not locked on the preceding scene card.
 - Garrick, Torven, and Commander Aldric Venn remain unnamed to the reader in this scene.
 contradictions:
@@ -756,7 +756,7 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Kimmi's and Kaelin's biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
 - Geography mixes persistent places with later Book One destinations. This scene stays in Highmere.
-notes: Refreshed after supporting-cast canon, Brenna naming, approved ordinary-life continuity, and initial worldstate reapproval.
+notes: Refreshed after the author-approved Stonehollow continuity correction. Selected sources unchanged. The tavern briefing now establishes a deteriorating outpost situation and does not establish currently trapped children.
 scene_id: domain/anvernish/book1/scenes/110-tavern
 work: domain/anvernish/book1/work
 type: context-selection

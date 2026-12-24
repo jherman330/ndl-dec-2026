@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/runs/72-capture-beats-110-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/beats/110-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/110-tavern
+outputs:
+  - domain/anvernish/book1/beats/110-tavern
+prompt: Author-approved continuity correction. The messenger report establishes a deteriorating outpost situation and does not establish currently trapped children.
+next_action: Revise the existing tavern prose surgically. Do not regenerate the scene.

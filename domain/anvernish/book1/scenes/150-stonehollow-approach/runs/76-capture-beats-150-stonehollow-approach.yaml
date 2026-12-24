@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/runs/76-capture-beats-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/beats/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+outputs:
+  - domain/anvernish/book1/beats/150-stonehollow-approach
+prompt: Author-approved continuity correction. Resume-journey beat records that the party still does not know children are trapped.
+next_action: Leave the existing approach prose unchanged.

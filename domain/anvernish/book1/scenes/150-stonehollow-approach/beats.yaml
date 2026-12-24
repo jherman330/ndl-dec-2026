@@ -29,7 +29,8 @@ beats:
 
       Preserve continuity with the conditions and
       commitments established during the preceding
-      journey scene.
+      journey scene. The party still does not know that
+      children are trapped.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/150-stonehollow-approach#3

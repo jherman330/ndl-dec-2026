@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/runs/71-specify-scene-110-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/110-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/110-tavern
+outputs:
+  - domain/anvernish/book1/scenes/110-tavern
+prompt: Author-approved continuity correction. The tavern briefing establishes a deteriorating outpost situation and does not establish that children are currently trapped. Heatmap unchanged.
+next_action: Capture the matching tavern beats, then revise the existing tavern prose surgically.

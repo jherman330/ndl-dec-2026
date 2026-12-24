@@ -2,7 +2,7 @@ id: domain/anvernish/book1/observations/120-outside-tavern
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/120-outside-tavern
-status: approved
+status: draft
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/120-outside-tavern/prose.md
 prose_hash: 1c0515792b484d7224149b2d6db4d33a100d8ed21cb2eb01410a7467cfd00a00
@@ -10,7 +10,7 @@ prior_state:
   authoritative: true
   initial_baseline: approved
   complete: true
-  include_draft: false
+  include_draft: true
   as_of: domain/anvernish/book1/scenes/110-tavern
 events:
 - id: three-come-out
@@ -262,6 +262,6 @@ enrichment:
     - excerpt: Brenna put a boot up on the trough
       basis: inferred
   proposed_canon: []
-notes: Draft observation for author review. The destination is Stonehollow. The page does not name it. The departing party is Kimmi, Kaelin, Garrick, Brenna, and Torven. The page names Kaelin and Brenna. Garrick and Torven remain unnamed. Kaelin is the fair-haired soldier from the tavern. Garrick is the fair-haired soldier who caught Kimmi’s belt in ordinary life. Both men have fair hair. The page’s “three men” line is preserved for later manuscript review and is not treated as a naming-pass correction. Borrowed kit, messenger identity, and the remaining watch may stay unspecified unless they become narratively consequential. No enrichment is accepted.
+notes: Draft observation for author review after the tavern continuity correction. Prior tavern observation is draft and was inspected with include-draft. The outside-tavern page is unchanged. The destination is Stonehollow. The page does not name it. The departing party is Kimmi, Kaelin, Garrick, Brenna, and Torven. The page names Kaelin and Brenna. Garrick and Torven remain unnamed. No enrichment is accepted.
 freshness: current
-revision: 4
+revision: 5

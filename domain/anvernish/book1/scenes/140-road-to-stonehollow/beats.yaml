@@ -12,7 +12,9 @@ beats:
       The five soldiers leave Highmere behind and begin
       their journey toward Stonehollow. Establish the
       practical reality of mounted travel and the
-      assignment's urgency.
+      assignment's urgency. They are riding toward a
+      deteriorating outpost. They do not yet know that
+      children are trapped.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/140-road-to-stonehollow#2

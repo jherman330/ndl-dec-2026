@@ -19,7 +19,8 @@ literary_intent: >
   under uncertain conditions.
 
   Establish a compelling and credible reason for the
-  soldiers to enter the mine.
+  soldiers to enter the mine. The trapped children are
+  first discovered during this investigation.
 
   Keep the scene relatively concise and purposeful.
   Favor narrative momentum over extended exposition.
@@ -36,6 +37,8 @@ reader_learning:
     danger and acting under pressure.
   - Entering the mine serves a necessary purpose
     rather than mere curiosity.
+  - The trapped children are first discovered during
+    this investigation.
 
 reader_wonder:
   - question_id: domain/anvernish/book1/questions/what-awaits-the-soldiers-inside-the-mine
@@ -67,10 +70,10 @@ summary: >
   Previously established civilian concerns and
   commitments receive appropriate attention.
 
-  The investigation reveals circumstances requiring
-  prompt action underground. Kimmi assesses the situation,
-  determines a course of action, and leads the party
-  toward the mine.
+  The investigation reveals that children are trapped
+  underground with Renn. This is the first discovery of
+  that danger. Kimmi assesses the situation, determines
+  a course of action, and leads the party toward the mine.
 
 transition: >
   Lead directly into the mine encounter with a clear

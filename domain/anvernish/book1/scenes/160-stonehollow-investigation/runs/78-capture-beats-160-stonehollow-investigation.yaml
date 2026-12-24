@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/runs/78-capture-beats-160-stonehollow-investigation
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/beats/160-stonehollow-investigation
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/160-stonehollow-investigation
+outputs:
+  - domain/anvernish/book1/beats/160-stonehollow-investigation
+prompt: Author-approved continuity correction. The reveal beat records the first discovery that children are trapped with Renn.
+next_action: Leave the existing investigation prose unchanged.

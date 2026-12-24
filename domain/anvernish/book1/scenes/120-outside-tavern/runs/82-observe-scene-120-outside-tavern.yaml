@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/82-observe-scene-120-outside-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/120-outside-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+  - domain/anvernish/book1/observations/110-tavern
+outputs:
+  - domain/anvernish/book1/observations/120-outside-tavern
+  - domain/anvernish/book1/worldstate/120-outside-tavern
+prompt: Reconciliation after the tavern observation returned to draft. Outside-tavern prose is unchanged. Prior state inspected with include-draft. Observation left draft. Enrichment was not accepted.
+next_action: Author review of the outside-tavern observation after the tavern correction. Do not approve until the author asks.

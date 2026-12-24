@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/runs/73-specify-scene-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+outputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+prompt: Author-approved continuity correction. The road scene travels toward a deteriorating outpost. The party does not yet know that children are trapped. Existing road prose is unchanged.
+next_action: Capture the matching road beats. Do not revise road prose.
