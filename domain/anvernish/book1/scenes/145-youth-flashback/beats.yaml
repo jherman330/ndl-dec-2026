@@ -1,0 +1,45 @@
+id: domain/anvernish/book1/beats/145-youth-flashback
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/145-youth-flashback
+status: draft
+beats:
+  - id: domain/anvernish/book1/beats/145-youth-flashback#1
+    order: 1
+    beat_type: setup
+    action: >-
+      Establish Kimmi enjoying a communal gathering with her friends; show happiness and independent interests.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/145-youth-flashback#2
+    order: 2
+    beat_type: other
+    beat_type_label: character moment
+    action: >-
+      Demonstrate her existing extraordinary strength through a playful activity, not a new magical unlock.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/145-youth-flashback#3
+    order: 3
+    beat_type: arrival
+    action: >-
+      Kaelin joins the group; their familiar humor and ease emerge naturally.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/145-youth-flashback#4
+    order: 4
+    beat_type: other
+    beat_type_label: character moment
+    action: >-
+      Kimmi flirts lightly and privately notices something attractive about him, such as his broad shoulders. Leave the exact gesture and language to the novelist.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/145-youth-flashback#5
+    order: 5
+    beat_type: other
+    beat_type_label: character moment
+    action: >-
+      Kaelin leaves for another communal activity without responding as she hoped. Do not establish whether he understood.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/145-youth-flashback#6
+    order: 6
+    beat_type: payoff
+    action: >-
+      Her friends recognize her crush and share her amused exasperation. End warmly, without jealousy or humiliation.
+    flexibility: required
