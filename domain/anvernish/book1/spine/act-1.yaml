@@ -27,40 +27,89 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/100-ordinary-life
   plan_id: act1-ordinary-life
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/confidence-in-heroics
+    role: reinforce
+    status: proposed
+    alignment: existing
 - order: 3
   title: The tavern
   status: written
   scene_id: domain/anvernish/book1/scenes/110-tavern
   plan_id: act1-tavern
   note: Character beat already present in the written scene. Kimmi's camaraderie and command and Kaelin's quiet duty establish their starting positions. Preserve existing prose.
-
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility/chosen-duty
+    role: reinforce
+    status: proposed
+    alignment: existing
 - order: 4
   title: Outside the tavern
   status: written
   scene_id: domain/anvernish/book1/scenes/120-outside-tavern
   plan_id: act1-outside-tavern
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/mutual-childhood-bond
+    role: reinforce
+    status: proposed
+    alignment: existing
 - order: 5
   title: The road to Stonehollow
   status: written
   scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
   plan_id: act1-road-to-stonehollow
   note: Existing banter, civilian assistance and watch competence establish shared duty, personal lives and the leads' easy partnership. Candidate for additional private conversation or a brief familiar weave-sight moment only in a reviewed future revision.
-
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/compartmentalized-attraction
+    role: texture
+    status: proposed
+    alignment: planned
 - order: 6
   title: Childhood
   status: written
   scene_id: domain/anvernish/book1/scenes/130-childhood
   plan_id: act1-childhood
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/first-sight-and-time
+    role: delta
+    status: proposed
+    alignment: existing
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility/understimulated-childhood
+    role: delta
+    status: proposed
+    alignment: existing
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/mutual-childhood-bond
+    role: delta
+    status: proposed
+    alignment: existing
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#romantic-vulnerability/childhood-affection
+    role: delta
+    status: proposed
+    alignment: existing
 - order: 7
-  title: Ordinary life after
-  status: maybe
+  title: Youth flashback
+  status: proposed
   plan_id: act1-ordinary-life-after
-  note: Second flashback of Kaelin and Kimmi trying to live a normal life. Whether it is used stays open.
+  scene_id: domain/anvernish/book1/scenes/145-youth-flashback
+  note: Two years before the present; Kimmi eighteen, Kaelin twenty-two. Warm social gathering, strength demonstration, playful attraction and friends' exasperation.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#vitality/adolescent-strength
+    role: reinforce
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#romantic-vulnerability/lives-in-the-moment
+    role: delta
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/compartmentalized-attraction
+    role: texture
+    status: proposed
+    alignment: planned
 - order: 8
   title: Still young
   status: maybe
   plan_id: act1-still-young
-  note: Kimmi still young after the childhood attack. Whether it is used stays open.
+  note: Kimmi still young after the childhood attack. Optional separate scene; do not duplicate the youth flashback.
 - order: 9
   title: Joining the watch
   status: maybe
@@ -71,11 +120,21 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
   plan_id: act1-stonehollow-approach
+  journey_tags:
+  - track_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility
+    role: texture
+    status: proposed
+    alignment: existing
 - order: 11
   title: Stonehollow investigation
   status: written
   scene_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
   plan_id: act1-stonehollow-investigation
+  journey_tags:
+  - track_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity
+    role: reinforce
+    status: proposed
+    alignment: existing
 - order: 12
   title: The mine fight
   status: written
@@ -88,11 +147,32 @@ scenes:
     alignment: existing
     beat_id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#5
     note: Existing strength demonstration in the written mine fight. This is not a new Vitality unlock.
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/practiced-combat-time
+    role: reinforce
+    status: proposed
+    alignment: existing
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/recognizes-kimmi-inner-weave
+    role: reinforce
+    status: proposed
+    alignment: existing
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/heroics-reinforced
+    role: reinforce
+    status: proposed
+    alignment: existing
 - order: 13
   title: Aftermath
   status: proposed
   plan_id: act1-aftermath
   note: After the mine fight they go deeper into the woods. Not yet written. Proposed embedded character beats. Let the soldiers react to the rescue and Kaelin's unsettling combat certainty; their personal concerns and shared duty inform the decision to go deeper. Kimmi and Kaelin can disagree about what they owe the settlement without either becoming careless or selfish.
+  journey_tags:
+  - track_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility
+    role: texture
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#romantic-vulnerability/lives-in-the-moment
+    role: reinforce
+    status: proposed
+    alignment: planned
 - order: 14
   title: The rift
   status: proposed
@@ -114,3 +194,19 @@ scenes:
     status: proposed
     alignment: planned
     note: Locked panther awakening. Proposed planning intent only.
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/touches-sylvan-weave
+    role: delta
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/attachment-breaks-through
+    role: delta
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility/control-meets-mortality
+    role: delta
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/confronts-mortality
+    role: delta
+    status: proposed
+    alignment: planned
