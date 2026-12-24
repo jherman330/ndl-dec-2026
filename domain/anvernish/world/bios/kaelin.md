@@ -13,6 +13,10 @@ facts:
     confidence: observed
     stance: fact
     true_in: childhood
+  - statement: Kaelin is twenty-two years old.
+    confidence: observed
+    stance: fact
+    true_in: youth
   - statement: Kaelin is twenty-four at the beginning of Book One.
     confidence: observed
     stance: fact

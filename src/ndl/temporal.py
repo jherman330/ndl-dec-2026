@@ -16,7 +16,8 @@ from ndl.resolve import is_scene_directory
 SCOPE_RANK = {
     "primordial": 0,
     "childhood": 1,
-    "book-present": 2,
+    "youth": 2,
+    "book-present": 3,
 }
 
 WARNING_MARKERS = (
