@@ -1,0 +1,57 @@
+id: domain/anvernish/book1/scenes/145-youth-flashback
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 145
+act_id: domain/anvernish/book1/spine/act-1
+temporal_scope: childhood
+literary_intent: >
+  Show the happy lives Kimmi and Kaelin built after their shared loss.
+  Two years before the book-present, Kimmi is eighteen and Kaelin twenty-two.
+  Show Kimmi enjoying her own friends, extraordinary strength, and longstanding
+  attraction to Kaelin through playful flirting and a small private observation,
+  such as noticing his broad shoulders. His apparent obliviousness remains ambiguous.
+  Keep the scene warm, brief and funny; do not make their bond a debt for her rescue.
+reader_learning:
+  - Kimmi has a fulfilling social life and extraordinary physical strength.
+  - Her attraction to Kaelin predates the present assignment.
+  - Their shared history includes ordinary happiness.
+reader_wonder:
+  - Does Kaelin recognize her interest?
+reader_withhold:
+  - Kaelin's private romantic intentions.
+  - Their eventual commitment and future magical developments.
+beats_id: domain/anvernish/book1/beats/145-youth-flashback
+summary: >
+  At a local social gathering near Highmere, Kimmi enjoys her friends and
+  demonstrates her existing strength in a playful activity. Kaelin joins them.
+  She flirts lightly and notices him with more than platonic interest.
+  He enjoys their company but leaves for another communal activity without
+  responding as she hoped. Her friends recognize her interest and share her
+  affectionate exasperation. Exact activity, dialogue and gestures remain open.
+transition: >
+  Return to the book-present road toward Stonehollow. The memory consumes no
+  present-day travel time.
+cast:
+  appearing:
+    - name: Kimmi
+      id: domain/anvernish/world/bios/kimmi
+      familiarity: personal
+      name_known: true
+    - name: Kaelin
+      id: domain/anvernish/world/bios/kaelin
+      familiarity: personal
+      name_known: true
+    - name: Kimmi's friends
+      familiarity: personal
+      name_known: false
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/kaelin
+  locations:
+    - highmere
+  factions: []
+  entities: []
+  artifacts: []
