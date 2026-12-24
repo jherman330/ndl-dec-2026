@@ -319,6 +319,8 @@ The venom-like demon is distinct from the demon lord. Neither entity establishes
 
 Locked 21 December 2026. Nhaleth weaves only through the host. Corruption is similar to possession. Nhaleth can live without a host, but that is painful and it will soon expire. Reversing possession is a one-off. No one knows the rule.
 
+Locked 23 December 2026 — Nhaleth's knots. Nhaleth's host-dependent magic is a brutal, effective bastardization of Aldemar's weaving. Where Aldemar arranges threads with precision, elegance and deliberate structure, Nhaleth forces recognizable threads into violently compressed, twisted, entangled knots. This is the demon's distinctive visual and experiential signature: not a weave, a knot. It is not incompetence, failed magic, or a separate Black Magic or Demonic dimension; its effects are formidable, and it is indifferent to collateral destruction. It does not have Aldemar's full mastery or independent access to the host's dimensions. Exact knot mechanics, energy efficiency, colors and effects stay open. The signature need not be black in color and is not a universal definition of every aberrant weave. Kaelin may recognize the distorted structures without knowing their source; the contrast with Aldemar's elegant weaving after his liberation can pay off the visual motif. Preserve the fact that Aldemar's survival is withheld until the cage fight.
+
 Open: whether an aberrant weave can be repaired.
 
 ## 18. Ancient powers and projections

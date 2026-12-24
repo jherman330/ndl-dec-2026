@@ -86,6 +86,8 @@ Kaelin is the other multi-weaver, and the replacement host Nhaleth wants.
 
 Nhaleth weaves only through Aldemar. It learned his weaving. The hold distorts that weave.
 
+Locked 23 December 2026: its distinctive aberrant weaving takes the form of knots. It forces magical threads learned through Aldemar into violently compressed and twisted structures, rather than the master's elegant arrangements. These knots are grotesque but effective, with little concern for collateral destruction. This is not a failure of magic, an independent magical dimension, or a grant of Aldemar's full mastery. See the magic system's aberrant-weave section. The precise dimensions available to Nhaleth and the effects of individual knots remain open.
+
 The outer body is about eight and a half feet.
 
 ## 7. Limitations

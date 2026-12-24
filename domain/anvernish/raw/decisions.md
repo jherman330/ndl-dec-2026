@@ -367,6 +367,13 @@ Author-approved journey design is recorded in `domain/anvernish/book1/spine/alde
 Aldemar remains haunted by the lives taken through him before his imprisonment. He finally breaks free with the help of the others, and killing Nhaleth is cathartic. He reassures Sylvan that neither his fall nor her necessary decision to imprison the demon was her fault before attempting to restore Kimmi, but he never forgives himself. His final act is a choice to do good, not a claim that he bears moral responsibility for Nhaleth's actions or an emotional resolution through self-absolution.
 
 
+## 23 December 2026 — Nhaleth's knots
+
+**Locked creative and magical signature: not a weave, a knot.** Nhaleth's magic is a brutal, grotesque but effective bastardization of Aldemar's. It forces the familiar magical threads together into compressed, twisted knots rather than their elegant arrangements. It has learned magic through the captive host, is not an independent multi-weaver and has not introduced a Black Magic or Demonic dimension. Its indiscriminate use of that magic contrasts with the master's precision. Exact knot mechanics, dimensional availability, efficiency, colors and attacks remain open. Kaelin can perceive the aberrant pattern without identifying its source; Aldemar's liberated weaving can later pay off this visual difference. The host's survival stays hidden until the final cage fight.
+
+Nhaleth's threat grows chiefly through the removal of the cage's restraints. The devastation of a town shown through its aftermath, and using Kaelin's desirability as a replacement host to lure Nhaleth to the original prison, are proposals for mapping, not locked scene assignments or tactics. See the existing Nhaleth arc.
+
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

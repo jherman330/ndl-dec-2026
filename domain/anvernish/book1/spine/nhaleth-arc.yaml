@@ -41,3 +41,167 @@ scenes:
   learn: The demon can be ended. The old prison is the ground for that ending. The man was inside.
   wonder: What remains of the lord beyond this plane, and what the mountain's help cost.
   intent: End Nhaleth on the old ground, after the full break and the ravaging.
+tracks:
+- id: release-and-aberrant-power
+  title: The failing prison and the revelation of knotting
+  kind: threat
+  participants:
+  - domain/anvernish/world/bios/monsters/nhaleth
+  milestones:
+  - id: pressure-within-prison
+    title: The first pressure on the world
+    delta: >-
+      Nhaleth exploits the existing crack in its prison and stretches
+      against Oruun's binding. Life notices the disturbance and begins
+      fleeing the deep woods, bringing danger to ordinary settlements
+      before the demon itself can be seen there.
+    before: The demon has been caged for centuries.
+    after: Its constrained influence is increasingly felt beyond the prison.
+    disclosure: >-
+      Reveal the effects before their cause is understood.
+      The exact ecological and magical mechanisms stay open.
+      Aldemar's survival remains author-only truth.
+  - id: knots-revealed
+    title: Not a weave, a knot
+    delta: >-
+      The reader encounters Nhaleth's distinct magical signature:
+      recognizable threads violently entangled, compressed, twisted
+      and forced into knots rather than elegantly arranged. Its
+      magic is a brutal, effective bastardization of the weaving
+      it learned through Aldemar, not an incompetent attempt or
+      independent access to a new dimension. It can release
+      formidable effects with little regard for surrounding destruction.
+    before: The reader has experienced ordinary weaving and disturbance.
+    after: >-
+      A recognizable visual distinction between normal weaving and
+      the demon's aberrant use of the same magical fabric.
+    disclosure: >-
+      Author-locked imagery: not a weave, a knot. Kaelin may perceive
+      this through weave-sight during the Underhollow confrontation,
+      without identifying the host. The particular threads, colors,
+      construction and effects remain open and must accord with
+      Aldemar's eventual established dimensions. Knotting is a
+      descriptive signature of Nhaleth's host-dependent aberrant
+      weaving, not a separate Black Magic dimension or a universal
+      definition of every aberrant weave.
+  - id: constrained-overmatch
+    title: The restrained demon overmatches the party
+    delta: >-
+      At the Underhollow Nhaleth demonstrates immense bodily strength
+      and brutally distorted magic despite the prison's continuing
+      restraint. It overmatches the group and survives Sylvan's
+      formidable Nature mastery. The cage forces the encounter to
+      end before it can finish them.
+    before: Dangerous influence and a stretched but incomplete reach outside the cage.
+    after: The heroes know that even the restrained creature can defeat them.
+    disclosure: >-
+      Locked first demon fight and loss. It is not mercy. No
+      independent new dimension or invented specific attack is
+      required. Preserve Sylvan's showcase and each hero's agency.
+  - id: fully-released
+    title: Full escape and unleashed threat
+    delta: >-
+      After the Underhollow battle Nhaleth breaks fully free of the
+      automatic leash. The threat escalates because its existing
+      strength and host-dependent magic are no longer constrained in
+      the same way, not because it suddenly acquires new dimensions.
+    before: Immensely powerful but still stretched and weakened by the prison.
+    after: A mobile, unrestrained threat to the world beyond the mountain.
+    disclosure: >-
+      The full break follows the first fight and precedes the
+      ravaging. It does not restore the full elegance, depth or
+      precision of Aldemar's own weaving. Exact timing and recovery
+      of strength remain open.
+  - id: devastation
+    title: The consequences of a loose demon
+    delta: >-
+      Nhaleth ravages the world after breaking free, demonstrating
+      the destructive consequences of its brutal strength and
+      aberrant knotting outside the original prison. Ordinary people
+      and defenders bear the cost, whether or not they can briefly
+      resist it.
+    before: The danger is known primarily through the prison and the party's defeat.
+    after: The consequences of failure extend beyond the heroes to ordinary lives.
+    disclosure: >-
+      A proposed Act III scene can show the aftermath of a ravaged
+      settlement and survivors rather than showing the attack itself.
+      The existing army encounter and defender-resistance alternatives
+      remain open. Do not commit to a specific town, casualties or
+      new magical attack. Preserve the hidden host.
+  - id: severed-knots
+    title: Knotting contrasted with the master's weaving
+    delta: >-
+      In the final battle the group and Oruun's binding help Aldemar
+      escape. For the first time in centuries the master's own weaving
+      can be seen free from Nhaleth's distortion: recognizable threads
+      used with precision and deliberate structure rather than forced
+      into grotesque knots. Nhaleth is destroyed, not imprisoned again.
+    before: Nhaleth continues to exploit the captive master's magic.
+    after: >-
+      The host is freed and Nhaleth defeated; the reader can recognize
+      the visual contrast between the creature's use of magic and
+      Aldemar's.
+    disclosure: >-
+      Keep Aldemar's survival hidden until the final confrontation.
+      The visual contrast is a payoff to the earlier knot imagery,
+      not proof of a universal method for repairing aberrant weaves.
+      Kaelin starts the bind, Oruun binds hard, and Aldemar and
+      Sylvan defeat Nhaleth, primarily Aldemar with the mountain's
+      help. The Demon Lord remains off the page.
+- id: escape-and-replacement
+  title: Escape, replacement host and destruction
+  kind: external
+  participants:
+  - domain/anvernish/world/bios/monsters/nhaleth
+  milestones:
+  - id: exploits-failing-binding
+    title: Exploiting the weakness
+    delta: >-
+      Nhaleth works against the existing crack in the prison and
+      attempts to extend its reach outward in pursuit of freedom
+      and continued existence.
+    before: Caged and dependent on its existing host.
+    after: An improving opportunity to escape the binding.
+    disclosure: >-
+      No need to give the reader its full perspective, host identity
+      or plan. Keep the established erosion of the binding and the
+      order of its escape.
+  - id: identifies-kaelin
+    title: A possible replacement host
+    delta: >-
+      As Nhaleth becomes aware of Kaelin's emerging multi-weaving,
+      he represents a possible replacement for its deteriorating
+      host. Its interest in him informs its conduct and raises a
+      threat distinct from merely destroying the party.
+    before: Needs to escape and continue existing through a host.
+    after: Has identified or begun to identify a potential new host.
+    disclosure: >-
+      Locked need for a replacement host; exact recognition moment,
+      means and immediate intention toward Kaelin stay open. Do not
+      disclose Aldemar's survival or imply that the demon spared the
+      group out of mercy.
+  - id: freedom-and-pursuit
+    title: Freedom redirects its objectives
+    delta: >-
+      Released from the prison, Nhaleth can ravage beyond the
+      mountain and pursue its need for a replacement host.
+      Its actions make the group's responsibility to stop it urgent.
+    before: Its movement and pursuit are constrained by the prison.
+    after: A loose threat with the opportunity to seek Kaelin.
+    disclosure: >-
+      Exact route, victims and pursuit mechanics remain open. The
+      reader need not know every aspect of Nhaleth's strategy.
+  - id: returns-to-the-cage
+    title: Drawn to the original prison
+    delta: >-
+      The heroes lure the free demon back to the original prison.
+      A proposed motivation for the lure is its desire for Kaelin
+      as a replacement host, allowing the group to exploit that
+      interest and confront it where Oruun can help bind it.
+    before: Nhaleth is free and can act beyond the prison.
+    after: The final confrontation takes place on the old ground.
+    disclosure: >-
+      The lure to the original prison is established; using Kaelin
+      as deliberate bait is a proposal, not an approved tactic.
+      Exact plan and disagreements among the party remain open.
+      Do not reimprison Nhaleth or change the established ending.
