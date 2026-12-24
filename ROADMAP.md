@@ -8,6 +8,53 @@ This is a living list of priorities and potential enhancements, not blanket auth
 - Implement [NDL-004 — Prose Organization and Editorial Revisions](work-orders/0004-prose-organization-and-editorial-revisions.md), including the dedicated revise-prose skill, before completing Act I prose.
 - Continue NDL-003 journey integration into scene cards, beats and heatmaps; pilot editorial revision on Road to Stonehollow after its specification updates. Preserve effective existing prose, then generate remaining Act I scenes and review the continuous manuscript.
 
+## Authoring Context Quality and Execution Provenance — High, deferred evaluation
+
+Defer implementation until Act I is complete. This item is not authorization to change architecture, skills, schemas, or current Act I prose.
+
+Objective: appropriately weighted, traceable authoring context that preserves creative latitude.
+
+Preserve the existing separation of fictional truth, literary intent, reader learning, beats, heatmap, and knowledge boundaries. Investigate existing capabilities before proposing solutions. Do not presume that semantic deduplication, new schemas, new skills, or additional infrastructure are necessary.
+
+### Youth Flashback investigation — captured findings
+
+Scene `145-youth-flashback` supplied the first concrete case. The author liked the generated prose and did not request revision. Kimmi's physical attraction to Kaelin is expressed repeatedly on that page, including a recurring shoulder image. Repetition is not assumed to be a literary defect. The friends' recognition of the crush is a specified payoff and can require the interest to remain visible.
+
+Observed evidence:
+
+- The assembled novelist brief restated the same attraction intent across the relationship projection, a scene-projection block, literary intent, reader learning, reader wonder, beat 4, beat 6, and a withhold constraint.
+- The example "broad shoulders" appeared three times in that brief, each time as an illustration rather than a locked youth appearance fact.
+- Only beat 4 required Kimmi to flirt and privately notice Kaelin. Beat 5 required him to leave without settling whether he understood. Beat 6 required the friends to recognize the crush. Beats 1 through 3 did not mention attraction.
+- The novelist received heatmap scores and emphasis glosses, including intimacy 6 and character revelation 8. Heatmap rationales did not enter the brief. The brief also said the scores were literary guidance, not quotas.
+- Journey tags and milestone text did not enter `python -m ndl brief`.
+- Raw biography files did not reach the novelist. The selected projection did. That projection kept adult casual encounters and later private romantic depth out of the youth scope, and said youth appearance was not locked.
+- Voice guidance in the same brief said that once an idea is established, avoid repeatedly explaining or reinforcing it.
+- The write-scene run recorded that the novelist received only the creative prompt, and that a Cursor subagent still inherited runtime context.
+- The brief assembler treats scene `summary` as navigation metadata, yet the stored selection's scene projection restated that summary, including the shoulder example.
+
+Inferred causation, not established fact:
+
+- Stacked restatement may have made attraction read as a scene-wide obligation rather than one beat.
+- The repeated shoulder example may have made that image the most available concrete realization.
+- High revelation and intimacy scores may have encouraged making the romantic interest unmistakable. They do not, by themselves, require repeated physical noticing.
+- Journey placement is a weak explanation for this page, because those tags were not in the supplied novelist context.
+- Later returns to the same shoulders, and the closing restatement of wanting, are better explained as novelist execution than as a beat requirement. Some of that recurrence also serves comic recognition.
+
+These inferences remain hypotheses until later investigation and comparative generation can test them.
+
+### Deferred investigation questions
+
+Evaluate these with existing brief assembly, context selection, inspect output, run records, and manuscript evidence before proposing any change:
+
+- Semantic amplification: whether distinct layers that share one concrete example cause the novelist to treat restatement as extra emphasis.
+- Context proportionality: whether the delivered brief weights fictional truth, literary intent, reader learning, beats, heatmap, and constraints in proportion to their separate jobs.
+- Exact authoring input retention: whether a generation pass can later recover the exact brief, selection, and other inputs that reached the novelist.
+- Novelist runtime context isolation: whether inherited conversation, workspace, or review context can contaminate a supposedly brief-only writing call, and how existing run records already report that limitation.
+- Deliberate journey intent delivery: whether accepted or proposed journey tags should ever reach novelist context, and if so how they remain planning intent rather than extra beats or canon.
+- Comparative generation experiments: whether later controlled regenerations, using existing workflows, can distinguish specification effects from novelist choice. Do not regenerate approved or author-liked Act I prose for this evaluation unless the author later asks.
+
+This item should not block completion of Act I.
+
 ## Observation quality and literary continuity
 
 ### Journey realization observation — High, deferred evaluation
