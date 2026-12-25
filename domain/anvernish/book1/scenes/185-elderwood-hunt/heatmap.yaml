@@ -17,8 +17,8 @@ scores:
     locator: domain/anvernish/book1/scenes/185-elderwood-hunt
     confidence: high
   - dimension: dramatic_tension
-    value: 8
-    rationale: Uncertain presence and intent.
+    value: 9
+    rationale: Sustained apprehension about an apparent predator.
     locator: domain/anvernish/book1/scenes/185-elderwood-hunt
     confidence: high
   - dimension: emotional_intensity
@@ -32,13 +32,13 @@ scores:
     locator: domain/anvernish/book1/scenes/185-elderwood-hunt
     confidence: high
   - dimension: character_revelation
-    value: 4
-    rationale: Observable grace without identity.
+    value: 3
+    rationale: Predatory precision without identifying characterization.
     locator: domain/anvernish/book1/scenes/185-elderwood-hunt
     confidence: high
   - dimension: worldbuilding
-    value: 5
-    rationale: Nocturnal woodland texture.
+    value: 3
+    rationale: Selective woodland detail serving tension.
     locator: domain/anvernish/book1/scenes/185-elderwood-hunt
     confidence: high
   - dimension: mystery_and_intrigue
@@ -47,8 +47,8 @@ scores:
     locator: domain/anvernish/book1/scenes/185-elderwood-hunt
     confidence: high
   - dimension: stakes
-    value: 5
-    rationale: Implied danger without confirmation.
+    value: 7
+    rationale: Reader suspects danger to the Watch without factual confirmation.
     locator: domain/anvernish/book1/scenes/185-elderwood-hunt
     confidence: high
   - dimension: humor_and_levity
@@ -62,8 +62,8 @@ scores:
     locator: domain/anvernish/book1/scenes/185-elderwood-hunt
     confidence: high
   - dimension: wonder_and_awe
-    value: 4
-    rationale: Unusual physical presence.
+    value: 2
+    rationale: Uncanny movement rather than enchantment.
     locator: domain/anvernish/book1/scenes/185-elderwood-hunt
     confidence: high
   - dimension: intimacy
