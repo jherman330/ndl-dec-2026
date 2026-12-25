@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/185-elderwood-hunt
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: Brief interlude with purposeful movement.
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: action_intensity
+    value: 2
+    rationale: Pursuit without confrontation.
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: dramatic_tension
+    value: 8
+    rationale: Uncertain presence and intent.
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: emotional_intensity
+    value: 3
+    rationale: Unease rather than personal grief.
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: character_development
+    value: 0
+    rationale: No state change.
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: character_revelation
+    value: 4
+    rationale: Observable grace without identity.
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: worldbuilding
+    value: 5
+    rationale: Nocturnal woodland texture.
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 10
+    rationale: Primary purpose of the interlude.
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: stakes
+    value: 5
+    rationale: Implied danger without confirmation.
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: humor_and_levity
+    value: 0
+    rationale: Unbroken atmosphere.
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: narrative_progression
+    value: 5
+    rationale: Sets up later convergence.
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 4
+    rationale: Unusual physical presence.
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: intimacy
+    value: 0
+    rationale: No relationship beat.
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: discovery
+    value: 4
+    rationale: Presence revealed, explanation withheld.
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
