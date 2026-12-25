@@ -7,13 +7,13 @@ order: 185
 act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
 literary_intent: >-
-  A brief nocturnal interlude that turns the settlement's ecological unease into immediate mystery. Invite suspicion through observable behavior rather than false narration.
+  A brief, unsettling nocturnal interlude. The intended reader inference is that a sinister presence may be stalking the Watch party. Let the reader form that suspicion from selective observation and the preceding scene's context, without asserting it as fact. On rereading after Sylvan's reveal, every action must remain consistent with her actual pursuit of the panther.
 reader_learning:
   - An unidentified presence is moving purposefully through the Elderwood at night.
 reader_wonder:
-  - Who or what is moving through the forest, and what is it seeking?
+  - Could this presence be hunting the soldiers? Who or what is it really pursuing?
 reader_withhold:
-  - The figure's identity, quarry and protective intent.
+  - The figure's identity, gender, quarry and protective intent; recognizable clothing and other identifying details.
   - The cause of the wider disturbances.
 beats_id: domain/anvernish/book1/beats/185-elderwood-hunt
 summary: >-
@@ -21,11 +21,11 @@ summary: >-
 transition: >-
   End within the nocturnal hunt, with the pursuit unresolved. The next independent scene resumes the Watch's investigation and leads to the panther encounter; do not write that encounter here.
 author_requirements:
-  - Keep this a short atmospheric interlude, not a full action sequence; approximately 400–700 words is an advisory ceiling range, and shorter is acceptable.
+  - Keep this a short atmospheric interlude, not a full action sequence; favor compression, roughly 250–450 words as flexible guidance. Begin with purposeful movement rather than extended landscape description.
   - Use external observation without access to the figure's thoughts. Do not name Sylvan or identify the quarry, show recognizable facial features, or explicitly identify Nature weaving.
-  - Convey her established grace and near silence without implying she is a monster or asserting that she caused the disturbances.
+  - Convey established grace as unnerving, predatory precision rather than beauty or serenity. Keep the silhouette ambiguous; avoid reassuring animal interactions, detailed attire, or explicit animal tracks and scent that identify the quarry. Do not falsely assert that she is a monster, caused the disturbances, or is pursuing the Watch.
   - Do not establish new magical mechanics, an exact tracking range, a confrontation, or a connection to the Watch's location.
-  - The removed closing passage from Scene 180 is optional candidate material, not approved prose for this scene.
+  - Favor concrete sensory detail and restrained figurative language. Build tension through behavior rather than stock sinister adjectives. The author particularly liked the prior draft's image of walking as if the wood had a grain and knowing it; retain that image if it fits naturally, without forcing the original wording or importing the rest of the draft.
 cast:
   appearing:
     - name: Sylvan
