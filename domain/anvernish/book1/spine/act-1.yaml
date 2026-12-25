@@ -184,6 +184,7 @@ scenes:
   title: The hunt
   status: proposed
   plan_id: act1-hunt
+  scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
   note: Immediately after aftermath, an unidentified figure stalks through the forest. Readers may infer a connection to the disturbances without explicit confirmation. Sylvan is actually hunting the panther. Do not reveal her identity or quarry here.
 - order: 15
   title: The panther
