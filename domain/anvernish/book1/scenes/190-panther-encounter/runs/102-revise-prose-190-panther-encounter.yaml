@@ -1,0 +1,26 @@
+id: domain/anvernish/book1/runs/102-revise-prose-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/scenes/190-panther-encounter/context/selection
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/prose.md
+outputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/revisions/prose-v1
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/revisions/prose-v2
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/revisions/prose-v3
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/revisions/prose-v4
+prompt: >-
+  Three sequential editorial passes on the Scene 190 draft, each stored as a
+  candidate and built on the preceding candidate. Baseline was canonical prose
+  hash f8e3f6defcdf4ef1955d25c41c834f2747df70737288871b93ffd2c358ed0ffa.
+  Pass 1, stored as prose-v1, revised environment and combat. Pass 2, stored as
+  prose-v2, revised loss, recognition, and Sylvan's arrival. Pass 3, stored as
+  prose-v3, dramatized weave-sight and corrected the closing sequence. A final
+  comparative review made localized leakage cuts and stored the integrated
+  candidate as prose-v4. Canonical prose was left unchanged. Promotion was not
+  authorized.
+next_action: Author review of prose-v4. Do not promote, approve, or observe until the author asks.
