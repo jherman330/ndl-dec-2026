@@ -1,4 +1,4 @@
-input_hash: f669281efabbc5bc0b8c34c32de04c5e0946a60182c8bfd57ef7e321ccef4e25
+input_hash: c3f30954a3328644b8fb4704cb87ec72a12eac865b05655aadd8435a944e3cd9
 inventory_includes: []
 requested_sources: []
 selected:
@@ -820,7 +820,7 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this mine encounter does not need.
-notes: Refreshed after road observation approval. Mine prose unchanged. Road continuity is authoritative. Rescue continues from the investigation discovery.
+notes: Refreshed after Youth Flashback insertion. Mine prose unchanged. Road continuity is authoritative. Rescue continues from the investigation discovery.
 scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
 work: domain/anvernish/book1/work
 type: context-selection

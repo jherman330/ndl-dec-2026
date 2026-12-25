@@ -34,8 +34,8 @@ scores:
   - dimension: emotional_intensity
     value: 5
     rationale: >
-      Quiet childhood resonance followed by concern
-      for the threatened settlement.
+      Quiet childhood and youth resonance followed by
+      concern for the threatened settlement.
     locator: domain/anvernish/book1/scenes/150-stonehollow-approach
     confidence: medium
 
@@ -110,7 +110,8 @@ scores:
     value: 4
     rationale: >
       Preserve the emotional resonance of the childhood
-      flashback without extending the romantic progression.
+      and Youth Flashback memories without extending the
+      romantic progression.
     locator: domain/anvernish/book1/scenes/150-stonehollow-approach
     confidence: high
 

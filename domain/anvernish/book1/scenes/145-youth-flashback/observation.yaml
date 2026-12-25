@@ -1,0 +1,343 @@
+id: domain/anvernish/book1/observations/145-youth-flashback
+type: narrative-observation
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/145-youth-flashback
+status: approved
+scope: youth
+prose_ref: domain/anvernish/book1/scenes/145-youth-flashback/prose/prose.md
+prose_hash: 59f760d5e76c40bc4667b87ee2b572216ba62a204f4b95acd64771ff972d122f
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: true
+  include_draft: false
+  as_of: initial
+events:
+- id: evening-gathering
+  summary: An evening gathering is underway in the common yard. Kimmi sits with Mara, Lissa, and Tamsin while the younger folk wait for dancing.
+  basis: explicit
+  evidence:
+  - excerpt: The evening had gathered itself in the common yard the way evenings did when the work was done and no one was in a hurry to go home.
+    basis: explicit
+  - excerpt: Kimmi sat on the lip of a barrel with her friends around her
+    basis: explicit
+  - excerpt: The younger ones stayed. The yard belonged to them for a while.
+    basis: explicit
+- id: trough-lifted
+  summary: Farm lads fail to move a cracked stone trough. Kimmi lifts it, walks it three paces, and sets it down beside the well. The yard treats this as something they have seen her do before.
+  basis: explicit
+  evidence:
+  - excerpt: Near the well, three of the farm lads had been trying, with more noise than success, to shift a stone trough that had cracked along one side and needed moving before the frost.
+    basis: explicit
+  - excerpt: She set her hands under the cracked end, found the balance of the stone, and lifted.
+    basis: explicit
+  - excerpt: Then she set it down. The stone met the earth with a dull, satisfied sound.
+    basis: explicit
+  - excerpt: The yard went quiet for a breath, then filled again with the ordinary noise of people who had seen Kimmi do this sort of thing before and still enjoyed seeing it.
+    basis: explicit
+- id: kaelin-joins
+  summary: Kaelin arrives from useful work, sits beside Kimmi without asking, and joins the friends' talk. Their ease is familiar.
+  basis: explicit
+  evidence:
+  - excerpt: They were still laughing when Kaelin came through the gate.
+    basis: explicit
+  - excerpt: Kaelin took the empty place on the barrel beside Kimmi without asking, which was how they had always done it.
+    basis: explicit
+  - excerpt: He was twenty-two and carried himself with the quiet certainty of someone who did not need to announce his arrival.
+    basis: explicit
+- id: private-notice-and-flirt
+  summary: Kimmi privately notices Kaelin's broader shoulders. She brushes a clean sleeve as if it had flour on it. He glances at her. She cannot tell whether he understood.
+  basis: explicit
+  evidence:
+  - excerpt: His shoulders were broader than they had been even a year ago
+    basis: explicit
+  - excerpt: Kimmi noticed that. She noticed it privately, and with a small, foolish pleasure she did not intend to share with anyone, least of all with him.
+    basis: explicit
+  - excerpt: “You have flour on your sleeve,” she said, and brushed it away with two fingers, though there was no flour.
+    basis: explicit
+  - excerpt: He held it too, steady and unreadable, and then Tamsin asked him something about the rope and the moment passed, or seemed to.
+    basis: explicit
+- id: kaelin-leaves-for-poles
+  summary: Men setting dance poles call Kaelin. He leaves, asks Kimmi to save him a place, promises to hurry, and does not look back.
+  basis: explicit
+  evidence:
+  - excerpt: Someone called Kaelin’s name. He turned his head, listened, and set the cup down.
+    basis: explicit
+  - excerpt: “Save me a place if the dancing starts before I am done.”
+    basis: explicit
+  - excerpt: He smiled, brief and genuine, and went. He did not look back. He did not linger.
+    basis: explicit
+- id: friends-recognize-crush
+  summary: Mara, Lissa, and Tamsin recognize Kimmi's interest and tease her without malice. Kimmi deflects, then admits she knows what they mean. The evening continues.
+  basis: explicit
+  evidence:
+  - excerpt: “He likes being useful,” Mara agreed, very kindly. “And you like him.”
+    basis: explicit
+  - excerpt: “Everyone likes him,” Lissa said. “Not everyone looks at his shoulders as if they were a harvest she meant to bring in herself.”
+    basis: explicit
+  - excerpt: “I know it.”
+    basis: explicit
+  - excerpt: Then she turned back to her friends, and the yard went on being glad.
+    basis: explicit
+worldstate_changes: []
+immediate_continuity:
+- id: gathering-still-underway
+  summary: The youth gathering is still in the common yard. The poles are going up, a fiddle has started, and the dancing has not yet begun.
+  duration: immediate
+  evidence:
+  - excerpt: Across the yard the poles went up, one after another, and the first notes of a fiddle came from the hall door, thin and bright and promising.
+    basis: explicit
+  - excerpt: “The dancing has not even started.
+    basis: explicit
+- id: kaelin-at-the-poles
+  summary: Kaelin is across the yard setting dance poles. Kimmi remains with her friends.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kaelin
+  evidence:
+  - excerpt: Kaelin was still across the yard, sleeves rolled, mallet rising and falling, entirely occupied with the work in front of him.
+    basis: explicit
+  - excerpt: Kimmi sat among her friends with the warmth of the evening around her
+    basis: explicit
+new_facts:
+- id: youth-friends-named
+  statement: At this youth gathering Kimmi's friends include Mara, Lissa, and Tamsin. The page treats them as her own company, distinct from Kaelin.
+  basis: explicit
+  proposed_destination: domain/anvernish/book1/scenes/145-youth-flashback
+  evidence:
+  - excerpt: She was laughing at something Mara had said about the miller’s boy and his new boots
+    basis: explicit
+  - excerpt: Lissa had her sleeves rolled to the elbow and was arguing, with great seriousness, that a person could tell the quality of a pie by the sound it made when set down.
+    basis: explicit
+  - excerpt: Tamsin, who never argued anything without a wager, had already put a copper on the table.
+    basis: explicit
+- id: same-lane-upbringing
+  statement: Kimmi says she and Kaelin grew up in the same lane. This is compatible with the childhood fact that they lived three doors apart. The settlement remains unnamed.
+  basis: explicit
+  proposed_destination: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: “I have always liked him,” she said. “We grew up in the same lane. Everyone likes him.”
+    basis: explicit
+character_knowledge:
+- id: kimmi-private-attraction
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi privately notices Kaelin's shoulders and feels a foolish pleasure she does not intend to share with him. She cannot tell whether he understood the sleeve joke.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: Kimmi noticed that. She noticed it privately, and with a small, foolish pleasure she did not intend to share with anyone, least of all with him.
+    basis: explicit
+  - excerpt: Kimmi could not have said whether he had seen what she meant. She could not have said whether she had meant him to see it.
+    basis: explicit
+- id: kimmi-unnamed-wanting
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi feels an old, familiar ache of wanting something she has not yet found the courage to name aloud. The page does not have her name it as a chosen romantic commitment.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: Kimmi sat among her friends with the warmth of the evening around her and the old, familiar ache of wanting something she had not yet found the courage to name aloud.
+    basis: explicit
+- id: friends-recognize-interest
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi knows her friends have seen her looking at Kaelin. Mara, Lissa, and Tamsin say so openly. Whether Kaelin heard any of that talk is not established.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: “And you like him.”
+    basis: explicit
+  - excerpt: He looked, infuriatingly, as if he had not heard a word of any of it.
+    basis: explicit
+reader_revelations:
+- id: happy-social-life-and-strength
+  statement: The reader sees Kimmi enjoying her own friends and lifting a stone trough the yard already associates with her. The lift is treated as familiar, not as a new discovery of power.
+  basis: explicit
+  evidence:
+  - excerpt: and the laugh came easily, the way it did when the day had been ordinary and the night promised more of the same.
+    basis: explicit
+  - excerpt: The trough came up as if it had been waiting for her.
+    basis: explicit
+  - excerpt: people who had seen Kimmi do this sort of thing before
+    basis: explicit
+- id: attraction-predates-present
+  statement: The reader sees Kimmi's attraction to Kaelin in this youth gathering, two years before the book-present ages already recorded. She notices his shoulders, flirts, and feels disappointment when he leaves.
+  basis: explicit
+  evidence:
+  - excerpt: She looked at him while he was answering Tamsin, and she let herself look.
+    basis: explicit
+  - excerpt: Kimmi felt the small, ridiculous drop of disappointment that came whenever he left a conversation before she had finished enjoying it.
+    basis: explicit
+- id: ordinary-happiness-after-loss
+  statement: The reader sees ordinary happiness in the community after the shared childhood loss. Kimmi leans against Kaelin as she has since they were children and the world had been remade around them.
+  basis: explicit
+  evidence:
+  - excerpt: She leaned her shoulder against his for a moment, companionable, the way she had done since they were children and the world had been remade around them.
+    basis: explicit
+  - excerpt: It did not spoil the night. It belonged to it, the way laughter belonged to it, and the smell of bread, and the sound of Kaelin’s mallet keeping time with the work.
+    basis: explicit
+- id: kaelin-awareness-open
+  statement: The reader is not told whether Kaelin recognized Kimmi's interest. His look is unreadable. He leaves for the poles and appears occupied with the work.
+  basis: explicit
+  evidence:
+  - excerpt: He held it too, steady and unreadable
+    basis: explicit
+  - excerpt: He looked, infuriatingly, as if he had not heard a word of any of it.
+    basis: explicit
+unresolved:
+- id: kaelin-recognized-interest
+  question: Whether Kaelin understood Kimmi's private notice or the sleeve flirt is not established. His response remains unreadable.
+  evidence:
+  - excerpt: Kimmi could not have said whether he had seen what she meant.
+    basis: unresolved
+  - excerpt: He held it too, steady and unreadable
+    basis: unresolved
+- id: youth-watch-membership
+  question: The page does not show whether Kimmi or Kaelin has already joined the watch at this youth gathering.
+  evidence:
+  - excerpt: He had the look of a man who had been somewhere useful and was not sorry to be done with it
+    basis: unresolved
+  - excerpt: Someone called Kaelin’s name.
+    basis: unresolved
+- id: youth-strength-limits
+  question: The trough lift confirms extraordinary youth strength. Whether that strength already includes later durability or healing is not shown.
+  evidence:
+  - excerpt: Not a heave, not a grunt, not the braced and ugly effort the lads had been making.
+    basis: unresolved
+  - excerpt: She simply took the weight, turned, and walked it three paces to the side of the well
+    basis: unresolved
+- id: settlement-name-and-highmere-distance
+  question: The settlement remains unnamed. The page places Highmere's walls as a rumor on the southern horizon, too far to see. Childhood placed the schoolhouse a few miles from Highmere. The page does not reconcile those distances.
+  evidence:
+  - excerpt: Highmere’s walls were a rumor on the southern horizon, too far to see and close enough that people still spoke of the capital as if it were a neighbor who kept to himself.
+    basis: unresolved
+conflicts: []
+reconciliations:
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: time
+  disposition: no_recorded_update
+  notes: The page does not show Time. Practical combat Time is not a youth-scope condition.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: weave-sight
+  disposition: no_recorded_update
+  notes: The page does not show weave-sight. Practical adult mastery is not a youth-scope condition.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: identity
+  key: age
+  disposition: remains
+  notes: The page states that Kaelin is twenty-two.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: capabilities
+  key: youth-strength
+  disposition: remains
+  notes: Lifting the cracked stone trough confirms existing extraordinary youth strength. It is not a new unlock. Durability and healing are not shown.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: family
+  key: living
+  disposition: no_recorded_update
+  notes: The page does not restate the childhood deaths. Omission does not change that objective condition.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: identity
+  key: age
+  disposition: remains
+  notes: The page does not restate Kimmi's age. The youth baseline remains eighteen.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: home
+  disposition: remains
+  notes: The gathering is in the community common yard. The settlement name is still not established. Highmere is spoken of as distant capital, not as a change of home.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-youth
+  disposition: remains
+  notes: They already know each other from growing up together. The page shows familiar ease, private attraction, and unresolved awareness. It does not create a chosen romantic partnership.
+enrichment:
+  undeclared_established: []
+  new_named:
+  - id: mara
+    name: Mara
+    summary: One of Kimmi's friends at the youth gathering. She recognizes Kimmi's interest kindly and without malice.
+    basis: explicit
+    evidence:
+    - excerpt: She was laughing at something Mara had said about the miller’s boy and his new boots
+      basis: explicit
+    - excerpt: “He likes being useful,” Mara agreed, very kindly. “And you like him.”
+      basis: explicit
+    status: accepted
+    support: establish
+    true_in: youth
+    identity_id: domain/anvernish/world/bios/mara
+    subject: domain/anvernish/world/bios/mara
+  - id: lissa
+    name: Lissa
+    summary: One of Kimmi's friends at the youth gathering. She argues the pie wager and later names Kimmi's looking at Kaelin's shoulders.
+    basis: explicit
+    evidence:
+    - excerpt: Lissa had her sleeves rolled to the elbow and was arguing, with great seriousness, that a person could tell the quality of a pie by the sound it made when set down.
+      basis: explicit
+    - excerpt: “Not everyone looks at his shoulders as if they were a harvest she meant to bring in herself.”
+      basis: explicit
+    status: accepted
+    support: establish
+    true_in: youth
+    identity_id: domain/anvernish/world/bios/lissa
+    subject: domain/anvernish/world/bios/lissa
+  - id: tamsin
+    name: Tamsin
+    summary: One of Kimmi's friends at the youth gathering. She wagers on Lissa's pie claim and later teases Kimmi about the clean sleeve.
+    basis: explicit
+    evidence:
+    - excerpt: Tamsin, who never argued anything without a wager, had already put a copper on the table.
+      basis: explicit
+    - excerpt: “Well, you brushed a clean sleeve and told him you would give his place away
+      basis: explicit
+    status: accepted
+    support: establish
+    true_in: youth
+    identity_id: domain/anvernish/world/bios/tamsin
+    subject: domain/anvernish/world/bios/tamsin
+  new_unnamed_candidates:
+  - id: farm-lads-unnamed
+    summary: Three unnamed farm lads try and fail to move the cracked trough. One directs the others. They are incidental to the gathering.
+    basis: explicit
+    evidence:
+    - excerpt: Near the well, three of the farm lads had been trying, with more noise than success, to shift a stone trough
+      basis: explicit
+    - excerpt: “Show-off,” said the lad who had been directing.
+      basis: explicit
+  character_information:
+  - id: kimmi-same-lane
+    summary: Kimmi says she and Kaelin grew up in the same lane. Childhood already records that they lived three doors apart.
+    subject: domain/anvernish/world/bios/kimmi
+    basis: explicit
+    support: establish
+    true_in: youth
+    evidence:
+    - excerpt: “We grew up in the same lane. Everyone likes him.”
+      basis: explicit
+  - id: kaelin-youth-shoulders
+    summary: At twenty-two Kaelin's shoulders are broader than they were a year earlier. Kimmi notices this privately. Adult biography already records broad shoulders.
+    subject: domain/anvernish/world/bios/kaelin
+    basis: explicit
+    support: establish
+    true_in: youth
+    evidence:
+    - excerpt: He was twenty-two and carried himself with the quiet certainty of someone who did not need to announce his arrival.
+      basis: explicit
+    - excerpt: His shoulders were broader than they had been even a year ago
+      basis: explicit
+  proposed_canon:
+  - id: youth-strength-already-familiar
+    summary: The youth page shows Kimmi lifting a cracked stone trough that three farm lads could not move. The yard treats this as familiar. This confirms existing youth strength and is not a new unlock.
+    basis: explicit
+    support: establish
+    depends_on:
+    - domain/anvernish/world/bios/kimmi
+    true_in: youth
+    evidence:
+    - excerpt: The trough came up as if it had been waiting for her.
+      basis: explicit
+    - excerpt: people who had seen Kimmi do this sort of thing before
+      basis: explicit
+notes: Author-reviewed observation of the approved Youth Flashback page. Youth prior state is the approved initial youth baseline. The gathering confirms existing youth strength and shows Kimmi's private attraction. Kaelin's awareness remains unresolved. Mara, Lissa, and Tamsin are accepted as incidental named characters. No additional biographical details are invented. Watch membership, settlement name, youth durability and healing, Highmere distance, and Kaelin's private intentions remain unresolved. The flashback consumes no book-present travel time. Youth conditions are not carried into book-present.
+freshness: current
+revision: 1

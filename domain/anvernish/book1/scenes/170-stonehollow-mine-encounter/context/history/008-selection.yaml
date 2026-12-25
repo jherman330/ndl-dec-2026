@@ -1,0 +1,829 @@
+input_hash: f669281efabbc5bc0b8c34c32de04c5e0946a60182c8bfd57ef7e321ccef4e25
+inventory_includes: []
+requested_sources: []
+selected:
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: kimmi
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 1-identity
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 2-place
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 3-history
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 4-character
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 5-relationships
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 6-capabilities
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 7-limitations
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 8-knowledge-and-belief
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 9-constraints
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 10-open
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-1
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-2
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-3
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-4
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-5
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-6
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-7
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-8
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-9
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-10
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-11
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-12
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-13
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-14
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-15
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-16
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-17
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-18
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-19
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-20
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-21
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-22
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-23
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-24
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-25
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-26
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-27
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-28
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: fact-29
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: kaelin
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 1-identity
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 2-place
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 3-history
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 4-character
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 5-relationships
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 6-capabilities
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 7-limitations
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 8-knowledge-and-belief
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 9-constraints
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 10-open
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-1
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-2
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-3
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-4
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-5
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-6
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-7
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-8
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-9
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-10
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-11
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-12
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-13
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-14
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-15
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-16
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-17
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: fact-18
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: garrick
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: 1-identity
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: 2-place
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: 3-history
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: 4-character
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: 5-relationships
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: 6-capabilities
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: 7-limitations
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: 8-knowledge-and-belief
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: 9-constraints
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: 10-open
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: fact-1
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: fact-2
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: fact-3
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: fact-4
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: fact-5
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: fact-6
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: fact-7
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: fact-8
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: fact-9
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: fact-10
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: fact-11
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: fact-12
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: brenna
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 1-identity
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 2-place
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 3-history
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 4-character
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 5-relationships
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 6-capabilities
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 7-limitations
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 8-knowledge-and-belief
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 9-constraints
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 10-open
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: fact-1
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: fact-2
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: fact-3
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: fact-4
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: fact-5
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: fact-6
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: fact-7
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: fact-8
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: fact-9
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: fact-10
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: fact-11
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: torven
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: 1-identity
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: 2-place
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: 3-history
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: 4-character
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: 5-relationships
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: 6-capabilities
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: 7-limitations
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: 8-knowledge-and-belief
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: 9-constraints
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: 10-open
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: fact-1
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: fact-2
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: fact-3
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: fact-4
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: fact-5
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: fact-6
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: fact-7
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: fact-8
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: fact-9
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: fact-10
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+  section_id: cavern-crawler
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+  section_id: 1-identity
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+  section_id: 2-place
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+  section_id: 3-history
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+  section_id: 4-character
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+  section_id: 5-relationships
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+  section_id: 6-capabilities
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+  section_id: 7-limitations
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+  section_id: 8-knowledge-and-belief
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+  section_id: 9-constraints
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+  section_id: 10-open
+  rationale: Required biography or species material for the Stonehollow mine encounter. Temporal applicability is filtered in projection.
+- source_id: domain/anvernish/world/geography
+  section_id: geography-of-avernesh
+  rationale: Required geography source.
+- source_id: domain/anvernish/world/geography
+  section_id: 1-overview
+  rationale: Places Stonehollow inside Avernesh, Eldara, and Valdren.
+- source_id: domain/anvernish/world/geography
+  section_id: 2-places
+  rationale: Stonehollow is the named mine and outpost. Combat happens inside the mine.
+- source_id: domain/anvernish/world/geography
+  section_id: 6-the-elderwood
+  rationale: Creatures from the wood are hitting the settlement. Life flees out of the Elderwood.
+- source_id: domain/anvernish/world/geography
+  section_id: 10-the-northern-frontier
+  rationale: Direct location dependency. Stonehollow is a mine and outpost on the frontier.
+- source_id: domain/anvernish/world/geography
+  section_id: 16-the-silverrun-and-travel
+  rationale: Frontier travel and ore commerce remain relevant to why Stonehollow exists.
+- source_id: domain/anvernish/world/geography
+  section_id: 17-layout
+  rationale: Frontier settlements sit between the heartland and the peaks.
+- source_id: domain/anvernish/world/geography
+  section_id: 18-creature-habitats
+  rationale: Cavern Crawlers can live in any underground place.
+- source_id: domain/anvernish/world/geography
+  section_id: 20-open
+  rationale: Exact mine conditions stay with this scene. Book One crawler appearance is now this encounter.
+- source_id: domain/anvernish/world/politics
+  section_id: politics-of-avernesh
+  rationale: Required politics source.
+- source_id: domain/anvernish/world/politics
+  section_id: 2-the-watch
+  rationale: Direct faction dependency. Military watch, captain, named party members.
+- source_id: domain/anvernish/world/politics
+  section_id: 5-proposed-crown
+  rationale: Crown stands. King is not locked.
+- source_id: domain/anvernish/world/politics
+  section_id: 8-the-varkesh
+  rationale: Frontier threat known to settlements. This scene is a crawler fight, not a required Varkesh fight.
+- source_id: domain/anvernish/world/politics
+  section_id: 13-open
+  rationale: Remaining political opens stay unresolved. The king name is not locked.
+- source_id: domain/anvernish/world/world
+  section_id: avernesh
+  rationale: World identity. The land is Avernesh.
+- source_id: domain/anvernish/world/world
+  section_id: 1-world-identity
+  rationale: Medieval high-fantasy ground for the mine encounter.
+- source_id: domain/anvernish/world/world
+  section_id: 2-tone-and-atmosphere
+  rationale: Genuine danger belongs on this ground.
+- source_id: domain/anvernish/world/world
+  section_id: 4-magic-system
+  rationale: High-level magic. How common practical magic is stays open.
+- source_id: domain/anvernish/world/world
+  section_id: 7-civilization
+  rationale: Medieval craft, mines, and a watch.
+- source_id: domain/anvernish/world/world
+  section_id: 8-government-and-politics
+  rationale: Highmere, the crown, the watch, Kimmi as captain.
+- source_id: domain/anvernish/world/world
+  section_id: 9-economy-and-commerce
+  rationale: Mines and trade exist. No currency is locked.
+- source_id: domain/anvernish/world/world
+  section_id: 15-creatures-and-ecology
+  rationale: Creatures from the wood are hitting Stonehollow. This scene withholds the cause.
+- source_id: domain/anvernish/world/world
+  section_id: 17-world-rules-and-constraints
+  rationale: Standing world constraints.
+- source_id: domain/anvernish/world/world
+  section_id: 18-mysteries-and-hidden-truths
+  rationale: Author knowledge. Cage failure is not common knowledge.
+- source_id: domain/anvernish/world/world
+  section_id: 19-unresolved-decisions
+  rationale: How common magic is, and how the cage disturbs the weave, stay open.
+- source_id: domain/anvernish/world/magic-system
+  section_id: threadweaving
+  rationale: Required magic source.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 1-identity
+  rationale: Magic is threadweaving. What people believe can differ from what magic is.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 3-threads-and-weaves
+  rationale: This scene asks the reader to experience threads as the constituents of magic and weaves as formed patterns.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 4-weave-sight
+  rationale: Author knowledge. Kaelin has weave-sight. Comprehensive explanation stays withheld.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 5-dimensions
+  rationale: Time and Vitality are established dimensions. Author knowledge.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 10-time
+  rationale: 'Kaelin Time limits: combat half a second, focused a few seconds, fatigue.'
+- source_id: domain/anvernish/world/magic-system
+  section_id: 12-vitality
+  rationale: Kimmi is Vitality. She does not start as a weaver who understands it. Future awakening is later.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 16-bodily-enhancement
+  rationale: Pre-panther extraordinary strength already exists. Later development is future.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 19-costs-and-limits
+  rationale: Magic has limits. Time weaving requires effort.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 20-knowledge-and-teaching
+  rationale: What is common knowledge about weavers, and what is not.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 21-constraints
+  rationale: Standing magic constraints, including Kaelin Time and Kimmi opening portrayal.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 22-open
+  rationale: How common weavers are remains open.
+- source_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
+  section_id: preceding-events
+  rationale: Immediate predecessor. Investigation ends at the mine threshold. No approved 160 observation exists.
+- source_id: domain/anvernish/book1/scenes/150-stonehollow-approach
+  section_id: preceding-events
+  rationale: Earlier approach circumstances. Draft and unapproved.
+- source_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
+  section_id: preceding-events
+  rationale: Earlier journey circumstances. Civilian concerns may have been established on draft pages.
+- source_id: domain/anvernish/book1/scenes/120-outside-tavern
+  section_id: preceding-events
+  rationale: Assignment circumstances. Hear out anyone coming from the outpost.
+- source_id: domain/anvernish/book1/scenes/110-tavern
+  section_id: preceding-events
+  rationale: Assignment origin. Messenger trouble at Stonehollow.
+- source_id: domain/anvernish/book1/worldstate/resolved
+  section_id: kimmi
+  rationale: Approved current conditions for Kimmi. Resolution is incomplete after unobserved 140, 150, and 160.
+- source_id: domain/anvernish/book1/worldstate/resolved
+  section_id: kaelin
+  rationale: Approved current conditions for Kaelin.
+- source_id: domain/anvernish/book1/spine
+  section_id: point-7
+  rationale: Stonehollow point. Fight inside the mine. Aftermath follows.
+- source_id: domain/anvernish/book1/questions/can-the-soldiers-reach-and-protect-renn-and-the-children
+  section_id: question
+  rationale: Linked reader question. Rescue objective. Aftermath waits.
+- source_id: domain/anvernish/book1/questions/what-is-kaelin-doing-when-he-fights
+  section_id: question
+  rationale: Linked reader question. Kaelin perceives extraordinary magical patterns. Comprehensive Time explanation withheld.
+- source_id: domain/anvernish/book1/questions/how-extensive-are-kaelins-temporal-abilities
+  section_id: question
+  rationale: Linked reader question. Established Time limits. Future developments withheld.
+- source_id: domain/anvernish/book1/questions/what-are-the-true-limits-of-kimmis-strength
+  section_id: question
+  rationale: Linked reader question. Intricate magic within Kimmi. Full nature, origin, and conscious control withheld.
+- source_id: domain/anvernish/book1/questions/why-are-cavern-crawlers-behaving-so-aggressively
+  section_id: question
+  rationale: Linked reader question. Cause withheld.
+- source_id: domain/anvernish/book1/questions/what-larger-disturbance-might-explain-the-creatures
+  section_id: question
+  rationale: Linked reader question. Larger significance withheld.
+projection:
+- kind: character
+  text: Viewpoint familiarity for this scene. Knowing someone does not always mean using a name. Reader-facing secrets remain withheld even when the novelist knows them. Kimmi, Kaelin, Garrick, Brenna, and Torven all appear. Familiarity is personal. The viewpoint knows each name. Renn is a stranger whose name is known. The trapped children are strangers whose names are not known. Cavern crawlers are known by reputation. Dain provided testimony and directions in the preceding investigation. The declared cast is an expectation, not an allowlist. Incidental people, survivors, witnesses, communities, and names may still appear.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: kimmi
+  - source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+    section_id: cavern-crawler
+  - source_id: domain/anvernish/book1/questions/can-the-soldiers-reach-and-protect-renn-and-the-children
+    section_id: question
+- kind: world
+  text: 'The land is Avernesh, a medieval high-fantasy world of forests, ranges, rivers, wild country, cities, villages, and frontier posts. Eldara is a continent. Valdren is a kingdom on Eldara. Book One stays inside Valdren and the wilderness beyond its northern frontier. Highmere is the capital of Valdren and the city of the watch. The series and folder are Anvernish; the land is Avernesh. Humans are the common people. How common magic is in daily work is open. How common weavers are is open. No language, festival, custom, currency, guild, or locked trade route is established. Climates stay open. Adventure and genuine danger belong here. Civilization is medieval craft: farms, smiths, mines, rivers, stone walls, taverns, a watch.'
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+  - source_id: domain/anvernish/world/world
+    section_id: 1-world-identity
+  - source_id: domain/anvernish/world/world
+    section_id: 2-tone-and-atmosphere
+  - source_id: domain/anvernish/world/world
+    section_id: 7-civilization
+  - source_id: domain/anvernish/world/geography
+    section_id: 1-overview
+- kind: location
+  text: This scene continues immediately from the Stonehollow investigation and takes the soldiers into the mine. Stonehollow is a mine and outpost on the Northern Frontier, transitional country of logging, mining, farms, military posts, and commercial routes. Ironreach is a separate mining settlement. The Elderwood is the old forest. Life flees out of it. Creatures from the wood are hitting Stonehollow. Combat happens inside the mine. The mine is a working environment of infrastructure, machinery, lighting, confined spaces, and excavated chambers. A portal is not ordinary travel. The immediate combat threat can be overcome here. Aftermath, including extended assessment and civilian reunions, waits for the following scene. After the aftermath they go deeper into the woods; that movement is later.
+  sources:
+  - source_id: domain/anvernish/world/geography
+    section_id: 10-the-northern-frontier
+  - source_id: domain/anvernish/world/geography
+    section_id: 2-places
+  - source_id: domain/anvernish/world/geography
+    section_id: 6-the-elderwood
+  - source_id: domain/anvernish/world/geography
+    section_id: 18-creature-habitats
+  - source_id: domain/anvernish/book1/spine
+    section_id: point-7
+- kind: faction
+  text: The watch exists in Highmere. It is a military watch. Kimmi is a captain. She reports to Commander Aldric Venn, the local leader. The troops love her. Kaelin is a rank-and-file soldier. Garrick, Brenna, and Torven serve under Captain Kimmi. The watch answers to the local leader, then to the crown. The crown stands. No king is locked. The assignment is to reach Stonehollow, find out what is still standing, and hold it if she can. Anyone coming from the outpost was to be heard out.
+  sources:
+  - source_id: domain/anvernish/world/politics
+    section_id: 2-the-watch
+  - source_id: domain/anvernish/world/politics
+    section_id: 5-proposed-crown
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 2-place
+  - source_id: domain/anvernish/book1/scenes/110-tavern
+    section_id: preceding-events
+- kind: character
+  text: 'Kimmi is a human woman, twenty at the beginning of Book One. She is five feet seven inches and about one hundred forty-five pounds. Her eyes are green. Her hair is black and cut short. She is pretty, feminine, athletic, and curvy. Her extraordinary strength is not proportional to her size. She is a captain. Highmere is her home. She fights alongside her soldiers, joins their banter, and understands their lives. She is outgoing, expressive, brave, and warm. She is an experienced field commander. Recklessness and living in the moment are weaknesses; she still understands danger. She is already extraordinarily strong, durable, enduring, and a fast healer. She fights with sword, shield, and daggers. Ordinary weapons can struggle to withstand the forces she generates. She does not start the book as a weaver who understands Vitality. Author knowledge: she is Vitality. Worldstate records that her inner weave is not yet awakened. The biography places awakening of that inner weave at the later panther encounter. This scene asks Kaelin to perceive a fleeting intricate internal weave during her extraordinary exertion. Whether her preexisting qualities are latent Vitality, and the precise relationship between those qualities and an awakened weave, stay open. She does not consciously form, manipulate, or activate that pattern. Ordinary observers cannot perceive the threads without weave-sight. The true nature, origin, and significance of her internal weave, and the mechanisms of conscious control, remain withheld. This scene should show her strength, the ore-cart feat, and sword damage without treating the later panther awakening as already happened. She remains vulnerable. The internal weave does not prevent injury or make her strength inexhaustible.'
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 6-capabilities
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 7-limitations
+  - source_id: domain/anvernish/book1/worldstate/resolved
+    section_id: kimmi
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 12-vitality
+  - source_id: domain/anvernish/book1/questions/what-are-the-true-limits-of-kimmis-strength
+    section_id: question
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 8-knowledge-and-belief
+- kind: character
+  text: 'Kaelin is a human man, twenty-four. He is about six feet, athletic, blond, blue-eyed, often stubbled. He is a rank-and-file soldier, an accomplished swordsman, intelligent, quietly confident, independent-minded, dryly humorous, loyal, and courageous without theater. He does not look down on the other soldiers. He is not Garrick. Both men have fair hair. He is not jealous, possessive, resentful, or brooding. Author knowledge: he has weave-sight and Time. Weave-sight lets him perceive magical threads and their arrangements. Seeing a weave is not the same as understanding it. He perceives patterns beyond his current understanding and ability to manipulate. He can see weaves. He does not start knowing what they are. Before Book One he knows Time as a practical capability. His theoretical knowledge of dimensional weaving may be considerably less developed than his practical ability. Combat Time is about half a second ahead, used for swordsmanship, dodging, and positioning, and shrinks with fatigue. Focused Time can reach up to a few seconds and is difficult to maintain while fighting. He can mentally form simple, familiar Time weaves in fractions of a second. A simple three-thread weave is an appropriate scale for this early practiced capability. Time weaving requires effort. Familiar pressure behind the eyes is an available tangible cost. His extraordinary combat appearance comes from temporal foreknowledge combined with swordsmanship, not supernatural physical speed. Seeing an attack does not make him untouchable. This scene may let the reader experience weave-sight, thread selection, weave formation, and Time-enhanced timing. It must not give a comprehensive explanation of Time weaving, reveal Power, or develop future abilities.'
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 6-capabilities
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 7-limitations
+  - source_id: domain/anvernish/book1/worldstate/resolved
+    section_id: kaelin
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 10-time
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 4-weave-sight
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 3-threads-and-weaves
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 8-knowledge-and-belief
+  - source_id: domain/anvernish/book1/questions/what-is-kaelin-doing-when-he-fights
+    section_id: question
+- kind: character
+  text: Garrick is 26, fair-haired, lean, approachable, and quick to grin. He is amiable, observant, socially perceptive, and quietly dependable. He is a competent swordsman and shield fighter. His familiarity with Kimmi is a working relationship, not romance. He is not Kaelin. Brenna is 29, with dark auburn hair, a sturdy build, and weathered hands. She is practical, grounded, sharp-tongued, and dryly humorous, difficult to embarrass, and largely unimpressed by Kimmi theatrics. She is an experienced spear and shield fighter. She has a young daughter. Torven is 38, broad, graying at the temples, somewhat battered. He is a veteran infantryman, sardonic, patient, observant, and rarely rattled. He reads terrain and notices when circumstances are unusual. He respects Kimmi for earned competence. Dice-table positions remain unassigned. These three contribute through conventional military skill, rescue efforts, and cooperation.
+  sources:
+  - source_id: domain/anvernish/world/bios/garrick
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/bios/garrick
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/brenna
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/bios/brenna
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/torven
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/bios/torven
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/torven
+    section_id: 6-capabilities
+- kind: relationship
+  text: Kimmi and Kaelin have known each other since childhood. Their adult partnership is already easy, with trust, companionship, attraction, and attachment. They operate as partners. She has largely kept the depth of her romantic feelings private. They have not yet chosen each other as romantic partners. This scene may show professional familiarity, trust, and concern under pressure. It must not explicitly resolve their romantic feelings or develop future abilities.
+  sources:
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 5-relationships
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 5-relationships
+  - source_id: domain/anvernish/book1/worldstate/resolved
+    section_id: kimmi
+- kind: ecology
+  text: 'A creature should have a place it lives. Populations are not locked to rigid borders. The flight can push creatures out of their usual country. Ordinary animals live on the land. The Elderwood holds unicorns, sprites, an owlbear, a treant, and other wild life. Varkesh are a lasting frontier threat, independent of the demon. Cavern Crawlers can live in any underground place, including mines. They do not seek human settlements. Mining operations sometimes enter their territory. They are solitary, territorial, animal predators. Proposed mature size is 18 to 25 feet long and about 4 to 5 feet wide. Smaller specimens are dangerous and more manageable. They have thick overlapping plates, limbs that grip stone, massive mandibles, small poorly developed eyes, and dark charcoal, brown, or reddish-black color. They move on walls and ceilings. They hunt by vibration through stone. Ordinary swords and arrows are largely ineffective against armored surfaces. Joints and the underside are proposed weak points. Confirmed look, including eyes and antennae, remains open. How widely the name Cavern Crawler is used is open. Author knowledge, withheld: the demon is breaking free slowly; life notices and flees; creatures leave the deep wood and come toward the settlements. The later locked revelation is that the cage is failing. This scene withholds the underlying cause and the larger significance of the encounter. Observable crawler behavior, danger, and aggression may appear.'
+  sources:
+  - source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+    section_id: 2-place
+  - source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+    section_id: 6-capabilities
+  - source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+    section_id: 7-limitations
+  - source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+    section_id: 10-open
+  - source_id: domain/anvernish/world/geography
+    section_id: 18-creature-habitats
+  - source_id: domain/anvernish/world/world
+    section_id: 15-creatures-and-ecology
+  - source_id: domain/anvernish/book1/questions/why-are-cavern-crawlers-behaving-so-aggressively
+    section_id: question
+- kind: magic
+  text: 'Magic in Avernesh is threadweaving: the perception and manipulation of magical threads. A thread is a raw manifestation of magic within reality. A weave is a deliberate arrangement of threads constructed to produce an intended effect. Threads occur naturally throughout the world. Weavers perceive, access, and manipulate threads. Weave-sight is the ability to perceive magical threads and their arrangements. It can perceive naturally occurring magic and constructed weaves. Weave-sight is a capability, not a dimension. Seeing a weave is not understanding it. Kaelin has weave-sight. What magic is, and what people believe it is, can differ. Common knowledge includes that weavers exist and that most specialize in one form of weaving. That magic is the manipulation of threads is true and not common knowledge. Time concerns temporal relationships. A known manifestation lets a weaver perceive events before they occur. That awareness does not automatically grant the speed, strength, position, or means to respond. Kimmi is Vitality. Before the panther she already has extraordinary strength, unusual durability, above-average endurance, and accelerated natural healing. Those qualities largely exist as inherent qualities. This file does not establish a latent-weave mechanism. Whether every internal weave is Vitality is open. A living body can hold a lasting magical weave. The precise relationship between Kimmi preexisting capabilities and the later awakened weave stays open. Magic has limits. How common weavers are remains open. How weaving is taught is open. Author knowledge, withheld from comprehensive explanation: Kaelin is one of the only two multi-weavers. Power comes later. This scene withholds the full structure, possibilities, and limitations of the magic system.'
+  sources:
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 3-threads-and-weaves
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 4-weave-sight
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 10-time
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 12-vitality
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 16-bodily-enhancement
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 19-costs-and-limits
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 20-knowledge-and-teaching
+  - source_id: domain/anvernish/world/world
+    section_id: 4-magic-system
+- kind: preceding
+  text: 'Book-present continuity: the five soldiers left Highmere for Stonehollow. The investigation entered the settlement, gathered actionable information, and established an urgent need to go underground. That scene ended at the mine threshold with unresolved danger. This scene continues immediately. The current assignment names Renn and the children in the old tally room, in imminent danger, and makes their rescue the primary objective. Dain provided testimony and directions. The road prose and road observation are approved canon. The investigation and approach pages remain draft and are not approved canon. No approved observation exists for 150 or 160. Last authoritative book-present location from the road observation is the halt at the stone watering trough; later approach and investigation events remain unobserved. Treat the investigation rescue commitments named on this scene card as the immediate book-present circumstances this scene continues. Earlier, Kimmi ordered that anyone coming from the outpost be heard out. The messenger gave no number of attackers or survivors. These are preceding circumstances, not mandatory beats.'
+  sources:
+  - source_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    section_id: preceding-events
+  - source_id: domain/anvernish/book1/scenes/150-stonehollow-approach
+    section_id: preceding-events
+  - source_id: domain/anvernish/book1/scenes/120-outside-tavern
+    section_id: preceding-events
+  - source_id: domain/anvernish/book1/worldstate/resolved
+    section_id: kimmi
+  - source_id: domain/anvernish/book1/questions/can-the-soldiers-reach-and-protect-renn-and-the-children
+    section_id: question
+- kind: scene
+  text: Continue immediately from the preceding scene. Kimmi and Kaelin advance toward the old tally room after Renn voice and sounds of danger. Preserve the other soldiers established positions, instructions, equipment, and responsibilities. Reveal the mine through urgent movement. Establish Renn and the children circumstances and the obstacles to withdrawal, consistent with Dain directions. Encounter cavern crawlers and fight them while protecting civilians. Kaelin demonstrates swordsmanship enhanced by deliberate Time weaving. During an early application, the reader experiences weave-sight, thread selection, and formation of a practiced Time weave from his perspective. The completed weave gives immediate knowledge of an impending event. Companions witness extraordinary composure at ordinary physical speed. Weaving costs him, beginning as pressure behind the eyes. Later weaves can be shown more briefly. Kimmi shows extraordinary strength, damages her sword, and propels a loaded ore cart. During that exertion Kaelin briefly perceives a colored structural weave within her. She does not consciously activate it. Ordinary observers cannot see the threads. Garrick, Brenna, and Torven contribute. Fatigue reduces Kaelin Time advantage. Kimmi remains formidable and mortal. Overcome the immediate threat enough to withdraw Renn and the children. Victory is the rescue, not killing every creature underground. Leave aftermath for the next scene.
+  sources:
+  - source_id: domain/anvernish/book1/spine
+    section_id: point-7
+  - source_id: domain/anvernish/book1/questions/can-the-soldiers-reach-and-protect-renn-and-the-children
+    section_id: question
+  - source_id: domain/anvernish/book1/questions/what-is-kaelin-doing-when-he-fights
+    section_id: question
+  - source_id: domain/anvernish/book1/questions/what-are-the-true-limits-of-kimmis-strength
+    section_id: question
+  - source_id: domain/anvernish/book1/questions/how-extensive-are-kaelins-temporal-abilities
+    section_id: question
+- kind: constraint
+  text: Withhold the underlying cause of the regional disturbances. Withhold a comprehensive explanation of Time weaving. Withhold the full structure, possibilities, and limitations of the magic system. Withhold the full nature, origin, and significance of Kimmi internal magical weave. Withhold the mechanisms through which she might develop conscious control. Withhold future developments in either protagonist abilities. Withhold the larger significance of the encounter. Do not name a king. How common magic is in daily work stays open. How widely the name Cavern Crawler is used is open. Confirmed crawler look remains open. Do not treat the later panther awakening as already happened. Do not give Kaelin Power. Preserve Kimmi unawakened opening capabilities. Do not imply ordinary observers can see threads without weave-sight. Do not imply Kimmi consciously forms the internal pattern.
+  sources:
+  - source_id: domain/anvernish/book1/questions/what-larger-disturbance-might-explain-the-creatures
+    section_id: question
+  - source_id: domain/anvernish/book1/questions/how-extensive-are-kaelins-temporal-abilities
+    section_id: question
+  - source_id: domain/anvernish/book1/questions/what-are-the-true-limits-of-kimmis-strength
+    section_id: question
+  - source_id: domain/anvernish/world/bios/monsters/cavern-crawler
+    section_id: 10-open
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 21-constraints
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 4-weave-sight
+  - source_id: domain/anvernish/book1/questions/what-is-kaelin-doing-when-he-fights
+    section_id: question
+unresolved_questions:
+- Whether the soldiers can reach and protect Renn and the children is the scene question. Extended reunions wait for aftermath.
+- How much more is possible through the magical patterns Kaelin perceives remains a reader question. A comprehensive Time explanation is withheld.
+- How extensive Kaelin temporal abilities are remains a reader question. Future developments are withheld.
+- What the intricate magic within Kimmi is, and the true limits of her capabilities, remain a reader question. Full nature, origin, and conscious control are withheld.
+- Why cavern crawlers are behaving aggressively near settlements remains a reader question. The cause is withheld.
+- What larger disturbance explains the creatures remains a reader question. Larger significance is withheld.
+- Confirmed crawler look, including eyes and antennae, remains open.
+- How widely the name Cavern Crawler is used is open.
+- How common magic is in daily work is open.
+- No king is locked.
+- Brenna daughter name stays open.
+- Dice-table positions for Garrick and Torven stay open.
+- Whether Kimmi preexisting strength is latent Vitality stays open.
+contradictions:
+- Standing geography and the spine name the destination Stonehollow. The tavern and outside-tavern pages still call it the outpost. Preserve both.
+- Kimmi biography says she is Vitality. The same biography also says she does not start the book as a weaver who understands Vitality. Treat opening portrayal from the opening facts.
+- Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings.
+- The crawler bio still says Book One appearance waits for scenes and beats. This scene card and beats now place cavern crawlers in the Stonehollow mine encounter.
+- The 170 assignment continues from the investigation and names Renn, the children, the tally room, and Dain. Investigation prose remains draft, and no approved observation exists for 150 or 160.
+- Worldstate records that Kimmi inner weave is not yet awakened. The biography places awakening of that inner weave at the later panther encounter. This scene asks Kaelin to perceive a fleeting intricate internal weave during her extraordinary exertion. Preserve the distinction. Do not silently resolve whether a visible internal pattern now is the later awakened weave, latent Vitality, or another open relationship.
+temporal_limitations:
+- Approved initial worldstate and the approved tavern, outside-tavern, and road observations supply last authoritative book-present conditions. No approved observation exists for 150-stonehollow-approach or 160-stonehollow-investigation.
+- Kimmi and Kaelin biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later panther, temple, staff, choosing, and last-battle events are omitted.
+- No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
+- Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
+- World articles remain fully inventoried. Selection omitted later-book places and fights that this mine encounter does not need.
+notes: Refreshed after road observation approval. Mine prose unchanged. Road continuity is authoritative. Rescue continues from the investigation discovery.
+scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+work: domain/anvernish/book1/work
+type: context-selection
+status: superseded
+freshness: historical
+id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/context/history/008-selection

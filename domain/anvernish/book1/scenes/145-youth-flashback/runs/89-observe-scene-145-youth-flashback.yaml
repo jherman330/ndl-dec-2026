@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/89-observe-scene-145-youth-flashback
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/145-youth-flashback
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/145-youth-flashback
+  - domain/anvernish/book1/worldstate/initial
+outputs:
+  - domain/anvernish/book1/observations/145-youth-flashback
+  - domain/anvernish/book1/worldstate/145-youth-flashback
+prompt: Observation after author approval of Youth Flashback prose. Prior youth state is the approved initial baseline. Observation left draft. Enrichment was not accepted.
+next_action: Author review of the youth observation. Do not approve it until the author asks. Do not revise prose.

@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/90-specify-scene-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  - domain/anvernish/book1/scenes/145-youth-flashback
+outputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  - domain/anvernish/book1/heatmaps/150-stonehollow-approach
+prompt: Align the approach specification with the Youth Flashback insertion. Return to the present after childhood and youth. Preserve existing approach, childhood, and youth prose.
+next_action: Align the matching approach return beat. Do not revise approach prose.

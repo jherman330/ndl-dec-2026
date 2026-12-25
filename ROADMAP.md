@@ -52,6 +52,7 @@ Evaluate these with existing brief assembly, context selection, inspect output, 
 - Novelist runtime context isolation: whether inherited conversation, workspace, or review context can contaminate a supposedly brief-only writing call, and how existing run records already report that limitation.
 - Deliberate journey intent delivery: whether accepted or proposed journey tags should ever reach novelist context, and if so how they remain planning intent rather than extra beats or canon.
 - Comparative generation experiments: whether later controlled regenerations, using existing workflows, can distinguish specification effects from novelist choice. Do not regenerate approved or author-liked Act I prose for this evaluation unless the author later asks.
+- Context freshness after presentation-order change: stored context selections currently become stale only when their inventory `input_hash` changes. After Youth Flashback was inserted between childhood and the Stonehollow approach, Scene 150's selection remained marked fresh even though its projection still treated childhood as the previous presented scene and omitted the youth memory. Later specification edits did stale Scenes 160 and 170. Evaluate whether presentation-order changes, newly approved intervening scenes, and newly approved observations should invalidate downstream selections even when a scene's own card hash is unchanged. Do not implement this during Act I completion.
 
 This item should not block completion of Act I.
 
@@ -70,6 +71,13 @@ Evaluate retention and later retrieval of narratively useful personal details, r
 Review actual observation artifacts and the context delivered to the novelist. The tavern observation repeats identities and facts across events, immediate continuity, reader revelations, enrichment, character information and notes. Some repetition is appropriate because sections have distinct responsibilities. Measure relevance, duplication, evidence quality, context size and preservation of author/character/reader knowledge distinctions. Verify identity mappings against established context rather than treating inference as explicit prose evidence. Optimize projected context before considering observation schema changes; retain provenance and meaningful distinctions.
 
 These three items should not block NDL-004 or completion of Act I. Evaluate them with real manuscript evidence and existing mechanisms before authorizing implementation.
+
+## Act I editorial pass — deferred manuscript notes
+
+These notes are for the final Act I editorial pass. They are not authorization to revise current prose.
+
+- Youth geography: childhood places the schoolhouse a few miles from Highmere. The Youth Flashback page places Highmere's walls as a rumor on the southern horizon, too far to see. The settlement name remains open. Do not lock a distance until that pass.
+- Mine testimony: Scene 160 records Dain's directions as "Old tally room. First left off the cartway. There's a door." Scene 170 says "Dain had said three steps." Preserve both pages until the editorial pass decides whether the testimony should match.
 
 ## Other previously discussed candidates — pending reconciliation
 

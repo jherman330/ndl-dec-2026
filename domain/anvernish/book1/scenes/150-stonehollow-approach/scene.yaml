@@ -9,11 +9,13 @@ temporal_scope: book-present
 
 literary_intent: >
   Return naturally to the present following the childhood
-  flashback and continue the party's journey toward
-  Stonehollow. Allow the reader's newly acquired understanding
-  of Kimmi and Kaelin's shared history to enrich their
-  present-day companionship without explicitly explaining
-  the emotional connection.
+  and Youth Flashback memories and continue the party's
+  journey toward Stonehollow. Allow the reader's newly
+  acquired understanding of Kimmi and Kaelin's shared
+  history, including ordinary youth happiness and Kimmi's
+  longstanding attraction, to enrich their present-day
+  companionship without explicitly explaining the emotional
+  connection.
 
   Reveal the distinctive regional identity of this part
   of Avernesh. Develop the reader's understanding of the
@@ -31,7 +33,8 @@ literary_intent: >
 
 reader_learning:
   - Kimmi and Kaelin's present companionship carries
-    the weight of their shared childhood.
+    the weight of their shared childhood and the happier
+    youth that followed it.
   - Stonehollow exists for reasons connected to the
     region's resources, history, and economic activity.
   - The surrounding wilderness has a distinctive ecology
@@ -70,7 +73,8 @@ beats_id: domain/anvernish/book1/beats/150-stonehollow-approach
 
 summary: >
   The narrative returns to the present at the roadside
-  resting place where Kimmi and Kaelin share an apple.
+  resting place where Kimmi and Kaelin share an apple,
+  after the childhood and Youth Flashback memories.
   The party resumes its journey toward Stonehollow.
 
   As they travel, the reader discovers more about the
@@ -93,8 +97,9 @@ transition: >
   situation or initiate the mine encounter.
 
 author_requirements:
-  - Return to the present after the existing childhood flashback.
+  - Return to the present after the existing childhood flashback and the Youth Flashback.
   - Preserve the existing 130-childhood prose without modification.
+  - Preserve the existing 145-youth-flashback prose without modification.
   - Do not resolve the settlement's situation or initiate the mine encounter.
 
 cast:

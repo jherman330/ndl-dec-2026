@@ -14,9 +14,9 @@ beats:
       roadside resting place.
 
       Allow the emotional resonance of the childhood
-      flashback to remain implicit. The characters need
-      not discuss their childhood or acknowledge that
-      a memory has occurred.
+      flashback and the Youth Flashback to remain implicit.
+      The characters need not discuss those memories or
+      acknowledge that a memory has occurred.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/150-stonehollow-approach#2

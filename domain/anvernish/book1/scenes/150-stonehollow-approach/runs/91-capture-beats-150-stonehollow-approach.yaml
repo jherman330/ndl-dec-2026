@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/runs/91-capture-beats-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/beats/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+outputs:
+  - domain/anvernish/book1/beats/150-stonehollow-approach
+prompt: Align the return beat with the Youth Flashback insertion. Childhood and youth resonance remain implicit. Existing approach prose is unchanged.
+next_action: Refresh the approach context selection. Do not generate or revise prose.
