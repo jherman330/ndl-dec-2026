@@ -47,5 +47,12 @@ beats:
     order: 7
     beat_type: payoff
     action: >-
-      Close with Kimmi's decision to rest overnight and investigate the Elderwood the following morning. Leave the cause unresolved.
+      Establish Kimmi's decision to rest overnight and investigate the Elderwood the following morning. Leave the cause unresolved.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/180-mine-aftermath#8
+    order: 8
+    beat_type: other
+    beat_type_label: quiet closing moment
+    action: >-
+      Late that night, Kimmi notices Kaelin's absence and finds him secluded in meditation after the day's magical exertion. She recognizes the familiar practice from their shared history and quietly leaves him undisturbed. Keep the moment brief and grounded in Kimmi's perspective, without explaining his internal experience or introducing a new romantic or magical milestone. End on her respecting his solitude.
     flexibility: required
