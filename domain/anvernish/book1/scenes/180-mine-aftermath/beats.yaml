@@ -1,0 +1,51 @@
+id: domain/anvernish/book1/beats/180-mine-aftermath
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
+status: draft
+beats:
+  - id: domain/anvernish/book1/beats/180-mine-aftermath#1
+    order: 1
+    beat_type: payoff
+    action: >-
+      Reunite the three rescued children with their families. Allow cheers, tearful gratitude and grief for those lost; do not invent named casualties or resolve unconfirmed fates.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/180-mine-aftermath#2
+    order: 2
+    beat_type: reveal
+    action: >-
+      While Kimmi participates in the celebration, Kaelin questions the mine leader. Incursions from the Elderwood have worsened over time, and even ordinary wildlife behaves abnormally, such as frightened deer running through occupied parts of the settlement. The locals know the forest well enough to recognize the change. Keep the cause unknown.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/180-mine-aftermath#3
+    order: 3
+    beat_type: recognition
+    action: >-
+      Kimmi notices Kaelin's serious demeanor, leaves the celebration and joins him, shifting naturally into her command role.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/180-mine-aftermath#4
+    order: 4
+    beat_type: other
+    beat_type_label: command decision
+    action: >-
+      They assess the continuing threat. Kimmi determines that investigation is warranted and rallies those fit for further duty, accounting for injuries and equipment.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/180-mine-aftermath#5
+    order: 5
+    beat_type: other
+    beat_type_label: recovery
+    action: >-
+      Allow practical care, food, equipment assessment and natural soldier camaraderie or humor without diminishing the consequences of the rescue.
+    flexibility: flexible
+  - id: domain/anvernish/book1/beats/180-mine-aftermath#6
+    order: 6
+    beat_type: other
+    beat_type_label: soldier reaction
+    action: >-
+      During recovery, soldiers discuss Kaelin's unnerving proximity to lethal blows, anchored in Garrick witnessing the crawler's jaws close a hand's breadth below Kaelin's cheek. Establish that companions have seen comparable judgment before, without inventing a detailed prior encounter. Allow admiration, bewilderment or unease; preserve the reality that he was injured when fatigued. If involved, Kaelin remains understated. No new knowledge of Time mechanics or capability.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/180-mine-aftermath#7
+    order: 7
+    beat_type: payoff
+    action: >-
+      Close with Kimmi's decision to rest overnight and investigate the Elderwood the following morning. Leave the cause unresolved.
+    flexibility: required
