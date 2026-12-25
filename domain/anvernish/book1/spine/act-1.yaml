@@ -161,10 +161,11 @@ scenes:
     status: proposed
     alignment: existing
 - order: 13
-  title: Aftermath
+  title: Mine aftermath
   status: proposed
   plan_id: act1-aftermath
-  note: After the mine fight they go deeper into the woods. Not yet written. Proposed embedded character beats. Let the soldiers react to the rescue and Kaelin's unsettling combat certainty; their personal concerns and shared duty inform the decision to go deeper. Kimmi and Kaelin can disagree about what they owe the settlement without either becoming careless or selfish.
+  scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
+  note: Rescue payoff, escalating ecological disturbance, soldier reactions and decision to investigate the Elderwood after overnight rest.
   journey_tags:
   - track_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility
     role: texture
@@ -174,17 +175,17 @@ scenes:
     role: reinforce
     status: proposed
     alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/practiced-combat-time
+    role: reinforce
+    status: proposed
+    alignment: planned
+    beat_id: domain/anvernish/book1/beats/180-mine-aftermath#6
 - order: 14
-  title: The rift
-  status: proposed
-  plan_id: act1-rift
-  note: Historical Aldemar interlude, provisionally after the Stonehollow aftermath and before the hunt. Following Kaelin's deliberate Time weaving, show the master manipulating multiple kinds of threads, accidentally opening a rift, then a clawed hand reaching through. Cut on his horror. Do not depict the battle or capture. Exact placement remains open. See Aldemar's arc.
-- order: 15
   title: The hunt
   status: proposed
   plan_id: act1-hunt
-  note: Sylvan hunting what she thinks is a panther, then coming upon the panther and the party.
-- order: 16
+  note: Immediately after aftermath, an unidentified figure stalks through the forest. Readers may infer a connection to the disturbances without explicit confirmation. Sylvan is actually hunting the panther. Do not reveal her identity or quarry here.
+- order: 15
   title: The panther
   status: proposed
   plan_id: act1-panther
@@ -211,3 +212,8 @@ scenes:
     role: delta
     status: proposed
     alignment: planned
+- order: 16
+  title: The rift
+  status: maybe
+  plan_id: act1-rift
+  note: Historical Aldemar interlude, unplaced; retained here as an optional planning entry, not part of the Act 1 reading sequence. Following Kaelin's deliberate Time weaving, show the master manipulating multiple kinds of threads, accidentally opening a rift, then a clawed hand reaching through. Cut on his horror. Do not depict the battle or capture. Exact placement remains open. See Aldemar's arc.
