@@ -1,0 +1,46 @@
+id: domain/anvernish/book1/scenes/185-elderwood-hunt
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 185
+act_id: domain/anvernish/book1/spine/act-1
+temporal_scope: book-present
+literary_intent: >-
+  A brief nocturnal interlude that turns the settlement's ecological unease into immediate mystery. Invite suspicion through observable behavior rather than false narration.
+reader_learning:
+  - An unidentified presence is moving purposefully through the Elderwood at night.
+reader_wonder:
+  - Who or what is moving through the forest, and what is it seeking?
+reader_withhold:
+  - The figure's identity, quarry and protective intent.
+  - The cause of the wider disturbances.
+beats_id: domain/anvernish/book1/beats/185-elderwood-hunt
+summary: >-
+  Sylvan is tracking the panther through the Elderwood on the night after the mine rescue. This is author truth, not reader knowledge. Her pursuit is separate from the Watch expedition.
+transition: >-
+  End within the nocturnal hunt, with the pursuit unresolved. The next independent scene resumes the Watch's investigation and leads to the panther encounter; do not write that encounter here.
+author_requirements:
+  - Keep this a short atmospheric interlude, not a full action sequence; approximately 400–700 words is an advisory ceiling range, and shorter is acceptable.
+  - Use external observation without access to the figure's thoughts. Do not name Sylvan or identify the quarry, show recognizable facial features, or explicitly identify Nature weaving.
+  - Convey her established grace and near silence without implying she is a monster or asserting that she caused the disturbances.
+  - Do not establish new magical mechanics, an exact tracking range, a confrontation, or a connection to the Watch's location.
+  - The removed closing passage from Scene 180 is optional candidate material, not approved prose for this scene.
+cast:
+  appearing:
+    - name: Sylvan
+      id: domain/anvernish/world/bios/sylvan
+      familiarity: stranger
+      name_known: false
+  impacting: []
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/sylvan
+  locations:
+    - the-northern-frontier
+  factions: []
+  entities: []
+  artifacts:
+    - domain/anvernish/world/world
+    - domain/anvernish/world/geography
+    - domain/anvernish/world/magic-system
