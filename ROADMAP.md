@@ -8,6 +8,19 @@ This is a living list of priorities and potential enhancements, not blanket auth
 - Implement [NDL-004 — Prose Organization and Editorial Revisions](work-orders/0004-prose-organization-and-editorial-revisions.md), including the dedicated revise-prose skill, before completing Act I prose.
 - Continue NDL-003 journey integration into scene cards, beats and heatmaps; pilot editorial revision on Road to Stonehollow after its specification updates. Preserve effective existing prose, then generate remaining Act I scenes and review the continuous manuscript.
 
+## Post-Scene Delta Manifest and Author Review — High, next engineering priority after Act I
+
+Do not interrupt Act I generation or editorial review. Define a scoped work order after Act I is complete; this roadmap entry is not implementation authorization.
+
+Objective: immediately after each prose generation or revision, present an author-facing manifest of meaningful observed changes against prior authoritative state and planned scene intent. The author should be able to spot unintended changes (for example, Kimmi losing a leg) without inspecting technical artifacts.
+
+- Surface proposed changes to bios, world/geography, magic, temporal worldstate, relationships, character and reader knowledge, journeys, and narrative continuity. Show subject, previous state, observed change, affected artifact/domain, classification, and concise prose evidence.
+- Distinguish planned realized deltas, emergent potentially valuable deltas, unexpected material changes, missing planned deltas, and demonstrations/reinforcement without state advancement. Preserve uncertainty and author/character/reader knowledge boundaries.
+- Separate enduring bio/world enrichments from transient state (injury, gear, location, fatigue). Prioritize material exceptions over routine detail; retain evidence and source prose revision/hash.
+- Support author acceptance, rejection, or prose revision using existing approval workflows. Rejecting an observation does not erase a contradictory event from prose; flag manuscript/state inconsistency and reobserve revised prose before authoritative projection. Do not silently approve canon.
+- Evaluate existing observations, enrichment, contribution journal, journey realization and state projection first. Prefer a review projection over new persistence or schema changes. Consolidate overlapping roadmap investigations where appropriate.
+- Pilot on actual Act I scenes, especially the panther encounter, and assess completeness, false positives, missing milestones, author usability, and downstream continuity. This is also a control for later sequential/autonomous generation.
+
 ## Authoring Context Quality and Execution Provenance — High, deferred evaluation
 
 Defer implementation until Act I is complete. This item is not authorization to change architecture, skills, schemas, or current Act I prose.
