@@ -1,0 +1,27 @@
+id: domain/anvernish/book1/beats/185-elderwood-hunt
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
+status: draft
+beats:
+  - id: domain/anvernish/book1/beats/185-elderwood-hunt#1
+    order: 1
+    beat_type: other
+    beat_type_label: nocturnal presence
+    action: >-
+      Establish the Elderwood at night and an unidentified figure moving with extraordinary quiet and deliberation.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/185-elderwood-hunt#2
+    order: 2
+    beat_type: other
+    beat_type_label: pursuit
+    action: >-
+      Through a small observable change in behavior, suggest that the figure is following something. Let the novelist choose the physical details; do not disclose the target or motive.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/185-elderwood-hunt#3
+    order: 3
+    beat_type: other
+    beat_type_label: unresolved departure
+    action: >-
+      End as the figure continues its pursuit or passes beyond sight, leaving the reader uncertain about its role in the forest's troubles.
+    flexibility: required
