@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/190-panther-encounter
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/190-panther-encounter
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 9
+    rationale: Compressed approach, explosive combat, brief dread and intimate aftermath.
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: action_intensity
+    value: 10
+    rationale: Overwhelming physical encounter.
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: dramatic_tension
+    value: 10
+    rationale: Competence fails and survival is uncertain.
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: emotional_intensity
+    value: 10
+    rationale: Permanent loss and impending death.
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: character_development
+    value: 9
+    rationale: Mortality and emotional restraint break through.
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: character_revelation
+    value: 9
+    rationale: Attachment and Sylvan's nature emerge through action.
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: worldbuilding
+    value: 5
+    rationale: Functional woodland terrain and natural predator ecology.
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 9
+    rationale: Abnormal behavior and unexplained weave intervention.
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: stakes
+    value: 10
+    rationale: Death and uncertain survival.
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: humor_and_levity
+    value: 2
+    rationale: Brief morning confidence only.
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: narrative_progression
+    value: 10
+    rationale: Act climax and major journey deltas.
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 9
+    rationale: Sylvan's ordered weave and unprecedented intervention.
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: intimacy
+    value: 8
+    rationale: Quiet recognition amid impending loss.
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: discovery
+    value: 9
+    rationale: Manipulation of another weaver's work.
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
