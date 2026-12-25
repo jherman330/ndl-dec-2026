@@ -1,0 +1,308 @@
+input_hash: 2543fb9094cf39f1fdb5b54eb0b69f8ecb65b30b278a4df8c12a56109af84362
+inventory_includes: []
+requested_sources: []
+selected:
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: sylvan
+  rationale: Required Sylvan biography. Reader does not yet receive her name, gender, clothing, or identity.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: 1-identity
+  rationale: Required Sylvan biography. Author knowledge of appearance and movement; reader-facing identifying details stay withheld.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: 2-place
+  rationale: Required Sylvan biography. Place knowledge stays author-side so the page does not name her home or role.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: 3-history
+  rationale: Required Sylvan biography. History is author knowledge. Future panther meeting and later journey stay future.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: 4-character
+  rationale: Required Sylvan biography. Personality, patience, and reserve inform the pursuit without identifying her.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: 5-relationships
+  rationale: Required Sylvan biography. Relationships remain author knowledge. The Watch is not yet known to her on the page.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: 6-capabilities
+  rationale: Required Sylvan biography. Nature mastery is author knowledge. This scene withholds a comprehensive Nature display.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: weaving-metrics
+  rationale: Required Sylvan biography. Metrics stay author knowledge and are not named on the page.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: treewalking
+  rationale: Required Sylvan biography. Treewalking is available as author knowledge and is not required to appear.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: forest-awareness
+  rationale: Required Sylvan biography. Forest awareness can inform a purposeful response to an ambiguous cue without naming the mechanism.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: reinforced-living-material
+  rationale: Required Sylvan biography. Combat capabilities stay author knowledge and are not demonstrated here.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: ranged-nature-attacks
+  rationale: Required Sylvan biography. Combat capabilities stay author knowledge and are not demonstrated here.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: accelerated-and-directed-growth
+  rationale: Required Sylvan biography. Growth capabilities stay author knowledge and are not demonstrated here.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: forest-scale-weaving
+  rationale: Required Sylvan biography. Forest-scale weaving stays author knowledge and is not demonstrated here.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: biological-properties
+  rationale: Required Sylvan biography. Healing and biological effects stay author knowledge and are not demonstrated here.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: combat-identity
+  rationale: Required Sylvan biography. Combat identity stays author knowledge. This interlude is pursuit, not combat.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: 7-limitations
+  rationale: Required Sylvan biography. Nature-only limits remain author knowledge.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: 8-knowledge-and-belief
+  rationale: Required Sylvan biography. Beliefs about the demon stay author knowledge and withheld from the reader.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: 9-constraints
+  rationale: Required Sylvan biography. Locked identity constraints remain author knowledge.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: 10-open
+  rationale: Required Sylvan biography. Open limits stay unresolved.
+- source_id: domain/anvernish/world/geography
+  section_id: 1-overview
+  rationale: Required geography. Book One stays in Valdren and the northern wilderness.
+- source_id: domain/anvernish/world/geography
+  section_id: 2-places
+  rationale: Required geography. Elderwood, Stonehollow, and Verdant Hollow names stay distinct. The Hollow is not used to identify the figure.
+- source_id: domain/anvernish/world/geography
+  section_id: 6-the-elderwood
+  rationale: Required geography. This scene takes place in the nocturnal Elderwood. A panther lives there and fled.
+- source_id: domain/anvernish/world/geography
+  section_id: 7-the-verdant-hollow
+  rationale: Required geography. Author knowledge of Sylvan's home. Do not use that place to identify the figure.
+- source_id: domain/anvernish/world/geography
+  section_id: 10-the-northern-frontier
+  rationale: Required location dependency. Stonehollow sits on the frontier beside the Elderwood.
+- source_id: domain/anvernish/world/geography
+  section_id: 18-creature-habitats
+  rationale: Required geography. Panther habitat and open Dreadstalker equivalence.
+- source_id: domain/anvernish/world/geography
+  section_id: 20-open
+  rationale: Required geography. Distances and climates stay open.
+- source_id: domain/anvernish/world/geography
+  section_id: geography-of-avernesh
+  rationale: Required geography source header.
+- source_id: domain/anvernish/world/world
+  section_id: avernesh
+  rationale: Required world source.
+- source_id: domain/anvernish/world/world
+  section_id: 1-world-identity
+  rationale: Required world source. Medieval high-fantasy world identity.
+- source_id: domain/anvernish/world/world
+  section_id: 2-tone-and-atmosphere
+  rationale: Required world source. Adventure and genuine danger belong here.
+- source_id: domain/anvernish/world/world
+  section_id: 4-magic-system
+  rationale: Required world source. Magic is threadweaving. Ordinary observers do not see threads.
+- source_id: domain/anvernish/world/world
+  section_id: 7-civilization
+  rationale: Required world source. Frontier civilization context.
+- source_id: domain/anvernish/world/world
+  section_id: 15-creatures-and-ecology
+  rationale: Required world source. Flight of life, panther, and open Dreadstalker question. Cause of flight stays withheld.
+- source_id: domain/anvernish/world/world
+  section_id: 17-world-rules-and-constraints
+  rationale: Required world source. Sylvan weaves Nature only.
+- source_id: domain/anvernish/world/world
+  section_id: 18-mysteries-and-hidden-truths
+  rationale: Required world source. Cage failure and demon imprisonment stay withheld.
+- source_id: domain/anvernish/world/world
+  section_id: 19-unresolved-decisions
+  rationale: Required world source. How common magic is remains open.
+- source_id: domain/anvernish/world/magic-system
+  section_id: threadweaving
+  rationale: Required magic source.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 1-identity
+  rationale: Required magic source. Threadweaving identity.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 3-threads-and-weaves
+  rationale: Required magic source. Threads are not visible without weave-sight.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 4-weave-sight
+  rationale: Required magic source. Ordinary observers cannot perceive threads.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 13-nature
+  rationale: Required magic source. Nature is life. This scene withholds a Nature explanation.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 19-costs-and-limits
+  rationale: Required magic source. Costs and limits remain author knowledge.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 20-knowledge-and-teaching
+  rationale: Required magic source. What people believe about magic can differ from what it is.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 21-constraints
+  rationale: Required magic source. Magic constraints remain in force.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 22-open
+  rationale: Required magic source. Open magic questions stay open.
+- source_id: domain/anvernish/world/woodland-creatures
+  section_id: woodland-creatures-of-avernesh
+  rationale: Inventoried woodland catalog. Proposed species, not locked.
+- source_id: domain/anvernish/world/woodland-creatures
+  section_id: flying-and-nocturnal-creatures
+  rationale: Nocturnal Elderwood life may appear without identifying the quarry.
+- source_id: domain/anvernish/world/woodland-creatures
+  section_id: woodland-animals
+  rationale: Ordinary woodland animals may appear. Most are not hostile.
+- source_id: domain/anvernish/world/woodland-creatures
+  section_id: rare-woodland-beings
+  rationale: Rare woodland beings exist. They need not appear.
+- source_id: domain/anvernish/world/woodland-creatures
+  section_id: constraints
+  rationale: Catalog constraints. Sylvan does not own the wood's creatures.
+- source_id: domain/anvernish/world/woodland-creatures
+  section_id: open
+  rationale: Catalog openness remains unresolved.
+- source_id: domain/anvernish/book1/scenes/180-mine-aftermath
+  section_id: preceding-events
+  rationale: Immediate predecessor. Aftermath ends late at night in Stonehollow after the decision to investigate the Elderwood in the morning.
+- source_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  section_id: preceding-events
+  rationale: Mine rescue circumstances that precede the overnight rest.
+- source_id: domain/anvernish/book1/spine
+  section_id: point-7
+  rationale: After the aftermath the Watch will go deeper into the woods. That movement is later and is not this scene.
+- source_id: domain/anvernish/book1/spine
+  section_id: point-8
+  rationale: Later panther encounter. Do not write that encounter here.
+- source_id: domain/anvernish/book1/observations/140-road-to-stonehollow
+  section_id: new-details
+  rationale: Approved road details. Later settlement events remain unobserved.
+- source_id: domain/anvernish/book1/observations/140-road-to-stonehollow
+  section_id: unresolved
+  rationale: Road page left fleeing wildlife and unidentified hair through a hedge. Cause remains unspecified.
+projection:
+- kind: character
+  text: 'Viewpoint familiarity for this scene. Knowing someone does not always mean using a name. Reader-facing secrets remain withheld even when the novelist knows them. The declared appearing cast is Sylvan. Familiarity is stranger. The reader does not yet know her name. Author knowledge: the unidentified presence is Sylvan. Do not name her on the page. Do not identify her gender. Do not show recognizable clothing, hair, eyes, sandals, height as a portrait, or other identifying details. Do not identify her as a Nature weaver, caretaker, or ancient scholar. The Watch party does not appear. The declared cast is an expectation, not an allowlist.'
+  sources:
+  - source_id: domain/anvernish/world/bios/sylvan
+    section_id: sylvan
+  - source_id: domain/anvernish/world/bios/sylvan
+    section_id: 1-identity
+- kind: world
+  text: 'The land is Avernesh, a medieval high-fantasy world of forests, ranges, rivers, wild country, cities, villages, and frontier posts. Eldara is a continent. Valdren is a kingdom on Eldara. Book One stays inside Valdren and the wilderness beyond its northern frontier. Highmere is the capital of Valdren and the city of the watch. Humans are the common people. How common magic is in daily work is open. Adventure and genuine danger belong here. Civilization is medieval craft: farms, smiths, mines, rivers, stone walls, taverns, a watch.'
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+  - source_id: domain/anvernish/world/world
+    section_id: 1-world-identity
+  - source_id: domain/anvernish/world/world
+    section_id: 2-tone-and-atmosphere
+  - source_id: domain/anvernish/world/world
+    section_id: 7-civilization
+  - source_id: domain/anvernish/world/geography
+    section_id: 1-overview
+- kind: location
+  text: This scene takes place in the Elderwood at night, after the Stonehollow mine rescue. The Elderwood is the old forest. Life flees out of it. The wood is seen before Sylvan is named. Old, alive, and large. It extends across northern Valdren. Human work sits mostly on the outer edge. The forest holds rivers, streams, hidden valleys, ancient groves, unicorns, sprites, an owlbear, a treant, waterfalls, mountains, and trees. A panther lives in that country and is one of the creatures that fled. Stonehollow is a mine and outpost on the Northern Frontier. The Verdant Hollow is deep in the Elderwood; do not use that home, or any other identifying place, to name the figure. After the aftermath the Watch will go deeper into the woods; that movement is later and is not this scene.
+  sources:
+  - source_id: domain/anvernish/world/geography
+    section_id: 6-the-elderwood
+  - source_id: domain/anvernish/world/geography
+    section_id: 7-the-verdant-hollow
+  - source_id: domain/anvernish/world/geography
+    section_id: 10-the-northern-frontier
+  - source_id: domain/anvernish/world/geography
+    section_id: 18-creature-habitats
+  - source_id: domain/anvernish/book1/spine
+    section_id: point-7
+- kind: character
+  text: 'Author knowledge, withheld from the reader: Sylvan is an ancient human Nature weaver, centuries old, ancient rather than elderly. She is about seven feet tall, proportionate, slender but physically substantial, with long dark brown hair and strands of silver, and deep green eyes. She wears well-kept robes in earthy greens, browns, and muted natural colors, and simple leather sandals. She moves with exceptional grace, deliberation, and near silence. Nature is her one weaving dimension. She can sense disturbances through living vegetation. In a forest, living trees can be passageways for her. She is reserved, patient, and economical. This scene is a brief, unsettling nocturnal interlude. Do not demonstrate a comprehensive Nature display, name her, reveal gender, show recognizable clothing or other identifying details, reveal her quarry, or explain a protective intent. Observable precision, silence, and purposeful movement may appear without becoming a portrait.'
+  sources:
+  - source_id: domain/anvernish/world/bios/sylvan
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/bios/sylvan
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/sylvan
+    section_id: 6-capabilities
+  - source_id: domain/anvernish/world/bios/sylvan
+    section_id: treewalking
+  - source_id: domain/anvernish/world/bios/sylvan
+    section_id: forest-awareness
+  - source_id: domain/anvernish/world/bios/sylvan
+    section_id: 7-limitations
+- kind: ecology
+  text: 'A creature should have a place it lives. Ordinary animals live on the land. The Elderwood holds unicorns, sprites, an owlbear, a treant, and other wild life. Proposed woodland creatures include nocturnal forest life. Most woodland creatures are not hostile. Sylvan does not own the wood''s creatures. A panther lives in the Elderwood and is one of the creatures that fled. The Dreadstalker is a working name for a solitary apex predator with innate displacement. Whether it is the panther is open. Author knowledge, withheld: Sylvan is tracking the panther. Do not disclose the target or motive. Do not show the panther encounter. Do not give evidence that rules out the soldiers as a reader inference. Author knowledge, withheld: the demon is breaking free slowly; life notices and flees; the later locked revelation is that the cage is failing. This scene withholds the cause of the wider disturbances. Observable night forest, fleeing or uneasy wildlife, and an indistinct presence responding to an ambiguous cue may appear.'
+  sources:
+  - source_id: domain/anvernish/world/geography
+    section_id: 6-the-elderwood
+  - source_id: domain/anvernish/world/geography
+    section_id: 18-creature-habitats
+  - source_id: domain/anvernish/world/world
+    section_id: 15-creatures-and-ecology
+  - source_id: domain/anvernish/world/woodland-creatures
+    section_id: flying-and-nocturnal-creatures
+  - source_id: domain/anvernish/world/woodland-creatures
+    section_id: constraints
+- kind: magic
+  text: Magic in Avernesh is threadweaving. Nature is life and concerns living systems and their interrelationships. Sylvan is an ancient human Nature weaver. She accesses one dimension. Nature-woven living material can exceed the strength of its mundane counterpart. Treewalking is passage through living trees, not Distance weaving. What magic is, and what people believe it is, can differ. This scene withholds a comprehensive explanation of Nature weaving. Do not name threads, weaves, or Nature on the page unless an observable manifestation requires no such naming. Ordinary observers cannot perceive threads without weave-sight.
+  sources:
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 3-threads-and-weaves
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 13-nature
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 4-weave-sight
+  - source_id: domain/anvernish/world/world
+    section_id: 4-magic-system
+- kind: preceding
+  text: 'Book-present continuity: the Watch rescued three children and Renn from the Stonehollow mine. The settlement celebrated and grieved. Testimony established worsening Elderwood incursions and abnormal wildlife. Kimmi decided to rest overnight and investigate the Elderwood the following morning. Late that night she found Kaelin meditating and left him undisturbed. Approach, investigation, and mine pages remain draft. Aftermath and hunt prose are approved. Draft observations now exist through the hunt and are not approved. Approved worldstate still places the party on the road, unaware that children were trapped. Treat the draft pages and draft observations as immediate manuscript continuity. Overnight manuscript state: Kimmi''s thigh is bound, already trying to close, still raw; Kaelin''s left arm is a passenger till morning, maybe longer; his Time fatigue is not shown ended; Kimmi''s sword remains lost in the mine; she has dagger and shield; the party can fight and is not fresh; they know the disturbances worsened and do not know the cause; they intend the Elderwood edge in the morning. This hunt is the same night, separate from the Watch expedition. The Watch has not yet entered the Elderwood. On the road, fleeing deer and boar, a broken hedge, and coarse dark hair were seen; what came through the hedge is not identified. These are preceding circumstances, not mandatory beats. The preceding scene leaves the Watch in Stonehollow, intending to enter the wood in the morning.'
+  sources:
+  - source_id: domain/anvernish/book1/scenes/180-mine-aftermath
+    section_id: preceding-events
+  - source_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    section_id: preceding-events
+  - source_id: domain/anvernish/book1/observations/140-road-to-stonehollow
+    section_id: new-details
+  - source_id: domain/anvernish/book1/observations/140-road-to-stonehollow
+    section_id: unresolved
+- kind: scene
+  text: 'A brief, unsettling nocturnal interlude. The intended reader inference is that a sinister presence may be stalking the Watch party. Let the reader form that suspicion from selective observation and the preceding scene''s context, without asserting it as fact. On rereading after Sylvan''s reveal, every action must remain consistent with her actual pursuit of the panther. Open on an indistinct presence moving through the nocturnal Elderwood with unsettling precision and silence; make its movement the focus rather than a scenic survey. Show a purposeful response to an ambiguous cue that suggests a skilled predator closing on something. Do not identify the quarry or give evidence that rules out the soldiers as a reader inference. End as the figure continues its pursuit or passes beyond sight, leaving the reader uneasy about the possibility that the Watch is in its path, without establishing any actual pursuit of the Watch. Author truth, not reader knowledge: Sylvan is tracking the panther. Her pursuit is separate from the Watch expedition. Do not write the later panther encounter. Do not resume the Watch investigation here.'
+  sources:
+  - source_id: domain/anvernish/book1/scenes/180-mine-aftermath
+    section_id: preceding-events
+  - source_id: domain/anvernish/book1/spine
+    section_id: point-8
+  - source_id: domain/anvernish/world/bios/sylvan
+    section_id: 1-identity
+- kind: constraint
+  text: Withhold the figure's identity, gender, quarry, and protective intent. Withhold recognizable clothing and other identifying details. Withhold the cause of the wider disturbances. Do not name Sylvan. Do not reveal that she is hunting the panther. Do not reveal that her intent is protective. Do not name the demon or the cage. Do not write the panther encounter. Do not bring the Watch into this interlude. Invite suspicion through observable behavior rather than false narration. Do not assert that the presence is stalking the Watch. Do not give evidence that rules the soldiers out. Whether the Dreadstalker is the panther stays open. Do not resolve that on the page.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: 18-mysteries-and-hidden-truths
+  - source_id: domain/anvernish/world/world
+    section_id: 15-creatures-and-ecology
+  - source_id: domain/anvernish/world/bios/sylvan
+    section_id: 10-open
+  - source_id: domain/anvernish/world/geography
+    section_id: 6-the-elderwood
+unresolved_questions:
+- Could this presence be hunting the soldiers? Who or what is it really pursuing?
+- Whether the Dreadstalker is the panther stays open.
+- Treewalking limits and forest-awareness limits stay open.
+- How common magic is in daily work is open.
+- Approved worldstate still places the Watch on the road. Draft Stonehollow pages and draft observations through the hunt are manuscript continuity, not approved observations.
+- What came through the hedge on the road remains unidentified.
+contradictions:
+- Approved worldstate still places the party halted on the road and unaware that children are trapped. Draft Stonehollow pages have completed the rescue and overnight rest. Draft observations of those pages now exist. Treat the draft pages as immediate manuscript continuity.
+- The wood is seen before Sylvan is named. This scene must keep her unnamed even though the novelist knows the figure is Sylvan.
+- Geography says a panther lives in the Elderwood. Whether that panther is the Dreadstalker stays open.
+- The intended reader inference is that the presence may be stalking the Watch. Author truth is that Sylvan is tracking the panther. The page must allow the first inference without asserting it, and must remain consistent with the second on reread.
+temporal_limitations:
+- Approved initial worldstate and the approved tavern, outside-tavern, and road observations supply last authoritative book-present conditions. Draft observations exist for 150 through 185 and are not approved. Aftermath and hunt prose are approved. Authoritative book-present state remains as of the road.
+- The later panther meeting, temple journey, and last battle are future developments. Projection keeps them as later direction only.
+- No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
+- Resolved worldstate currently lists Kimmi and Kaelin conditions. This hunt is separate from the Watch expedition.
+notes: Refreshed after observation reconciliation through Scene 185. Hunt prose is approved and unchanged. Author truth remains that Sylvan is tracking the panther, not the Watch. Apparent menace is not a canonical character attribute. Treewalking and specific magical tracking are not inferred from the page. Watch overnight state is projected from draft aftermath continuity.
+scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
+work: domain/anvernish/book1/work
+type: context-selection
+status: superseded
+freshness: historical
+id: domain/anvernish/book1/scenes/185-elderwood-hunt/context/history/003-selection
