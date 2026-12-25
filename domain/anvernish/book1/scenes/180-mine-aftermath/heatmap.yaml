@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/180-mine-aftermath
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    rationale: Decompression with renewed direction.
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: action_intensity
+    value: 1
+    rationale: Post-combat recovery.
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: dramatic_tension
+    value: 5
+    rationale: Growing concern.
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: emotional_intensity
+    value: 7
+    rationale: Reunion, relief and grief.
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: character_development
+    value: 3
+    rationale: Reinforcement rather than transformation.
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: character_revelation
+    value: 8
+    rationale: Complementary personalities, leadership and companions' perspectives.
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: worldbuilding
+    value: 5
+    rationale: Settlement life and regional ecology.
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 8
+    rationale: Unexplained disturbances.
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: stakes
+    value: 6
+    rationale: Continuing danger to civilians.
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: humor_and_levity
+    value: 5
+    rationale: Natural soldier camaraderie.
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: narrative_progression
+    value: 8
+    rationale: Establish the next mission.
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 4
+    rationale: External perspective on established extraordinary ability.
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: intimacy
+    value: 4
+    rationale: Familiarity and mutual understanding.
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: discovery
+    value: 7
+    rationale: Recognition of a broader problem.
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
