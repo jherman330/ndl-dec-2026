@@ -1,0 +1,23 @@
+id: domain/anvernish/book1/runs/103-revise-prose-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/scenes/190-panther-encounter/context/selection
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/revisions/prose-v4
+outputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/revisions/prose-v5
+prompt: >-
+  Targeted editorial revision of Scene 190 using prose-v4 as baseline, hash
+  2909b47b3a9b648a4f5cde1db8604bd74b53edf3a15ffdc756a73b098f8d6a80.
+  Intervention was local enrichment and surgical correction: expanded the final
+  desperate combat, reduced cumulative rhetorical repetition, made Time
+  perspective transitions more deliberate, clarified that the Vitality influx
+  exceeds Kimmi's departing current without naming a new source, and realized
+  Sylvan's successful closure of the weave before the unresolved scream.
+  Candidate prose-v5 was stored. Canonical prose and earlier candidates were
+  left unchanged. Promotion was not authorized.
+next_action: Author review of prose-v5. Do not promote, approve, or observe until the author asks.
