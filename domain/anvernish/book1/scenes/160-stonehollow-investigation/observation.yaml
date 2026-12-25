@@ -2,7 +2,7 @@ id: domain/anvernish/book1/observations/160-stonehollow-investigation
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
-status: draft
+status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/160-stonehollow-investigation/prose/prose.md
 prose_hash: 3218dc8b90a5e76042d4188cc0f6a0985bf0988ee4c9935ab865bbe1687d5755
@@ -273,6 +273,10 @@ enrichment:
       basis: explicit
     - excerpt: '"Dain."'
       basis: explicit
+    status: accepted
+    true_in: book-present
+    identity_id: domain/anvernish/world/bios/dain
+    subject: domain/anvernish/world/bios/dain
   - id: renn
     summary: Renn is the miner who took the children below. Dain identifies him as the brother of the woman the party met on the south road.
     name: Renn
@@ -283,6 +287,10 @@ enrichment:
       basis: explicit
     - excerpt: '"Renn," the man said. "I told her I''d fetch him. Is she well?"'
       basis: explicit
+    status: accepted
+    true_in: book-present
+    identity_id: domain/anvernish/world/bios/renn
+    subject: domain/anvernish/world/bios/renn
   new_unnamed_candidates:
   - id: storehouse-woman
     summary: An unnamed woman bars and later opens the storehouse and lights the miners' lamps.
@@ -292,12 +300,18 @@ enrichment:
       basis: explicit
     - excerpt: the woman lit them from her hearth and brought them out, sheltering both flames in her apron.
       basis: explicit
+    status: accepted
+    support: establish
+    true_in: book-present
   - id: injured-storehouse-boy
     summary: An unnamed boy in the storehouse is being coaxed to drink and does not seem to see the cup.
     basis: explicit
     evidence:
     - excerpt: A man sat beside one of them with a cup in his hand, coaxing a boy to drink.
       basis: explicit
+    status: accepted
+    support: establish
+    true_in: book-present
   character_information: []
   proposed_canon: []
 notes: Draft observation of the Stonehollow investigation page, using draft approach state for development inspection. The party learns children are trapped and enters the mine. Renn is identified as the missing miner. Journey placement reinforces existing command. 160 prose is not approved. Enrichment is not accepted.

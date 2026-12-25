@@ -2,7 +2,7 @@ id: domain/anvernish/book1/observations/180-mine-aftermath
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
-status: draft
+status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/180-mine-aftermath/prose/prose.md
 prose_hash: 9844cccc17c311077fb182866de732ccb4b1dc0f30ee08f2a3c90097ab40b5f2
@@ -468,6 +468,10 @@ enrichment:
     evidence:
     - excerpt: Dain stood near the scales with his bound arm held against his ribs.
       basis: explicit
+    status: accepted
+    true_in: book-present
+    identity_id: domain/anvernish/world/bios/dain
+    subject: domain/anvernish/world/bios/dain
   - id: renn
     summary: Renn is brought out of the mine, seated, and treated. The children name him. He has no resolved identity until the 160 proposal is accepted.
     name: Renn
@@ -480,6 +484,10 @@ enrichment:
       basis: explicit
     - excerpt: The boy said, “Renn stayed,”
       basis: explicit
+    status: accepted
+    true_in: book-present
+    identity_id: domain/anvernish/world/bios/renn
+    subject: domain/anvernish/world/bios/renn
   new_unnamed_candidates:
   - id: mine-tally-man
     summary: An unnamed older mine man keeps the tally and shifts. He tells Kimmi and Kaelin how the wood's behavior has changed.
@@ -489,6 +497,9 @@ enrichment:
       basis: explicit
     - excerpt: We keep the tally and the shifts.
       basis: explicit
+    status: accepted
+    support: establish
+    true_in: book-present
   - id: two-hunters
     summary: Two unnamed hunters went into the wood, came back before dusk, and said the birds were wrong.
     basis: explicit
@@ -497,6 +508,9 @@ enrichment:
       basis: explicit
     - excerpt: They came back before dusk and would not say much, except that the birds were wrong.
       basis: explicit
+    status: accepted
+    support: establish
+    true_in: book-present
   - id: storehouse-woman
     summary: The unnamed storehouse woman who let the party in that morning opens the door and thanks Kimmi for bringing the children back.
     basis: explicit
@@ -505,6 +519,9 @@ enrichment:
       basis: explicit
     - excerpt: “You brought them,” the storehouse woman said to Kimmi.
       basis: explicit
+    status: accepted
+    support: establish
+    true_in: book-present
   character_information:
   - id: kaelin-known-recovery-practice
     summary: Kimmi has known Kaelin's quiet recovery practice since they were young. She leaves it undisturbed.
@@ -516,6 +533,8 @@ enrichment:
       basis: explicit
     - excerpt: She knew the practice. She knew it was his, and that it asked to be left alone.
       basis: explicit
+    status: accepted
+    true_in: book-present
   proposed_canon: []
 notes: Draft observation of the approved aftermath page, using draft mine state. Rescue is complete. Overnight rest and a morning Elderwood-edge investigation are ordered. Injuries, lost sword, and incomplete recovery remain. Meditation mechanics stay unspecified. Journey placement reinforces existing Time, partnership, and duty. Cause remains withheld. Enrichment is not accepted.
 freshness: current

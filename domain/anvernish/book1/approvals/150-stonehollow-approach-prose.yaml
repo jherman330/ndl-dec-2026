@@ -1,0 +1,11 @@
+id: domain/anvernish/book1/approvals/150-stonehollow-approach-prose
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-25T01:39:16+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/scenes/150-stonehollow-approach
+hashes:
+  prose: 7c6d4e9fd9194de63308c7f16a94aee839348075782874b6765c0a56c0294e71
+notes: Author approved the current canonical Stonehollow approach prose.

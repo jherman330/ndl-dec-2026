@@ -2,7 +2,7 @@ id: domain/anvernish/book1/observations/170-stonehollow-mine-encounter
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
-status: draft
+status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose/prose.md
 prose_hash: 5540516a7d53ab43cd43b46fbc96c35223421e0e5a54795fa57f6a9cb3fa07f0
@@ -395,6 +395,8 @@ enrichment:
       basis: explicit
     - excerpt: He had half persuaded himself there had been colored glass in the dust.
       basis: explicit
+    status: accepted
+    true_in: book-present
   - id: crawlers-listen-through-floor
     summary: Torven judges that the cavern crawlers are listening through the floor.
     subject: domain/anvernish/world/bios/torven
@@ -403,6 +405,8 @@ enrichment:
     evidence:
     - excerpt: They’re listening through the floor,
       basis: explicit
+    status: accepted
+    true_in: book-present
   proposed_canon: []
 notes: Draft observation of the mine-encounter page, using draft investigation state. Rescue from the tally room succeeds. Injuries, bent sword, and Kaelin's Time fatigue are established. Strength, Time, and weave-sight are demonstrated, not newly unlocked. Inner weave is not recorded as awakened. 170 prose is not approved. Enrichment is not accepted.
 freshness: current

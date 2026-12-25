@@ -2,7 +2,7 @@ id: domain/anvernish/book1/observations/185-elderwood-hunt
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
-status: draft
+status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/185-elderwood-hunt/prose/prose.md
 prose_hash: dab741a1cce8d33fa521f6756986189773d73ad86e65b1710317b3bc84e095b4

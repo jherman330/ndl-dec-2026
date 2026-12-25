@@ -2,7 +2,7 @@ id: domain/anvernish/book1/observations/150-stonehollow-approach
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
-status: draft
+status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/150-stonehollow-approach/prose/prose.md
 prose_hash: 7c6d4e9fd9194de63308c7f16a94aee839348075782874b6765c0a56c0294e71
@@ -342,6 +342,9 @@ enrichment:
       basis: explicit
     - excerpt: Brenna said a man had once tried to sell her uncle a pair made from two different castings.
       basis: explicit
+    status: accepted
+    support: establish
+    true_in: book-present
   character_information:
   - id: kimmi-heard-stonehollow-irons
     summary: Kimmi has heard the Stonehollow irons before this journey.
@@ -351,6 +354,8 @@ enrichment:
     evidence:
     - excerpt: Kimmi had heard the Stonehollow irons before. She still looked for a wire.
       basis: explicit
+    status: accepted
+    true_in: book-present
   - id: torven-knows-sledge-road
     summary: Torven knows that the first ore loads went down on sledges braked with saplings.
     subject: domain/anvernish/world/bios/torven
@@ -359,6 +364,8 @@ enrichment:
     evidence:
     - excerpt: The first loads of ore had gone down on sledges, Torven told them.
       basis: explicit
+    status: accepted
+    true_in: book-present
   proposed_canon: []
 notes: Draft observation of the Stonehollow approach page. Prior road state is authoritative. The party reaches the Stonehollow bridge. Children are not yet known to be trapped. Journey placement is reinforcement and texture of existing command, tracking, and partnership, not a new milestone. 150 prose is not approved. Enrichment is not accepted.
 freshness: current

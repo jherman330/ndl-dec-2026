@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/150-stonehollow-approach-observation
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-25T01:39:28+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/observations/150-stonehollow-approach
+- domain/anvernish/book1/worldstate/150-stonehollow-approach
+hashes:
+  prose: 7c6d4e9fd9194de63308c7f16a94aee839348075782874b6765c0a56c0294e71
+  observation: 43a42fa764b22586892cca68b1bc34d15c87367547df16a3282bd0aaca962ddb
+notes: Author approved the Stonehollow approach observation. Supported incidental details accepted. Unresolved fictional truths remain open.
