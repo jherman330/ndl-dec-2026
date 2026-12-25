@@ -69,6 +69,23 @@ Evaluate these with existing brief assembly, context selection, inspect output, 
 
 This item should not block completion of Act I.
 
+### Stale worldstate entries and journey-context delivery — deferred engineering
+
+Recorded 24 December 2026 during Scene 190 generation. This item is not authorization to change architecture, schemas, worldstate records, or current Act I prose.
+
+Authoritative narrative continuity for Scene 190 is: the party is in Stonehollow; Kimmi carries the sound shield from the mine aftermath; the lost mine sword is not restored; she obtains an ordinary replacement sword from the Stonehollow Watch before departure as a scene event. Overnight recovery follows the locked Scene 190 specification.
+
+Deferred stale resolved-state entries, left unrepaired:
+
+- `domain/anvernish/world/bios/kimmi` / `possessions` / `borrowed-kit` still records Kimmi carrying another soldier's large shield and a heavy pack identified as the big lad's kit. Later approved state records the sound-shield exchange and, after the mine, dagger and shield.
+- `domain/anvernish/world/politics#2-the-watch` / `location` / `current` still records the returning watch gathered at the tavern in Highmere. Later approved Kimmi location places this party in Stonehollow.
+
+Deferred journey-context delivery limitation:
+
+- Journey tags on the Act One panther row remain planning intent. Arc files are not inventoried as selectable sources. `python -m ndl brief` includes the act premise and does not deliver those tags or milestone texts. Spine point-8 currently carries the locked panther direction in the Scene 190 selection.
+
+Evaluate these with existing worldstate resolution, brief assembly, and journey projection before proposing any change. Do not implement this during Act I completion.
+
 ## Observation quality and literary continuity
 
 ### Journey realization observation — High, deferred evaluation

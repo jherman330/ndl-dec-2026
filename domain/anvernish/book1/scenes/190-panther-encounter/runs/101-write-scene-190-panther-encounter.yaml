@@ -1,0 +1,16 @@
+id: domain/anvernish/book1/runs/101-write-scene-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: write-scene
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/beats/190-panther-encounter
+  - domain/anvernish/book1/heatmaps/190-panther-encounter
+  - domain/anvernish/voice
+  - domain/anvernish/book1/scenes/190-panther-encounter/context/selection
+outputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+prompt: Fresh brief assembled from a current context selection after the author approved the Scene 190 context and resolved continuity tensions for generation. Voice loaded. Previous prose omitted. Scene card and prose.md not opened for generation. Novelist received only the creative prompt. A Cursor writing call still inherited runtime context. Canonical draft stored. Word count 2917. Canonical hash f8e3f6defcdf4ef1955d25c41c834f2747df70737288871b93ffd2c358ed0ffa.
+next_action: Author review of the panther-encounter prose. Do not evaluate, revise, or approve until the author asks. Do not observe until the author asks.
