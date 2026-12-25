@@ -190,7 +190,8 @@ scenes:
   title: The panther
   status: proposed
   plan_id: act1-panther
-  note: Act 1 ends here. Kimmi is mortally wounded. They meet Sylvan. Kaelin saves her. Kaelin's refusal to accept a limit collides with Sylvan's compassionate judgment; let the action itself expose their philosophies. Kimmi's later emotional response belongs in recovery or on the road, not during the immediate crisis.
+  scene_id: domain/anvernish/book1/scenes/190-panther-encounter
+  note: Brenna dies; Kimmi is mortally wounded. Sylvan arrives to ease her passage. Kaelin desperately opens Sylvan's weave and uncontrolled Vitality enters Kimmi. Author truth is survival and awakening; end on unconscious Kaelin and screaming Kimmi without confirming either outcome. Kimmi recognizes his attachment during the crisis; fuller emotional response belongs later.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#vitality/vitality-awakens
     role: delta
