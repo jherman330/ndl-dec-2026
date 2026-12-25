@@ -1,0 +1,88 @@
+id: domain/anvernish/book1/scenes/190-panther-encounter
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 190
+act_id: domain/anvernish/book1/spine/act-1
+temporal_scope: book-present
+literary_intent: >-
+  End Act One with a devastating reversal: experienced soldiers and extraordinary protagonists fight competently yet discover they are catastrophically outmatched. The reader should feel renewed confidence give way to dread, shock, desperation and grief, then awe and fear at an uncontrolled magical intervention. Physical victory must feel like defeat. After combat, allow Kimmi's quiet recognition of Kaelin's feelings to carry the emotional climax. Sylvan's imposing arrival initially feels like a second threat, then reverses into apparent aid and finally astonishment at Kaelin's actions.
+reader_learning:
+  - The panther is vulnerable to ordinary weapons but its speed and strength exceed the heroes' established advantages.
+  - Brenna dies permanently; Kimmi and Kaelin are mortal despite their gifts.
+  - Kimmi recognizes the depth of Kaelin's feelings through his uncharacteristic distress.
+  - Kaelin can interfere with another weaver's active weave without understanding or controlling it.
+reader_wonder:
+  - Will Kimmi survive the uncontrolled influx of Vitality?
+  - Will Kaelin survive his injuries?
+  - Who is the towering stranger, and what has Kaelin done to her weave?
+  - Why is a normally patient predator attacking an organized patrol?
+reader_withhold:
+  - Confirmation of either protagonist's survival and the consequences of the intervention.
+  - The full nature of Sylvan and her magic; the cause of the ecological disturbance.
+  - Any explanation of how Kaelin could reproduce the intervention.
+beats_id: domain/anvernish/book1/beats/190-panther-encounter
+summary: >-
+  After overnight recovery the five Watch soldiers investigate the Elderwood. An unusually large but natural giant panther ambushes them. Brenna dies, Kimmi is mortally wounded, and Kaelin suffers severe abdominal lacerations. The survivors kill the animal. Sylvan arrives intending to ease Kimmi's passage by returning her fading essence to nature. Kaelin desperately opens the Vitality component of Sylvan's weave, causing an uncontrolled influx into Kimmi until Sylvan closes it. Kaelin collapses unconscious; Kimmi rises and screams. Author truth is that Kimmi survives and her Vitality awakens, but the page must not confirm either outcome.
+transition: >-
+  Cut on Kaelin unconscious and Kimmi screaming, with the immediate magical crisis unresolved to the reader. No recovery, explanation or reassurance before Act Two.
+author_requirements:
+  - Establish local battlefield geometry through the approach. A roughly oval pocket of open woodland, about 25–35 paces across, lies along a narrow game trail. Massive trunks and exposed roots interrupt the open ground; a fallen trunk borders one side, a shallow wooded depression borders the opposite side, and dense brush closes the approaches. One particularly large climbable tree at the edge has overlapping branches and foliage around twenty feet above ground that conceal the panther. These are local staging features, not new named geography.
+  - Keep a consistent spatial model of the patrol, animal, weapons, cover and casualties. Use the open pocket for spear teamwork, roots and trunks for movement and obstruction, and canopy for the vertical reversal. Establish important features before their payoff. Exact positions and choreography are delegated; do not narrate a map or use every feature mechanically.
+  - Show Kaelin's Time-assisted anticipation rather than supernatural physical speed. His initial evasion mitigates the attack but cannot prevent impact. Kimmi's shield loss and numb arm establish her limits. Do not give either new combat powers.
+  - Preserve equipment and injury continuity from the approved aftermath and reconciled state; do not silently restore broken or discarded weapons. Kaelin is refreshed enough for duty and Kimmi's wounds have healed remarkably quickly.
+  - Brenna dies permanently. Garrick and Torven survive this encounter. Kaelin remains conscious until after opening Sylvan's weave; severe abdominal lacerations and exertion contribute to his collapse.
+  - Preferred emotional prose, if naturally integrated: "For once, she wasn't wondering whether he cared for her the way she cared for him." Do not turn this recognition into a declaration or relationship resolution.
+  - Sylvan is towering, composed and initially intimidating; survivors fear another threat. Her intent is compassionate acceptance of imminent death, not a healing attempt or hostile killing. Preferred dialogue, adaptable to voice: "Let go, little one. It is your time."
+  - Render the intricate ordered Nature weave through Kaelin's weave-sight. His manipulation is clumsy, wild and desperate, not elegant or mastered. He forces open its Vitality component and the flow into Kimmi becomes uncontrolled until Sylvan closes it. Do not establish independent Vitality weaving by Kaelin or a repeatable technique.
+  - Kimmi's body lifts under the influx and she screams, profoundly unlike her usual response to pain. End without explaining the effect or confirming recovery.
+cast:
+  appearing:
+    - name: Kimmi
+      id: domain/anvernish/world/bios/kimmi
+      familiarity: personal
+      name_known: true
+    - name: Kaelin
+      id: domain/anvernish/world/bios/kaelin
+      familiarity: personal
+      name_known: true
+    - name: Garrick
+      id: domain/anvernish/world/bios/garrick
+      familiarity: personal
+      name_known: true
+    - name: Brenna
+      id: domain/anvernish/world/bios/brenna
+      familiarity: personal
+      name_known: true
+    - name: Torven
+      id: domain/anvernish/world/bios/torven
+      familiarity: personal
+      name_known: true
+    - name: Sylvan
+      id: domain/anvernish/world/bios/sylvan
+      familiarity: stranger
+      name_known: false
+    - name: Giant panther
+      id: domain/anvernish/world/bios/monsters/giant-panther
+      familiarity: reputation
+      name_known: true
+  impacting: []
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/kaelin
+    - domain/anvernish/world/bios/garrick
+    - domain/anvernish/world/bios/brenna
+    - domain/anvernish/world/bios/torven
+    - domain/anvernish/world/bios/sylvan
+  locations:
+    - the-northern-frontier
+  factions:
+    - watch
+  entities:
+    - domain/anvernish/world/bios/monsters/giant-panther
+  artifacts:
+    - domain/anvernish/world/world
+    - domain/anvernish/world/geography
+    - domain/anvernish/world/magic-system
