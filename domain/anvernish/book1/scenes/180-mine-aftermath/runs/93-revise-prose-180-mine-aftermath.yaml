@@ -1,0 +1,37 @@
+id: domain/anvernish/book1/runs/93-revise-prose-180-mine-aftermath
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/180-mine-aftermath
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/180-mine-aftermath
+  - domain/anvernish/book1/scenes/180-mine-aftermath/context/selection
+  - domain/anvernish/book1/scenes/180-mine-aftermath/prose/prose.md
+outputs:
+  - domain/anvernish/book1/scenes/180-mine-aftermath/prose/revisions/prose-v1
+  - domain/anvernish/book1/scenes/180-mine-aftermath/prose/revisions/prose-v2
+  - domain/anvernish/book1/scenes/180-mine-aftermath
+prompt: >-
+  Surgical editorial revision. Objective: remove the horizontal divider and the
+  Elderwood stalking passage from Scene 180, ending the scene on Kimmi listening
+  to the settlement breathe. Baseline was canonical prose hash
+  0a7c64d635d11514cd661d64a032587ff34162f8a4da5fad29171c98ed4bde32. Intervention
+  was a verbatim cut; remaining aftermath text was preserved unchanged. Candidate
+  prose-v1 was stored and promoted after the author required the canonical scene
+  to end on that sentence. Promotion archived the original body as prose-v2.
+  The removed stalking passage is preserved separately as candidate material for
+  the upcoming Elderwood stalking scene:
+
+  Far from the storehouse lamps, under the Elderwood’s older dark, a figure moved between the trunks.
+
+  It did not hurry. It set each step where the leaf litter would not speak. Moss took the weight. A fern frond brushed a sleeve, or a hide, or something that wore the night as if night were clothing, and then the fern sprang back and was still. The figure paused where two game trails crossed, head turning as if listening to a sound too thin for ordinary ears. Breath smoked once in the cold and vanished.
+
+  Then it went on, deeper among the trees, and the forest closed behind it without a witness.
+
+  Scene 180 transition guidance was updated so the stalking sequence belongs to
+  the next independent scene and must not be realized within Scene 180. Reader
+  wonder text and question event were aligned so validation can succeed. The next
+  scene NDL was not created. No additional prose was generated. Observation was
+  not stored.
+next_action: Author review of the cut Scene 180 prose. Do not create the Elderwood stalking scene NDL or generate additional prose until the author asks. Do not observe or approve until the author asks.

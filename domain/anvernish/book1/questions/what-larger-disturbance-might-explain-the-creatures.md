@@ -8,4 +8,6 @@ world_truth: Creatures from the wood are hitting Stonehollow, and life flees out
 events:
   - scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
     state: introduced
+  - scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
+    state: reinforced
 ---

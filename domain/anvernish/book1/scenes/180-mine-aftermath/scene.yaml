@@ -16,8 +16,8 @@ reader_learning:
   - Experienced soldiers recognize Kaelin's unusual combat judgment without understanding its mechanism.
 reader_wonder:
   - question_id: domain/anvernish/book1/questions/what-larger-disturbance-might-explain-the-creatures
-    text: What is disturbing the Elderwood?
-    state: introduced
+    text: What larger disturbance might explain the creatures' presence and behavior?
+    state: reinforced
 reader_withhold:
   - The cause of the disturbances.
   - Sylvan's identity, involvement and intentions.
@@ -26,7 +26,7 @@ beats_id: domain/anvernish/book1/beats/180-mine-aftermath
 summary: >-
   The party returns the rescued civilians to Stonehollow. The immediate rescue is complete, but testimony about abnormal wildlife and escalating incursions leads to a new investigative objective.
 transition: >-
-  After the decision to investigate the Elderwood in the morning, close late at night with Kimmi respecting Kaelin's solitude during recovery. Cut directly to the unidentified figure stalking through the forest.
+  After the decision to investigate the Elderwood in the morning, close late at night with Kimmi respecting Kaelin's solitude during recovery. End Scene 180 there. The stalking sequence belongs to the next independent scene and must not be realized within Scene 180.
 author_requirements:
   - Preserve the actual mine encounter's injuries, fatigue, damaged equipment and civilian rescue outcome.
   - Leave the precise mechanics of meditative recovery unspecified; do not introduce environmental power absorption or guarantee full recovery.
