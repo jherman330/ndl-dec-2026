@@ -1,0 +1,84 @@
+id: domain/anvernish/book1/scenes/180-mine-aftermath
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 180
+act_id: domain/anvernish/book1/spine/act-1
+temporal_scope: book-present
+literary_intent: >-
+  Deliver the human payoff of the rescue and turn a local victory into a larger mystery. Reveal the complementary personalities of Kimmi and Kaelin through their responses to success, shared duty and mutual understanding. Let the soldiers' perspective reinforce Kaelin's extraordinary but limited combat ability. Allow relief and grief to coexist before renewed purpose.
+reader_learning:
+  - The rescue matters deeply to the settlement.
+  - The disturbances extend beyond the mine and are becoming worse.
+  - Kimmi and Kaelin understand each other and work effectively together.
+  - Experienced soldiers recognize Kaelin's unusual combat judgment without understanding its mechanism.
+reader_wonder:
+  - question_id: domain/anvernish/book1/questions/what-larger-disturbance-might-explain-the-creatures
+    text: What is disturbing the Elderwood?
+    state: introduced
+reader_withhold:
+  - The cause of the disturbances.
+  - Sylvan's identity, involvement and intentions.
+  - The demon and future magical developments.
+beats_id: domain/anvernish/book1/beats/180-mine-aftermath
+summary: >-
+  The party returns the rescued civilians to Stonehollow. The immediate rescue is complete, but testimony about abnormal wildlife and escalating incursions leads to a new investigative objective.
+transition: >-
+  End with the decision to rest overnight and investigate the Elderwood in the morning. Cut directly to the unidentified figure stalking through the forest.
+author_requirements:
+  - Preserve the actual mine encounter's injuries, fatigue, damaged equipment and civilian rescue outcome.
+  - Do not establish a new magical capability, romantic milestone, or definitive explanation of the disturbances.
+  - Do not establish a physical trail to the cause or imply that the party is specifically hunting the panther.
+cast:
+  appearing:
+    - name: Kimmi
+      id: domain/anvernish/world/bios/kimmi
+      familiarity: personal
+      name_known: true
+    - name: Kaelin
+      id: domain/anvernish/world/bios/kaelin
+      familiarity: personal
+      name_known: true
+    - name: Garrick
+      id: domain/anvernish/world/bios/garrick
+      familiarity: personal
+      name_known: true
+    - name: Brenna
+      id: domain/anvernish/world/bios/brenna
+      familiarity: personal
+      name_known: true
+    - name: Torven
+      id: domain/anvernish/world/bios/torven
+      familiarity: personal
+      name_known: true
+    - name: Renn
+      familiarity: stranger
+      name_known: true
+    - name: Rescued children
+      familiarity: stranger
+      name_known: false
+    - name: Mine leader
+      familiarity: stranger
+      name_known: false
+    - name: Villagers
+      familiarity: stranger
+      name_known: false
+  impacting: []
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/kaelin
+    - domain/anvernish/world/bios/garrick
+    - domain/anvernish/world/bios/brenna
+    - domain/anvernish/world/bios/torven
+  locations:
+    - the-northern-frontier
+  factions:
+    - watch
+  entities: []
+  artifacts:
+    - domain/anvernish/world/world
+    - domain/anvernish/world/geography
+    - domain/anvernish/world/politics
+    - domain/anvernish/world/magic-system
