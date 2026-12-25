@@ -1,0 +1,305 @@
+id: domain/anvernish/book1/observations/160-stonehollow-investigation
+type: narrative-observation
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
+status: draft
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/160-stonehollow-investigation/prose/prose.md
+prose_hash: 3218dc8b90a5e76042d4188cc0f6a0985bf0988ee4c9935ab865bbe1687d5755
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: true
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/150-stonehollow-approach
+events:
+- id: enter-stonehollow
+  summary: An elk lies dead in the gate. The party enters a damaged settlement. A house door lies in the lane. Torven reads that most of the animals went in and not all came out.
+  basis: explicit
+  evidence:
+  - excerpt: An elk lay across the entrance to Stonehollow.
+    basis: explicit
+  - excerpt: The shutters were closed, but the front door lay halfway down the lane.
+    basis: explicit
+  - excerpt: '"Most of them went in," he said. "Didn''t all come out."'
+    basis: explicit
+- id: storehouse-refuge
+  summary: Survivors are barricaded in the stone storehouse. A boy is being coaxed to drink. A woman is waiting for anyone from the upper yard. People ran into the mine.
+  basis: explicit
+  evidence:
+  - excerpt: Inside, people had made beds on the flour sacks.
+    basis: explicit
+  - excerpt: '"Anybody from the upper yard." The woman made herself look at Kimmi. "They ran into the mine. We could see them running from here."'
+    basis: explicit
+- id: dain-testimony
+  summary: Dain, a miner with a bound forearm, says the trouble began with deer, a boar, and a fox running with a hen. The fence came in. Renn took the children below to the old tally room. Dain was sent out and heard Renn yelling for the children to get against the wall.
+  basis: explicit
+  evidence:
+  - excerpt: '"It started with the deer. There was a boar in among them. I saw a fox go past with a hen running beside it."'
+    basis: explicit
+  - excerpt: '"Then the fence came in. We had the children with us from the sorting shed. Renn got them below."'
+    basis: explicit
+  - excerpt: '"Old tally room. First left off the cartway. There''s a door."'
+    basis: explicit
+  - excerpt: Then I heard him yelling for the children to get against the wall.
+    basis: explicit
+- id: renn-identified
+  summary: Garrick mentions the woman from the south road. Dain names her brother as Renn and asks if she is well. The missing miner is identified as Renn, who is below with the children.
+  basis: explicit
+  evidence:
+  - excerpt: '"We met a woman on the south road. Her brother had stayed behind. She said he was a miner."'
+    basis: explicit
+  - excerpt: '"Renn," the man said. "I told her I''d fetch him. Is she well?"'
+    basis: explicit
+- id: rescue-orders
+  summary: Kimmi learns most children can walk and one small child must be carried. She posts the storehouse bar, has Kaelin take Dain's directions, and has Brenna bind Dain's arm. Horses go in the loading yard. Kimmi and Garrick take lamps. Brenna and Torven watch the road. The party is to bring the people from the tally room straight back.
+  basis: explicit
+  evidence:
+  - excerpt: '"Most. One''s small enough you''ll have to carry her. Renn will tell you she''s asleep."'
+    basis: explicit
+  - excerpt: '"Keep it up until you hear my voice. We''ll bring them here."'
+    basis: explicit
+  - excerpt: '"Brenna, watch the road behind us until we go in. Torven, stay with her. We get to the tally room and bring them straight back. No one goes farther down."'
+    basis: explicit
+- id: mine-mouth
+  summary: They climb the ore road past a dead hind. More tracks go into the mine than come out. Kimmi calls Renn. He answers, "Take her first." Wood cracks. Kimmi enters with shield and lamp.
+  basis: explicit
+  evidence:
+  - excerpt: At the top, Kimmi had to step around the hind. It had died with its forelegs folded under it.
+    basis: explicit
+  - excerpt: There were more going into the mine than coming out.
+    basis: explicit
+  - excerpt: '"Take her first."'
+    basis: explicit
+  - excerpt: Kimmi ducked under the lintel, her shield up and the lamp held low over the rails.
+    basis: explicit
+worldstate_changes:
+- id: kimmi-location-stonehollow-mine-mouth
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  before: Kimmi and the party have reached the stone bridge at the approach to Stonehollow. They have not yet entered or investigated the settlement.
+  fact: Kimmi and the party have entered Stonehollow, found survivors in the storehouse, and reached the mine mouth. Kimmi has entered the mine toward the old tally room.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/160-stonehollow-investigation
+  reused_identity: true
+  evidence:
+  - excerpt: Kimmi took the horses through the gap one at a time.
+    basis: explicit
+  - excerpt: They climbed the ore road.
+    basis: explicit
+  - excerpt: Kimmi ducked under the lintel, her shield up and the lamp held low over the rails.
+    basis: explicit
+- id: party-rescue-duty
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  before: Kimmi and the party have reached the Stonehollow bridge after finding further signs of flight and disturbance on the road. They still do not know that children are trapped, and they have not yet learned what happened inside the settlement.
+  fact: The party now knows that creatures drove people into the mine, that Renn took children to the old tally room, and that Kimmi has ordered a rescue to the tally room and straight back. The underground encounter has begun.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/160-stonehollow-investigation
+  reused_identity: true
+  evidence:
+  - excerpt: Renn got them below.
+    basis: explicit
+  - excerpt: We get to the tally room and bring them straight back. No one goes farther down.
+    basis: explicit
+  - excerpt: '"Renn?" she called.'
+    basis: explicit
+immediate_continuity:
+- id: entering-mine
+  summary: Kimmi has entered the mine with shield and lamp. Kaelin is with her. Brenna and Torven were ordered to watch the road until the party went in. Renn has called for them to take a child first.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: '"Take her first."'
+    basis: explicit
+  - excerpt: Behind her Kaelin said, "First left."
+    basis: explicit
+- id: storehouse-waiting
+  summary: Survivors remain in the storehouse with the bar to be kept up until they hear Kimmi's voice.
+  duration: immediate
+  evidence:
+  - excerpt: '"Keep it up until you hear my voice. We''ll bring them here."'
+    basis: explicit
+- id: dain-arm
+  summary: Dain's forearm is wounded. Brenna is ready to bind it. Whether the binding is finished is not shown after Kaelin takes the directions.
+  duration: temporary
+  evidence:
+  - excerpt: He had a strip of sacking wound round his forearm.
+    basis: explicit
+  - excerpt: Brenna had already folded a clean piece of linen and was waiting for Dain to take his hand away.
+    basis: explicit
+new_facts:
+- id: renn-took-children-below
+  statement: When the fence came in, Renn took the children from the sorting shed below to the old tally room, first left off the cartway.
+  basis: explicit
+  proposed_destination: domain/anvernish/book1/scenes/160-stonehollow-investigation
+  evidence:
+  - excerpt: We had the children with us from the sorting shed. Renn got them below.
+    basis: explicit
+  - excerpt: '"Old tally room. First left off the cartway. There''s a door."'
+    basis: explicit
+- id: stonehollow-storehouse-refuge
+  statement: Surviving Stonehollow people have taken refuge in the stone storehouse and barred the door.
+  basis: explicit
+  proposed_destination: domain/anvernish/book1/scenes/160-stonehollow-investigation
+  evidence:
+  - excerpt: The bar scraped back. A woman let them in through a gap just wide enough for their shields.
+    basis: explicit
+character_knowledge:
+- id: party-knows-children-trapped
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi knows people ran into the mine, that Renn took the children to the old tally room, and that one small child will have to be carried.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: '"They ran into the mine. We could see them running from here."'
+    basis: explicit
+  - excerpt: Renn got them below.
+    basis: explicit
+  - excerpt: '"Dain, can the children walk?"'
+    basis: explicit
+- id: renn-is-missing-brother
+  character: domain/anvernish/world/bios/garrick
+  claim: Dain identifies Renn as the miner whose sister the party met on the south road.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: '"Renn," the man said. "I told her I''d fetch him. Is she well?"'
+    basis: explicit
+reader_revelations:
+- id: settlement-attacked
+  statement: The reader sees Stonehollow damaged, an elk dead in the gate, and survivors barricaded in the storehouse.
+  basis: explicit
+  evidence:
+  - excerpt: An elk lay across the entrance to Stonehollow.
+    basis: explicit
+  - excerpt: Inside, people had made beds on the flour sacks.
+    basis: explicit
+- id: children-in-the-mine
+  statement: The reader learns that children ran into the mine and that Renn took them to the old tally room.
+  basis: explicit
+  evidence:
+  - excerpt: '"They ran into the mine. We could see them running from here."'
+    basis: explicit
+  - excerpt: Renn got them below.
+    basis: explicit
+- id: renn-named
+  statement: The missing miner is named Renn.
+  basis: explicit
+  evidence:
+  - excerpt: '"Renn," the man said. "I told her I''d fetch him. Is she well?"'
+    basis: explicit
+unresolved:
+- id: attackers-in-mine
+  question: What is in the mine with Renn and the children is not yet shown. Renn is yelling for the children to get against the wall, and something struck wood as the party entered.
+  evidence:
+  - excerpt: Then I heard him yelling for the children to get against the wall.
+    basis: unresolved
+  - excerpt: Wood cracked, and the man grunted as if he'd caught something heavy.
+    basis: unresolved
+- id: other-missing-people
+  question: The storehouse woman is waiting for anybody from the upper yard. Who else is missing, injured, or dead is not fully established.
+  evidence:
+  - excerpt: '"Anybody from the upper yard."'
+    basis: unresolved
+  - excerpt: '"Most of them went in," he said. "Didn''t all come out."'
+    basis: unresolved
+- id: dain-binding
+  question: Brenna is ready to bind Dain's arm. Whether the binding is completed before the party climbs to the mine is not shown.
+  evidence:
+  - excerpt: Brenna had already folded a clean piece of linen and was waiting for Dain to take his hand away.
+    basis: unresolved
+- id: candle-bowl
+  question: A bowl has been set over a candle on a doorstep. Who left it, and why, is not established.
+  evidence:
+  - excerpt: Someone had set a bowl over a candle on the doorstep.
+    basis: unresolved
+conflicts: []
+reconciliations:
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: role
+  key: watch-captain
+  disposition: remains
+  notes: Kimmi's orders at the storehouse and mine road reinforce existing command. This is not a new role.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-partnership
+  disposition: remains
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: time
+  disposition: no_recorded_update
+  notes: The page does not show Time.
+- subject: domain/anvernish/world/world
+  dimension: ecology
+  key: flight-of-life
+  disposition: remains
+  notes: Elk, deer, boar, fox, hen, and a hind have come into the settlement. The cause is not established.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: shield
+  disposition: remains
+  notes: Kimmi enters the mine with her shield up. The page does not newly identify which shield.
+enrichment:
+  undeclared_established: []
+  new_named:
+  - id: dain
+    summary: Dain is a Stonehollow miner with a wounded forearm who came out of the mine and directed the party to the old tally room.
+    name: Dain
+    basis: explicit
+    support: establish
+    evidence:
+    - excerpt: '"What''s your name?"'
+      basis: explicit
+    - excerpt: '"Dain."'
+      basis: explicit
+  - id: renn
+    summary: Renn is the miner who took the children below. Dain identifies him as the brother of the woman the party met on the south road.
+    name: Renn
+    basis: explicit
+    support: establish
+    evidence:
+    - excerpt: Renn got them below.
+      basis: explicit
+    - excerpt: '"Renn," the man said. "I told her I''d fetch him. Is she well?"'
+      basis: explicit
+  new_unnamed_candidates:
+  - id: storehouse-woman
+    summary: An unnamed woman bars and later opens the storehouse and lights the miners' lamps.
+    basis: explicit
+    evidence:
+    - excerpt: A woman let them in through a gap just wide enough for their shields.
+      basis: explicit
+    - excerpt: the woman lit them from her hearth and brought them out, sheltering both flames in her apron.
+      basis: explicit
+  - id: injured-storehouse-boy
+    summary: An unnamed boy in the storehouse is being coaxed to drink and does not seem to see the cup.
+    basis: explicit
+    evidence:
+    - excerpt: A man sat beside one of them with a cup in his hand, coaxing a boy to drink.
+      basis: explicit
+  character_information: []
+  proposed_canon: []
+notes: Draft observation of the Stonehollow investigation page, using draft approach state for development inspection. The party learns children are trapped and enters the mine. Renn is identified as the missing miner. Journey placement reinforces existing command. 160 prose is not approved. Enrichment is not accepted.
+freshness: current
+revision: 1

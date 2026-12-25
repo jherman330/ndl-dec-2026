@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/98-observe-scene-170-stonehollow-mine-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  - domain/anvernish/book1/worldstate/160-stonehollow-investigation
+outputs:
+  - domain/anvernish/book1/observations/170-stonehollow-mine-encounter
+  - domain/anvernish/book1/worldstate/170-stonehollow-mine-encounter
+prompt: Observation of the mine-encounter page. Prior investigation state is draft, so the brief used --include-draft. Observation left draft. 170 prose is not approved. Renn's injury is recorded as continuity because Renn is not yet a resolved identity. Enrichment was not accepted.
+next_action: Author review of the mine observation. Do not approve it until the author asks. Do not revise prose.

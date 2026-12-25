@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/96-observe-scene-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  - domain/anvernish/book1/worldstate/140-road-to-stonehollow
+outputs:
+  - domain/anvernish/book1/observations/150-stonehollow-approach
+  - domain/anvernish/book1/worldstate/150-stonehollow-approach
+prompt: Observation of the Stonehollow approach page. Prior road state is authoritative. Observation left draft. 150 prose is not approved. Enrichment was not accepted.
+next_action: Author review of the approach observation. Do not approve it until the author asks. Do not revise prose.

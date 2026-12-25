@@ -1,0 +1,11 @@
+id: domain/anvernish/book1/approvals/185-elderwood-hunt-prose
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-25T01:18:39+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/scenes/185-elderwood-hunt
+hashes:
+  prose: dab741a1cce8d33fa521f6756986189773d73ad86e65b1710317b3bc84e095b4
+notes: Author approved the regenerated Elderwood hunt prose. Observation not yet stored.

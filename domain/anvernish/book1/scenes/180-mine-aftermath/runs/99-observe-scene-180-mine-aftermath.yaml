@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/99-observe-scene-180-mine-aftermath
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/180-mine-aftermath
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/180-mine-aftermath
+  - domain/anvernish/book1/worldstate/170-stonehollow-mine-encounter
+outputs:
+  - domain/anvernish/book1/observations/180-mine-aftermath
+  - domain/anvernish/book1/worldstate/180-mine-aftermath
+prompt: Observation of the approved aftermath page. Prior mine state is draft, so the brief used --include-draft. Observation left draft. Injuries, lost sword, overnight rest, and morning Elderwood-edge investigation are recorded. Meditation mechanics stay unspecified. Enrichment was not accepted.
+next_action: Author review of the aftermath observation. Do not approve it until the author asks. Do not revise prose.

@@ -1,4 +1,4 @@
-input_hash: 9634e5dee69d3ff1b1325854f543383bb1bb7e980da13404e273edb242383d87
+input_hash: 4f335fe7945b3702de4ab606158c5be894825909632002b6604dd833f743fae0
 inventory_includes: []
 requested_sources: []
 selected:
@@ -639,7 +639,7 @@ projection:
   - source_id: domain/anvernish/book1/questions/what-awaits-the-soldiers-inside-the-mine
     section_id: question
 - kind: preceding
-  text: 'Book-present continuity: the five soldiers left Highmere for Stonehollow. The preceding approach returned to the present after the childhood and Youth Flashback memories, resumed the journey, revealed regional country, encountered increasingly abnormal conditions, and brought the party to the immediate approach to Stonehollow. Kimmi shifted the party toward operational readiness. That scene ended before the substantive investigation. This scene continues directly as the soldiers enter Stonehollow. The approach assignment built upon displaced wildlife, damaged vegetation, and civilian testimony from the journey, including a woman from Stonehollow whose miner brother had not left with her. The road prose and road observation are approved canon. The approach page remains draft and is not approved canon. This investigation is still asked to account for previously established reports and civilian concerns where relevant. An approved observation exists for the road. No approved observation exists for the approach. Last authoritative book-present location from the road observation is the halt at the stone watering trough; later approach events remain unobserved. Treat the assignment arrival and investigation commitments as the immediate book-present circumstances this scene continues. Earlier, Kimmi ordered that anyone coming from the outpost be heard out. The messenger gave no number of attackers or survivors. These are preceding circumstances, not mandatory beats.'
+  text: 'Book-present continuity: the five soldiers left Highmere for Stonehollow. The preceding approach returned to the present after the childhood and Youth Flashback memories, resumed the journey, revealed regional country, encountered increasingly abnormal conditions, and brought the party to the immediate approach to Stonehollow. Kimmi shifted the party toward operational readiness. That scene ended before the substantive investigation. This scene continues directly as the soldiers enter Stonehollow. The approach assignment built upon displaced wildlife, damaged vegetation, and civilian testimony from the journey, including a woman from Stonehollow whose miner brother had not left with her. The road prose and road observation are approved canon. The approach page remains draft and is not approved canon. A draft observation of the approach now exists and is not approved. This investigation is still asked to account for previously established reports and civilian concerns where relevant. An approved observation exists for the road. No approved observation exists for the approach. Last authoritative book-present location from the road observation is the halt at the stone watering trough; later approach events remain unapproved draft continuity. The draft approach observation places the party at the Stonehollow bridge, still unaware that children are trapped. Treat the assignment arrival and investigation commitments as the immediate book-present circumstances this scene continues. Earlier, Kimmi ordered that anyone coming from the outpost be heard out. The messenger gave no number of attackers or survivors. These are preceding circumstances, not mandatory beats.'
   sources:
   - source_id: domain/anvernish/book1/scenes/150-stonehollow-approach
     section_id: preceding-events
@@ -687,14 +687,14 @@ contradictions:
 - Standing geography and the spine name the destination Stonehollow. The tavern and outside-tavern pages still call it the outpost. Preserve both.
 - Kimmi biography says she is Vitality. The same biography also says she does not start the book as a weaver who understands Vitality. Treat opening portrayal from the opening facts.
 - Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings.
-- The 160 assignment continues from the approach and asks to account for previously established civilian concerns. Road prose and the road observation are approved. Approach prose remains draft. No approved observation exists for 150.
+- The 160 assignment continues from the approach and asks to account for previously established civilian concerns. Road prose and the road observation are approved. Approach prose remains draft. A draft observation exists for 150 and is not approved.
 temporal_limitations:
-- Approved initial worldstate and the approved tavern, outside-tavern, and road observations supply last authoritative book-present conditions. No approved observation exists for 150-stonehollow-approach.
+- Approved initial worldstate and the approved tavern, outside-tavern, and road observations supply last authoritative book-present conditions. A draft observation exists for 150-stonehollow-approach and is not approved. Authoritative book-present state remains as of the road.
 - Kimmi and Kaelin biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later panther, temple, staff, choosing, and last-battle events are omitted.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this investigation does not need.
-notes: Refreshed after Youth Flashback insertion. Investigation prose unchanged. Road continuity is authoritative. Trapped children are first discovered here.
+notes: Refreshed after observation reconciliation through Scene 185. Investigation prose unchanged. Road continuity remains authoritative. Draft 150 observation is manuscript continuity, not approved worldstate. Trapped children are first discovered here.
 scene_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
 work: domain/anvernish/book1/work
 type: context-selection

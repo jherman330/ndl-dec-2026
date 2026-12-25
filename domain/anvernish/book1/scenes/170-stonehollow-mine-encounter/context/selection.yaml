@@ -1,4 +1,4 @@
-input_hash: c3f30954a3328644b8fb4704cb87ec72a12eac865b05655aadd8435a944e3cd9
+input_hash: f89fc239a40a2177a0a4b54f89f23f1760b4f0274148a01b59bdb06d436a28dc
 inventory_includes: []
 requested_sources: []
 selected:
@@ -751,7 +751,7 @@ projection:
   - source_id: domain/anvernish/world/world
     section_id: 4-magic-system
 - kind: preceding
-  text: 'Book-present continuity: the five soldiers left Highmere for Stonehollow. The investigation entered the settlement, gathered actionable information, and established an urgent need to go underground. That scene ended at the mine threshold with unresolved danger. This scene continues immediately. The current assignment names Renn and the children in the old tally room, in imminent danger, and makes their rescue the primary objective. Dain provided testimony and directions. The road prose and road observation are approved canon. The investigation and approach pages remain draft and are not approved canon. No approved observation exists for 150 or 160. Last authoritative book-present location from the road observation is the halt at the stone watering trough; later approach and investigation events remain unobserved. Treat the investigation rescue commitments named on this scene card as the immediate book-present circumstances this scene continues. Earlier, Kimmi ordered that anyone coming from the outpost be heard out. The messenger gave no number of attackers or survivors. These are preceding circumstances, not mandatory beats.'
+  text: 'Book-present continuity: the five soldiers left Highmere for Stonehollow. The investigation entered the settlement, gathered actionable information, and established an urgent need to go underground. That scene ended at the mine threshold with unresolved danger. This scene continues immediately. The current assignment names Renn and the children in the old tally room, in imminent danger, and makes their rescue the primary objective. Dain provided testimony and directions. The road prose and road observation are approved canon. The investigation and approach pages remain draft and are not approved canon. Draft observations exist for 150 and 160 and are not approved. Last authoritative book-present location from the road observation is the halt at the stone watering trough; later approach and investigation events remain unapproved draft continuity. The draft investigation observation places the party at the mine mouth after learning that Renn took the children to the old tally room. Treat the investigation rescue commitments named on this scene card as the immediate book-present circumstances this scene continues. Earlier, Kimmi ordered that anyone coming from the outpost be heard out. The messenger gave no number of attackers or survivors. These are preceding circumstances, not mandatory beats.'
   sources:
   - source_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
     section_id: preceding-events
@@ -812,15 +812,15 @@ contradictions:
 - Kimmi biography says she is Vitality. The same biography also says she does not start the book as a weaver who understands Vitality. Treat opening portrayal from the opening facts.
 - Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings.
 - The crawler bio still says Book One appearance waits for scenes and beats. This scene card and beats now place cavern crawlers in the Stonehollow mine encounter.
-- The 170 assignment continues from the investigation and names Renn, the children, the tally room, and Dain. Investigation prose remains draft, and no approved observation exists for 150 or 160.
+- The 170 assignment continues from the investigation and names Renn, the children, the tally room, and Dain. Investigation prose remains draft. Draft observations exist for 150 and 160 and are not approved.
 - Worldstate records that Kimmi inner weave is not yet awakened. The biography places awakening of that inner weave at the later panther encounter. This scene asks Kaelin to perceive a fleeting intricate internal weave during her extraordinary exertion. Preserve the distinction. Do not silently resolve whether a visible internal pattern now is the later awakened weave, latent Vitality, or another open relationship.
 temporal_limitations:
-- Approved initial worldstate and the approved tavern, outside-tavern, and road observations supply last authoritative book-present conditions. No approved observation exists for 150-stonehollow-approach or 160-stonehollow-investigation.
+- Approved initial worldstate and the approved tavern, outside-tavern, and road observations supply last authoritative book-present conditions. Draft observations exist for 150-stonehollow-approach and 160-stonehollow-investigation and are not approved. Authoritative book-present state remains as of the road.
 - Kimmi and Kaelin biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later panther, temple, staff, choosing, and last-battle events are omitted.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this mine encounter does not need.
-notes: Refreshed after Youth Flashback insertion. Mine prose unchanged. Road continuity is authoritative. Rescue continues from the investigation discovery.
+notes: Refreshed after observation reconciliation through Scene 185. Mine prose unchanged. Road continuity remains authoritative. Draft 150 and 160 observations are manuscript continuity, not approved worldstate. Rescue continues from the investigation discovery.
 scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
 work: domain/anvernish/book1/work
 type: context-selection

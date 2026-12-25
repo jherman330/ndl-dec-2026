@@ -1,0 +1,522 @@
+id: domain/anvernish/book1/observations/180-mine-aftermath
+type: narrative-observation
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
+status: draft
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/180-mine-aftermath/prose/prose.md
+prose_hash: 9844cccc17c311077fb182866de732ccb4b1dc0f30ee08f2a3c90097ab40b5f2
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: true
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+events:
+- id: return-from-mine
+  summary: The party brings Renn and the three children out of the mine. Kimmi walks on the wounded thigh. Kaelin's left arm hangs and blood shows above his ear. They reach the storehouse.
+  basis: explicit
+  evidence:
+  - excerpt: Kimmi kept Renn’s arm across her shoulders and set her good leg first on each sleeper.
+    basis: explicit
+  - excerpt: His left arm hung close to his side, the mail below the shoulder torn where the hook had caught, and there was a dull shine of blood in the short hair above his ear where the cart rail had struck him.
+    basis: explicit
+  - excerpt: It’s me. Open.
+    basis: explicit
+- id: reunion-and-grief
+  summary: The children are returned to their people. The settlement cheers, then grief remains for those who do not come down the mine road. No named casualties are established.
+  basis: explicit
+  evidence:
+  - excerpt: You brought them back.
+    basis: explicit
+  - excerpt: A woman stood in the storehouse doorway with a shawl pulled tight and her eyes on the empty lane behind the soldiers.
+    basis: explicit
+  - excerpt: No one came down that road.
+    basis: explicit
+- id: mine-man-testimony
+  summary: An unnamed mine tally-man tells Kimmi and Kaelin that the trouble began with deer running in daylight, then foxes, a badger, and elk. Two hunters came back saying the birds were wrong. He does not know the cause.
+  basis: explicit
+  evidence:
+  - excerpt: It didn’t start with the mine.
+    basis: explicit
+  - excerpt: This spring they started running when nothing barked. Whole herds, in daylight, through the lanes.
+    basis: explicit
+  - excerpt: Two hunters
+    basis: explicit
+  - excerpt: the birds were wrong. Not gone. Wrong. Sitting silent. Watching the paths.
+    basis: explicit
+- id: rest-and-morning-plan
+  summary: Kaelin says the trouble came from the trees. Kimmi agrees to look at the trees tomorrow morning and rest first. Later she orders the party to the Elderwood edge at first light, with a night watch and no wandering after dark.
+  basis: explicit
+  evidence:
+  - excerpt: The mine was a hole they ran into. The trouble came from the trees.
+    basis: explicit
+  - excerpt: Tomorrow
+    basis: explicit
+  - excerpt: Morning. We rest first.
+    basis: explicit
+  - excerpt: At first light we go to the Elderwood edge and see what the ground can tell us.
+    basis: explicit
+- id: wounds-treated
+  summary: Brenna binds Kimmi's thigh. The rake is three furrows, already trying to close at the edges, still raw. Garrick cleans Kaelin's shoulder wound, scored but not deep. Torven counts remaining gear.
+  basis: explicit
+  evidence:
+  - excerpt: The rake was long and ugly, three furrows where the crawler’s foot had found her, already trying to close at the edges the way her hurts always did, and still raw enough that the air stung.
+    basis: explicit
+  - excerpt: The hook had scored the padding and the skin beneath, not deep, but enough.
+    basis: explicit
+  - excerpt: You’ll live
+    basis: explicit
+- id: equipment-assessed
+  summary: Kimmi's sword remains in the mine, bent and discarded. She has the dagger and shield. Torven's spearhead is nicked, Brenna's spear has crawler grit, and Garrick's shield rim is scored. Torven says they can fight but are not fresh.
+  basis: explicit
+  evidence:
+  - excerpt: Kimmi’s sword was not among the gear. It lay somewhere in the mine, bent, discarded. She had the dagger. She had the shield.
+    basis: explicit
+  - excerpt: Torven’s spearhead was nicked. Brenna’s spear had crawler grit dried in the socket. Garrick’s shield rim was scored white where plates had scraped it.
+    basis: explicit
+  - excerpt: We can fight
+    basis: explicit
+  - excerpt: We can’t pretend we’re fresh.
+    basis: explicit
+- id: soldiers-discuss-kaelin
+  summary: Garrick and Torven say they have seen Kaelin leave a blow's path before. Brenna says he still got hooked when spent, bleeds, and tires. Kaelin credits Garrick with pulling him through the grating. No Time mechanism is explained.
+  basis: explicit
+  evidence:
+  - excerpt: I saw those jaws shut a hand’s breadth below his cheek.
+    basis: explicit
+  - excerpt: He moves like he already knows where the blow is going.
+    basis: explicit
+  - excerpt: He still got hooked when he was spent. Whatever it is, it isn’t a charm. He bleeds. He gets tired.
+    basis: explicit
+  - excerpt: You pulled me through the grating
+    basis: explicit
+- id: night-meditation
+  summary: Late at night Kimmi finds Kaelin sitting behind the storehouse in a quiet counted breathing she recognizes from earlier recovery. She leaves him undisturbed, returns, and listens to the settlement breathe.
+  basis: explicit
+  evidence:
+  - excerpt: Kaelin’s blanket was empty.
+    basis: explicit
+  - excerpt: He sat on the bare ground with his back straight and his hands loose on his knees. His eyes were closed. His breathing was slow, counted, the same quiet discipline she had seen him keep after other days that had taken more out of him than sword work alone.
+    basis: explicit
+  - excerpt: She did not need to name what he was doing. She knew the practice.
+    basis: explicit
+  - excerpt: Inside, she lay down again and listened to the settlement breathe.
+    basis: explicit
+worldstate_changes:
+- id: kimmi-location-stonehollow-night
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  before: Kimmi and the party have withdrawn from the tally-room fight with Renn and three children. They are still in the mine, rounding the bend toward the mouth. One crawler remains alive below the dropped grating.
+  fact: Kimmi and the party are in Stonehollow for the night after returning Renn and the three children. Kimmi has lain down in the storehouse. Kaelin is sitting behind the storehouse. They have not entered the Elderwood.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/180-mine-aftermath
+  reused_identity: true
+  evidence:
+  - excerpt: It’s me. Open.
+    basis: explicit
+  - excerpt: Kimmi took a pallet by the door where she could hear the lane.
+    basis: explicit
+  - excerpt: Inside, she lay down again and listened to the settlement breathe.
+    basis: explicit
+- id: party-morning-elderwood-plan
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  before: The party has gotten Renn and the three children out of the tally room and is withdrawing through the mine. The rescue from the tally room has succeeded. Reunion with the settlement has not yet happened.
+  fact: The rescue is finished. Kimmi has ordered rest, a night watch, and a morning investigation of the Elderwood edge. The cause of the disturbances remains unknown. The party is not hunting a named quarry.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/180-mine-aftermath
+  reused_identity: true
+  evidence:
+  - excerpt: The children are home. That’s the work we came up the mine road to finish, and it’s finished.
+    basis: explicit
+  - excerpt: We don’t know why. We will not guess a reason into being.
+    basis: explicit
+  - excerpt: At first light we go to the Elderwood edge and see what the ground can tell us.
+    basis: explicit
+- id: kimmi-thigh-bound
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: injury
+  key: thigh
+  before: A crawler raked Kimmi's thigh, cutting cloth and skin. Blood soaks the cloth above her boot. She is still walking and carrying Renn.
+  fact: Brenna bound Kimmi's thigh. The rake is three furrows, already trying to close at the edges, still raw. By night the thigh pulls less fiercely than at dusk and still warns. Torven says the leg will hold if she does not dance on it.
+  effect: change
+  duration: temporary
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/180-mine-aftermath
+  reused_identity: true
+  evidence:
+  - excerpt: Brenna washed it with water that had been boiled on the storehouse hearth, packed it with clean linen, and bound it tight.
+    basis: explicit
+  - excerpt: already trying to close at the edges the way her hurts always did, and still raw enough that the air stung.
+    basis: explicit
+  - excerpt: The thigh pulled, less fiercely than at dusk, still a warning.
+    basis: explicit
+- id: kaelin-wounds-after-care
+  subject: domain/anvernish/world/bios/kaelin
+  dimension: injury
+  key: left-arm-and-head
+  before: A crawler hook caught Kaelin's mail below the shoulder and jerked him sideways. His head struck the cart rail. His left arm hangs too heavily. His sword arm still answers.
+  fact: Garrick cleaned Kaelin's shoulder wound. The hook scored padding and skin, not deep. The cut above his ear dried. Torven says the left arm is a passenger till morning, maybe longer. Late at night the left arm still rests close.
+  effect: change
+  duration: temporary
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/180-mine-aftermath
+  reused_identity: true
+  evidence:
+  - excerpt: The hook had scored the padding and the skin beneath, not deep, but enough.
+    basis: explicit
+  - excerpt: Kaelin’s left arm is a passenger till morning, maybe longer.
+    basis: explicit
+  - excerpt: His left arm rested close.
+    basis: explicit
+- id: kaelin-fatigue-night
+  subject: domain/anvernish/world/bios/kaelin
+  dimension: condition
+  key: magical-fatigue
+  before: Kaelin has woven Time repeatedly in the mine. Pressure settled behind his eyes, later pain went into his teeth, a later weave came less cleanly, and at the end he could glimpse or watch Brenna's point, not both.
+  fact: After the mine, tiredness lives under Kaelin's voice. Kimmi orders him to rest. Late at night he is sitting in a counted breathing she recognizes as his recovery practice after days that took more than sword work. The page does not say the fatigue has ended or that he is fully recovered.
+  effect: change
+  duration: temporary
+  presence: known
+  confidence: inferred
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/180-mine-aftermath
+  reused_identity: true
+  evidence:
+  - excerpt: His voice was even. Tired lived under it.
+    basis: explicit
+  - excerpt: Kaelin rests
+    basis: explicit
+  - excerpt: His breathing was slow, counted, the same quiet discipline she had seen him keep after other days that had taken more out of him than sword work alone.
+    basis: explicit
+- id: kimmi-sword-still-lost
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: sword
+  before: Kimmi's sword bent in the crawler fight. She flung it off the steps. Kaelin later let the bent sword fall. She is fighting with a dagger.
+  fact: Kimmi's sword is not among the recovered gear. It lies somewhere in the mine, bent and discarded. She has the dagger and the shield.
+  effect: change
+  duration: temporary
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/180-mine-aftermath
+  reused_identity: true
+  evidence:
+  - excerpt: Kimmi’s sword was not among the gear. It lay somewhere in the mine, bent, discarded. She had the dagger. She had the shield.
+    basis: explicit
+immediate_continuity:
+- id: overnight-stonehollow
+  summary: The party is resting in Stonehollow. Garrick has taken first watch. Kimmi has lain down. Kaelin is sitting behind the storehouse. They intend to go to the Elderwood edge at first light.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: I’ll take first watch with whoever’s still got two good eyes.
+    basis: explicit
+  - excerpt: Inside, she lay down again and listened to the settlement breathe.
+    basis: explicit
+  - excerpt: At first light we go to the Elderwood edge and see what the ground can tell us.
+    basis: explicit
+- id: party-not-fresh
+  summary: Kimmi's thigh is bound and still a warning. Kaelin's left arm is a passenger till morning, maybe longer. The party can fight and is not fresh.
+  duration: temporary
+  evidence:
+  - excerpt: We can fight
+    basis: explicit
+  - excerpt: We can’t pretend we’re fresh.
+    basis: explicit
+  - excerpt: Captain’s leg will hold if she doesn’t dance on it.
+    basis: explicit
+- id: disturbance-knowledge
+  summary: The party knows the wood has been throwing animals at the settlement, that two hunters found the birds wrong, and that the cause is unknown. They will read the Elderwood edge in the morning.
+  duration: temporary
+  evidence:
+  - excerpt: Something is driving the wood out of itself.
+    basis: explicit
+  - excerpt: We don’t know why.
+    basis: explicit
+new_facts:
+- id: worsening-stonehollow-incursions
+  statement: A Stonehollow mine tally-man says deer began running in daylight this spring, then foxes, a badger under the smithy, and elk at the gate. Two hunters returned saying the birds were silent and watching the paths.
+  basis: explicit
+  proposed_destination: domain/anvernish/book1/scenes/180-mine-aftermath
+  evidence:
+  - excerpt: This spring they started running when nothing barked.
+    basis: explicit
+  - excerpt: Foxes in the henhouse at noon. A badger under the smithy floor
+    basis: explicit
+  - excerpt: the birds were wrong. Not gone. Wrong. Sitting silent. Watching the paths.
+    basis: explicit
+- id: kaelin-recovery-practice
+  statement: Kimmi recognizes Kaelin's late-night sitting and counted breathing as a quiet discipline he has kept after other hard days. She leaves him undisturbed. The page does not name or explain the practice's mechanics.
+  basis: explicit
+  proposed_destination: domain/anvernish/world/bios/kaelin
+  evidence:
+  - excerpt: His breathing was slow, counted, the same quiet discipline she had seen him keep after other days that had taken more out of him than sword work alone.
+    basis: explicit
+  - excerpt: She knew the practice. She knew it was his, and that it asked to be left alone.
+    basis: explicit
+character_knowledge:
+- id: party-knows-worsening-disturbance
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi knows the mine was not the start of the trouble, that animals have been driven through occupied lanes, and that the cause is unknown. She intends to look at the Elderwood edge in the morning.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: It didn’t start with the mine.
+    basis: explicit
+  - excerpt: Something is driving the wood out of itself.
+    basis: explicit
+  - excerpt: We don’t know why.
+    basis: explicit
+- id: kaelin-believes-trouble-from-trees
+  character: domain/anvernish/world/bios/kaelin
+  claim: Kaelin believes the mine man knows his forest and that the trouble came from the trees.
+  stance: belief
+  basis: explicit
+  evidence:
+  - excerpt: I believe he knows his own forest
+    basis: explicit
+  - excerpt: The trouble came from the trees.
+    basis: explicit
+- id: soldiers-know-kaelin-timing
+  character: domain/anvernish/world/bios/garrick
+  claim: Garrick and Torven have seen Kaelin leave a blow's path before. They do not understand the mechanism. Brenna insists he still bleeds and tires.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: I’ve seen him step out of trouble before
+    basis: explicit
+  - excerpt: I’m saying I don’t understand it
+    basis: explicit
+  - excerpt: He bleeds. He gets tired.
+    basis: explicit
+reader_revelations:
+- id: rescue-payoff-and-grief
+  statement: The reader sees the children returned and the settlement's relief mixed with grief for people who do not come back.
+  basis: explicit
+  evidence:
+  - excerpt: You brought them back.
+    basis: explicit
+  - excerpt: No one came down that road.
+    basis: explicit
+- id: larger-disturbance
+  statement: The reader hears that the disturbances began before the mine and have worsened, including silent watching birds. The cause is not given.
+  basis: explicit
+  evidence:
+  - excerpt: It didn’t start with the mine.
+    basis: explicit
+  - excerpt: the birds were wrong.
+    basis: explicit
+- id: morning-investigation
+  statement: The reader learns the party will rest overnight and go to the Elderwood edge at first light.
+  basis: explicit
+  evidence:
+  - excerpt: At first light we go to the Elderwood edge and see what the ground can tell us.
+    basis: explicit
+- id: kaelin-night-stillness
+  statement: The reader sees Kaelin sitting alone at night in a counted breathing Kimmi recognizes. The page does not explain the practice.
+  basis: explicit
+  evidence:
+  - excerpt: His breathing was slow, counted, the same quiet discipline she had seen him keep after other days that had taken more out of him than sword work alone.
+    basis: explicit
+unresolved:
+- id: disturbance-cause
+  question: Something is driving the wood out of itself. The cause is not established. Kimmi refuses to guess a reason into being.
+  evidence:
+  - excerpt: Something is driving the wood out of itself.
+    basis: unresolved
+  - excerpt: We don’t know why. We will not guess a reason into being.
+    basis: unresolved
+- id: missing-settlement-people
+  question: Some people do not come down the mine road. Who is missing, dead, or still unaccounted for is not fully named.
+  evidence:
+  - excerpt: No one came down that road.
+    basis: unresolved
+  - excerpt: Dain stood near the scales with his bound arm held against his ribs. He looked at Renn, then at the three children, then at the space where more people should have been walking.
+    basis: unresolved
+- id: recovery-extent
+  question: Kimmi's thigh is closing and still raw. Kaelin's left arm is a passenger till morning, maybe longer. Whether either will be fit for the Elderwood at first light is not settled. The night practice is not shown to complete recovery.
+  evidence:
+  - excerpt: Kaelin’s left arm is a passenger till morning, maybe longer. Captain’s leg will hold if she doesn’t dance on it.
+    basis: unresolved
+  - excerpt: The thigh pulled, less fiercely than at dusk, still a warning.
+    basis: unresolved
+- id: remaining-mine-threat
+  question: The page does not return to the crawler that went down the loading floor. Whether the mine is clear is not established.
+  evidence:
+  - excerpt: Farther down, under the grating Torven had dropped, the loading floor stayed quiet.
+    basis: unresolved
+- id: renn-leg-after-care
+  question: Brenna cuts the bloody trouser from Renn's wound and later Renn sleeps sitting up. How badly the leg remains injured is not assessed. Renn has no resolved identity yet, so this stays unresolved continuity rather than a worldstate subject.
+  evidence:
+  - excerpt: Brenna was already there with a knife, cutting the bloody trouser away from the wound.
+    basis: unresolved
+  - excerpt: Renn slept sitting up, chin on his chest, one hand still loosely closed as if a child’s fist belonged there.
+    basis: unresolved
+- id: dain-is-not-shown-as-tally-man
+  question: Dain stands near the scales with a bound arm. The tally-man is a different older man Kimmi does not know. Whether Dain holds any mine leadership is not established.
+  evidence:
+  - excerpt: Dain stood near the scales with his bound arm held against his ribs.
+    basis: unresolved
+  - excerpt: He stood by the joiner’s bench with a man Kimmi did not know
+    basis: unresolved
+- id: meditation-mechanics
+  question: Kimmi recognizes Kaelin's night practice. What it does, and how far it restores him, is not explained.
+  evidence:
+  - excerpt: She did not need to name what he was doing. She knew the practice.
+    basis: unresolved
+conflicts: []
+reconciliations:
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: injury
+  key: thigh
+  disposition: changed
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: injury
+  key: left-arm-and-head
+  disposition: changed
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: condition
+  key: magical-fatigue
+  disposition: changed
+  notes: Fatigue remains relevant. Night rest and the recognized practice are not recorded as completed recovery.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: sword
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: daggers
+  disposition: remains
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: shield
+  disposition: remains
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: capabilities
+  key: healing
+  disposition: remains
+  notes: The thigh trying to close at the edges is consistent with established accelerated healing. Full recovery is not established.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: capabilities
+  key: inner-weave
+  disposition: no_recorded_update
+  notes: The page does not show awakening.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: time
+  disposition: remains
+  notes: Soldiers discuss his timing without learning the mechanism. This reinforces practiced combat Time. It is not a new milestone.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-partnership
+  disposition: remains
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-romance
+  disposition: remains
+  notes: The night scene is Kimmi respecting Kaelin's solitude. No romantic milestone is established.
+- subject: domain/anvernish/world/world
+  dimension: ecology
+  key: flight-of-life
+  disposition: remains
+  notes: Testimony extends the disturbance. The cause remains withheld.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: role
+  key: watch-captain
+  disposition: remains
+enrichment:
+  undeclared_established: []
+  new_named:
+  - id: dain
+    summary: Dain is again present in Stonehollow with a bound arm. He looks at Renn, the three children, and the empty road.
+    name: Dain
+    basis: explicit
+    support: repeat
+    depends_on:
+    - dain
+    evidence:
+    - excerpt: Dain stood near the scales with his bound arm held against his ribs.
+      basis: explicit
+  - id: renn
+    summary: Renn is brought out of the mine, seated, and treated. The children name him. He has no resolved identity until the 160 proposal is accepted.
+    name: Renn
+    basis: explicit
+    support: repeat
+    depends_on:
+    - renn
+    evidence:
+    - excerpt: Kimmi eased Renn down onto a crate.
+      basis: explicit
+    - excerpt: The boy said, “Renn stayed,”
+      basis: explicit
+  new_unnamed_candidates:
+  - id: mine-tally-man
+    summary: An unnamed older mine man keeps the tally and shifts. He tells Kimmi and Kaelin how the wood's behavior has changed.
+    basis: explicit
+    evidence:
+    - excerpt: He stood by the joiner’s bench with a man Kimmi did not know
+      basis: explicit
+    - excerpt: We keep the tally and the shifts.
+      basis: explicit
+  - id: two-hunters
+    summary: Two unnamed hunters went into the wood, came back before dusk, and said the birds were wrong.
+    basis: explicit
+    evidence:
+    - excerpt: Two hunters
+      basis: explicit
+    - excerpt: They came back before dusk and would not say much, except that the birds were wrong.
+      basis: explicit
+  - id: storehouse-woman
+    summary: The unnamed storehouse woman who let the party in that morning opens the door and thanks Kimmi for bringing the children back.
+    basis: explicit
+    evidence:
+    - excerpt: The woman who had let them in that morning stood with both hands on the oak, flour dust pale on her sleeves.
+      basis: explicit
+    - excerpt: “You brought them,” the storehouse woman said to Kimmi.
+      basis: explicit
+  character_information:
+  - id: kaelin-known-recovery-practice
+    summary: Kimmi has known Kaelin's quiet recovery practice since they were young. She leaves it undisturbed.
+    subject: domain/anvernish/world/bios/kaelin
+    basis: explicit
+    support: establish
+    evidence:
+    - excerpt: She had known that stillness since they were young enough to think hiding behind a woodpile was a private country.
+      basis: explicit
+    - excerpt: She knew the practice. She knew it was his, and that it asked to be left alone.
+      basis: explicit
+  proposed_canon: []
+notes: Draft observation of the approved aftermath page, using draft mine state. Rescue is complete. Overnight rest and a morning Elderwood-edge investigation are ordered. Injuries, lost sword, and incomplete recovery remain. Meditation mechanics stay unspecified. Journey placement reinforces existing Time, partnership, and duty. Cause remains withheld. Enrichment is not accepted.
+freshness: current
+revision: 1

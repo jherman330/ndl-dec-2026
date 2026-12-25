@@ -1,0 +1,221 @@
+id: domain/anvernish/book1/observations/185-elderwood-hunt
+type: narrative-observation
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
+status: draft
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/185-elderwood-hunt/prose/prose.md
+prose_hash: dab741a1cce8d33fa521f6756986189773d73ad86e65b1710317b3bc84e095b4
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: true
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/180-mine-aftermath
+events:
+- id: nocturnal-passage
+  summary: An unnamed figure moves through the nocturnal Elderwood with precise, silent placement. No face shows. The wood around the walker has gone quiet.
+  basis: explicit
+  evidence:
+  - excerpt: The figure moved through the Elderwood as if the wood had a grain, and knew it.
+    basis: explicit
+  - excerpt: The walker took that dark without a stumble.
+    basis: explicit
+  - excerpt: No face showed.
+    basis: explicit
+  - excerpt: 'What remained was the going: precise, silent, and spare.'
+    basis: explicit
+- id: small-life-bolts
+  summary: Something small bolts through the ferns and is gone. The figure stops.
+  basis: explicit
+  evidence:
+  - excerpt: Ahead, something small bolted through the ferns and was gone.
+    basis: explicit
+  - excerpt: The figure stopped.
+    basis: explicit
+- id: pause-and-closing
+  summary: After a pause, the figure turns toward where the small life fled, changes line, and closes on whatever disturbed the night. The quarry is not named. The Watch is not shown.
+  basis: explicit
+  evidence:
+  - excerpt: Then the head turned, slowly, toward the place where the small life had fled.
+    basis: explicit
+  - excerpt: The pause that followed had the stillness of a hunter that had heard what it needed, or felt it, and was measuring the distance.
+    basis: explicit
+  - excerpt: The figure changed its line by a few degrees and went on.
+    basis: explicit
+  - excerpt: Each step took the walker nearer to whatever had disturbed the night
+    basis: explicit
+- id: unresolved-departure
+  summary: The figure continues until its passing is gone. The night names neither the quarry nor the end of the closing.
+  basis: explicit
+  evidence:
+  - excerpt: The walker followed the dark until even the interruption of its passing was gone.
+    basis: explicit
+  - excerpt: The night offered no name for the thing being closed upon, and no sign of where that closing would end.
+    basis: explicit
+worldstate_changes:
+- id: sylvan-elderwood-night-pursuit
+  subject: domain/anvernish/world/bios/sylvan
+  dimension: location
+  key: current
+  fact: Sylvan is in the Elderwood at night, moving and closing on an unnamed quarry. The page does not name her, show her face, or show the Watch. Author truth is that she is tracking the panther, not the Watch.
+  effect: establish
+  duration: immediate
+  presence: known
+  confidence: inferred
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/185-elderwood-hunt
+  evidence:
+  - excerpt: The figure moved through the Elderwood as if the wood had a grain, and knew it.
+    basis: inferred
+  - excerpt: The pace stayed even and became a closing.
+    basis: explicit
+  - excerpt: The night offered no name for the thing being closed upon, and no sign of where that closing would end.
+    basis: explicit
+immediate_continuity:
+- id: watch-still-in-stonehollow
+  summary: This interlude does not show the Watch. Draft aftermath state still places the party in Stonehollow overnight, intending to go to the Elderwood edge in the morning. They have not entered the wood on the page.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: The figure did not look back.
+    basis: inferred
+  - excerpt: The night offered no name for the thing being closed upon, and no sign of where that closing would end.
+    basis: explicit
+- id: pursuit-unresolved
+  summary: The closing continues beyond sight. The quarry and the end of the pursuit remain unnamed.
+  duration: immediate
+  evidence:
+  - excerpt: Behind, or ahead, the Elderwood kept whatever had been disturbed.
+    basis: explicit
+  - excerpt: The night offered no name for the thing being closed upon, and no sign of where that closing would end.
+    basis: explicit
+new_facts:
+- id: unnamed-elderwood-presence
+  statement: An unidentified presence moves through the Elderwood at night with precise, silent going, pauses after small life bolts, and closes on an unnamed disturbance. The page does not identify the figure, the quarry, or any contact with the Watch.
+  basis: explicit
+  proposed_destination: domain/anvernish/book1/scenes/185-elderwood-hunt
+  evidence:
+  - excerpt: No face showed.
+    basis: explicit
+  - excerpt: Ahead, something small bolted through the ferns and was gone.
+    basis: explicit
+  - excerpt: The night offered no name for the thing being closed upon, and no sign of where that closing would end.
+    basis: explicit
+character_knowledge:
+- id: figure-responds-to-disturbance
+  character: domain/anvernish/world/bios/sylvan
+  claim: The figure pauses after small life bolts, turns toward that flight, and then closes. The page does not name what was heard or felt, and does not establish a tracking mechanism.
+  stance: knowledge
+  basis: inferred
+  evidence:
+  - excerpt: Then the head turned, slowly, toward the place where the small life had fled.
+    basis: explicit
+  - excerpt: The pause that followed had the stillness of a hunter that had heard what it needed, or felt it, and was measuring the distance.
+    basis: explicit
+reader_revelations:
+- id: unidentified-night-presence
+  statement: The reader sees an unidentified presence moving purposefully through the Elderwood at night. Identity, gender, face, clothing, and quarry stay withheld.
+  basis: explicit
+  evidence:
+  - excerpt: No face showed.
+    basis: explicit
+  - excerpt: 'What remained was the going: precise, silent, and spare.'
+    basis: explicit
+- id: possible-hunt
+  statement: The reader sees the figure pause, turn, and close after a disturbance. The page allows a hunter reading. It does not name the quarry or show the Watch.
+  basis: explicit
+  evidence:
+  - excerpt: The pause that followed had the stillness of a hunter that had heard what it needed, or felt it, and was measuring the distance.
+    basis: explicit
+  - excerpt: The pace stayed even and became a closing.
+    basis: explicit
+unresolved:
+- id: figure-identity
+  question: The figure's identity, gender, face, and clothing are not shown. Declared cast and author truth identify Sylvan. The page withholds that identification.
+  evidence:
+  - excerpt: No face showed.
+    basis: unresolved
+  - excerpt: Moonlight, when it found a gap in the leaves, caught an edge and lost it.
+    basis: unresolved
+- id: quarry-identity
+  question: The night offers no name for the thing being closed upon. Author truth is that Sylvan is tracking the panther. The page does not establish the panther, the Watch, or any other named quarry.
+  evidence:
+  - excerpt: The night offered no name for the thing being closed upon, and no sign of where that closing would end.
+    basis: unresolved
+- id: watch-pursuit-inference
+  question: The intended reader inference is that the presence may be stalking the Watch. The page does not show the Watch or assert that pursuit. Author truth is that Sylvan is not hunting the Watch.
+  evidence:
+  - excerpt: The figure did not look back.
+    basis: unresolved
+  - excerpt: The walker followed the dark until even the interruption of its passing was gone.
+    basis: unresolved
+- id: movement-and-sensing
+  question: The walker takes the dark without a stumble and later pauses as if hearing or feeling. Treewalking, forest awareness, and any specific magical tracking mechanic are not established.
+  evidence:
+  - excerpt: The walker took that dark without a stumble.
+    basis: unresolved
+  - excerpt: The pause that followed had the stillness of a hunter that had heard what it needed, or felt it, and was measuring the distance.
+    basis: unresolved
+- id: apparent-menace
+  question: The quiet wood and precise closing can read as menace. That reading is literary presentation and intended reader inference. It is not established as a canonical character attribute.
+  evidence:
+  - excerpt: Around the walker the wood had already gone quiet, the small night-sounds drawn in as if the trees themselves were listening.
+    basis: unresolved
+  - excerpt: 'What remained was the going: precise, silent, and spare.'
+    basis: unresolved
+conflicts: []
+reconciliations:
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  disposition: remains
+  notes: The hunt page does not move the Watch. Draft aftermath state still places them in Stonehollow overnight.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  disposition: remains
+  notes: The morning Elderwood-edge investigation remains ordered and not yet begun.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: injury
+  key: thigh
+  disposition: remains
+  notes: The page does not update Kimmi's bound thigh.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: injury
+  key: left-arm-and-head
+  disposition: remains
+  notes: The page does not update Kaelin's shoulder or head.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: condition
+  key: magical-fatigue
+  disposition: remains
+  notes: The page does not show recovery or further Time use.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: sword
+  disposition: remains
+  notes: The lost sword is not recovered on this page.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: daggers
+  disposition: remains
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: shield
+  disposition: remains
+- subject: domain/anvernish/world/world
+  dimension: ecology
+  key: flight-of-life
+  disposition: no_recorded_update
+  notes: The hunt page does not explain the wider disturbances.
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates: []
+  character_information: []
+  proposed_canon: []
+notes: 'Draft observation of the approved hunt page, using draft aftermath state. The page establishes an unnamed nocturnal presence closing on an unnamed quarry. Author truth, not reader knowledge: the figure is Sylvan tracking the panther, not the Watch. Apparent menace is not recorded as a canonical character attribute. Treewalking and specific magical tracking are not inferred. Watch injuries, fatigue, equipment, and overnight Stonehollow state remain from the aftermath. Journey placement is an interlude, not a Watch milestone. Enrichment is not accepted.'
+freshness: current
+revision: 1

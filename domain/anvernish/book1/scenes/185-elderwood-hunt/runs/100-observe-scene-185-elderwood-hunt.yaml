@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/100-observe-scene-185-elderwood-hunt
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/185-elderwood-hunt
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/185-elderwood-hunt
+  - domain/anvernish/book1/worldstate/180-mine-aftermath
+outputs:
+  - domain/anvernish/book1/observations/185-elderwood-hunt
+  - domain/anvernish/book1/worldstate/185-elderwood-hunt
+prompt: Observation of the approved hunt page. Prior aftermath state is draft, so the brief used --include-draft. Observation left draft. Author truth that Sylvan is tracking the panther is kept distinct from reader inference. Treewalking and specific magical tracking were not inferred. Enrichment was not accepted.
+next_action: Author review of the hunt observation. Do not approve it until the author asks. Do not revise prose. Do not specify the panther scene.

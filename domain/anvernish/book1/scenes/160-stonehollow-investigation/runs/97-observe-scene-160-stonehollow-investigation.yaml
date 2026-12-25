@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/97-observe-scene-160-stonehollow-investigation
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/160-stonehollow-investigation
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/160-stonehollow-investigation
+  - domain/anvernish/book1/worldstate/150-stonehollow-approach
+outputs:
+  - domain/anvernish/book1/observations/160-stonehollow-investigation
+  - domain/anvernish/book1/worldstate/160-stonehollow-investigation
+prompt: Observation of the Stonehollow investigation page. Prior approach state is draft, so the brief used --include-draft. Observation left draft. 160 prose is not approved. Enrichment was not accepted.
+next_action: Author review of the investigation observation. Do not approve it until the author asks. Do not revise prose.

@@ -1,4 +1,4 @@
-input_hash: 92424d0a5ea67cee03454d6e678976c9df2d76cb4b83725051c1e0bf7edd73a5
+input_hash: 2543fb9094cf39f1fdb5b54eb0b69f8ecb65b30b278a4df8c12a56109af84362
 inventory_includes: []
 requested_sources: []
 selected:
@@ -252,7 +252,7 @@ projection:
   - source_id: domain/anvernish/world/world
     section_id: 4-magic-system
 - kind: preceding
-  text: 'Book-present continuity: the Watch rescued three children and Renn from the Stonehollow mine. The settlement celebrated and grieved. Testimony established worsening Elderwood incursions and abnormal wildlife. Kimmi decided to rest overnight and investigate the Elderwood the following morning. Late that night she found Kaelin meditating and left him undisturbed. Approach, investigation, mine, and aftermath pages remain draft manuscript continuity and are not approved observations. Approved worldstate still places the party on the road, unaware that children were trapped. Treat the draft pages as immediate manuscript continuity. This hunt is the same night, separate from the Watch expedition. The Watch has not yet entered the Elderwood. On the road, fleeing deer and boar, a broken hedge, and coarse dark hair were seen; what came through the hedge is not identified. These are preceding circumstances, not mandatory beats. The preceding scene leaves the Watch in Stonehollow, intending to enter the wood in the morning.'
+  text: 'Book-present continuity: the Watch rescued three children and Renn from the Stonehollow mine. The settlement celebrated and grieved. Testimony established worsening Elderwood incursions and abnormal wildlife. Kimmi decided to rest overnight and investigate the Elderwood the following morning. Late that night she found Kaelin meditating and left him undisturbed. Approach, investigation, and mine pages remain draft. Aftermath and hunt prose are approved. Draft observations now exist through the hunt and are not approved. Approved worldstate still places the party on the road, unaware that children were trapped. Treat the draft pages and draft observations as immediate manuscript continuity. Overnight manuscript state: Kimmi''s thigh is bound, already trying to close, still raw; Kaelin''s left arm is a passenger till morning, maybe longer; his Time fatigue is not shown ended; Kimmi''s sword remains lost in the mine; she has dagger and shield; the party can fight and is not fresh; they know the disturbances worsened and do not know the cause; they intend the Elderwood edge in the morning. This hunt is the same night, separate from the Watch expedition. The Watch has not yet entered the Elderwood. On the road, fleeing deer and boar, a broken hedge, and coarse dark hair were seen; what came through the hedge is not identified. These are preceding circumstances, not mandatory beats. The preceding scene leaves the Watch in Stonehollow, intending to enter the wood in the morning.'
   sources:
   - source_id: domain/anvernish/book1/scenes/180-mine-aftermath
     section_id: preceding-events
@@ -287,19 +287,19 @@ unresolved_questions:
 - Whether the Dreadstalker is the panther stays open.
 - Treewalking limits and forest-awareness limits stay open.
 - How common magic is in daily work is open.
-- Approved worldstate still places the Watch on the road. Draft Stonehollow pages are manuscript continuity, not approved observations.
+- Approved worldstate still places the Watch on the road. Draft Stonehollow pages and draft observations through the hunt are manuscript continuity, not approved observations.
 - What came through the hedge on the road remains unidentified.
 contradictions:
-- Approved worldstate still places the party halted on the road and unaware that children are trapped. Draft Stonehollow pages have completed the rescue and overnight rest. Treat the draft pages as immediate manuscript continuity.
+- Approved worldstate still places the party halted on the road and unaware that children are trapped. Draft Stonehollow pages have completed the rescue and overnight rest. Draft observations of those pages now exist. Treat the draft pages as immediate manuscript continuity.
 - The wood is seen before Sylvan is named. This scene must keep her unnamed even though the novelist knows the figure is Sylvan.
 - Geography says a panther lives in the Elderwood. Whether that panther is the Dreadstalker stays open.
 - The intended reader inference is that the presence may be stalking the Watch. Author truth is that Sylvan is tracking the panther. The page must allow the first inference without asserting it, and must remain consistent with the second on reread.
 temporal_limitations:
-- Approved initial worldstate and the approved tavern, outside-tavern, and road observations supply last authoritative book-present conditions. No approved observation exists for 150 through 180.
+- Approved initial worldstate and the approved tavern, outside-tavern, and road observations supply last authoritative book-present conditions. Draft observations exist for 150 through 185 and are not approved. Aftermath and hunt prose are approved. Authoritative book-present state remains as of the road.
 - The later panther meeting, temple journey, and last battle are future developments. Projection keeps them as later direction only.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. This hunt is separate from the Watch expedition.
-notes: Hunt selection after the misdirection revision. Sylvan biography included as author knowledge. Reader does not receive her name, gender, clothing, quarry, or protective intent. Dreadstalker biography not requested because quarry identity stays withheld and the Dreadstalker equivalence remains open.
+notes: Refreshed after observation reconciliation through Scene 185. Hunt prose is approved and unchanged. Author truth remains that Sylvan is tracking the panther, not the Watch. Apparent menace is not a canonical character attribute. Treewalking and specific magical tracking are not inferred from the page. Watch overnight state is projected from draft aftermath continuity.
 scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
 work: domain/anvernish/book1/work
 type: context-selection
