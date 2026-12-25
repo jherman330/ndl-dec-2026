@@ -1,0 +1,90 @@
+id: domain/anvernish/book1/beats/190-panther-encounter
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/190-panther-encounter
+status: draft
+beats:
+  - id: domain/anvernish/book1/beats/190-panther-encounter#1
+    order: 1
+    beat_type: other
+    beat_type_label: morning recovery
+    action: >-
+      Kimmi shows remarkably healed wounds with a smirk; Kaelin is refreshed. All five prepare and depart.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/190-panther-encounter#2
+    order: 2
+    beat_type: other
+    beat_type_label: quiet approach
+    action: >-
+      Skip several uneventful hours. Establish terrain and unnaturally quiet woods; the experienced patrol grows uneasy. Kaelin and Kimmi signal a halt.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/190-panther-encounter#3
+    order: 3
+    beat_type: other
+    beat_type_label: ambush
+    action: >-
+      Panther bursts from cover at Kaelin. He twists with extraordinary timing, avoiding the brunt but is struck and thrown. Kimmi is shocked.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/190-panther-encounter#4
+    order: 4
+    beat_type: other
+    beat_type_label: shield lost
+    action: >-
+      Kimmi engages; the animal knocks her shield away and numbs her arm. Soldiers adapt, using spear reach and shouted coordination.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/190-panther-encounter#5
+    order: 5
+    beat_type: other
+    beat_type_label: counterattack and loss
+    action: >-
+      Kaelin returns to combat and wounds the animal. Brenna is fatally raked; her death is unmistakable. Maintain competent teamwork and clear positions.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/190-panther-encounter#6
+    order: 6
+    beat_type: other
+    beat_type_label: vertical reversal
+    action: >-
+      Panther climbs the established tree and vanishes into foliage about twenty feet above. Survivors search for it in dread.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/190-panther-encounter#7
+    order: 7
+    beat_type: other
+    beat_type_label: mortal wound
+    action: >-
+      Kaelin sees the descending attack a moment too late and shouts. Panther strikes Kimmi from behind, mortally wounding her.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/190-panther-encounter#8
+    order: 8
+    beat_type: other
+    beat_type_label: desperate victory
+    action: >-
+      Kaelin attacks in rage, suffering severe abdominal lacerations if not already sustained. Surviving soldiers contribute decisively with spears; the panther dies. Kaelin remains conscious.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/190-panther-encounter#9
+    order: 9
+    beat_type: other
+    beat_type_label: recognition
+    action: >-
+      Kaelin is distraught over dying Kimmi. She is resigned to death yet confused by his unprecedented anguish, recognizing his feelings. Allow quiet emotional space.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/190-panther-encounter#10
+    order: 10
+    beat_type: other
+    beat_type_label: stranger arrives
+    action: >-
+      Sylvan emerges with imposing composure; exhausted survivors initially fear her. She attends Kimmi rather than threatening them.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/190-panther-encounter#11
+    order: 11
+    beat_type: other
+    beat_type_label: natural passage
+    action: >-
+      Sylvan calmly signals that Kimmi's time has come and opens an intricate Nature weave to receive her fading essence. Kaelin perceives Vitality within it.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/190-panther-encounter#12
+    order: 12
+    beat_type: other
+    beat_type_label: uncontrolled intervention
+    action: >-
+      Kaelin desperately and crudely manipulates the threads, forcing open the Vitality flow into Kimmi. Sylvan is astonished and struggles to close it, ultimately doing so. Kaelin passes out only after opening it; Kimmi lifts and screams. Cut on the scream and unconscious Kaelin without reassurance.
+    flexibility: required
