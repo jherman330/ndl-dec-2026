@@ -9,19 +9,19 @@ beats:
     beat_type: other
     beat_type_label: nocturnal presence
     action: >-
-      Establish the Elderwood at night and an unidentified figure moving with extraordinary quiet and deliberation.
+      Open on an indistinct presence moving through the nocturnal Elderwood with unsettling precision and silence; make its movement the focus rather than a scenic survey.
     flexibility: required
   - id: domain/anvernish/book1/beats/185-elderwood-hunt#2
     order: 2
     beat_type: other
     beat_type_label: pursuit
     action: >-
-      Through a small observable change in behavior, suggest that the figure is following something. Let the novelist choose the physical details; do not disclose the target or motive.
+      Show a purposeful response to an ambiguous cue that suggests a skilled predator closing on something. Let the novelist choose the details without identifying the quarry or giving evidence that rules out the soldiers as a reader inference.
     flexibility: required
   - id: domain/anvernish/book1/beats/185-elderwood-hunt#3
     order: 3
     beat_type: other
     beat_type_label: unresolved departure
     action: >-
-      End as the figure continues its pursuit or passes beyond sight, leaving the reader uncertain about its role in the forest's troubles.
+      End as the figure continues its pursuit or passes beyond sight, leaving the reader uneasy about the possibility that the Watch is in its path, without establishing any actual pursuit of the Watch.
     flexibility: required
