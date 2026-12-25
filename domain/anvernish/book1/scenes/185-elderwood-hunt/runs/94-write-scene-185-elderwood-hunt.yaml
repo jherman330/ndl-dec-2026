@@ -1,0 +1,16 @@
+id: domain/anvernish/book1/runs/94-write-scene-185-elderwood-hunt
+type: run
+work: domain/anvernish/book1/work
+skill: write-scene
+target: domain/anvernish/book1/scenes/185-elderwood-hunt
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/185-elderwood-hunt
+  - domain/anvernish/book1/beats/185-elderwood-hunt
+  - domain/anvernish/book1/heatmaps/185-elderwood-hunt
+  - domain/anvernish/voice
+  - domain/anvernish/book1/scenes/185-elderwood-hunt/context/selection
+outputs:
+  - domain/anvernish/book1/scenes/185-elderwood-hunt
+prompt: Fresh brief assembled from a current context selection. Voice loaded. Previous prose omitted. Scene card and prose.md not opened for generation. Novelist received only the creative prompt. A Cursor subagent still inherited runtime context. Prose persisted with write-prose.
+next_action: Author review of the Elderwood-hunt prose. Do not evaluate or approve until the author asks. Do not observe until the author asks.
