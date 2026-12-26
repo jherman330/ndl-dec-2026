@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/135-failing-weave
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/135-failing-weave
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: Compressed cinematic descent.
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: action_intensity
+    value: 3
+    rationale: Deliberate pressure rather than combat.
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: dramatic_tension
+    value: 9
+    rationale: Repeated failure despite repair.
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: emotional_intensity
+    value: 4
+    rationale: Unease and dread.
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: character_development
+    value: 0
+    rationale: No character state change.
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: character_revelation
+    value: 2
+    rationale: Patient intelligence implied.
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: worldbuilding
+    value: 8
+    rationale: Ancient magical architecture.
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 10
+    rationale: Identity and cause withheld.
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: stakes
+    value: 9
+    rationale: Confinement visibly deteriorates.
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: humor_and_levity
+    value: 0
+    rationale: Unbroken dread.
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: narrative_progression
+    value: 5
+    rationale: Establishes overarching threat.
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 10
+    rationale: Immense intricate prison.
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: intimacy
+    value: 0
+    rationale: No relationship beat.
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: discovery
+    value: 9
+    rationale: New scale of magic and threat.
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
