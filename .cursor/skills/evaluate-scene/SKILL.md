@@ -17,9 +17,12 @@ Always, and in this order:
 3. `audit-prose-patterns`
 4. `evaluate-intent`
 5. `evaluate-canon`
-6. `score-observed`
-7. `compare-reader`
-8. `synthesize-evaluation`
+6. `evaluate-narrative-logic`
+7. `score-observed`
+8. `compare-reader`
+9. `synthesize-evaluation`
+
+`evaluate-narrative-logic` is mandatory for every full literary scene validation, not only combat or scenes with a known continuity defect. Run it after the blind reader and before synthesis. A specifically requested single-evaluator pass remains a single pass.
 
 Also run `evaluate-dialogue` when the prose contains speech. Run `evaluate-combat` when the scene contains a fight or a magical confrontation.
 
