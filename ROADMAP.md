@@ -210,7 +210,6 @@ These notes are for the final Act I editorial pass. They are not authorization t
 
 ## Other previously discussed candidates — pending reconciliation
 
-- Comparative literary evaluation: investigate whether the existing `compare-prose` skill adequately detects specification leakage, redundant exposition, and degradation of literary payoff. Consider independent evaluator context as a potential improvement. This is a future investigation only and does not authorize implementation.
 - Human-in-the-loop interaction guidance: evaluate whether existing skills, global guidance or a dedicated skill best balances creative autonomy and meaningful author decisions.
 - Narrative journey overlay usability: evaluate a simpler act-focused composition view while retaining diagnostics.
 - Authoring specification discipline, character combat identity and combat literary guidance.
