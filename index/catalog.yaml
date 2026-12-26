@@ -281,6 +281,11 @@ artifacts:
   status: null
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/approvals/history/190-panther-encounter-observation-002.yaml
+- id: domain/anvernish/book1/approvals/history/190-panther-encounter-observation-003
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/190-panther-encounter-observation-003.yaml
 - id: domain/anvernish/book1/approvals/history/190-panther-encounter-prose-001
   type: approval
   status: null
@@ -291,6 +296,11 @@ artifacts:
   status: null
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/approvals/history/190-panther-encounter-prose-002.yaml
+- id: domain/anvernish/book1/approvals/history/190-panther-encounter-prose-003
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/190-panther-encounter-prose-003.yaml
 - id: domain/anvernish/book1/approvals/history/initial-worldstate-001
   type: approval
   status: null
@@ -616,6 +626,11 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/190-panther-encounter/observations/history/002-observation.yaml
+- id: domain/anvernish/book1/observations/history/190-panther-encounter-003
+  type: narrative-observation
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/190-panther-encounter/observations/history/003-observation.yaml
 - id: domain/anvernish/book1/questions/can-the-soldiers-protect-those-still-in-danger
   type: question
   status: draft
@@ -936,11 +951,21 @@ artifacts:
   status: completed
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/190-panther-encounter/runs/138-observe-scene-190-panther-encounter.yaml
+- id: domain/anvernish/book1/runs/139-revise-prose-190-panther-encounter
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/190-panther-encounter/runs/139-revise-prose-190-panther-encounter.yaml
 - id: domain/anvernish/book1/runs/14-write-scene-000-cold-open
   type: run
   status: completed
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/000-cold-open/runs/14-write-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/140-observe-scene-190-panther-encounter
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/190-panther-encounter/runs/140-observe-scene-190-panther-encounter.yaml
 - id: domain/anvernish/book1/runs/15-write-scene-000-cold-open
   type: run
   status: completed
@@ -2286,6 +2311,11 @@ artifacts:
   status: draft
   work: domain/anvernish/book1/work
   path: domain/anvernish/raw/decisions.md
+- id: domain/anvernish/raw/narrative-ideas/first-demon-fight-retreat-and-yigoryl
+  type: article
+  status: proposed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/raw/narrative-ideas/first-demon-fight-retreat-and-yigoryl.md
 - id: domain/anvernish/raw/narrative-ideas/yigoryl-distress-staff-release
   type: article
   status: proposed

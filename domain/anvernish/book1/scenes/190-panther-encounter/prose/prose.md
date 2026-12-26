@@ -196,11 +196,11 @@ His hand found nothing a soldier could grip. The threads were there to his seein
 
 He went for the warmer current.
 
-He did not know how to take a thread. He closed his will on the channel as if it were a wound he could pinch shut. The inner ring resisted. The flow stuttered, then tried to continue along the path she had opened. He pulled the other way. Not with craft. With refusal. The channel, which had been a narrow exact thing, tore wider under the force of a man who had never learned its measure.
+He did not know how to take a thread from a working like this. He closed his will on the channel as if it were a wound he could pinch shut. The inner ring resisted. The flow stuttered, then tried to continue along the path she had opened. He pulled the other way. Not with craft. With refusal. The channel, which had been a narrow exact thing, tore wider under the force of a man who had never learned its measure.
 
 The torn working opened.
 
-What came through was no longer the thin leaving he had watched. Vitality poured into Kimmi in a flood with the gate torn off, vastly larger than the current that had been departing her, more than the channel had been built to hold, more than a dying body had any business receiving. He could not have said where the excess came from. He knew only that the working he had broken was pouring it into her.
+What came through was no longer the thin leaving he had watched. It poured into Kimmi in a flood with the gate torn off, vastly larger than the current that had been departing her, more than the channel had been built to hold, more than a dying body had any business receiving. He could not have said where the excess came from. He knew only that the working he had broken was pouring it into her.
 
 The nested rings shuddered. Strands that had been carrying a measured leaving now shook under an influx they had never been set to bear. Kimmi's back arched off the fern. Her heels dug. Then her shoulders left the ground. The influx lifted her as if the earth had refused her weight.
 

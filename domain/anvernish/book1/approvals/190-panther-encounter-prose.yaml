@@ -2,10 +2,10 @@ id: domain/anvernish/book1/approvals/190-panther-encounter-prose
 type: approval
 work: domain/anvernish/book1/work
 reviewer: author
-decided_at: '2026-12-26T03:16:22+00:00'
+decided_at: '2026-12-26T03:43:24+00:00'
 decision: approved
 artifact_ids:
 - domain/anvernish/book1/scenes/190-panther-encounter
 hashes:
-  prose: 2e38a7d0f55c549f4010c4b81eea83ea3e96862396a6e0a96687c78aface71ba
+  prose: 46b38afd7703a1f75f47c7914bfb774c4900f95f7842001e407fd73e011a24b6
 notes: Prose approved for domain/anvernish/book1/scenes/190-panther-encounter. Scene-card status is unchanged.

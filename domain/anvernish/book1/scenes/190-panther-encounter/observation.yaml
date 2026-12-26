@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/190-panther-encounter
 status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/190-panther-encounter/prose/prose.md
-prose_hash: 2e38a7d0f55c549f4010c4b81eea83ea3e96862396a6e0a96687c78aface71ba
+prose_hash: 46b38afd7703a1f75f47c7914bfb774c4900f95f7842001e407fd73e011a24b6
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -114,14 +114,14 @@ events:
   - excerpt: '"Let go, little one," she said. Her voice was quiet, clear, measured. "It is your time."'
     basis: explicit
 - id: weave-torn-and-closed
-  summary: Kaelin sees a Nature weave over Kimmi and a warmer leaving current. He tears the channel. Vitality floods into Kimmi. The woman closes the weave. Kaelin falls unconscious. Kimmi screams.
+  summary: Kaelin sees a Nature weave over Kimmi and a warmer leaving current. He tears the channel. An unnamed flood pours into Kimmi. The woman closes the weave. Kaelin falls unconscious. Kimmi screams.
   basis: explicit
   evidence:
   - excerpt: To Kaelin the air over her body filled with threads.
     basis: explicit
   - excerpt: The channel, which had been a narrow exact thing, tore wider under the force of a man who had never learned its measure.
     basis: explicit
-  - excerpt: Vitality poured into Kimmi in a flood with the gate torn off
+  - excerpt: It poured into Kimmi in a flood with the gate torn off
     basis: explicit
   - excerpt: She drew the outer rings in, nested the broken figure back inside the larger one, and closed the weave.
     basis: explicit
@@ -430,7 +430,7 @@ new_facts:
   basis: explicit
   proposed_destination: domain/anvernish/book1/observations/190-panther-encounter
   evidence:
-  - excerpt: He did not know how to take a thread. He closed his will on the channel as if it were a wound he could pinch shut.
+  - excerpt: He did not know how to take a thread from a working like this. He closed his will on the channel as if it were a wound he could pinch shut.
     basis: explicit
   - excerpt: Not with craft. With refusal.
     basis: explicit
@@ -491,12 +491,12 @@ reader_revelations:
   - excerpt: The blade took the throat. The panther shuddered, struck once more at empty air, and died against the roots of the tree that had hidden it.
     basis: explicit
 - id: unnamed-weave-and-influx
-  statement: The reader sees an unnamed towering woman begin a working over Kimmi, Kaelin tear it, Vitality flood in, and the woman close the weave. Kimmi's survival and awakening are not confirmed.
+  statement: The reader sees an unnamed towering woman begin a working over Kimmi, Kaelin tear it, an unnamed flood pour in, and the woman close the weave. Kimmi's survival and awakening are not confirmed.
   basis: explicit
   evidence:
   - excerpt: '"Let go, little one," she said. Her voice was quiet, clear, measured. "It is your time."'
     basis: explicit
-  - excerpt: Vitality poured into Kimmi in a flood with the gate torn off
+  - excerpt: It poured into Kimmi in a flood with the gate torn off
     basis: explicit
   - excerpt: Kimmi's scream went on.
     basis: explicit
@@ -532,7 +532,7 @@ unresolved:
 - id: kaelin-repeatability
   question: Kaelin tears the channel without craft. The page does not establish that he can reproduce the intervention or weave Vitality independently.
   evidence:
-  - excerpt: He did not know how to take a thread.
+  - excerpt: He did not know how to take a thread from a working like this.
     basis: unresolved
   - excerpt: Not with craft. With refusal.
     basis: unresolved
@@ -684,6 +684,6 @@ enrichment:
     status: accepted
     true_in: book-present
     support: establish
-notes: Observation of promoted panther prose-v10. Prior hunt state is authoritative. Morning recovery, replacement sword, Brenna's death, and the unresolved magical crisis are recorded from the page. Kimmi buckles the sound shield taken at the tavern. Borrowed-kit remains ended. Kimmi's survival and Vitality awakening are not confirmed. Sylvan is not named on the page. Visible appearance matches the established Sylvan biography and does not require a new enrichment. Kaelin's interference is refusal, not independent Vitality weaving. The traveling patrol is distinct from remaining Highmere Watch personnel. Enrichment decisions follow author review.
+notes: Observation of promoted panther prose-v12. Prior hunt state is authoritative. Morning recovery, replacement sword, Brenna's death, and the unresolved magical crisis are recorded from the page. Kimmi buckles the sound shield taken at the tavern. Borrowed-kit remains ended. The page no longer names Vitality; the influx remains unnamed. Kimmi's survival and Vitality awakening are not confirmed. Sylvan is not named on the page. Visible appearance matches the established Sylvan biography and does not require a new enrichment. Kaelin's interference is refusal of this unfamiliar working, not loss of established thread manipulation and not independent Vitality weaving. The traveling patrol is distinct from remaining Highmere Watch personnel. Previous author enrichment decisions are preserved.
 freshness: current
-revision: 3
+revision: 4

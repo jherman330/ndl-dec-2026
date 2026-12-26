@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/139-revise-prose-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/revisions/prose-v12
+outputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/prose
+prompt: >-
+  Author accepted the Act One magic consistency review and authorized two
+  surgical corrections. Candidate prose-v12 removed the premature proper name
+  Vitality and clarified that Kaelin does not know how to take a thread from a
+  working like this. Comparative review confirmed the surrounding page was
+  preserved. Promotion of prose-v12 was authorized. Previous canonical body was
+  archived as prose-v13. Panther viewpoint and combat choreography were left
+  unchanged. Promotion did not itself approve the prose.
+next_action: Approve the promoted panther prose, then observe and approve the observation.

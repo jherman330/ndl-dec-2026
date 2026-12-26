@@ -1,0 +1,689 @@
+id: domain/anvernish/book1/observations/history/190-panther-encounter-003
+type: narrative-observation
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/190-panther-encounter
+status: superseded
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/190-panther-encounter/prose/prose.md
+prose_hash: 2e38a7d0f55c549f4010c4b81eea83ea3e96862396a6e0a96687c78aface71ba
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: true
+  include_draft: false
+  as_of: domain/anvernish/book1/scenes/185-elderwood-hunt
+events:
+- id: morning-recovery
+  summary: Morning in the Stonehollow storehouse. Kimmi's bound thigh has closed to a pale seam and holds. Kaelin's left arm answers. The party eats standing and checks kit.
+  basis: explicit
+  evidence:
+  - excerpt: Under it the three furrows had closed to a pale seam, tender if she pressed, and that was all.
+    basis: explicit
+  - excerpt: when he turned at her step the left arm came with him without that careful hitch of the night before.
+    basis: explicit
+  - excerpt: They ate standing.
+    basis: explicit
+- id: kit-and-replacement-sword
+  summary: Kimmi buckles the sound shield she took at the tavern and keeps the dagger. A Stonehollow watchman issues a plain Watch-issue sword. The original mine sword is not restored.
+  basis: explicit
+  evidence:
+  - excerpt: Kimmi buckled on the sound shield she had taken at the tavern, the one with the good strap, and felt its weight settle where it belonged.
+    basis: explicit
+  - excerpt: The dagger rode at her hip. The empty place at the other side was a fact she had already finished arguing with.
+    basis: explicit
+  - excerpt: He held out a plain sword in a worn scabbard, Watch issue, nothing fine.
+    basis: explicit
+- id: leave-for-elderwood
+  summary: The five leave Stonehollow toward the Elderwood. They are not hunting a named thing. After an hour the wood is quiet, with no birds.
+  basis: explicit
+  evidence:
+  - excerpt: They left the settlement with the mine at their backs and the Elderwood ahead, five of them, not hunting a named thing.
+    basis: explicit
+  - excerpt: No birds.
+    basis: explicit
+  - excerpt: They walked several hours.
+    basis: explicit
+- id: halt-in-open-pocket
+  summary: The trail opens into a pocket of woodland with a fallen trunk, a shallow depression, exposed roots, and a large climbable tree. Kaelin signals a halt. Torven says it is too quiet.
+  basis: explicit
+  evidence:
+  - excerpt: Open ground appeared between the trunks, not a meadow, only a pocket the forest had failed to fill.
+    basis: explicit
+  - excerpt: Kaelin lifted two fingers. Halt.
+    basis: explicit
+  - excerpt: '"Too quiet," Torven said, barely voiced.'
+    basis: explicit
+- id: panther-ambush
+  summary: A giant panther leaps from the high tree at Kaelin. His half-second warning lets him twist clear of the first rake, but the paw still throws him onto the roots.
+  basis: explicit
+  evidence:
+  - excerpt: The panther came out of that high dark like a piece of the tree deciding to kill.
+    basis: explicit
+  - excerpt: It chose Kaelin.
+    basis: explicit
+  - excerpt: A paw the size of a buckler caught him across the mail and threw him off the line he had chosen.
+    basis: explicit
+- id: shield-torn-away
+  summary: Kimmi hits the panther with shield and replacement sword. The animal hooks the shield rim, tears the shield away, and numbs her left arm.
+  basis: explicit
+  evidence:
+  - excerpt: The replacement sword cleared the scabbard. The sound shield came up.
+    basis: explicit
+  - excerpt: The shield ripped out of her grip and spun away across the roots, striking the fallen trunk with a hollow knock.
+    basis: explicit
+  - excerpt: Her left arm went dead from shoulder to fingers.
+    basis: explicit
+- id: spear-line-and-brenna-death
+  summary: Torven, Garrick, and Brenna hold a spear line. Kaelin returns and cuts the panther. The panther rakes Brenna across chest and belly. She dies on the open ground.
+  basis: explicit
+  evidence:
+  - excerpt: '"Spears!" Torven barked. "Reach! Don''t close!"'
+    basis: explicit
+  - excerpt: The panther's rake took her across the chest and belly as if mail were cloth.
+    basis: explicit
+  - excerpt: Then the surprise went out of them. Her hand dropped.
+    basis: explicit
+- id: panther-climbs-and-returns
+  summary: The wounded panther climbs the large tree and vanishes into the foliage. It comes down behind Kimmi. The claws open her. She understands the wound as mortal.
+  basis: explicit
+  evidence:
+  - excerpt: It went up the trunk in a rush of black, using the scars as holds, and vanished into the overlapping foliage above
+    basis: explicit
+  - excerpt: The panther came down behind Kimmi, using the height and the blind side the way a patient hunter used cover.
+    basis: explicit
+  - excerpt: She understood, with a strange calm, that this was mortal.
+    basis: explicit
+- id: panther-killed
+  summary: Kaelin closes without his earlier patience and is raked across the belly. Garrick and Torven hold the animal. Kaelin's blade takes the throat. The panther dies. Kimmi recognizes Kaelin's unguarded anguish.
+  basis: explicit
+  evidence:
+  - excerpt: The claws took him across the belly.
+    basis: explicit
+  - excerpt: The blade took the throat. The panther shuddered, struck once more at empty air, and died against the roots of the tree that had hidden it.
+    basis: explicit
+  - excerpt: For once, she wasn't wondering whether he cared for her the way she cared for him.
+    basis: explicit
+- id: stranger-arrives
+  summary: A towering unnamed woman steps from the brush. The survivors first treat her as another threat. She kneels by Kimmi and says, "Let go, little one. It is your time."
+  basis: explicit
+  evidence:
+  - excerpt: A figure stepped through the dense growth without a branch catching, without hurry, as if the fight had been weather she had chosen to walk through.
+    basis: explicit
+  - excerpt: The brush simply parted around a height that made Torven look unfinished.
+    basis: explicit
+  - excerpt: '"Let go, little one," she said. Her voice was quiet, clear, measured. "It is your time."'
+    basis: explicit
+- id: weave-torn-and-closed
+  summary: Kaelin sees a Nature weave over Kimmi and a warmer leaving current. He tears the channel. Vitality floods into Kimmi. The woman closes the weave. Kaelin falls unconscious. Kimmi screams.
+  basis: explicit
+  evidence:
+  - excerpt: To Kaelin the air over her body filled with threads.
+    basis: explicit
+  - excerpt: The channel, which had been a narrow exact thing, tore wider under the force of a man who had never learned its measure.
+    basis: explicit
+  - excerpt: Vitality poured into Kimmi in a flood with the gate torn off
+    basis: explicit
+  - excerpt: She drew the outer rings in, nested the broken figure back inside the larger one, and closed the weave.
+    basis: explicit
+  - excerpt: He folded beside her, unconscious, one hand still outstretched toward a pattern he could no longer see.
+    basis: explicit
+  - excerpt: Kimmi screamed.
+    basis: explicit
+worldstate_changes:
+- id: kimmi-location-elderwood-pocket
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  before: Kimmi and the party are in Stonehollow for the night after returning Renn and the three children. Kimmi has lain down in the storehouse. Kaelin is sitting behind the storehouse. They have not entered the Elderwood.
+  fact: Kimmi and the surviving party are in an open Elderwood pocket after leaving Stonehollow. Brenna is dead there. Kimmi is down and screaming. Kaelin is unconscious beside her. The unnamed towering woman is present.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  reused_identity: true
+  evidence:
+  - excerpt: They left the settlement with the mine at their backs and the Elderwood ahead, five of them, not hunting a named thing.
+    basis: explicit
+  - excerpt: Kimmi lay in the fern-shadow of the depression's edge
+    basis: explicit
+  - excerpt: He folded beside her, unconscious, one hand still outstretched toward a pattern he could no longer see.
+    basis: explicit
+- id: party-elderwood-investigation-interrupted
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  before: The rescue is finished. Kimmi has ordered rest, a night watch, and a morning investigation of the Elderwood edge. The cause of the disturbances remains unknown. The party is not hunting a named quarry.
+  fact: The five left Stonehollow for the Elderwood, not hunting a named thing. A giant panther ambushed them. Brenna is dead. The panther is dead. The investigation is interrupted. The cause of the disturbances remains unknown.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  reused_identity: true
+  evidence:
+  - excerpt: They left the settlement with the mine at their backs and the Elderwood ahead, five of them, not hunting a named thing.
+    basis: explicit
+  - excerpt: The blade took the throat. The panther shuddered, struck once more at empty air, and died against the roots of the tree that had hidden it.
+    basis: explicit
+- id: kimmi-thigh-closed-morning
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: injury
+  key: thigh
+  before: Brenna bound Kimmi's thigh. The rake is three furrows, already trying to close at the edges, still raw. By night the thigh pulls less fiercely than at dusk and still warns. Torven says the leg will hold if she does not dance on it.
+  fact: By morning the three furrows have closed to a pale seam, tender if pressed. The leg holds. This morning recovery is distinct from the later panther wounds.
+  effect: change
+  duration: temporary
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  reused_identity: true
+  evidence:
+  - excerpt: Under it the three furrows had closed to a pale seam, tender if she pressed, and that was all.
+    basis: explicit
+  - excerpt: '"Leg holds," Kimmi said.'
+    basis: explicit
+- id: kimmi-panther-mortal-wounds
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: injury
+  key: panther-wounds
+  fact: The panther opens Kimmi from behind. She understands the wound as mortal. After the weave is closed she screams. The page does not confirm survival or recovery.
+  effect: establish
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  evidence:
+  - excerpt: Claws opened her as if her famous toughness were a story told about someone else.
+    basis: explicit
+  - excerpt: She understood, with a strange calm, that this was mortal.
+    basis: explicit
+  - excerpt: Kimmi screamed.
+    basis: explicit
+- id: kimmi-shield-torn-away
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: shield
+  before: Kimmi has exchanged her broken-strap shield for a sound shield. The broken strap hangs over the peg with her former shield.
+  fact: Kimmi buckles the sound shield she took at the tavern. In the fight the panther tears that shield from her grip. It spins away across the roots. She does not recover it on the page.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  reused_identity: true
+  evidence:
+  - excerpt: Kimmi buckled on the sound shield she had taken at the tavern, the one with the good strap, and felt its weight settle where it belonged.
+    basis: explicit
+  - excerpt: The shield ripped out of her grip and spun away across the roots, striking the fallen trunk with a hollow knock.
+    basis: explicit
+- id: kimmi-replacement-sword-dropped
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: sword
+  before: Kimmi's sword is not among the recovered gear. It lies somewhere in the mine, bent and discarded. She has the dagger and the shield.
+  fact: A Stonehollow watchman issues Kimmi a plain Watch-issue replacement sword. The original mine sword is not recovered. When the panther opens her, the replacement sword leaves her hand. The page does not show her taking it up again.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  reused_identity: true
+  evidence:
+  - excerpt: He held out a plain sword in a worn scabbard, Watch issue, nothing fine.
+    basis: explicit
+  - excerpt: The replacement sword cleared the scabbard.
+    basis: explicit
+  - excerpt: The sword left her hand.
+    basis: explicit
+- id: kimmi-romance-recognition
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-romance
+  before: Kimmi and Kaelin have not yet chosen each other as romantic partners. Kimmi has affection, attraction, and romantic feelings, and she has largely kept their depth private.
+  fact: Kimmi sees Kaelin undone beside her and, for once, is not wondering whether he cares for her the way she cares for him. They still have not chosen each other as romantic partners. No declaration is made.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  reused_identity: true
+  evidence:
+  - excerpt: For once, she wasn't wondering whether he cared for her the way she cared for him.
+    basis: explicit
+  - excerpt: She looked at him and let that be enough. Her hand found his sleeve.
+    basis: explicit
+- id: kaelin-morning-arm-then-belly
+  subject: domain/anvernish/world/bios/kaelin
+  dimension: injury
+  key: left-arm-and-head
+  before: Garrick cleaned Kaelin's shoulder wound. The hook scored padding and skin, not deep. The cut above his ear dried. Torven says the left arm is a passenger till morning, maybe longer. Late at night the left arm still rests close.
+  fact: By morning Kaelin's left arm answers without the night hitch. The cut above his ear has dried to a dark line. Later the panther throws him and opens his belly. Those later wounds are recorded separately.
+  effect: change
+  duration: temporary
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  reused_identity: true
+  evidence:
+  - excerpt: when he turned at her step the left arm came with him without that careful hitch of the night before. The cut above his ear had dried to a dark line.
+    basis: explicit
+- id: kaelin-belly-wounds
+  subject: domain/anvernish/world/bios/kaelin
+  dimension: injury
+  key: abdomen
+  fact: The panther's claws take Kaelin across the belly. Mail opens. The cut is wet and severe. He stays on his feet through the kill, then later folds unconscious beside Kimmi.
+  effect: establish
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  evidence:
+  - excerpt: The claws took him across the belly.
+    basis: explicit
+  - excerpt: Mail opened. The cut went wet and severe, the kind that should have put him down.
+    basis: explicit
+  - excerpt: He folded beside her, unconscious, one hand still outstretched toward a pattern he could no longer see.
+    basis: explicit
+- id: kaelin-fatigue-then-collapse
+  subject: domain/anvernish/world/bios/kaelin
+  dimension: condition
+  key: magical-fatigue
+  before: After the mine, tiredness lives under Kaelin's voice. Kimmi orders him to rest. Late at night he is sitting in a counted breathing she recognizes as his recovery practice after days that took more than sword work. The page does not say the fatigue has ended or that he is fully recovered.
+  fact: In the morning Kaelin looks tired in the ordinary way of a man who slept sitting, not spent. After the fight, the belly wound, and holding the torn channel, he collapses unconscious. The page does not establish full recovery or a new Time capacity.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  reused_identity: true
+  evidence:
+  - excerpt: He looked tired in the ordinary way of a man who had slept sitting, not spent.
+    basis: explicit
+  - excerpt: He folded beside her, unconscious, one hand still outstretched toward a pattern he could no longer see.
+    basis: explicit
+- id: sylvan-at-panther-pocket
+  subject: domain/anvernish/world/bios/sylvan
+  dimension: location
+  key: current
+  before: Sylvan is in the Elderwood at night, moving and closing on an unnamed quarry. The page does not name her, show her face, or show the Watch. Author truth is that she is tracking the panther, not the Watch.
+  fact: An unnamed towering woman arrives at the Elderwood pocket after the panther is dead and kneels by Kimmi. The page does not name her. Author truth is that this woman is Sylvan.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: inferred
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  reused_identity: true
+  evidence:
+  - excerpt: A figure stepped through the dense growth without a branch catching, without hurry, as if the fight had been weather she had chosen to walk through.
+    basis: explicit
+  - excerpt: She came to Kimmi's other side and knelt
+    basis: explicit
+- id: brenna-dead
+  subject: domain/anvernish/world/bios/brenna
+  dimension: life
+  key: status
+  fact: Brenna is raked across chest and belly by the panther and dies on the open ground. Garrick later finds no pulse. The death is permanent on the page.
+  effect: establish
+  duration: enduring
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  evidence:
+  - excerpt: The panther's rake took her across the chest and belly as if mail were cloth.
+    basis: explicit
+  - excerpt: Then the surprise went out of them. Her hand dropped.
+    basis: explicit
+  - excerpt: He knelt, set two fingers to her throat, waited, and took them away.
+    basis: explicit
+- id: giant-panther-killed
+  subject: domain/anvernish/world/bios/monsters/giant-panther
+  dimension: life
+  key: elderwood-specimen
+  fact: The unusually large Elderwood panther ambushes the patrol, kills Brenna, wounds Kimmi and Kaelin, and is then killed. The page does not explain why it attacked an organized patrol.
+  effect: establish
+  duration: enduring
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  evidence:
+  - excerpt: It was recognizably a panther. That made it worse.
+    basis: explicit
+  - excerpt: it had come at five armed soldiers as if they were one limping deer.
+    basis: explicit
+  - excerpt: The blade took the throat. The panther shuddered, struck once more at empty air, and died against the roots of the tree that had hidden it.
+    basis: explicit
+immediate_continuity:
+- id: unresolved-magical-crisis
+  summary: The scene ends with Kaelin unconscious, Kimmi screaming, the unnamed woman still present, Brenna dead, and the panther dead. Survival and the consequences of the influx are not confirmed.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: Kaelin did not stir.
+    basis: explicit
+  - excerpt: Kimmi's scream went on.
+    basis: explicit
+- id: kimmi-left-arm-numb
+  summary: After the shield is torn away, Kimmi's left arm is dead from shoulder to fingers. She continues with the sword in her right hand until the later wound drops her.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: Her left arm went dead from shoulder to fingers.
+    basis: explicit
+  - excerpt: Kimmi, one-armed, kept her sword between the animal and Brenna's flank.
+    basis: explicit
+- id: survivors-garrick-torven
+  summary: Garrick and Torven are still standing after the kill. Garrick confirms Brenna has no pulse. Torven keeps watch on the trees.
+  duration: immediate
+  evidence:
+  - excerpt: He knelt, set two fingers to her throat, waited, and took them away.
+    basis: explicit
+  - excerpt: Torven stood with his spear still in his hands, blood on his sleeves, watching the trees as if another death might come out of them.
+    basis: explicit
+new_facts:
+- id: morning-recovery-realized
+  statement: By morning Kimmi's thigh has closed to a pale seam and Kaelin's left arm answers. Overnight recovery is realized on this page.
+  basis: explicit
+  proposed_destination: domain/anvernish/book1/scenes/190-panther-encounter
+  evidence:
+  - excerpt: Under it the three furrows had closed to a pale seam, tender if she pressed, and that was all.
+    basis: explicit
+  - excerpt: '"It answered." He flexed the fingers once, as if checking a tool. "Enough."'
+    basis: explicit
+- id: replacement-watch-sword-issued
+  statement: A Stonehollow watchman issues Kimmi a plain Watch-issue sword before the party enters the Elderwood. She says they will bring it back. The lost mine sword is not restored.
+  basis: explicit
+  proposed_destination: domain/anvernish/book1/worldstate/190-panther-encounter
+  evidence:
+  - excerpt: '"Captain. Ours can spare it. You''ll want a blade in the wood."'
+    basis: explicit
+  - excerpt: Kimmi drew it an inch, checked the edge, and slid it home. "We'll bring it back."
+    basis: explicit
+- id: kaelin-interferes-without-craft
+  statement: Kaelin sees the stranger's weave, cannot grip the threads, and tears the warmer channel by refusal rather than craft. The page does not establish independent Vitality weaving or a repeatable technique.
+  basis: explicit
+  proposed_destination: domain/anvernish/book1/observations/190-panther-encounter
+  evidence:
+  - excerpt: He did not know how to take a thread. He closed his will on the channel as if it were a wound he could pinch shut.
+    basis: explicit
+  - excerpt: Not with craft. With refusal.
+    basis: explicit
+character_knowledge:
+- id: kimmi-knows-wound-mortal
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi understands that the panther wound is mortal and that it will not close by morning.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: She understood, with a strange calm, that this was mortal. The wound would not close by morning.
+    basis: explicit
+- id: kimmi-recognizes-kaelin-care
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi recognizes, from Kaelin's unguarded anguish, that he cares for her. She does not speak a declaration.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: For once, she wasn't wondering whether he cared for her the way she cared for him.
+    basis: explicit
+- id: kaelin-sees-weave
+  character: domain/anvernish/world/bios/kaelin
+  claim: Kaelin sees threads and a warmer current leaving Kimmi. He has no name for the force. Garrick and Torven see only the stranger's hands and stillness.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: To Garrick and Torven there was only a stranger's hands and a stillness gathering around Kimmi like weather. To Kaelin the air over her body filled with threads.
+    basis: explicit
+  - excerpt: He had no name for the force. He knew only that it was hers, and that the pattern meant to let it go.
+    basis: explicit
+- id: survivors-do-not-know-stranger
+  character: domain/anvernish/world/bios/kimmi
+  claim: The page does not show Kimmi, Garrick, or Torven identifying the towering woman. They first read her height and silence as another killing thing.
+  stance: knowledge
+  basis: inferred
+  evidence:
+  - excerpt: After the panther, that height and that silence read as another killing thing come to finish the work.
+    basis: explicit
+  - excerpt: She did not look at the spears. She looked at Kimmi.
+    basis: explicit
+reader_revelations:
+- id: brenna-dies
+  statement: The reader sees Brenna fatally raked and then without pulse. Her death is unmistakable.
+  basis: explicit
+  evidence:
+  - excerpt: The panther's rake took her across the chest and belly as if mail were cloth.
+    basis: explicit
+  - excerpt: He knelt, set two fingers to her throat, waited, and took them away.
+    basis: explicit
+- id: heroes-outmatched
+  statement: The reader sees Kaelin's timing fail to prevent impact, Kimmi's shield torn away, and both protagonists severely wounded. Ordinary weapons can still kill the panther.
+  basis: explicit
+  evidence:
+  - excerpt: The twist should have been enough. A paw the size of a buckler caught him across the mail and threw him off the line he had chosen.
+    basis: explicit
+  - excerpt: The shield ripped out of her grip and spun away across the roots, striking the fallen trunk with a hollow knock.
+    basis: explicit
+  - excerpt: The blade took the throat. The panther shuddered, struck once more at empty air, and died against the roots of the tree that had hidden it.
+    basis: explicit
+- id: unnamed-weave-and-influx
+  statement: The reader sees an unnamed towering woman begin a working over Kimmi, Kaelin tear it, Vitality flood in, and the woman close the weave. Kimmi's survival and awakening are not confirmed.
+  basis: explicit
+  evidence:
+  - excerpt: '"Let go, little one," she said. Her voice was quiet, clear, measured. "It is your time."'
+    basis: explicit
+  - excerpt: Vitality poured into Kimmi in a flood with the gate torn off
+    basis: explicit
+  - excerpt: Kimmi's scream went on.
+    basis: explicit
+unresolved:
+- id: kimmi-survival
+  question: Kimmi is mortally wounded, receives an uncontrolled influx, and screams after the weave is closed. Author truth is that she survives and Vitality awakens. The page does not confirm either outcome.
+  evidence:
+  - excerpt: She understood, with a strange calm, that this was mortal.
+    basis: unresolved
+  - excerpt: Kimmi's scream went on.
+    basis: unresolved
+- id: kaelin-survival
+  question: Kaelin has severe abdominal wounds and collapses unconscious. The page does not confirm whether he survives.
+  evidence:
+  - excerpt: Mail opened. The cut went wet and severe, the kind that should have put him down.
+    basis: unresolved
+  - excerpt: Kaelin did not stir.
+    basis: unresolved
+- id: stranger-identity
+  question: The towering woman is not named on the page. Declared cast and author truth identify Sylvan. The page withholds that identification.
+  evidence:
+  - excerpt: Her hair was dark, threaded with silver where the gray light found it. Her eyes were a deep green.
+    basis: unresolved
+  - excerpt: The robes were earth-colored and clean, which after this morning felt almost indecent.
+    basis: unresolved
+- id: panther-attack-cause
+  question: The panther attacks five armed soldiers rather than isolating vulnerable prey. The page does not establish corruption, possession, or another cause.
+  evidence:
+  - excerpt: it had come at five armed soldiers as if they were one limping deer.
+    basis: unresolved
+  - excerpt: and the yellow of its eyes was only animal.
+    basis: unresolved
+- id: kaelin-repeatability
+  question: Kaelin tears the channel without craft. The page does not establish that he can reproduce the intervention or weave Vitality independently.
+  evidence:
+  - excerpt: He did not know how to take a thread.
+    basis: unresolved
+  - excerpt: Not with craft. With refusal.
+    basis: unresolved
+conflicts: []
+reconciliations:
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: injury
+  key: thigh
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: borrowed-kit
+  disposition: remains
+  notes: Borrowed-kit already ended on the road. This page shows the sound shield taken at the tavern. It does not depict a return of the big lad's kit. The pack is ordinary expedition equipment.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: shield
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: sword
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: daggers
+  disposition: remains
+  notes: The dagger still rides at her hip at departure. The later fall is not shown taking the dagger.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: capabilities
+  key: healing
+  disposition: remains
+  notes: Morning closure of the thigh is consistent with established accelerated healing. The later mortal wound's outcome is not confirmed.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: capabilities
+  key: inner-weave
+  disposition: no_recorded_update
+  notes: The page shows an influx and a scream. It does not confirm that the inner weave has awakened.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-partnership
+  disposition: remains
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-romance
+  disposition: changed
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: injury
+  key: left-arm-and-head
+  disposition: changed
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: condition
+  key: magical-fatigue
+  disposition: changed
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: time
+  disposition: remains
+  notes: The half-second warning appears twice. The second warning is too late to be useful. No new Time capacity is established.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: weave-sight
+  disposition: remains
+  notes: Kaelin sees the stranger's weave. This demonstrates established weave-sight. It is not a new capability.
+- subject: domain/anvernish/world/bios/sylvan
+  dimension: location
+  key: current
+  disposition: changed
+- subject: the-watch
+  dimension: location
+  key: current
+  disposition: no_recorded_update
+  notes: The traveling patrol location is recorded on Kimmi and the surviving party. The Watch organization remains distinct from that patrol. The last-known remaining Highmere Watch location is the tavern gathering. This page does not relocate the-watch as if it were the expedition.
+- subject: domain/anvernish/world/world
+  dimension: ecology
+  key: flight-of-life
+  disposition: no_recorded_update
+  notes: The quiet wood and the panther attack do not explain the wider disturbances.
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates:
+  - id: stonehollow-watchman
+    summary: An unnamed square Stonehollow watchman with mill-dust in his coat issues Kimmi a spare Watch sword and tells the party to bring themselves back.
+    basis: explicit
+    evidence:
+    - excerpt: A Stonehollow watchman met them by the scales, a square man with mill-dust in the seams of his coat.
+      basis: explicit
+    - excerpt: '"Bring yourselves back," he said, and that was the whole ceremony.'
+      basis: explicit
+    status: proposed
+    support: establish
+    true_in: book-present
+  character_information:
+  - id: brenna-killed-by-panther
+    summary: Brenna dies in the Elderwood panther fight. Garrick confirms she has no pulse. This is a permanent character outcome, not a temporary injury.
+    subject: domain/anvernish/world/bios/brenna
+    basis: explicit
+    support: establish
+    evidence:
+    - excerpt: The panther's rake took her across the chest and belly as if mail were cloth.
+      basis: explicit
+    - excerpt: He knelt, set two fingers to her throat, waited, and took them away.
+      basis: explicit
+    status: accepted
+    true_in: book-present
+  - id: kaelin-unguarded-anguish
+    summary: After Kimmi falls, Kaelin's reserve breaks. He holds her, weeps, and says her name as if it were the last tool he had. This is a meaningful emotional journey milestone. It is not a permanent personality change.
+    subject: domain/anvernish/world/bios/kaelin
+    basis: explicit
+    support: establish
+    evidence:
+    - excerpt: 'She had never seen him like this: undone, the reserve gone, anguish so naked it frightened her more than the wound.'
+      basis: explicit
+    - excerpt: He said her name again, and again, not as a captain's name, not as a partner's, but as if the sound itself were the last tool he had.
+      basis: explicit
+    status: accepted
+    true_in: book-present
+  - id: sylvan-visible-appearance
+    summary: The arriving woman is towering, dark-haired with silver, green-eyed, and dressed in earth-colored robes. The page does not name her. These visible traits match the established Sylvan biography.
+    subject: domain/anvernish/world/bios/sylvan
+    basis: explicit
+    evidence:
+    - excerpt: The brush simply parted around a height that made Torven look unfinished.
+      basis: explicit
+    - excerpt: Her hair was dark, threaded with silver where the gray light found it. Her eyes were a deep green.
+      basis: explicit
+    - excerpt: The robes were earth-colored and clean, which after this morning felt almost indecent.
+      basis: explicit
+    status: rejected
+    true_in: book-present
+  proposed_canon:
+  - id: elderwood-panther-killed
+    summary: The unusually large Elderwood panther is killed in this encounter after ambushing the Watch patrol. The reason for attacking an organized group remains unexplained.
+    subject: domain/anvernish/world/bios/monsters/giant-panther
+    basis: explicit
+    evidence:
+    - excerpt: it had come at five armed soldiers as if they were one limping deer.
+      basis: explicit
+    - excerpt: The blade took the throat. The panther shuddered, struck once more at empty air, and died against the roots of the tree that had hidden it.
+      basis: explicit
+    status: accepted
+    true_in: book-present
+    support: establish
+notes: Observation of promoted panther prose-v10. Prior hunt state is authoritative. Morning recovery, replacement sword, Brenna's death, and the unresolved magical crisis are recorded from the page. Kimmi buckles the sound shield taken at the tavern. Borrowed-kit remains ended. Kimmi's survival and Vitality awakening are not confirmed. Sylvan is not named on the page. Visible appearance matches the established Sylvan biography and does not require a new enrichment. Kaelin's interference is refusal, not independent Vitality weaving. The traveling patrol is distinct from remaining Highmere Watch personnel. Enrichment decisions follow author review.
+freshness: historical
+revision: 3
