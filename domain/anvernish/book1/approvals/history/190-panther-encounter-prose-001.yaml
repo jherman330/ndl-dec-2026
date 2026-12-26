@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/history/190-panther-encounter-prose-001
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-26T02:06:25+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/scenes/190-panther-encounter
+hashes:
+  prose: 102284cee646493d5ba050efeececdc964636462fa5d69b01688b89d154682aa
+notes: Author approved Panther Encounter prose-v5. Observation not yet approved.
+historical: true
+revision: 1

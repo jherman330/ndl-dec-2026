@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/190-panther-encounter
 status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/190-panther-encounter/prose/prose.md
-prose_hash: 102284cee646493d5ba050efeececdc964636462fa5d69b01688b89d154682aa
+prose_hash: b01d76343b8f319f6976cfbd5881155da7ef95696691e3aa870a5faab665f77f
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -208,23 +208,6 @@ worldstate_changes:
     basis: explicit
   - excerpt: Kimmi screamed.
     basis: explicit
-- id: kimmi-borrowed-kit-ended
-  subject: domain/anvernish/world/bios/kimmi
-  dimension: possessions
-  key: borrowed-kit
-  before: Kimmi is carrying another soldier's large shield and a heavy pack, identified on the page as the big lad's kit.
-  fact: On this morning Kimmi buckles the sound shield she took after the mine. The page does not show her carrying the big lad's kit.
-  effect: end
-  duration: immediate
-  presence: absent
-  confidence: observed
-  stance: fact
-  sources:
-  - domain/anvernish/book1/scenes/190-panther-encounter
-  reused_identity: true
-  evidence:
-  - excerpt: Kimmi buckled on the sound shield she had taken after the mine, the one with the good strap, and felt its weight settle where it belonged.
-    basis: explicit
 - id: kimmi-shield-torn-away
   subject: domain/anvernish/world/bios/kimmi
   dimension: possessions
@@ -357,25 +340,6 @@ worldstate_changes:
   - excerpt: A figure stepped through the dense growth without a branch catching, without hurry, as if the fight had been weather she had chosen to walk through.
     basis: explicit
   - excerpt: She came to Kimmi's other side and knelt
-    basis: explicit
-- id: watch-party-in-elderwood-pocket
-  subject: the-watch
-  dimension: location
-  key: current
-  before: The returning watch is gathered at the tavern in Highmere.
-  fact: The five who left Highmere are in an Elderwood pocket after the panther fight. Brenna is dead. The remaining Highmere watch is not shown.
-  effect: change
-  duration: immediate
-  presence: known
-  confidence: observed
-  stance: fact
-  sources:
-  - domain/anvernish/book1/scenes/190-panther-encounter
-  reused_identity: true
-  evidence:
-  - excerpt: They left the settlement with the mine at their backs and the Elderwood ahead, five of them, not hunting a named thing.
-    basis: explicit
-  - excerpt: Four living people and one who was not.
     basis: explicit
 - id: brenna-dead
   subject: domain/anvernish/world/bios/brenna
@@ -589,8 +553,8 @@ reconciliations:
 - subject: domain/anvernish/world/bios/kimmi
   dimension: possessions
   key: borrowed-kit
-  disposition: ended
-  notes: Morning kit is the aftermath sound shield, not the big lad's kit.
+  disposition: uncertain
+  notes: Morning kit on this page is the sound shield. The page does not show the big lad's kit. Canonical expedition pages still name the big lad's shield and a borrowed shield, so borrowed-kit is not ended here.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: possessions
   key: shield
@@ -647,8 +611,8 @@ reconciliations:
 - subject: the-watch
   dimension: location
   key: current
-  disposition: changed
-  notes: The leftover Highmere tavern location is updated for this expedition party. The remaining Highmere watch is not shown.
+  disposition: no_recorded_update
+  notes: The traveling patrol location is recorded on Kimmi and the surviving party. The remaining Highmere Watch is not shown. This page does not relocate the-watch as if it were the expedition.
 - subject: domain/anvernish/world/world
   dimension: ecology
   key: flight-of-life
@@ -719,6 +683,6 @@ enrichment:
       basis: explicit
     status: proposed
     true_in: book-present
-notes: Observation of promoted panther prose-v5. Prior hunt state is authoritative. Morning recovery, replacement sword, Brenna's death, and the unresolved magical crisis are recorded from the page. Kimmi's survival and Vitality awakening are not confirmed. Sylvan is not named on the page. Kaelin's interference is refusal, not independent Vitality weaving. Enrichment is proposed and not accepted.
+notes: Observation of promoted panther prose with the Garrick crack correction. Prior hunt state is authoritative. Morning recovery, replacement sword, Brenna's death, and the unresolved magical crisis are recorded from the page. Kimmi's survival and Vitality awakening are not confirmed. Sylvan is not named on the page. Kaelin's interference is refusal, not independent Vitality weaving. The traveling patrol is distinct from remaining Highmere Watch personnel. Borrowed-kit is not ended while canonical expedition pages still show the big lad's shield and a borrowed shield. Enrichment is proposed and not accepted.
 freshness: current
-revision: 1
+revision: 2

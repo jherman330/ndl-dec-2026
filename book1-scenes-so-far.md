@@ -1,7 +1,7 @@
 # Anvernish — Book One
 
 Scenes written so far. One current canonical text per scene.
-The Watch Tavern, Outside the Tavern, The Road to Stonehollow, and Panther Encounter use the promoted canonical pages.
+The Watch Tavern, Outside the Tavern, The Road to Stonehollow, Stonehollow Mine Encounter, and Panther Encounter use the promoted canonical pages. Shield and testimony candidates remain unpromoted.
 Reading order is Cold Open through Panther Encounter as assembled below.
 
 ## Cold Open
@@ -238,7 +238,7 @@ She opened the door and went out. The last thing she heard from the room was the
 
 ## Outside the Tavern
 
-Kimmi held the tavern door while the three she’d called by name came out. The last was still buckling his sword belt. Behind him a bench scraped and somebody called for another round, and then the latch fell and Kimmi could hear the thin stream of water running into the trough.
+Kimmi held the tavern door while Brenna and the two from the dice came out. The last was still buckling his sword belt. Behind him a bench scraped and somebody called for another round, and then the latch fell and Kimmi could hear the thin stream of water running into the trough.
 
 The man with the unbuckled belt looked back. “Who else are we taking?”
 
@@ -248,13 +248,13 @@ The fair-haired soldier from the tavern stood at the hitch rail, drawing a girth
 
 “Took you long enough.”
 
-“You try getting through that room with three men and nobody’s drink in your hand.”
+“You try getting through that room with those three and nobody’s drink in your hand.”
 
 “I did.”
 
-She laughed. Five horses stood along the rail, hers at the near end with the reins looped short to keep him out of the gutter. He reached for her as soon as she came near enough and got his nose under the flap of her coat.
+She laughed. Five horses stood along the rail, hers at the near end with the reins looped short to keep her out of the gutter. She reached for Kimmi as soon as she came near enough and got her nose under the flap of her coat.
 
-“Traitor,” she told him, and took out the heel of bread he’d found.
+“Traitor,” she told her, and took out the heel of bread she’d found.
 
 The soldiers went to their horses. Brenna put a boot up on the trough to lace it tighter. One of the men had come out with his shield slung over his shoulder; when he swung it down to lash it to the saddle, the horse shied, and Kimmi caught the shield by its rim. She held it out flat and still. The horse blew warm into the hollow of it.
 
@@ -890,7 +890,7 @@ She was already looking for the turn.
 
 Something struck wood hard enough to make the rails at the mouth of the mine sing. Kimmi went in with her shield up. Kaelin caught the edge of a hanging lamp with the back of his hand before it could strike her head, and the flame swayed down the tunnel ahead of them.
 
-Dain had said three steps. Kaelin had pictured a stair going down. The road itself went down, two iron rails laid between a gutter and a row of props, until it widened under a roof high enough to lose the lamplight. Three steps rose out of the loading floor on the left. At the top, two hands were hauling a door shut against a crooked black leg.
+Dain had said first left, and that the pick rack meant they had gone too far. Kaelin had pictured a stair going down. The road itself went down, two iron rails laid between a gutter and a row of props, until it widened under a roof high enough to lose the lamplight. Three steps rose out of the loading floor on the left. At the top, two hands were hauling a door shut against a crooked black leg.
 
 “Renn!” Kimmi called.
 
@@ -1306,7 +1306,7 @@ The panther, wounded and suddenly less interested in the spears, bunched and spr
 
 Silence slammed down.
 
-"Where—" Garrick started. His voice cracked on the second word. He was looking at the leaves and at Brenna both, and neither look could finish.
+"Where—" Garrick started. His voice cracked on the word. He was looking at the leaves and at Brenna both, and neither look could finish.
 
 "Hold," Torven said. His voice had gone flat. "Hold the points up. It climbs. It'll come down."
 

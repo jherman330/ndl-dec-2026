@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/120-outside-tavern
 status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/120-outside-tavern/prose/prose.md
-prose_hash: 3d4cc07f6f5031115079fc171f858319cbd7e400f96d1858a9836cabfda1e5dd
+prose_hash: 6a56e06448d7cc71a05a6ca476f4c61ee4f29803f329ee8b06b3f4fca19c5782
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -14,10 +14,10 @@ prior_state:
   as_of: domain/anvernish/book1/scenes/110-tavern
 events:
 - id: three-come-out
-  summary: Kimmi holds the tavern door while Brenna, Garrick, and Torven come out. The page calls them the three she’d called by name. Brenna is named later on this page. Garrick and Torven are not named.
+  summary: Kimmi holds the tavern door while Brenna and the two from the dice come out. Brenna is named at the door. Garrick and Torven are not named.
   basis: inferred
   evidence:
-  - excerpt: Kimmi held the tavern door while the three she’d called by name came out.
+  - excerpt: Kimmi held the tavern door while Brenna and the two from the dice came out.
     basis: explicit
 - id: kaelin-at-horses
   summary: Kaelin, the fair-haired soldier from the tavern, is already at the hitch rail. Kimmi then names him Kaelin. He is not Garrick.
@@ -226,7 +226,7 @@ reconciliations:
   dimension: location
   key: current
   disposition: no_recorded_update
-  notes: The chosen party leaves the tavern yard. The rest of the watch is not followed. That remaining activity may stay unspecified unless it becomes narratively consequential.
+  notes: The chosen party leaves the tavern yard. The traveling patrol is distinct from any remaining Watch personnel in Highmere. The remaining Highmere watch is not followed. Their later location is not shown.
 enrichment:
   undeclared_established: []
   new_named:
@@ -241,17 +241,17 @@ enrichment:
       basis: inferred
   - id: garrick-outside
     name: Garrick
-    summary: Garrick is one of the three who come out with Kimmi. The page does not name him or distinguish him from Torven by position or action.
+    summary: Garrick is one of the two from the dice who come out with Kimmi. The page does not name him or distinguish him from Torven by position or action.
     basis: inferred
     evidence:
-    - excerpt: Kimmi held the tavern door while the three she’d called by name came out.
+    - excerpt: Kimmi held the tavern door while Brenna and the two from the dice came out.
       basis: inferred
   - id: torven-outside
     name: Torven
-    summary: Torven is one of the three who come out with Kimmi. The page does not name him or distinguish him from Garrick by position or action.
+    summary: Torven is one of the two from the dice who come out with Kimmi. The page does not name him or distinguish him from Garrick by position or action.
     basis: inferred
     evidence:
-    - excerpt: Kimmi held the tavern door while the three she’d called by name came out.
+    - excerpt: Kimmi held the tavern door while Brenna and the two from the dice came out.
       basis: inferred
   new_unnamed_candidates: []
   character_information:
@@ -273,6 +273,6 @@ enrichment:
     - excerpt: Brenna put a boot up on the trough
       basis: inferred
   proposed_canon: []
-notes: Observation of promoted outside-tavern prose-v2. Prior tavern state is authoritative. Kimmi asks how old the word was and orders that anyone coming from Stonehollow be heard out. The destination is named Stonehollow. The departing party is Kimmi, Kaelin, Garrick, Brenna, and Torven. The page names Kaelin, Brenna, and Stonehollow. Garrick and Torven remain unnamed. No enrichment is accepted.
+notes: Observation of promoted outside-tavern prose-v4. Prior tavern state is authoritative. Kimmi asks how old the word was and orders that anyone coming from Stonehollow be heard out. The destination is named Stonehollow. The departing party is Kimmi, Kaelin, Garrick, Brenna, and Torven. The page names Kaelin, Brenna, and Stonehollow. Garrick and Torven remain unnamed. The traveling patrol is distinct from remaining Highmere Watch personnel. No enrichment is accepted.
 freshness: current
-revision: 7
+revision: 8

@@ -1,4 +1,4 @@
-input_hash: 2229457a046a3942e98b5c62b60f41a7906105bd99d6e676efe7c9ffbe0c75fa
+input_hash: 1026fba1fdedd0b7fceeddb99a2e5e31e1939fc782d7376b4601144bfc97927b
 inventory_includes: []
 requested_sources: []
 selected:
@@ -709,7 +709,7 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - Approved outside-tavern observation records the Stonehollow departure. The woman from Stonehollow may raise concern. She must not establish missing people, a fallen settlement, or trapped children.
-notes: Refreshed after presentation-order reconciliation. Childhood is already read before this road scene. The closing rest leads into the youth flashback.
+notes: Hash refreshed after accepted Act One mechanical promotions and observation reconciliation. Selected sources unchanged. Shield and testimony candidates remain unpromoted.
 scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
 work: domain/anvernish/book1/work
 type: context-selection

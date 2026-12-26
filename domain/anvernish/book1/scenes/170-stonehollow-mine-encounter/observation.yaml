@@ -5,12 +5,12 @@ scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
 status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose/prose.md
-prose_hash: 5540516a7d53ab43cd43b46fbc96c35223421e0e5a54795fa57f6a9cb3fa07f0
+prose_hash: ba52edf079a1c1edc9b290a89858fd3b2defdf8a67e7f11ce1066af84b984c2b
 prior_state:
   authoritative: true
   initial_baseline: approved
   complete: true
-  include_draft: true
+  include_draft: false
   as_of: domain/anvernish/book1/scenes/160-stonehollow-investigation
 events:
 - id: tally-room-fight-begins
@@ -408,6 +408,6 @@ enrichment:
     status: accepted
     true_in: book-present
   proposed_canon: []
-notes: Approved observation of the approved mine-encounter page. Prior investigation state is authoritative. Rescue from the tally room succeeds. Injuries, bent sword, and Kaelin's Time fatigue are established. Strength, Time, and weave-sight are demonstrated, not newly unlocked. Inner weave is not recorded as awakened. Accepted enrichment is preserved.
+notes: Observation of promoted mine-encounter prose-v2. Prior investigation state is authoritative. Dain's direction is first left, with the pick rack marking that they had gone too far. Rescue from the tally room succeeds. Injuries, bent sword, and Kaelin's Time fatigue are established. Strength, Time, and weave-sight are demonstrated, not newly unlocked. Inner weave is not recorded as awakened. Accepted enrichment is preserved.
 freshness: current
-revision: 1
+revision: 2

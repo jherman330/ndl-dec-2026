@@ -1,0 +1,17 @@
+id: domain/anvernish/book1/runs/125-revise-prose-170-stonehollow-mine-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose/revisions/prose-v2
+outputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose/prose
+prompt: >-
+  Author accepted mine-encounter prose-v2. Promoted that named candidate.
+  Previous canonical body was archived as prose-v3. Dain's direction is now
+  first left, with the pick rack marking that they had gone too far. Promotion
+  did not itself approve the prose.
+next_action: Approve the promoted mine-encounter prose, then observe and approve the observation.

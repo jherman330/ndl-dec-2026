@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/132-revise-prose-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/scenes/190-panther-encounter/context/selection
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/prose
+outputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/revisions/prose-v10
+prompt: >-
+  Surgical shield-origin revision of Scene 190. Baseline was canonical prose
+  hash b01d76343b8f319f6976cfbd5881155da7ef95696691e3aa870a5faab665f77f.
+  The sound shield is now identified as taken at the tavern. Combat, viewpoint,
+  and the rest of the page were left unchanged. Candidate prose-v10 was stored.
+  Canonical prose was left unchanged. Promotion was not authorized.
+next_action: Author review of panther prose-v10. Do not promote, approve, or observe until the author asks.

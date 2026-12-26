@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/128-observe-scene-170-stonehollow-mine-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/170-stonehollow-mine-encounter
+  - domain/anvernish/book1/worldstate/170-stonehollow-mine-encounter
+prompt: Observation of promoted mine-encounter prose-v2. Prior investigation state is authoritative. Accepted enrichment is preserved. Dain's corrected direction is recorded from the page.
+next_action: Observation approved after author authorization of the accepted mechanical lifecycle.

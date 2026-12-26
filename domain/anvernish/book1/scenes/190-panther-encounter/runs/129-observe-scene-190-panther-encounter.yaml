@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/129-observe-scene-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/190-panther-encounter
+  - domain/anvernish/book1/worldstate/190-panther-encounter
+prompt: Observation of promoted panther prose after the Garrick crack correction. Prior hunt state is authoritative. The traveling patrol is distinguished from remaining Highmere Watch personnel. Borrowed-kit is not ended while canonical expedition pages still show the big lad's shield and a borrowed shield. Proposed enrichments remain unaccepted.
+next_action: Observation approved after author authorization of Watch-location reconciliation. Do not accept unrelated enrichments. Shield candidate remains unpromoted.

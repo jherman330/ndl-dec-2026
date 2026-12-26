@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/history/120-outside-tavern-prose-003
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-26T01:39:30+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/scenes/120-outside-tavern
+hashes:
+  prose: 3d4cc07f6f5031115079fc171f858319cbd7e400f96d1858a9836cabfda1e5dd
+notes: Author approved promoted outside-tavern prose-v2.
+historical: true
+revision: 3

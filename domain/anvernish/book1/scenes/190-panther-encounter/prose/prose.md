@@ -102,7 +102,7 @@ The panther, wounded and suddenly less interested in the spears, bunched and spr
 
 Silence slammed down.
 
-"Where—" Garrick started. His voice cracked on the second word. He was looking at the leaves and at Brenna both, and neither look could finish.
+"Where—" Garrick started. His voice cracked on the word. He was looking at the leaves and at Brenna both, and neither look could finish.
 
 "Hold," Torven said. His voice had gone flat. "Hold the points up. It climbs. It'll come down."
 

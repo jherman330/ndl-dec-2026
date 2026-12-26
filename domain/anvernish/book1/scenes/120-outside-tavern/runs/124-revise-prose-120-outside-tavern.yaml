@@ -1,0 +1,16 @@
+id: domain/anvernish/book1/runs/124-revise-prose-120-outside-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/120-outside-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+  - domain/anvernish/book1/scenes/120-outside-tavern/prose/revisions/prose-v4
+outputs:
+  - domain/anvernish/book1/scenes/120-outside-tavern/prose/prose
+prompt: >-
+  Author accepted outside-tavern prose-v4. Promoted that named candidate.
+  Previous canonical body was archived as prose-v5. Horse-gender and soldier-name
+  corrections are now canonical. Promotion did not itself approve the prose.
+next_action: Approve the promoted outside-tavern prose, then observe and approve the observation.

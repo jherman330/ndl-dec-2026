@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/131-revise-prose-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  - domain/anvernish/book1/scenes/150-stonehollow-approach/context/selection
+  - domain/anvernish/book1/scenes/150-stonehollow-approach/prose/prose
+outputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach/prose/revisions/prose-v1
+prompt: >-
+  Surgical shield-identity revision of Scene 150. Baseline was canonical prose
+  hash 7c6d4e9fd9194de63308c7f16a94aee839348075782874b6765c0a56c0294e71.
+  The rest-beat shield and the climb shield are now identified as hers. Pack
+  handling and climb choreography were left unchanged. Candidate prose-v1 was
+  stored. Canonical prose was left unchanged. Promotion was not authorized.
+next_action: Author review of approach prose-v1. Do not promote, approve, or observe until the author asks.

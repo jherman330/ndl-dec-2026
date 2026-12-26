@@ -181,6 +181,11 @@ artifacts:
   status: null
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/approvals/history/120-outside-tavern-observation-002.yaml
+- id: domain/anvernish/book1/approvals/history/120-outside-tavern-observation-003
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/120-outside-tavern-observation-003.yaml
 - id: domain/anvernish/book1/approvals/history/120-outside-tavern-prose-001
   type: approval
   status: null
@@ -191,6 +196,11 @@ artifacts:
   status: null
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/approvals/history/120-outside-tavern-prose-002.yaml
+- id: domain/anvernish/book1/approvals/history/120-outside-tavern-prose-003
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/120-outside-tavern-prose-003.yaml
 - id: domain/anvernish/book1/approvals/history/130-childhood-observation-001
   type: approval
   status: null
@@ -221,6 +231,16 @@ artifacts:
   status: null
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/approvals/history/170-stonehollow-mine-encounter-observation-001.yaml
+- id: domain/anvernish/book1/approvals/history/170-stonehollow-mine-encounter-observation-002
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/170-stonehollow-mine-encounter-observation-002.yaml
+- id: domain/anvernish/book1/approvals/history/170-stonehollow-mine-encounter-prose-001
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/170-stonehollow-mine-encounter-prose-001.yaml
 - id: domain/anvernish/book1/approvals/history/180-mine-aftermath-observation-001
   type: approval
   status: null
@@ -231,6 +251,16 @@ artifacts:
   status: null
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/approvals/history/185-elderwood-hunt-observation-001.yaml
+- id: domain/anvernish/book1/approvals/history/190-panther-encounter-observation-001
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/190-panther-encounter-observation-001.yaml
+- id: domain/anvernish/book1/approvals/history/190-panther-encounter-prose-001
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/190-panther-encounter-prose-001.yaml
 - id: domain/anvernish/book1/approvals/history/initial-worldstate-001
   type: approval
   status: null
@@ -511,6 +541,11 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/120-outside-tavern/observations/history/006-observation.yaml
+- id: domain/anvernish/book1/observations/history/120-outside-tavern-007
+  type: narrative-observation
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/120-outside-tavern/observations/history/007-observation.yaml
 - id: domain/anvernish/book1/observations/history/130-childhood-001
   type: narrative-observation
   status: superseded
@@ -526,6 +561,16 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/150-stonehollow-approach/observations/history/001-observation.yaml
+- id: domain/anvernish/book1/observations/history/170-stonehollow-mine-encounter-001
+  type: narrative-observation
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/observations/history/001-observation.yaml
+- id: domain/anvernish/book1/observations/history/190-panther-encounter-001
+  type: narrative-observation
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/190-panther-encounter/observations/history/001-observation.yaml
 - id: domain/anvernish/book1/questions/can-the-soldiers-protect-those-still-in-danger
   type: question
   status: draft
@@ -766,11 +811,56 @@ artifacts:
   status: completed
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/190-panther-encounter/runs/123-revise-prose-190-panther-encounter.yaml
+- id: domain/anvernish/book1/runs/124-revise-prose-120-outside-tavern
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/120-outside-tavern/runs/124-revise-prose-120-outside-tavern.yaml
+- id: domain/anvernish/book1/runs/125-revise-prose-170-stonehollow-mine-encounter
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/runs/125-revise-prose-170-stonehollow-mine-encounter.yaml
+- id: domain/anvernish/book1/runs/126-revise-prose-190-panther-encounter
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/190-panther-encounter/runs/126-revise-prose-190-panther-encounter.yaml
+- id: domain/anvernish/book1/runs/127-observe-scene-120-outside-tavern
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/120-outside-tavern/runs/127-observe-scene-120-outside-tavern.yaml
+- id: domain/anvernish/book1/runs/128-observe-scene-170-stonehollow-mine-encounter
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/runs/128-observe-scene-170-stonehollow-mine-encounter.yaml
+- id: domain/anvernish/book1/runs/129-observe-scene-190-panther-encounter
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/190-panther-encounter/runs/129-observe-scene-190-panther-encounter.yaml
 - id: domain/anvernish/book1/runs/13-write-scene-000-cold-open
   type: run
   status: completed
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/000-cold-open/runs/13-write-scene-000-cold-open.yaml
+- id: domain/anvernish/book1/runs/130-revise-prose-140-road-to-stonehollow
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/140-road-to-stonehollow/runs/130-revise-prose-140-road-to-stonehollow.yaml
+- id: domain/anvernish/book1/runs/131-revise-prose-150-stonehollow-approach
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/150-stonehollow-approach/runs/131-revise-prose-150-stonehollow-approach.yaml
+- id: domain/anvernish/book1/runs/132-revise-prose-190-panther-encounter
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/190-panther-encounter/runs/132-revise-prose-190-panther-encounter.yaml
 - id: domain/anvernish/book1/runs/14-write-scene-000-cold-open
   type: run
   status: completed
@@ -1591,6 +1681,11 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/140-road-to-stonehollow/context/history/008-selection.yaml
+- id: domain/anvernish/book1/scenes/140-road-to-stonehollow/context/history/009-selection
+  type: context-selection
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/140-road-to-stonehollow/context/history/009-selection.yaml
 - id: domain/anvernish/book1/scenes/140-road-to-stonehollow/context/selection
   type: context-selection
   status: draft
@@ -1866,6 +1961,11 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/180-mine-aftermath/context/history/005-selection.yaml
+- id: domain/anvernish/book1/scenes/180-mine-aftermath/context/history/006-selection
+  type: context-selection
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/180-mine-aftermath/context/history/006-selection.yaml
 - id: domain/anvernish/book1/scenes/180-mine-aftermath/context/selection
   type: context-selection
   status: draft

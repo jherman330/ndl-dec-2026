@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/127-observe-scene-120-outside-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/120-outside-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+  - domain/anvernish/book1/scenes/120-outside-tavern/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/120-outside-tavern
+  - domain/anvernish/book1/worldstate/120-outside-tavern
+prompt: Observation of promoted outside-tavern prose-v4. Prior tavern state is authoritative. The traveling patrol is distinguished from remaining Highmere Watch personnel. No enrichment is accepted.
+next_action: Observation approved after author authorization of the accepted mechanical lifecycle.

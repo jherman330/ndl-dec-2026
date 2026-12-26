@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/history/170-stonehollow-mine-encounter-prose-001
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-25T01:39:17+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+hashes:
+  prose: 5540516a7d53ab43cd43b46fbc96c35223421e0e5a54795fa57f6a9cb3fa07f0
+notes: Author approved the current canonical Stonehollow mine-encounter prose.
+historical: true
+revision: 1

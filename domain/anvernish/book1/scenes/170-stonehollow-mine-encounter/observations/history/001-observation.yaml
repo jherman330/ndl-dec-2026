@@ -1,0 +1,413 @@
+id: domain/anvernish/book1/observations/history/170-stonehollow-mine-encounter-001
+type: narrative-observation
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+status: superseded
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose/prose.md
+prose_hash: 5540516a7d53ab43cd43b46fbc96c35223421e0e5a54795fa57f6a9cb3fa07f0
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: true
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/160-stonehollow-investigation
+events:
+- id: tally-room-fight-begins
+  summary: Kimmi and Kaelin enter the mine. Renn and three children are at the tally-room door. A cavern crawler is on the wall and door. Kimmi uses her shield to drive the leg from the frame.
+  basis: explicit
+  evidence:
+  - excerpt: At the top, two hands were hauling a door shut against a crooked black leg.
+    basis: explicit
+  - excerpt: Kimmi put her shield through the gap between the leg and the frame.
+    basis: explicit
+  - excerpt: There were three children.
+    basis: explicit
+- id: kaelin-time-and-near-miss
+  summary: Kaelin sees threads in the stone, forms a three-thread weave, and feels pressure behind his eyes. He thrusts before the crawler turns. Its jaws close a hand's breadth below his cheek. Garrick sees the near miss.
+  basis: explicit
+  evidence:
+  - excerpt: The stone was full of threads.
+    basis: explicit
+  - excerpt: He took three he knew.
+    basis: explicit
+  - excerpt: Pressure settled behind his eyes.
+    basis: explicit
+  - excerpt: Its jaws cracked shut a hand’s breadth below his cheek.
+    basis: explicit
+  - excerpt: Garrick looked over his shield, first at the mark in the iron and then at Kaelin.
+    basis: explicit
+- id: kimmi-sword-bends
+  summary: Kimmi strikes the crawler. Her sword bends. She throws it off the steps and draws a dagger.
+  basis: explicit
+  evidence:
+  - excerpt: Kaelin saw her sword go deep between two plates.
+    basis: explicit
+  - excerpt: The crawler twisted in the other direction and the sword came out with the last third of it bent sideways.
+    basis: explicit
+  - excerpt: She flung it off the steps and drew a dagger.
+    basis: explicit
+- id: second-crawler-and-cart
+  summary: A second crawler comes over the hoist beam. Torven says the creatures are listening through the floor. Kimmi braces and drives a loaded ore cart. Kaelin sees a red, green, and gold lattice in her as she does it. The cart takes the wounded crawler down the ore pass.
+  basis: explicit
+  evidence:
+  - excerpt: A second crawler came over the beam that held it, shaking loose a black rain of grit.
+    basis: explicit
+  - excerpt: They’re listening through the floor,
+    basis: explicit
+  - excerpt: A band of deep red crossed her ribs, and through it ran green threads so fine that where they doubled back the red seemed to have an edge of gold.
+    basis: explicit
+  - excerpt: The two went down the grade together, the creature threshing against both rails, throwing stones as high as the hoist.
+    basis: explicit
+- id: withdrawal-injuries
+  summary: Garrick carries children out. Brenna brings Renn, whose leg is bleeding. The second crawler hooks Kaelin's mail and his head strikes the cart rail. Kimmi is raked down the thigh. Kaelin's left arm hangs; he cannot both glimpse and watch Brenna's point.
+  basis: explicit
+  evidence:
+  - excerpt: There was enough blood on his trouser leg to account for the way it slid.
+    basis: explicit
+  - excerpt: A hook caught the mail below his shoulder and jerked him sideways. His head struck the cart rail.
+    basis: explicit
+  - excerpt: Then one of the creature’s feet found her thigh. It raked down as she moved, cutting a long slit through cloth and skin.
+    basis: explicit
+  - excerpt: His left arm hung too heavily; his sword arm still answered.
+    basis: explicit
+  - excerpt: He tried for one more glimpse and found he could do that or watch Brenna’s point, and not both.
+    basis: explicit
+- id: grating-and-withdrawal
+  summary: Torven drops an iron-bound grating. The crawler rips free and goes back down the loading floor. The party withdraws with Renn and the three children. One crawler remains alive below.
+  basis: explicit
+  evidence:
+  - excerpt: Torven dropped the grating.
+    basis: explicit
+  - excerpt: Instead he heard it go down on the loading floor, one footfall at a time, growing more difficult to hear until there was only the drain running beside the rails.
+    basis: explicit
+  - excerpt: Kaelin kept his sword out until they rounded the bend.
+    basis: explicit
+worldstate_changes:
+- id: kimmi-location-leaving-mine
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  before: Kimmi and the party have entered Stonehollow, found survivors in the storehouse, and reached the mine mouth. Kimmi has entered the mine toward the old tally room.
+  fact: Kimmi and the party have withdrawn from the tally-room fight with Renn and three children. They are still in the mine, rounding the bend toward the mouth. One crawler remains alive below the dropped grating.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  reused_identity: true
+  evidence:
+  - excerpt: Kimmi got Renn through.
+    basis: explicit
+  - excerpt: Kaelin kept his sword out until they rounded the bend.
+    basis: explicit
+- id: party-rescue-withdrawing
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  before: The party now knows that creatures drove people into the mine, that Renn took children to the old tally room, and that Kimmi has ordered a rescue to the tally room and straight back. The underground encounter has begun.
+  fact: The party has gotten Renn and the three children out of the tally room and is withdrawing through the mine. The rescue from the tally room has succeeded. Reunion with the settlement has not yet happened.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  reused_identity: true
+  evidence:
+  - excerpt: There were three children.
+    basis: explicit
+  - excerpt: Kimmi got Renn through.
+    basis: explicit
+  - excerpt: Up we go,
+    basis: explicit
+- id: kimmi-sword-bent
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: sword
+  before: Kimmi fights with a sword.
+  fact: Kimmi's sword bent in the crawler fight. She flung it off the steps. Kaelin later let the bent sword fall. She is fighting with a dagger.
+  effect: change
+  duration: temporary
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  reused_identity: true
+  evidence:
+  - excerpt: the sword came out with the last third of it bent sideways.
+    basis: explicit
+  - excerpt: She flung it off the steps and drew a dagger.
+    basis: explicit
+  - excerpt: Kaelin let the bent sword fall and put a hand on the rail to climb out.
+    basis: explicit
+- id: kimmi-thigh-wound
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: injury
+  key: thigh
+  fact: A crawler raked Kimmi's thigh, cutting cloth and skin. Blood soaks the cloth above her boot. She is still walking and carrying Renn.
+  effect: establish
+  duration: temporary
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  evidence:
+  - excerpt: It raked down as she moved, cutting a long slit through cloth and skin.
+    basis: explicit
+  - excerpt: Kimmi came up off her knee, blood soaking the cloth above her boot, and put her shoulder under Renn’s arm.
+    basis: explicit
+- id: kaelin-left-arm-and-head
+  subject: domain/anvernish/world/bios/kaelin
+  dimension: injury
+  key: left-arm-and-head
+  fact: A crawler hook caught Kaelin's mail below the shoulder and jerked him sideways. His head struck the cart rail. His left arm hangs too heavily. His sword arm still answers.
+  effect: establish
+  duration: temporary
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  evidence:
+  - excerpt: A hook caught the mail below his shoulder and jerked him sideways. His head struck the cart rail.
+    basis: explicit
+  - excerpt: His left arm hung too heavily; his sword arm still answered.
+    basis: explicit
+- id: kaelin-time-fatigue
+  subject: domain/anvernish/world/bios/kaelin
+  dimension: condition
+  key: magical-fatigue
+  fact: Kaelin has woven Time repeatedly in the mine. Pressure settled behind his eyes, later pain went into his teeth, a later weave came less cleanly, and at the end he could glimpse or watch Brenna's point, not both.
+  effect: establish
+  duration: temporary
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  evidence:
+  - excerpt: Pressure settled behind his eyes.
+    basis: explicit
+  - excerpt: The pain behind one eye went down into his teeth.
+    basis: explicit
+  - excerpt: He tried for one more glimpse and found he could do that or watch Brenna’s point, and not both.
+    basis: explicit
+immediate_continuity:
+- id: withdrawing-with-rescued
+  summary: The party is withdrawing through the mine with Renn and three children. Kaelin still has his sword out. The rails are quiet behind them.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: Kaelin kept his sword out until they rounded the bend. The rails were quiet now.
+    basis: explicit
+- id: crawler-still-below
+  summary: One crawler went back down the loading floor after the grating dropped. It was not shown killed.
+  duration: temporary
+  evidence:
+  - excerpt: Instead he heard it go down on the loading floor, one footfall at a time, growing more difficult to hear until there was only the drain running beside the rails.
+    basis: explicit
+- id: wounded-party
+  summary: Kimmi's thigh is bleeding, Kaelin's left arm hangs and his head struck the rail, and Renn's leg is wounded. Renn has no resolved identity yet, so his injury is kept as immediate continuity rather than a worldstate subject. They are still moving.
+  duration: immediate
+  evidence:
+  - excerpt: Kimmi came up off her knee, blood soaking the cloth above her boot, and put her shoulder under Renn’s arm.
+    basis: explicit
+  - excerpt: His left arm hung too heavily; his sword arm still answered.
+    basis: explicit
+new_facts:
+- id: cavern-crawlers-in-stonehollow-mine
+  statement: Cavern crawlers were in the Stonehollow mine. They can climb dressed stone, listen through the floor, and fight with sideways-opening jaws.
+  basis: explicit
+  proposed_destination: domain/anvernish/world/bios/monsters/cavern-crawler
+  evidence:
+  - excerpt: Kaelin had heard men talk about cavern crawlers, usually far from any place where they might have to produce one.
+    basis: explicit
+  - excerpt: Its jaws opened sideways.
+    basis: explicit
+  - excerpt: They’re listening through the floor,
+    basis: explicit
+- id: kaelin-sees-kimmi-lattice
+  statement: While Kimmi drove the ore cart, Kaelin saw a band of deep red across her ribs with green threads and gold edges, widening into a lattice at her spine. Ordinary observers saw the cart, not the lattice. Kimmi did not treat the sight as a weave she was forming.
+  basis: explicit
+  proposed_destination: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  evidence:
+  - excerpt: A band of deep red crossed her ribs, and through it ran green threads so fine that where they doubled back the red seemed to have an edge of gold.
+    basis: explicit
+  - excerpt: Garrick’s eyes went from her empty hands to the cart. The cart was what there was to see.
+    basis: explicit
+character_knowledge:
+- id: kaelin-sees-threads-and-lattice
+  character: domain/anvernish/world/bios/kaelin
+  claim: Kaelin saw threads in the mine stone, formed a three-thread Time weave, and later saw a colored lattice in Kimmi while she moved the cart. He had seen something like it once before when a stone stair came down.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: The stone was full of threads.
+    basis: explicit
+  - excerpt: Then he saw what he had seen once before, when a stone stair had come down and she had held it off him long enough for him to crawl.
+    basis: explicit
+- id: garrick-saw-near-miss
+  character: domain/anvernish/world/bios/garrick
+  claim: Garrick saw the crawler's jaws close a hand's breadth below Kaelin's cheek and understood how little room there had been.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: Garrick looked over his shield, first at the mark in the iron and then at Kaelin. He had seen enough fights to know exactly how little room there had been.
+    basis: explicit
+- id: party-knows-renn-and-children
+  character: domain/anvernish/world/bios/kimmi
+  claim: The party has found Renn and three children in the tally room and is bringing them out. Renn is wounded in the leg.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: There were three children.
+    basis: explicit
+  - excerpt: There was enough blood on his trouser leg to account for the way it slid.
+    basis: explicit
+reader_revelations:
+- id: time-weaving-seen
+  statement: The reader sees Kaelin perceive threads, form a three-thread weave, and act on a glimpse of the crawler's jaws. The weave costs him pressure and later pain.
+  basis: explicit
+  evidence:
+  - excerpt: The stone was full of threads.
+    basis: explicit
+  - excerpt: He took three he knew.
+    basis: explicit
+  - excerpt: Pressure settled behind his eyes.
+    basis: explicit
+- id: kimmi-strength-and-lattice
+  statement: The reader sees Kimmi drive a loaded ore cart beyond ordinary effort. Kaelin sees a colored lattice in her. Garrick sees only the cart.
+  basis: explicit
+  evidence:
+  - excerpt: There was nothing easy in the way she stood.
+    basis: explicit
+  - excerpt: A band of deep red crossed her ribs
+    basis: explicit
+  - excerpt: The cart was what there was to see.
+    basis: explicit
+- id: rescue-not-extermination
+  statement: The reader sees Renn and three children brought out. One crawler goes down the ore pass with the cart. Another remains alive below the grating.
+  basis: explicit
+  evidence:
+  - excerpt: There were three children.
+    basis: explicit
+  - excerpt: At the lip of the ore pass the box pitched forward.
+    basis: explicit
+  - excerpt: Instead he heard it go down on the loading floor
+    basis: explicit
+unresolved:
+- id: remaining-crawler
+  question: One crawler went back down the loading floor after the grating dropped. Whether it is dead, trapped, or still dangerous is not established.
+  evidence:
+  - excerpt: Instead he heard it go down on the loading floor, one footfall at a time, growing more difficult to hear until there was only the drain running beside the rails.
+    basis: unresolved
+- id: first-crawler-ore-pass
+  question: The wounded crawler went down the ore pass with the cart. Whether it survived the fall is not established.
+  evidence:
+  - excerpt: At the lip of the ore pass the box pitched forward. There was a rolling crash from below
+    basis: unresolved
+- id: lattice-nature
+  question: Kaelin saw a colored lattice in Kimmi while she moved the cart. What that lattice is, and whether Kimmi perceived it, is not explained on the page.
+  evidence:
+  - excerpt: A band of deep red crossed her ribs, and through it ran green threads so fine that where they doubled back the red seemed to have an edge of gold.
+    basis: unresolved
+  - excerpt: Kimmi swore through her teeth and dug her heel in harder.
+    basis: unresolved
+- id: injury-severity
+  question: Kimmi's thigh, Kaelin's shoulder and head, and Renn's leg are wounded. How badly, and how quickly they will recover, is not yet assessed.
+  evidence:
+  - excerpt: cutting a long slit through cloth and skin.
+    basis: unresolved
+  - excerpt: His head struck the cart rail.
+    basis: unresolved
+  - excerpt: There was enough blood on his trouser leg to account for the way it slid.
+    basis: unresolved
+conflicts: []
+reconciliations:
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: sword
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: daggers
+  disposition: remains
+  notes: Kimmi draws a dagger after the sword bends.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: capabilities
+  key: physical-strength
+  disposition: remains
+  notes: Driving the loaded cart reinforces established extraordinary strength. This is not a new Vitality awakening.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: capabilities
+  key: inner-weave
+  disposition: remains
+  notes: Kaelin sees a lattice while Kimmi exerts strength. The page does not establish that her inner weave has awakened.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: time
+  disposition: remains
+  notes: Combat Time is demonstrated and then fatigued. This reinforces practiced Time. It is not a new Time milestone.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: weave-sight
+  disposition: remains
+  notes: Kaelin uses weave-sight in the mine. This is demonstration of an existing capability.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: swordsmanship
+  disposition: remains
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: role
+  key: watch-captain
+  disposition: remains
+- subject: domain/anvernish/world/world
+  dimension: ecology
+  key: flight-of-life
+  disposition: no_recorded_update
+  notes: The mine fight does not itself explain why creatures came toward the settlement.
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates: []
+  character_information:
+  - id: kaelin-prior-stair-sight
+    summary: Kaelin once saw something like Kimmi's lattice when a stone stair came down and she held it off him. He had half persuaded himself there had been colored glass in the dust.
+    subject: domain/anvernish/world/bios/kaelin
+    basis: explicit
+    support: establish
+    evidence:
+    - excerpt: Then he saw what he had seen once before, when a stone stair had come down and she had held it off him long enough for him to crawl.
+      basis: explicit
+    - excerpt: He had half persuaded himself there had been colored glass in the dust.
+      basis: explicit
+    status: accepted
+    true_in: book-present
+  - id: crawlers-listen-through-floor
+    summary: Torven judges that the cavern crawlers are listening through the floor.
+    subject: domain/anvernish/world/bios/torven
+    basis: explicit
+    support: establish
+    evidence:
+    - excerpt: They’re listening through the floor,
+      basis: explicit
+    status: accepted
+    true_in: book-present
+  proposed_canon: []
+notes: Approved observation of the approved mine-encounter page. Prior investigation state is authoritative. Rescue from the tally room succeeds. Injuries, bent sword, and Kaelin's Time fatigue are established. Strength, Time, and weave-sight are demonstrated, not newly unlocked. Inner weave is not recorded as awakened. Accepted enrichment is preserved.
+freshness: historical
+revision: 1

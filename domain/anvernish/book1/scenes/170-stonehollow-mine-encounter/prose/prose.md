@@ -2,7 +2,7 @@
 
 Something struck wood hard enough to make the rails at the mouth of the mine sing. Kimmi went in with her shield up. Kaelin caught the edge of a hanging lamp with the back of his hand before it could strike her head, and the flame swayed down the tunnel ahead of them.
 
-Dain had said three steps. Kaelin had pictured a stair going down. The road itself went down, two iron rails laid between a gutter and a row of props, until it widened under a roof high enough to lose the lamplight. Three steps rose out of the loading floor on the left. At the top, two hands were hauling a door shut against a crooked black leg.
+Dain had said first left, and that the pick rack meant they had gone too far. Kaelin had pictured a stair going down. The road itself went down, two iron rails laid between a gutter and a row of props, until it widened under a roof high enough to lose the lamplight. Three steps rose out of the loading floor on the left. At the top, two hands were hauling a door shut against a crooked black leg.
 
 “Renn!” Kimmi called.
 

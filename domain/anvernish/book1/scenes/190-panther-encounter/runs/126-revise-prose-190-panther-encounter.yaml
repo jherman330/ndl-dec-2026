@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/126-revise-prose-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/scenes/190-panther-encounter/context/selection
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/prose
+outputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/revisions/prose-v8
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/prose
+prompt: >-
+  Author accepted the Garrick one-word crack correction. Baseline was canonical
+  prose hash 102284cee646493d5ba050efeececdc964636462fa5d69b01688b89d154682aa.
+  Candidate prose-v8 changed only that crack line. Shield wording was left
+  unchanged pending author review. prose-v8 was promoted. Previous canonical
+  body was archived as prose-v9.
+next_action: Approve the promoted panther prose, then observe and approve the observation. Do not promote the shield candidate until the author reviews it.

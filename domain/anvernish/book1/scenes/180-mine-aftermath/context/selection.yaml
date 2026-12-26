@@ -1,4 +1,4 @@
-input_hash: 4b5a0b66a81956bc6f08e93f481278e4cf14331adf5babd6831a1c23e6fd4a48
+input_hash: 42d10a383cffdb74de7d9dca7d81cc8e50d4e587894c0076cd77009510a49fe0
 inventory_includes:
 - domain/anvernish/world/bios/monsters/cavern-crawler
 requested_sources: []
@@ -789,7 +789,7 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this aftermath does not need.
-notes: Hash refreshed after Act One presentation-order reconciliation. Kimmi's location continues from approved observations. The Watch location entry still records the Highmere tavern.
+notes: Hash refreshed after accepted Act One mechanical promotions and observation reconciliation. Selected sources unchanged. Shield and testimony candidates remain unpromoted.
 scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
 work: domain/anvernish/book1/work
 type: context-selection

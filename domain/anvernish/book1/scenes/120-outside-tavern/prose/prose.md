@@ -1,4 +1,4 @@
-Kimmi held the tavern door while the three she’d called by name came out. The last was still buckling his sword belt. Behind him a bench scraped and somebody called for another round, and then the latch fell and Kimmi could hear the thin stream of water running into the trough.
+Kimmi held the tavern door while Brenna and the two from the dice came out. The last was still buckling his sword belt. Behind him a bench scraped and somebody called for another round, and then the latch fell and Kimmi could hear the thin stream of water running into the trough.
 
 The man with the unbuckled belt looked back. “Who else are we taking?”
 
@@ -8,13 +8,13 @@ The fair-haired soldier from the tavern stood at the hitch rail, drawing a girth
 
 “Took you long enough.”
 
-“You try getting through that room with three men and nobody’s drink in your hand.”
+“You try getting through that room with those three and nobody’s drink in your hand.”
 
 “I did.”
 
-She laughed. Five horses stood along the rail, hers at the near end with the reins looped short to keep him out of the gutter. He reached for her as soon as she came near enough and got his nose under the flap of her coat.
+She laughed. Five horses stood along the rail, hers at the near end with the reins looped short to keep her out of the gutter. She reached for Kimmi as soon as she came near enough and got her nose under the flap of her coat.
 
-“Traitor,” she told him, and took out the heel of bread he’d found.
+“Traitor,” she told her, and took out the heel of bread she’d found.
 
 The soldiers went to their horses. Brenna put a boot up on the trough to lace it tighter. One of the men had come out with his shield slung over his shoulder; when he swung it down to lash it to the saddle, the horse shied, and Kimmi caught the shield by its rim. She held it out flat and still. The horse blew warm into the hollow of it.
 

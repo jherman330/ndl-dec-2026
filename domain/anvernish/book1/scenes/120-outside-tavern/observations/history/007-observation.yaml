@@ -1,0 +1,278 @@
+id: domain/anvernish/book1/observations/history/120-outside-tavern-007
+type: narrative-observation
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/120-outside-tavern
+status: superseded
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/120-outside-tavern/prose/prose.md
+prose_hash: 3d4cc07f6f5031115079fc171f858319cbd7e400f96d1858a9836cabfda1e5dd
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: true
+  include_draft: false
+  as_of: domain/anvernish/book1/scenes/110-tavern
+events:
+- id: three-come-out
+  summary: Kimmi holds the tavern door while Brenna, Garrick, and Torven come out. The page calls them the three she’d called by name. Brenna is named later on this page. Garrick and Torven are not named.
+  basis: inferred
+  evidence:
+  - excerpt: Kimmi held the tavern door while the three she’d called by name came out.
+    basis: explicit
+- id: kaelin-at-horses
+  summary: Kaelin, the fair-haired soldier from the tavern, is already at the hitch rail. Kimmi then names him Kaelin. He is not Garrick.
+  basis: explicit
+  evidence:
+  - excerpt: The fair-haired soldier from the tavern stood at the hitch rail, drawing a girth snug.
+    basis: explicit
+  - excerpt: “Kaelin,” Kimmi said. “Did he say how old the word was?”
+    basis: explicit
+- id: word-already-old
+  summary: Kimmi asks how old the word was. Kaelin says it was a few days old, already old when the relay took it. He was listening for that too.
+  basis: explicit
+  evidence:
+  - excerpt: “Kaelin,” Kimmi said. “Did he say how old the word was?”
+    basis: explicit
+  - excerpt: “A few days, he said. Already old when the relay took it.”
+    basis: explicit
+  - excerpt: “I was listening for that too,” he said.
+    basis: explicit
+- id: hear-out-travelers
+  summary: Kimmi orders that anyone coming from Stonehollow be heard out, even if they can see the gate. Kaelin will take the other side of the road.
+  basis: explicit
+  evidence:
+  - excerpt: If we meet anyone coming from Stonehollow, we hear them out
+    basis: explicit
+  - excerpt: I’ll take the other side of the road.
+    basis: explicit
+- id: bread-shared
+  summary: Kimmi offers bread. Kaelin takes the smaller piece. Neither looks down.
+  basis: explicit
+  evidence:
+  - excerpt: She broke the bread and held a piece out to him. He took the smaller one from her other hand.
+    basis: explicit
+- id: fourth-confirmed
+  summary: A soldier asks whether anyone else is coming. The party is Kimmi, Kaelin, Brenna, Garrick, and Torven.
+  basis: inferred
+  evidence:
+  - excerpt: Nobody else coming, then?
+    basis: explicit
+  - excerpt: Close enough to hear me,” she said to the three.
+    basis: explicit
+- id: party-faces-dark
+  summary: The five ride to the mouth of the yard and face the dark, Kimmi and Kaelin shoulder to shoulder.
+  basis: explicit
+  evidence:
+  - excerpt: At the mouth of the yard they drew up shoulder to shoulder, their horses facing the dark.
+    basis: explicit
+worldstate_changes:
+- id: kimmi-location-leaving
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  before: Kimmi is at the watch tavern in Highmere, then leaves through the tavern door.
+  fact: Kimmi is mounted with the chosen party at the mouth of the tavern yard, facing the dark, leaving for Stonehollow.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: inferred
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+  - domain/anvernish/world/geography
+  reused_identity: true
+  evidence:
+  - excerpt: She untied her gray and swung up
+    basis: explicit
+  - excerpt: their horses facing the dark.
+    basis: explicit
+- id: party-assembled
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  before: Commander Aldric Venn orders Kimmi to get to Stonehollow, look at the mining outpost, hear the watch, and hear anyone coming south. The page calls him her commander and names Stonehollow.
+  fact: Kimmi is leaving for Stonehollow with Kaelin, Garrick, Brenna, and Torven, under orders to look at the mining outpost, hear the watch, and hear anyone coming from Stonehollow. The page names Kaelin, Brenna, and Stonehollow.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: inferred
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+  - domain/anvernish/world/geography
+  reused_identity: true
+  evidence:
+  - excerpt: If we meet anyone coming from Stonehollow, we hear them out
+    basis: explicit
+  - excerpt: Close enough to hear me,” she said to the three.
+    basis: explicit
+immediate_continuity:
+- id: five-riders
+  summary: Five horses stood at the rail. The party leaving is Kimmi, Kaelin, Garrick, Brenna, and Torven. The page names Kaelin and Brenna.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: Five horses stood along the rail
+    basis: explicit
+  - excerpt: Close enough to hear me,” she said to the three.
+    basis: explicit
+- id: kaelin-other-side
+  summary: Kaelin will take the other side of the road so travelers see a watch coat either way.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kaelin
+  evidence:
+  - excerpt: I’ll take the other side of the road. They’ll see a watch coat either way.
+    basis: explicit
+- id: messenger-horse-spent
+  summary: The messenger’s horse stands bare-backed, sweat dried in white scallops.
+  duration: temporary
+  evidence:
+  - excerpt: At the far end of the rail stood the messenger’s horse, bare-backed now.
+    basis: explicit
+- id: word-a-few-days-old
+  summary: Kimmi and Kaelin both know the Stonehollow word was already a few days old when the relay took it.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: “A few days, he said. Already old when the relay took it.”
+    basis: explicit
+new_facts: []
+character_knowledge:
+- id: kimmi-kaelin-word-age
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi knows that Kaelin also heard that the Stonehollow word was a few days old, already old when the relay took it.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: Did he say how old the word was?
+    basis: explicit
+  - excerpt: I was listening for that too
+    basis: explicit
+- id: kaelin-knows-word-age
+  character: domain/anvernish/world/bios/kaelin
+  claim: Kaelin knows the messenger said the word was a few days old, already old when the relay took it, and he was listening for that.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: A few days, he said. Already old when the relay took it.
+    basis: explicit
+  - excerpt: I was listening for that too
+    basis: explicit
+reader_revelations:
+- id: kaelin-named
+  statement: The reader is given Kaelin’s name and sees him already waiting with the horses. The page identifies him as the fair-haired soldier from the tavern.
+  basis: explicit
+  evidence:
+  - excerpt: The fair-haired soldier from the tavern stood at the hitch rail
+    basis: explicit
+  - excerpt: “Kaelin,” Kimmi said.
+    basis: explicit
+- id: partnership-without-explanation
+  statement: The reader sees Kimmi and Kaelin coordinate without looking down or needing the arrangement explained.
+  basis: explicit
+  evidence:
+  - excerpt: He took the smaller one from her other hand. Neither of them looked down.
+    basis: explicit
+  - excerpt: Kaelin brought his mare level with the gray, leaving Kimmi room to turn without looking back to see if she needed it.
+    basis: explicit
+- id: destination-named-stonehollow
+  statement: The reader hears Kimmi name the destination Stonehollow and order that anyone coming from there be heard out. The page names Kaelin, Brenna, and Stonehollow and does not name Garrick or Torven.
+  basis: explicit
+  evidence:
+  - excerpt: anyone coming from Stonehollow
+    basis: explicit
+unresolved:
+- id: stonehollow-conditions
+  question: What is happening at Stonehollow is not established. The word was already a few days old, and the party has not yet met anyone coming from the settlement.
+  evidence:
+  - excerpt: Did he say how old the word was?
+    basis: unresolved
+  - excerpt: If we meet anyone coming from Stonehollow, we hear them out
+    basis: unresolved
+conflicts: []
+reconciliations:
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: shield
+  disposition: no_recorded_update
+  notes: The page does not revisit the exchanged shield.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: borrowed-kit
+  disposition: no_recorded_update
+  notes: This page does not show the borrowed pack and shield. That omitted detail may remain unspecified unless it becomes narratively consequential.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-partnership
+  disposition: remains
+  notes: The page shows easy coordination. It does not change the established partnership into a new kind of bond.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-romance
+  disposition: no_recorded_update
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: affiliation
+  key: watch
+  disposition: remains
+- subject: the-watch
+  dimension: location
+  key: current
+  disposition: no_recorded_update
+  notes: The chosen party leaves the tavern yard. The rest of the watch is not followed. That remaining activity may stay unspecified unless it becomes narratively consequential.
+enrichment:
+  undeclared_established: []
+  new_named:
+  - id: brenna-split-lip
+    name: Brenna
+    summary: Brenna is the woman Kimmi selected in the tavern. The page names her as she laces her boot at the trough.
+    basis: explicit
+    evidence:
+    - excerpt: Brenna put a boot up on the trough
+      basis: explicit
+    - excerpt: “You can have me there,” said the woman, pulling herself into the saddle.
+      basis: inferred
+  - id: garrick-outside
+    name: Garrick
+    summary: Garrick is one of the three who come out with Kimmi. The page does not name him or distinguish him from Torven by position or action.
+    basis: inferred
+    evidence:
+    - excerpt: Kimmi held the tavern door while the three she’d called by name came out.
+      basis: inferred
+  - id: torven-outside
+    name: Torven
+    summary: Torven is one of the three who come out with Kimmi. The page does not name him or distinguish him from Garrick by position or action.
+    basis: inferred
+    evidence:
+    - excerpt: Kimmi held the tavern door while the three she’d called by name came out.
+      basis: inferred
+  new_unnamed_candidates: []
+  character_information:
+  - id: kaelin-fair-haired
+    summary: The fair-haired soldier from the tavern is Kaelin. He is not Garrick. Both men have fair hair.
+    subject: domain/anvernish/world/bios/kaelin
+    basis: explicit
+    support: confirm
+    claim_id: kaelin-identity
+    evidence:
+    - excerpt: The fair-haired soldier from the tavern stood at the hitch rail
+      basis: explicit
+    - excerpt: “Kaelin,” Kimmi said.
+      basis: explicit
+  - id: brenna-glove-and-split-lip
+    summary: Brenna is the woman Kimmi named in the tavern and the woman who laces her boot at the trough outside.
+    basis: inferred
+    evidence:
+    - excerpt: Brenna put a boot up on the trough
+      basis: inferred
+  proposed_canon: []
+notes: Observation of promoted outside-tavern prose-v2. Prior tavern state is authoritative. Kimmi asks how old the word was and orders that anyone coming from Stonehollow be heard out. The destination is named Stonehollow. The departing party is Kimmi, Kaelin, Garrick, Brenna, and Torven. The page names Kaelin, Brenna, and Stonehollow. Garrick and Torven remain unnamed. No enrichment is accepted.
+freshness: historical
+revision: 7

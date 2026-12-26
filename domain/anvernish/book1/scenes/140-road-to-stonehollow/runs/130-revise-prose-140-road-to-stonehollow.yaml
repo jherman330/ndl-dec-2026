@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/130-revise-prose-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/context/selection
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/prose
+outputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/revisions/prose-v6
+prompt: >-
+  Surgical shield-identity and testimony revision of Scene 140. Baseline was
+  canonical prose hash 224b50efbdc8e30cb952fdc343c25b8c8afea61155c7b21a50b14b097daea799.
+  The knocking shield is now her shield. The woman's deer account uses more
+  natural spoken wording while keeping the same facts and uncertainty. Candidate
+  prose-v6 was stored. Canonical prose was left unchanged. Promotion was not
+  authorized.
+next_action: Author review of road prose-v6. Do not promote, approve, or observe until the author asks.
