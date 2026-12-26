@@ -141,6 +141,25 @@ worldstate_changes:
     basis: explicit
   - excerpt: Then all she could hear was water running under the bridge.
     basis: explicit
+- id: kimmi-borrowed-kit-ended
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: borrowed-kit
+  before: Kimmi is carrying another soldier's large shield and a heavy pack, identified on the page as the big lad's kit.
+  fact: Kimmi is carrying her own shield and an ordinary expedition pack. The page does not show the big lad's kit. The borrowed-kit condition ends.
+  effect: end
+  duration: immediate
+  presence: absent
+  confidence: inferred
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  reused_identity: true
+  evidence:
+  - excerpt: Garrick had her shield braced on his boot, threading its strap clear of the pack ties.
+    basis: explicit
+  - excerpt: Kimmi took the pack from him and lifted it onto the saddle with one hand.
+    basis: explicit
 immediate_continuity:
 - id: halted-at-stonehollow-bridge
   summary: The party is halted at the Stonehollow bridge with shields ready. A dinner pail stands on the far parapet. Investigation has not begun.
@@ -281,8 +300,8 @@ reconciliations:
 - subject: domain/anvernish/world/bios/kimmi
   dimension: possessions
   key: borrowed-kit
-  disposition: remains
-  notes: Borrowed-kit already ended on the road. This page shows her shield. It does not depict a return of the big lad's kit. The pack named here is ordinary expedition equipment.
+  disposition: ended
+  notes: The compressed road page no longer ends borrowed-kit. This page shows Kimmi's own shield and an ordinary pack. It does not depict the big lad's kit. The borrowed-kit condition ends here.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: possessions
   key: shield
@@ -365,6 +384,6 @@ enrichment:
     status: accepted
     true_in: book-present
   proposed_canon: []
-notes: Observation of promoted approach prose-v1. Prior road state is authoritative. Kimmi carries her shield. Borrowed-kit remains ended. The pack is ordinary expedition equipment. The party reaches the Stonehollow bridge after hearing the woman's incomplete testimony. Children are not yet known to be trapped. The traveling patrol is distinct from remaining Highmere Watch personnel. Accepted enrichment is preserved.
+notes: Observation of promoted approach prose-v1, refreshed after the compressed road observation. Prior road state is authoritative. Kimmi carries her shield. Borrowed-kit ends on this page because the road page no longer depicts that ending. The pack is ordinary expedition equipment. The party reaches the Stonehollow bridge after hearing the woman's incomplete testimony. Children are not yet known to be trapped. The traveling patrol is distinct from remaining Highmere Watch personnel. Accepted enrichment is preserved.
 freshness: current
-revision: 3
+revision: 4

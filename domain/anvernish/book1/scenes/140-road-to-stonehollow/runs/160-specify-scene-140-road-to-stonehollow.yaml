@@ -1,0 +1,23 @@
+id: domain/anvernish/book1/runs/160-specify-scene-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/scenes/100-ordinary-life
+  - domain/anvernish/book1/scenes/120-outside-tavern
+  - domain/anvernish/book1/scenes/145-youth-flashback
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+outputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/heatmaps/140-road-to-stonehollow
+prompt: >-
+  Author asked to revise the road scene because it is too long and restages
+  Kimmi's strength after Ordinary Life. Updated literary intent, reader
+  learning, author requirements, prescribed heatmap, and the Act 1 road note.
+  The scene still establishes the patrol, escalates Stonehollow concern,
+  develops Kimmi and Kaelin, and keeps inhabited travel. Canonical prose was
+  not changed in this pass.
+next_action: Capture revised beats, then revise prose as a candidate. Do not promote until the author asks.

@@ -1,4 +1,4 @@
-input_hash: 069c8fcadbbc7d7c0d58635212a44e13438c5160c420c4d56e4cb994fbdf4e56
+input_hash: ea49e47ff98e7e3edd23a1d9a880e1108111891f156d218691877f468d8fdcb9
 inventory_includes: []
 requested_sources: []
 selected:
@@ -361,7 +361,7 @@ temporal_limitations:
 - No same-scope approved observation precedes this youth scene. Continuity sections from other scopes were not inventoried.
 - Biographies mix later developments with youth facts. Projection keeps youth and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
 - Practical adult weave-sight and Time mastery are not youth-scope conditions.
-notes: Refreshed after presentation-order reconciliation. Youth follows the road rest and returns to the approach. Hash refreshed after childhood prose-v1 promotion. Selected sources unchanged. Hash refreshed after childhood prose-v3 promotion and observation approval. Selected sources unchanged.
+notes: Refreshed after presentation-order reconciliation. Youth follows the road rest and returns to the approach. Hash refreshed after childhood prose-v1 promotion. Selected sources unchanged. Hash refreshed after childhood prose-v3 promotion and observation approval. Selected sources unchanged. Hash refreshed after compressed road prose-v9 promotion and observation approval. Selected sources unchanged.
 scene_id: domain/anvernish/book1/scenes/145-youth-flashback
 work: domain/anvernish/book1/work
 type: context-selection

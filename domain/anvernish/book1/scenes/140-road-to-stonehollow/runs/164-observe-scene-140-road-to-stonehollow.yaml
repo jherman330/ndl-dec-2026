@@ -1,0 +1,18 @@
+id: domain/anvernish/book1/runs/164-observe-scene-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/140-road-to-stonehollow
+  - domain/anvernish/book1/worldstate/140-road-to-stonehollow
+prompt: >-
+  Observation of promoted compressed road prose-v9. Garrick is named at the
+  cart. The shield-strap problem and cart lift are gone. Testimony, hedge signs,
+  and the apple rest remain. Borrowed-kit is not ended from omission. Enrichment
+  proposals remain unaccepted.
+next_action: Approve the observation. Refresh stale context selections and the canonical manuscript. Do not begin another editorial pass.

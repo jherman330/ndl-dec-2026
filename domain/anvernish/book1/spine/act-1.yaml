@@ -80,7 +80,7 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
   plan_id: act1-road-to-stonehollow
-  note: Existing banter, civilian assistance and watch competence establish shared duty, personal lives and the leads' easy partnership. Adult attraction exists and is kept compartmentalized inside that ease. Texture only. The approved road page now carries that texture. Private conversation and weave-sight stay optional and are not required by this pilot.
+  note: Banter, civilian assistance and watch competence establish shared duty, personal lives and the leads' easy partnership. Adult attraction exists and is kept compartmentalized inside that ease. Texture only. Do not restage Kimmi's strength on this road; Ordinary Life already carries that demonstration. Private conversation and weave-sight stay optional and are not required by this pilot.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/compartmentalized-attraction
     role: texture

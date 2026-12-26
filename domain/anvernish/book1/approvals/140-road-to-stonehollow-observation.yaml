@@ -2,12 +2,12 @@ id: domain/anvernish/book1/approvals/140-road-to-stonehollow-observation
 type: approval
 work: domain/anvernish/book1/work
 reviewer: author
-decided_at: '2026-12-26T03:17:04+00:00'
+decided_at: '2026-12-26T17:27:47+00:00'
 decision: approved
 artifact_ids:
 - domain/anvernish/book1/observations/140-road-to-stonehollow
 - domain/anvernish/book1/worldstate/140-road-to-stonehollow
 hashes:
-  prose: edb8c36561f832888f203089a83b805c4341dc85b4859d4637fe3281fa349bc0
-  observation: 0c065969202c7583f617e25477b3b383b89cf7b38167566dedb787c3cade2482
+  prose: fc99c9435fbe8e483772c1b8bd2b9263ea6f1e82a98b5a8a2e6e0e56113c4464
+  observation: d665f09a447991382fc7ab35b3b38dd35c94552af878a75e86ff81701a032c46
 notes: Observation approved for domain/anvernish/book1/scenes/140-road-to-stonehollow. Derived worldstate follows this observation and was not approved independently.

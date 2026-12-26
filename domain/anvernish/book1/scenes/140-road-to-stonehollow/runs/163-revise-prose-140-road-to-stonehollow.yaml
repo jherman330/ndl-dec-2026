@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/163-revise-prose-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/revisions/prose-v9
+outputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/prose
+prompt: >-
+  Author approved the compressed road revision after one temporal correction:
+  Garrick remains fair-haired, without the tavern hair reference. Candidate
+  prose-v9 was stored and promoted. Previous canonical body was archived as
+  prose-v10. Canonical hash is
+  fc99c9435fbe8e483772c1b8bd2b9263ea6f1e82a98b5a8a2e6e0e56113c4464.
+  The author then approved the promoted prose. No other creative changes were
+  introduced.
+next_action: Complete observation approval and downstream reconciliation.

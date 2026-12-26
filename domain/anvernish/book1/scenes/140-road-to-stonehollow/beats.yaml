@@ -16,16 +16,20 @@ beats:
       investigate incomplete reports from Stonehollow
       and the mining outpost. They do not yet know that
       people are missing or that children are trapped.
+      The shield was properly secured at departure.
+      Kaelin keeps to the other verge as he said he would.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/140-road-to-stonehollow#2
     order: 2
     beat_type: exposition
     action: >
-      Reveal the wider kingdom through the experience
-      of traveling across it. Allow the landscape,
-      infrastructure, inhabitants, and ordinary activities
-      to emerge naturally through observation and interaction.
+      Reveal the wider kingdom through compressed but
+      inhabited travel. Keep enough landscape, ferry,
+      countryside, and ordinary work that the journey
+      feels lived rather than summarized. Mark the
+      passage of several days, including the Silverrun
+      crossing.
     flexibility: flexible
 
   - id: domain/anvernish/book1/beats/140-road-to-stonehollow#3
@@ -34,9 +38,12 @@ beats:
     action: >
       Establish Garrick, Brenna, and Torven as distinct
       individuals through their behavior, conversation,
-      competencies, and relationships. Introduce their
-      names naturally where not already known to the reader.
-      Avoid formal character introductions.
+      competencies, and relationships. Introduce Garrick
+      and Torven by name naturally. The reader already
+      knows Brenna. Avoid formal character introductions.
+      Brenna buying a knucklebone for her daughter and
+      Torven reading the animal tracks are the primary
+      supporting-cast revelations.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/140-road-to-stonehollow#4
@@ -58,37 +65,39 @@ beats:
     order: 5
     beat_type: decision
     action: >
-      Through a practical matter arising during the journey,
-      demonstrate Kimmi's competence as a field commander
-      and the party's ability to function together.
-      Allow Kaelin to exercise independent judgment.
-      Their partnership remains easy while they work.
-
       The party meets a woman coming south from Stonehollow
-      with a girl, a pony cart, and a hen. After the cart
-      is freed, Kimmi hears her out. The woman left because
-      the settlement felt wrong. She heard something in the
-      yard at breakfast and cannot say what it was. She saw
-      a watch coat on the gate stair and cannot say whose
-      it was. Her brother works at the mine, told her to
-      wait at the lower gate, and did not come. She asks
-      them to tell him, if they see him, that she has gone
-      on to her sister's. She does not report missing
-      people, a fallen watch, or a destroyed settlement.
-      The soldiers record the name and the message, then
-      continue. They do not gallop.
+      with a girl, a pony cart, and a hen. The cart has a
+      wheel down. The soldiers help free it as ordinary
+      company. Do not restage Kimmi's extraordinary strength,
+      and do not linger on axle, hub, culvert, or slab
+      mechanics. Kimmi hears the woman out. The woman left
+      because the settlement felt wrong. She heard something
+      in the yard at breakfast and cannot say what it was.
+      She still had her apron on. She saw a watch coat on
+      the gate stair and cannot say whose it was. Her
+      brother works at the mine, told her to wait at the
+      lower gate, and did not come. She asks them to tell
+      him, if they see him, that she has gone on to her
+      sister's. She does not report missing people, a
+      fallen watch, or a destroyed settlement. Brenna helps
+      the girl with her stocking and listens to her talk
+      about the hen. The soldiers record the name and the
+      message, then continue. They do not gallop.
     flexibility: flexible
 
   - id: domain/anvernish/book1/beats/140-road-to-stonehollow#6
     order: 6
     beat_type: reflection
     action: >
-      During a necessary pause in the journey, the soldiers
-      attend to their horses, equipment, food, or other
-      practical needs. The pace briefly relaxes without
+      After the cart, Torven finds more tracks, a broken
+      hedge, and a tuft of coarse dark hair. During a
+      necessary pause, the soldiers attend briefly to
+      horses and food. Compress routine watering and
+      saddle care. The pace briefly relaxes without
       suggesting that the party has forgotten its mission.
-      The woman's account has raised concern. It has not
-      turned the journey into a rescue.
+      The woman's account and the later signs have raised
+      concern. They have not turned the journey into a
+      rescue.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/140-road-to-stonehollow#7
@@ -96,12 +105,13 @@ beats:
     beat_type: setup
     action: >
       During the rest, Kimmi and Kaelin share an ordinary
-      moment of adult familiarity. The attraction between
-      them exists and is subtly perceptible through that
-      familiarity. Kaelin keeps it compartmentalized.
-      Their partnership remains easy. Neither treats the
-      moment as a romantic decision. The moment provides
-      the transition into their youth memory.
+      moment of adult familiarity over the apple. Preserve
+      that passage. The attraction between them exists and
+      is subtly perceptible through that familiarity.
+      Kaelin keeps it compartmentalized. Their partnership
+      remains easy. Neither treats the moment as a romantic
+      decision. The moment provides the transition into
+      their youth memory.
     information: >
       The significance of this familiarity will become
       apparent through the existing youth scene rather

@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
 status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/prose.md
-prose_hash: edb8c36561f832888f203089a83b805c4341dc85b4859d4637fe3281fa349bc0
+prose_hash: fc99c9435fbe8e483772c1b8bd2b9263ea6f1e82a98b5a8a2e6e0e56113c4464
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -17,25 +17,17 @@ events:
   summary: The party rides out of Highmere as a miller comes in. The gatekeeper holds the miller against the wall so the horses can pass.
   basis: explicit
   evidence:
-  - excerpt: A miller was coming into Highmere as they rode out.
+  - excerpt: A miller was coming into Highmere as they rode out
     basis: explicit
   - excerpt: The gatekeeper made him pull in against the wall to let the horses pass.
     basis: explicit
-- id: garrick-named-and-shield
-  summary: Kimmi names Garrick when her shield knocks against her saddle. Garrick reties the strap. He is fair-haired and is not Kaelin.
-  basis: explicit
-  evidence:
-  - excerpt: “Garrick,” she said. “Did you tie this?”
-    basis: explicit
-  - excerpt: Garrick drew alongside and took the shield by its rim.
-    basis: explicit
 - id: night-road-kaelin-verge
-  summary: They ride through the night. Kaelin keeps to the other verge as he said he would. He speaks with an old woman carrying a milk pail.
+  summary: They ride through the night. Kaelin keeps to the other verge as he said he would. An old woman with a milk pail answers him out of the dark.
   basis: explicit
   evidence:
   - excerpt: Kaelin kept to the other verge as he’d said he would.
     basis: explicit
-  - excerpt: An old woman with a milk pail answered him
+  - excerpt: Once an old woman with a milk pail answered him out of the dark.
     basis: explicit
 - id: first-light-watering
   summary: At first light a boy lets them water the horses. Brenna helps him fetch water and buys a knucklebone for her girl.
@@ -64,14 +56,14 @@ events:
   - excerpt: “Not through here.”
     basis: explicit
 - id: cart-rescue
-  summary: They find a pony cart with a wheel in the ditch. Kimmi directs the party. Kaelin finds a culvert slab and a stone against the hub. Kimmi lifts the cart while he sets the slab. The wheel comes back onto the road.
+  summary: They find a pony cart with a wheel in the ditch. Kimmi names Garrick and directs the party. Kaelin and Garrick get the wheel back onto the road. The page does not show Kimmi lifting the cart.
   basis: explicit
   evidence:
   - excerpt: By midafternoon they came upon a pony cart with one wheel down in the ditch.
     basis: explicit
-  - excerpt: “There’s a culvert under us,” he said.
+  - excerpt: “Garrick, take his head. Brenna, get her up on the bank. Torven, have a look around the bend.”
     basis: explicit
-  - excerpt: She set her palms under the bed of the cart and took the weight.
+  - excerpt: Kaelin set his shoulder to the high side while Garrick took the pony forward a step, then another.
     basis: explicit
   - excerpt: The wheel came up onto the road with the wet sucking sound of a boot pulled free.
     basis: explicit
@@ -110,7 +102,7 @@ events:
   - excerpt: A tuft of coarse dark hair hung from a thorn at the height of Kimmi’s stirrup.
     basis: explicit
 - id: trough-rest
-  summary: They halt at a stone watering trough. Kimmi gives half an hour. Torven watches from a rise. Brenna finds a folded saddlecloth. Garrick moves the saddles and takes bread to Torven.
+  summary: They halt at a stone watering trough. Kimmi gives half an hour. Torven watches from a rise. Brenna finds a wet saddlecloth. Garrick moves the saddles and takes bread to Torven.
   basis: explicit
   evidence:
   - excerpt: They rode on as far as a stone watering trough fed by a spring.
@@ -176,28 +168,9 @@ worldstate_changes:
     basis: explicit
   - excerpt: Her brother worked at the mine.
     basis: explicit
-- id: kimmi-borrowed-kit-ended
-  subject: domain/anvernish/world/bios/kimmi
-  dimension: possessions
-  key: borrowed-kit
-  before: Kimmi is carrying another soldier's large shield and a heavy pack, identified on the page as the big lad's kit.
-  fact: Kimmi is carrying her own shield on the road. The page does not show the big lad's kit. The borrowed-kit condition ends. The pack named on this page is ordinary expedition equipment.
-  effect: end
-  duration: immediate
-  presence: absent
-  confidence: inferred
-  stance: fact
-  sources:
-  - domain/anvernish/book1/scenes/140-road-to-stonehollow
-  reused_identity: true
-  evidence:
-  - excerpt: Out beyond the gate, her shield began to knock against her saddle.
-    basis: explicit
-  - excerpt: Garrick drew alongside and took the shield by its rim.
-    basis: explicit
 immediate_continuity:
 - id: halted-at-trough
-  summary: The party is halted at the stone trough. Kimmi has given half an hour. Torven is on the rise. The horses have been unsaddled or are being rested.
+  summary: The party is halted at the stone trough. Kimmi has given half an hour. Torven is on the rise. The horses are being rested.
   duration: immediate
   subject: domain/anvernish/world/bios/kimmi
   evidence:
@@ -265,10 +238,12 @@ character_knowledge:
     basis: inferred
 reader_revelations:
 - id: garrick-and-torven-named
-  statement: The reader is given Garrick’s and Torven’s names. Garrick is the fair-haired soldier who reties the shield. Torven reads the tracks and later watches from the rise.
+  statement: The reader is given Garrick’s and Torven’s names. Garrick is the fair-haired soldier Kimmi sends to the pony’s head. Torven reads the tracks and later watches from the rise.
   basis: explicit
   evidence:
-  - excerpt: “Garrick,” she said. “Did you tie this?”
+  - excerpt: “Garrick, take his head. Brenna, get her up on the bank. Torven, have a look around the bend.”
+    basis: explicit
+  - excerpt: His fair hair was flattened on one side.
     basis: explicit
   - excerpt: Torven drew his horse up at a seep in the road.
     basis: explicit
@@ -291,10 +266,10 @@ reader_revelations:
   - excerpt: “See the small ones?”
     basis: explicit
 - id: kingdom-beyond-highmere
-  statement: The reader sees farms, a ferry, flood salvage, pigs under oaks, a sawpit, and an old paved road beyond Highmere.
+  statement: The reader sees farms, a ferry, flood salvage, pigs under oaks, a sawpit, and old paving beyond Highmere.
   basis: explicit
   evidence:
-  - excerpt: On the north bank, women in rolled sleeves were picking through what the river had left in the willows.
+  - excerpt: On the north bank, women in rolled sleeves were picking through what the flood had left in the willows.
     basis: explicit
   - excerpt: At a sawpit a man rose out of the ground, white to the eyebrows with dust
     basis: explicit
@@ -352,18 +327,18 @@ reconciliations:
 - subject: domain/anvernish/world/bios/kimmi
   dimension: possessions
   key: borrowed-kit
-  disposition: ended
-  notes: The page shows Kimmi’s own shield. It does not depict the return of the big lad’s shield. That return is an authorized off-page event and is not treated as observed prose evidence. The pack named here is ordinary expedition equipment.
+  disposition: no_recorded_update
+  notes: The page does not depict the borrowed kit or its return. Omission is not treated as an observed ending.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: possessions
   key: shield
-  disposition: remains
-  notes: Kimmi carries her shield on the road. This is the sound replacement from the tavern.
+  disposition: no_recorded_update
+  notes: The page does not reopen a shield-strap problem and does not depict the shield. The sound replacement from the tavern is not revisited.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: capabilities
   key: physical-strength
   disposition: remains
-  notes: Lifting the cart is consistent with established extraordinary strength.
+  notes: The page does not restage Kimmi’s extraordinary strength. Ordinary Life already established it.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: relationship
   key: kaelin-partnership
@@ -410,7 +385,7 @@ enrichment:
     summary: An unnamed woman traveling south from Stonehollow with a girl, a pony cart, and a hen. She left yesterday and is going to her sister’s.
     basis: explicit
     evidence:
-    - excerpt: Beside it a woman in a floury apron was trying to coax it forward.
+    - excerpt: A woman in a floury apron was trying to coax the pony forward.
       basis: explicit
     - excerpt: “Are you for Stonehollow?”
       basis: explicit
@@ -418,7 +393,7 @@ enrichment:
     summary: An unnamed girl traveling with the woman. She went back for the hen and later talks Brenna through holding it.
     basis: explicit
     evidence:
-    - excerpt: A girl sat on the high side of the cart clutching a basket with a shawl tied over the mouth.
+    - excerpt: A girl sat on the high side clutching a basket with a shawl tied over the mouth.
       basis: explicit
     - excerpt: Then the girl asked if she could go back in for the hen and I let her.
       basis: explicit
@@ -441,15 +416,15 @@ enrichment:
     - excerpt: My girl’s got four and swears she can’t play with four.
       basis: explicit
   - id: garrick-fair-haired-not-kaelin
-    summary: Garrick is fair-haired and is the soldier who reties Kimmi’s shield. He is not Kaelin.
+    summary: Garrick is fair-haired. He is not Kaelin.
     subject: domain/anvernish/world/bios/garrick
     basis: explicit
     evidence:
-    - excerpt: “Garrick,” she said. “Did you tie this?”
+    - excerpt: “Garrick, take his head. Brenna, get her up on the bank. Torven, have a look around the bend.”
       basis: explicit
-    - excerpt: His fair hair was still flattened on one side from whatever he’d been leaning against in the tavern.
+    - excerpt: His fair hair was flattened on one side.
       basis: explicit
   proposed_canon: []
-notes: Observation of promoted road prose-v6. Prior outside-tavern state is authoritative. Kimmi carries her shield. Borrowed-kit ends without treating the off-page shield return as depicted evidence. The pack is ordinary expedition equipment. The party is halted on the road toward Stonehollow. They have heard a civilian account of an uneasy yard, a sound the woman did not see, and a brother who did not come. They do not know that children are trapped. Kimmi watches Kaelin at the apple rest; romantic feelings are not named or resolved. The traveling patrol is distinct from remaining Highmere Watch personnel. No enrichment is accepted.
+notes: Approved observation of the promoted compressed road page. The shield-strap problem and the cart lift are gone. Garrick is named at the cart and identified as fair-haired. The woman’s testimony, hedge signs, and apple rest remain. Borrowed-kit is not ended from omission. No enrichment is accepted.
+revision: 4
 freshness: current
-revision: 3

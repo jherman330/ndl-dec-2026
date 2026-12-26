@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/165-observe-scene-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  - domain/anvernish/book1/scenes/150-stonehollow-approach/prose/prose
+  - domain/anvernish/book1/observations/140-road-to-stonehollow
+outputs:
+  - domain/anvernish/book1/observations/150-stonehollow-approach
+  - domain/anvernish/book1/worldstate/150-stonehollow-approach
+prompt: >-
+  Continuity refresh after the compressed road observation. Approach prose was
+  not changed. Prior road state no longer ends borrowed-kit. This page shows
+  Kimmi's own shield and an ordinary pack, so borrowed-kit ends here. Accepted
+  enrichment is preserved.
+next_action: Approve the refreshed approach observation, then refresh stale context selections.

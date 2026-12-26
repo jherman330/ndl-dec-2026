@@ -1,4 +1,4 @@
-input_hash: fbe7e4107f5d12fc0e8605501c59cd3690600800852c8f33e94b21201220319c
+input_hash: 5b82346e03a1d83601abb34cf5ee954a69e9ad0d2235332635d936535779cd9b
 inventory_includes: []
 requested_sources: []
 selected:
@@ -694,7 +694,7 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this investigation does not need.
-notes: Hash refreshed after approved shield and testimony promotions. Selected sources unchanged. Borrowed-kit ended on the road. The Watch organization remains distinct from the traveling patrol. The last-known remaining Highmere Watch location is the tavern gathering. Hash refreshed after childhood prose-v1 promotion. Selected sources unchanged. Hash refreshed after childhood prose-v3 promotion and observation approval. Selected sources unchanged.
+notes: Hash refreshed after approved shield and testimony promotions. Selected sources unchanged. Borrowed-kit ends on the Stonehollow approach. The Watch organization remains distinct from the traveling patrol. The last-known remaining Highmere Watch location is the tavern gathering. Hash refreshed after childhood prose-v1 promotion. Selected sources unchanged. Hash refreshed after childhood prose-v3 promotion and observation approval. Selected sources unchanged. Hash refreshed after compressed road prose-v9 promotion and observation approval. Selected sources unchanged.
 scene_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
 work: domain/anvernish/book1/work
 type: context-selection

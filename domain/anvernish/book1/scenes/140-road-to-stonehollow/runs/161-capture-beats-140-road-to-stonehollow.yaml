@@ -1,0 +1,17 @@
+id: domain/anvernish/book1/runs/161-capture-beats-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+outputs:
+  - domain/anvernish/book1/beats/140-road-to-stonehollow
+prompt: >-
+  Author asked to remove the shield-strap problem and the cart strength
+  demonstration, compress travel and logistics, and preserve the knucklebone,
+  tracks, woman's testimony, stocking and hen, broken hedge, and apple.
+  Beats now name Garrick naturally at the cart, keep the progressive concern,
+  and forbid restaging Kimmi's strength or cart mechanics.
+next_action: Refresh context selection if stale, then revise prose as a candidate. Do not promote until the author asks.

@@ -1,0 +1,21 @@
+id: domain/anvernish/book1/runs/162-revise-prose-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/prose
+outputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/revisions/prose-v8
+prompt: >-
+  Author asked for a controlled structural revision of the road scene. Baseline
+  was canonical prose hash
+  edb8c36561f832888f203089a83b805c4341dc85b4859d4637fe3281fa349bc0, 1849 words.
+  Intervention was passage restructuring and compression: remove the shield-strap
+  problem and the cart strength demonstration, compress travel and logistics,
+  and preserve the knucklebone, tracks, woman's testimony, stocking and hen,
+  broken hedge, and apple. Candidate stored. Promotion was not authorized.
+  Canonical prose was left unchanged.
+next_action: Author review of the road candidate. Do not promote until the author asks.

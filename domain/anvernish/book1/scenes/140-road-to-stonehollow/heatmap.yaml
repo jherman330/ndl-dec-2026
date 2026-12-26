@@ -8,14 +8,14 @@ status: draft
 
 scores:
   - dimension: pacing
-    value: 5
-    rationale: Purposeful travel with room for interaction.
+    value: 6
+    rationale: Tighter travel. Keep interaction and inhabited texture without redundant demonstrations.
     locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
     confidence: high
 
   - dimension: action_intensity
     value: 2
-    rationale: Physical activity without a required combat encounter.
+    rationale: Ordinary travel and a stuck cart, without a strength display or combat.
     locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
     confidence: high
 
@@ -44,8 +44,8 @@ scores:
     confidence: high
 
   - dimension: worldbuilding
-    value: 8
-    rationale: Reveal the inhabited kingdom through travel.
+    value: 7
+    rationale: Keep inhabited travel texture while compressing ferry, countryside, and routine logistics.
     locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
     confidence: high
 
@@ -68,8 +68,8 @@ scores:
     confidence: high
 
   - dimension: narrative_progression
-    value: 5
-    rationale: Physical progress toward Stonehollow and cast establishment.
+    value: 6
+    rationale: Faster progress toward Stonehollow, with cast establishment and rising concern.
     locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
     confidence: high
 

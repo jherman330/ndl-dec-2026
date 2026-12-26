@@ -29,6 +29,18 @@ literary_intent: >
   moment of familiarity that provides a natural transition
   into the existing youth flashback.
 
+  The scene is a journey, not a sequence of character
+  demonstrations. Ordinary Life has already shown Kimmi's
+  extraordinary strength. This road scene should not
+  restage that strength. The shield was properly secured
+  at departure. Do not reopen a shield-strap problem.
+  Compress travel, ferry, countryside, the stranded-cart
+  circumstances, and routine horse care. Keep enough
+  inhabited texture that the journey is not a dry summary.
+  Preserve the progressive escalation of concern: tracks,
+  then the woman's incomplete account, then the broken
+  hedge and coarse hair.
+
 reader_learning:
   - Garrick, Brenna, and Torven are distinct individuals
     with established relationships within the Watch.
@@ -45,6 +57,8 @@ reader_learning:
   - A woman from Stonehollow left because the settlement
     felt wrong. Her brother did not meet her. She cannot
     say the settlement has fallen.
+  - After the woman's account, further signs on the road
+    make the reports harder to treat as ordinary.
   - The closeness between Kimmi and Kaelin is adult and
     unremarked. Attraction is present in their ordinary
     familiarity. It is not a resolved romance.
@@ -76,16 +90,17 @@ beats_id: domain/anvernish/book1/beats/140-road-to-stonehollow
 
 summary: >
   Kimmi, Kaelin, Garrick, Brenna, and Torven travel from
-  Highmere toward Stonehollow. Through the journey,
-  conversation, practical military duties, and encounters
-  with the surrounding landscape, the reader becomes
-  acquainted with the party and the wider kingdom.
-  Tracks begin to unsettle the reports. A woman from
-  Stonehollow brings personal concern without a disaster
-  briefing. During a necessary rest, a quiet moment of
-  adult familiarity between Kimmi and Kaelin. The childhood
-  memory has already been read. This rest leads into the
-  existing youth flashback.
+  Highmere toward Stonehollow. Through compressed but
+  inhabited travel, conversation, and encounters with
+  ordinary people, the reader becomes acquainted with
+  the party and the wider kingdom. Tracks begin to
+  unsettle the reports. A woman from Stonehollow brings
+  personal concern without a disaster briefing. A broken
+  hedge and coarse hair keep that concern alive. During
+  a necessary rest, a quiet moment of adult familiarity
+  between Kimmi and Kaelin. The childhood memory has
+  already been read. This rest leads into the existing
+  youth flashback.
 
 transition: >
   Transition into the existing 145-youth-flashback
@@ -94,13 +109,20 @@ transition: >
   youth prose without modification. Do not narrate
   the youth events within this scene. The childhood
   memory is already read before this road scene.
+  The existing approach scene continues from the
+  shared apple.
 
 author_requirements:
   - Preserve the existing 130-childhood prose without modification.
   - Preserve the existing 145-youth-flashback prose without modification.
+  - Preserve the existing 150-stonehollow-approach opening, which continues the shared apple.
   - The childhood scene is already read before this road scene.
   - The youth flashback follows this scene's closing rest.
   - Do not narrate the youth events inside this scene.
+  - Preserve the closing apple passage verbatim.
+  - Do not restage Kimmi's extraordinary strength. Ordinary Life already established it.
+  - Do not reopen a shield-strap problem. The shield was properly secured at departure.
+  - Name Garrick and Torven naturally. Outside the tavern left those names withheld.
 
 cast:
   appearing:

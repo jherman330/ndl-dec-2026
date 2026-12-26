@@ -37,3 +37,17 @@ changes:
   sources:
   - domain/anvernish/book1/scenes/150-stonehollow-approach
   status: approved
+- id: kimmi-borrowed-kit-ended
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: borrowed-kit
+  before: Kimmi is carrying another soldier's large shield and a heavy pack, identified on the page as the big lad's kit.
+  fact: Kimmi is carrying her own shield and an ordinary expedition pack. The page does not show the big lad's kit. The borrowed-kit condition ends.
+  presence: absent
+  effect: end
+  duration: immediate
+  confidence: inferred
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  status: approved
