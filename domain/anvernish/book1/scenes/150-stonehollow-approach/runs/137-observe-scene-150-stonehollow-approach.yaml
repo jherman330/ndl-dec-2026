@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/137-observe-scene-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  - domain/anvernish/book1/scenes/150-stonehollow-approach/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/150-stonehollow-approach
+  - domain/anvernish/book1/worldstate/150-stonehollow-approach
+prompt: Observation of promoted approach prose-v1. Prior road state is authoritative. Kimmi carries her shield. Borrowed-kit remains ended. The pack is ordinary expedition equipment. Accepted enrichment is preserved. The traveling patrol is distinguished from remaining Highmere Watch personnel.
+next_action: Observation approved after author authorization of the accepted shield lifecycle.

@@ -1,0 +1,17 @@
+id: domain/anvernish/book1/runs/135-revise-prose-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/revisions/prose-v10
+outputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/prose
+prompt: >-
+  Author approved panther prose-v10. Promoted that named candidate. Previous
+  canonical body was archived as prose-v11. The sound shield is identified as
+  taken at the tavern. Combat, viewpoint, and the rest of the page were left
+  unchanged. Promotion did not itself approve the prose.
+next_action: Approve the promoted panther prose, then observe and approve the observation.

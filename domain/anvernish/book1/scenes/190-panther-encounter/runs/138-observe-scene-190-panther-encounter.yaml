@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/138-observe-scene-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/190-panther-encounter
+  - domain/anvernish/book1/worldstate/190-panther-encounter
+prompt: Observation of promoted panther prose-v10. Prior hunt state is authoritative. Kimmi buckles the sound shield taken at the tavern. Borrowed-kit remains ended. Brenna's death, Kaelin's unguarded anguish as a journey milestone, and the individual Elderwood panther's death were accepted. Sylvan visible appearance was rejected as redundant with the established biography. The unnamed watchman remains unaccepted. Species characteristics and abnormal-behavior cause were not modified.
+next_action: Observation approved after author enrichment decisions. Do not begin another editorial pass.

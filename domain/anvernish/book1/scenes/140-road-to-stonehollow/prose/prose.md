@@ -1,6 +1,6 @@
 A miller was coming into Highmere as they rode out. His cart had a lantern hung from the axle and there was flour on the black dog trotting underneath it. The gatekeeper made him pull in against the wall to let the horses pass. Kimmi thanked him as she went by. The miller raised a hand without opening his eyes.
 
-Out beyond the gate, the big lad’s shield began to knock against her saddle.
+Out beyond the gate, her shield began to knock against her saddle.
 
 “Garrick,” she said. “Did you tie this?”
 
@@ -100,7 +100,7 @@ Kimmi waited a little before she asked, “When did you leave?”
 
 “Why did you go?”
 
-“The yards didn’t feel right. Deer had been standing in them at first light, not grazing. Folk were talking.” She looked at the girl, then back at Kimmi. “I heard something in the yard while I was getting breakfast. I was standing there with the kettle in my hand. I put it back on the hook before I went for her.” The woman looked down at her apron. “Still had this on when we got to the gate. I didn’t see what it was. I didn’t wait to find out.”
+“The yards didn’t feel right. There were deer in the yards when folk got up. Just standing there. Wouldn’t even graze. Folk were talking.” She looked at the girl, then back at Kimmi. “I heard something in the yard while I was getting breakfast. I was standing there with the kettle in my hand. I put it back on the hook before I went for her.” The woman looked down at her apron. “Still had this on when we got to the gate. I didn’t see what it was. I didn’t wait to find out.”
 
 “Was the road out clear?”
 

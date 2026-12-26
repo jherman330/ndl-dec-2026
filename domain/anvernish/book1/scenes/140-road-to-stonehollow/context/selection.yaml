@@ -709,7 +709,7 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - Approved outside-tavern observation records the Stonehollow departure. The woman from Stonehollow may raise concern. She must not establish missing people, a fallen settlement, or trapped children.
-notes: Hash refreshed after accepted Act One mechanical promotions and observation reconciliation. Selected sources unchanged. Shield and testimony candidates remain unpromoted.
+notes: Hash refreshed after approved shield and testimony promotions. Selected sources unchanged. Borrowed-kit ended on the road. The Watch organization remains distinct from the traveling patrol. The last-known remaining Highmere Watch location is the tavern gathering.
 scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
 work: domain/anvernish/book1/work
 type: context-selection

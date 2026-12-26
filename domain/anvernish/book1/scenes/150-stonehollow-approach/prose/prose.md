@@ -6,7 +6,7 @@ Kaelin turned the apple until he found a strip of red neither of them had bitten
 
 She took one last bite and handed him the core. He ate what she’d missed. For a little while neither of them made any effort to get up. The horses pulled at the grass, and somewhere behind them Brenna shook crumbs out of a cloth. When Kimmi leaned forward for her gloves, she felt the wind where Kaelin’s shoulder had been.
 
-Garrick had the big shield braced on his boot, threading its strap clear of the pack ties. Kimmi took the pack from him and lifted it onto the saddle with one hand. Her mare turned her head to watch.
+Garrick had her shield braced on his boot, threading its strap clear of the pack ties. Kimmi took the pack from him and lifted it onto the saddle with one hand. Her mare turned her head to watch.
 
 “Go on,” Kimmi told her. “You make it look hard and I’ll give you another handful of oats.”
 
@@ -76,7 +76,7 @@ The road narrowed again beyond the wagon. The trees came close enough to brush a
 
 “Shields out,” she said. “Garrick, ride with Torven at the back. Brenna, leave a little room between us. If someone comes down the road, give them a way through and hear what they have to say.”
 
-Garrick was already freeing his shield. Brenna slipped the loop from her spearhead and tucked it away instead of dropping it in the road. Kimmi worked her arm through the broad straps of the borrowed shield. The weight settled against her knee.
+Garrick was already freeing his shield. Brenna slipped the loop from her spearhead and tucked it away instead of dropping it in the road. Kimmi worked her arm through the broad straps of her shield. The weight settled against her knee.
 
 “Left side’s firmer,” Kaelin said, looking at the wash along the inside of the bend.
 

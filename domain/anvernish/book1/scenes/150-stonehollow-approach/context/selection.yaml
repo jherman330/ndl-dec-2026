@@ -1,4 +1,4 @@
-input_hash: cc58f55d655ba799685be788d08a1a1b12e43784fb826e77a6ee216a6e870854
+input_hash: d3a2f231366b4c697181c397c7b49e250bc9334bf8504d5b937890c4fa54a93d
 inventory_includes: []
 requested_sources: []
 selected:
@@ -814,7 +814,7 @@ temporal_limitations:
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this approach does not need.
 - 'Approved road observation is authoritative continuity. Approach prose still fits the woman as a personal stake: Kimmi looks for a man walking alone and does not know how she would recognize him.'
-notes: Refreshed after presentation-order reconciliation. Approach returns after the youth flashback at the shared apple.
+notes: Hash refreshed after approved shield and testimony promotions. Selected sources unchanged. Borrowed-kit ended on the road. The Watch organization remains distinct from the traveling patrol. The last-known remaining Highmere Watch location is the tavern gathering.
 scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
 work: domain/anvernish/book1/work
 type: context-selection

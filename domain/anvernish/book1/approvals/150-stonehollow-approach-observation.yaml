@@ -2,12 +2,12 @@ id: domain/anvernish/book1/approvals/150-stonehollow-approach-observation
 type: approval
 work: domain/anvernish/book1/work
 reviewer: author
-decided_at: '2026-12-26T01:42:40+00:00'
+decided_at: '2026-12-26T03:18:09+00:00'
 decision: approved
 artifact_ids:
 - domain/anvernish/book1/observations/150-stonehollow-approach
 - domain/anvernish/book1/worldstate/150-stonehollow-approach
 hashes:
-  prose: 7c6d4e9fd9194de63308c7f16a94aee839348075782874b6765c0a56c0294e71
-  observation: b9665f202638d15f75c81b8b3004d90dd9ceb7ce0f1a4ce7868a460743b9d5d5
-notes: Author continuity reconciliation of the approach observation after the promoted road testimony. Approach prose unchanged.
+  prose: 5408a3d28a85f171fd9a7b5cd84bc428b710764554fbc90eaf83eb12f1227a67
+  observation: 6ea359b5d7b395b0935af1c528506e5735f7c262313dc633adfbf2ef522b4138
+notes: Observation approved for domain/anvernish/book1/scenes/150-stonehollow-approach. Derived worldstate follows this observation and was not approved independently.

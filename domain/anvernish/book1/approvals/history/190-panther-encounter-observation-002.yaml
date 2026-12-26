@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/approvals/history/190-panther-encounter-observation-002
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-26T03:01:22+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/observations/190-panther-encounter
+- domain/anvernish/book1/worldstate/190-panther-encounter
+hashes:
+  prose: b01d76343b8f319f6976cfbd5881155da7ef95696691e3aa870a5faab665f77f
+  observation: 46ab930ad9d8b1e7c15bda1a7f28ff2fb65a3ebe8a2e2accd28028f2f5b34970
+notes: Observation approved for domain/anvernish/book1/scenes/190-panther-encounter. Derived worldstate follows this observation and was not approved independently.
+historical: true
+revision: 2

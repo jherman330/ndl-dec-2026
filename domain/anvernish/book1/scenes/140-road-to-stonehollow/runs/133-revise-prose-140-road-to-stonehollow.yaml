@@ -1,0 +1,17 @@
+id: domain/anvernish/book1/runs/133-revise-prose-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/revisions/prose-v6
+outputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/prose
+prompt: >-
+  Author approved road prose-v6. Promoted that named candidate. Previous
+  canonical body was archived as prose-v7. Kimmi carries her shield. The woman's
+  deer account uses the approved spoken wording. Promotion did not itself
+  approve the prose.
+next_action: Approve the promoted road prose, then observe and approve the observation.

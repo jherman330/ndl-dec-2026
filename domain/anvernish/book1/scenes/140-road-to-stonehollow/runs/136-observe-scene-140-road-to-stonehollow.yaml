@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/136-observe-scene-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/140-road-to-stonehollow
+  - domain/anvernish/book1/worldstate/140-road-to-stonehollow
+prompt: Observation of promoted road prose-v6. Prior outside-tavern state is authoritative. Kimmi carries her shield. Borrowed-kit ends without treating the off-page shield return as depicted evidence. The pack is ordinary expedition equipment. The traveling patrol is distinguished from remaining Highmere Watch personnel.
+next_action: Observation approved after author authorization of the accepted shield and testimony lifecycle.

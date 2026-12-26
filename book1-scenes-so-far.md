@@ -1,7 +1,7 @@
 # Anvernish — Book One
 
 Scenes written so far. One current canonical text per scene.
-The Watch Tavern, Outside the Tavern, The Road to Stonehollow, Stonehollow Mine Encounter, and Panther Encounter use the promoted canonical pages. Shield and testimony candidates remain unpromoted.
+All Act One scenes use the promoted canonical pages.
 Reading order is Cold Open through Panther Encounter as assembled below.
 
 ## Cold Open
@@ -394,7 +394,7 @@ The gate opened again. A watchman came in carrying a boy neither of them knew. T
 
 A miller was coming into Highmere as they rode out. His cart had a lantern hung from the axle and there was flour on the black dog trotting underneath it. The gatekeeper made him pull in against the wall to let the horses pass. Kimmi thanked him as she went by. The miller raised a hand without opening his eyes.
 
-Out beyond the gate, the big lad’s shield began to knock against her saddle.
+Out beyond the gate, her shield began to knock against her saddle.
 
 “Garrick,” she said. “Did you tie this?”
 
@@ -494,7 +494,7 @@ Kimmi waited a little before she asked, “When did you leave?”
 
 “Why did you go?”
 
-“The yards didn’t feel right. Deer had been standing in them at first light, not grazing. Folk were talking.” She looked at the girl, then back at Kimmi. “I heard something in the yard while I was getting breakfast. I was standing there with the kettle in my hand. I put it back on the hook before I went for her.” The woman looked down at her apron. “Still had this on when we got to the gate. I didn’t see what it was. I didn’t wait to find out.”
+“The yards didn’t feel right. There were deer in the yards when folk got up. Just standing there. Wouldn’t even graze. Folk were talking.” She looked at the girl, then back at Kimmi. “I heard something in the yard while I was getting breakfast. I was standing there with the kettle in my hand. I put it back on the hook before I went for her.” The woman looked down at her apron. “Still had this on when we got to the gate. I didn’t see what it was. I didn’t wait to find out.”
 
 “Was the road out clear?”
 
@@ -692,7 +692,7 @@ Kaelin turned the apple until he found a strip of red neither of them had bitten
 
 She took one last bite and handed him the core. He ate what she’d missed. For a little while neither of them made any effort to get up. The horses pulled at the grass, and somewhere behind them Brenna shook crumbs out of a cloth. When Kimmi leaned forward for her gloves, she felt the wind where Kaelin’s shoulder had been.
 
-Garrick had the big shield braced on his boot, threading its strap clear of the pack ties. Kimmi took the pack from him and lifted it onto the saddle with one hand. Her mare turned her head to watch.
+Garrick had her shield braced on his boot, threading its strap clear of the pack ties. Kimmi took the pack from him and lifted it onto the saddle with one hand. Her mare turned her head to watch.
 
 “Go on,” Kimmi told her. “You make it look hard and I’ll give you another handful of oats.”
 
@@ -762,7 +762,7 @@ The road narrowed again beyond the wagon. The trees came close enough to brush a
 
 “Shields out,” she said. “Garrick, ride with Torven at the back. Brenna, leave a little room between us. If someone comes down the road, give them a way through and hear what they have to say.”
 
-Garrick was already freeing his shield. Brenna slipped the loop from her spearhead and tucked it away instead of dropping it in the road. Kimmi worked her arm through the broad straps of the borrowed shield. The weight settled against her knee.
+Garrick was already freeing his shield. Brenna slipped the loop from her spearhead and tucked it away instead of dropping it in the road. Kimmi worked her arm through the broad straps of her shield. The weight settled against her knee.
 
 “Left side’s firmer,” Kaelin said, looking at the wash along the inside of the bend.
 
@@ -1224,7 +1224,7 @@ Outside, behind the storehouse, Kaelin was already up. The counted breathing was
 
 Kimmi studied him a moment longer than command required, then nodded. Whatever the night had done, it had done enough. She did not ask how.
 
-They ate standing. Torven counted kit with the same sour patience he used on weather. His spearhead still carried the nick. Brenna's spear had been cleaned, though a ghost of grit remained in the socket. Garrick's shield rim showed the white scrape of plates. Kimmi buckled on the sound shield she had taken after the mine, the one with the good strap, and felt its weight settle where it belonged. The dagger rode at her hip. The empty place at the other side was a fact she had already finished arguing with.
+They ate standing. Torven counted kit with the same sour patience he used on weather. His spearhead still carried the nick. Brenna's spear had been cleaned, though a ghost of grit remained in the socket. Garrick's shield rim showed the white scrape of plates. Kimmi buckled on the sound shield she had taken at the tavern, the one with the good strap, and felt its weight settle where it belonged. The dagger rode at her hip. The empty place at the other side was a fact she had already finished arguing with.
 
 A Stonehollow watchman met them by the scales, a square man with mill-dust in the seams of his coat. He held out a plain sword in a worn scabbard, Watch issue, nothing fine.
 

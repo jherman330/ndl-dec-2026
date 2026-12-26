@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/approvals/history/140-road-to-stonehollow-observation-002
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-26T01:40:58+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/observations/140-road-to-stonehollow
+- domain/anvernish/book1/worldstate/140-road-to-stonehollow
+hashes:
+  prose: 224b50efbdc8e30cb952fdc343c25b8c8afea61155c7b21a50b14b097daea799
+  observation: 7a31eac3a1bce39705c1fa9ebfaa94b54687631a7552b3b19cb3a0106b7275ce
+notes: Author approved the road observation of promoted prose-v3.
+historical: true
+revision: 2

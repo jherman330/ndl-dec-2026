@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
 status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/prose.md
-prose_hash: 224b50efbdc8e30cb952fdc343c25b8c8afea61155c7b21a50b14b097daea799
+prose_hash: edb8c36561f832888f203089a83b805c4341dc85b4859d4637fe3281fa349bc0
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -22,7 +22,7 @@ events:
   - excerpt: The gatekeeper made him pull in against the wall to let the horses pass.
     basis: explicit
 - id: garrick-named-and-shield
-  summary: Kimmi names Garrick when the big lad’s shield knocks against her saddle. Garrick reties the strap. He is fair-haired and is not Kaelin.
+  summary: Kimmi names Garrick when her shield knocks against her saddle. Garrick reties the strap. He is fair-haired and is not Kaelin.
   basis: explicit
   evidence:
   - excerpt: “Garrick,” she said. “Did you tie this?”
@@ -76,12 +76,12 @@ events:
   - excerpt: The wheel came up onto the road with the wet sucking sound of a boot pulled free.
     basis: explicit
 - id: stonehollow-testimony
-  summary: The woman says she came from Stonehollow yesterday. The yards did not feel right. Deer had been standing in them at first light, not grazing. She heard something in the yard at breakfast and did not see what it was. Her brother works at the mine and did not meet her at the lower gate. She asks them to tell him she has gone on to her sister’s.
+  summary: The woman says she came from Stonehollow yesterday. The yards did not feel right. There were deer in the yards when folk got up, just standing and not grazing. She heard something in the yard at breakfast and did not see what it was. Her brother works at the mine and did not meet her at the lower gate. She asks them to tell him she has gone on to her sister’s.
   basis: explicit
   evidence:
   - excerpt: “Are you for Stonehollow?”
     basis: explicit
-  - excerpt: The yards didn’t feel right. Deer had been standing in them at first light, not grazing.
+  - excerpt: The yards didn’t feel right. There were deer in the yards when folk got up. Just standing there. Wouldn’t even graze.
     basis: explicit
   - excerpt: I heard something in the yard while I was getting breakfast.
     basis: explicit
@@ -176,6 +176,25 @@ worldstate_changes:
     basis: explicit
   - excerpt: Her brother worked at the mine.
     basis: explicit
+- id: kimmi-borrowed-kit-ended
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: borrowed-kit
+  before: Kimmi is carrying another soldier's large shield and a heavy pack, identified on the page as the big lad's kit.
+  fact: Kimmi is carrying her own shield on the road. The page does not show the big lad's kit. The borrowed-kit condition ends. The pack named on this page is ordinary expedition equipment.
+  effect: end
+  duration: immediate
+  presence: absent
+  confidence: inferred
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  reused_identity: true
+  evidence:
+  - excerpt: Out beyond the gate, her shield began to knock against her saddle.
+    basis: explicit
+  - excerpt: Garrick drew alongside and took the shield by its rim.
+    basis: explicit
 immediate_continuity:
 - id: halted-at-trough
   summary: The party is halted at the stone trough. Kimmi has given half an hour. Torven is on the rise. The horses have been unsaddled or are being rested.
@@ -205,13 +224,13 @@ immediate_continuity:
     basis: explicit
 new_facts:
 - id: stonehollow-woman-testimony
-  statement: A woman traveling south from Stonehollow left yesterday. The yards did not feel right, and deer had been standing in them at first light, not grazing. She heard something in the yard at breakfast and did not see what it was. Her brother works at the mine and did not meet her at the lower gate.
+  statement: A woman traveling south from Stonehollow left yesterday. The yards did not feel right. There were deer in the yards when folk got up, just standing and not grazing. She heard something in the yard at breakfast and did not see what it was. Her brother works at the mine and did not meet her at the lower gate.
   basis: explicit
   proposed_destination: domain/anvernish/book1/scenes/140-road-to-stonehollow
   evidence:
   - excerpt: “Yesterday. As soon as I could see the road.”
     basis: explicit
-  - excerpt: The yards didn’t feel right. Deer had been standing in them at first light, not grazing.
+  - excerpt: The yards didn’t feel right. There were deer in the yards when folk got up. Just standing there. Wouldn’t even graze.
     basis: explicit
   - excerpt: I heard something in the yard while I was getting breakfast.
     basis: explicit
@@ -222,7 +241,7 @@ new_facts:
 character_knowledge:
 - id: party-heard-stonehollow-woman
   character: domain/anvernish/world/bios/kimmi
-  claim: Kimmi knows the woman came from Stonehollow yesterday, that the yards did not feel right, that deer had been standing at first light, that the woman heard something in the yard at breakfast and did not see what it was, and that the woman’s brother works at the mine and did not meet her.
+  claim: Kimmi knows the woman came from Stonehollow yesterday, that the yards did not feel right, that there were deer in the yards when folk got up, standing and not grazing, that the woman heard something in the yard at breakfast and did not see what it was, and that the woman’s brother works at the mine and did not meet her.
   stance: knowledge
   basis: explicit
   evidence:
@@ -333,13 +352,13 @@ reconciliations:
 - subject: domain/anvernish/world/bios/kimmi
   dimension: possessions
   key: borrowed-kit
-  disposition: remains
-  notes: At departure Kimmi still has the big lad’s shield. Garrick reties the strap. The later page does not say she has put it down.
+  disposition: ended
+  notes: The page shows Kimmi’s own shield. It does not depict the return of the big lad’s shield. That return is an authorized off-page event and is not treated as observed prose evidence. The pack named here is ordinary expedition equipment.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: possessions
   key: shield
-  disposition: no_recorded_update
-  notes: The page names the big lad’s shield. It does not distinguish that shield from the sound shield Kimmi exchanged outside the tavern.
+  disposition: remains
+  notes: Kimmi carries her shield on the road. This is the sound replacement from the tavern.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: capabilities
   key: physical-strength
@@ -373,7 +392,7 @@ reconciliations:
   dimension: location
   key: current
   disposition: no_recorded_update
-  notes: The chosen party has left Highmere. The rest of the watch is not followed.
+  notes: The traveling patrol has left Highmere. The Watch organization remains distinct from that patrol. The last-known remaining Highmere Watch location is the tavern gathering. Later remaining-watch movement is not shown.
 - subject: domain/anvernish/world/world
   dimension: ecology
   key: flight-of-life
@@ -422,7 +441,7 @@ enrichment:
     - excerpt: My girl’s got four and swears she can’t play with four.
       basis: explicit
   - id: garrick-fair-haired-not-kaelin
-    summary: Garrick is fair-haired and is the soldier who reties Kimmi’s borrowed shield. He is not Kaelin.
+    summary: Garrick is fair-haired and is the soldier who reties Kimmi’s shield. He is not Kaelin.
     subject: domain/anvernish/world/bios/garrick
     basis: explicit
     evidence:
@@ -431,6 +450,6 @@ enrichment:
     - excerpt: His fair hair was still flattened on one side from whatever he’d been leaning against in the tavern.
       basis: explicit
   proposed_canon: []
-notes: Observation of promoted road prose-v3. Prior outside-tavern state is authoritative. The party is halted on the road toward Stonehollow. They have heard a civilian account of an uneasy yard, a sound the woman did not see, and a brother who did not come. They do not know that children are trapped. Kimmi watches Kaelin at the apple rest; romantic feelings are not named or resolved. No enrichment is accepted.
+notes: Observation of promoted road prose-v6. Prior outside-tavern state is authoritative. Kimmi carries her shield. Borrowed-kit ends without treating the off-page shield return as depicted evidence. The pack is ordinary expedition equipment. The party is halted on the road toward Stonehollow. They have heard a civilian account of an uneasy yard, a sound the woman did not see, and a brother who did not come. They do not know that children are trapped. Kimmi watches Kaelin at the apple rest; romantic feelings are not named or resolved. The traveling patrol is distinct from remaining Highmere Watch personnel. No enrichment is accepted.
 freshness: current
-revision: 2
+revision: 3

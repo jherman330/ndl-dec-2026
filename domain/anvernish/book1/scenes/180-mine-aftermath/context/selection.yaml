@@ -1,4 +1,4 @@
-input_hash: 42d10a383cffdb74de7d9dca7d81cc8e50d4e587894c0076cd77009510a49fe0
+input_hash: 51f23b6e68366be0d0cfaaeb6165faff53b017539637b18e12a67edf1d5c7456
 inventory_includes:
 - domain/anvernish/world/bios/monsters/cavern-crawler
 requested_sources: []
@@ -789,7 +789,7 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this aftermath does not need.
-notes: Hash refreshed after accepted Act One mechanical promotions and observation reconciliation. Selected sources unchanged. Shield and testimony candidates remain unpromoted.
+notes: Hash refreshed after approved shield and testimony promotions. Selected sources unchanged. Borrowed-kit ended on the road. The Watch organization remains distinct from the traveling patrol. The last-known remaining Highmere Watch location is the tavern gathering.
 scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
 work: domain/anvernish/book1/work
 type: context-selection

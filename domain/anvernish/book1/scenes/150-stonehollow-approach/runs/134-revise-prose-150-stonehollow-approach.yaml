@@ -1,0 +1,16 @@
+id: domain/anvernish/book1/runs/134-revise-prose-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  - domain/anvernish/book1/scenes/150-stonehollow-approach/prose/revisions/prose-v1
+outputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach/prose/prose
+prompt: >-
+  Author approved approach prose-v1. Promoted that named candidate. Previous
+  canonical body was archived as prose-v2. The rest-beat shield and the climb
+  shield are identified as hers. Promotion did not itself approve the prose.
+next_action: Approve the promoted approach prose, then observe and approve the observation.

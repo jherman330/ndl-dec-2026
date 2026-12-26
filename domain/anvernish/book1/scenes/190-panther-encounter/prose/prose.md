@@ -20,7 +20,7 @@ Outside, behind the storehouse, Kaelin was already up. The counted breathing was
 
 Kimmi studied him a moment longer than command required, then nodded. Whatever the night had done, it had done enough. She did not ask how.
 
-They ate standing. Torven counted kit with the same sour patience he used on weather. His spearhead still carried the nick. Brenna's spear had been cleaned, though a ghost of grit remained in the socket. Garrick's shield rim showed the white scrape of plates. Kimmi buckled on the sound shield she had taken after the mine, the one with the good strap, and felt its weight settle where it belonged. The dagger rode at her hip. The empty place at the other side was a fact she had already finished arguing with.
+They ate standing. Torven counted kit with the same sour patience he used on weather. His spearhead still carried the nick. Brenna's spear had been cleaned, though a ghost of grit remained in the socket. Garrick's shield rim showed the white scrape of plates. Kimmi buckled on the sound shield she had taken at the tavern, the one with the good strap, and felt its weight settle where it belonged. The dagger rode at her hip. The empty place at the other side was a fact she had already finished arguing with.
 
 A Stonehollow watchman met them by the scales, a square man with mill-dust in the seams of his coat. He held out a plain sword in a worn scabbard, Watch issue, nothing fine.
 

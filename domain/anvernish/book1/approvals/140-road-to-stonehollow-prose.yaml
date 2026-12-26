@@ -2,10 +2,10 @@ id: domain/anvernish/book1/approvals/140-road-to-stonehollow-prose
 type: approval
 work: domain/anvernish/book1/work
 reviewer: author
-decided_at: '2026-12-26T01:40:57+00:00'
+decided_at: '2026-12-26T03:16:21+00:00'
 decision: approved
 artifact_ids:
 - domain/anvernish/book1/scenes/140-road-to-stonehollow
 hashes:
-  prose: 224b50efbdc8e30cb952fdc343c25b8c8afea61155c7b21a50b14b097daea799
-notes: Author approved promoted road prose-v3.
+  prose: edb8c36561f832888f203089a83b805c4341dc85b4859d4637fe3281fa349bc0
+notes: Prose approved for domain/anvernish/book1/scenes/140-road-to-stonehollow. Scene-card status is unchanged.

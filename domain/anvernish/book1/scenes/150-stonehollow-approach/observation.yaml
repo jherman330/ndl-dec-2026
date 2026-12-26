@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
 status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/150-stonehollow-approach/prose/prose.md
-prose_hash: 7c6d4e9fd9194de63308c7f16a94aee839348075782874b6765c0a56c0294e71
+prose_hash: 5408a3d28a85f171fd9a7b5cd84bc428b710764554fbc90eaf83eb12f1227a67
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -14,7 +14,7 @@ prior_state:
   as_of: domain/anvernish/book1/scenes/140-road-to-stonehollow
 events:
 - id: apple-rest-ends
-  summary: Kimmi and Kaelin finish the shared apple. The party remounts. Kimmi lifts Garrick's pack onto the saddle with one hand.
+  summary: Kimmi and Kaelin finish the shared apple. The party remounts. Kimmi lifts the pack onto the saddle with one hand.
   basis: explicit
   evidence:
   - excerpt: Kaelin turned the apple until he found a strip of red neither of them had bitten.
@@ -87,7 +87,7 @@ events:
     basis: explicit
   - excerpt: “Shields out,” she said. “Garrick, ride with Torven at the back. Brenna, leave a little room between us. If someone comes down the road, give them a way through and hear what they have to say.”
     basis: explicit
-  - excerpt: Kimmi worked her arm through the broad straps of the borrowed shield.
+  - excerpt: Kimmi worked her arm through the broad straps of her shield.
     basis: explicit
 - id: stonehollow-bridge
   summary: The party reaches the stone bridge below Stonehollow's roofs, spoil works, and watchtower. A dinner pail sits on the far parapet. Kimmi draws rein. The settlement's condition is not yet investigated.
@@ -268,13 +268,6 @@ unresolved:
     basis: unresolved
   - excerpt: Kimmi drew rein.
     basis: unresolved
-- id: borrowed-shield-identity
-  question: Garrick holds the big shield at the rest. Later Kimmi takes up a borrowed shield. Whether that borrowed shield is the big lad's shield, the sound shield from the tavern, or another shield is not distinguished.
-  evidence:
-  - excerpt: Garrick had the big shield braced on his boot, threading its strap clear of the pack ties.
-    basis: unresolved
-  - excerpt: Kimmi worked her arm through the broad straps of the borrowed shield.
-    basis: unresolved
 conflicts: []
 reconciliations:
 - subject: domain/anvernish/world/bios/kimmi
@@ -288,18 +281,18 @@ reconciliations:
 - subject: domain/anvernish/world/bios/kimmi
   dimension: possessions
   key: borrowed-kit
-  disposition: uncertain
-  notes: At the rest Garrick holds the big shield and Kimmi takes the pack. Later she uses a borrowed shield. The page does not settle whether she is still carrying the big lad's kit.
+  disposition: remains
+  notes: Borrowed-kit already ended on the road. This page shows her shield. It does not depict a return of the big lad's kit. The pack named here is ordinary expedition equipment.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: possessions
   key: shield
-  disposition: uncertain
-  notes: Kimmi uses a borrowed shield on the last climb. The page does not identify it as the tavern exchange shield or the big lad's shield.
+  disposition: remains
+  notes: Kimmi uses her shield at the rest and on the last climb. This is the sound replacement from the tavern.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: capabilities
   key: physical-strength
   disposition: remains
-  notes: Lifting the pack one-handed is consistent with established extraordinary strength. This is reinforcement, not a new capability.
+  notes: Lifting the pack one-handed is consistent with established extraordinary strength. This is reinforcement, not a new capability. The pack is ordinary expedition equipment.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: relationship
   key: kaelin-partnership
@@ -330,6 +323,11 @@ reconciliations:
   key: watch-captain
   disposition: remains
   notes: Ordering shields out and the halt at the bridge show existing command. This is reinforcement, not a new role.
+- subject: the-watch
+  dimension: location
+  key: current
+  disposition: no_recorded_update
+  notes: The traveling patrol location is recorded on Kimmi and the party. The Watch organization remains distinct from that patrol. The last-known remaining Highmere Watch location is the tavern gathering. This page does not relocate the-watch as if it were the expedition.
 enrichment:
   undeclared_established: []
   new_named: []
@@ -367,6 +365,6 @@ enrichment:
     status: accepted
     true_in: book-present
   proposed_canon: []
-notes: Reconciled after the promoted road observation. Prior road state is authoritative. The approach page is unchanged. The party reaches the Stonehollow bridge after hearing the woman's incomplete testimony. Children are not yet known to be trapped. Accepted enrichment is preserved.
+notes: Observation of promoted approach prose-v1. Prior road state is authoritative. Kimmi carries her shield. Borrowed-kit remains ended. The pack is ordinary expedition equipment. The party reaches the Stonehollow bridge after hearing the woman's incomplete testimony. Children are not yet known to be trapped. The traveling patrol is distinct from remaining Highmere Watch personnel. Accepted enrichment is preserved.
 freshness: current
-revision: 2
+revision: 3

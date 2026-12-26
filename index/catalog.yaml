@@ -211,16 +211,36 @@ artifacts:
   status: null
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/approvals/history/140-road-to-stonehollow-observation-001.yaml
+- id: domain/anvernish/book1/approvals/history/140-road-to-stonehollow-observation-002
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/140-road-to-stonehollow-observation-002.yaml
 - id: domain/anvernish/book1/approvals/history/140-road-to-stonehollow-prose-001
   type: approval
   status: null
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/approvals/history/140-road-to-stonehollow-prose-001.yaml
+- id: domain/anvernish/book1/approvals/history/140-road-to-stonehollow-prose-002
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/140-road-to-stonehollow-prose-002.yaml
 - id: domain/anvernish/book1/approvals/history/150-stonehollow-approach-observation-001
   type: approval
   status: null
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/approvals/history/150-stonehollow-approach-observation-001.yaml
+- id: domain/anvernish/book1/approvals/history/150-stonehollow-approach-observation-002
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/150-stonehollow-approach-observation-002.yaml
+- id: domain/anvernish/book1/approvals/history/150-stonehollow-approach-prose-001
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/150-stonehollow-approach-prose-001.yaml
 - id: domain/anvernish/book1/approvals/history/160-stonehollow-investigation-observation-001
   type: approval
   status: null
@@ -256,11 +276,21 @@ artifacts:
   status: null
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/approvals/history/190-panther-encounter-observation-001.yaml
+- id: domain/anvernish/book1/approvals/history/190-panther-encounter-observation-002
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/190-panther-encounter-observation-002.yaml
 - id: domain/anvernish/book1/approvals/history/190-panther-encounter-prose-001
   type: approval
   status: null
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/approvals/history/190-panther-encounter-prose-001.yaml
+- id: domain/anvernish/book1/approvals/history/190-panther-encounter-prose-002
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/190-panther-encounter-prose-002.yaml
 - id: domain/anvernish/book1/approvals/history/initial-worldstate-001
   type: approval
   status: null
@@ -556,11 +586,21 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/140-road-to-stonehollow/observations/history/001-observation.yaml
+- id: domain/anvernish/book1/observations/history/140-road-to-stonehollow-002
+  type: narrative-observation
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/140-road-to-stonehollow/observations/history/002-observation.yaml
 - id: domain/anvernish/book1/observations/history/150-stonehollow-approach-001
   type: narrative-observation
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/150-stonehollow-approach/observations/history/001-observation.yaml
+- id: domain/anvernish/book1/observations/history/150-stonehollow-approach-002
+  type: narrative-observation
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/150-stonehollow-approach/observations/history/002-observation.yaml
 - id: domain/anvernish/book1/observations/history/170-stonehollow-mine-encounter-001
   type: narrative-observation
   status: superseded
@@ -571,6 +611,11 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/190-panther-encounter/observations/history/001-observation.yaml
+- id: domain/anvernish/book1/observations/history/190-panther-encounter-002
+  type: narrative-observation
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/190-panther-encounter/observations/history/002-observation.yaml
 - id: domain/anvernish/book1/questions/can-the-soldiers-protect-those-still-in-danger
   type: question
   status: draft
@@ -861,6 +906,36 @@ artifacts:
   status: completed
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/190-panther-encounter/runs/132-revise-prose-190-panther-encounter.yaml
+- id: domain/anvernish/book1/runs/133-revise-prose-140-road-to-stonehollow
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/140-road-to-stonehollow/runs/133-revise-prose-140-road-to-stonehollow.yaml
+- id: domain/anvernish/book1/runs/134-revise-prose-150-stonehollow-approach
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/150-stonehollow-approach/runs/134-revise-prose-150-stonehollow-approach.yaml
+- id: domain/anvernish/book1/runs/135-revise-prose-190-panther-encounter
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/190-panther-encounter/runs/135-revise-prose-190-panther-encounter.yaml
+- id: domain/anvernish/book1/runs/136-observe-scene-140-road-to-stonehollow
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/140-road-to-stonehollow/runs/136-observe-scene-140-road-to-stonehollow.yaml
+- id: domain/anvernish/book1/runs/137-observe-scene-150-stonehollow-approach
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/150-stonehollow-approach/runs/137-observe-scene-150-stonehollow-approach.yaml
+- id: domain/anvernish/book1/runs/138-observe-scene-190-panther-encounter
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/190-panther-encounter/runs/138-observe-scene-190-panther-encounter.yaml
 - id: domain/anvernish/book1/runs/14-write-scene-000-cold-open
   type: run
   status: completed
@@ -1686,6 +1761,11 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/140-road-to-stonehollow/context/history/009-selection.yaml
+- id: domain/anvernish/book1/scenes/140-road-to-stonehollow/context/history/010-selection
+  type: context-selection
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/140-road-to-stonehollow/context/history/010-selection.yaml
 - id: domain/anvernish/book1/scenes/140-road-to-stonehollow/context/selection
   type: context-selection
   status: draft
@@ -1781,6 +1861,11 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/150-stonehollow-approach/context/history/012-selection.yaml
+- id: domain/anvernish/book1/scenes/150-stonehollow-approach/context/history/013-selection
+  type: context-selection
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/150-stonehollow-approach/context/history/013-selection.yaml
 - id: domain/anvernish/book1/scenes/150-stonehollow-approach/context/selection
   type: context-selection
   status: draft
@@ -1851,6 +1936,11 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/160-stonehollow-investigation/context/history/012-selection.yaml
+- id: domain/anvernish/book1/scenes/160-stonehollow-investigation/context/history/013-selection
+  type: context-selection
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/160-stonehollow-investigation/context/history/013-selection.yaml
 - id: domain/anvernish/book1/scenes/160-stonehollow-investigation/context/selection
   type: context-selection
   status: draft
@@ -1926,6 +2016,11 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/context/history/013-selection.yaml
+- id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/context/history/014-selection
+  type: context-selection
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/context/history/014-selection.yaml
 - id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/context/selection
   type: context-selection
   status: draft
@@ -1966,6 +2061,11 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/180-mine-aftermath/context/history/006-selection.yaml
+- id: domain/anvernish/book1/scenes/180-mine-aftermath/context/history/007-selection
+  type: context-selection
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/180-mine-aftermath/context/history/007-selection.yaml
 - id: domain/anvernish/book1/scenes/180-mine-aftermath/context/selection
   type: context-selection
   status: draft
@@ -2006,6 +2106,11 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/185-elderwood-hunt/context/history/006-selection.yaml
+- id: domain/anvernish/book1/scenes/185-elderwood-hunt/context/history/007-selection
+  type: context-selection
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/185-elderwood-hunt/context/history/007-selection.yaml
 - id: domain/anvernish/book1/scenes/185-elderwood-hunt/context/selection
   type: context-selection
   status: draft
@@ -2036,6 +2141,11 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/190-panther-encounter/context/history/004-selection.yaml
+- id: domain/anvernish/book1/scenes/190-panther-encounter/context/history/005-selection
+  type: context-selection
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/190-panther-encounter/context/history/005-selection.yaml
 - id: domain/anvernish/book1/scenes/190-panther-encounter/context/selection
   type: context-selection
   status: draft

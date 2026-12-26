@@ -1,4 +1,4 @@
-input_hash: 9105c599f41b0a94e14faac3af1ef27b864f3df63e9136578534ff2324e6b6cd
+input_hash: 41d015dab3de1697de3da3f2e733fe8193f9017fda54304cc6ee9dbb1dc6c36f
 inventory_includes: []
 requested_sources: []
 selected:
@@ -299,7 +299,7 @@ temporal_limitations:
 - The later panther meeting, temple journey, and last battle are future developments. Projection keeps them as later direction only.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. This hunt is separate from the Watch expedition.
-notes: Hash refreshed after Act One presentation-order reconciliation. Kimmi's location continues from approved observations. The Watch location entry still records the Highmere tavern.
+notes: Hash refreshed after approved shield and testimony promotions. Selected sources unchanged. Borrowed-kit ended on the road. The Watch organization remains distinct from the traveling patrol. The last-known remaining Highmere Watch location is the tavern gathering.
 scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
 work: domain/anvernish/book1/work
 type: context-selection

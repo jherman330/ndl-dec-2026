@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/190-panther-encounter
 status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/190-panther-encounter/prose/prose.md
-prose_hash: b01d76343b8f319f6976cfbd5881155da7ef95696691e3aa870a5faab665f77f
+prose_hash: 2e38a7d0f55c549f4010c4b81eea83ea3e96862396a6e0a96687c78aface71ba
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -24,10 +24,10 @@ events:
   - excerpt: They ate standing.
     basis: explicit
 - id: kit-and-replacement-sword
-  summary: Kimmi buckles the sound shield she took after the mine and keeps the dagger. A Stonehollow watchman issues a plain Watch-issue sword. The original mine sword is not restored.
+  summary: Kimmi buckles the sound shield she took at the tavern and keeps the dagger. A Stonehollow watchman issues a plain Watch-issue sword. The original mine sword is not restored.
   basis: explicit
   evidence:
-  - excerpt: Kimmi buckled on the sound shield she had taken after the mine, the one with the good strap, and felt its weight settle where it belonged.
+  - excerpt: Kimmi buckled on the sound shield she had taken at the tavern, the one with the good strap, and felt its weight settle where it belonged.
     basis: explicit
   - excerpt: The dagger rode at her hip. The empty place at the other side was a fact she had already finished arguing with.
     basis: explicit
@@ -213,7 +213,7 @@ worldstate_changes:
   dimension: possessions
   key: shield
   before: Kimmi has exchanged her broken-strap shield for a sound shield. The broken strap hangs over the peg with her former shield.
-  fact: Kimmi buckles the sound shield she took after the mine. In the fight the panther tears that shield from her grip. It spins away across the roots. She does not recover it on the page.
+  fact: Kimmi buckles the sound shield she took at the tavern. In the fight the panther tears that shield from her grip. It spins away across the roots. She does not recover it on the page.
   effect: change
   duration: immediate
   presence: known
@@ -223,7 +223,7 @@ worldstate_changes:
   - domain/anvernish/book1/scenes/190-panther-encounter
   reused_identity: true
   evidence:
-  - excerpt: Kimmi buckled on the sound shield she had taken after the mine, the one with the good strap, and felt its weight settle where it belonged.
+  - excerpt: Kimmi buckled on the sound shield she had taken at the tavern, the one with the good strap, and felt its weight settle where it belonged.
     basis: explicit
   - excerpt: The shield ripped out of her grip and spun away across the roots, striking the fallen trunk with a hollow knock.
     basis: explicit
@@ -553,8 +553,8 @@ reconciliations:
 - subject: domain/anvernish/world/bios/kimmi
   dimension: possessions
   key: borrowed-kit
-  disposition: uncertain
-  notes: Morning kit on this page is the sound shield. The page does not show the big lad's kit. Canonical expedition pages still name the big lad's shield and a borrowed shield, so borrowed-kit is not ended here.
+  disposition: remains
+  notes: Borrowed-kit already ended on the road. This page shows the sound shield taken at the tavern. It does not depict a return of the big lad's kit. The pack is ordinary expedition equipment.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: possessions
   key: shield
@@ -612,7 +612,7 @@ reconciliations:
   dimension: location
   key: current
   disposition: no_recorded_update
-  notes: The traveling patrol location is recorded on Kimmi and the surviving party. The remaining Highmere Watch is not shown. This page does not relocate the-watch as if it were the expedition.
+  notes: The traveling patrol location is recorded on Kimmi and the surviving party. The Watch organization remains distinct from that patrol. The last-known remaining Highmere Watch location is the tavern gathering. This page does not relocate the-watch as if it were the expedition.
 - subject: domain/anvernish/world/world
   dimension: ecology
   key: flight-of-life
@@ -644,10 +644,10 @@ enrichment:
       basis: explicit
     - excerpt: He knelt, set two fingers to her throat, waited, and took them away.
       basis: explicit
-    status: proposed
+    status: accepted
     true_in: book-present
   - id: kaelin-unguarded-anguish
-    summary: After Kimmi falls, Kaelin's reserve breaks. He holds her, weeps, and says her name as if it were the last tool he had.
+    summary: After Kimmi falls, Kaelin's reserve breaks. He holds her, weeps, and says her name as if it were the last tool he had. This is a meaningful emotional journey milestone. It is not a permanent personality change.
     subject: domain/anvernish/world/bios/kaelin
     basis: explicit
     support: establish
@@ -656,7 +656,7 @@ enrichment:
       basis: explicit
     - excerpt: He said her name again, and again, not as a captain's name, not as a partner's, but as if the sound itself were the last tool he had.
       basis: explicit
-    status: proposed
+    status: accepted
     true_in: book-present
   - id: sylvan-visible-appearance
     summary: The arriving woman is towering, dark-haired with silver, green-eyed, and dressed in earth-colored robes. The page does not name her. These visible traits match the established Sylvan biography.
@@ -669,7 +669,7 @@ enrichment:
       basis: explicit
     - excerpt: The robes were earth-colored and clean, which after this morning felt almost indecent.
       basis: explicit
-    status: proposed
+    status: rejected
     true_in: book-present
   proposed_canon:
   - id: elderwood-panther-killed
@@ -681,8 +681,9 @@ enrichment:
       basis: explicit
     - excerpt: The blade took the throat. The panther shuddered, struck once more at empty air, and died against the roots of the tree that had hidden it.
       basis: explicit
-    status: proposed
+    status: accepted
     true_in: book-present
-notes: Observation of promoted panther prose with the Garrick crack correction. Prior hunt state is authoritative. Morning recovery, replacement sword, Brenna's death, and the unresolved magical crisis are recorded from the page. Kimmi's survival and Vitality awakening are not confirmed. Sylvan is not named on the page. Kaelin's interference is refusal, not independent Vitality weaving. The traveling patrol is distinct from remaining Highmere Watch personnel. Borrowed-kit is not ended while canonical expedition pages still show the big lad's shield and a borrowed shield. Enrichment is proposed and not accepted.
+    support: establish
+notes: Observation of promoted panther prose-v10. Prior hunt state is authoritative. Morning recovery, replacement sword, Brenna's death, and the unresolved magical crisis are recorded from the page. Kimmi buckles the sound shield taken at the tavern. Borrowed-kit remains ended. Kimmi's survival and Vitality awakening are not confirmed. Sylvan is not named on the page. Visible appearance matches the established Sylvan biography and does not require a new enrichment. Kaelin's interference is refusal, not independent Vitality weaving. The traveling patrol is distinct from remaining Highmere Watch personnel. Enrichment decisions follow author review.
 freshness: current
-revision: 2
+revision: 3
