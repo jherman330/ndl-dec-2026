@@ -85,6 +85,28 @@ Start with a lightweight skill/workflow investigation using existing artifacts a
 
 P0.5 is deferred until the reader copy is ready, except capturing these findings now. Keep the post-scene delta manifest and other existing engineering priorities intact; coordinate overlapping investigations rather than duplicate mechanisms. No implementation authorization or automatic creative approval is conveyed.
 
+## Independent Literary Skeptic Pass — High, evaluate immediately after Act I reader release
+
+Objective: improve literary quality control for fresh generation and editorial revision without confusing specification compliance with reader experience. Coordinate with the post-scene delta manifest (fictional state control), higher-altitude developmental editing (sequence/act quality), and authoring-context provenance investigations. Keep existing priorities intact; no implementation or further Act I editing authorized by this entry.
+
+### Evidence: Ordinary Life / Elsie revision
+
+- The initial surgical candidate satisfied the new creative intent (Kimmi casually hauls Elsie free while walking past) but repeated established equipment in three inventory-like sentences and replaced the original comic ending with a weaker exchange.
+- A separate conversational reviewer identified both issues. The next candidate removed the redundant equipment inventory, preserved “The rope came taut. Elsie rose.” and restored comic payoff with “Did she even stop?” / “No,” while keeping Elsie safely out of the ditch. The author approved promotion. This is qualitative evidence of a useful second perspective, not proof that independent evaluation always outperforms self-review.
+- Repository inspection found that revise-prose requires comparison against baseline and objective (including organic integration, preservation and regressions), but does not mandate a separate evaluator invocation. Formal compare-prose is author-requested. write-scene explicitly stops before critique; evaluate-scene runs one evaluator and stops unless a full sequence is requested.
+- Existing skills include blind-reader, evaluate-prose, audit-prose-patterns, evaluate-intent, evaluate-canon, evaluate-dialogue, evaluate-combat, compare-prose and synthesize-evaluation. Python prose persistence and repository validation are not literary quality gates. Exact Elsie runtime invocation and any proprietary harness/model internal self-critique remain unverified.
+
+### Investigation and pilot
+
+- Inspect existing skill instructions, rubrics, run records and actual invocation paths before proposing changes. Determine whether gaps are missing criteria, invocation policy, context contamination, or evaluator execution. Reuse existing skills first; do not assume new Python, schemas, agents or scoring systems are needed.
+- Compare current self-review against a fresh-context skeptic using the same baseline and candidate. Where useful, run a prose-only reader pass before exposing intent, then an informed comparison against objective and preservation constraints. Do not expose authoring rationale or prior verdicts unnecessarily. Record actual isolation limitations rather than claiming independence from role labels alone.
+- Test detection of specification leakage, redundant exposition, explanation after effective action, narrative economy, organic integration, voice/rhythm, emotional and comic payoff, tactical clarity where relevant, unintended changes and regressions. Distinguish material defects from preferences and allow no-change findings.
+- Pilot on archived Elsie candidates and other existing examples (e.g. panther revision preservation), without altering canonical prose. Use blinded candidate labels/order where practical; assess evidence-backed findings, false positives, missed defects, preservation, author usefulness, repeatability, latency and cost. Avoid treating subjective scores as hard gates.
+- Evaluate orchestration: generate/revise → candidate → independent literary review → bounded targeted revision if justified → author review. Select evaluators proportionally to scope and risk rather than running every evaluator on every edit. Bound iterations, stop on uncertainty or diminishing returns, and retain explicit author approval for promotion and canon changes.
+- Record which evaluator ran, input revision/hash, context mode/isolation, findings and disposition using existing run/evaluation mechanisms where adequate. Keep deterministic validation, literary judgment and state reconciliation distinct.
+
+High priority for the next engineering planning session after the reader copy is ready. Define a scoped work order only after reviewing pilot evidence. Do not interrupt the author's current reading pass.
+
 ## Post-Scene Delta Manifest and Author Review — High, next engineering priority after Act I
 
 Do not interrupt Act I generation or editorial review. Define a scoped work order after Act I is complete; this roadmap entry is not implementation authorization.
