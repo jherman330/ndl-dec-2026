@@ -122,6 +122,51 @@ Objective: immediately after each prose generation or revision, present an autho
 - Evaluate existing observations, enrichment, contribution journal, journey realization and state projection first. Prefer a review projection over new persistence or schema changes. Consolidate overlapping roadmap investigations where appropriate.
 - Pilot on actual Act I scenes, especially the panther encounter, and assess completeness, false positives, missing milestones, author usability, and downstream continuity. This is also a control for later sequential/autonomous generation.
 
+## Reader journeys — High-value deferred design and evaluation
+
+Captured 26 December 2026 at the author's direction. **Status: proposed, deferred until after the reader-ready Act I milestone.** This roadmap item is not authorization to implement a new schema or skill, map the full book, or revise prose. Review and authorize a scoped work order later. Coordinate with NDL-001/002/002.5/003, the post-scene delta manifest, journey realization observation, and literary validation; preserve their existing author-review gates.
+
+### Objective
+
+Treat the reader's changing experience as a first-class journey alongside the narrative spine and character journeys. A character's state may remain unchanged while the reader's knowledge, affection, respect, suspicion, or expectations change significantly. Track what the author intends the reader to learn, infer, feel, believe, or anticipate in presentation order, and optionally compare those intentions with evidence-backed observations from actual prose. A reader journey is not fictional worldstate or a universal prediction of reader response.
+
+Illustrative Book One tracks (proposals, not approved milestones or required emotional trajectories):
+
+- **Kimmi:** amusement and interest → affection → admiration for her competence and courage → concern for her survival → investment in her awakening and future.
+- **Kaelin:** curiosity → respect for his judgment and capability → fascination with Time and weave-sight → investment in his vulnerability and choices.
+- **Kimmi and Kaelin:** recognize their easy familiarity → understand their shared history → sense mutual attraction → hope for emotional resolution.
+- **Threat / demon:** ecological unease → glimpse of an ancient weakening prison → awareness that a dangerous presence exists → understanding of its threat and stakes → resolution. Do not disclose the demon's identity, cause, or host prematurely.
+- **Avernesh:** recognizable inhabited medieval world → increasing awareness of its antiquity, forgotten history, and depth.
+- **Magic:** curiosity about unusual abilities → recognize threads and patterns → appreciate their possibilities and limitations → wonder at advanced weaving.
+- **Sylvan:** suspicion of the unidentified figure → awe and curiosity → changing understanding and trust as earned by the story.
+
+Do not require each track to progress monotonically or in every scene; reversal, uncertainty, withholding, reinforcement and intentional gaps are legitimate. Do not prescribe all these examples as canon or add filler scenes merely to satisfy a milestone.
+
+### Research precedents (conceptual, not claims of novelty)
+
+- [Brandon Sanderson — 2025 Guide to Plot: Promise, Progress, Payoff](https://www.brandonsanderson.com/blogs/blog/brandon-sandersons-2025-guide-to-plot-lecture-2): shape reader expectations, demonstrate meaningful progress, and deliver earned payoffs. Use to think about reader-facing promises, not only fictional event order.
+- [Brandon Sanderson — Creating Proactive, Relatable, and Capable Characters](https://www.brandonsanderson.com/blogs/blog/creating-proactive-relatable-and-capable-characters-brandon-sandersons-writing-lecture-5-2025): character engagement through what readers discover about capability, proactivity and relatability. Relevant to affection/respect tracks.
+- [Donald Maass — The Emotional Craft of Fiction](https://www.penguinrandomhouse.com/books/633863/the-emotional-craft-of-fiction-by-donald-maass/): the reader's emotional experience as a deliberate craft objective, distinct from merely recording characters' feelings.
+- [Story Grid — Four Core Framework](https://storygrid.com/four-core-framework/): intended reader emotion and cumulative emotional tension leading to payoff.
+- [Story Grid — Writing a Page-Turner, Part 3 (Valerie Francis)](https://storygrid.com/articles/writing-a-page-turner-part-3): sequencing information disclosure, questions and anticipation to sustain narrative drive.
+- Adjacent software precedents, not verified implementations of the full NDL concept: [Plotiar — Progressions, POV knowledge and story time](https://plotiar.com/docs/lore-character-change/) documents knowledge and reader-reveal planning; [NarrativeForge — Reader's Knowledge](https://www.narrativeforge.ai/readers-knowledge) describes a planned evidence-linked view of reader disclosures and character beliefs. Recheck availability and capabilities before competitive comparison.
+
+### Proposed phases (authorize individually)
+
+1. **Creative design (author-led):** choose a small number of book-level reader tracks; define meaningful milestones/deltas (e.g., first awareness vs confirmation, initial liking vs emotional attachment), intentional withholding, prerequisites, and reinforcement. Review with the author; leave unplaced milestones and uncertain interpretations open. Do not duplicate character state changes or existing reader questions.
+2. **Model and placement:** inspect existing `spine/*-arc.yaml` tracks, discovery kind, act `journey_tags`, scene `reader_learning`, `reader_wonder`, `reader_withhold`, question records, and `docs/journeys.md`. Reuse stable IDs, scene/optional beat placement and delta/reinforce/texture semantics where compatible. Decide whether a first-class reader subject/track requires a small contract extension; default to minimal change and avoid parallel sources of truth.
+3. **Visualize:** extend the existing book-order journey overlay proposal to distinguish reader tracks from character/world tracks and planned from observed milestones. Identify missing/late or premature revelations, long gaps, and repeated demonstrations where useful. Respect flashback presentation order. No numeric scores without calibration or a compelling use case.
+4. **Pilot retrospective observation:** start with existing Act One prose, including tavern, mine, panther, and the transition from unease toward the proposed cage foreshadowing (only count what actually exists on the page). Existing blind-reader reports and reader comparison are the first mechanisms to evaluate. Keep blind reader inputs isolated from the plan, bios, author truth and expected answers. Record inferred versus explicit knowledge, emotional evidence and confidence, open questions, and non-findings. Compare after blind observation; report missed, realized, reinforced, unexpectedly advanced, premature or uncertain milestones. Bind findings to prose revision/hash and scene/beat evidence; no automatic rewrite or canon mutation.
+5. **Authoring and validation integration:** after pilot agreement, decide how much selected reader intent should reach the novelist without repeating or amplifying existing scene instructions. Add a cumulative reader-journey comparison at appropriate scene, sequence, act and book checkpoints, distinct from per-scene narrative-logic/canon checks. Treat AI reader simulation as a hypothesis; where practical calibrate with independent human readers and preserve disagreement. Do not instruct the novelist to explain milestones explicitly to the reader.
+
+### Future acceptance criteria
+
+- [ ] Author reviews a focused, ordered set of reader milestones, with clear separation from fictional truth, character knowledge/state, and intended reader withholding.
+- [ ] Scene-order overlay shows planned deltas, reinforcement, gaps and optional beat references without requiring every track or scene to advance.
+- [ ] Retrospective Act One pilot compares actual page evidence against planned intent without regenerating prose or leaking the plan to the blind reader.
+- [ ] Findings identify at least missing/premature revelations and unearned emotional payoffs while distinguishing ambiguity and deliberate omissions from defects; human review remains authoritative.
+- [ ] Implementation proposal documents minimal necessary contract changes, provenance/freshness, evaluation boundaries, validation/test evidence, and tradeoffs. No automatic prose changes or approval.
+
 ## Authoring Context Quality and Execution Provenance — High, deferred evaluation
 
 Defer implementation until Act I is complete. This item is not authorization to change architecture, skills, schemas, or current Act I prose.
