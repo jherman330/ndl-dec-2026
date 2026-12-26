@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/121-revise-prose-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/context/selection
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/prose
+outputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/revisions/prose-v5
+prompt: >-
+  Surgical testimony revision of Scene 140. Baseline was canonical prose hash
+  224b50efbdc8e30cb952fdc343c25b8c8afea61155c7b21a50b14b097daea799.
+  The woman's deer account keeps the same facts and uncertainty, with wording
+  distinct from the tavern messenger. Candidate prose-v5 was stored. Canonical
+  prose was left unchanged. Promotion was not authorized.
+next_action: Author review of road prose-v5. Do not promote, approve, or observe until the author asks.

@@ -1,8 +1,8 @@
 # Anvernish — Book One
 
-Scenes written so far. One current text per scene.
-The Watch Tavern, Outside the Tavern, and The Road to Stonehollow use the newly promoted canonical pages.
-Panther Encounter uses candidate prose-v5, which has not been promoted over the original draft.
+Scenes written so far. One current canonical text per scene.
+The Watch Tavern, Outside the Tavern, The Road to Stonehollow, and Panther Encounter use the promoted canonical pages.
+Reading order is Cold Open through Panther Encounter as assembled below.
 
 ## Cold Open
 

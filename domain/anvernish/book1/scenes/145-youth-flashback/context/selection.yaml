@@ -1,4 +1,4 @@
-input_hash: a9a9f4d580edcb76dd2a930c902558169f2dd64bb89e5238bd60fe51e6306ebd
+input_hash: c2126e41423614e9d5dad469b1355623de76b2e8b9001287cac87aa2cf90267e
 inventory_includes: []
 requested_sources: []
 selected:
@@ -266,7 +266,7 @@ projection:
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: 10-open
 - kind: preceding
-  text: In fictional chronology this youth scene comes after the childhood attack and ten years of growing up. The previous presented scene is the childhood flashback, which belongs to an earlier temporal scope. Book-present road and tavern scenes belong to a later scope and are not youth predecessor continuity. This memory sits after the childhood flashback in presentation and then returns to the book-present road toward Stonehollow. The memory consumes no present-day travel time. Do not narrate the adult road inside this scene.
+  text: In fictional chronology this youth scene comes after the childhood attack and ten years of growing up. The previous presented scene is the book-present road rest, which belongs to a later temporal scope and is not youth predecessor continuity. This memory sits after that road rest in presentation and then returns to the book-present approach toward Stonehollow. The childhood flashback has already been read earlier. The memory consumes no present-day travel time. Do not narrate the adult road inside this scene.
   sources:
   - source_id: domain/anvernish/book1/scenes/130-childhood
     section_id: preceding-events
@@ -353,7 +353,7 @@ unresolved_questions:
 contradictions:
 - Kimmi's and Kaelin's biographies mix youth ages with adult identity, appearance, rank, and later capabilities. Treat this scene from the youth facts. Do not silently apply adult bodies or adult roles.
 - Adult social life, casual encounters, and the private depth of Kimmi's feelings for Kaelin are book-present facts. This youth scene may show playful flirting and attraction without importing those later adult facts as already established.
-- The spine road point says adult travel continues after the childhood memory. The act plan places this youth flashback after childhood and before the Stonehollow approach. Preserve the scene card for this pass. Return to the book-present road. Do not narrate the adult road inside this scene.
+- Manuscript reading order places this youth flashback after the road rest and before the Stonehollow approach. Return to the book-present approach. Do not narrate the adult road inside this scene.
 temporal_limitations:
 - Approved initial worldstate supplies the opening conditions for the youth scope.
 - The childhood flashback is prior fictional history and a different temporal scope. It is author knowledge, not a current youth event.
@@ -361,7 +361,7 @@ temporal_limitations:
 - No same-scope approved observation precedes this youth scene. Continuity sections from other scopes were not inventoried.
 - Biographies mix later developments with youth facts. Projection keeps youth and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
 - Practical adult weave-sight and Time mastery are not youth-scope conditions.
-notes: Hash refreshed after the investigative-assignment promotion. Youth selection content unchanged. Youth prose preserved.
+notes: Refreshed after presentation-order reconciliation. Youth follows the road rest and returns to the approach.
 scene_id: domain/anvernish/book1/scenes/145-youth-flashback
 work: domain/anvernish/book1/work
 type: context-selection

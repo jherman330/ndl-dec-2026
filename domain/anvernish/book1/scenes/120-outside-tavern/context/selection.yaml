@@ -1,4 +1,4 @@
-input_hash: e987172189b0f13297c5560b8b92e4ec2546098ae7c6418aa6f635a9594e93e9
+input_hash: 199d260ee320a8666aea2c75be15c5a4727d6a25f68ecba36fd1145ea5ae6ad1
 inventory_includes: []
 requested_sources: []
 selected:
@@ -625,13 +625,14 @@ contradictions:
 - The spine, tavern card, and approved tavern observation agree that the messenger brings incomplete reports from Stonehollow and the mining outpost. This scene's card says the party prepares to depart for Stonehollow. Do not invent the cause.
 - Kimmi's biography says she is Vitality. The same biography also says she does not start the book as a weaver who understands Vitality, and that preexisting strength largely exists as inherent qualities. Treat opening portrayal from the opening facts, and do not silently resolve the identity wording.
 - Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings; do not silently drop either.
+- Canonical departure prose currently says Kimmi called the three by name, and she later says three men. The tavern page names only Brenna. One of the three is Brenna.
 temporal_limitations:
 - Approved initial worldstate and the approved tavern observation supply last authoritative book-present conditions.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Kimmi's and Kaelin's biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
 - Geography mixes persistent places with later Book One destinations. This scene stays in Highmere and does not begin the journey.
 - Approved tavern observation and canonical tavern prose record the investigative Stonehollow assignment. Same-night departure is prompt military execution.
-notes: Refreshed after promotion and approval of tavern prose-v3 and outside-tavern prose-v2. The approved tavern observation records the investigative Stonehollow assignment.
+notes: Refreshed after the departure transition was aligned with the current manuscript reading order. The tavern page names Brenna and does not name the two men at the dice. Later road and approach pages call Kimmi's horse a mare.
 scene_id: domain/anvernish/book1/scenes/120-outside-tavern
 work: domain/anvernish/book1/work
 type: context-selection

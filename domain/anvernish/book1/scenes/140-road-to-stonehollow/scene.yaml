@@ -27,7 +27,7 @@ literary_intent: >
   that attraction compartmentalized. Their partnership
   remains easy. End with an intimate but unremarkable
   moment of familiarity that provides a natural transition
-  into the existing childhood flashback.
+  into the existing youth flashback.
 
 reader_learning:
   - Garrick, Brenna, and Torven are distinct individuals
@@ -83,20 +83,24 @@ summary: >
   Tracks begin to unsettle the reports. A woman from
   Stonehollow brings personal concern without a disaster
   briefing. During a necessary rest, a quiet moment of
-  adult familiarity between Kimmi and Kaelin evokes their
-  shared childhood.
+  adult familiarity between Kimmi and Kaelin. The childhood
+  memory has already been read. This rest leads into the
+  existing youth flashback.
 
 transition: >
-  Transition into the existing 130-childhood flashback
+  Transition into the existing 145-youth-flashback
   through an understated moment of ordinary familiarity
   between Kimmi and Kaelin. Preserve the existing
-  childhood prose without modification. Do not narrate
-  the childhood events within this scene.
+  youth prose without modification. Do not narrate
+  the youth events within this scene. The childhood
+  memory is already read before this road scene.
 
 author_requirements:
   - Preserve the existing 130-childhood prose without modification.
-  - Insert that childhood scene as written after the journey hook.
-  - Do not narrate the childhood events inside this scene.
+  - Preserve the existing 145-youth-flashback prose without modification.
+  - The childhood scene is already read before this road scene.
+  - The youth flashback follows this scene's closing rest.
+  - Do not narrate the youth events inside this scene.
 
 cast:
   appearing:

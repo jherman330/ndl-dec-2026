@@ -1,4 +1,4 @@
-input_hash: 325738150a5330c3472d6f0cd71c4b0a76d0642392501212d3ca7dd6b2728198
+input_hash: 72496ffe235e68ad8824b269059d34a3500f190c82523bb050cde923ebd66d9d
 inventory_includes: []
 requested_sources: []
 selected:
@@ -837,6 +837,7 @@ contradictions:
 - Author truth is that Kimmi survives and Vitality awakens. The page must not confirm either outcome.
 - The intended reader inference from the hunt is that the presence may be stalking the Watch. Author truth is that Sylvan is tracking the panther.
 - Biography facts say Kimmi fights with sword, shield, and daggers. The original sword remains lost in the mine. This scene issues an ordinary replacement sword from the Stonehollow Watch before departure.
+- Canonical panther prose currently says Kimmi took the sound shield after the mine. The tavern exchange established a sound shield. The aftermath retained a shield and did not show a new shield taken after the mine. Whether the approach borrowed shield is the tavern shield or the big lad's shield remains unspecified.
 temporal_limitations:
 - Authoritative worldstate entering this scene is as of Scene 185 and is complete. Overnight healing and Kaelin's return to combat effectiveness are intended Scene 190 events, not current conditions before the morning.
 - Journey tags on the Act One panther row are planning intent, not observed canon. Arc files are not inventoried as selectable sources. Spine point-8 carries the locked panther direction. Journey-tag delivery into the brief remains a deferred engineering concern.
@@ -844,7 +845,7 @@ temporal_limitations:
 - Future facts that Kaelin manipulates Sylvan's weave, Kimmi's inner weave awakens, Power at the Sanctum, the staff, and the choosing at Yigoryl's Canyon are later developments. Projection keeps the panther events as intended scene direction, not as already true.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Historical context selections remain archived. Current selections are refreshed against approved artifacts.
-notes: Refreshed after promotion and approval of panther prose-v5 and its observation. Entering worldstate remains as of the hunt. Borrowed-kit and Highmere tavern Watch-location leftovers remain unrepaired before this scene and are reconciled on the panther observation.
+notes: Hash refreshed after Act One presentation-order reconciliation. Entering worldstate remains as of the hunt. Borrowed-kit and Highmere tavern Watch-location leftovers remain unrepaired before this scene and are reconciled on the panther observation.
 scene_id: domain/anvernish/book1/scenes/190-panther-encounter
 work: domain/anvernish/book1/work
 type: context-selection

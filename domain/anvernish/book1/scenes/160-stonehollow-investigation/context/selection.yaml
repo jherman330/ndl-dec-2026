@@ -1,4 +1,4 @@
-input_hash: 4f68625037da631602b6a2d3779d91e5d024050c2c153f84009c9d711362d1ac
+input_hash: 77c4c3f953d4c86500fa5d1cef11311735cfa8e6bbeec7167914054d387fa882
 inventory_includes: []
 requested_sources: []
 selected:
@@ -694,7 +694,7 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this investigation does not need.
-notes: Refreshed after the investigative-assignment promotion. Assignment and civilian testimony now match the approved tavern, outside-tavern, and road observations. Investigation prose preserved.
+notes: Hash refreshed after Act One presentation-order reconciliation. Kimmi's location continues from approved observations. The Watch location entry still records the Highmere tavern.
 scene_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
 work: domain/anvernish/book1/work
 type: context-selection

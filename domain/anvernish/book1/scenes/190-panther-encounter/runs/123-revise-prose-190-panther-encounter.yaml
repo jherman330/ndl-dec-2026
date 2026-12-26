@@ -1,0 +1,21 @@
+id: domain/anvernish/book1/runs/123-revise-prose-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/scenes/190-panther-encounter/context/selection
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/prose
+outputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/revisions/prose-v7
+prompt: >-
+  Surgical mechanical revision of Scene 190. Baseline was canonical prose hash
+  102284cee646493d5ba050efeececdc964636462fa5d69b01688b89d154682aa.
+  The shield line no longer says the sound shield was taken after the mine.
+  Garrick's unfinished one-word utterance no longer cracks on a second word.
+  Combat, viewpoint, and the rest of the page were left unchanged. Candidate
+  prose-v7 was stored. Canonical prose was left unchanged. Promotion was not
+  authorized.
+next_action: Author review of panther prose-v7. Do not promote, approve, or observe until the author asks.

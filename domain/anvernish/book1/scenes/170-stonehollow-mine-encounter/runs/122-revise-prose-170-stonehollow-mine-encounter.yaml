@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/122-revise-prose-170-stonehollow-mine-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/context/selection
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose/prose
+outputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose/revisions/prose-v2
+prompt: >-
+  Surgical continuity revision of Scene 170. Baseline was canonical prose hash
+  5540516a7d53ab43cd43b46fbc96c35223421e0e5a54795fa57f6a9cb3fa07f0.
+  Kaelin's recollection now matches Dain's established directions: first left,
+  and the pick rack means too far. The three steps remain what the party finds.
+  Candidate prose-v2 was stored. Canonical prose was left unchanged. Promotion
+  was not authorized.
+next_action: Author review of mine-encounter prose-v2. Do not promote, approve, or observe until the author asks.

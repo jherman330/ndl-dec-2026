@@ -54,18 +54,6 @@ scenes:
     status: proposed
     alignment: existing
 - order: 5
-  title: The road to Stonehollow
-  status: written
-  scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
-  plan_id: act1-road-to-stonehollow
-  note: Existing banter, civilian assistance and watch competence establish shared duty, personal lives and the leads' easy partnership. Adult attraction exists and is kept compartmentalized inside that ease. Texture only. The approved road page now carries that texture. Private conversation and weave-sight stay optional and are not required by this pilot.
-  journey_tags:
-  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/compartmentalized-attraction
-    role: texture
-    status: accepted
-    alignment: existing
-    note: Realized as texture on the approved road page. Not a delta.
-- order: 6
   title: Childhood
   status: written
   scene_id: domain/anvernish/book1/scenes/130-childhood
@@ -87,9 +75,21 @@ scenes:
     role: delta
     status: proposed
     alignment: existing
+- order: 6
+  title: The road to Stonehollow
+  status: written
+  scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
+  plan_id: act1-road-to-stonehollow
+  note: Existing banter, civilian assistance and watch competence establish shared duty, personal lives and the leads' easy partnership. Adult attraction exists and is kept compartmentalized inside that ease. Texture only. The approved road page now carries that texture. Private conversation and weave-sight stay optional and are not required by this pilot.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/compartmentalized-attraction
+    role: texture
+    status: accepted
+    alignment: existing
+    note: Realized as texture on the approved road page. Not a delta.
 - order: 7
   title: Youth flashback
-  status: proposed
+  status: written
   plan_id: act1-ordinary-life-after
   scene_id: domain/anvernish/book1/scenes/145-youth-flashback
   note: Two years before the present; Kimmi eighteen, Kaelin twenty-two. Warm social gathering, strength demonstration, playful attraction and friends' exasperation.
@@ -162,7 +162,7 @@ scenes:
     alignment: existing
 - order: 13
   title: Mine aftermath
-  status: proposed
+  status: written
   plan_id: act1-aftermath
   scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
   note: Rescue payoff, escalating ecological disturbance, soldier reactions and decision to investigate the Elderwood after overnight rest.
@@ -182,13 +182,13 @@ scenes:
     beat_id: domain/anvernish/book1/beats/180-mine-aftermath#6
 - order: 14
   title: The hunt
-  status: proposed
+  status: written
   plan_id: act1-hunt
   scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
   note: Immediately after aftermath, an unidentified figure stalks through the forest. Readers may infer a connection to the disturbances without explicit confirmation. Sylvan is actually hunting the panther. Do not reveal her identity or quarry here.
 - order: 15
   title: The panther
-  status: proposed
+  status: written
   plan_id: act1-panther
   scene_id: domain/anvernish/book1/scenes/190-panther-encounter
   note: Brenna dies; Kimmi is mortally wounded. Sylvan arrives to ease her passage. Kaelin desperately opens Sylvan's weave and uncontrolled Vitality enters Kimmi. Author truth is survival and awakening; end on unconscious Kaelin and screaming Kimmi without confirming either outcome. Kimmi recognizes his attachment during the crisis; fuller emotional response belongs later.

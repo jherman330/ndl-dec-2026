@@ -1,4 +1,4 @@
-input_hash: 6a3374c0fbadf621edcd3f1f544ce52c52d97cd3f6dab715dca131f37d26b126
+input_hash: a4422d9fc039d60da50c25c1623ec10e4863d5c454a07d936fb3294c7299839f
 inventory_includes: []
 requested_sources: []
 selected:
@@ -814,13 +814,14 @@ contradictions:
 - The crawler bio still says Book One appearance waits for scenes and beats. This scene card and beats now place cavern crawlers in the Stonehollow mine encounter.
 - The 170 assignment continues from the investigation and names Renn, the children, the tally room, and Dain. Investigation prose and the 150 and 160 observations are approved.
 - Worldstate records that Kimmi inner weave is not yet awakened. The biography places awakening of that inner weave at the later panther encounter. This scene asks Kaelin to perceive a fleeting intricate internal weave during her extraordinary exertion. Preserve the distinction. Do not silently resolve whether a visible internal pattern now is the later awakened weave, latent Vitality, or another open relationship.
+- Dain told Kaelin the tally room is the first left off the cartway, and that the pick rack means they have gone too far. He did not say three steps. Canonical mine prose currently attributes three steps to Dain.
 temporal_limitations:
 - Approved observations through 160-stonehollow-investigation supply last authoritative book-present conditions. Authoritative book-present state is as of the investigation at the mine mouth.
 - Kimmi and Kaelin biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later panther, temple, staff, choosing, and last-battle events are omitted.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this mine encounter does not need.
-notes: Refreshed after the investigative-assignment promotion. Original assignment language now matches the approved investigative briefing. Mine-encounter prose preserved.
+notes: Hash refreshed after Act One presentation-order reconciliation. Dain's established directions remain first left, with the pick rack as the too-far mark.
 scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
 work: domain/anvernish/book1/work
 type: context-selection
