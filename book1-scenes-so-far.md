@@ -54,13 +54,13 @@ Behind him, on the little stone, the shadows had begun to move.
 
 ## Ordinary Life
 
-The cow was in the ditch again.
+Elsie was in the ditch again.
 
-She had gone in hindquarters first, which took some doing, and now sat in the black water with her forelegs folded on the bank and a look of perfect calm, as though she had paid for the spot and meant to have the use of it.
+She was a cow, brown and patient, and she had gone in hindquarters first, which took some doing, and now sat in the black water with her forelegs folded on the bank and a look of perfect calm, as though she had paid for the spot and meant to have the use of it.
 
 "Up," the woman told her.
 
-The cow chewed.
+Elsie chewed.
 
 The woman held one end of the rope. The other had been passed twice around the cow by her husband, who now stood thigh-deep in the ditch with his shoulder set against the animal's rump and his cheek closer to certain parts of her than any man would choose. The woman's father, who was too old for ditches and mentioned it often, directed the work from an upturned bucket. The boy had been posted at the gap in the blackthorn hedge to stop the goats coming through. Three goats had come through.
 
@@ -98,7 +98,7 @@ You couldn't miss her, though she was nearly the smallest of them. She was walki
 
 "You never chased anything in your life. Hold this."
 
-He did not hold it. The column drew level, a long stone's throw off across the turnips, and scraps of talk came over on the air.
+He did not hold it. The cart road ran along the near edge of the turnips, and the ditch lay between the road and the field. The column drew level with it, close enough that the talk came over without the wind having to carry it.
 
 "—going to want it tonight, Captain. You know they are."
 
@@ -108,9 +108,15 @@ He did not hold it. The column drew level, a long stone's throw off across the t
 
 "Have you *smelled* me?" She raised her arm and advanced on the speaker, who fled round to the far side of the column, and the captain threw back her head and laughed.
 
-It was an enormous laugh. There was far too much of it for the size of her. It crossed the field whole, scattered the rooks from the furrows, and arrived at the ditch, where the cow, who had been unmoved by the husband, the rope, two counts of three and a lifetime of the old man's advice, pricked both ears and stood up.
+It was an enormous laugh. There was far too much of it for the size of her. It crossed the field whole and scattered the rooks from the furrows. Elsie, who had been unmoved by the husband, the rope, two counts of three and a lifetime of the old man's advice, flicked one ear and stayed where she was.
 
-She came out of the water like a whale of the old sailors' kind, all at once and streaming. The woman sat down hard. The goats departed. The husband, who had been leaning on the cow with everything he had left, found there was no longer any cow to lean on and measured his full length in the ditch.
+The captain glanced back over her shoulder. She saw the rope, the woman still holding it, and the husband thigh-deep in the water with his shoulder against Elsie's rump. Still talking, she reached out as she came level with the ditch. She took the wet rope out of the woman's hands, turned just far enough to face the way the column was going, and walked on.
+
+The rope came taut. Elsie rose.
+
+The captain kept walking, and the cow came up out of the black water after her, streaming, as if the ditch had finally remembered it was supposed to let go. The woman sat down hard. The goats departed. The husband, who had been leaning on Elsie with everything he had left, found there was no longer any cow to lean on and measured his full length in the ditch.
+
+The captain put the rope back into the woman's hands, gave her a nod and a grin, and turned to walk backwards again with the column.
 
 A cheer went up from the road.
 
@@ -124,11 +130,11 @@ A groan ran the length of the column. Men who had been dragging their feet for w
 
 The woman watched them go until she could not tell one from another and there was only a knot of dark moving fast on the pale road toward the walls. Somewhere in it someone was still singing.
 
-Behind her came a long, contented splash.
+Behind her Elsie stood on the bank, dripping, and put her head down to the turnip tops.
 
-Her husband, flat on his back on the bank, did not open his eyes. "Don't tell me," he said.
+Her husband, sitting in the wet grass, did not open his eyes. "Did she even stop?" he said.
 
-The boy told him anyway.
+"No," said his wife.
 
 ## The Watch Tavern
 

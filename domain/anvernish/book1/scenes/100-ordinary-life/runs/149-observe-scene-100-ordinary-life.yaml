@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/149-observe-scene-100-ordinary-life
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/100-ordinary-life
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/100-ordinary-life
+  - domain/anvernish/book1/scenes/100-ordinary-life/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/100-ordinary-life
+  - domain/anvernish/book1/worldstate/100-ordinary-life
+prompt: Observation of promoted Ordinary Life prose-v3. Elsie is named and hauled free by Kimmi without stopping. Elsie remains out of the ditch. Enrichment proposals for Elsie, Garrick's belt assist, and the haul demonstration were left unaccepted.
+next_action: Approve the observation after author review of the stored draft. Refresh stale context selections. Do not begin another editorial pass.

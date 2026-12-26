@@ -1,0 +1,18 @@
+id: domain/anvernish/book1/runs/150-revise-prose-100-ordinary-life
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/100-ordinary-life
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/100-ordinary-life
+  - domain/anvernish/book1/scenes/100-ordinary-life/prose/revisions/prose-v3
+outputs:
+  - domain/anvernish/book1/scenes/100-ordinary-life/prose/prose
+prompt: >-
+  Author approved Ordinary Life prose-v3 for promotion. Promotion archived the
+  previous canonical body as prose-v4 and wrote prose-v3 to prose/prose.md.
+  Canonical hash is be2cfe70a5f35c95bbe3cf7728f08fb1d677600fe40b122696b1efcce1190675.
+  Promotion did not itself approve the prose. No further creative or editorial
+  changes were introduced.
+next_action: Ordinary Life prose-v3 is promoted, observed, and approved. Chapter alignment remains omitted because Book One has no chapter outline.

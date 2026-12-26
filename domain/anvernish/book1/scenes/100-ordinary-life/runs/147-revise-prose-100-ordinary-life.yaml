@@ -1,0 +1,21 @@
+id: domain/anvernish/book1/runs/147-revise-prose-100-ordinary-life
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/100-ordinary-life
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/100-ordinary-life
+  - domain/anvernish/book1/scenes/100-ordinary-life/prose/prose
+outputs:
+  - domain/anvernish/book1/scenes/100-ordinary-life/prose/revisions/prose-v2
+prompt: >-
+  Author approved the Ordinary Life card, kept intimacy at 1, and asked for
+  matching beats and a surgical prose candidate. Objective: name the cow Elsie,
+  open with the required line, and have Kimmi haul Elsie free without breaking
+  stride or banter, then leave Elsie out of the ditch. Baseline was canonical
+  prose hash e638716433b5f0b83d3744ece4045f4c4199201cad05de03b5477769abfec293.
+  Intervention was local passage restructuring. Candidate prose-v1 was stored,
+  then tightened as prose-v2. Promotion was not authorized. Canonical prose was
+  left unchanged. The reading manuscript was updated with prose-v2 for review.
+next_action: Author review of beats and prose-v2. Do not promote until the author asks.

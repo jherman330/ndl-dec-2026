@@ -1,4 +1,4 @@
-input_hash: 6315a9b075492e7e88c4e7cc3647923062e7a75c801a624d0353463725ced80f
+input_hash: 31a638d0707b0d54fa443c646dcfd81d56fa8e2c84f87dee86b1851c5025c640
 inventory_includes: []
 requested_sources: []
 selected:
@@ -559,7 +559,7 @@ projection:
   - source_id: domain/anvernish/world/politics
     section_id: 8-the-varkesh
 - kind: preceding
-  text: The previous presented scene is ordinary life on the agricultural outskirts of Highmere. Unnamed farmers struggle with livestock. Kimmi and troops pass at a short distance, returning toward town. They do not stop or speak with the farmers. The particular work of that patrol is not locked in the preceding scene card. This tavern scene begins after that return. Approved ordinary-life observation and resolved worldstate are available. Kimmi is returning toward Highmere with the watch, still carrying the big soldier's kit. Garrick caught her belt near the gatepost and remains unnamed on that page. Those realized details are preceding continuity, not mandatory beats.
+  text: The previous presented scene is ordinary life on the agricultural outskirts of Highmere. A farm family struggles to free their cow Elsie from a ditch. Kimmi, returning with the watch, hauls Elsie free as she passes and continues toward town. The particular work of that patrol is not locked in the preceding scene card. This tavern scene begins after that return. Approved ordinary-life observation and resolved worldstate are available. Kimmi is returning toward Highmere with the watch, still carrying the big soldier's kit. Garrick caught her belt near the gatepost and remains unnamed on that page. Those realized details are preceding continuity, not mandatory beats.
   sources:
   - source_id: domain/anvernish/book1/scenes/100-ordinary-life
     section_id: preceding-events
@@ -756,7 +756,7 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Kimmi's and Kaelin's biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
 - Geography mixes persistent places with later Book One destinations. This scene stays in Highmere.
-notes: Refreshed after the author-approved investigative-assignment alignment. Selected sources unchanged. The tavern briefing names Stonehollow and the mining outpost, reports concrete incomplete abnormalities, and does not establish missing people, a fallen settlement, or trapped children. Same-night departure is prompt military execution.
+notes: Refreshed after Ordinary Life prose-v3 promotion and observation approval. Preceding continuity now records Kimmi hauling Elsie free as she passes.
 scene_id: domain/anvernish/book1/scenes/110-tavern
 work: domain/anvernish/book1/work
 type: context-selection

@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/100-ordinary-life
 status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/100-ordinary-life/prose/prose.md
-prose_hash: e638716433b5f0b83d3744ece4045f4c4199201cad05de03b5477769abfec293
+prose_hash: be2cfe70a5f35c95bbe3cf7728f08fb1d677600fe40b122696b1efcce1190675
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -14,10 +14,12 @@ prior_state:
   as_of: initial
 events:
 - id: farmers-and-cow
-  summary: A farm family on the outskirts of Highmere is trying to get a cow out of a ditch as the light goes long.
+  summary: A farm family on the outskirts of Highmere is trying to get their cow Elsie out of a ditch as the light goes long.
   basis: explicit
   evidence:
-  - excerpt: The cow was in the ditch again.
+  - excerpt: Elsie was in the ditch again.
+    basis: explicit
+  - excerpt: She was a cow, brown and patient
     basis: explicit
   - excerpt: Beyond the last field the walls of Highmere ran pale and level
     basis: explicit
@@ -45,13 +47,19 @@ events:
     basis: explicit
   - excerpt: Then they can want it while I wash.
     basis: explicit
-- id: laugh-frees-cow
-  summary: The captain's laugh carries across the field, and the cow stands up out of the ditch.
+- id: captain-hauls-elsie
+  summary: The captain takes the rope as she passes and hauls Elsie out of the ditch without stopping. She returns the rope, nods and grins, and continues with the column. The husband falls into the ditch when Elsie comes free.
   basis: explicit
   evidence:
-  - excerpt: It was an enormous laugh.
+  - excerpt: She took the wet rope out of the woman's hands, turned just far enough to face the way the column was going, and walked on.
     basis: explicit
-  - excerpt: the cow, who had been unmoved by the husband, the rope, two counts of three and a lifetime of the old man's advice, pricked both ears and stood up.
+  - excerpt: The rope came taut. Elsie rose.
+    basis: explicit
+  - excerpt: The captain kept walking, and the cow came up out of the black water after her, streaming
+    basis: explicit
+  - excerpt: The captain put the rope back into the woman's hands, gave her a nod and a grin, and turned to walk backwards again with the column.
+    basis: explicit
+  - excerpt: found there was no longer any cow to lean on and measured his full length in the ditch.
     basis: explicit
 - id: farmers-recognize-captain
   summary: The farmers at this ditch speak as if they know the captain. One of them says she is always carrying somebody's kit.
@@ -82,6 +90,16 @@ events:
   - excerpt: Last one through my door scrubs the pots!
     basis: explicit
   - excerpt: a knot of dark moving fast on the pale road toward the walls
+    basis: explicit
+- id: elsie-stays-out
+  summary: After the watch has gone, Elsie remains out of the ditch. The husband asks whether the captain even stopped, and his wife says she did not.
+  basis: explicit
+  evidence:
+  - excerpt: Behind her Elsie stood on the bank, dripping, and put her head down to the turnip tops.
+    basis: explicit
+  - excerpt: Did she even stop?
+    basis: explicit
+  - excerpt: No," said his wife.
     basis: explicit
 worldstate_changes:
 - id: kimmi-location-current
@@ -176,6 +194,12 @@ immediate_continuity:
   evidence:
   - excerpt: One shield showed pale new wood where something had torn through the paint. One man had a rag knotted round his forearm. Another walked barefoot, his boots hung about his neck by the laces
     basis: explicit
+- id: elsie-out-of-ditch
+  summary: At the scene boundary Elsie is out of the ditch and standing on the bank.
+  duration: immediate
+  evidence:
+  - excerpt: Behind her Elsie stood on the bank, dripping, and put her head down to the turnip tops.
+    basis: explicit
 new_facts:
 - id: local-farmers-know-the-captain
   statement: The farmers at this ditch speak as if they know the captain. One says she is always carrying somebody's kit. That familiarity belongs to these speakers and is not a standing rule about her habits.
@@ -193,6 +217,15 @@ new_facts:
   evidence:
   - excerpt: Beyond the last field the walls of Highmere ran pale and level, and above them rose the towers of Crownspire
     basis: explicit
+- id: elsie-family-cow
+  statement: The farm family's cow is named Elsie. That name belongs to this family and this animal on the page.
+  basis: explicit
+  proposed_destination: domain/anvernish/book1/scenes/100-ordinary-life
+  evidence:
+  - excerpt: Elsie was in the ditch again.
+    basis: explicit
+  - excerpt: She was a cow, brown and patient
+    basis: explicit
 character_knowledge:
 - id: captain-knows-tonight
   character: domain/anvernish/world/bios/kimmi
@@ -204,6 +237,14 @@ character_knowledge:
     basis: explicit
   - excerpt: Then they can want it while I wash.
     basis: explicit
+- id: captain-sees-ditch-struggle
+  character: domain/anvernish/world/bios/kimmi
+  claim: The captain sees the rope, the woman holding it, and the husband in the ditch with Elsie before she takes the rope.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: The captain glanced back over her shoulder. She saw the rope, the woman still holding it, and the husband thigh-deep in the water with his shoulder against Elsie's rump.
+    basis: explicit
 - id: captain-does-not-look
   character: domain/anvernish/world/bios/kimmi
   claim: Kimmi does not look to see whose hand steered her. The page does not establish that she identifies Garrick in that moment.
@@ -214,10 +255,12 @@ character_knowledge:
     basis: explicit
 reader_revelations:
 - id: ordinary-life-after-opening
-  statement: After the opening, the reader is shown ordinary farm trouble on the outskirts of Highmere.
+  statement: After the opening, the reader is shown ordinary farm trouble on the outskirts of Highmere, including a named cow in a ditch.
   basis: explicit
   evidence:
-  - excerpt: The cow was in the ditch again.
+  - excerpt: Elsie was in the ditch again.
+    basis: explicit
+  - excerpt: She was a cow, brown and patient
     basis: explicit
 - id: captain-returns-with-watch
   statement: The reader sees the watch returning, with a small captain who carries extra kit and leads by banter. The page does not name Kimmi or Garrick.
@@ -226,6 +269,18 @@ reader_revelations:
   - excerpt: You couldn't miss her, though she was nearly the smallest of them.
     basis: explicit
   - excerpt: She's got the big lad's kit
+    basis: explicit
+- id: captain-strength-shown-as-help
+  statement: The reader sees the small captain haul the cow free while walking on, then continue without stopping. The page does not explain why she is that strong.
+  basis: explicit
+  evidence:
+  - excerpt: You couldn't miss her, though she was nearly the smallest of them.
+    basis: explicit
+  - excerpt: The rope came taut. Elsie rose.
+    basis: explicit
+  - excerpt: Did she even stop?
+    basis: explicit
+  - excerpt: No," said his wife.
     basis: explicit
 - id: patrol-has-been-elsewhere
   statement: The reader can infer that the patrol has been somewhere unlike these fields, from the unfamiliar grey mud and the worn gear.
@@ -245,6 +300,13 @@ unresolved:
   question: What someone will want from the captain tonight is not established.
   evidence:
   - excerpt: going to want it tonight, Captain. You know they are.
+    basis: unresolved
+- id: captain-strength-cause
+  question: Why the captain can haul the cow free while walking on is not explained.
+  evidence:
+  - excerpt: The rope came taut. Elsie rose.
+    basis: unresolved
+  - excerpt: The captain kept walking, and the cow came up out of the black water after her, streaming
     basis: unresolved
 conflicts: []
 reconciliations:
@@ -276,7 +338,7 @@ reconciliations:
   dimension: capabilities
   key: physical-strength
   disposition: no_recorded_update
-  notes: Carrying a mule-weight pack without noticing it is consistent with established strength and does not change the recorded condition.
+  notes: Hauling Elsie free while walking on demonstrates the already recorded extraordinary strength. It does not change that recorded condition, and the page does not explain the cause.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: relationship
   key: kaelin-partnership
@@ -297,7 +359,16 @@ reconciliations:
   disposition: no_recorded_update
 enrichment:
   undeclared_established: []
-  new_named: []
+  new_named:
+  - id: elsie-cow
+    summary: The family's cow is named Elsie. She is an incidental farm animal on this page, not an established biography subject.
+    name: Elsie
+    basis: explicit
+    evidence:
+    - excerpt: Elsie was in the ditch again.
+      basis: explicit
+    - excerpt: She was a cow, brown and patient
+      basis: explicit
   new_unnamed_candidates: []
   character_information:
   - id: garrick-belt-assist
@@ -306,7 +377,17 @@ enrichment:
     evidence:
     - excerpt: A fair-haired soldier caught the back of her belt and steered her round it.
       basis: inferred
+  - id: kimmi-haul-without-stopping
+    summary: Kimmi hauls Elsie free while walking on, returns the rope, and does not stop. The page shows the strength and the casual help. It does not add a new capability beyond the already recorded extraordinary strength.
+    basis: explicit
+    evidence:
+    - excerpt: The rope came taut. Elsie rose.
+      basis: explicit
+    - excerpt: Did she even stop?
+      basis: explicit
+    - excerpt: No," said his wife.
+      basis: explicit
   proposed_canon: []
-notes: Approved observation of the ordinary-life page. Prior state is the approved book-present baseline. The captain is Kimmi. The fair-haired soldier who catches her belt is Garrick. The page does not name either of them. Garrick and Kaelin both have fair hair. Borrowed-kit timing, damaged-shield identity, and the forearm rag may remain unspecified unless they become narratively consequential. No enrichment is accepted.
+notes: Draft observation of the promoted ordinary-life page. Prior state is the approved book-present baseline. The captain is Kimmi. The fair-haired soldier who catches her belt is Garrick. The page does not name either of them. Elsie is the family's named cow. The laugh no longer frees the cow. Kimmi hauls Elsie out and Elsie remains out of the ditch. No enrichment is accepted in this draft.
 freshness: current
-revision: 2
+revision: 3

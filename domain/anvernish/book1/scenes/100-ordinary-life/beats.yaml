@@ -7,13 +7,39 @@ beats:
   - id: domain/anvernish/book1/beats/100-ordinary-life#1
     order: 1
     beat_type: setup
-    action: Unnamed farmers struggle with livestock on the agricultural outskirts of Highmere.
+    action: >
+      A farm family on the agricultural outskirts of Highmere
+      struggles to free their cow Elsie from a ditch. The scene
+      opens with the line "Elsie was in the ditch again." Elsie
+      is immediately established as a cow.
   - id: domain/anvernish/book1/beats/100-ordinary-life#2
     order: 2
     beat_type: arrival
     action: >
-      Kimmi, Kaelin, Garrick, and the other watch troops pass at a
-      short distance, returning toward town. They do not stop or
-      speak with the farmers. Garrick is the fair-haired soldier
-      who catches Kimmi by the belt near the gatepost. The farmers
-      do not know his name. He is not Kaelin. Both men have fair hair.
+      Kimmi, Kaelin, Garrick, and the other watch troops approach
+      along the cart road, returning toward Highmere. Kimmi notices
+      the family struggling to free Elsie. She is carrying her
+      sword, her own shield, a second large shield, and a
+      mule-weight pack.
+  - id: domain/anvernish/book1/beats/100-ordinary-life#3
+    order: 3
+    beat_type: payoff
+    action: >
+      Without interrupting her playful banter with her soldiers or
+      breaking stride, Kimmi takes hold of the rope and hauls Elsie
+      free as she walks past. The haul is effortless for her and
+      is help, not a display. She releases or returns the rope,
+      acknowledges the family with a casual nod or grin, and
+      continues toward Highmere. The husband falls into the ditch
+      if that fall still follows naturally from the haul.
+    state_change: Elsie is out of the ditch. The family's predicament is resolved.
+  - id: domain/anvernish/book1/beats/100-ordinary-life#4
+    order: 4
+    beat_type: departure
+    action: >
+      The existing homecoming comedy continues where it can: the
+      enormous laugh, the shields clanging together, the fair-haired
+      soldier catching Kimmi by the belt near the gatepost, and the
+      race toward Highmere. Garrick is that fair-haired soldier.
+      The farmers do not know his name. He is not Kaelin. Both men
+      have fair hair. Elsie does not return to the ditch.

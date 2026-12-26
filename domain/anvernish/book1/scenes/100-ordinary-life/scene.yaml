@@ -9,13 +9,20 @@ temporal_scope: book-present
 literary_intent: >
   Cut hard from the cold open into ordinary life, with no bridge
   and no look back at the primordial scene. Ground the reader in
-  the agricultural outskirts of Highmere, where unnamed farmers
-  are struggling with livestock. Then let Kimmi and troops pass
-  at a short distance, returning toward town. The contrast is
-  the point: mortal work, small trouble, and a watch coming home.
+  the agricultural outskirts of Highmere, where a farm family is
+  struggling to free their cow Elsie from a ditch. Kimmi and the
+  watch come home along the road. Without breaking stride or her
+  banter, she takes the rope and hauls Elsie free as she passes,
+  then acknowledges the family and continues toward Highmere.
+  The contrast is the point: mortal work, small trouble, and a
+  captain who helps as if the help were ordinary.
 reader_learning:
   - After the cosmic opening, life here is ordinary farm work and ordinary trouble.
   - Kimmi is a captain of the watch, returning toward Highmere with troops.
+  - Kimmi is considerably stronger than someone of her size should be.
+  - She knows this strength and regards it as unremarkable.
+  - She naturally uses that strength to help people around her.
+  - She is playful, approachable, and fundamentally kind.
 reader_wonder:
   - question_id: domain/anvernish/book1/questions/what-has-the-patrol-been-doing
     text: What has the patrol been doing?
@@ -27,13 +34,29 @@ beats_id: domain/anvernish/book1/beats/100-ordinary-life
 reader_withhold:
   - The identity of Kaelin among the returning watch.
   - The identity of Garrick as the fair-haired soldier who catches Kimmi by the belt.
+  - Any explanation of why Kimmi is stronger than her size suggests.
+required_text:
+  opening_line: Elsie was in the ditch again.
+author_requirements:
+  - Open with the exact line "Elsie was in the ditch again." Establish immediately afterward that Elsie is a cow.
+  - Convey Kimmi's strength, her unremarkable regard for it, her habit of helping, and her playful kindness through action. Do not explain those qualities in narrative summary.
+  - Do not turn the rescue into a deliberate display of strength.
+  - Keep the physical choreography clear, including the sword, both shields, and the mule-weight pack she is already carrying.
+  - Preserve the existing banter, enormous laugh, shields clanging together, gatepost interaction, and race toward Highmere wherever possible.
+  - The husband's comic fall into the ditch may remain if it can be naturally accommodated.
+  - Elsie does not return to the ditch. Kimmi's assistance genuinely resolves the family's predicament.
+  - Find a natural closing beat consistent with that resolved outcome.
 transition: Abrupt cut from the cold open, with no bridge. After this scene, the watch tavern.
-summary: Unnamed farmers struggle with livestock on the outskirts of Highmere. Kimmi and troops pass at a short distance, returning toward town.
+summary: A farm family struggles to free their cow Elsie from a ditch on the outskirts of Highmere. Kimmi, returning with the watch, hauls Elsie free as she passes and continues toward town.
 cast:
   appearing:
     - name: unnamed farmers
       familiarity: stranger
       name_known: false
+    - name: Elsie
+      familiarity: stranger
+      name_known: true
+      reason: The family's cow, named on the opening line.
     - name: Kimmi
       id: domain/anvernish/world/bios/kimmi
       familiarity: personal

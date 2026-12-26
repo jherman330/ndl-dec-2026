@@ -1,13 +1,13 @@
-input_hash: 0994f37d518afa9df26866a9b5d0d2ffbd6eb1133dc068d68a3ce6c2ad1608d7
+input_hash: 066f518b70293c16a0cbbe436ebd6e31242b3a40ce8a5aba3be770f631ff1fd5
 inventory_includes: []
 requested_sources: []
 selected:
 - source_id: domain/anvernish/world/bios/kimmi
   section_id: kimmi
-  rationale: Required character dependency. Working biography header for Kimmi, who passes at a short distance with the watch.
+  rationale: Required character dependency. Working biography header for Kimmi, who returns with the watch and hauls Elsie free as she passes.
 - source_id: domain/anvernish/world/bios/kimmi
   section_id: 1-identity
-  rationale: Opening identity, age, appearance, captain and tavern role. Needed to portray her as a person even at a distance. Standing Vitality identity is mixed with later awakening; projection keeps opening appearance and role.
+  rationale: Opening identity, age, appearance, captain and tavern role. Needed to portray her as a person while she helps the farm family. Standing Vitality identity is mixed with later awakening; projection keeps opening appearance and role.
 - source_id: domain/anvernish/world/bios/kimmi
   section_id: 2-place
   rationale: Persistent place knowledge. Highmere is her home, the watch and tavern are hers, and she fights and banters with her soldiers.
@@ -16,7 +16,7 @@ selected:
   rationale: Childhood history is already true at the opening and informs who she is. Later ride, tavern assignment, and later-book events in the same section are omitted from projection.
 - source_id: domain/anvernish/world/bios/kimmi
   section_id: 4-character
-  rationale: Personality, behavior, courage, humor, attachment to Highmere, and opening weaknesses remain useful for portraying her at a distance. Later-book motives in the same section are omitted.
+  rationale: Personality, behavior, courage, humor, attachment to Highmere, and opening weaknesses remain useful for portraying her help as ordinary. Later-book motives in the same section are omitted.
 - source_id: domain/anvernish/world/bios/kimmi
   section_id: 5-relationships
   rationale: Opening relationships with Kaelin, the troops, and Commander Aldric Venn. Later-book ties in the same section are omitted.
@@ -37,10 +37,10 @@ selected:
   rationale: Open items that must stay unresolved, including Kimmi's birthplace if distinct from Highmere childhood.
 - source_id: domain/anvernish/world/bios/kaelin
   section_id: 1-identity
-  rationale: Kaelin is a rank-and-file soldier on this watch. Opening age and appearance matter if he is among the passing troops. Time and multi-weaver facts are not a display this distant scene requires.
+  rationale: Kaelin is a rank-and-file soldier on this watch. Opening age and appearance matter if he is among the returning troops. Time and multi-weaver facts are not a display this scene requires.
 - source_id: domain/anvernish/world/bios/kaelin
   section_id: 2-place
-  rationale: He belongs to the military watch in Highmere. Useful if the returning troops are more than an unnamed crowd.
+  rationale: He belongs to the military watch in Highmere. He belongs to the military watch in Highmere. Useful if the returning troops are more than an unnamed crowd.
 - source_id: domain/anvernish/world/bios/kaelin
   section_id: 5-relationships
   rationale: Opening partnership with Kimmi. They have not yet chosen each other as romantic partners. Later-book ties in the same section are omitted.
@@ -184,12 +184,12 @@ selected:
   rationale: Garrick is the fair-haired soldier who catches Kimmi by the belt. The reader does not yet know his name. Open.
 projection:
 - kind: character
-  text: 'Viewpoint familiarity for this scene. Knowing someone does not always mean knowing or using a name. Reader-facing identity secrets remain withheld even when the novelist knows them. - unnamed farmers: appears. Familiarity: stranger. the viewpoint does not know or use a personal name. - Kimmi: appears. Familiarity: personal. the viewpoint knows the name. - Kaelin: appears. Familiarity: personal. the viewpoint knows the name. - Garrick: appears. Familiarity: personal. the viewpoint knows the name, and the reader does not. - unnamed watch troops: appears. Familiarity: personal. the viewpoint does not know or use a personal name. The declared cast is an expectation, not an allowlist. Incidental people, creatures, and names may still appear.'
+  text: 'Viewpoint familiarity for this scene. Knowing someone does not always mean knowing or using a name. Reader-facing identity secrets remain withheld even when the novelist knows them. - unnamed farmers: appears. Familiarity: stranger. the viewpoint does not know or use a personal name. - Elsie: appears. Familiarity: stranger. the family''s cow; the name is known. - Kimmi: appears. Familiarity: personal. the viewpoint knows the name. - Kaelin: appears. Familiarity: personal. the viewpoint knows the name. - Garrick: appears. Familiarity: personal. the viewpoint knows the name, and the reader does not. - unnamed watch troops: appears. Familiarity: personal. the viewpoint does not know or use a personal name. The declared cast is an expectation, not an allowlist. Incidental people, creatures, and names may still appear.'
   sources:
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: kimmi
 - kind: character
-  text: 'Viewpoint familiarity for this scene. Knowing someone does not always mean knowing or using a name. Reader-facing identity secrets remain withheld even when the novelist knows them. - unnamed farmers appears. Familiarity: stranger. the viewpoint does not know or use a personal name. - Kimmi appears. Familiarity: personal. the viewpoint knows the name. - Kaelin appears. Familiarity: personal. the viewpoint knows the name. - Garrick appears. Familiarity: personal. the viewpoint knows the name, and the reader does not. - unnamed watch troops appears. Familiarity: personal. the viewpoint does not know or use a personal name. The declared cast is an expectation, not an allowlist. Incidental people, creatures, and names may still appear.'
+  text: 'Viewpoint familiarity for this scene. Knowing someone does not always mean knowing or using a name. Reader-facing identity secrets remain withheld even when the novelist knows them. - unnamed farmers appears. Familiarity: stranger. the viewpoint does not know or use a personal name. - Elsie appears. Familiarity: stranger. the family''s cow; the name is known. - Kimmi appears. Familiarity: personal. the viewpoint knows the name. - Kaelin appears. Familiarity: personal. the viewpoint knows the name. - Garrick appears. Familiarity: personal. the viewpoint knows the name, and the reader does not. - unnamed watch troops appears. Familiarity: personal. the viewpoint does not know or use a personal name. The declared cast is an expectation, not an allowlist. Incidental people, creatures, and names may still appear.'
   sources:
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: kimmi
@@ -234,7 +234,7 @@ projection:
   - source_id: domain/anvernish/book1/questions/what-waits-in-highmere
     section_id: question
 - kind: faction
-  text: The watch exists in Highmere. It is a military watch, and it is a tavern. Kimmi does not own the tavern. She is a captain. She reports to Commander Aldric Venn, the local leader. The troops love her. The troops can stay a crowd. Kaelin is a rank-and-file soldier on this watch. The watch answers to the local leader, then to the crown. The crown stands. No king is locked. A proposed standing royal army does not replace the watch. The people passing at a distance are Kimmi and her troops, returning toward town from patrol.
+  text: The watch exists in Highmere. It is a military watch, and it is a tavern. Kimmi does not own the tavern. She is a captain. She reports to Commander Aldric Venn, the local leader. The troops love her. The troops can stay a crowd. Kaelin is a rank-and-file soldier on this watch. The watch answers to the local leader, then to the crown. The crown stands. No king is locked. A proposed standing royal army does not replace the watch. The people coming home along the cart road are Kimmi and her troops, returning toward town from patrol.
   sources:
   - source_id: domain/anvernish/world/politics
     section_id: 2-the-watch
@@ -253,7 +253,7 @@ projection:
   - source_id: domain/anvernish/world/geography
     section_id: 4-highmere
 - kind: character
-  text: Kimmi is a human woman, twenty at the beginning of Book One. She is five feet seven inches and about one hundred forty-five pounds. Her eyes are green. Her hair is black and cut short. She is pretty, feminine, athletic, and curvy, with defined abdominal muscles, powerful thighs, developed shoulders, and muscular arms, without excessive muscular bulk. Her extraordinary strength is not proportional to her size or muscular development. She does not own the tavern of the watch. The troops love her. She is a captain in the military watch and reports to Commander Aldric Venn. Highmere is her home. These are her people. She fights alongside her soldiers, joins their banter, and understands their lives. People know her, trust her, and enjoy her company. Even at a short distance, she can be recognized as the captain coming home with her troops.
+  text: Kimmi is a human woman, twenty at the beginning of Book One. She is five feet seven inches and about one hundred forty-five pounds. Her eyes are green. Her hair is black and cut short. She is pretty, feminine, athletic, and curvy, with defined abdominal muscles, powerful thighs, developed shoulders, and muscular arms, without excessive muscular bulk. Her extraordinary strength is not proportional to her size or muscular development. She does not own the tavern of the watch. The troops love her. She is a captain in the military watch and reports to Commander Aldric Venn. Highmere is her home. These are her people. She fights alongside her soldiers, joins their banter, and understands their lives. People know her, trust her, and enjoy her company. She can be recognized as the captain coming home with her troops. She is already extraordinarily strong, and this scene shows that strength as ordinary help rather than a display.
   sources:
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: 1-identity
@@ -297,7 +297,7 @@ projection:
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: 9-constraints
 - kind: relationship
-  text: Kaelin has known Kimmi since the childhood attack. The community raised them. She has been emotionally attached to him since he saved her when she was eight. That attachment has matured into affection, attraction, trust, and romantic feelings. She trusts him with her life. She teases him, challenges him, and shares ordinary experiences with him. She has largely kept the depth of her romantic feelings private. At the start of Book One they have not yet chosen each other as romantic partners. The relationship already has familiar closeness, banter, unspoken affection, mutual trust, attraction, and companionship. Kaelin is twenty-four, human, and a rank-and-file soldier on the military watch. He is about six feet, with an average athletic build and broad shoulders, blond hair cropped short, blue eyes, and often a shadow of stubble. He belongs to the watch in Highmere. This scene does not require him to be singled out of the passing troops; the troops can stay a crowd.
+  text: Kaelin has known Kimmi since the childhood attack. The community raised them. She has been emotionally attached to him since he saved her when she was eight. That attachment has matured into affection, attraction, trust, and romantic feelings. She trusts him with her life. She teases him, challenges him, and shares ordinary experiences with him. She has largely kept the depth of her romantic feelings private. At the start of Book One they have not yet chosen each other as romantic partners. The relationship already has familiar closeness, banter, unspoken affection, mutual trust, attraction, and companionship. Kaelin is twenty-four, human, and a rank-and-file soldier on the military watch. He is about six feet, with an average athletic build and broad shoulders, blond hair cropped short, blue eyes, and often a shadow of stubble. He belongs to the watch in Highmere. This scene does not require him to be singled out of the returning troops; the troops can stay a crowd.
   sources:
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: 5-relationships
@@ -328,7 +328,7 @@ projection:
   - source_id: domain/anvernish/book1/scenes/000-cold-open
     section_id: preceding-events
 - kind: scene
-  text: Unnamed farmers struggle with livestock on the agricultural outskirts of Highmere. Kimmi and the troops are returning from patrol toward Highmere. They pass at a short distance and do not stop or speak with the farmers. The particular work of this patrol is not locked. The next locked scene is the watch tavern. This scene does not enter the town. What waits for them in Highmere remains a reader question; the author answer is that they are returning toward Highmere and the next locked scene is the tavern. After an abrupt cut, this scene puts the story on mortal ground and brings Kimmi in from work she already does.
+  text: A farm family struggles to free their cow Elsie from a ditch on the agricultural outskirts of Highmere. Kimmi and the troops are returning from patrol toward Highmere. She notices the struggle, hauls Elsie free as she passes, and continues toward town. The particular work of this patrol is not locked. The next locked scene is the watch tavern. This scene does not enter the town. What waits for them in Highmere remains a reader question; the author answer is that they are returning toward Highmere and the next locked scene is the tavern. After an abrupt cut, this scene puts the story on mortal ground and brings Kimmi in from work she already does.
   sources:
   - source_id: domain/anvernish/book1/questions/what-has-the-patrol-been-doing
     section_id: question
@@ -339,7 +339,7 @@ projection:
   - source_id: domain/anvernish/book1/spine
     section_id: point-2
 - kind: constraint
-  text: The locked names are Kimmi, Kaelin, and Garrick. The reader does not yet hear Garrick's name. Do not invent a locked king. Do not invent the particular work of this patrol. Do not invent a canonical answer for what waits in Highmere beyond the author answer that they are returning toward town and this scene does not enter it. Proposed political names such as a named king or a numbered royal army are not locked. Farmers in this scene are unnamed. Livestock trouble is ordinary farm trouble; the inventory does not lock a monster cause for it. The mage school is killed.
+  text: The locked names are Kimmi, Kaelin, and Garrick. The reader does not yet hear Garrick's name. Do not invent a locked king. Do not invent the particular work of this patrol. Do not invent a canonical answer for what waits in Highmere beyond the author answer that they are returning toward town and this scene does not enter it. Proposed political names such as a named king or a numbered royal army are not locked. Farmers in this scene are unnamed. The cow is named Elsie. Livestock trouble is ordinary farm trouble; the inventory does not lock a monster cause for it. Do not explain why Kimmi is stronger than her size suggests. The mage school is killed.
   sources:
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: 9-constraints
@@ -511,7 +511,7 @@ temporal_limitations:
 - Kimmi's biography mixes opening facts with later developments. Projection keeps opening and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
 - Geography and world files mix persistent places with later Book One destinations. This scene stays on the agricultural outskirts of Highmere and does not enter the town.
 - The cold open has already happened. Its events are preceding fact. Its literary intent is not this later scene's purpose.
-notes: Refreshed after supporting-cast canon, Garrick identity, and initial worldstate reapproval. Garrick's name remains withheld from the reader.
+notes: Refreshed after the Ordinary Life card and beats changed so Kimmi hauls Elsie free as she passes. Garrick's name remains withheld from the reader. Kimmi's strength is visible and unexplained.
 scene_id: domain/anvernish/book1/scenes/100-ordinary-life
 work: domain/anvernish/book1/work
 type: context-selection

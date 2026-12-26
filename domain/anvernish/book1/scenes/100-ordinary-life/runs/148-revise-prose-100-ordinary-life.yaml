@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/148-revise-prose-100-ordinary-life
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/100-ordinary-life
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/100-ordinary-life
+  - domain/anvernish/book1/scenes/100-ordinary-life/prose/revisions/prose-v2
+outputs:
+  - domain/anvernish/book1/scenes/100-ordinary-life/prose/revisions/prose-v3
+prompt: >-
+  Author substantially approved Ordinary Life prose-v2 and asked for two
+  refinements only. Remove the repeated pack, shield, and sword inventory during
+  the haul. Preserve "The rope came taut. Elsie rose." Close with a more casual
+  comic exchange. Elsie remains out of the ditch. Baseline was prose-v2 hash
+  c523bd9ae8336d6e08ff864b495e6a20b7be04eddf05245028cf01af1cc06df6. Intervention
+  was surgical correction. Candidate prose-v3 was stored. Promotion was not
+  authorized. Canonical prose was left unchanged.
+next_action: Author review of prose-v3 affected passages. Do not promote until the author asks.

@@ -8,12 +8,12 @@ status: draft
 scores:
   - dimension: pacing
     value: 4
-    rationale: Ordinary work, then a passing patrol. Steady, not rushed.
+    rationale: Ordinary work, then a returning patrol that helps without stopping the homecoming. Steady, not rushed.
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium
   - dimension: action_intensity
     value: 3
-    rationale: Physical struggle with livestock. No fight.
+    rationale: Physical struggle with livestock, then a brief effortless haul. No fight.
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium
   - dimension: dramatic_tension
@@ -23,17 +23,17 @@ scores:
     confidence: medium
   - dimension: emotional_intensity
     value: 3
-    rationale: Frustration and effort in the work, kept ordinary.
+    rationale: Frustration and effort in the work, then relief when the cow is free.
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium
   - dimension: character_development
     value: 0
-    rationale: No one changes. Kimmi is seen only at a distance.
+    rationale: No one changes. Kimmi is already this person.
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium
   - dimension: character_revelation
-    value: 3
-    rationale: First distant glimpse of Kimmi as a captain returning with troops.
+    value: 5
+    rationale: First glimpse of Kimmi as captain, and of strength she treats as ordinary while she helps without making a show of it.
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium
   - dimension: worldbuilding
@@ -43,7 +43,7 @@ scores:
     confidence: medium
   - dimension: mystery_and_intrigue
     value: 2
-    rationale: Light curiosity about the patrol and the town. No secret plot.
+    rationale: Light curiosity about the patrol, the town, and why the captain is so strong. No secret plot.
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium
   - dimension: stakes
@@ -52,8 +52,8 @@ scores:
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium
   - dimension: humor_and_levity
-    value: 3
-    rationale: Livestock trouble can carry a little ordinary comedy.
+    value: 4
+    rationale: Farm comedy, banter, the laugh, and a homecoming race. The cow stays free.
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium
   - dimension: narrative_progression
@@ -63,16 +63,16 @@ scores:
     confidence: medium
   - dimension: wonder_and_awe
     value: 1
-    rationale: Deliberately low after the cold open.
+    rationale: Deliberately low after the cold open. The strength is visible and unexplained.
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium
   - dimension: intimacy
     value: 1
-    rationale: No close bond on the page. The patrol stays at a distance.
+    rationale: No close bond on the page. The captain's help is brief and practical.
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium
   - dimension: discovery
-    value: 3
-    rationale: The reader discovers ordinary Highmere life and the returning watch.
+    value: 4
+    rationale: The reader discovers ordinary Highmere life, the returning watch, and Kimmi's unremarkable strength.
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium

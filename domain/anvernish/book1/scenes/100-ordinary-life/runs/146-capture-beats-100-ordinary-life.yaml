@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/runs/146-capture-beats-100-ordinary-life
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/beats/100-ordinary-life
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/100-ordinary-life
+  - domain/anvernish/book1/beats/100-ordinary-life
+outputs:
+  - domain/anvernish/book1/beats/100-ordinary-life
+prompt: Author-approved Ordinary Life beats. Elsie is named and established as a cow. Kimmi notices the family, hauls Elsie free without breaking stride or banter, returns the rope, and continues toward Highmere. The husband may fall if the haul still causes it. Elsie stays out of the ditch. Existing homecoming comedy is preserved where it still fits.
+next_action: Revise the existing Ordinary Life prose as a candidate. Do not promote until the author asks.
