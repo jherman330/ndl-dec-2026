@@ -1,4 +1,4 @@
-input_hash: abccdc0e2ac716c5ba11941a9f4e3b0f02212bae8f24e544edce969658cbee1e
+input_hash: b29319224f629d52f66622ef115ce71006ef7e5077dfe1c666f5f7f857a01fd1
 inventory_includes: []
 requested_sources: []
 selected:
@@ -821,7 +821,7 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this mine encounter does not need.
-notes: Hash refreshed after approved shield and testimony promotions. Selected sources unchanged. Borrowed-kit ended on the road. The Watch organization remains distinct from the traveling patrol. The last-known remaining Highmere Watch location is the tavern gathering.
+notes: Hash refreshed after approved shield and testimony promotions. Selected sources unchanged. Borrowed-kit ended on the road. The Watch organization remains distinct from the traveling patrol. The last-known remaining Highmere Watch location is the tavern gathering. Hash refreshed after childhood prose-v1 promotion. Selected sources unchanged.
 scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
 work: domain/anvernish/book1/work
 type: context-selection

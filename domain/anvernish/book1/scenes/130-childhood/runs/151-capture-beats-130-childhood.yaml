@@ -1,0 +1,18 @@
+id: domain/anvernish/book1/runs/151-capture-beats-130-childhood
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/beats/130-childhood
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/130-childhood
+  - domain/anvernish/book1/beats/130-childhood
+outputs:
+  - domain/anvernish/book1/beats/130-childhood
+prompt: >-
+  Author asked to revise childhood beats so the initial Varkesh attack on the
+  teacher establishes physical appearance: approximately nine feet tall,
+  spotted, hyena-like, long powerful arms, hunched beneath the classroom
+  ceiling. Scale is conveyed through the classroom. Description stays inside
+  the violent action. Existing attack events are preserved.
+next_action: Revise the existing childhood prose as a candidate. Do not promote until the author asks.

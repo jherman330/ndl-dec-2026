@@ -1,4 +1,4 @@
-input_hash: a122c1f2b123eb0e1bfa174c934e881f0b08c89885ba4552d67fb953f3be4af1
+input_hash: e36e360260ea53e8abb6920d39d0b6120cfce94b043bb21dda5388e1f62ea036
 inventory_includes: []
 requested_sources: []
 selected:
@@ -317,7 +317,7 @@ projection:
   - source_id: domain/anvernish/world/magic-system
     section_id: 22-open
 - kind: entity
-  text: The Varkesh are a species of Avernesh and a persistent ecological threat. Hyenas are the behavioral model. They are cunning, persistent, opportunistic, intelligent, fast, physically dangerous, self-preserving, and adaptable. They can move upright or drop onto all fours. An individual is stronger than an average human and is not overwhelmingly powerful. They hunt in coordination, communicate, and have a rudimentary culture. They prey on poorly defended settlements and retreat from superior force. Distinctive calls are known to experienced travelers. They rove in bands and raid various parts. Every frontier settlement knows them. They are independent of the demon. Appearance details, weapons, and culture stay open. Two Varkesh breach this schoolhouse.
+  text: The Varkesh are a species of Avernesh and a persistent ecological threat. Hyenas are the behavioral model. They are cunning, persistent, opportunistic, intelligent, fast, physically dangerous, self-preserving, and adaptable. They can move upright or drop onto all fours. An individual is stronger than an average human and is not overwhelmingly powerful. They hunt in coordination, communicate, and have a rudimentary culture. They prey on poorly defended settlements and retreat from superior force. Distinctive calls are known to experienced travelers. They rove in bands and raid various parts. Every frontier settlement knows them. They are independent of the demon. The species bio still lists appearance details, weapons, and culture as open. Raw source notes a spotted hyena-like look from the received image, which the bio has not confirmed. This scene's beats now require the initial attack on the teacher to establish an approximately nine-foot-tall, spotted, hyena-like Varkesh with long, powerful arms, hunched beneath the classroom ceiling. Convey that scale through the classroom and the attack. Do not pause the violence for a detached creature description. Weapons remain unconfirmed. Two Varkesh breach this schoolhouse.
   sources:
   - source_id: domain/anvernish/world/bios/monsters/varkesh
     section_id: 1-identity
@@ -356,7 +356,7 @@ projection:
   - source_id: domain/anvernish/book1/spine
     section_id: point-5
 - kind: constraint
-  text: The locked names are Kimmi and Kaelin. Do not invent a locked settlement name. Do not invent a locked king. Do not turn the schoolhouse into a mage school. Do not confirm the family deaths to the children or the reader. Do not extend the scene into the discovery of those deaths or their subsequent upbringing. Do not depict Kaelin as understanding or deliberately using weave-sight or Time. Do not treat adult bodies, adult ranks, or later weaving mastery as current childhood conditions. Varkesh appearance details and weapons stay open. The demon is not established as the cause of this childhood attack.
+  text: The locked names are Kimmi and Kaelin. Do not invent a locked settlement name. Do not invent a locked king. Do not turn the schoolhouse into a mage school. Do not confirm the family deaths to the children or the reader. Do not extend the scene into the discovery of those deaths or their subsequent upbringing. Do not depict Kaelin as understanding or deliberately using weave-sight or Time. Do not treat adult bodies, adult ranks, or later weaving mastery as current childhood conditions. The species bio still lists Varkesh appearance details and weapons as open. This scene's beats now require the initial attack to show an approximately nine-foot-tall, spotted, hyena-like Varkesh with long, powerful arms, hunched beneath the classroom ceiling. Do not invent confirmed weapons. The demon is not established as the cause of this childhood attack.
   sources:
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: 9-constraints
@@ -424,7 +424,7 @@ unresolved_questions:
 - The childhood settlement has no locked name.
 - Kimmi's birthplace, if distinct from this childhood settlement, is open.
 - Childhood appearance details beyond the locked ages are not separately specified.
-- Varkesh appearance details, weapons, and culture stay open.
+- The species bio still lists Varkesh appearance details, weapons, and culture as open. This scene's beats specify the attack appearance for the page.
 - Whether Varkesh weave stays open.
 - Whether weave-sight is unique, rare, or common stays open.
 - Whether Time shows a fixed or possible future stays open.
@@ -439,13 +439,14 @@ contradictions:
 - Politics and geography describe the adult watch, Kimmi as captain, and her tavern. This scene is twelve years earlier. Preserve the adult institutional facts as later knowledge. Do not silently make the children watch soldiers.
 - The Varkesh bio still lists whether they appear in Book One as open. The childhood scene, spine, geography, and biographies now say Varkesh attack in this childhood scene. Preserve both wordings. Do not drop the attack.
 - Varkesh history says the demon's growing influence later pushes larger numbers toward settlements. That later pressure is not established as the cause of this childhood attack.
+- 'The Varkesh bio still lists appearance as open. The childhood beats now require a specific attack appearance on the page. Preserve both: do not rewrite the bio in this pass, and do not omit the beat appearance from the revision.'
 temporal_limitations:
 - Approved initial worldstate supplies the opening conditions for the childhood scope.
 - Previous presented scenes belong to book-present or primordial scopes and are not childhood predecessor continuity.
 - Approved book-present observations belong to a later temporal scope and are not childhood continuity.
 - Biographies mix later developments with childhood facts. Projection keeps childhood and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
 - Adult Time modes describe later practiced capability. This scene is the first instinctive manifestation.
-notes: Hash refreshed after the investigative-assignment promotion. Childhood selection content unchanged. Childhood prose preserved.
+notes: Selection refreshed after childhood beats required Varkesh physical appearance during the initial attack. Canonical childhood prose is still the baseline.
 scene_id: domain/anvernish/book1/scenes/130-childhood
 work: domain/anvernish/book1/work
 type: context-selection

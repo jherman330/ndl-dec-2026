@@ -1,0 +1,21 @@
+id: domain/anvernish/book1/runs/152-revise-prose-130-childhood
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/130-childhood
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/130-childhood
+  - domain/anvernish/book1/scenes/130-childhood/prose/prose
+outputs:
+  - domain/anvernish/book1/scenes/130-childhood/prose/revisions/prose-v1
+prompt: >-
+  Author asked for a surgical childhood revision that establishes the Varkesh
+  physically during the initial attack on the master: approximately nine feet
+  tall, spotted, hyena-like, long powerful arms, hunched beneath the classroom
+  ceiling. Description stays inside the violent action. Baseline was canonical
+  prose hash 495a042f160af5fad940fec66287d88b11123c639fa003fbfb769b9ea640e6e2.
+  Intervention was surgical correction of the window-attack sentence. Candidate
+  prose-v1 was stored. Promotion was not authorized. Canonical prose was left
+  unchanged.
+next_action: Author review of prose-v1 affected passage. Do not promote until the author asks.

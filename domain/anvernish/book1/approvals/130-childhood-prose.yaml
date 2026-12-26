@@ -2,10 +2,10 @@ id: domain/anvernish/book1/approvals/130-childhood-prose
 type: approval
 work: domain/anvernish/book1/work
 reviewer: author
-decided_at: '2026-12-22T21:07:44+00:00'
+decided_at: '2026-12-26T16:41:04+00:00'
 decision: approved
 artifact_ids:
 - domain/anvernish/book1/scenes/130-childhood
 hashes:
-  prose: 495a042f160af5fad940fec66287d88b11123c639fa003fbfb769b9ea640e6e2
-notes: Working narrative approval of current prose. Not editorially final.
+  prose: 93b9b144590360f50fc43d60ac13db194c5d3ccc1c77cf73a55d22873cc9a17a
+notes: Prose approved for domain/anvernish/book1/scenes/130-childhood. Scene-card status is unchanged.

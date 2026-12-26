@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/history/130-childhood-prose-001
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-22T21:07:44+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/scenes/130-childhood
+hashes:
+  prose: 495a042f160af5fad940fec66287d88b11123c639fa003fbfb769b9ea640e6e2
+notes: Working narrative approval of current prose. Not editorially final.
+historical: true
+revision: 1

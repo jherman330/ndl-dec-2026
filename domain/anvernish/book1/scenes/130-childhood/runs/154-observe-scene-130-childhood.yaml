@@ -1,0 +1,18 @@
+id: domain/anvernish/book1/runs/154-observe-scene-130-childhood
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/130-childhood
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/130-childhood
+  - domain/anvernish/book1/scenes/130-childhood/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/130-childhood
+  - domain/anvernish/book1/worldstate/130-childhood
+prompt: >-
+  Observation of promoted childhood prose-v1. The first Varkesh is seen filling
+  the broken window, hunched beneath the ceiling, with spotted hide and a long
+  arm. Prior childhood events and withheld family deaths are preserved. The
+  Varkesh appearance enrichment proposal was left unaccepted.
+next_action: Author review of the draft observation and the Varkesh appearance enrichment. Do not approve the observation until the author asks.

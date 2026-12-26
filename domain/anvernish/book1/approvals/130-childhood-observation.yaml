@@ -2,12 +2,12 @@ id: domain/anvernish/book1/approvals/130-childhood-observation
 type: approval
 work: domain/anvernish/book1/work
 reviewer: author
-decided_at: '2026-12-26T02:06:52+00:00'
+decided_at: '2026-12-26T16:50:08+00:00'
 decision: approved
 artifact_ids:
 - domain/anvernish/book1/observations/130-childhood
 - domain/anvernish/book1/worldstate/130-childhood
 hashes:
-  prose: 495a042f160af5fad940fec66287d88b11123c639fa003fbfb769b9ea640e6e2
-  observation: 911f6cc7ebf16eaf7072a2f5510492cfbabc5aa6d057b4a23cdfa10e2648cea8
-notes: Reapproved after correcting misleading draft observation wording. Childhood prose unchanged.
+  prose: 93b9b144590360f50fc43d60ac13db194c5d3ccc1c77cf73a55d22873cc9a17a
+  observation: dd2c5ea66d7a593d786f964fef6e93cfc275dac3c4316a8f31c87151bb0f6d07
+notes: Observation approved for domain/anvernish/book1/scenes/130-childhood. Derived worldstate follows this observation and was not approved independently.

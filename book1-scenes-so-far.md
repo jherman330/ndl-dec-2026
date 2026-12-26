@@ -322,7 +322,7 @@ Kaelin stood up so fast his slate slipped to the floor.
 
 “Master—”
 
-The next window came in whole. The frame struck the master across the shoulder, and he went down with a Varkesh on top of him. Kaelin saw one of its feet hook over the sill. The claws took the paint off in curls.
+The next window came in whole. The frame struck the master across the shoulder, and he went down with a Varkesh on top of him. It filled the broken window and still hunched beneath the ceiling, its spotted hide scraping the plaster. One long arm held him to the flags. Kaelin saw one of its feet hook over the sill. The claws took the paint off in curls.
 
 For a breath nobody got up. The master had a hand against the creature's jaw and his mouth was open. Then the creature wrenched its head sideways, and the little ones began to scream.
 

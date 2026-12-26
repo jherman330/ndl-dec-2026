@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/130-childhood
 status: approved
 scope: childhood
 prose_ref: domain/anvernish/book1/scenes/130-childhood/prose/prose.md
-prose_hash: 495a042f160af5fad940fec66287d88b11123c639fa003fbfb769b9ea640e6e2
+prose_hash: 93b9b144590360f50fc43d60ac13db194c5d3ccc1c77cf73a55d22873cc9a17a
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -34,12 +34,16 @@ events:
   - excerpt: Then something moved among the trees. One of the lines went taut.
     basis: explicit
 - id: varkesh-attack-school
-  summary: Varkesh break into the schoolhouse. The master is brought down. Children panic.
+  summary: Varkesh break into the schoolhouse. The first creature fills the broken window, hunches beneath the ceiling, shows spotted hide and a long arm, and brings the master down. Children panic.
   basis: explicit
   evidence:
   - excerpt: The next window came in whole.
     basis: explicit
   - excerpt: he went down with a Varkesh on top of him.
+    basis: explicit
+  - excerpt: It filled the broken window and still hunched beneath the ceiling, its spotted hide scraping the plaster.
+    basis: explicit
+  - excerpt: One long arm held him to the flags.
     basis: explicit
   - excerpt: Then the creature wrenched its head sideways, and the little ones began to scream.
     basis: explicit
@@ -300,6 +304,14 @@ reader_revelations:
   evidence:
   - excerpt: He shook off the girl's hand and went back.
     basis: explicit
+- id: varkesh-seen
+  statement: The reader sees the first Varkesh as a large spotted creature that fills the broken window, hunches beneath the classroom ceiling, and holds the master down with a long arm. The page does not state a height or explain the species.
+  basis: explicit
+  evidence:
+  - excerpt: It filled the broken window and still hunched beneath the ceiling, its spotted hide scraping the plaster.
+    basis: explicit
+  - excerpt: One long arm held him to the flags.
+    basis: explicit
 - id: first-extraordinary-seeing
   statement: The reader sees Kaelin notice bright lines and later see danger before it happens. The page does not name these experiences or explain them.
   basis: explicit
@@ -417,6 +429,15 @@ enrichment:
       basis: explicit
     - excerpt: The horse was still on its feet.
       basis: explicit
-notes: Approved observation of the childhood page. Childhood prior state is the approved initial childhood baseline. Both families are killed in this attack. That objective truth is distinct from what the children currently know and from what the page reveals to the reader. The childhood settlement name may remain unspecified. Childhood conditions are not carried into book-present. No enrichment is accepted.
+  - id: varkesh-attack-appearance
+    summary: The childhood page shows a Varkesh filling the schoolhouse window, hunched beneath the ceiling, with spotted hide and a long arm. The species bio still lists appearance as open. This is page evidence for author review, not a bio rewrite.
+    basis: explicit
+    proposed_destination: domain/anvernish/world/bios/monsters/varkesh
+    evidence:
+    - excerpt: It filled the broken window and still hunched beneath the ceiling, its spotted hide scraping the plaster.
+      basis: explicit
+    - excerpt: One long arm held him to the flags.
+      basis: explicit
+notes: Approved observation of the promoted childhood page. The first Varkesh is now seen filling the broken window, hunched beneath the ceiling, with spotted hide and a long arm. Prior childhood events, withheld family deaths, and unaccepted enrichment are preserved. No enrichment is accepted.
 freshness: current
-revision: 2
+revision: 3
