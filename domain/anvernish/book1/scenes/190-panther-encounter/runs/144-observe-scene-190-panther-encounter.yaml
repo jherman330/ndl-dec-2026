@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/144-observe-scene-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/190-panther-encounter
+  - domain/anvernish/book1/worldstate/190-panther-encounter
+prompt: Observation of promoted panther prose-v14. Prior hunt state is authoritative. Garrick's torn breath now catches in his throat. Previous author enrichment decisions were preserved. The unnamed watchman remains unaccepted.
+next_action: Observation approved after the surgical panther reaction correction. Do not begin another editorial pass.

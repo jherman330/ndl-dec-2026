@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/145-youth-flashback
 status: approved
 scope: youth
 prose_ref: domain/anvernish/book1/scenes/145-youth-flashback/prose/prose.md
-prose_hash: 59f760d5e76c40bc4667b87ee2b572216ba62a204f4b95acd64771ff972d122f
+prose_hash: 64a7a55d6a21bbe6c6f6675d6c79877a17197b61cc5ba9e0d1c50dc1a448d70f
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -14,10 +14,10 @@ prior_state:
   as_of: initial
 events:
 - id: evening-gathering
-  summary: An evening gathering is underway in the common yard. Kimmi sits with Mara, Lissa, and Tamsin while the younger folk wait for dancing.
+  summary: Two years earlier, an evening gathering is underway in the common yard. Kimmi sits with Mara, Lissa, and Tamsin while the younger folk wait for dancing.
   basis: explicit
   evidence:
-  - excerpt: The evening had gathered itself in the common yard the way evenings did when the work was done and no one was in a hurry to go home.
+  - excerpt: Two years earlier, the evening had gathered itself in the common yard the way evenings did when the work was done and no one was in a hurry to go home.
     basis: explicit
   - excerpt: Kimmi sat on the lip of a barrel with her friends around her
     basis: explicit
@@ -338,6 +338,6 @@ enrichment:
       basis: explicit
     - excerpt: people who had seen Kimmi do this sort of thing before
       basis: explicit
-notes: Author-reviewed observation of the approved Youth Flashback page. Youth prior state is the approved initial youth baseline. The gathering confirms existing youth strength and shows Kimmi's private attraction. Kaelin's awareness remains unresolved. Mara, Lissa, and Tamsin are accepted as incidental named characters. No additional biographical details are invented. Watch membership, settlement name, youth durability and healing, Highmere distance, and Kaelin's private intentions remain unresolved. The flashback consumes no book-present travel time. Youth conditions are not carried into book-present.
+notes: Observation of promoted youth prose-v1. The opening now marks the flashback as two years earlier, consistent with Kaelin at twenty-two and the established book-present ages. Youth prior state is the approved initial youth baseline. The gathering confirms existing youth strength and shows Kimmi's private attraction. Kaelin's awareness remains unresolved. Mara, Lissa, and Tamsin remain accepted as incidental named characters. Watch membership, settlement name, youth durability and healing, Highmere distance, and Kaelin's private intentions remain unresolved. The flashback consumes no book-present travel time. Youth conditions are not carried into book-present. Previous author enrichment decisions are preserved.
 freshness: current
-revision: 1
+revision: 2

@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/190-panther-encounter
 status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/190-panther-encounter/prose/prose.md
-prose_hash: 46b38afd7703a1f75f47c7914bfb774c4900f95f7842001e407fd73e011a24b6
+prose_hash: b78aa7ba85524c6714d75d9002397831defb60ba4f09e568e5f49fba1489c907
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -684,6 +684,6 @@ enrichment:
     status: accepted
     true_in: book-present
     support: establish
-notes: Observation of promoted panther prose-v12. Prior hunt state is authoritative. Morning recovery, replacement sword, Brenna's death, and the unresolved magical crisis are recorded from the page. Kimmi buckles the sound shield taken at the tavern. Borrowed-kit remains ended. The page no longer names Vitality; the influx remains unnamed. Kimmi's survival and Vitality awakening are not confirmed. Sylvan is not named on the page. Visible appearance matches the established Sylvan biography and does not require a new enrichment. Kaelin's interference is refusal of this unfamiliar working, not loss of established thread manipulation and not independent Vitality weaving. The traveling patrol is distinct from remaining Highmere Watch personnel. Previous author enrichment decisions are preserved.
+notes: Observation of promoted panther prose-v14. Prior hunt state is authoritative. Morning recovery, replacement sword, Brenna's death, and the unresolved magical crisis are recorded from the page. Garrick's torn breath now catches in his throat rather than repeating Brenna's unfinished sound. Kimmi buckles the sound shield taken at the tavern. Borrowed-kit remains ended. The page no longer names Vitality; the influx remains unnamed. Kimmi's survival and Vitality awakening are not confirmed. Sylvan is not named on the page. Visible appearance matches the established Sylvan biography and does not require a new enrichment. Kaelin's interference is refusal of this unfamiliar working, not loss of established thread manipulation and not independent Vitality weaving. The traveling patrol is distinct from remaining Highmere Watch personnel. Previous author enrichment decisions are preserved.
 freshness: current
-revision: 4
+revision: 5

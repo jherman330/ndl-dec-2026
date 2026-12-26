@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/history/145-youth-flashback-prose-001
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-24T23:53:58+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/scenes/145-youth-flashback
+hashes:
+  prose: 59f760d5e76c40bc4667b87ee2b572216ba62a204f4b95acd64771ff972d122f
+notes: Author approved the Youth Flashback prose after review. No revision requested.
+historical: true
+revision: 1

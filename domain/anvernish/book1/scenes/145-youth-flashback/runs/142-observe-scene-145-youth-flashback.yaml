@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/142-observe-scene-145-youth-flashback
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/145-youth-flashback
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/145-youth-flashback
+  - domain/anvernish/book1/scenes/145-youth-flashback/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/145-youth-flashback
+  - domain/anvernish/book1/worldstate/145-youth-flashback
+prompt: Observation of promoted youth prose-v1. The opening now marks the flashback as two years earlier. Previous author enrichment decisions were preserved. Settlement name, Highmere distance, and Kaelin's private intentions remain unresolved.
+next_action: Observation approved after the surgical youth opening correction. Do not begin another editorial pass.

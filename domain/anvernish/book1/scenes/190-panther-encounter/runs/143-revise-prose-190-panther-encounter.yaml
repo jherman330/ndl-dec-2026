@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/143-revise-prose-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/revisions/prose-v14
+outputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/prose
+prompt: >-
+  Author accepted the Act One editorial review and authorized one surgical
+  panther correction. Candidate prose-v14 varied Garrick's adjacent reaction so
+  it no longer repeats never became a word. Brenna's line was left unchanged.
+  Comparative review confirmed the surrounding page, viewpoint, and combat
+  choreography were preserved. Promotion of prose-v14 was authorized. Previous
+  canonical body was archived as prose-v15. Promotion did not itself approve
+  the prose.
+next_action: Approve the promoted panther prose, then observe and approve the observation.

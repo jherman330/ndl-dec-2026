@@ -96,7 +96,7 @@ Brenna had stepped to keep the point in. The panther's rake took her across the 
 
 She made a sound that never became a word. The spear she had oiled that morning struck a root and rolled. She went down on the open ground between two roots, one hand still half-raised as if she meant to catch the haft. Blood came at once, too much, soaking the mail she had tightened at the storehouse door. Garrick shouted her name and started toward her. Torven's bark stopped him: "Point! Keep the point on it!" Garrick's spear wavered, then came back up, because the animal was still moving. Kimmi saw Brenna's eyes, surprised more than afraid, the same dry look she had given the morning's theatrics. Then the surprise went out of them. Her hand dropped. The oil-dark fingers opened on empty air.
 
-Garrick made a torn breath that never became a word. He did not go to her. He could not. The panther was between them. Torven's jaw had gone hard. He stepped over a root so his point still covered Brenna's body, as if a dead soldier could still be flanked.
+Garrick made a torn breath that caught in his throat. He did not go to her. He could not. The panther was between them. Torven's jaw had gone hard. He stepped over a root so his point still covered Brenna's body, as if a dead soldier could still be flanked.
 
 The panther, wounded and suddenly less interested in the spears, bunched and sprang for the big tree. Claws bit bark. It went up the trunk in a rush of black, using the scars as holds, and vanished into the overlapping foliage above, swallowed by leaves that had hidden it once already.
 

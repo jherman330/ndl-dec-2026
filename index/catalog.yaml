@@ -226,6 +226,16 @@ artifacts:
   status: null
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/approvals/history/140-road-to-stonehollow-prose-002.yaml
+- id: domain/anvernish/book1/approvals/history/145-youth-flashback-observation-001
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/145-youth-flashback-observation-001.yaml
+- id: domain/anvernish/book1/approvals/history/145-youth-flashback-prose-001
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/145-youth-flashback-prose-001.yaml
 - id: domain/anvernish/book1/approvals/history/150-stonehollow-approach-observation-001
   type: approval
   status: null
@@ -286,6 +296,11 @@ artifacts:
   status: null
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/approvals/history/190-panther-encounter-observation-003.yaml
+- id: domain/anvernish/book1/approvals/history/190-panther-encounter-observation-004
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/190-panther-encounter-observation-004.yaml
 - id: domain/anvernish/book1/approvals/history/190-panther-encounter-prose-001
   type: approval
   status: null
@@ -301,6 +316,11 @@ artifacts:
   status: null
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/approvals/history/190-panther-encounter-prose-003.yaml
+- id: domain/anvernish/book1/approvals/history/190-panther-encounter-prose-004
+  type: approval
+  status: null
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/approvals/history/190-panther-encounter-prose-004.yaml
 - id: domain/anvernish/book1/approvals/history/initial-worldstate-001
   type: approval
   status: null
@@ -601,6 +621,11 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/140-road-to-stonehollow/observations/history/002-observation.yaml
+- id: domain/anvernish/book1/observations/history/145-youth-flashback-001
+  type: narrative-observation
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/145-youth-flashback/observations/history/001-observation.yaml
 - id: domain/anvernish/book1/observations/history/150-stonehollow-approach-001
   type: narrative-observation
   status: superseded
@@ -631,6 +656,11 @@ artifacts:
   status: superseded
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/190-panther-encounter/observations/history/003-observation.yaml
+- id: domain/anvernish/book1/observations/history/190-panther-encounter-004
+  type: narrative-observation
+  status: superseded
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/190-panther-encounter/observations/history/004-observation.yaml
 - id: domain/anvernish/book1/questions/can-the-soldiers-protect-those-still-in-danger
   type: question
   status: draft
@@ -966,6 +996,26 @@ artifacts:
   status: completed
   work: domain/anvernish/book1/work
   path: domain/anvernish/book1/scenes/190-panther-encounter/runs/140-observe-scene-190-panther-encounter.yaml
+- id: domain/anvernish/book1/runs/141-revise-prose-145-youth-flashback
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/145-youth-flashback/runs/141-revise-prose-145-youth-flashback.yaml
+- id: domain/anvernish/book1/runs/142-observe-scene-145-youth-flashback
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/145-youth-flashback/runs/142-observe-scene-145-youth-flashback.yaml
+- id: domain/anvernish/book1/runs/143-revise-prose-190-panther-encounter
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/190-panther-encounter/runs/143-revise-prose-190-panther-encounter.yaml
+- id: domain/anvernish/book1/runs/144-observe-scene-190-panther-encounter
+  type: run
+  status: completed
+  work: domain/anvernish/book1/work
+  path: domain/anvernish/book1/scenes/190-panther-encounter/runs/144-observe-scene-190-panther-encounter.yaml
 - id: domain/anvernish/book1/runs/15-write-scene-000-cold-open
   type: run
   status: completed

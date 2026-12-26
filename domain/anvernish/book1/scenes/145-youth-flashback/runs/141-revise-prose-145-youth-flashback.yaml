@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/141-revise-prose-145-youth-flashback
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/145-youth-flashback
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/145-youth-flashback
+  - domain/anvernish/book1/scenes/145-youth-flashback/prose/revisions/prose-v1
+outputs:
+  - domain/anvernish/book1/scenes/145-youth-flashback/prose/prose
+prompt: >-
+  Author accepted the Act One editorial review and authorized one surgical
+  youth correction. Candidate prose-v1 added Two years earlier to the opening,
+  matching the childhood convention. Chronology was verified: book-present
+  Kaelin is twenty-four and Kimmi twenty; youth Kaelin is twenty-two and Kimmi
+  eighteen. Comparative review confirmed the rest of the page was preserved.
+  Promotion of prose-v1 was authorized. Previous canonical body was archived as
+  prose-v2. Promotion did not itself approve the prose.
+next_action: Approve the promoted youth prose, then observe and approve the observation.
