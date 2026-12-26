@@ -1,0 +1,46 @@
+id: domain/anvernish/book1/scenes/135-failing-weave
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 135
+act_id: domain/anvernish/book1/spine/act-1
+temporal_scope: book-present
+literary_intent: >-
+  Brief disembodied cinematic interlude establishing the larger threat and magical wonder before the road to Stonehollow. Travel from living landscape into barren dark woodland and descend a vast distance into ancient stone. Reveal a beautiful immense prison under patient, intelligent pressure. Let accumulating broken threads imply deterioration despite repair.
+reader_learning:
+  - An immense unidentified presence is confined by a vast magical lattice.
+  - Broken strands are replaced by power from an unidentified source, yet spent strands accumulate below.
+  - The presence appears to test its confinement methodically.
+reader_wonder:
+  - What is imprisoned here, and what sustains the prison?
+  - Is the barren woodland connected to the prison?
+  - How long can the bindings hold?
+reader_withhold:
+  - The prisoner's identity, human host, history, location name, Sylvan's involvement, mountain consciousness, repair source and eventual escape.
+  - Any confirmed causal explanation for the woodland disturbance.
+beats_id: domain/anvernish/book1/beats/135-failing-weave
+summary: >-
+  Author truth: the imprisoned demon within Aldemar is testing the ancient mountain prison. The reader sees only an obscured dark form, the immense lattice and repeated damage and repair. No escape occurs.
+transition: >-
+  Standalone untitled interlude after childhood and before the road. Return to the Watch in the next scene without a character witnessing or knowing this event.
+author_requirements:
+  - Roughly 300–450 words as flexible guidance; no dialogue, exposition, named viewpoint or internal monologue.
+  - Use a disembodied mind's-eye sweep across terrain into barren dark woods, then a long descent into an immense cavern.
+  - Monumental stone pillars seemingly as old as the world anchor a suspended roughly spherical opaque lattice of multicolored threads and weaves.
+  - The dark form presses and stretches the membrane; a few strands break and fall. Unidentified power makes the damaged section whole again.
+  - Reveal the slowly growing accumulation of dead threads below. Do not establish new definitive repair mechanics or quantify the remaining lifespan.
+  - Demonstrate patient intelligence through repeated deliberate testing, not explicit explanation or indiscriminate thrashing.
+  - Preserve all existing prose and character journeys; no protagonist knowledge or new capability.
+cast:
+  appearing: []
+  impacting: []
+dependencies:
+  characters: []
+  locations: []
+  factions: []
+  entities: []
+  artifacts:
+    - domain/anvernish/world/world
+    - domain/anvernish/world/geography
+    - domain/anvernish/world/magic-system
