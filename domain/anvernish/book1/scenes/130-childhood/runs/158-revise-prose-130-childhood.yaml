@@ -1,0 +1,18 @@
+id: domain/anvernish/book1/runs/158-revise-prose-130-childhood
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/130-childhood
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/130-childhood
+  - domain/anvernish/book1/scenes/130-childhood/prose/revisions/prose-v3
+outputs:
+  - domain/anvernish/book1/scenes/130-childhood/prose/prose
+prompt: >-
+  Author approved childhood prose-v3 for promotion. Promotion archived the
+  previous canonical body as prose-v4 and wrote prose-v3 to prose/prose.md.
+  Canonical hash is 00e6702c9282f291ced69cac7dcfe7bbb0ac33de800ded0dfe97c54abc7002ae.
+  The author then approved the promoted prose. No further creative changes were
+  introduced.
+next_action: Childhood prose-v3 is promoted. Complete observation approval and downstream reconciliation.

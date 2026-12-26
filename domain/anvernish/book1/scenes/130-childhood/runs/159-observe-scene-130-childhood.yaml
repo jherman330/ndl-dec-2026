@@ -1,0 +1,18 @@
+id: domain/anvernish/book1/runs/159-observe-scene-130-childhood
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/130-childhood
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/130-childhood
+  - domain/anvernish/book1/scenes/130-childhood/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/130-childhood
+  - domain/anvernish/book1/worldstate/130-childhood
+prompt: >-
+  Observation of promoted childhood prose-v3. Later danger warnings share the
+  earlier bright lines. After safety, pressure settles behind Kaelin's eyes.
+  Prior childhood events and withheld family deaths are preserved. Enrichment
+  proposals remain unaccepted.
+next_action: Approve the observation. Refresh stale context selections and the canonical manuscript. Do not begin another editorial pass.

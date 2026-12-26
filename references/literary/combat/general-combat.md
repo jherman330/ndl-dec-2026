@@ -1,3 +1,12 @@
+---
+id: references/literary/combat/general-combat
+type: article
+work: references/homeland/work
+subtype: other
+title: General combat tactics and spatial geometry
+status: draft
+---
+
 # General combat — tactics and spatial geometry
 
 Status: living literary guidance; not fictional canon.

@@ -1,3 +1,12 @@
+---
+id: references/literary/combat/feline-predator
+type: article
+work: references/homeland/work
+subtype: other
+title: Giant feline predator combat choreography
+status: draft
+---
+
 # Giant feline predator — combat choreography
 
 Status: living literary guidance; not fictional canon.

@@ -1,4 +1,4 @@
-input_hash: e36e360260ea53e8abb6920d39d0b6120cfce94b043bb21dda5388e1f62ea036
+input_hash: 05120b1c2c58ffbc44c0bc295b602eb9327682b7b326d53c2a41d7bc3c42b683
 inventory_includes: []
 requested_sources: []
 selected:
@@ -306,7 +306,7 @@ projection:
   - source_id: domain/anvernish/world/bios/kaelin
     section_id: 8-knowledge-and-belief
 - kind: magic
-  text: Author knowledge. Time concerns temporal relationships. A known manifestation lets a weaver perceive events before they occur. That awareness does not automatically grant the speed, strength, position, or means to respond. Time is how Kaelin escaped this childhood attack. In this scene it first manifests as instinctive perception of immediate future danger. He does not consciously manipulate Time, slow the world, cast spells, or understand the ability. Time travel, stopping time, and altering history are not established capabilities. Whether the perceived future is fixed or conditional stays open.
+  text: Author knowledge. Time concerns temporal relationships. A known manifestation lets a weaver perceive events before they occur. That awareness does not automatically grant the speed, strength, position, or means to respond. Time is how Kaelin escaped this childhood attack. In this scene it first manifests as instinctive perception of immediate future danger. Those later warnings belong to the same involuntary perception as the bright lines he first saw in the schoolhouse. Repeated experiences accumulate physical and mental strain. Later practiced Time costs him, beginning as pressure behind the eyes, and combat foresight shrinks with fatigue. He does not consciously manipulate Time, slow the world, cast spells, or understand the ability. Time travel, stopping time, and altering history are not established capabilities. Whether the perceived future is fixed or conditional stays open.
   sources:
   - source_id: domain/anvernish/world/magic-system
     section_id: 10-time
@@ -356,7 +356,7 @@ projection:
   - source_id: domain/anvernish/book1/spine
     section_id: point-5
 - kind: constraint
-  text: The locked names are Kimmi and Kaelin. Do not invent a locked settlement name. Do not invent a locked king. Do not turn the schoolhouse into a mage school. Do not confirm the family deaths to the children or the reader. Do not extend the scene into the discovery of those deaths or their subsequent upbringing. Do not depict Kaelin as understanding or deliberately using weave-sight or Time. Do not treat adult bodies, adult ranks, or later weaving mastery as current childhood conditions. The species bio still lists Varkesh appearance details and weapons as open. This scene's beats now require the initial attack to show an approximately nine-foot-tall, spotted, hyena-like Varkesh with long, powerful arms, hunched beneath the classroom ceiling. Do not invent confirmed weapons. The demon is not established as the cause of this childhood attack.
+  text: The locked names are Kimmi and Kaelin. Do not invent a locked settlement name. Do not invent a locked king. Do not turn the schoolhouse into a mage school. Do not confirm the family deaths to the children or the reader. Do not extend the scene into the discovery of those deaths or their subsequent upbringing. Do not depict Kaelin as understanding or deliberately using weave-sight or Time. Do not treat adult bodies, adult ranks, or later weaving mastery as current childhood conditions. The species bio still lists Varkesh appearance details and weapons as open. This scene's beats now require the initial attack to show an approximately nine-foot-tall, spotted, hyena-like Varkesh with long, powerful arms, hunched beneath the classroom ceiling. Do not invent confirmed weapons. The demon is not established as the cause of this childhood attack. Do not name Time weaving. Do not show Kaelin understanding or controlling the seeing. Do not introduce a collapse or medical emergency. Preserve the Varkesh appearance already on the page and the quiet blanket ending.
   sources:
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: 9-constraints
@@ -434,6 +434,7 @@ unresolved_questions:
 - What happened to their families remains a reader question in this scene.
 - What Kaelin perceived in the spiderweb remains a reader question.
 - How he anticipated unseen dangers remains a reader question.
+- What did that seeing cost him?
 contradictions:
 - Kimmi's and Kaelin's biographies mix childhood ages with adult identity, appearance, rank, and later capabilities. Treat this scene from the childhood facts. Do not silently apply adult bodies or adult roles.
 - Politics and geography describe the adult watch, Kimmi as captain, and her tavern. This scene is twelve years earlier. Preserve the adult institutional facts as later knowledge. Do not silently make the children watch soldiers.
@@ -446,7 +447,7 @@ temporal_limitations:
 - Approved book-present observations belong to a later temporal scope and are not childhood continuity.
 - Biographies mix later developments with childhood facts. Projection keeps childhood and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
 - Adult Time modes describe later practiced capability. This scene is the first instinctive manifestation.
-notes: Selection refreshed after childhood beats required Varkesh physical appearance during the initial attack. Canonical childhood prose is still the baseline.
+notes: Selection refreshed after childhood card and beats required the later warnings to connect to the schoolhouse perception and to leave a recognizable cost after safety. Canonical childhood prose is now the promoted prose-v3 page.
 scene_id: domain/anvernish/book1/scenes/130-childhood
 work: domain/anvernish/book1/work
 type: context-selection

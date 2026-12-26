@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/157-revise-prose-130-childhood
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/130-childhood
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/130-childhood
+  - domain/anvernish/book1/scenes/130-childhood/prose/prose
+outputs:
+  - domain/anvernish/book1/scenes/130-childhood/prose/revisions/prose-v3
+prompt: >-
+  Author asked for a surgical childhood revision that connects the falling-horse
+  and notched-ear Varkesh warnings to the earlier bright lines, and that lets
+  accumulated magical strain become apparent after relative safety. Baseline was
+  canonical prose hash 93b9b144590360f50fc43d60ac13db194c5d3ccc1c77cf73a55d22873cc9a17a.
+  Intervention was local enrichment of three passages. Candidate prose-v3 was
+  stored. Promotion was not authorized. Canonical prose was left unchanged.
+next_action: Author review of prose-v3 affected passages. Do not promote until the author asks.

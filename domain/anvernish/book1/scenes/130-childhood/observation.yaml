@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/130-childhood
 status: approved
 scope: childhood
 prose_ref: domain/anvernish/book1/scenes/130-childhood/prose/prose.md
-prose_hash: 93b9b144590360f50fc43d60ac13db194c5d3ccc1c77cf73a55d22873cc9a17a
+prose_hash: 00e6702c9282f291ced69cac7dcfe7bbb0ac33de800ded0dfe97c54abc7002ae
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -68,16 +68,20 @@ events:
   - excerpt: He hooked his hands beneath her knees.
     basis: explicit
 - id: danger-seen-ahead
-  summary: Kaelin sees a horse fall across his path, then lives the same fall as it happens. He later sees a Varkesh before it appears and turns aside in time.
+  summary: A fine brightness like the earlier ditch lines goes taut before the horse falls. Kaelin later sees a bright line on the wall and a Varkesh before it appears, and turns aside in time.
   basis: explicit
   evidence:
+  - excerpt: A fine brightness, like the lines he had seen over the ditch, went taut across the stones.
+    basis: explicit
   - excerpt: He saw a white hoof slide on the lip of the stone trough, and the horse came down across the very place he was about to put his foot.
     basis: explicit
   - excerpt: The horse was still on its feet.
     basis: explicit
   - excerpt: One white hoof came down on the lip of the trough.
     basis: explicit
-  - excerpt: Kaelin looked at it and saw, as close as if its cheek brushed his, a Varkesh with a notch in one ear.
+  - excerpt: A fine bright line ran along the right-hand wall.
+    basis: explicit
+  - excerpt: Kaelin looked at the flour and saw, as close as if its cheek brushed his, a Varkesh with a notch in one ear.
     basis: explicit
   - excerpt: There was no face beside his. The wall beside him was empty.
     basis: explicit
@@ -94,9 +98,13 @@ events:
   - excerpt: They disappeared into the smoke in twos and threes, taking the lanes he had just come out of.
     basis: explicit
 - id: yard-refuge
-  summary: In the yard, Kimmi asks for her mother. The woman says they will let her in when she comes. The children sit shoulder to shoulder.
+  summary: In the yard, pressure settles behind Kaelin's eyes and the wall will not stay still. Kimmi asks for her mother. The children sit shoulder to shoulder.
   basis: explicit
   evidence:
+  - excerpt: Pressure had settled behind his eyes.
+    basis: explicit
+  - excerpt: The yard wall would not stay still when he tried to look at it.
+    basis: explicit
   - excerpt: Can my mam come in here?
     basis: explicit
   - excerpt: When she comes, we'll let her in.
@@ -129,7 +137,7 @@ worldstate_changes:
   dimension: capabilities
   key: time
   before: Kaelin's Time has not yet opened.
-  fact: During the flight from the schoolhouse, Kaelin sees a horse fall and a Varkesh strike before those events occur, and he acts on what he sees. The page does not show him understanding or controlling this.
+  fact: During the flight from the schoolhouse, Kaelin sees a horse fall and a Varkesh strike before those events occur, and he acts on what he sees. Fine brightness like the earlier ditch lines accompanies those warnings. The page does not show him understanding or controlling this.
   effect: change
   duration: enduring
   presence: known
@@ -140,9 +148,13 @@ worldstate_changes:
   reused_identity: true
   true_in: childhood
   evidence:
+  - excerpt: A fine brightness, like the lines he had seen over the ditch, went taut across the stones.
+    basis: explicit
   - excerpt: He saw a white hoof slide on the lip of the stone trough, and the horse came down across the very place he was about to put his foot.
     basis: explicit
   - excerpt: The horse was still on its feet.
+    basis: explicit
+  - excerpt: A fine bright line ran along the right-hand wall.
     basis: explicit
   - excerpt: a Varkesh with a notch in one ear.
     basis: explicit
@@ -205,6 +217,24 @@ worldstate_changes:
   evidence:
   - excerpt: There was broken glass under the desks. He put his palm in some of it
     basis: explicit
+- id: kaelin-seeing-strain
+  subject: domain/anvernish/world/bios/kaelin
+  dimension: condition
+  key: magical-fatigue
+  fact: After Kaelin reaches the yard, pressure has settled behind his eyes and the wall will not stay still when he tries to look at it. The page does not show a collapse.
+  effect: establish
+  duration: temporary
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/130-childhood
+  true_in: childhood
+  evidence:
+  - excerpt: Pressure had settled behind his eyes.
+    basis: explicit
+  - excerpt: The yard wall would not stay still when he tried to look at it.
+    basis: explicit
 immediate_continuity:
 - id: children-in-yard
   summary: After the attack, Kimmi and Kaelin are in the stone yard at the bridge.
@@ -231,6 +261,15 @@ immediate_continuity:
   - excerpt: Kimmi held on.
     basis: explicit
   - excerpt: The cup knocked against her teeth.
+    basis: explicit
+- id: kaelin-strain-in-yard
+  summary: Once seated in the yard, Kaelin has pressure behind his eyes and difficulty focusing. He is not shown collapsing.
+  duration: temporary
+  subject: domain/anvernish/world/bios/kaelin
+  evidence:
+  - excerpt: Pressure had settled behind his eyes.
+    basis: explicit
+  - excerpt: The yard wall would not stay still when he tried to look at it.
     basis: explicit
 - id: watch-into-village
   summary: Watchmen go into the village while the children remain in the yard.
@@ -263,10 +302,12 @@ character_knowledge:
     basis: inferred
 - id: kaelin-sees-danger-ahead
   character: domain/anvernish/world/bios/kaelin
-  claim: Kaelin sees the horse fall and the Varkesh before those events happen. The page does not show him understanding or controlling what he sees.
+  claim: Kaelin sees the horse fall and the Varkesh before those events happen. Fine brightness like the earlier ditch lines accompanies those warnings. The page does not show him understanding or controlling what he sees.
   stance: knowledge
   basis: inferred
   evidence:
+  - excerpt: A fine brightness, like the lines he had seen over the ditch, went taut across the stones.
+    basis: inferred
   - excerpt: The horse was still on its feet.
     basis: inferred
   - excerpt: There was no face beside his. The wall beside him was empty.
@@ -313,12 +354,16 @@ reader_revelations:
   - excerpt: One long arm held him to the flags.
     basis: explicit
 - id: first-extraordinary-seeing
-  statement: The reader sees Kaelin notice bright lines and later see danger before it happens. The page does not name these experiences or explain them.
+  statement: The reader sees Kaelin notice bright lines, then see the same kind of brightness before the horse falls and the Varkesh appears. After safety, pressure settles behind his eyes. The page does not name these experiences or explain them.
   basis: explicit
   evidence:
   - excerpt: Inside that strand, Kaelin saw another.
     basis: explicit
+  - excerpt: A fine brightness, like the lines he had seen over the ditch, went taut across the stones.
+    basis: explicit
   - excerpt: The horse was still on its feet.
+    basis: explicit
+  - excerpt: Pressure had settled behind his eyes.
     basis: explicit
 - id: family-fate-withheld
   statement: The reader sees smoke over the houses and Kimmi asking for her mother. The page does not confirm the family deaths.
@@ -347,7 +392,7 @@ reconciliations:
   dimension: capabilities
   key: time
   disposition: changed
-  notes: The page shows Kaelin seeing events before they occur. It does not name Time.
+  notes: The page shows Kaelin seeing events before they occur, with brightness like the earlier lines. It does not name Time.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: location
   key: home
@@ -419,6 +464,16 @@ enrichment:
       basis: explicit
     - excerpt: the pear tree that grew between his house and Kimmi's
       basis: explicit
+  - id: kaelin-childhood-seeing-cost
+    summary: After the childhood seeing, Kaelin has pressure behind his eyes and difficulty focusing once he is safe. This is a childhood-scope cost, not a new capability and not a bio rewrite.
+    subject: domain/anvernish/world/bios/kaelin
+    basis: explicit
+    true_in: childhood
+    evidence:
+    - excerpt: Pressure had settled behind his eyes.
+      basis: explicit
+    - excerpt: The yard wall would not stay still when he tried to look at it.
+      basis: explicit
   proposed_canon:
   - id: first-weave-sight-and-time
     summary: The childhood page shows Kaelin's first bright lines and his first seeing of events before they happen. These are childhood-scope developments. Book-present already records that he has both. The page does not name the abilities.
@@ -438,6 +493,6 @@ enrichment:
       basis: explicit
     - excerpt: One long arm held him to the flags.
       basis: explicit
-notes: Approved observation of the promoted childhood page. The first Varkesh is now seen filling the broken window, hunched beneath the ceiling, with spotted hide and a long arm. Prior childhood events, withheld family deaths, and unaccepted enrichment are preserved. No enrichment is accepted.
+notes: Approved observation of the promoted childhood page. Later danger warnings now share the earlier bright lines. After safety, pressure settles behind Kaelin's eyes. Prior childhood events, withheld family deaths, and unaccepted enrichment are preserved. No enrichment is accepted.
 freshness: current
-revision: 3
+revision: 4

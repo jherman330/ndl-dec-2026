@@ -1,0 +1,443 @@
+id: domain/anvernish/book1/observations/history/130-childhood-003
+type: narrative-observation
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/130-childhood
+status: superseded
+scope: childhood
+prose_ref: domain/anvernish/book1/scenes/130-childhood/prose/prose.md
+prose_hash: 93b9b144590360f50fc43d60ac13db194c5d3ccc1c77cf73a55d22873cc9a17a
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: true
+  include_draft: false
+  as_of: initial
+events:
+- id: schoolhouse-ordinary
+  summary: Twelve years earlier, Kaelin and Kimmi are in an ordinary schoolhouse a few miles from Highmere. They live three doors apart.
+  basis: explicit
+  evidence:
+  - excerpt: Twelve years earlier, Kaelin sat in a schoolhouse a few miles from Highmere
+    basis: explicit
+  - excerpt: They lived three doors apart.
+    basis: explicit
+  - excerpt: At eight she could already write a fair hand when she remembered to slow down
+    basis: explicit
+- id: bright-lines-seen
+  summary: Kaelin sees a second bright line inside the spider silk, then more lines through the sill and among the ash trunks. One line goes taut when something moves in the trees.
+  basis: explicit
+  evidence:
+  - excerpt: Inside that strand, Kaelin saw another.
+    basis: explicit
+  - excerpt: The other line went on. It showed clear through the wood of the sill and out beyond the window, fine and bright over the ditch.
+    basis: explicit
+  - excerpt: Then something moved among the trees. One of the lines went taut.
+    basis: explicit
+- id: varkesh-attack-school
+  summary: Varkesh break into the schoolhouse. The first creature fills the broken window, hunches beneath the ceiling, shows spotted hide and a long arm, and brings the master down. Children panic.
+  basis: explicit
+  evidence:
+  - excerpt: The next window came in whole.
+    basis: explicit
+  - excerpt: he went down with a Varkesh on top of him.
+    basis: explicit
+  - excerpt: It filled the broken window and still hunched beneath the ceiling, its spotted hide scraping the plaster.
+    basis: explicit
+  - excerpt: One long arm held him to the flags.
+    basis: explicit
+  - excerpt: Then the creature wrenched its head sideways, and the little ones began to scream.
+    basis: explicit
+- id: kimmi-injured
+  summary: Kimmi frees a small boy, is yanked down when a Varkesh takes him, and cannot stand on the injured leg.
+  basis: explicit
+  evidence:
+  - excerpt: Kimmi seized the end of it and heaved it high enough for him to scramble clear.
+    basis: explicit
+  - excerpt: The Varkesh in the passage caught him by the back of his smock.
+    basis: explicit
+  - excerpt: She tried to stand, put her foot down once, and dropped to her knees.
+    basis: explicit
+- id: kaelin-goes-back
+  summary: Kaelin shakes off a girl pulling him toward safety and goes back for Kimmi. He cuts his palm on glass and carries Kimmi out.
+  basis: explicit
+  evidence:
+  - excerpt: He shook off the girl's hand and went back.
+    basis: explicit
+  - excerpt: He put his palm in some of it scrambling over a bench
+    basis: explicit
+  - excerpt: He hooked his hands beneath her knees.
+    basis: explicit
+- id: danger-seen-ahead
+  summary: Kaelin sees a horse fall across his path, then lives the same fall as it happens. He later sees a Varkesh before it appears and turns aside in time.
+  basis: explicit
+  evidence:
+  - excerpt: He saw a white hoof slide on the lip of the stone trough, and the horse came down across the very place he was about to put his foot.
+    basis: explicit
+  - excerpt: The horse was still on its feet.
+    basis: explicit
+  - excerpt: One white hoof came down on the lip of the trough.
+    basis: explicit
+  - excerpt: Kaelin looked at it and saw, as close as if its cheek brushed his, a Varkesh with a notch in one ear.
+    basis: explicit
+  - excerpt: There was no face beside his. The wall beside him was empty.
+    basis: explicit
+  - excerpt: The Varkesh sprang over the right-hand wall and landed where he'd been running.
+    basis: explicit
+- id: watch-arrives
+  summary: Watchmen from the Highmere road shield Kaelin and send him to the yard at the bridge. Other watchmen go into the village.
+  basis: explicit
+  evidence:
+  - excerpt: A shield came between Kaelin and the creature.
+    basis: explicit
+  - excerpt: Watchmen were coming up from the Highmere road.
+    basis: explicit
+  - excerpt: They disappeared into the smoke in twos and threes, taking the lanes he had just come out of.
+    basis: explicit
+- id: yard-refuge
+  summary: In the yard, Kimmi asks for her mother. The woman says they will let her in when she comes. The children sit shoulder to shoulder.
+  basis: explicit
+  evidence:
+  - excerpt: Can my mam come in here?
+    basis: explicit
+  - excerpt: When she comes, we'll let her in.
+    basis: explicit
+  - excerpt: they were still shoulder to shoulder.
+    basis: explicit
+worldstate_changes:
+- id: kaelin-weave-sight-opens
+  subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: weave-sight
+  before: Kaelin has not yet experienced weave-sight.
+  fact: During the schoolhouse attack, Kaelin sees bright lines through wood and trees. The page does not show him understanding what he sees.
+  effect: change
+  duration: enduring
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/130-childhood
+  reused_identity: true
+  true_in: childhood
+  evidence:
+  - excerpt: Inside that strand, Kaelin saw another.
+    basis: explicit
+  - excerpt: It showed clear through the wood of the sill and out beyond the window, fine and bright over the ditch.
+    basis: explicit
+- id: kaelin-time-opens
+  subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: time
+  before: Kaelin's Time has not yet opened.
+  fact: During the flight from the schoolhouse, Kaelin sees a horse fall and a Varkesh strike before those events occur, and he acts on what he sees. The page does not show him understanding or controlling this.
+  effect: change
+  duration: enduring
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/130-childhood
+  reused_identity: true
+  true_in: childhood
+  evidence:
+  - excerpt: He saw a white hoof slide on the lip of the stone trough, and the horse came down across the very place he was about to put his foot.
+    basis: explicit
+  - excerpt: The horse was still on its feet.
+    basis: explicit
+  - excerpt: a Varkesh with a notch in one ear.
+    basis: explicit
+  - excerpt: The Varkesh sprang over the right-hand wall and landed where he'd been running.
+    basis: explicit
+- id: families-killed
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: family
+  key: living
+  before: Kimmi's and Kaelin's families are alive.
+  fact: Kimmi's and Kaelin's families are killed in the childhood Varkesh attack. This is objective fictional truth. The page does not confirm it to the reader, and it does not show either child knowing the full outcome.
+  effect: change
+  duration: enduring
+  presence: known
+  confidence: inferred
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/130-childhood
+  - domain/anvernish/world/bios/kimmi
+  - domain/anvernish/world/bios/kaelin
+  - docs/decisions/0038-childhood-place-and-varkesh.md
+  reused_identity: true
+  true_in: childhood
+  evidence:
+  - excerpt: Beyond the yard wall, the smoke had spread across the roofs.
+    basis: inferred
+  - excerpt: Can my mam come in here?
+    basis: inferred
+  - excerpt: When she comes, we'll let her in.
+    basis: inferred
+- id: kimmi-childhood-injury
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: condition
+  key: injury
+  fact: Kimmi's leg is injured in the schoolhouse. She cannot stand on it and is carried.
+  effect: establish
+  duration: temporary
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/130-childhood
+  evidence:
+  - excerpt: she came down with one leg folded under her.
+    basis: explicit
+  - excerpt: She tried to stand, put her foot down once, and dropped to her knees.
+    basis: explicit
+- id: kaelin-cut-palm
+  subject: domain/anvernish/world/bios/kaelin
+  dimension: condition
+  key: injury
+  fact: Kaelin cuts his palm on broken glass while going back for Kimmi.
+  effect: establish
+  duration: temporary
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/130-childhood
+  evidence:
+  - excerpt: There was broken glass under the desks. He put his palm in some of it
+    basis: explicit
+immediate_continuity:
+- id: children-in-yard
+  summary: After the attack, Kimmi and Kaelin are in the stone yard at the bridge.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: down toward the old stone yard at the bridge
+    basis: explicit
+  - excerpt: they were still shoulder to shoulder.
+    basis: explicit
+- id: families-unseen
+  summary: Smoke covers the roofs. Kaelin can see the pear tree between his house and Kimmi's and nothing below it. Kimmi asks for her mother. The children are not shown learning that the families have been killed.
+  duration: immediate
+  evidence:
+  - excerpt: Kaelin could see the top of the pear tree that grew between his house and Kimmi's. Below it he could see nothing.
+    basis: explicit
+  - excerpt: Can my mam come in here?
+    basis: explicit
+- id: kimmi-still-hurt
+  summary: Kimmi is still hurt when they reach the yard. The cup knocks against her teeth.
+  duration: temporary
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: Kimmi held on.
+    basis: explicit
+  - excerpt: The cup knocked against her teeth.
+    basis: explicit
+- id: watch-into-village
+  summary: Watchmen go into the village while the children remain in the yard.
+  duration: immediate
+  evidence:
+  - excerpt: The others went past Kaelin into the village.
+    basis: explicit
+new_facts:
+- id: childhood-neighbors
+  statement: In childhood Kimmi and Kaelin live three doors apart. A pear tree grows between their houses. The schoolhouse is a few miles from Highmere.
+  basis: explicit
+  proposed_destination: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: They lived three doors apart.
+    basis: explicit
+  - excerpt: the pear tree that grew between his house and Kimmi's
+    basis: explicit
+  - excerpt: a schoolhouse a few miles from Highmere
+    basis: explicit
+character_knowledge:
+- id: kaelin-sees-lines
+  character: domain/anvernish/world/bios/kaelin
+  claim: Kaelin sees bright lines through the sill and among the trees. The page does not show anyone else seeing them, and it does not show Kaelin understanding them.
+  stance: knowledge
+  basis: inferred
+  evidence:
+  - excerpt: Inside that strand, Kaelin saw another.
+    basis: inferred
+  - excerpt: He blinked hard.
+    basis: inferred
+- id: kaelin-sees-danger-ahead
+  character: domain/anvernish/world/bios/kaelin
+  claim: Kaelin sees the horse fall and the Varkesh before those events happen. The page does not show him understanding or controlling what he sees.
+  stance: knowledge
+  basis: inferred
+  evidence:
+  - excerpt: The horse was still on its feet.
+    basis: inferred
+  - excerpt: There was no face beside his. The wall beside him was empty.
+    basis: inferred
+- id: kimmi-asks-for-mother
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi does not know whether her mother can come into the yard. She asks. The page does not show her knowing that the families have been killed.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: Can my mam come in here?
+    basis: explicit
+- id: kaelin-thinks-of-mother
+  character: domain/anvernish/world/bios/kaelin
+  claim: Kaelin thinks his mother had been going to mend the kitchen shutter, and that she might have seen the smoke if she was on the stool in the yard. The page does not show him knowing that the families have been killed.
+  stance: belief
+  basis: explicit
+  evidence:
+  - excerpt: His mother had been going to mend the kitchen shutter that morning.
+    basis: explicit
+  - excerpt: He kept thinking that if she was on the stool out in the yard, she might have seen the smoke before anyone.
+    basis: explicit
+reader_revelations:
+- id: childhood-friendship
+  statement: The reader sees that Kimmi and Kaelin already share ordinary childhood familiarity.
+  basis: explicit
+  evidence:
+  - excerpt: They lived three doors apart.
+    basis: explicit
+  - excerpt: Half?
+    basis: explicit
+- id: kaelin-returns
+  statement: The reader sees Kaelin refuse escape and go back for Kimmi.
+  basis: explicit
+  evidence:
+  - excerpt: He shook off the girl's hand and went back.
+    basis: explicit
+- id: varkesh-seen
+  statement: The reader sees the first Varkesh as a large spotted creature that fills the broken window, hunches beneath the classroom ceiling, and holds the master down with a long arm. The page does not state a height or explain the species.
+  basis: explicit
+  evidence:
+  - excerpt: It filled the broken window and still hunched beneath the ceiling, its spotted hide scraping the plaster.
+    basis: explicit
+  - excerpt: One long arm held him to the flags.
+    basis: explicit
+- id: first-extraordinary-seeing
+  statement: The reader sees Kaelin notice bright lines and later see danger before it happens. The page does not name these experiences or explain them.
+  basis: explicit
+  evidence:
+  - excerpt: Inside that strand, Kaelin saw another.
+    basis: explicit
+  - excerpt: The horse was still on its feet.
+    basis: explicit
+- id: family-fate-withheld
+  statement: The reader sees smoke over the houses and Kimmi asking for her mother. The page does not confirm the family deaths.
+  basis: explicit
+  evidence:
+  - excerpt: Beyond the yard wall, the smoke had spread across the roofs.
+    basis: explicit
+  - excerpt: Can my mam come in here?
+    basis: explicit
+unresolved:
+- id: when-children-learn-family-fate
+  question: The families are killed in this attack. The page does not show when or how Kimmi or Kaelin learn that outcome.
+  evidence:
+  - excerpt: Can my mam come in here?
+    basis: unresolved
+  - excerpt: When she comes, we'll let her in.
+    basis: unresolved
+conflicts: []
+reconciliations:
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: weave-sight
+  disposition: changed
+  notes: The page shows the first seeing of bright lines. It does not name weave-sight.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: time
+  disposition: changed
+  notes: The page shows Kaelin seeing events before they occur. It does not name Time.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: home
+  disposition: remains
+  notes: They still live in the unnamed settlement. The yard is immediate refuge, not a change of home.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: family
+  key: living
+  disposition: changed
+  notes: At the start of the childhood scope the families are alive. Foundational canon establishes that both families are killed in this attack. The page withholds confirmation from the reader and does not show the children knowing the full outcome.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-childhood
+  disposition: remains
+  notes: The rescue shows the existing childhood bond under attack. It does not create a different relationship.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: identity
+  key: age
+  disposition: remains
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: identity
+  key: age
+  disposition: remains
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: character
+  key: childhood-temperament
+  disposition: remains
+  notes: The sums and the spider show the established curiosity. Going back for Kimmi is courage under fear, not a recorded change of temperament.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: capabilities
+  key: childhood-physical
+  disposition: remains
+  notes: Heaving the bench for the small boy is consistent with being unusually capable for her age. The injury does not end that capability.
+- subject: domain/anvernish/world/world
+  dimension: place
+  key: childhood-schoolhouse
+  disposition: remains
+  notes: The schoolhouse is attacked. It remains an ordinary schoolhouse, not a mage school.
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates:
+  - id: schoolmaster-unnamed
+    summary: The schoolmaster is attacked and unnamed. His later fate may remain unspecified unless it becomes narratively consequential.
+    basis: explicit
+    evidence:
+    - excerpt: he went down with a Varkesh on top of him.
+      basis: explicit
+  - id: watch-woman-unnamed
+    summary: A woman in a watch coat receives Kimmi in the yard.
+    basis: explicit
+    evidence:
+    - excerpt: a woman in a watch coat put both hands out for Kimmi.
+      basis: explicit
+  - id: small-boy-unnamed
+    summary: The small boy Kimmi tries to save is taken. The page does not give his name. His later fate may remain unspecified unless it becomes narratively consequential.
+    basis: explicit
+    evidence:
+    - excerpt: It was the boy's name, over and over, with almost no breath behind it.
+      basis: explicit
+  character_information:
+  - id: childhood-three-doors
+    summary: Kimmi and Kaelin lived three doors apart, with a pear tree between their houses.
+    subject: domain/anvernish/world/bios/kimmi
+    basis: explicit
+    true_in: childhood
+    evidence:
+    - excerpt: They lived three doors apart.
+      basis: explicit
+    - excerpt: the pear tree that grew between his house and Kimmi's
+      basis: explicit
+  proposed_canon:
+  - id: first-weave-sight-and-time
+    summary: The childhood page shows Kaelin's first bright lines and his first seeing of events before they happen. These are childhood-scope developments. Book-present already records that he has both. The page does not name the abilities.
+    basis: explicit
+    true_in: childhood
+    evidence:
+    - excerpt: Inside that strand, Kaelin saw another.
+      basis: explicit
+    - excerpt: The horse was still on its feet.
+      basis: explicit
+  - id: varkesh-attack-appearance
+    summary: The childhood page shows a Varkesh filling the schoolhouse window, hunched beneath the ceiling, with spotted hide and a long arm. The species bio still lists appearance as open. This is page evidence for author review, not a bio rewrite.
+    basis: explicit
+    proposed_destination: domain/anvernish/world/bios/monsters/varkesh
+    evidence:
+    - excerpt: It filled the broken window and still hunched beneath the ceiling, its spotted hide scraping the plaster.
+      basis: explicit
+    - excerpt: One long arm held him to the flags.
+      basis: explicit
+notes: Approved observation of the promoted childhood page. The first Varkesh is now seen filling the broken window, hunched beneath the ceiling, with spotted hide and a long arm. Prior childhood events, withheld family deaths, and unaccepted enrichment are preserved. No enrichment is accepted.
+freshness: historical
+revision: 3

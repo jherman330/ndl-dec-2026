@@ -1,0 +1,18 @@
+id: domain/anvernish/book1/runs/156-capture-beats-130-childhood
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/beats/130-childhood
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/130-childhood
+  - domain/anvernish/book1/beats/130-childhood
+outputs:
+  - domain/anvernish/book1/beats/130-childhood
+prompt: >-
+  Author-requested childhood beat enrichment. Beat 6 now connects the later
+  danger warnings to the earlier schoolhouse perception, keeps the experiences
+  involuntary and poorly understood, and records accumulating strain. Beat 8
+  lets that cost become apparent after relative safety without a collapse, and
+  preserves the blanket ending. The Varkesh appearance beat is unchanged.
+next_action: Revise the existing childhood prose as a candidate. Do not promote until the author asks.

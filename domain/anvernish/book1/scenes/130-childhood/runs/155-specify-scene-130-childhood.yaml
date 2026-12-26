@@ -1,0 +1,23 @@
+id: domain/anvernish/book1/runs/155-specify-scene-130-childhood
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/130-childhood
+status: completed
+inputs:
+  - domain/anvernish/book1/spine
+  - domain/anvernish/book1/spine/act-1
+  - domain/anvernish/book1/spine/kaelin-arc
+  - domain/anvernish/world/bios/kaelin
+  - domain/anvernish/world/magic-system
+  - domain/anvernish/book1/scenes/130-childhood
+outputs:
+  - domain/anvernish/book1/scenes/130-childhood
+  - domain/anvernish/book1/heatmaps/130-childhood
+  - domain/anvernish/book1/questions/what-did-kaelins-childhood-seeing-cost-him
+prompt: >-
+  Author asked to enrich childhood reader learning so the later danger warnings
+  belong to the same involuntary perception first seen in the schoolhouse, and
+  so repeated experiences leave a recognizable physical cost. Time weaving,
+  conscious control, and Kaelin's understanding remain withheld.
+next_action: Capture the matching beat revisions, then revise the existing childhood prose as a candidate. Do not promote until the author asks.

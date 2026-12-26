@@ -352,7 +352,7 @@ Kaelin ran. Kimmi's bad foot knocked against the doorpost and she cried out into
 
 People were running down the lane toward the bridge. Beyond the roofs rose a column of smoke so thick that Kaelin couldn't see which house it came from. A brindled dog ran past with its lead dragging. The bells on the harness of a loose cart horse jingled brightly whenever it tossed its head.
 
-The horse was running across the lane toward them. Kaelin meant to pass behind it. He saw a white hoof slide on the lip of the stone trough, and the horse came down across the very place he was about to put his foot. Its harness rang once, hard, against the stones.
+The horse was running across the lane toward them. Kaelin meant to pass behind it. A fine brightness, like the lines he had seen over the ditch, went taut across the stones. He saw a white hoof slide on the lip of the stone trough, and the horse came down across the very place he was about to put his foot. Its harness rang once, hard, against the stones.
 
 He stumbled to a stop.
 
@@ -366,7 +366,7 @@ One white hoof came down on the lip of the trough. Kaelin lurched sideways into 
 
 He edged around the horse's head. It was trying to rise. He knew it by the red tassel on its bridle, a thing the carrier's daughter had made out of old yarn, and for some reason seeing that tassel in the dirt was almost worse than seeing the horse go down.
 
-He took the narrow lane behind the bakehouse. It ran toward the bridge between two low walls. At the far end, a woman who'd been carrying a bundle threw it down to take a stumbling child by the hand. White flour spilled out onto the road. Kaelin looked at it and saw, as close as if its cheek brushed his, a Varkesh with a notch in one ear. He heard its claws strike stone on his right.
+He took the narrow lane behind the bakehouse. It ran toward the bridge between two low walls. At the far end, a woman who'd been carrying a bundle threw it down to take a stumbling child by the hand. White flour spilled out onto the road. A fine bright line ran along the right-hand wall. Kaelin looked at the flour and saw, as close as if its cheek brushed his, a Varkesh with a notch in one ear. He heard its claws strike stone on his right.
 
 There was no face beside his. The wall beside him was empty.
 
@@ -382,7 +382,7 @@ Kaelin hadn't known how badly he'd wanted someone to say where to go. He went wh
 
 Inside the yard, a woman in a watch coat put both hands out for Kimmi. Kimmi held on.
 
-“Stay close, then,” the woman said to Kaelin. She took Kimmi's weight while he crouched, and helped them both down onto a bench against the wall. When Kaelin took his hands away from Kimmi's knees, his fingers stayed curled. He set them on the bench and straightened them one by one.
+“Stay close, then,” the woman said to Kaelin. She took Kimmi's weight while he crouched, and helped them both down onto a bench against the wall. When Kaelin took his hands away from Kimmi's knees, his fingers stayed curled. He set them on the bench and straightened them one by one. Pressure had settled behind his eyes. The yard wall would not stay still when he tried to look at it.
 
 The woman brought water and a blanket. Kimmi drank first. The cup knocked against her teeth. Kaelin held it steady for her, though his own hand was shaking badly enough that he had to brace it against his knee.
 

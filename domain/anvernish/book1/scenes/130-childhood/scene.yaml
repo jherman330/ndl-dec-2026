@@ -27,6 +27,11 @@ literary_intent: >
   and his affinity for Time as mysterious experiences rather
   than understood or deliberately exercised magical abilities.
 
+  Let the later warnings of immediate danger belong to the
+  same involuntary perception he first experienced in the
+  schoolhouse, and let the repeated experiences leave a
+  recognizable physical cost once he reaches relative safety.
+
   Establish the watch as a competent protective institution
   whose soldiers willingly move toward danger to defend
   others.
@@ -48,6 +53,12 @@ reader_learning:
   - Kaelin experiences something extraordinary during the attack
     that allows him to narrowly avoid dangers he could not
     ordinarily anticipate.
+  - The later warnings of immediate danger belong to the same
+    unfamiliar perception he first experienced in the schoolhouse.
+  - Those experiences are involuntary. Kaelin does not understand
+    or control them.
+  - Repeated experiences leave a physical cost that becomes
+    apparent once he reaches relative safety.
   - Their shared survival provides part of the foundation for
     their adult relationship.
 
@@ -55,6 +66,9 @@ reader_wonder:
   - What did Kaelin perceive while looking at the spiderweb?
   - How did Kaelin anticipate dangers he could not have seen?
   - Was his survival extraordinary luck or something more?
+  - question_id: domain/anvernish/book1/questions/what-did-kaelins-childhood-seeing-cost-him
+    text: What did that seeing cost him?
+    state: introduced
   - What happened to their families?
   - How did these two children become the people encountered
     in the book-present narrative?
@@ -92,13 +106,16 @@ summary: >
   During their escape, Kaelin instinctively perceives
   immediate future dangers, allowing him to narrowly
   avoid threats that would otherwise have injured or
-  killed them. He does not understand or consciously
+  killed them. Those warnings belong to the same
+  involuntary perception he first experienced in the
+  schoolhouse. He does not understand or consciously
   control what is happening.
 
   The children flee toward a defensible refuge and
   encounter members of the watch responding to the attack.
 
-  They reach relative safety together. The destruction
+  They reach relative safety together. The accumulated
+  cost of the seeing becomes apparent. The destruction
   behind them suggests terrible loss, but the fate of
   their families remains unresolved to the children
   and the reader.
