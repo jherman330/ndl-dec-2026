@@ -1,0 +1,55 @@
+id: domain/anvernish/book1/beats/135-failing-weave
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/135-failing-weave
+status: draft
+beats:
+  - id: domain/anvernish/book1/beats/135-failing-weave#1
+    order: 1
+    beat_type: other
+    beat_type_label: landscape
+    action: >-
+      Sweep across living terrain into barren dark woodland devoid of wildlife.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/135-failing-weave#2
+    order: 2
+    beat_type: other
+    beat_type_label: descent
+    action: >-
+      Descend an immense distance through ancient stone into a vast cavern.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/135-failing-weave#3
+    order: 3
+    beat_type: other
+    beat_type_label: prison
+    action: >-
+      Reveal monumental pillars anchoring a suspended opaque spherical lattice of multicolored weaves.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/135-failing-weave#4
+    order: 4
+    beat_type: other
+    beat_type_label: pressure
+    action: >-
+      An indistinct dark form deliberately presses against the membrane, stretching it.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/135-failing-weave#5
+    order: 5
+    beat_type: other
+    beat_type_label: break and repair
+    action: >-
+      A few strands break and fall; unidentified power restores the damaged section.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/135-failing-weave#6
+    order: 6
+    beat_type: other
+    beat_type_label: accumulation
+    action: >-
+      Reveal the fallen strands joining a growing accumulation of dead threads below.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/135-failing-weave#7
+    order: 7
+    beat_type: other
+    beat_type_label: patient testing
+    action: >-
+      The presence withdraws and deliberately tests another section; imply intelligence without explanation.
+    flexibility: required
