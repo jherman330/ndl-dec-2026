@@ -128,22 +128,24 @@ beats:
     order: 7
     beat_type: reversal
     action: >
-      A messenger arrives carrying news of a dangerous
-      incursion at an outpost.
+      A messenger arrives carrying news from Stonehollow
+      and the mining outpost.
 
       The arrival introduces a genuine change in the
-      circumstances of the evening. The report establishes
-      a deteriorating outpost situation: creatures from the
-      wood have attacked, people are missing or unaccounted
-      for, and it is unclear what is still standing. The
-      report does not establish that children are currently
-      trapped. A military response is required.
+      circumstances of the evening. The report names
+      Stonehollow and the mining outpost. It gives concrete,
+      incomplete abnormalities: animals behaving in ways
+      the watch does not expect, and a hunter or miner
+      account that does not fit ordinary wildlife. The
+      report does not establish missing people, a fallen
+      settlement, or trapped children. A military response
+      is required: go, look, and hear anyone coming south.
 
-      Kimmi and Kaelin recognize the seriousness of the
-      situation immediately.
+      Kimmi and Kaelin recognize that the reports do not
+      add up.
     emotional_change: >
       Exuberance and relaxation give way to alertness,
-      concern and professional readiness.
+      curiosity and professional readiness.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/110-tavern#8
@@ -156,7 +158,8 @@ beats:
 
       She engages with her superior and the messenger,
       seeking whatever information is appropriate to the
-      deteriorating outpost report.
+      incomplete Stonehollow report: what was seen, how
+      old the word is, and what does not fit.
 
       Demonstrate her competence through behavior, attention,
       questions and decisions rather than explaining it
@@ -171,8 +174,11 @@ beats:
     order: 9
     beat_type: decision
     action: >
-      Commander Aldric Venn instructs her to respond to the
-      incursion and take four soldiers with her.
+      Commander Aldric Venn instructs her to go to
+      Stonehollow and the mining outpost, look, hear anyone
+      coming south, and take four soldiers with her. The
+      order is prompt military execution. The party leaves
+      the same night.
 
       Kimmi selects Brenna, Garrick, and Torven without
       hesitation. She does not name Kaelin or explain the

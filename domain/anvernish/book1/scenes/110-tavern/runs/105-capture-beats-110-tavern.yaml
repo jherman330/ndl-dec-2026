@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/runs/105-capture-beats-110-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/scenes/110-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/110-tavern
+  - domain/anvernish/book1/beats/110-tavern
+outputs:
+  - domain/anvernish/book1/beats/110-tavern
+prompt: Author-approved beat alignment for the investigative Stonehollow assignment. Beats 7 through 9 now require named destination, concrete incomplete reports, Kimmi's questions about what was seen and how old the word is, and a same-night order to go, look, and hear anyone coming south.
+next_action: Revise the existing tavern prose as a candidate. Do not promote until the author asks.

@@ -1,4 +1,4 @@
-input_hash: 72afcb1cafc94d0736026f9bd346fcb7a6d9d6e1996663136b85f07dbbbf4384
+input_hash: 6908ef74567a42a2a223640a16b6c18080471238b5c1a40656ecf9a91eabbbc3
 inventory_includes:
 - domain/anvernish/world/bios/monsters/cavern-crawler
 requested_sources: []
@@ -545,7 +545,7 @@ selected:
   rationale: Assignment origin. Messenger trouble at Stonehollow.
 - source_id: domain/anvernish/book1/scenes/120-outside-tavern
   section_id: preceding-events
-  rationale: Assignment circumstances. Hear out anyone coming from the outpost.
+  rationale: Assignment circumstances. Hear out anyone coming from Stonehollow.
 - source_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
   section_id: preceding-events
   rationale: Road journey. Last approved book-present observation.
@@ -616,7 +616,7 @@ projection:
   - source_id: domain/anvernish/book1/spine
     section_id: point-7
 - kind: faction
-  text: The watch exists in Highmere. It is a military watch. Kimmi is a captain. She reports to Commander Aldric Venn, the local leader. The troops love her. Kaelin is a rank-and-file soldier. Garrick, Brenna, and Torven serve under Captain Kimmi. The watch answers to the local leader, then to the crown. The crown stands. No king is locked. The assignment was to reach Stonehollow, find out what is still standing, and hold it if she can. Anyone coming from the outpost was to be heard out.
+  text: The watch exists in Highmere. It is a military watch. Kimmi is a captain. She reports to Commander Aldric Venn, the local leader. The troops love her. Kaelin is a rank-and-file soldier. Garrick, Brenna, and Torven serve under Captain Kimmi. The watch answers to the local leader, then to the crown. The crown stands. No king is locked. The assignment was to get to Stonehollow, look at the mining outpost, hear the watch, and hear anyone coming south. Anyone coming from Stonehollow was to be heard out.
   sources:
   - source_id: domain/anvernish/world/politics
     section_id: 2-the-watch
@@ -789,7 +789,7 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this aftermath does not need.
-notes: Refreshed after observation reconciliation through Scene 185. Aftermath prose is approved and unchanged. Draft 150-170 observations are manuscript continuity, not approved worldstate. Scene 180 ends on Kimmi respecting Kaelin's solitude. Meditation mechanics left unspecified.
+notes: Refreshed after the investigative-assignment promotion. Original assignment language now matches the approved investigative briefing. Aftermath prose preserved.
 scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
 work: domain/anvernish/book1/work
 type: context-selection

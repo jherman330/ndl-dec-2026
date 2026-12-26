@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/runs/113-revise-prose-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/context/selection
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/prose
+outputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/revisions/prose-v3
+prompt: >-
+  Editorial revision of Scene 140 so the woman from Stonehollow raises genuine
+  human concern without establishing a known immediate emergency. Baseline was
+  canonical prose hash
+  a1673094fd463185320cdb6afc79bffd37e581cab3463d5ce418e1e18aeacad0.
+  Intervention was local enrichment of the testimony and a short subsequent
+  exchange. The journey, cart rescue, hen, humor, tracks, rest, and apple were
+  preserved. Candidate prose-v3 was stored. Canonical prose was left unchanged.
+  Promotion was not authorized.
+next_action: Author review of road prose-v3. Do not promote, approve, or observe until the author asks.

@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/runs/109-capture-beats-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  - domain/anvernish/book1/beats/150-stonehollow-approach
+outputs:
+  - domain/anvernish/book1/beats/150-stonehollow-approach
+prompt: Author-approved beat alignment. Beat 5 now builds on the woman's incomplete testimony rather than a disaster account.
+next_action: Revise approach prose only if a line depends on the old testimony. Do not promote until the author asks.

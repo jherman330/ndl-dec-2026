@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/history/110-tavern-prose-003
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-24T20:23:07+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/scenes/110-tavern
+hashes:
+  prose: c5b7a30fb56c90c865843108a74a0e75738a05407e43636d2da68f04f4b381d1
+notes: Author approved the revised tavern prose after the Stonehollow continuity correction.
+historical: true
+revision: 3

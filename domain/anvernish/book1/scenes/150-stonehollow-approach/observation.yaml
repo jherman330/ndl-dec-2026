@@ -124,7 +124,7 @@ worldstate_changes:
   subject: domain/anvernish/world/bios/kimmi
   dimension: duty
   key: outpost
-  before: Kimmi and the party are traveling toward Stonehollow and have heard out a woman coming from the settlement. She reported creatures coming from the wood and a brother at the mine who did not meet her. The party still does not know that children are trapped.
+  before: Kimmi and the party are traveling toward Stonehollow and have heard out a woman coming from the settlement. She left yesterday, said the yards did not feel right, heard something in the yard at breakfast, and did not see what it was. Her brother works at the mine and did not meet her. The party still does not know that children are trapped.
   fact: Kimmi and the party have reached the Stonehollow bridge after finding further signs of flight and disturbance on the road. They still do not know that children are trapped, and they have not yet learned what happened inside the settlement.
   effect: change
   duration: immediate
@@ -367,6 +367,6 @@ enrichment:
     status: accepted
     true_in: book-present
   proposed_canon: []
-notes: Draft observation of the Stonehollow approach page. Prior road state is authoritative. The party reaches the Stonehollow bridge. Children are not yet known to be trapped. Journey placement is reinforcement and texture of existing command, tracking, and partnership, not a new milestone. 150 prose is not approved. Enrichment is not accepted.
+notes: Reconciled after the promoted road observation. Prior road state is authoritative. The approach page is unchanged. The party reaches the Stonehollow bridge after hearing the woman's incomplete testimony. Children are not yet known to be trapped. Accepted enrichment is preserved.
 freshness: current
-revision: 1
+revision: 2

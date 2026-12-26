@@ -1,4 +1,4 @@
-input_hash: 4b0b0b9c327c7b771e6d53d0e906b5b8bf9ea5bd78618e39a12e110420652701
+input_hash: 363af7873874ec15e8fc63e5e5447b1c7ffdab80b3c8c5f32865cb55bcef55a6
 inventory_includes: []
 requested_sources: []
 selected:
@@ -660,14 +660,14 @@ projection:
   - source_id: domain/anvernish/book1/questions/what-accounts-for-the-ease-between-kimmi-and-kaelin
     section_id: question
 - kind: preceding
-  text: The previous book-present scene ends outside the tavern at night. Kimmi, Kaelin, Brenna, Garrick, and Torven are mounted. The page has named Kaelin and Brenna. Garrick and Torven remain unnamed to the reader. Kimmi ordered that anyone coming from the outpost be heard out. Kaelin said he would take the other side of the road. Neither heard the messenger give a number. Kimmi is carrying another soldier large shield and a heavy pack, the big lad kit, and has a sound shield. The five drew up at the mouth of the yard, Kimmi and Kaelin shoulder to shoulder, facing the dark, leaving for Stonehollow. The page still called the destination the outpost. These are preceding circumstances, not mandatory beats.
+  text: The previous book-present scene ends outside the tavern at night. Kimmi, Kaelin, Brenna, Garrick, and Torven are mounted. The page has named Kaelin and Brenna. Garrick and Torven remain unnamed to the reader. Kimmi asked how old the word was. Kaelin said it was a few days old, already old when the relay took it. Kimmi ordered that anyone coming from Stonehollow be heard out. Kaelin said he would take the other side of the road. Kimmi is carrying another soldier large shield and a heavy pack, the big lad kit, and has a sound shield. The five drew up at the mouth of the yard, Kimmi and Kaelin shoulder to shoulder, facing the dark, leaving for Stonehollow. The page named the destination Stonehollow. These are preceding circumstances, not mandatory beats.
   sources:
   - source_id: domain/anvernish/book1/scenes/120-outside-tavern
     section_id: preceding-events
   - source_id: domain/anvernish/book1/worldstate/resolved
     section_id: kimmi
 - kind: scene
-  text: This scene puts the five on the road from Highmere toward Stonehollow. It world-builds through landscape, infrastructure, inhabitants, and ordinary work. It establishes Garrick, Brenna, and Torven as distinct people, shows Kimmi as a field commander, and lets Kaelin exercise independent judgment. Familiarity and humor are allowed. The assignment remains serious. The party is traveling toward a deteriorating outpost and does not yet know that children are trapped. Adult attraction exists between Kimmi and Kaelin and should be subtly perceptible through their ordinary familiarity. Kaelin keeps that attraction compartmentalized. Their partnership remains easy. During a necessary rest, an understated moment of ordinary familiarity hooks into the existing childhood flashback. Do not narrate the childhood events here. Do not regenerate or rewrite the childhood prose. Do not prescribe specific physical gestures, dialogue, or choreography.
+  text: This scene puts the five on the road from Highmere toward Stonehollow. It world-builds through landscape, infrastructure, inhabitants, and ordinary work. It establishes Garrick, Brenna, and Torven as distinct people, shows Kimmi as a field commander, and lets Kaelin exercise independent judgment. Familiarity and humor are allowed. The assignment remains serious. The party is traveling to investigate incomplete reports from Stonehollow and the mining outpost. Early travel carries unease. The woman from Stonehollow raises genuine human concern without establishing a known immediate emergency. They do not yet know that people are missing or that children are trapped. Adult attraction exists between Kimmi and Kaelin and should be subtly perceptible through their ordinary familiarity. Kaelin keeps that attraction compartmentalized. Their partnership remains easy. During a necessary rest, an understated moment of ordinary familiarity hooks into the existing childhood flashback. Do not narrate the childhood events here. Do not regenerate or rewrite the childhood prose. Do not prescribe specific physical gestures, dialogue, or choreography.
   sources:
   - source_id: domain/anvernish/book1/spine
     section_id: point-6
@@ -699,7 +699,7 @@ unresolved_questions:
 - Dice-table positions for Garrick and Torven stay open.
 contradictions:
 - The spine road point says the journey comes after the childhood memory. The current scene card ends with a hook and inserts the existing childhood flashback. Preserve the scene card for this pass. Do not narrate childhood events in the road prose. Do not rewrite childhood prose.
-- Standing geography and the spine name the destination Stonehollow. The tavern and outside-tavern pages still call it the outpost. Preserve both. This scene may let the place become clearer without inventing the cause.
+- Standing geography and the spine name the destination Stonehollow. Approved tavern and outside-tavern observations name Stonehollow. This scene may name Stonehollow without inventing the cause.
 - Kimmi biography says she is Vitality. The same biography also says she does not start the book as a weaver who understands Vitality. Treat opening portrayal from the opening facts.
 - Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings.
 temporal_limitations:
@@ -708,7 +708,8 @@ temporal_limitations:
 - Kimmi and Kaelin biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later panther, temple, staff, choosing, and last-battle events are omitted.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
-notes: Refreshed after the road-scene integration pilot and tavern/outside-tavern observation approval. Road prose unchanged. Adult attraction exists and should be subtly perceptible through ordinary familiarity. Trapped children remain withheld.
+- Approved outside-tavern observation records the Stonehollow departure. The woman from Stonehollow may raise concern. She must not establish missing people, a fallen settlement, or trapped children.
+notes: Refreshed after promotion and approval of outside-tavern prose-v2. Preceding continuity names Stonehollow and records that the word was already a few days old.
 scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
 work: domain/anvernish/book1/work
 type: context-selection

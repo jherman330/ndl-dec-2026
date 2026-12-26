@@ -1,0 +1,372 @@
+id: domain/anvernish/book1/observations/history/150-stonehollow-approach-001
+type: narrative-observation
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: superseded
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/150-stonehollow-approach/prose/prose.md
+prose_hash: 7c6d4e9fd9194de63308c7f16a94aee839348075782874b6765c0a56c0294e71
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: true
+  include_draft: false
+  as_of: domain/anvernish/book1/scenes/140-road-to-stonehollow
+events:
+- id: apple-rest-ends
+  summary: Kimmi and Kaelin finish the shared apple. The party remounts. Kimmi lifts Garrick's pack onto the saddle with one hand.
+  basis: explicit
+  evidence:
+  - excerpt: Kaelin turned the apple until he found a strip of red neither of them had bitten.
+    basis: explicit
+  - excerpt: She took one last bite and handed him the core. He ate what she’d missed.
+    basis: explicit
+  - excerpt: Kimmi took the pack from him and lifted it onto the saddle with one hand.
+    basis: explicit
+- id: stonehollow-irons
+  summary: At the narrow cut Garrick knocks the Stonehollow irons. The answering bar repeats the signal. No descending team answers. Kimmi has heard the irons before.
+  basis: explicit
+  evidence:
+  - excerpt: He knocked twice. The second blow caught the striker at an angle and gave a little double tap.
+    basis: explicit
+  - excerpt: Kimmi had heard the Stonehollow irons before. She still looked for a wire.
+    basis: explicit
+  - excerpt: Nothing answered.
+    basis: explicit
+- id: regional-ore-road
+  summary: The climb shows wagon grooves, an old sledge track, and the Silverrun landing. Ore from this hill becomes ordinary iron goods. Brenna tells of backing wagons before the irons and of a mismatched-bar fraud her uncle refused.
+  basis: explicit
+  evidence:
+  - excerpt: There were grooves cut low in the wall where the wagon hubs had rubbed.
+    basis: explicit
+  - excerpt: From the landing on the Silverrun, a barge could take south what it cost a dozen teams to get off the hill.
+    basis: explicit
+  - excerpt: Most of it would end up as hinges and harrow teeth and shoe nails.
+    basis: explicit
+- id: owlbear-crosses-road
+  summary: An owlbear and cub leave the hedge shadow, cross the road in daylight, and go into an open field. The riders do not draw weapons.
+  basis: explicit
+  evidence:
+  - excerpt: The owlbear put one forefoot in the road. It turned its whole head to look at the riders.
+    basis: explicit
+  - excerpt: A cub scrambled out under the hedge, short enough that its belly brushed the grass.
+    basis: explicit
+  - excerpt: In full daylight, with five horses watching, they crossed the road and went out into the field.
+    basis: explicit
+  - excerpt: Nobody reached for a weapon.
+    basis: explicit
+- id: hedge-break-and-tracks
+  summary: The party passes a thorn break higher than the owlbear's back. Tawny hair hangs from the thorns, with blood on the wood. Torven reads deer tracks and more than one kind of beast. He cannot say whether any tracks head into the wood.
+  basis: explicit
+  evidence:
+  - excerpt: The thorn had broken higher up than the owlbear’s back, and farther along, where the hedge was whole, tawny hair hung from the thorns in little twists.
+    basis: explicit
+  - excerpt: There was blood on the wood underneath.
+    basis: explicit
+  - excerpt: “Deer came through here,” he said when he came back. “Good many. More than one kind of beast went after them, or went the same way. Can’t tell you which.”
+    basis: explicit
+  - excerpt: “Not where I can read them.”
+    basis: explicit
+- id: empty-wagon
+  summary: They find an empty wagon blocked on the downhill side, shafts on a stump. Garrick notes the team was unhitched with time. Kaelin notes a boot print on the hub. Kimmi is looking for the missing miner and does not know how she would recognize him.
+  basis: explicit
+  evidence:
+  - excerpt: Beyond the pasture they came to a wagon standing empty on the downhill side of the road.
+    basis: explicit
+  - excerpt: “Whoever took the team had time to unhitch,” he said.
+    basis: explicit
+  - excerpt: He pointed with his chin to a boot print on the hub. “Someone climbed up to look over the bank.”
+    basis: explicit
+  - excerpt: If he walked around the next bend and raised a hand to them, she had no idea how she’d know him.
+    basis: explicit
+- id: operational-readiness
+  summary: Kimmi finds shod horse prints headed downhill, orders shields out, and sets the party to give anyone coming down the road a way through. They continue at a walk.
+  basis: explicit
+  evidence:
+  - excerpt: In the soft verge Kimmi found the print of a shod horse, deep at the toe where it had dug for purchase. Then another near the ditch, headed downhill.
+    basis: explicit
+  - excerpt: “Shields out,” she said. “Garrick, ride with Torven at the back. Brenna, leave a little room between us. If someone comes down the road, give them a way through and hear what they have to say.”
+    basis: explicit
+  - excerpt: Kimmi worked her arm through the broad straps of the borrowed shield.
+    basis: explicit
+- id: stonehollow-bridge
+  summary: The party reaches the stone bridge below Stonehollow's roofs, spoil works, and watchtower. A dinner pail sits on the far parapet. Kimmi draws rein. The settlement's condition is not yet investigated.
+  basis: explicit
+  evidence:
+  - excerpt: Across it, the first roofs of Stonehollow stood against the hill, one low and broad with smoke vents in a row, another patched with pale new slates.
+    basis: explicit
+  - excerpt: A dinner pail sat on the far parapet. Someone had wedged a chip of slate under it to make it stand level.
+    basis: explicit
+  - excerpt: Kimmi drew rein.
+    basis: explicit
+worldstate_changes:
+- id: kimmi-location-stonehollow-bridge
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  before: Kimmi and the party are halted at a stone watering trough on the road toward Stonehollow. They have crossed the Silverrun and have not yet reached the settlement.
+  fact: Kimmi and the party have reached the stone bridge at the approach to Stonehollow. They have not yet entered or investigated the settlement.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: observed
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  - domain/anvernish/world/geography
+  reused_identity: true
+  evidence:
+  - excerpt: The trees ended at the near side of a stone bridge. Across it, the first roofs of Stonehollow stood against the hill
+    basis: explicit
+  - excerpt: Kimmi drew rein.
+    basis: explicit
+- id: party-approaching-stonehollow
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  before: Kimmi and the party are traveling toward Stonehollow and have heard out a woman coming from the settlement. She reported creatures coming from the wood and a brother at the mine who did not meet her. The party still does not know that children are trapped.
+  fact: Kimmi and the party have reached the Stonehollow bridge after finding further signs of flight and disturbance on the road. They still do not know that children are trapped, and they have not yet learned what happened inside the settlement.
+  effect: change
+  duration: immediate
+  presence: known
+  confidence: inferred
+  stance: fact
+  sources:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  reused_identity: true
+  evidence:
+  - excerpt: Kimmi drew rein.
+    basis: explicit
+  - excerpt: Since they’d left the woman from Stonehollow, she’d been looking for a man walking alone.
+    basis: explicit
+  - excerpt: Then all she could hear was water running under the bridge.
+    basis: explicit
+immediate_continuity:
+- id: halted-at-stonehollow-bridge
+  summary: The party is halted at the Stonehollow bridge with shields ready. A dinner pail stands on the far parapet. Investigation has not begun.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: Kimmi drew rein. Behind her, a bit rang once against a horse’s teeth. Then all she could hear was water running under the bridge.
+    basis: explicit
+- id: looking-for-missing-miner
+  summary: Kimmi is still looking for the woman's brother and does not know how she would recognize him.
+  duration: temporary
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: She knew he worked in the mine. She knew his sister had come away without him.
+    basis: explicit
+  - excerpt: If he walked around the next bend and raised a hand to them, she had no idea how she’d know him.
+    basis: explicit
+new_facts:
+- id: stonehollow-irons-exist
+  statement: Stonehollow uses paired iron signal bars on the narrow hill road. Two strokes warn of a climb; one stroke from above holds a descending team. Kimmi has heard the irons before.
+  basis: explicit
+  proposed_destination: domain/anvernish/world/geography
+  evidence:
+  - excerpt: An iron bar hung under the roof, with a wooden striker on a chain.
+    basis: explicit
+  - excerpt: If a team was in the cut coming down, one stroke from above would tell them to stay where they were.
+    basis: explicit
+  - excerpt: Kimmi had heard the Stonehollow irons before.
+    basis: explicit
+- id: stonehollow-ore-economy
+  statement: Stonehollow ore goes down the hill and by barge from the Silverrun landing. Most of it becomes ordinary iron goods. The ringing iron is valuable enough to tempt fraud.
+  basis: explicit
+  proposed_destination: domain/anvernish/world/geography
+  evidence:
+  - excerpt: From the landing on the Silverrun, a barge could take south what it cost a dozen teams to get off the hill.
+    basis: explicit
+  - excerpt: Most of it would end up as hinges and harrow teeth and shoe nails.
+    basis: explicit
+- id: owlbear-seen-near-stonehollow
+  statement: An owlbear and cub crossed the Stonehollow road in daylight and went into an open field. The party recognized the creature and did not attack.
+  basis: explicit
+  proposed_destination: domain/anvernish/world/geography
+  evidence:
+  - excerpt: The owlbear put one forefoot in the road.
+    basis: explicit
+  - excerpt: In full daylight, with five horses watching, they crossed the road and went out into the field.
+    basis: explicit
+character_knowledge:
+- id: party-sees-further-disturbance
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi and the party have seen an owlbear and cub cross the road in daylight, a thorn break higher than the owlbear, tawny hair and blood on the hedge, deer tracks, and more than one kind of beast. Torven cannot say that any tracks head into the wood.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: They passed the place where the animals had come through.
+    basis: explicit
+  - excerpt: “Deer came through here,” he said when he came back. “Good many. More than one kind of beast went after them, or went the same way. Can’t tell you which.”
+    basis: explicit
+- id: kimmi-still-does-not-know-children
+  character: domain/anvernish/world/bios/kimmi
+  claim: Nothing on this page tells Kimmi that children are trapped. She is looking for the missing miner and approaching a settlement whose condition she has not yet investigated.
+  stance: knowledge
+  basis: inferred
+  evidence:
+  - excerpt: Since they’d left the woman from Stonehollow, she’d been looking for a man walking alone.
+    basis: explicit
+  - excerpt: Kimmi drew rein.
+    basis: inferred
+reader_revelations:
+- id: region-and-irons
+  statement: The reader sees the Stonehollow irons, the ore road, and the Silverrun landing as the working country around the settlement.
+  basis: explicit
+  evidence:
+  - excerpt: Kimmi had heard the Stonehollow irons before. She still looked for a wire.
+    basis: explicit
+  - excerpt: From the landing on the Silverrun, a barge could take south what it cost a dozen teams to get off the hill.
+    basis: explicit
+- id: owlbear-and-cub
+  statement: The reader sees an owlbear and cub cross the road in daylight. The party lets them pass.
+  basis: explicit
+  evidence:
+  - excerpt: Kimmi saw the gray face first, broad and round, with a small hooked beak sunk in the feathers.
+    basis: explicit
+  - excerpt: Nobody reached for a weapon.
+    basis: explicit
+- id: approach-apprehension
+  statement: The reader sees the party shift from travel to shields and a halt at the Stonehollow bridge. What waits in the settlement is not yet shown.
+  basis: explicit
+  evidence:
+  - excerpt: “Shields out,” she said.
+    basis: explicit
+  - excerpt: Kimmi drew rein.
+    basis: explicit
+unresolved:
+- id: missing-miner
+  question: The woman's brother still has not appeared. Whether he is alive, still at Stonehollow, or elsewhere is not established. Kimmi does not know how she would recognize him.
+  evidence:
+  - excerpt: Since they’d left the woman from Stonehollow, she’d been looking for a man walking alone.
+    basis: unresolved
+  - excerpt: If he walked around the next bend and raised a hand to them, she had no idea how she’d know him.
+    basis: unresolved
+- id: hedge-breaker
+  question: The thorn broke higher than the owlbear's back, and tawny hair and blood remain on the hedge. What broke the hedge is not identified. Torven cannot tell which beasts went after the deer.
+  evidence:
+  - excerpt: The thorn had broken higher up than the owlbear’s back
+    basis: unresolved
+  - excerpt: Can’t tell you which.
+    basis: unresolved
+- id: empty-wagon-team
+  question: An empty wagon stands unhitched on the downhill side of the road. Who took the team, and why, is not established.
+  evidence:
+  - excerpt: Beyond the pasture they came to a wagon standing empty on the downhill side of the road.
+    basis: unresolved
+  - excerpt: “Or found it like that and needed horses,” said Kaelin.
+    basis: unresolved
+- id: downhill-horse-prints
+  question: Shod horse prints head downhill in the verge. Who rode down, and whether they belong to Stonehollow, is not established.
+  evidence:
+  - excerpt: Then another near the ditch, headed downhill.
+    basis: unresolved
+- id: settlement-condition
+  question: The party has reached the Stonehollow bridge. What they will find inside the settlement is not established. A dinner pail sits on the far parapet.
+  evidence:
+  - excerpt: A dinner pail sat on the far parapet.
+    basis: unresolved
+  - excerpt: Kimmi drew rein.
+    basis: unresolved
+- id: borrowed-shield-identity
+  question: Garrick holds the big shield at the rest. Later Kimmi takes up a borrowed shield. Whether that borrowed shield is the big lad's shield, the sound shield from the tavern, or another shield is not distinguished.
+  evidence:
+  - excerpt: Garrick had the big shield braced on his boot, threading its strap clear of the pack ties.
+    basis: unresolved
+  - excerpt: Kimmi worked her arm through the broad straps of the borrowed shield.
+    basis: unresolved
+conflicts: []
+reconciliations:
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  disposition: changed
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: borrowed-kit
+  disposition: uncertain
+  notes: At the rest Garrick holds the big shield and Kimmi takes the pack. Later she uses a borrowed shield. The page does not settle whether she is still carrying the big lad's kit.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: shield
+  disposition: uncertain
+  notes: Kimmi uses a borrowed shield on the last climb. The page does not identify it as the tavern exchange shield or the big lad's shield.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: capabilities
+  key: physical-strength
+  disposition: remains
+  notes: Lifting the pack one-handed is consistent with established extraordinary strength. This is reinforcement, not a new capability.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-partnership
+  disposition: remains
+  notes: The apple rest and the shared climb keep the partnership easy. The page does not change it into a chosen romantic bond.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: relationship
+  key: kaelin-romance
+  disposition: remains
+  notes: Kimmi feels the wind where Kaelin's shoulder had been. Romantic feelings are not named or resolved.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: time
+  disposition: no_recorded_update
+  notes: The page does not show Time.
+- subject: domain/anvernish/world/bios/kaelin
+  dimension: capabilities
+  key: weave-sight
+  disposition: no_recorded_update
+  notes: The page does not show weave-sight.
+- subject: domain/anvernish/world/world
+  dimension: ecology
+  key: flight-of-life
+  disposition: remains
+  notes: Deer and other beasts have come through the hedge. An owlbear and cub also cross the road. The cause is not established.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: role
+  key: watch-captain
+  disposition: remains
+  notes: Ordering shields out and the halt at the bridge show existing command. This is reinforcement, not a new role.
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates:
+  - id: brenna-uncle
+    summary: Brenna's unnamed uncle taught her the hill road with wagons and once refused a mismatched pair of signal irons.
+    basis: explicit
+    evidence:
+    - excerpt: My uncle made me back ours all the way to that post.
+      basis: explicit
+    - excerpt: Brenna said a man had once tried to sell her uncle a pair made from two different castings.
+      basis: explicit
+    status: accepted
+    support: establish
+    true_in: book-present
+  character_information:
+  - id: kimmi-heard-stonehollow-irons
+    summary: Kimmi has heard the Stonehollow irons before this journey.
+    subject: domain/anvernish/world/bios/kimmi
+    basis: explicit
+    support: establish
+    evidence:
+    - excerpt: Kimmi had heard the Stonehollow irons before. She still looked for a wire.
+      basis: explicit
+    status: accepted
+    true_in: book-present
+  - id: torven-knows-sledge-road
+    summary: Torven knows that the first ore loads went down on sledges braked with saplings.
+    subject: domain/anvernish/world/bios/torven
+    basis: explicit
+    support: establish
+    evidence:
+    - excerpt: The first loads of ore had gone down on sledges, Torven told them.
+      basis: explicit
+    status: accepted
+    true_in: book-present
+  proposed_canon: []
+notes: Draft observation of the Stonehollow approach page. Prior road state is authoritative. The party reaches the Stonehollow bridge. Children are not yet known to be trapped. Journey placement is reinforcement and texture of existing command, tracking, and partnership, not a new milestone. 150 prose is not approved. Enrichment is not accepted.
+freshness: historical
+revision: 1

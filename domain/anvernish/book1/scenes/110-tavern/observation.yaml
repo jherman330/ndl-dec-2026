@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/110-tavern
 status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/110-tavern/prose/prose.md
-prose_hash: c5b7a30fb56c90c865843108a74a0e75738a05407e43636d2da68f04f4b381d1
+prose_hash: 75c3cf1d69ade3a6fc76ab15b64cc4aed926bc5f79483b9b0f45af82316abead
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -50,18 +50,24 @@ events:
   - excerpt: he turned the nick in the rim away from his lip, as he did every time.
     basis: explicit
 - id: dispatch-arrives
-  summary: A rider brings a dispatch. Creatures came out of the wood two nights running; people are still missing from the houses, and nobody knows what is still standing.
+  summary: A rider brings a dispatch from Stonehollow and the mining outpost. The report is secondhand. Deer had been standing in the mine yards at first light, a hunter had seen a boar on the same track as the deer, and the night watch heard animals in the lower wood. The rider did not see these things himself. The word was already a few days old. The miners had asked for extra watch on the ore road.
   basis: explicit
   evidence:
-  - excerpt: they’d come out of the wood two nights running.
+  - excerpt: it came from Stonehollow, from the mining outpost.
     basis: explicit
-  - excerpt: people were still missing from the houses, and nobody knew what was still standing.
+  - excerpt: deer had been standing in the mine yards at first light, not grazing.
+    basis: explicit
+  - excerpt: a boar on the same track as the deer
+    basis: explicit
+  - excerpt: The night watch heard animals in the lower wood and could not say what they were.
+    basis: explicit
+  - excerpt: the word was already a few days old when he took it.
     basis: explicit
 - id: take-four-name-three
-  summary: Commander Aldric Venn orders Kimmi to Stonehollow and to take four. She names Brenna and the two men at the dice, Garrick and Torven. The page names Brenna and does not name Garrick, Torven, or Aldric Venn.
+  summary: Commander Aldric Venn orders Kimmi to get to Stonehollow, look at the mining outpost, hear the watch, and hear anyone coming south, and to take four. She names Brenna and the two men at the dice, Garrick and Torven. The page names Brenna and Stonehollow and does not name Garrick, Torven, or Aldric Venn.
   basis: inferred
   evidence:
-  - excerpt: Get to the outpost. Find out what’s still standing and hold it if you can. Take four.
+  - excerpt: Get to Stonehollow. Look at the mining outpost. Hear the watch, and hear anyone coming south. Take four.
     basis: explicit
   - excerpt: “You,” Kimmi said to Brenna. “And you two at the dice.”
     basis: explicit
@@ -74,9 +80,11 @@ events:
   - excerpt: She exchanged the shield for a sound one and hung the broken strap over the peg with hers.
     basis: explicit
 - id: kimmi-leaves-tavern
-  summary: Kimmi leaves the tavern. Kaelin’s chair is pushed in and his cup is half full.
+  summary: Kimmi leaves the tavern. Kaelin’s chair is pushed in and his cup is half full. She has said they leave as soon as they are mounted.
   basis: inferred
   evidence:
+  - excerpt: We leave as soon as we’re mounted.
+    basis: explicit
   - excerpt: She opened the door and went out.
     basis: explicit
   - excerpt: the good chair stood pushed in, the cup with the nick in it half full.
@@ -139,7 +147,7 @@ worldstate_changes:
   subject: domain/anvernish/world/bios/kimmi
   dimension: duty
   key: outpost
-  fact: Commander Aldric Venn orders Kimmi to get to Stonehollow, find out what is still standing, and hold it if she can. The page calls him her commander and the destination the outpost.
+  fact: Commander Aldric Venn orders Kimmi to get to Stonehollow, look at the mining outpost, hear the watch, and hear anyone coming south. The page calls him her commander and names Stonehollow.
   effect: establish
   duration: immediate
   presence: known
@@ -149,7 +157,7 @@ worldstate_changes:
   - domain/anvernish/book1/scenes/110-tavern
   - domain/anvernish/world/geography
   evidence:
-  - excerpt: Get to the outpost. Find out what’s still standing and hold it if you can. Take four.
+  - excerpt: Get to Stonehollow. Look at the mining outpost. Hear the watch, and hear anyone coming south. Take four.
     basis: explicit
 immediate_continuity:
 - id: three-named-fourth-kaelin
@@ -187,13 +195,17 @@ new_facts:
 character_knowledge:
 - id: kimmi-knows-dispatch
   character: domain/anvernish/world/bios/kimmi
-  claim: Kimmi knows the relay report that creatures came out of the wood two nights running, that people were still missing from the houses, and that nobody knew what was still standing.
+  claim: Kimmi knows the relay report from Stonehollow and the mining outpost that deer had been standing in the mine yards at first light, that a hunter had seen a boar on the same track as the deer, that the night watch heard animals in the lower wood, and that the miners had asked for extra watch on the ore road. The rider did not see these things himself, and the word was already a few days old.
   stance: knowledge
   basis: explicit
   evidence:
   - excerpt: What did you see?
     basis: explicit
-  - excerpt: people were still missing from the houses, and nobody knew what was still standing.
+  - excerpt: deer had been standing in the mine yards at first light, not grazing.
+    basis: explicit
+  - excerpt: Did he see any of this himself?
+    basis: explicit
+  - excerpt: the word was already a few days old when he took it.
     basis: explicit
 - id: kimmi-remembers-varkesh
   character: domain/anvernish/world/bios/kimmi
@@ -210,13 +222,20 @@ reader_revelations:
   evidence:
   - excerpt: Somebody started a song about the moon coming out over the ditch.
     basis: explicit
-- id: assignment-to-outpost
-  statement: The reader learns the watch is being sent to an outpost after attacks from the wood, with people still missing and uncertainty about what is still standing. The page names Brenna and does not name Stonehollow, Aldric Venn, Garrick, Torven, or Kaelin. The report does not establish that children are trapped.
+- id: assignment-to-stonehollow
+  statement: The reader learns the watch is being sent to Stonehollow and the mining outpost after incomplete secondhand reports of animals behaving abnormally. The page names Brenna and Stonehollow and does not name Aldric Venn, Garrick, Torven, or Kaelin. The report does not establish missing people, a fallen settlement, or trapped children.
   basis: explicit
   evidence:
-  - excerpt: Get to the outpost. Find out what’s still standing and hold it if you can.
+  - excerpt: Get to Stonehollow. Look at the mining outpost. Hear the watch, and hear anyone coming south. Take four.
     basis: explicit
-unresolved: []
+unresolved:
+- id: stonehollow-conditions
+  question: What is happening at Stonehollow and the mining outpost is not established. The rider took a secondhand report and did not see the reported animals himself.
+  evidence:
+  - excerpt: Did he see any of this himself?
+    basis: unresolved
+  - excerpt: The rider looked at her blankly.
+    basis: unresolved
 conflicts: []
 reconciliations:
 - subject: domain/anvernish/world/bios/kimmi
@@ -258,7 +277,7 @@ reconciliations:
   dimension: ecology
   key: flight-of-life
   disposition: remains
-  notes: The dispatch reports creatures coming out of the wood. That is consistent with the recorded flight toward settlements.
+  notes: The dispatch reports animals behaving abnormally near Stonehollow. That is consistent with the recorded flight toward settlements and does not establish the cause.
 enrichment:
   undeclared_established: []
   new_named:
@@ -332,6 +351,6 @@ enrichment:
     evidence:
     - excerpt: the two of them came through the door together to a roar that shook dust out of the rafters.
       basis: inferred
-notes: Draft observation for author review after the approved Stonehollow continuity correction. Commander Aldric Venn assigns the Stonehollow mission. The three Kimmi names are Brenna, Garrick, and Torven. The fourth is Kaelin. The page names Brenna and does not name Aldric Venn, Garrick, Torven, or Kaelin. Garrick and Kaelin both have fair hair. Dice-table positions are not distinguished. The briefing reports a deteriorating outpost and does not establish trapped children. Borrowed kit and the messenger’s identity may remain unspecified unless they become narratively consequential. No enrichment is accepted.
+notes: Draft observation of the promoted tavern page. Commander Aldric Venn assigns an investigative Stonehollow mission. The three Kimmi names are Brenna, Garrick, and Torven. The fourth is Kaelin. The page names Brenna and Stonehollow and does not name Aldric Venn, Garrick, Torven, or Kaelin. The briefing reports incomplete secondhand abnormalities and does not establish missing people, a fallen settlement, or trapped children. The party leaves the same night. No enrichment is accepted.
 freshness: current
-revision: 5
+revision: 6

@@ -22,15 +22,21 @@ literary_intent: >
   importance to the story.
 
   Reveal Kimmi's professional competence through the immediate
-  change in her demeanor when news of a dangerous incursion
-  arrives. Establish the instinctive awareness and readiness
+  change in her demeanor when news from Stonehollow arrives.
+  Establish the instinctive awareness and readiness
   shared by Kimmi and Kaelin without explaining their relationship.
 
-  The tavern briefing establishes a deteriorating outpost
-  situation: repeated attacks from the wood, missing or
-  unaccounted-for people, and uncertainty about what is still
-  standing. It does not establish that children are currently
-  trapped.
+  The tavern briefing names Stonehollow and the mining outpost.
+  It reports concrete, incomplete abnormalities: animals behaving
+  in ways the watch does not expect, a hunter or miner account
+  that does not fit ordinary wildlife, and unease at the
+  settlement. Highmere does not yet know that people are missing,
+  that the settlement has fallen, or that children are trapped.
+  The mystery is what is happening there, not the destination.
+
+  Kimmi's snap into command comes from reports that do not add
+  up. The party leaves the same night as prompt military
+  execution, not as an emergency rescue.
 
   Transition naturally from ordinary military life into the
   inciting assignment that begins the central adventure.
@@ -47,12 +53,16 @@ reader_learning:
   - The soldiers have lives, personalities and relationships beyond
     their military assignments.
   - Kimmi names Brenna for the assignment.
-  - The outpost report describes a deteriorating situation, not a
-    known rescue of trapped children.
+  - The watch is sent to Stonehollow and the mining outpost to
+    investigate concrete, incomplete reports of abnormal animal
+    behavior. The briefing does not establish missing people, a
+    fallen settlement, or trapped children.
+  - The party leaves the same night because that is how the watch
+    executes an order.
 
 reader_wonder:
   - Who is the quiet, fair-haired soldier seated apart from the celebration?
-  - What has happened at the outpost?
+  - What is happening at Stonehollow and the mining outpost?
   - Why does Kimmi name only three soldiers when instructed to take four?
 
 reader_withhold:
@@ -61,7 +71,9 @@ reader_withhold:
   - The depth and history of Kimmi and Kaelin's relationship.
   - The identity of the fourth soldier Kimmi intends to take.
   - The names of Garrick, Torven, and Commander Aldric Venn.
-  - The underlying cause of the dangerous incursion.
+  - The underlying cause of the disturbances.
+  - That people will later be found missing from Stonehollow.
+  - That the settlement will later be found damaged.
   - That children will later be found trapped in the Stonehollow mine.
 
 beats_id: domain/anvernish/book1/beats/110-tavern
@@ -78,13 +90,15 @@ summary: >
   has arrived ahead of the others and quietly enjoys a drink.
   Kimmi names Brenna. Garrick and Torven are the two men at the dice.
 
-  A messenger arrives with news of a deteriorating situation at an
-  outpost: repeated attacks from the wood, missing people, and
-  uncertainty about what is still standing. The briefing does not
-  establish that children are currently trapped. Kimmi immediately
-  becomes focused and professional. Aldric Venn orders her to take
-  four soldiers. She selects Brenna, Garrick, and Torven and departs,
-  leaving the identity of the fourth unresolved to the reader.
+  A messenger arrives with news from Stonehollow and the mining
+  outpost: concrete, incomplete reports of animals behaving
+  abnormally, and unease at the settlement. The briefing does not
+  establish missing people, a fallen settlement, or trapped
+  children. Kimmi immediately becomes focused and professional.
+  Aldric Venn orders her to go, look, and hear anyone coming south,
+  and to take four soldiers. She selects Brenna, Garrick, and
+  Torven and departs the same night, leaving the identity of the
+  fourth unresolved to the reader.
 
 transition: >
   Move from the warmth and exuberance of the tavern into the

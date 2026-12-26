@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/runs/107-capture-beats-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/beats/140-road-to-stonehollow
+outputs:
+  - domain/anvernish/book1/beats/140-road-to-stonehollow
+prompt: Author-approved beat alignment. Beat 1 no longer treats the journey as a ride toward a deteriorating outpost. Beat 5 records the woman's incomplete testimony and the soldiers' decision to continue. Beat 6 keeps the rest as a necessary pause after concern, not a rescue.
+next_action: Revise the existing road prose as a candidate. Do not promote until the author asks.

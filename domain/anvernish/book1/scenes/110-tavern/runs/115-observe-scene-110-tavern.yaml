@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/115-observe-scene-110-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/110-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/110-tavern
+  - domain/anvernish/book1/scenes/110-tavern/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/110-tavern
+  - domain/anvernish/book1/worldstate/110-tavern
+prompt: Observation of promoted tavern prose-v3. The page names Stonehollow and the mining outpost, reports incomplete secondhand abnormalities, and orders Kimmi to go, look, and hear anyone coming south. Missing people, a fallen settlement, and trapped children are not established.
+next_action: Author approval of tavern prose and observation. Do not treat draft observation as authoritative until approved.

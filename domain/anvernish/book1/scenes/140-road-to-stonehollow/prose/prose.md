@@ -98,11 +98,15 @@ Kimmi waited a little before she asked, “When did you leave?”
 
 “Yesterday. As soon as I could see the road.” The woman took a bit of chaff out of the pony’s mane and let it drop. “My brother said wait for him by the lower gate. We waited. Then the girl asked if she could go back in for the hen and I let her. I don’t know why I let her.”
 
+“Why did you go?”
+
+“The yards didn’t feel right. Deer had been standing in them at first light, not grazing. Folk were talking.” She looked at the girl, then back at Kimmi. “I heard something in the yard while I was getting breakfast. I was standing there with the kettle in my hand. I put it back on the hook before I went for her.” The woman looked down at her apron. “Still had this on when we got to the gate. I didn’t see what it was. I didn’t wait to find out.”
+
 “Was the road out clear?”
 
-“Once we got past the wood. They’d been coming out of it after dark, mostly. But I heard one in the yard while I was getting breakfast. I was standing there with the kettle in my hand. I put it back on the hook before I went for her.” The woman looked down at her apron. “Still had this on when we got to the gate.”
+“Once we got past the wood.”
 
-Kimmi asked what she’d seen of the watch at the outpost. The woman had seen a coat on the gate stair before daylight; she couldn’t say whose it was. Her brother worked at the mine. If they saw him, would they tell him she’d gone on to her sister’s?
+Kimmi asked what she’d seen of the watch. The woman had seen a coat on the gate stair before daylight; she couldn’t say whose it was. Her brother worked at the mine. If they saw him, would they tell him she’d gone on to her sister’s?
 
 Kimmi got his name and the sister’s. She told the woman where they’d passed the sawpit and to ask there for a place to spend the night. By then Brenna had the girl back on the cart. One of her stockings had come down and Brenna tied it up with a bit of cord while the girl told her, in some detail, how to hold a hen that did not wish to be held.
 
@@ -110,7 +114,13 @@ Torven was waiting at the bend. As the cart went south he watched the wheel go r
 
 “Running true?” Kimmi asked.
 
-“True enough.” He waited until the pony and cart had passed out of sight. “More tracks up here. Something came through the hedge and carried half of it along.”
+“True enough.” He waited until the pony and cart had passed out of sight. “She heard something. She didn’t see it.”
+
+“And the brother didn’t come,” said Kaelin.
+
+“We’ll look for him,” Kimmi said. “We don’t know that he couldn’t.”
+
+Torven nodded toward the hedge. “More tracks up here. Something came through and carried half of it along.”
 
 The broken twigs were still green where they’d snapped. A tuft of coarse dark hair hung from a thorn at the height of Kimmi’s stirrup. She left it there.
 

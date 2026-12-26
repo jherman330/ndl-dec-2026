@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/history/140-road-to-stonehollow-prose-001
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-24T21:10:45+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/scenes/140-road-to-stonehollow
+hashes:
+  prose: a1673094fd463185320cdb6afc79bffd37e581cab3463d5ce418e1e18aeacad0
+notes: Author approved the promoted Road to Stonehollow prose-v1 after editorial review.
+historical: true
+revision: 1

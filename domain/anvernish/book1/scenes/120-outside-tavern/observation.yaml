@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/120-outside-tavern
 status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/120-outside-tavern/prose/prose.md
-prose_hash: 1c0515792b484d7224149b2d6db4d33a100d8ed21cb2eb01410a7467cfd00a00
+prose_hash: 3d4cc07f6f5031115079fc171f858319cbd7e400f96d1858a9836cabfda1e5dd
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -25,21 +25,23 @@ events:
   evidence:
   - excerpt: The fair-haired soldier from the tavern stood at the hitch rail, drawing a girth snug.
     basis: explicit
-  - excerpt: “Kaelin,” Kimmi said. “Did he give a number?”
+  - excerpt: “Kaelin,” Kimmi said. “Did he say how old the word was?”
     basis: explicit
-- id: no-number
-  summary: Neither Kimmi nor Kaelin heard the messenger give a number.
+- id: word-already-old
+  summary: Kimmi asks how old the word was. Kaelin says it was a few days old, already old when the relay took it. He was listening for that too.
   basis: explicit
   evidence:
-  - excerpt: “No.”
+  - excerpt: “Kaelin,” Kimmi said. “Did he say how old the word was?”
     basis: explicit
-  - excerpt: I was listening for one too
+  - excerpt: “A few days, he said. Already old when the relay took it.”
+    basis: explicit
+  - excerpt: “I was listening for that too,” he said.
     basis: explicit
 - id: hear-out-travelers
-  summary: Kimmi orders that anyone coming from the outpost be heard out. Kaelin will take the other side of the road.
+  summary: Kimmi orders that anyone coming from Stonehollow be heard out, even if they can see the gate. Kaelin will take the other side of the road.
   basis: explicit
   evidence:
-  - excerpt: If we meet anyone coming from the outpost, we hear them out
+  - excerpt: If we meet anyone coming from Stonehollow, we hear them out
     basis: explicit
   - excerpt: I’ll take the other side of the road.
     basis: explicit
@@ -88,8 +90,8 @@ worldstate_changes:
   subject: domain/anvernish/world/bios/kimmi
   dimension: duty
   key: outpost
-  before: Commander Aldric Venn orders Kimmi to get to Stonehollow, find out what is still standing, and hold it if she can. The page calls him her commander and the destination the outpost.
-  fact: Kimmi is leaving for Stonehollow with Kaelin, Garrick, Brenna, and Torven, under orders to reach the outpost and hear out anyone coming from it. The page names Kaelin and Brenna and still calls the destination the outpost.
+  before: Commander Aldric Venn orders Kimmi to get to Stonehollow, look at the mining outpost, hear the watch, and hear anyone coming south. The page calls him her commander and names Stonehollow.
+  fact: Kimmi is leaving for Stonehollow with Kaelin, Garrick, Brenna, and Torven, under orders to look at the mining outpost, hear the watch, and hear anyone coming from Stonehollow. The page names Kaelin, Brenna, and Stonehollow.
   effect: change
   duration: immediate
   presence: known
@@ -100,7 +102,7 @@ worldstate_changes:
   - domain/anvernish/world/geography
   reused_identity: true
   evidence:
-  - excerpt: If we meet anyone coming from the outpost, we hear them out
+  - excerpt: If we meet anyone coming from Stonehollow, we hear them out
     basis: explicit
   - excerpt: Close enough to hear me,” she said to the three.
     basis: explicit
@@ -127,25 +129,34 @@ immediate_continuity:
   evidence:
   - excerpt: At the far end of the rail stood the messenger’s horse, bare-backed now.
     basis: explicit
+- id: word-a-few-days-old
+  summary: Kimmi and Kaelin both know the Stonehollow word was already a few days old when the relay took it.
+  duration: immediate
+  subject: domain/anvernish/world/bios/kimmi
+  evidence:
+  - excerpt: “A few days, he said. Already old when the relay took it.”
+    basis: explicit
 new_facts: []
 character_knowledge:
-- id: kimmi-kaelin-no-number
+- id: kimmi-kaelin-word-age
   character: domain/anvernish/world/bios/kimmi
-  claim: Kimmi knows that Kaelin also did not hear the messenger give a number.
+  claim: Kimmi knows that Kaelin also heard that the Stonehollow word was a few days old, already old when the relay took it.
   stance: knowledge
   basis: explicit
   evidence:
-  - excerpt: Did he give a number?
+  - excerpt: Did he say how old the word was?
     basis: explicit
-  - excerpt: I was listening for one too
+  - excerpt: I was listening for that too
     basis: explicit
-- id: kaelin-knows-no-number
+- id: kaelin-knows-word-age
   character: domain/anvernish/world/bios/kaelin
-  claim: Kaelin knows the messenger did not give a number, and he was listening for one.
+  claim: Kaelin knows the messenger said the word was a few days old, already old when the relay took it, and he was listening for that.
   stance: knowledge
   basis: explicit
   evidence:
-  - excerpt: I was listening for one too
+  - excerpt: A few days, he said. Already old when the relay took it.
+    basis: explicit
+  - excerpt: I was listening for that too
     basis: explicit
 reader_revelations:
 - id: kaelin-named
@@ -164,19 +175,19 @@ reader_revelations:
     basis: explicit
   - excerpt: Kaelin brought his mare level with the gray, leaving Kimmi room to turn without looking back to see if she needed it.
     basis: explicit
-- id: destination-unnamed-on-page
-  statement: The reader is still told only that the party is going toward the outpost. The page names Brenna and does not name Stonehollow, Garrick, or Torven.
+- id: destination-named-stonehollow
+  statement: The reader hears Kimmi name the destination Stonehollow and order that anyone coming from there be heard out. The page names Kaelin, Brenna, and Stonehollow and does not name Garrick or Torven.
   basis: explicit
   evidence:
-  - excerpt: anyone coming from the outpost
+  - excerpt: anyone coming from Stonehollow
     basis: explicit
 unresolved:
-- id: outpost-number
-  question: How many attackers or survivors are at Stonehollow is not established. The messenger gave no number.
+- id: stonehollow-conditions
+  question: What is happening at Stonehollow is not established. The word was already a few days old, and the party has not yet met anyone coming from the settlement.
   evidence:
-  - excerpt: Did he give a number?
+  - excerpt: Did he say how old the word was?
     basis: unresolved
-  - excerpt: “No.”
+  - excerpt: If we meet anyone coming from Stonehollow, we hear them out
     basis: unresolved
 conflicts: []
 reconciliations:
@@ -262,6 +273,6 @@ enrichment:
     - excerpt: Brenna put a boot up on the trough
       basis: inferred
   proposed_canon: []
-notes: Reconciled after tavern observation approval. Prior tavern state is now authoritative. The outside-tavern page is unchanged. The destination is Stonehollow. The page does not name it. The departing party is Kimmi, Kaelin, Garrick, Brenna, and Torven. The page names Kaelin and Brenna. Garrick and Torven remain unnamed. No enrichment is accepted.
+notes: Observation of promoted outside-tavern prose-v2. Prior tavern state is authoritative. Kimmi asks how old the word was and orders that anyone coming from Stonehollow be heard out. The destination is named Stonehollow. The departing party is Kimmi, Kaelin, Garrick, Brenna, and Torven. The page names Kaelin, Brenna, and Stonehollow. Garrick and Torven remain unnamed. No enrichment is accepted.
 freshness: current
-revision: 6
+revision: 7

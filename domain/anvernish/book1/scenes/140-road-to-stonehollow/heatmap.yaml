@@ -21,7 +21,7 @@ scores:
 
   - dimension: dramatic_tension
     value: 4
-    rationale: The assignment creates underlying tension.
+    rationale: The assignment and the woman's incomplete account create underlying tension without a known emergency.
     locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
     confidence: medium
 
@@ -51,13 +51,13 @@ scores:
 
   - dimension: mystery_and_intrigue
     value: 4
-    rationale: The destination and central relationship remain intriguing.
+    rationale: What is happening at Stonehollow, the woman's brother, and the central relationship remain intriguing.
     locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
     confidence: medium
 
   - dimension: stakes
     value: 5
-    rationale: The threatened settlement remains the reason for travel.
+    rationale: The investigation of Stonehollow remains the reason for travel. The woman's brother adds a personal stake.
     locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
     confidence: high
 

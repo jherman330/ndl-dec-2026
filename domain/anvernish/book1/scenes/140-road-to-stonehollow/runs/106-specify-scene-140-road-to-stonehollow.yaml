@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/runs/106-specify-scene-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+outputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/heatmaps/140-road-to-stonehollow
+prompt: Author-approved specification alignment. The road investigates incomplete Stonehollow reports. Tracks begin unease. The woman from Stonehollow raises genuine human concern without establishing a known immediate emergency.
+next_action: Capture the matching road beats, then revise the existing road prose as a candidate.

@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/runs/104-specify-scene-110-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/110-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/110-tavern
+outputs:
+  - domain/anvernish/book1/scenes/110-tavern
+  - domain/anvernish/book1/heatmaps/110-tavern
+prompt: Author-approved specification alignment. The tavern briefing names Stonehollow and the mining outpost and reports concrete incomplete abnormalities. It does not establish missing people, a fallen settlement, or trapped children. Same-night departure is prompt military execution.
+next_action: Capture the matching tavern beats, then revise the existing tavern prose as a candidate.

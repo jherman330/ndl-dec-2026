@@ -1,4 +1,4 @@
-input_hash: ef668640665a1cf1f84d54f6680c5b47c5c371cd80ff41edb095f68aa2afa6e1
+input_hash: a02b29aa045efe389f6a8950a4be7fed3e86b17443fc5e0169a967907fc4cd11
 inventory_includes: []
 requested_sources: []
 selected:
@@ -299,7 +299,7 @@ temporal_limitations:
 - The later panther meeting, temple journey, and last battle are future developments. Projection keeps them as later direction only.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. This hunt is separate from the Watch expedition.
-notes: Refreshed after observation reconciliation through Scene 185. Hunt prose is approved and unchanged. Author truth remains that Sylvan is tracking the panther, not the Watch. Apparent menace is not a canonical character attribute. Treewalking and specific magical tracking are not inferred from the page. Watch overnight state is projected from draft aftermath continuity.
+notes: Hash refreshed after the investigative-assignment promotion. Hunt prose preserved. Remaining mechanical and continuity issues are deferred.
 scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
 work: domain/anvernish/book1/work
 type: context-selection

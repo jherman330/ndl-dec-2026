@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/runs/108-specify-scene-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+outputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  - domain/anvernish/book1/heatmaps/150-stonehollow-approach
+prompt: Author-approved specification alignment. The approach carries concern into apprehension. The woman remains a personal stake. The settlement's condition is not yet known.
+next_action: Capture the matching approach beats. Revise approach prose only if a line depends on the old testimony.

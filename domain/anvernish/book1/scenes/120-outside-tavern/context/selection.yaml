@@ -1,4 +1,4 @@
-input_hash: 90e3745adf02cfe2a6f502cfc7c15165130e340caee76edb6e1a89dec75f96ac
+input_hash: e987172189b0f13297c5560b8b92e4ec2546098ae7c6418aa6f635a9594e93e9
 inventory_includes: []
 requested_sources: []
 selected:
@@ -305,7 +305,7 @@ projection:
   - source_id: domain/anvernish/world/geography
     section_id: 3-hierarchy
 - kind: location
-  text: Highmere sits in the fertile southern heartland. It has walls, markets, taverns, guild halls, barracks, and Crownspire castle. Roads and trade routes reach it. This scene takes place outside the tavern in Highmere, at the horses, before the party leaves. The city's size and trade volume are open. The Silverrun rises in the Ashen Peaks and runs south through the frontier into the heartland. Highmere to Stoneford is about five to seven days by road and country; that travel fact locates the capital and does not put this scene on the road. Stonehollow is the opening outpost on the standing map. The tavern scene materials call the assignment an incursion at an outpost and do not name the place. This scene ends at the threshold of the journey.
+  text: Highmere sits in the fertile southern heartland. It has walls, markets, taverns, guild halls, barracks, and Crownspire castle. Roads and trade routes reach it. This scene takes place outside the tavern in Highmere, at the horses, before the party leaves. The city's size and trade volume are open. The Silverrun rises in the Ashen Peaks and runs south through the frontier into the heartland. Highmere to Stoneford is about five to seven days by road and country; that travel fact locates the capital and does not put this scene on the road. Stonehollow is the opening outpost on the standing map. The tavern scene card names Stonehollow and the mining outpost. Approved tavern observation records the investigative Stonehollow briefing. This scene ends at the threshold of the journey.
   sources:
   - source_id: domain/anvernish/world/geography
     section_id: 4-highmere
@@ -430,7 +430,7 @@ projection:
   - source_id: domain/anvernish/world/politics
     section_id: 8-the-varkesh
 - kind: preceding
-  text: 'The previous presented scene is the watch tavern in Highmere. Kimmi and the returning soldiers arrived after a difficult Varkesh encounter and celebrated. A quiet fair-haired soldier, Kaelin, was already there and remained unnamed to the reader. A messenger brought news of a deteriorating situation at an outpost: repeated attacks from the wood, missing people, and uncertainty about what is still standing. The briefing did not establish that children were trapped. Commander Aldric Venn told her to take four. She named Brenna and the two men at the dice, and she did not name Kaelin. She left the tavern. The quiet soldier also left without drawing attention. Those tavern beats are preceding events. The approved tavern observation is authoritative continuity. Preceding tavern events remain available from the tavern scene materials. Commander Aldric Venn ordered Kimmi to Stonehollow and to take four. She named Brenna and the two men at the dice. The page named Brenna. Kaelin left first and is already at the horses. Kimmi exchanged her broken-strap shield for a sound one. Those realized details are preceding continuity, not mandatory beats.'
+  text: 'The previous presented scene is the watch tavern in Highmere. Kimmi and the returning soldiers arrived after a difficult Varkesh encounter and celebrated. A quiet fair-haired soldier, Kaelin, was already there and remained unnamed to the reader. A messenger brought incomplete reports from Stonehollow and the mining outpost: deer standing in the mine yards at first light, a hunter''s boar on the same track, and animals heard in the lower wood. The rider did not see these things himself, and the word was already a few days old. The briefing did not establish missing people, a fallen settlement, or trapped children. Commander Aldric Venn told her to take four. She named Brenna and the two men at the dice, and she did not name Kaelin. She left the tavern. The quiet soldier also left without drawing attention. Those tavern beats are preceding events. The approved tavern observation is authoritative continuity. Preceding tavern events remain available from the tavern scene materials. Commander Aldric Venn ordered Kimmi to Stonehollow and to take four. She named Brenna and the two men at the dice. The page named Brenna. Kaelin left first and is already at the horses. Kimmi exchanged her broken-strap shield for a sound one. Those realized details are preceding continuity, not mandatory beats.'
   sources:
   - source_id: domain/anvernish/book1/scenes/110-tavern
     section_id: preceding-events
@@ -598,7 +598,7 @@ projection:
   - source_id: domain/anvernish/book1/worldstate/resolved
     section_id: kimmi
 - kind: condition
-  text: Commander Aldric Venn orders Kimmi to get to Stonehollow, find out what is still standing, and hold it if she can. The page calls him her commander and the destination the outpost.
+  text: Commander Aldric Venn orders Kimmi to get to Stonehollow, look at the mining outpost, hear the watch, and hear anyone coming south. The page calls him her commander and names Stonehollow.
   sources:
   - source_id: domain/anvernish/book1/worldstate/resolved
     section_id: kimmi
@@ -615,14 +615,14 @@ unresolved_questions:
 - Whether Kimmi understands her inner weave as Vitality, and when, is open.
 - How common magic is in daily work is open.
 - No king is locked.
-- What has happened at the outpost remains a reader question. The tavern report establishes a deteriorating situation and does not establish trapped children.
+- What is happening at Stonehollow remains a reader question. The tavern briefing names Stonehollow and the mining outpost and does not establish missing people, a fallen settlement, or trapped children.
 - Who Kaelin is beyond being a soldier of the watch remains a reader question.
 - Why Kimmi places such instinctive confidence in him remains a reader question.
 - What experiences produced their familiarity remains a reader question.
 - The nature of their relationship beyond military duties remains a reader question.
 - Garrick and Torven remain unnamed to the reader in this scene.
 contradictions:
-- The spine says the messenger brings trouble at Stonehollow and that creatures from the wood are hitting the settlement. The tavern scene card and beats say a dangerous incursion at an outpost. This scene's card says the party prepares to depart for the outpost. Preserve both. Do not silently rename the outpost or invent the cause.
+- The spine, tavern card, and approved tavern observation agree that the messenger brings incomplete reports from Stonehollow and the mining outpost. This scene's card says the party prepares to depart for Stonehollow. Do not invent the cause.
 - Kimmi's biography says she is Vitality. The same biography also says she does not start the book as a weaver who understands Vitality, and that preexisting strength largely exists as inherent qualities. Treat opening portrayal from the opening facts, and do not silently resolve the identity wording.
 - Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings; do not silently drop either.
 temporal_limitations:
@@ -630,7 +630,8 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Kimmi's and Kaelin's biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
 - Geography mixes persistent places with later Book One destinations. This scene stays in Highmere and does not begin the journey.
-notes: Refreshed after tavern observation approval. Outside-tavern prose unchanged. Approved tavern continuity is authoritative.
+- Approved tavern observation and canonical tavern prose record the investigative Stonehollow assignment. Same-night departure is prompt military execution.
+notes: Refreshed after promotion and approval of tavern prose-v3 and outside-tavern prose-v2. The approved tavern observation records the investigative Stonehollow assignment.
 scene_id: domain/anvernish/book1/scenes/120-outside-tavern
 work: domain/anvernish/book1/work
 type: context-selection

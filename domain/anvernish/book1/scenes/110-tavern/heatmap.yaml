@@ -30,7 +30,7 @@ scores:
     rationale: >
       Begin with relaxed celebration and minimal immediate
       tension. Introduce a pronounced change when the
-      messenger brings news of the incursion.
+      messenger brings incomplete news from Stonehollow.
     locator: domain/anvernish/book1/scenes/110-tavern
     confidence: high
 
@@ -39,7 +39,8 @@ scores:
     rationale: >
       Express exhilaration, relief, affection and belonging
       among soldiers who have survived danger. Transition
-      into genuine concern and professional resolve.
+      into curiosity, professional resolve, and the first
+      unease that the reports do not add up.
     locator: domain/anvernish/book1/scenes/110-tavern
     confidence: high
 
@@ -78,8 +79,9 @@ scores:
     value: 5
     rationale: >
       Introduce curiosity about the quiet soldier, the
-      dangerous incursion and the identity of the fourth
-      soldier without artificially emphasizing their mystery.
+      incomplete Stonehollow reports, and the identity of
+      the fourth soldier. The mystery is what is happening
+      at the named destination.
     locator: domain/anvernish/book1/scenes/110-tavern
     confidence: high
 
@@ -87,8 +89,9 @@ scores:
     value: 5
     rationale: >
       Establish the genuine danger inherent in the soldiers'
-      ordinary duties and introduce a new threat requiring
-      an immediate military response.
+      ordinary duties and introduce an assignment that
+      requires a same-night military response without
+      establishing a known rescue.
     locator: domain/anvernish/book1/scenes/110-tavern
     confidence: medium
 
@@ -100,7 +103,7 @@ scores:
       insults, exaggerated stories and spontaneous banter.
 
       Allow the humor to diminish naturally when the
-      seriousness of the new assignment becomes apparent.
+      new assignment becomes apparent.
     locator: domain/anvernish/book1/scenes/110-tavern
     confidence: high
 

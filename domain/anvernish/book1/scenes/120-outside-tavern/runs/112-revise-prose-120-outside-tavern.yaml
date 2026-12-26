@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/runs/112-revise-prose-120-outside-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/120-outside-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+  - domain/anvernish/book1/scenes/120-outside-tavern/context/selection
+  - domain/anvernish/book1/scenes/120-outside-tavern/prose/prose
+outputs:
+  - domain/anvernish/book1/scenes/120-outside-tavern/prose/revisions/prose-v2
+prompt: >-
+  Surgical editorial revision of Scene 120 so the page no longer assumes the
+  old rescue briefing. Baseline was canonical prose hash
+  1c0515792b484d7224149b2d6db4d33a100d8ed21cb2eb01410a7467cfd00a00.
+  Kimmi now asks how old the word was, and the hear-them-out line names
+  Stonehollow. Kaelin at the horses, the partnership, and the rest of the
+  scene were preserved. Candidate prose-v2 was stored. Canonical prose was
+  left unchanged. Promotion was not authorized. Approved tavern observation
+  still records the previous canonical briefing.
+next_action: Author review of outside-tavern prose-v2. Do not promote, approve, or observe until the author asks.

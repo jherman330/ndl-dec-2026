@@ -1,4 +1,4 @@
-input_hash: b1f253e812b4cf04769778e90bfa908b2742de968b99dab29010d112f128e3f5
+input_hash: 6a3374c0fbadf621edcd3f1f544ce52c52d97cd3f6dab715dca131f37d26b126
 inventory_includes: []
 requested_sources: []
 selected:
@@ -562,7 +562,7 @@ selected:
   rationale: Earlier journey circumstances. Civilian concerns may have been established on draft pages.
 - source_id: domain/anvernish/book1/scenes/120-outside-tavern
   section_id: preceding-events
-  rationale: Assignment circumstances. Hear out anyone coming from the outpost.
+  rationale: Assignment circumstances. Hear out anyone coming from Stonehollow.
 - source_id: domain/anvernish/book1/scenes/110-tavern
   section_id: preceding-events
   rationale: Assignment origin. Messenger trouble at Stonehollow.
@@ -630,7 +630,7 @@ projection:
   - source_id: domain/anvernish/book1/spine
     section_id: point-7
 - kind: faction
-  text: The watch exists in Highmere. It is a military watch. Kimmi is a captain. She reports to Commander Aldric Venn, the local leader. The troops love her. Kaelin is a rank-and-file soldier. Garrick, Brenna, and Torven serve under Captain Kimmi. The watch answers to the local leader, then to the crown. The crown stands. No king is locked. The assignment is to reach Stonehollow, find out what is still standing, and hold it if she can. Anyone coming from the outpost was to be heard out.
+  text: The watch exists in Highmere. It is a military watch. Kimmi is a captain. She reports to Commander Aldric Venn, the local leader. The troops love her. Kaelin is a rank-and-file soldier. Garrick, Brenna, and Torven serve under Captain Kimmi. The watch answers to the local leader, then to the crown. The crown stands. No king is locked. The assignment is to get to Stonehollow, look at the mining outpost, hear the watch, and hear anyone coming south. Anyone coming from Stonehollow was to be heard out.
   sources:
   - source_id: domain/anvernish/world/politics
     section_id: 2-the-watch
@@ -751,7 +751,7 @@ projection:
   - source_id: domain/anvernish/world/world
     section_id: 4-magic-system
 - kind: preceding
-  text: 'Book-present continuity: the five soldiers left Highmere for Stonehollow. The investigation entered the settlement, gathered actionable information, and established an urgent need to go underground. That scene ended at the mine threshold with unresolved danger. This scene continues immediately. The current assignment names Renn and the children in the old tally room, in imminent danger, and makes their rescue the primary objective. Dain provided testimony and directions. The road prose and road observation are approved canon. The investigation and approach pages remain draft and are not approved canon. Draft observations exist for 150 and 160 and are not approved. Last authoritative book-present location from the road observation is the halt at the stone watering trough; later approach and investigation events remain unapproved draft continuity. The draft investigation observation places the party at the mine mouth after learning that Renn took the children to the old tally room. Treat the investigation rescue commitments named on this scene card as the immediate book-present circumstances this scene continues. Earlier, Kimmi ordered that anyone coming from the outpost be heard out. The messenger gave no number of attackers or survivors. These are preceding circumstances, not mandatory beats.'
+  text: 'Book-present continuity: the five soldiers left Highmere for Stonehollow. The investigation entered the settlement, gathered actionable information, and established an urgent need to go underground. That scene ended at the mine threshold with unresolved danger. This scene continues immediately. The current assignment names Renn and the children in the old tally room, in imminent danger, and makes their rescue the primary objective. Dain provided testimony and directions. The road prose and road observation are approved canon. The investigation and approach pages remain draft and are not approved canon. Draft observations exist for 150 and 160 and are not approved. Last authoritative book-present location from the road observation is the halt at the stone watering trough; later approach and investigation events remain unapproved draft continuity. The draft investigation observation places the party at the mine mouth after learning that Renn took the children to the old tally room. Treat the investigation rescue commitments named on this scene card as the immediate book-present circumstances this scene continues. Earlier, Kimmi ordered that anyone coming from Stonehollow be heard out. The word was already a few days old. These are preceding circumstances, not mandatory beats.'
   sources:
   - source_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
     section_id: preceding-events
@@ -820,7 +820,7 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this mine encounter does not need.
-notes: Refreshed after observation reconciliation through Scene 185. Mine prose unchanged. Road continuity remains authoritative. Draft 150 and 160 observations are manuscript continuity, not approved worldstate. Rescue continues from the investigation discovery.
+notes: Refreshed after the investigative-assignment promotion. Original assignment language now matches the approved investigative briefing. Mine-encounter prose preserved.
 scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
 work: domain/anvernish/book1/work
 type: context-selection

@@ -78,19 +78,19 @@ Kimmi met the rider as he stumbled on the step down. She steadied him by the elb
 
 “What did you see?” she asked.
 
-“I took it at the relay. The man who brought it south said they’d come out of the wood two nights running. First night they got the sheep. Second night they were at the houses.” He wet his lips. “He said people were still missing from the houses, and nobody knew what was still standing.”
+“I took it at the relay. The man who brought it south said it came from Stonehollow, from the mining outpost.” He wet his lips. “The watch there said deer had been standing in the mine yards at first light, not grazing. A hunter said he’d seen a boar on the same track as the deer, which he had not seen before. The night watch heard animals in the lower wood and could not say what they were.”
 
-“How many of the watch are left?”
+“Did he see any of this himself?”
 
 The rider looked at her blankly.
 
 “How long ago did he leave?”
 
-“Before light yesterday. He wanted to go back.” He looked down at his coat as though there ought to be another letter in it. “They had to lift him off the horse.”
+“Before light yesterday. He said the word was already a few days old when he took it.” He looked down at his coat as though there ought to be another letter in it. “The miners had asked for extra watch on the ore road. That was all he had.”
 
 Kimmi pulled the commander’s chair around for him. He sat stiffly, both hands open between his knees. No one had asked for the song to stop. By the door there were two dice on the floor, one on its corner against the other.
 
-Her commander folded the dispatch along its old crease. “Get to the outpost. Find out what’s still standing and hold it if you can. Take four.”
+Her commander folded the dispatch along its old crease. “Get to Stonehollow. Look at the mining outpost. Hear the watch, and hear anyone coming south. Take four.”
 
 “You,” Kimmi said to Brenna. “And you two at the dice.” One had already reached down for his sword belt. The other stood with a heel on each of his cloak tails. “A sound shield apiece. Fill every skin you can carry. We leave as soon as we’re mounted.”
 

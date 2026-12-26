@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/runs/111-revise-prose-110-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/110-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/110-tavern
+  - domain/anvernish/book1/scenes/110-tavern/context/selection
+  - domain/anvernish/book1/scenes/110-tavern/prose/prose
+outputs:
+  - domain/anvernish/book1/scenes/110-tavern/prose/revisions/prose-v3
+prompt: >-
+  Editorial revision of Scene 110 against the approved investigative assignment.
+  Baseline was canonical prose hash
+  c5b7a30fb56c90c865843108a74a0e75738a05407e43636d2da68f04f4b381d1.
+  Intervention was passage restructuring of the messenger report, Kimmi's
+  questions, and Venn's order. The celebration, fourth-soldier mystery, empty
+  cup, broken shield strap, Brenna's morning line, and same-night departure
+  were preserved. Candidate prose-v3 was stored. Canonical prose was left
+  unchanged. Promotion was not authorized.
+next_action: Author review of tavern prose-v3. Do not promote, approve, or observe until the author asks.

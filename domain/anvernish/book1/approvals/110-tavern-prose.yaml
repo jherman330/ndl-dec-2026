@@ -2,10 +2,10 @@ id: domain/anvernish/book1/approvals/110-tavern-prose
 type: approval
 work: domain/anvernish/book1/work
 reviewer: author
-decided_at: '2026-12-24T20:23:07+00:00'
+decided_at: '2026-12-26T01:38:12+00:00'
 decision: approved
 artifact_ids:
 - domain/anvernish/book1/scenes/110-tavern
 hashes:
-  prose: c5b7a30fb56c90c865843108a74a0e75738a05407e43636d2da68f04f4b381d1
-notes: Author approved the revised tavern prose after the Stonehollow continuity correction.
+  prose: 75c3cf1d69ade3a6fc76ab15b64cc4aed926bc5f79483b9b0f45af82316abead
+notes: Author approved promoted tavern prose-v3.

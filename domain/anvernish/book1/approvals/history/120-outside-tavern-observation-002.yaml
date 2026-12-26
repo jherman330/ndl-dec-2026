@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/approvals/history/120-outside-tavern-observation-002
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-24T20:56:04+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/observations/120-outside-tavern
+- domain/anvernish/book1/worldstate/120-outside-tavern
+hashes:
+  prose: 1c0515792b484d7224149b2d6db4d33a100d8ed21cb2eb01410a7467cfd00a00
+  observation: c96f532e0a5abc8b920c5843c14f8d5dd4d43f9d7012a1897d8e0fc693e14c96
+notes: Author approved the reconciled outside-tavern observation after tavern observation approval. Prior tavern state is authoritative.
+historical: true
+revision: 2

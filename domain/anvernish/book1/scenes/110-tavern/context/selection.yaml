@@ -1,4 +1,4 @@
-input_hash: c0fab6403de7d6ce77de3e8933aacc2cf017da12d0a341b65c59588463c292b9
+input_hash: 6315a9b075492e7e88c4e7cc3647923062e7a75c801a624d0353463725ced80f
 inventory_includes: []
 requested_sources: []
 selected:
@@ -392,7 +392,7 @@ projection:
   - source_id: domain/anvernish/world/geography
     section_id: 3-hierarchy
 - kind: location
-  text: Highmere sits in the fertile southern heartland. It has walls, markets, taverns, guild halls, barracks, and Crownspire castle. Roads and trade routes reach it. Agricultural outskirts lie around the city. This scene takes place in a tavern in Highmere after the watch returns from patrol. The city's size and trade volume are open. The Silverrun rises in the Ashen Peaks and runs south through the frontier into the heartland. Highmere to Stoneford is about five to seven days by road and country; that travel fact locates the capital and does not put this scene on the road. Stonehollow is the opening outpost on the standing map. The scene card and beats call the messenger's news an incursion at an outpost and do not name the place.
+  text: Highmere sits in the fertile southern heartland. It has walls, markets, taverns, guild halls, barracks, and Crownspire castle. Roads and trade routes reach it. Agricultural outskirts lie around the city. This scene takes place in a tavern in Highmere after the watch returns from patrol. The city's size and trade volume are open. The Silverrun rises in the Ashen Peaks and runs south through the frontier into the heartland. Highmere to Stoneford is about five to seven days by road and country; that travel fact locates the capital and does not put this scene on the road. Stonehollow is the opening outpost on the standing map. The scene card and beats name Stonehollow and the mining outpost. The mystery is what is happening there.
   sources:
   - source_id: domain/anvernish/world/geography
     section_id: 4-highmere
@@ -566,7 +566,7 @@ projection:
   - source_id: domain/anvernish/book1/spine
     section_id: point-2
 - kind: scene
-  text: This scene is the watch tavern in Highmere. Kimmi and the returning soldiers arrive after a difficult Varkesh encounter. They celebrate. A quiet fair-haired soldier is already present and remains unnamed to the reader. That soldier is Kaelin. A messenger brings news of a dangerous incursion. Commander Aldric Venn tells her to take four. She names Brenna and the two men at the dice. The reader hears Brenna's name. Garrick, Torven, and Aldric Venn remain unnamed on this page. The identity of the fourth soldier is withheld from the reader. Spine direction says Kimmi does not own the watch tavern, Kaelin sits with his head down, the messenger brings trouble at Stonehollow, and creatures from the wood are hitting the settlement. The take-four talk stays inside the tavern.
+  text: This scene is the watch tavern in Highmere. Kimmi and the returning soldiers arrive after a difficult Varkesh encounter. They celebrate. A quiet fair-haired soldier is already present and remains unnamed to the reader. That soldier is Kaelin. A messenger brings incomplete reports from Stonehollow and the mining outpost. Commander Aldric Venn tells her to go, look, hear anyone coming south, and take four. She names Brenna and the two men at the dice. The reader hears Brenna's name. Garrick, Torven, and Aldric Venn remain unnamed on this page. The identity of the fourth soldier is withheld from the reader. Spine direction says Kimmi does not own the watch tavern, Kaelin sits with his head down, the messenger brings incomplete reports from Stonehollow and the mining outpost, and the mystery is what is happening there. The take-four talk stays inside the tavern. The party leaves the same night.
   sources:
   - source_id: domain/anvernish/book1/spine
     section_id: point-3
@@ -577,7 +577,7 @@ projection:
   - source_id: domain/anvernish/world/bios/kaelin
     section_id: 3-history
 - kind: constraint
-  text: The locked names are Kimmi, Kaelin, Brenna, Garrick, Torven, and Commander Aldric Venn. The reader may hear Brenna's name. Do not name Garrick, Torven, Aldric Venn, or Kaelin on this page. Do not invent a locked king. Proposed political names such as a named king, a numbered royal army, or a rumored Varkesh horde king are not locked. The mage school is killed. Varkesh appearance details, weapons, and culture stay open. The underlying cause of the dangerous incursion is withheld from the reader and is not established as a named cause in this scene's author materials.
+  text: The locked names are Kimmi, Kaelin, Brenna, Garrick, Torven, and Commander Aldric Venn. The reader may hear Brenna's name. Do not name Garrick, Torven, Aldric Venn, or Kaelin on this page. Do not invent a locked king. Proposed political names such as a named king, a numbered royal army, or a rumored Varkesh horde king are not locked. The mage school is killed. Varkesh appearance details, weapons, and culture stay open. The underlying cause of the disturbances is withheld from the reader. The briefing does not establish missing people, a fallen settlement, or trapped children.
   sources:
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: 9-constraints
@@ -744,11 +744,11 @@ unresolved_questions:
 - How common magic is in daily work is open.
 - No king is locked.
 - Varkesh appearance details, weapons, and culture stay open.
-- 'What has happened at the outpost remains a reader question. The approved correction establishes a deteriorating outpost report: repeated attacks, missing people, and uncertainty about what is still standing. The briefing does not establish that children are currently trapped.'
+- What is happening at Stonehollow and the mining outpost remains a reader question. The briefing names the destination and reports concrete incomplete abnormalities. It does not establish missing people, a fallen settlement, or trapped children.
 - The particular work of the opening patrol is not locked on the preceding scene card.
 - Garrick, Torven, and Commander Aldric Venn remain unnamed to the reader in this scene.
 contradictions:
-- The spine says the messenger brings trouble at Stonehollow and that creatures from the wood are hitting the settlement. The scene card and beats say a dangerous incursion at an outpost and withhold the underlying cause. Preserve both. Do not silently rename the outpost or invent the cause.
+- The spine, scene card, and beats now agree that the messenger brings incomplete reports from Stonehollow and the mining outpost. The underlying cause remains withheld. Do not invent the cause, missing people, a fallen settlement, or trapped children.
 - Kimmi's biography says she is Vitality. The same biography also says she does not start the book as a weaver who understands Vitality, and that preexisting strength largely exists as inherent qualities. Treat opening portrayal from the opening facts, and do not silently resolve the identity wording.
 - Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings; do not silently drop either.
 temporal_limitations:
@@ -756,7 +756,7 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Kimmi's and Kaelin's biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
 - Geography mixes persistent places with later Book One destinations. This scene stays in Highmere.
-notes: Refreshed after the author-approved Stonehollow continuity correction. Selected sources unchanged. The tavern briefing now establishes a deteriorating outpost situation and does not establish currently trapped children.
+notes: Refreshed after the author-approved investigative-assignment alignment. Selected sources unchanged. The tavern briefing names Stonehollow and the mining outpost, reports concrete incomplete abnormalities, and does not establish missing people, a fallen settlement, or trapped children. Same-night departure is prompt military execution.
 scene_id: domain/anvernish/book1/scenes/110-tavern
 work: domain/anvernish/book1/work
 type: context-selection

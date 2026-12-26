@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/117-observe-scene-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/140-road-to-stonehollow
+  - domain/anvernish/book1/worldstate/140-road-to-stonehollow
+prompt: Observation of promoted road prose-v3. The woman from Stonehollow left yesterday, heard something in the yard, and did not see what it was. Her brother did not come. The party does not treat this as a known immediate emergency.
+next_action: Author approval of road prose and observation.

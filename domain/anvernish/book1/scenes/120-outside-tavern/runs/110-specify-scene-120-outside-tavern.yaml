@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/runs/110-specify-scene-120-outside-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/120-outside-tavern
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+outputs:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+prompt: Author-approved specification alignment. Outside the tavern, the party prepares for a same-night assignment to Stonehollow. Departure is prompt military execution. Heatmap unchanged.
+next_action: Revise outside-tavern prose only where a line still assumes the old assignment. Do not promote until the author asks.

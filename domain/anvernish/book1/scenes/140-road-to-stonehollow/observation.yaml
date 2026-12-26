@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
 status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/prose.md
-prose_hash: a1673094fd463185320cdb6afc79bffd37e581cab3463d5ce418e1e18aeacad0
+prose_hash: 224b50efbdc8e30cb952fdc343c25b8c8afea61155c7b21a50b14b097daea799
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -76,22 +76,36 @@ events:
   - excerpt: The wheel came up onto the road with the wet sucking sound of a boot pulled free.
     basis: explicit
 - id: stonehollow-testimony
-  summary: The woman says she came from Stonehollow yesterday. Creatures had been coming out of the wood after dark. She heard one in the yard at breakfast. Her brother works at the mine and did not meet her at the lower gate. She asks them to tell him she has gone on to her sister’s.
+  summary: The woman says she came from Stonehollow yesterday. The yards did not feel right. Deer had been standing in them at first light, not grazing. She heard something in the yard at breakfast and did not see what it was. Her brother works at the mine and did not meet her at the lower gate. She asks them to tell him she has gone on to her sister’s.
   basis: explicit
   evidence:
   - excerpt: “Are you for Stonehollow?”
     basis: explicit
-  - excerpt: They’d been coming out of it after dark, mostly.
+  - excerpt: The yards didn’t feel right. Deer had been standing in them at first light, not grazing.
+    basis: explicit
+  - excerpt: I heard something in the yard while I was getting breakfast.
+    basis: explicit
+  - excerpt: I didn’t see what it was. I didn’t wait to find out.
     basis: explicit
   - excerpt: My brother said wait for him by the lower gate. We waited.
     basis: explicit
   - excerpt: Her brother worked at the mine.
     basis: explicit
+- id: testimony-weighed
+  summary: After the cart leaves, Torven says the woman heard something and did not see it. Kaelin notes that the brother did not come. Kimmi says they will look for him and do not know that he could not come.
+  basis: explicit
+  evidence:
+  - excerpt: “She heard something. She didn’t see it.”
+    basis: explicit
+  - excerpt: “And the brother didn’t come,” said Kaelin.
+    basis: explicit
+  - excerpt: “We’ll look for him,” Kimmi said. “We don’t know that he couldn’t.”
+    basis: explicit
 - id: hedge-and-hair
   summary: Beyond the bend, Torven finds more tracks and a broken hedge. A tuft of coarse dark hair hangs from a thorn. Kimmi leaves it there.
   basis: explicit
   evidence:
-  - excerpt: Something came through the hedge and carried half of it along.
+  - excerpt: Something came through and carried half of it along.
     basis: explicit
   - excerpt: A tuft of coarse dark hair hung from a thorn at the height of Kimmi’s stirrup.
     basis: explicit
@@ -142,8 +156,8 @@ worldstate_changes:
   subject: domain/anvernish/world/bios/kimmi
   dimension: duty
   key: outpost
-  before: Kimmi is leaving for Stonehollow with Kaelin, Garrick, Brenna, and Torven, under orders to reach the outpost and hear out anyone coming from it. The page names Kaelin and Brenna and still calls the destination the outpost.
-  fact: Kimmi and the party are traveling toward Stonehollow and have heard out a woman coming from the settlement. She reported creatures coming from the wood and a brother at the mine who did not meet her. The party still does not know that children are trapped.
+  before: Kimmi is leaving for Stonehollow with Kaelin, Garrick, Brenna, and Torven, under orders to look at the mining outpost, hear the watch, and hear anyone coming from Stonehollow. The page names Kaelin, Brenna, and Stonehollow.
+  fact: Kimmi and the party are traveling toward Stonehollow and have heard out a woman coming from the settlement. She left yesterday, said the yards did not feel right, heard something in the yard at breakfast, and did not see what it was. Her brother works at the mine and did not meet her. The party still does not know that children are trapped.
   effect: change
   duration: immediate
   presence: known
@@ -156,7 +170,9 @@ worldstate_changes:
   evidence:
   - excerpt: “We are. Have you come from there?”
     basis: explicit
-  - excerpt: They’d been coming out of it after dark, mostly.
+  - excerpt: I heard something in the yard while I was getting breakfast.
+    basis: explicit
+  - excerpt: I didn’t see what it was.
     basis: explicit
   - excerpt: Her brother worked at the mine.
     basis: explicit
@@ -189,38 +205,44 @@ immediate_continuity:
     basis: explicit
 new_facts:
 - id: stonehollow-woman-testimony
-  statement: A woman traveling south from Stonehollow left yesterday. Creatures had been coming out of the wood after dark, and she heard one in the yard at breakfast. Her brother works at the mine and did not meet her at the lower gate.
+  statement: A woman traveling south from Stonehollow left yesterday. The yards did not feel right, and deer had been standing in them at first light, not grazing. She heard something in the yard at breakfast and did not see what it was. Her brother works at the mine and did not meet her at the lower gate.
   basis: explicit
   proposed_destination: domain/anvernish/book1/scenes/140-road-to-stonehollow
   evidence:
   - excerpt: “Yesterday. As soon as I could see the road.”
     basis: explicit
-  - excerpt: They’d been coming out of it after dark, mostly. But I heard one in the yard while I was getting breakfast.
+  - excerpt: The yards didn’t feel right. Deer had been standing in them at first light, not grazing.
+    basis: explicit
+  - excerpt: I heard something in the yard while I was getting breakfast.
+    basis: explicit
+  - excerpt: I didn’t see what it was. I didn’t wait to find out.
     basis: explicit
   - excerpt: Her brother worked at the mine.
     basis: explicit
 character_knowledge:
 - id: party-heard-stonehollow-woman
   character: domain/anvernish/world/bios/kimmi
-  claim: Kimmi knows the woman came from Stonehollow, that creatures have been coming from the wood, and that the woman’s brother works at the mine and did not meet her.
+  claim: Kimmi knows the woman came from Stonehollow yesterday, that the yards did not feel right, that deer had been standing at first light, that the woman heard something in the yard at breakfast and did not see what it was, and that the woman’s brother works at the mine and did not meet her.
   stance: knowledge
   basis: explicit
   evidence:
   - excerpt: “Are you for Stonehollow?”
     basis: explicit
-  - excerpt: Kimmi asked what she’d seen of the watch at the outpost.
+  - excerpt: Kimmi asked what she’d seen of the watch.
+    basis: explicit
+  - excerpt: I didn’t see what it was.
     basis: explicit
   - excerpt: Her brother worked at the mine.
     basis: explicit
 - id: kimmi-does-not-know-children
   character: domain/anvernish/world/bios/kimmi
-  claim: Nothing on this page tells Kimmi that children are trapped. The woman’s account concerns leaving, creatures, and a missing brother.
+  claim: Nothing on this page tells Kimmi that children are trapped. The woman’s account concerns leaving, an uneasy yard, a sound she did not see, and a brother who did not come.
   stance: knowledge
   basis: inferred
   evidence:
   - excerpt: My brother said wait for him by the lower gate. We waited.
     basis: explicit
-  - excerpt: Kimmi asked what she’d seen of the watch at the outpost.
+  - excerpt: Kimmi asked what she’d seen of the watch.
     basis: inferred
 reader_revelations:
 - id: garrick-and-torven-named
@@ -269,18 +291,22 @@ reader_revelations:
     basis: explicit
 unresolved:
 - id: missing-miner
-  question: The woman’s brother works at the mine and did not meet her at the lower gate. Whether he is alive, still at Stonehollow, or elsewhere is not established.
+  question: The woman’s brother works at the mine and did not meet her at the lower gate. Whether he is alive, still at Stonehollow, or elsewhere is not established. Kimmi says they do not know that he could not come.
   evidence:
   - excerpt: My brother said wait for him by the lower gate. We waited.
     basis: unresolved
   - excerpt: Her brother worked at the mine.
     basis: unresolved
+  - excerpt: We don’t know that he couldn’t.
+    basis: unresolved
 - id: creature-identity
-  question: The page shows fleeing deer and boar, a broken hedge, and coarse dark hair. What came through the hedge is not identified.
+  question: The page shows fleeing deer and boar, a broken hedge, and coarse dark hair. The woman heard something in the yard and did not see what it was. What came through the hedge is not identified.
   evidence:
   - excerpt: A tuft of coarse dark hair hung from a thorn at the height of Kimmi’s stirrup.
     basis: unresolved
-  - excerpt: Something came through the hedge and carried half of it along.
+  - excerpt: Something came through and carried half of it along.
+    basis: unresolved
+  - excerpt: I didn’t see what it was.
     basis: unresolved
 - id: arrival-conditions
   question: What the soldiers will find at Stonehollow is not established. The woman saw a coat on the gate stair and could not say whose it was.
@@ -405,6 +431,6 @@ enrichment:
     - excerpt: His fair hair was still flattened on one side from whatever he’d been leaning against in the tavern.
       basis: explicit
   proposed_canon: []
-notes: Draft observation of the promoted and approved road page. Prior outside-tavern state is authoritative. The party is halted on the road toward Stonehollow. They have heard a civilian account of creatures from the wood and a missing miner. They do not know that children are trapped. Kimmi watches Kaelin at the apple rest; romantic feelings are not named or resolved. No enrichment is accepted.
+notes: Observation of promoted road prose-v3. Prior outside-tavern state is authoritative. The party is halted on the road toward Stonehollow. They have heard a civilian account of an uneasy yard, a sound the woman did not see, and a brother who did not come. They do not know that children are trapped. Kimmi watches Kaelin at the apple rest; romantic feelings are not named or resolved. No enrichment is accepted.
 freshness: current
-revision: 1
+revision: 2

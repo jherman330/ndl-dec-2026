@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/118-observe-scene-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  - domain/anvernish/book1/scenes/150-stonehollow-approach/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/150-stonehollow-approach
+  - domain/anvernish/book1/worldstate/150-stonehollow-approach
+prompt: Continuity reconciliation of the unchanged approach page after the promoted road testimony. The prior duty fact now records the woman's incomplete testimony. Approach prose is not revised.
+next_action: Reapprove the approach observation. Do not regenerate approach prose.

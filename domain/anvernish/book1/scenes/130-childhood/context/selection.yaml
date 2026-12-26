@@ -1,4 +1,4 @@
-input_hash: b70e9533102143ee489d3c00df839abd712fc982eac50c27a9ca642f1aa1e137
+input_hash: 3bdb3210fea00016b92b9d24e9c7d01df77856844c77466b259a9b3e9d42a740
 inventory_includes: []
 requested_sources: []
 selected:
@@ -445,7 +445,7 @@ temporal_limitations:
 - Approved book-present observations belong to a later temporal scope and are not childhood continuity.
 - Biographies mix later developments with childhood facts. Projection keeps childhood and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
 - Adult Time modes describe later practiced capability. This scene is the first instinctive manifestation.
-notes: Refreshed after supporting-cast canon and initial worldstate reapproval. Adult Watch identities remain outside childhood conditions. Hash refreshed after the tavern continuity correction. Childhood selection content unchanged.
+notes: Hash refreshed after the investigative-assignment promotion. Childhood selection content unchanged. Childhood prose preserved.
 scene_id: domain/anvernish/book1/scenes/130-childhood
 work: domain/anvernish/book1/work
 type: context-selection

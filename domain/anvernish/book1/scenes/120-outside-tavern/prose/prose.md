@@ -22,17 +22,17 @@ The soldiers went to their horses. Brenna put a boot up on the trough to lace it
 
 She held the weight until the man had the buckle through. At the far end of the rail stood the messenger’s horse, bare-backed now. Sweat had dried in white scallops where the saddle had been. The animal nosed at a wisp of hay, drew it halfway into its mouth and let it drop.
 
-“Kaelin,” Kimmi said. “Did he give a number?”
+“Kaelin,” Kimmi said. “Did he say how old the word was?”
 
-“No.”
+“A few days, he said. Already old when the relay took it.”
 
 She looked over at him.
 
-“I was listening for one too,” he said.
+“I was listening for that too,” he said.
 
 Through the door came a peal of laughter so loud she could pick out two voices in it. The messenger had been trying to speak over just such a noise. She remembered him stopping in the middle of a sentence and swallowing, though there’d been no cup in front of him yet.
 
-“If we meet anyone coming from the outpost, we hear them out,” she said. “I don’t care if we can see the gate from where we’re standing.”
+“If we meet anyone coming from Stonehollow, we hear them out,” she said. “I don’t care if we can see the gate from where we’re standing.”
 
 Kaelin ran a hand down his mare’s neck. “I’ll take the other side of the road. They’ll see a watch coat either way.”
 

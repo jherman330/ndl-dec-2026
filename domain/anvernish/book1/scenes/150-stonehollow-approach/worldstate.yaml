@@ -27,7 +27,7 @@ changes:
   subject: domain/anvernish/world/bios/kimmi
   dimension: duty
   key: outpost
-  before: Kimmi and the party are traveling toward Stonehollow and have heard out a woman coming from the settlement. She reported creatures coming from the wood and a brother at the mine who did not meet her. The party still does not know that children are trapped.
+  before: Kimmi and the party are traveling toward Stonehollow and have heard out a woman coming from the settlement. She left yesterday, said the yards did not feel right, heard something in the yard at breakfast, and did not see what it was. Her brother works at the mine and did not meet her. The party still does not know that children are trapped.
   fact: Kimmi and the party have reached the Stonehollow bridge after finding further signs of flight and disturbance on the road. They still do not know that children are trapped, and they have not yet learned what happened inside the settlement.
   presence: known
   effect: change

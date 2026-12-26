@@ -1,4 +1,4 @@
-input_hash: d651b5f9803ec2bc3dda44919018ab38bb5b5931c7feead9a4c1d56edc0c9371
+input_hash: a7db0a45c5d3a153b26eee9a07af9275bb661298d47d32358cc75e0f0b72ae46
 inventory_includes: []
 requested_sources: []
 selected:
@@ -645,7 +645,7 @@ projection:
   - source_id: domain/anvernish/world/geography
     section_id: 15-the-childhood-place
 - kind: faction
-  text: The watch exists in Highmere. It is a military watch. Kimmi is a captain. She reports to Commander Aldric Venn, the local leader. The troops love her. Kaelin is a rank-and-file soldier. Garrick, Brenna, and Torven serve under Captain Kimmi. The watch answers to the local leader, then to the crown. The crown stands. No king is locked. Kimmi does not own the watch tavern. In the tavern the superior said take four. Kimmi named three. Kaelin was already counted. The assignment is to reach Stonehollow, find out what is still standing, and hold it if she can. Anyone coming from the outpost was to be heard out.
+  text: The watch exists in Highmere. It is a military watch. Kimmi is a captain. She reports to Commander Aldric Venn, the local leader. The troops love her. Kaelin is a rank-and-file soldier. Garrick, Brenna, and Torven serve under Captain Kimmi. The watch answers to the local leader, then to the crown. The crown stands. No king is locked. Kimmi does not own the watch tavern. In the tavern the superior said take four. Kimmi named three. Kaelin was already counted. Approved tavern observation records the order to get to Stonehollow, look at the mining outpost, hear the watch, and hear anyone coming south.
   sources:
   - source_id: domain/anvernish/world/politics
     section_id: 2-the-watch
@@ -747,7 +747,7 @@ projection:
   - source_id: domain/anvernish/book1/questions/how-much-do-ordinary-inhabitants-understand-about-magic
     section_id: question
 - kind: preceding
-  text: 'Book-present continuity: the five soldiers left Highmere and traveled toward Stonehollow. The preceding journey established mounted travel, wider-kingdom observation, the distinct presence of Garrick, Brenna, and Torven, party familiarity, Kimmi as field commander, and Kaelin independent judgment. During a necessary rest they attended to horses, equipment, and food. Kimmi and Kaelin sat beside one another, shoulders touching, with unconscious familiarity. That moment hooked into the childhood memory. The reader has since also seen the Youth Flashback. This scene returns to the present at that roadside resting place. The 150 assignment continues from the shared apple at that rest, then resumes the journey. The preceding journey also established displaced wildlife, damaged vegetation, and civilian testimony, including a woman from Stonehollow whose miner brother had not left with her. The road prose and road observation are approved canon. Extracted road consequences are authoritative continuity. This scene is still asked to build on the approved road page. Resolved worldstate is as of the road halt at the stone watering trough. Treat the assignment rest and journey commitments as the immediate book-present circumstances this scene continues. Earlier, Kimmi ordered that anyone coming from the outpost be heard out. The messenger gave no number of attackers or survivors. These are preceding circumstances, not mandatory beats.'
+  text: 'Book-present continuity: the five soldiers left Highmere and traveled toward Stonehollow. The preceding journey established mounted travel, wider-kingdom observation, the distinct presence of Garrick, Brenna, and Torven, party familiarity, Kimmi as field commander, and Kaelin independent judgment. During a necessary rest they attended to horses, equipment, and food. Kimmi and Kaelin sat beside one another, shoulders touching, with unconscious familiarity. That moment hooked into the childhood memory. The reader has since also seen the Youth Flashback. This scene returns to the present at that roadside resting place. The 150 assignment continues from the shared apple at that rest, then resumes the journey. The preceding journey also established displaced wildlife, damaged vegetation, and civilian testimony, including a woman from Stonehollow who heard something in the yard, did not see what it was, and whose miner brother did not come. Approved road observation records the woman''s incomplete testimony: she left yesterday, the yards did not feel right, she heard something in the yard at breakfast, and she did not see what it was. Her brother did not come. The woman raises concern without establishing a known immediate emergency. Extracted road consequences are authoritative continuity. This scene is still asked to build on the approved road page. Resolved worldstate is as of the road halt at the stone watering trough. Treat the assignment rest and journey commitments as the immediate book-present circumstances this scene continues. Earlier, Kimmi ordered that anyone coming from Stonehollow be heard out. The word was already a few days old. These are preceding circumstances, not mandatory beats.'
   sources:
   - source_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
     section_id: preceding-events
@@ -802,7 +802,7 @@ unresolved_questions:
 - Woodland catalog entries remain proposed until clearance.
 contradictions:
 - The spine road point says the journey comes after the childhood memory. Working presentation placed a road hook, then the existing childhood scene, then the Youth Flashback, then this approach. Preserve that presentation. Do not narrate childhood or youth events here. Do not rewrite childhood or youth prose.
-- Standing geography and the spine name the destination Stonehollow. The tavern and outside-tavern pages still call it the outpost. Preserve both. This scene may let the place become clearer without inventing the cause.
+- Standing geography and the spine name the destination Stonehollow. Approved tavern and outside-tavern observations name Stonehollow. This scene may name Stonehollow without inventing the cause.
 - Kimmi biography says she is Vitality. The same biography also says she does not start the book as a weaver who understands Vitality. Treat opening portrayal from the opening facts.
 - Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings.
 - The 150 assignment continues from displaced wildlife, damaged vegetation, civilian testimony, the missing miner sister, and the shared apple. Those details come from the approved road page and the 150 card. The approved 140 observation is authoritative continuity.
@@ -813,7 +813,8 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this approach does not need.
-notes: Refreshed after Youth Flashback insertion and observation approval. Approach prose unchanged. Return to the present follows childhood and youth. Road continuity remains authoritative. Trapped children remain withheld. Youth unresolved truths stay open.
+- 'Approved road observation is authoritative continuity. Approach prose still fits the woman as a personal stake: Kimmi looks for a man walking alone and does not know how she would recognize him.'
+notes: Refreshed after promotion and approval of road prose-v3. Preceding continuity records the woman's incomplete testimony. Approach prose preserved.
 scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
 work: domain/anvernish/book1/work
 type: context-selection

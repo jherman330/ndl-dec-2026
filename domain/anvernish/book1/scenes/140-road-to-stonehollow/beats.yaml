@@ -12,9 +12,10 @@ beats:
       The five soldiers leave Highmere behind and begin
       their journey toward Stonehollow. Establish the
       practical reality of mounted travel and the
-      assignment's urgency. They are riding toward a
-      deteriorating outpost. They do not yet know that
-      children are trapped.
+      seriousness of the assignment. They are riding to
+      investigate incomplete reports from Stonehollow
+      and the mining outpost. They do not yet know that
+      people are missing or that children are trapped.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/140-road-to-stonehollow#2
@@ -62,6 +63,20 @@ beats:
       and the party's ability to function together.
       Allow Kaelin to exercise independent judgment.
       Their partnership remains easy while they work.
+
+      The party meets a woman coming south from Stonehollow
+      with a girl, a pony cart, and a hen. After the cart
+      is freed, Kimmi hears her out. The woman left because
+      the settlement felt wrong. She heard something in the
+      yard at breakfast and cannot say what it was. She saw
+      a watch coat on the gate stair and cannot say whose
+      it was. Her brother works at the mine, told her to
+      wait at the lower gate, and did not come. She asks
+      them to tell him, if they see him, that she has gone
+      on to her sister's. She does not report missing
+      people, a fallen watch, or a destroyed settlement.
+      The soldiers record the name and the message, then
+      continue. They do not gallop.
     flexibility: flexible
 
   - id: domain/anvernish/book1/beats/140-road-to-stonehollow#6
@@ -72,6 +87,8 @@ beats:
       attend to their horses, equipment, food, or other
       practical needs. The pace briefly relaxes without
       suggesting that the party has forgotten its mission.
+      The woman's account has raised concern. It has not
+      turned the journey into a rescue.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/140-road-to-stonehollow#7

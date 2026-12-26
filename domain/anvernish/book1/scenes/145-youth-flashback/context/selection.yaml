@@ -1,4 +1,4 @@
-input_hash: a17bd64480febe2a603cafdf6072133f6c99085a9da35842a35de01917189dc1
+input_hash: a9a9f4d580edcb76dd2a930c902558169f2dd64bb89e5238bd60fe51e6306ebd
 inventory_includes: []
 requested_sources: []
 selected:
@@ -361,7 +361,7 @@ temporal_limitations:
 - No same-scope approved observation precedes this youth scene. Continuity sections from other scopes were not inventoried.
 - Biographies mix later developments with youth facts. Projection keeps youth and persistent facts. Later developments that do not serve this scene are omitted rather than listed as not yet true.
 - Practical adult weave-sight and Time mastery are not youth-scope conditions.
-notes: Fresh selection for the youth flashback. Watch membership, youth appearance, and later durability remain open. Adult attraction baseline is not imported backward as a youth fact.
+notes: Hash refreshed after the investigative-assignment promotion. Youth selection content unchanged. Youth prose preserved.
 scene_id: domain/anvernish/book1/scenes/145-youth-flashback
 work: domain/anvernish/book1/work
 type: context-selection

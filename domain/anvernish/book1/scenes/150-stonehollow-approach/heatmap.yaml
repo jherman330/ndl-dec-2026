@@ -35,7 +35,7 @@ scores:
     value: 5
     rationale: >
       Quiet childhood and youth resonance followed by
-      concern for the threatened settlement.
+      apprehension as Stonehollow draws nearer.
     locator: domain/anvernish/book1/scenes/150-stonehollow-approach
     confidence: medium
 
@@ -77,8 +77,8 @@ scores:
   - dimension: stakes
     value: 7
     rationale: >
-      The threatened settlement and its inhabitants
-      become increasingly immediate.
+      The unknown condition of Stonehollow and the
+      missing brother become increasingly immediate.
     locator: domain/anvernish/book1/scenes/150-stonehollow-approach
     confidence: high
 

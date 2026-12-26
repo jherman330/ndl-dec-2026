@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/approvals/history/110-tavern-observation-002
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-24T20:55:43+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/observations/110-tavern
+- domain/anvernish/book1/worldstate/110-tavern
+hashes:
+  prose: c5b7a30fb56c90c865843108a74a0e75738a05407e43636d2da68f04f4b381d1
+  observation: c2330910d8a4b9740e996de90ae2446ba73f2a21f50b4810037ee9cdf9f5ca28
+notes: Author approved the reviewed tavern observation after the Stonehollow continuity correction.
+historical: true
+revision: 2
