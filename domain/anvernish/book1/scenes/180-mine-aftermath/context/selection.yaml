@@ -554,13 +554,13 @@ selected:
   rationale: Youth memory sits earlier in presentation. Different temporal scope.
 - source_id: domain/anvernish/book1/scenes/150-stonehollow-approach
   section_id: preceding-events
-  rationale: Approach circumstances. Draft and unapproved.
+  rationale: Approach circumstances. Approach prose and observation are approved.
 - source_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
   section_id: preceding-events
-  rationale: Investigation circumstances. Draft and unapproved. Dain testimony and tally-room rescue objective.
+  rationale: Investigation circumstances. Investigation prose and observation are approved. Dain testimony and tally-room rescue objective.
 - source_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
   section_id: preceding-events
-  rationale: Immediate predecessor assignment. Realized injuries and rescue outcome are projected from the draft page.
+  rationale: Immediate predecessor assignment. Realized injuries and rescue outcome are projected from the approved mine-encounter page and observation.
 - source_id: domain/anvernish/book1/observations/140-road-to-stonehollow
   section_id: unresolved
   rationale: Approved road unresolved implications. Later settlement facts remain unobserved.
@@ -729,7 +729,7 @@ projection:
   - source_id: domain/anvernish/world/world
     section_id: 4-magic-system
 - kind: preceding
-  text: 'Book-present continuity: the five soldiers left Highmere for Stonehollow. On the road they heard out a woman whose brother worked at the mine and did not meet her. Approved worldstate still places the party halted at a stone watering trough, unaware that children were trapped. Approach, investigation, and mine pages remain draft manuscript continuity. Draft observations now exist for those pages and are not approved. Treat the realized draft pages as the immediate circumstances this scene continues. The party entered Stonehollow, found survivors in a storehouse, and learned from Dain that Renn had taken the children below to the old tally room. They went into the mine. There were three children: one who had pulled Renn from the doorway, one barefoot on the tally bench, and the smallest under the bench. Renn was wounded in the leg. Kimmi''s sword bent and was discarded; she fought on with a dagger. She moved a loaded ore cart. One crawler went down the ore pass with that cart. A second crawler was held by Torven''s iron-bound timber grating and then went back down the loading floor. Garrick saw the crawler''s jaws close a hand''s breadth below Kaelin''s cheek. Later, when Kaelin was fatigued, a hook caught the mail below his left shoulder and his head struck a cart rail; his left arm hung heavily. Kimmi''s thigh was raked, and blood soaked the cloth above her boot. She walked Renn out. The party withdrew up the rails with the three children. Kaelin kept his sword out until they rounded the bend. Extended reunions, medical assessment, and reflection wait for this aftermath. These are preceding circumstances, not mandatory beats.'
+  text: 'Book-present continuity: the five soldiers left Highmere for Stonehollow. On the road they heard out a woman whose brother worked at the mine and did not meet her. Approved worldstate is as of the mine encounter. The party has completed the tally-room rescue and is withdrawing with Renn and the three children. Approach, investigation, and mine prose and observations are approved continuity. The party entered Stonehollow, found survivors in a storehouse, and learned from Dain that Renn had taken the children below to the old tally room. They went into the mine. There were three children: one who had pulled Renn from the doorway, one barefoot on the tally bench, and the smallest under the bench. Renn was wounded in the leg. Kimmi''s sword bent and was discarded; she fought on with a dagger. She moved a loaded ore cart. One crawler went down the ore pass with that cart. A second crawler was held by Torven''s iron-bound timber grating and then went back down the loading floor. Garrick saw the crawler''s jaws close a hand''s breadth below Kaelin''s cheek. Later, when Kaelin was fatigued, a hook caught the mail below his left shoulder and his head struck a cart rail; his left arm hung heavily. Kimmi''s thigh was raked, and blood soaked the cloth above her boot. She walked Renn out. The party withdrew up the rails with the three children. Kaelin kept his sword out until they rounded the bend. Extended reunions, medical assessment, and reflection wait for this aftermath. These are preceding circumstances, not mandatory beats.'
   sources:
   - source_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
     section_id: preceding-events
@@ -774,16 +774,16 @@ unresolved_questions:
 - Brenna daughter name stays open.
 - Dice-table positions for Garrick and Torven stay open.
 - Whether Kimmi preexisting strength is latent Vitality stays open.
-- The woman's brother from the road observation was later identified on the draft investigation page as Renn. That identification is manuscript continuity, not an approved observation.
+- The woman's brother from the road observation was later identified on the approved investigation page as Renn.
 contradictions:
 - Standing geography and the spine name the destination Stonehollow. The tavern and outside-tavern pages still call it the outpost. Preserve both.
 - Kimmi biography says she is Vitality. The same biography also says she does not start the book as a weaver who understands Vitality. Treat opening portrayal from the opening facts.
 - Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings.
-- Approved worldstate still places the party halted on the road and unaware that children are trapped. Draft approach, investigation, and mine pages have already entered Stonehollow and completed the rescue. Draft observations of those pages now exist. Treat the draft pages as immediate manuscript continuity. Do not treat unapproved observations as authoritative worldstate.
+- Approved worldstate is as of the mine encounter. Approach, investigation, and mine observations are approved continuity for the rescue and withdrawal.
 - The current scene card ends Scene 180 on Kimmi respecting Kaelin's solitude. The stalking sequence belongs to the next independent scene.
 - Meditation is assigned as Kaelin's established recovery discipline. Kaelin biography does not record it. Kimmi biography records later Vitality meditation after the panther. Do not import that later practice as current.
 temporal_limitations:
-- Approved initial worldstate and the approved tavern, outside-tavern, and road observations supply last authoritative book-present conditions. Draft observations exist for 150-stonehollow-approach, 160-stonehollow-investigation, and 170-stonehollow-mine-encounter and are not approved. Authoritative book-present state remains as of the road. Aftermath prose is approved. The aftermath observation is not yet stored as approved continuity.
+- Approved observations through 170-stonehollow-mine-encounter supply last authoritative book-present conditions. Aftermath prose is approved. The aftermath observation is approved continuity.
 - Kimmi and Kaelin biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later panther, temple, staff, choosing, and last-battle events are omitted.
 - Youth Flashback is a different temporal scope and is not book-present aftermath continuity.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.

@@ -160,7 +160,7 @@ selected:
   rationale: Remaining world opens.
 - source_id: domain/anvernish/book1/scenes/110-tavern
   section_id: preceding-events
-  rationale: Immediate predecessor events from the tavern beats. Tavern prose and observation are not approved continuity.
+  rationale: Immediate predecessor events from the approved tavern page and observation.
 - source_id: domain/anvernish/book1/spine
   section_id: point-3
   rationale: Preceding book direction. Tavern take-four, then the road.

@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/approvals/history/180-mine-aftermath-observation-001
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-25T01:39:30+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/observations/180-mine-aftermath
+- domain/anvernish/book1/worldstate/180-mine-aftermath
+hashes:
+  prose: 9844cccc17c311077fb182866de732ccb4b1dc0f30ee08f2a3c90097ab40b5f2
+  observation: b1d6511dcf696648be0a326c7432a9f1eba5f8f99eccc9695b62afd707bf3927
+notes: Author approved the mine-aftermath observation. Tally-man remains distinct from Dain. Meditation practice established; mechanics unspecified. Injuries, equipment, fatigue, and knowledge preserved.
+historical: true
+revision: 1

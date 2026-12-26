@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/190-panther-encounter-observation
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-26T02:06:30+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/observations/190-panther-encounter
+- domain/anvernish/book1/worldstate/190-panther-encounter
+hashes:
+  prose: 102284cee646493d5ba050efeececdc964636462fa5d69b01688b89d154682aa
+  observation: cb56bd62514cbd516e2f74cecccc0e3b67077f06d021d7efcbe61626c60ca850
+notes: Author lifecycle approval of the panther observation after prose-v5 promotion. Proposed enrichments remain unaccepted pending author review. Survival and Vitality awakening stay unconfirmed on the page.

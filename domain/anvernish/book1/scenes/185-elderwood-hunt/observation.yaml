@@ -75,7 +75,7 @@ worldstate_changes:
     basis: explicit
 immediate_continuity:
 - id: watch-still-in-stonehollow
-  summary: This interlude does not show the Watch. Draft aftermath state still places the party in Stonehollow overnight, intending to go to the Elderwood edge in the morning. They have not entered the wood on the page.
+  summary: This interlude does not show the Watch. Approved aftermath state places the party in Stonehollow overnight, intending to go to the Elderwood edge in the morning. They have not entered the wood on the page.
   duration: immediate
   subject: domain/anvernish/world/bios/kimmi
   evidence:
@@ -171,7 +171,7 @@ reconciliations:
   dimension: location
   key: current
   disposition: remains
-  notes: The hunt page does not move the Watch. Draft aftermath state still places them in Stonehollow overnight.
+  notes: The hunt page does not move the Watch. Approved aftermath state still places them in Stonehollow overnight.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: duty
   key: outpost
@@ -216,6 +216,6 @@ enrichment:
   new_unnamed_candidates: []
   character_information: []
   proposed_canon: []
-notes: 'Draft observation of the approved hunt page, using draft aftermath state. The page establishes an unnamed nocturnal presence closing on an unnamed quarry. Author truth, not reader knowledge: the figure is Sylvan tracking the panther, not the Watch. Apparent menace is not recorded as a canonical character attribute. Treewalking and specific magical tracking are not inferred. Watch injuries, fatigue, equipment, and overnight Stonehollow state remain from the aftermath. Journey placement is an interlude, not a Watch milestone. Enrichment is not accepted.'
+notes: 'Approved observation of the approved hunt page. Prior aftermath state is authoritative. The page establishes an unnamed nocturnal presence closing on an unnamed quarry. Author truth, not reader knowledge: the figure is Sylvan tracking the panther, not the Watch. Apparent menace is not recorded as a canonical character attribute. Treewalking and specific magical tracking are not inferred. Watch injuries, fatigue, equipment, and overnight Stonehollow state remain from the aftermath. Journey placement is an interlude, not a Watch milestone. No enrichment is accepted.'
 freshness: current
 revision: 1

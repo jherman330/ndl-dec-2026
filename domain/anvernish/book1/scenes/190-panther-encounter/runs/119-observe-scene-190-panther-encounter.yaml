@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/119-observe-scene-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/190-panther-encounter
+  - domain/anvernish/book1/worldstate/190-panther-encounter
+prompt: Observation of promoted panther prose-v5. Prior hunt state is authoritative. Proposed enrichments remain unaccepted pending author review.
+next_action: Approve the panther prose, then approve the observation if the author completes the lifecycle. Do not accept enrichment without an author decision. Do not revise prose.

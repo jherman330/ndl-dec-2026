@@ -1,3 +1,12 @@
+---
+id: domain/anvernish/raw/narrative-ideas/yigoryl-distress-staff-release
+type: article
+work: domain/anvernish/book1/work
+subtype: other
+title: Yigoryl's first distress and the staff's release
+status: proposed
+---
+
 # Yigoryl's first distress and the staff's release
 
 - Captured: 25 December 2026

@@ -499,10 +499,10 @@ selected:
   rationale: How common weavers are remains open.
 - source_id: domain/anvernish/book1/scenes/150-stonehollow-approach
   section_id: preceding-events
-  rationale: Immediate book-present predecessor. Approach ends before investigation. No approved 150 observation exists.
+  rationale: Immediate book-present predecessor. Approach ends before investigation. The approved 150 observation is authoritative continuity.
 - source_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
   section_id: preceding-events
-  rationale: Earlier journey circumstances. Civilian concerns may have been established on draft pages.
+  rationale: Earlier journey circumstances. Civilian concerns were established on the approved road page.
 - source_id: domain/anvernish/book1/scenes/120-outside-tavern
   section_id: preceding-events
   rationale: Assignment circumstances. Hear out anyone coming from Stonehollow.
@@ -639,7 +639,7 @@ projection:
   - source_id: domain/anvernish/book1/questions/what-awaits-the-soldiers-inside-the-mine
     section_id: question
 - kind: preceding
-  text: 'Book-present continuity: the five soldiers left Highmere for Stonehollow. The preceding approach returned to the present after the childhood and Youth Flashback memories, resumed the journey, revealed regional country, encountered increasingly abnormal conditions, and brought the party to the immediate approach to Stonehollow. Kimmi shifted the party toward operational readiness. That scene ended before the substantive investigation. This scene continues directly as the soldiers enter Stonehollow. The approach assignment built upon displaced wildlife, damaged vegetation, and civilian testimony from the journey, including a woman from Stonehollow who heard something in the yard, did not see what it was, and whose miner brother did not come. The road prose and road observation are approved canon. The approach page remains draft and is not approved canon. A draft observation of the approach now exists and is not approved. This investigation is still asked to account for previously established reports and civilian concerns where relevant. An approved observation exists for the road. No approved observation exists for the approach. Last authoritative book-present location from the road observation is the halt at the stone watering trough; later approach events remain unapproved draft continuity. The draft approach observation places the party at the Stonehollow bridge, still unaware that children are trapped. Treat the assignment arrival and investigation commitments as the immediate book-present circumstances this scene continues. Earlier, Kimmi ordered that anyone coming from Stonehollow be heard out. The word was already a few days old. These are preceding circumstances, not mandatory beats.'
+  text: 'Book-present continuity: the five soldiers left Highmere for Stonehollow. The preceding approach returned to the present after the childhood and Youth Flashback memories, resumed the journey, revealed regional country, encountered increasingly abnormal conditions, and brought the party to the immediate approach to Stonehollow. Kimmi shifted the party toward operational readiness. That scene ended before the substantive investigation. This scene continues directly as the soldiers enter Stonehollow. The approach assignment built upon displaced wildlife, damaged vegetation, and civilian testimony from the journey, including a woman from Stonehollow who heard something in the yard, did not see what it was, and whose miner brother did not come. The road prose and road observation are approved canon. The approach prose and approach observation are approved canon. This investigation is still asked to account for previously established reports and civilian concerns where relevant. Last authoritative book-present location is the Stonehollow bridge from the approved approach observation. The party is still unaware that children are trapped. Treat the assignment arrival and investigation commitments as the immediate book-present circumstances this scene continues. Earlier, Kimmi ordered that anyone coming from Stonehollow be heard out. The word was already a few days old. These are preceding circumstances, not mandatory beats.'
   sources:
   - source_id: domain/anvernish/book1/scenes/150-stonehollow-approach
     section_id: preceding-events
@@ -678,7 +678,7 @@ unresolved_questions:
 - Why creatures have become so disruptive remains a reader question. The cause is withheld.
 - Whether the soldiers can protect those still in danger remains a reader question. The mine outcome is withheld.
 - Whether a Cavern Crawler appears in Book One waits for scenes and beats.
-- The fate of any missing miner introduced on draft road pages is not established.
+- The fate of any missing miner introduced on the approved road page is not established.
 - How common magic is in daily work is open.
 - No king is locked.
 - Brenna daughter name stays open.
@@ -687,9 +687,9 @@ contradictions:
 - Standing geography and the spine name the destination Stonehollow. The tavern and outside-tavern pages still call it the outpost. Preserve both.
 - Kimmi biography says she is Vitality. The same biography also says she does not start the book as a weaver who understands Vitality. Treat opening portrayal from the opening facts.
 - Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings.
-- The 160 assignment continues from the approach and asks to account for previously established civilian concerns. Road prose and the road observation are approved. Approach prose remains draft. A draft observation exists for 150 and is not approved.
+- The 160 assignment continues from the approach and asks to account for previously established civilian concerns. Road and approach prose and observations are approved.
 temporal_limitations:
-- Approved initial worldstate and the approved tavern, outside-tavern, and road observations supply last authoritative book-present conditions. A draft observation exists for 150-stonehollow-approach and is not approved. Authoritative book-present state remains as of the road.
+- Approved observations through 150-stonehollow-approach supply last authoritative book-present conditions. Authoritative book-present state is as of the approach at the Stonehollow bridge.
 - Kimmi and Kaelin biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later panther, temple, staff, choosing, and last-battle events are omitted.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.

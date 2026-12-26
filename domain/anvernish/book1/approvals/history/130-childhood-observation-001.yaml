@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/approvals/history/130-childhood-observation-001
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-22T21:24:04+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/observations/130-childhood
+- domain/anvernish/book1/worldstate/130-childhood
+hashes:
+  prose: 495a042f160af5fad940fec66287d88b11123c639fa003fbfb769b9ea640e6e2
+  observation: 63d6aac650c3c4fcb029af97b81186b7b91ac4ca15d7b01129976f81a6ead81d
+notes: Author approved the childhood observation after family-truth clarification. Objective family deaths are recorded separately from character knowledge and reader revelation. Observation content hash restamped after the canonical prose path moved; the approval decision is unchanged.
+historical: true
+revision: 1

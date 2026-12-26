@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/approvals/history/185-elderwood-hunt-observation-001
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-25T01:39:30+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/observations/185-elderwood-hunt
+- domain/anvernish/book1/worldstate/185-elderwood-hunt
+hashes:
+  prose: dab741a1cce8d33fa521f6756986189773d73ad86e65b1710317b3bc84e095b4
+  observation: da230bba7f01726f73f059236c6f826b8e9903e83ddb335d619a940405caf17a
+notes: Author approved the Elderwood hunt observation. Sylvan is tracking the panther, not the Watch. Reader inference stays distinct. No unestablished magical capabilities inferred.
+historical: true
+revision: 1

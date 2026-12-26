@@ -1,0 +1,15 @@
+id: domain/anvernish/book1/approvals/history/170-stonehollow-mine-encounter-observation-001
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-25T01:39:29+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/observations/170-stonehollow-mine-encounter
+- domain/anvernish/book1/worldstate/170-stonehollow-mine-encounter
+hashes:
+  prose: 5540516a7d53ab43cd43b46fbc96c35223421e0e5a54795fa57f6a9cb3fa07f0
+  observation: 6649cf18e902991146aaada8e8d36e8661f4affc36daad8bf232cc6b1b4db715
+notes: Author approved the mine-encounter observation. Injuries, equipment loss, and Time fatigue preserved. Remaining crawler fate stays unresolved.
+historical: true
+revision: 1

@@ -1,0 +1,232 @@
+input_hash: 511103de1245899a0963241785eebbfc7045d77f6ec19032f3c6d327bc941fe2
+inventory_includes: []
+requested_sources: []
+selected:
+- source_id: domain/anvernish/world/world
+  section_id: avernesh
+  rationale: Required world artifact. The series and folder are Anvernish, and the land is Avernesh.
+- source_id: domain/anvernish/world/world
+  section_id: 1-world-identity
+  rationale: World identity of the future land this opening founds. Avernesh is the world, a high-fantasy land with primordial beings older than the present kingdoms, and magic even a master does not fully understand.
+- source_id: domain/anvernish/world/world
+  section_id: 2-tone-and-atmosphere
+  rationale: Tone for a cosmic opening. The world feels ancient, expansive, beautiful, dangerous, and mysterious, and wonder belongs here.
+- source_id: domain/anvernish/world/world
+  section_id: 3-cosmology
+  rationale: Core cosmology. Dimensions, Power as the dragon's dimension, the dragon living in other dimensions, the plane limitation, undescribable power, and the open question of whether it is a god.
+- source_id: domain/anvernish/world/world
+  section_id: 4-magic-system
+  rationale: High-level magic identity from the required world artifact. Threads, weaves, and the pointer that the magic-system file is the source of truth.
+- source_id: domain/anvernish/world/world
+  section_id: 11-religion-and-beliefs
+  rationale: Godhood uncertainty. The dragon and the demon lord are close to gods. Whether conventional gods exist apart from the ancient powers is open, and which theology is true is open.
+- source_id: domain/anvernish/world/world
+  section_id: 12-history
+  rationale: Temporal caution for a primordial opening. Proposed ages, including Primordial, are scaffolding and not locked history.
+- source_id: domain/anvernish/world/world
+  section_id: 14-ancient-powers
+  rationale: Resolved dragon dependency. This is the standing dragon record, including Power, other dimensions, the plane limitation, closeness to a god, and undescribable power.
+- source_id: domain/anvernish/world/world
+  section_id: 17-world-rules-and-constraints
+  rationale: Standing constraints that bound this opening, including undescribable power and the open god question for the dragon and the demon lord.
+- source_id: domain/anvernish/world/magic-system
+  section_id: threadweaving
+  rationale: Required magic-system artifact. This file is the source of truth for magic in Avernesh.
+- source_id: domain/anvernish/world/magic-system
+  section_id: contradictions-from-raw
+  rationale: Preserves the origin-and-dragon conflict. Imprint and Dragon Lord language is not locked. Whether the dragon is a god remains open. The locked name is the dragon.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 1-identity
+  rationale: Magic is intrinsic to the world. A weaver does not request it from a god. What magic is and what people believe it is can differ.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 2-origin
+  rationale: Magic origin remains open, including whether ancient beings left imprints, whether those beings are gods, how the dragon relates to Power, and how ancient powers relate to the dimensions.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 3-threads-and-weaves
+  rationale: Established magic identity. A thread is a raw manifestation of magic. A weave is a deliberate arrangement of threads. Useful so the opening does not invent a different magical substance.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 5-dimensions
+  rationale: Dimensional cosmology relevant to the dragon. Power is the dragon's dimension. The dragon and the demon lord live in other dimensions. Whether those places are weaving dimensions is open.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 11-power
+  rationale: Sun- and creation-relevant magic knowledge. Power concerns raw energy. The dragon possesses extraordinary mastery of Power. Whether Power creates, transfers, or redirects energy remains open.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 18-ancient-powers-and-projections
+  rationale: Magic-system dragon record. Other dimensions, inability to enter this plane in full, undescribable power, and closeness to a god.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 21-constraints
+  rationale: Standing magic constraints, including that magic is intrinsic to Avernesh, that the dragon cannot fully enter this plane, and that an unknown capability is not established merely because it is possible.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 22-open
+  rationale: Open magic questions that bound this opening, including magic origin, the relationship between dimensions and planes, the complete dimensional taxonomy, and the Power and Force boundary.
+- source_id: domain/anvernish/book1/spine
+  section_id: point-1
+  rationale: Book direction for this cold open. The dragon looks upon the earth rock and makes a sun. The page does not name him. The reader is not told the rock is Avernesh or that the flame is the sun.
+projection:
+- kind: character
+  text: 'Viewpoint familiarity for this scene. Knowing someone does not always mean knowing or using a name. Reader-facing identity secrets remain withheld even when the novelist knows them. - the primordial dragon: appears. Familiarity: stranger. the viewpoint does not know or use a personal name. The declared cast is an expectation, not an allowlist. Incidental people, creatures, and names may still appear.'
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+- kind: character
+  text: 'Viewpoint familiarity for this scene. Knowing someone does not always mean knowing or using a name. Reader-facing identity secrets remain withheld even when the novelist knows them. - the primordial dragon appears. Familiarity: stranger. the viewpoint does not know or use a personal name. The declared cast is an expectation, not an allowlist. Incidental people, creatures, and names may still appear.'
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+- kind: world
+  text: 'The series and the folder are Anvernish. The land is Avernesh. Avernesh is the world. Eldara is a continent of Avernesh, and Valdren is a kingdom on Eldara. Borders stay open. In the later developed world, Avernesh is a medieval high-fantasy land of forests, ranges, rivers, wild country, cities, villages, frontier posts, ruins, monsters, and primordial beings older than the present kingdoms. Magic there is something even a master does not fully understand. Familiar fantasy is the ground. What is particular is threadweaving and the old powers. The world feels ancient, expansive, beautiful, dangerous, and mysterious. Adventure, wonder, humor, and genuine danger belong here. Ancient powers may assist, teach, empower, and fight alongside people. They do not independently resolve a central conflict, and they do not take away a person''s agency. Author knowledge for this opening: the barren rock is the future world of Avernesh, and the fire becomes its sun. The reader is not yet told those names or that identification.'
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+  - source_id: domain/anvernish/world/world
+    section_id: 1-world-identity
+  - source_id: domain/anvernish/world/world
+    section_id: 2-tone-and-atmosphere
+  - source_id: domain/anvernish/book1/spine
+    section_id: point-1
+- kind: cosmology
+  text: Physical life sits among other dimensions. A weaver draws on a dimension as threads. The count of dimensions is unknown. Established dimensions include Time, Power, Vitality, Nature, and Distance. Power is a known dimension and is recorded as the dragon's dimension. Force, Fortune, Continuity, Perception, Entropy, Demonic, and the rest are not established locks. Most people do not know what a dimension is. Magic exists across multiple dimensions, and each dimension is a distinct fundamental aspect of reality. The existence of a magical effect does not prove a matching dimension. The dragon lives in other dimensions and cannot come into this plane in full. A demon lord likewise lives in other dimensions, is never met, and stays off this plane. Whether those places of existence are the same thing as weaving dimensions is open. A dimension may be a property of reality without being a place that can be visited. The relationship between dimensions and planes is open. The relationship between the ancient powers and the dimensions themselves is open.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: 3-cosmology
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 5-dimensions
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 2-origin
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 22-open
+- kind: entity
+  text: The locked name is the dragon. It is an ancient power. Power is its dimension, and it possesses extraordinary mastery of that dimension. It lives in other dimensions and cannot come into this plane in full. It is so powerful it cannot yet be described. Standing sources also say it is close to a god. Whether it is a god is open. The literary intent of this opening calls the being a primordial dragon god. Preserve both. The god question stays open. A demon lord likewise lives in other dimensions, is never met, stays off this plane, is so powerful it cannot yet be described, and is close to a god. Whether the demon lord is a god is open. The page of the cold open does not name the dragon.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: 3-cosmology
+  - source_id: domain/anvernish/world/world
+    section_id: 14-ancient-powers
+  - source_id: domain/anvernish/world/world
+    section_id: 17-world-rules-and-constraints
+  - source_id: domain/anvernish/world/magic-system
+    section_id: contradictions-from-raw
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 11-power
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 18-ancient-powers-and-projections
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 21-constraints
+  - source_id: domain/anvernish/book1/spine
+    section_id: point-1
+- kind: creation
+  text: This opening is the cold open. The dragon looks upon the earth rock and makes a sun. He moves on. The page does not name the dragon. The reader is not told the rock is Avernesh or that the flame is the sun. Something about the barren planet catches his attention. The specific reason the planet caught his attention is not established. No source gives that reason, and it is not an established withheld truth. Power concerns raw energy and physical power, and is the ability to impart, concentrate, and release extraordinary energy. Known later applications of Power weaving do not exhaust the dimension. Whether Power creates, transfers, or redirects energy is open. The sources do not establish a cosmological mechanism for the sun, and they do not lock a creation myth. Proposed ages named Primordial, Ancient, Great Civilizations, Catastrophe, and Present are scaffolding, not locked history. An unknown capability is not established merely because it is possible.
+  sources:
+  - source_id: domain/anvernish/book1/spine
+    section_id: point-1
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 11-power
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 21-constraints
+  - source_id: domain/anvernish/world/world
+    section_id: 12-history
+- kind: magic
+  text: Magic in Avernesh is threadweaving, the perception and manipulation of magical threads. A thread is a raw manifestation of magic. A weave is a deliberate arrangement of threads. Threads occur naturally throughout the world. Magic is intrinsic to the world. A weaver does not request it from a god. People who can perceive and manipulate threads can use it. A practitioner can become accomplished without understanding the full cosmology. What magic is, and what people believe it is, can differ. Most weavers hold one dimension. The origin of that magic is open. Whether ancient beings left imprints, whether those beings are gods, and how the dragon relates to Power remain open. Older raw discussion said godlike beings left divine imprints, and that a Dragon Lord may have brushed Avernesh and left a residue of Power. That imprint story, those gods, and the Dragon Lord name are not locked. This magic file keeps magic intrinsic to the world. Certain places may hold a greater concentration of a particular dimension. Whether mountains, forests, and other formations hold concentrated magic because of ancient imprints is open.
+  sources:
+  - source_id: domain/anvernish/world/magic-system
+    section_id: threadweaving
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 2-origin
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 3-threads-and-weaves
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 5-dimensions
+  - source_id: domain/anvernish/world/magic-system
+    section_id: contradictions-from-raw
+  - source_id: domain/anvernish/world/world
+    section_id: 4-magic-system
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 21-constraints
+- kind: religion
+  text: Which theology is true is open. Gods, nature-worship, and the study of weaving as a craft can all be true in different towns. The dragon and the demon lord are both close to gods. Whether conventional gods exist apart from the ancient powers is open. Whether the dragon is a god is open. Magic is not requested from a god. No creation theology is established in the selected world and magic sources for this opening. The literary intent names a primordial dragon god. Standing sources leave that identification open.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: 11-religion-and-beliefs
+  - source_id: domain/anvernish/world/world
+    section_id: 3-cosmology
+  - source_id: domain/anvernish/world/world
+    section_id: 17-world-rules-and-constraints
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/magic-system
+    section_id: contradictions-from-raw
+- kind: limitation
+  text: The dragon cannot fully enter this plane. The demon lord stays off this plane and is never met. The dragon and the demon lord are so powerful they cannot yet be described. Whether either is a god is open. Ancient powers do not independently resolve a central conflict and do not take away a person's agency. The reason the planet caught the dragon's attention is unestablished. No cosmological explanation for the sun, the barren rock, or the dragon's passage is established. Closeness to a god does not settle whether the dragon is a god. The literary intent's phrase primordial dragon god is not a locked identification.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: 2-tone-and-atmosphere
+  - source_id: domain/anvernish/world/world
+    section_id: 3-cosmology
+  - source_id: domain/anvernish/world/world
+    section_id: 14-ancient-powers
+  - source_id: domain/anvernish/world/world
+    section_id: 17-world-rules-and-constraints
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 18-ancient-powers-and-projections
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 21-constraints
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 2-origin
+- kind: condition
+  text: The planet that catches the being's attention is barren.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+- kind: condition
+  text: The barren planet has not yet received the fire that will become its sun.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+- kind: condition
+  text: A primordial dragon entity of incomprehensible power exists and travels through emerging realities.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+- kind: condition
+  text: The being is a primordial dragon entity of incomprehensible power.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: avernesh
+unresolved_questions:
+- The specific reason the barren planet caught the dragon's attention is not established. It is an unresolved question, not an established withheld truth.
+- Whether the dragon is a god is open.
+- Whether the demon lord is a god is open.
+- Whether conventional gods exist apart from the ancient powers is open.
+- Which theology is true is open.
+- The origin of magic is open.
+- Whether ancient beings left imprints is open.
+- Whether those ancient beings are gods is open.
+- How the dragon relates to Power remains open.
+- The relationship between the ancient powers and the dimensions themselves is open.
+- Whether the other dimensions in which the dragon and the demon lord live are the same thing as weaving dimensions is open.
+- The relationship between dimensions and planes is open.
+- The count of dimensions is unknown. The complete dimensional taxonomy is open.
+- Whether Power creates, transfers, or redirects energy is open.
+- Whether Power and Force are separate is open.
+- Whether mountains, forests, and other formations hold concentrated magic because of ancient imprints is open.
+- The Dragon Lord name from older raw discussion is not locked.
+contradictions:
+- The scene card and literary intent call the being a primordial dragon god. Standing world and magic sources say the dragon is close to a god, and whether it is a god is open. Preserve both. Do not silently settle the god question.
+- World cosmology says whether the dragon and the demon lord know each other is open. Ancient powers and the magic-system ancient-powers section say they know each other. Preserve the conflict.
+- World cosmology and the dimensions table lock Power as the dragon's dimension, and the Power section says the dragon possesses extraordinary mastery of that dimension. Magic origin still leaves how the dragon relates to Power open. Preserve both.
+- Magic identity says a weaver does not request magic from a god, and magic is intrinsic to the world. Religion leaves which theology is true open, and origin leaves whether ancient beings are gods open. Do not invent a divine source for magic or for the sun.
+temporal_limitations:
+- Approved initial worldstate supplies the opening conditions for the primordial scope.
+- This scene is the primordial cold open. The later developed civilization, geography, and institutions of Avernesh are not conditions of this moment.
+- The standing plane limitation is that the dragon cannot come into this plane in full. The sources do not specify how that limitation applies during this primordial passage through emerging realities.
+- Proposed ages, including a Primordial age, are scaffolding and not locked history.
+- The sources establish that the planet is barren. They do not establish further physical detail of the rock at this moment.
+notes: Refreshed after supporting-cast canon and initial worldstate reapproval. This primordial opening does not use Watch identities.
+scene_id: domain/anvernish/book1/scenes/000-cold-open
+work: domain/anvernish/book1/work
+type: context-selection
+status: superseded
+freshness: historical
+id: domain/anvernish/book1/scenes/000-cold-open/context/history/008-selection

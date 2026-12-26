@@ -1,4 +1,4 @@
-input_hash: 307605f574a91a065935c5e96f72a05d51240b3204e50e32bd4c58feee3898c2
+input_hash: 325738150a5330c3472d6f0cd71c4b0a76d0642392501212d3ca7dd6b2728198
 inventory_includes: []
 requested_sources: []
 selected:
@@ -843,8 +843,8 @@ temporal_limitations:
 - 'Stale resolved-state entries remain unrepaired: Kimmi''s borrowed-kit possession, and the Watch location at the Highmere tavern. Generation treats the party as in Stonehollow with the aftermath sound shield.'
 - Future facts that Kaelin manipulates Sylvan's weave, Kimmi's inner weave awakens, Power at the Sanctum, the staff, and the choosing at Yigoryl's Canyon are later developments. Projection keeps the panther events as intended scene direction, not as already true.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
-- Unrelated stale historical context selections remain deferred until the Act One editorial review.
-notes: Hash refreshed after the investigative-assignment promotion. Canonical panther prose preserved. Scene 190 prose-v5 remains unpromoted. Remaining mechanical and continuity issues are deferred.
+- Historical context selections remain archived. Current selections are refreshed against approved artifacts.
+notes: Refreshed after promotion and approval of panther prose-v5 and its observation. Entering worldstate remains as of the hunt. Borrowed-kit and Highmere tavern Watch-location leftovers remain unrepaired before this scene and are reconciled on the panther observation.
 scene_id: domain/anvernish/book1/scenes/190-panther-encounter
 work: domain/anvernish/book1/work
 type: context-selection
