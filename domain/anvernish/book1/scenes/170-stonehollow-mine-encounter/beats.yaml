@@ -30,6 +30,10 @@ beats:
 
       Establish sufficient spatial understanding
       without interrupting the urgency of the rescue.
+      Give the reader a few memorable anchors: the
+      entrance road, the loading floor, the stairs,
+      the tally door, the weighing plate, the hoist,
+      and the road out. Do not lecture a floor plan.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#2
@@ -70,6 +74,11 @@ beats:
       Allow the novelist to determine the number,
       positioning, and sequence of creatures consistent
       with established fictional truth.
+
+      Make the crawlers physically present: length,
+      weight, plates, sideways jaws, and movement on
+      walls and ceilings. Keep connecting attacks
+      flexible. Do not prescribe individual blows.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#4
@@ -291,6 +300,14 @@ beats:
       The creatures should remain dangerous rather
       than serving merely as targets for demonstrations
       of the protagonists' abilities.
+
+      Maintain spatial continuity as people and
+      creatures move among stairs, rails, carts,
+      walls, and the road out. Expand consequential
+      exchanges. Compress routine movement. The
+      novelist may invent superior choreography
+      within established capabilities and required
+      outcomes.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#8

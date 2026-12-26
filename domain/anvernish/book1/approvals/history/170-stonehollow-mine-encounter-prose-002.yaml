@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/history/170-stonehollow-mine-encounter-prose-002
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-26T02:57:30+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+hashes:
+  prose: ba52edf079a1c1edc9b290a89858fd3b2defdf8a67e7f11ce1066af84b984c2b
+notes: Prose approved for domain/anvernish/book1/scenes/170-stonehollow-mine-encounter. Scene-card status is unchanged.
+historical: true
+revision: 2

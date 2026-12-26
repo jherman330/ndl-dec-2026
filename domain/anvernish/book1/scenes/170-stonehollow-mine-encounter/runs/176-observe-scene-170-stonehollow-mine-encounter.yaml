@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/176-observe-scene-170-stonehollow-mine-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose/prose
+  - domain/anvernish/book1/observations/160-stonehollow-investigation
+outputs:
+  - domain/anvernish/book1/observations/170-stonehollow-mine-encounter
+  - domain/anvernish/book1/worldstate/170-stonehollow-mine-encounter
+prompt: >-
+  Observation of promoted cinematic mine-encounter prose-v4. Rescue outcomes,
+  injuries, bent sword, Time fatigue, lattice sight, and withdrawal are
+  unchanged. Evidence excerpts were updated where the page wording changed.
+  Accepted enrichment is preserved. The author then approved the observation.
+next_action: Refresh stale downstream context selections and the canonical manuscript.

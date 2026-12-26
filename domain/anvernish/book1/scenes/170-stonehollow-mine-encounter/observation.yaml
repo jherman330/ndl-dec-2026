@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
 status: approved
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose/prose.md
-prose_hash: ba52edf079a1c1edc9b290a89858fd3b2defdf8a67e7f11ce1066af84b984c2b
+prose_hash: c5b4a02e9bf0921ad47f138e917f9101a139ddedabe748b34625ecbb82379e5b
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -14,10 +14,10 @@ prior_state:
   as_of: domain/anvernish/book1/scenes/160-stonehollow-investigation
 events:
 - id: tally-room-fight-begins
-  summary: Kimmi and Kaelin enter the mine. Renn and three children are at the tally-room door. A cavern crawler is on the wall and door. Kimmi uses her shield to drive the leg from the frame.
+  summary: Kimmi and Kaelin enter the mine loading chamber. Renn and three children are at the tally-room door. A cavern crawler is on the wall above the door. Kimmi uses her shield to drive the leg from the frame.
   basis: explicit
   evidence:
-  - excerpt: At the top, two hands were hauling a door shut against a crooked black leg.
+  - excerpt: At the top of the steps, two hands were hauling the door shut against a crooked black leg.
     basis: explicit
   - excerpt: Kimmi put her shield through the gap between the leg and the frame.
     basis: explicit
@@ -41,7 +41,7 @@ events:
   summary: Kimmi strikes the crawler. Her sword bends. She throws it off the steps and draws a dagger.
   basis: explicit
   evidence:
-  - excerpt: Kaelin saw her sword go deep between two plates.
+  - excerpt: Kaelin saw her sword go deep between two of them.
     basis: explicit
   - excerpt: The crawler twisted in the other direction and the sword came out with the last third of it bent sideways.
     basis: explicit
@@ -222,13 +222,13 @@ immediate_continuity:
     basis: explicit
 new_facts:
 - id: cavern-crawlers-in-stonehollow-mine
-  statement: Cavern crawlers were in the Stonehollow mine. They can climb dressed stone, listen through the floor, and fight with sideways-opening jaws.
+  statement: Cavern crawlers were in the Stonehollow mine. They can climb dressed stone, listen through the floor, and fight with sideways-working jaws. The page shows a long plated body on the wall, about four or five feet across the back.
   basis: explicit
   proposed_destination: domain/anvernish/world/bios/monsters/cavern-crawler
   evidence:
   - excerpt: Kaelin had heard men talk about cavern crawlers, usually far from any place where they might have to produce one.
     basis: explicit
-  - excerpt: Its jaws opened sideways.
+  - excerpt: jaws working sideways
     basis: explicit
   - excerpt: They’re listening through the floor,
     basis: explicit
@@ -408,6 +408,6 @@ enrichment:
     status: accepted
     true_in: book-present
   proposed_canon: []
-notes: Observation of promoted mine-encounter prose-v2. Prior investigation state is authoritative. Dain's direction is first left, with the pick rack marking that they had gone too far. Rescue from the tally room succeeds. Injuries, bent sword, and Kaelin's Time fatigue are established. Strength, Time, and weave-sight are demonstrated, not newly unlocked. Inner weave is not recorded as awakened. Accepted enrichment is preserved.
+notes: Observation of promoted mine-encounter prose-v4. Prior investigation state is authoritative. Dain's direction is first left, with the pick rack marking that they had gone too far. Rescue from the tally room succeeds. Injuries, bent sword, and Kaelin's Time fatigue are established. Strength, Time, and weave-sight are demonstrated, not newly unlocked. Inner weave is not recorded as awakened. The cinematic revision adds spatial and crawler presence without changing rescue outcomes. Accepted enrichment is preserved.
 freshness: current
-revision: 2
+revision: 3

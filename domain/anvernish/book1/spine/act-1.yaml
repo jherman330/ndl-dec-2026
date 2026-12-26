@@ -143,13 +143,14 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
   plan_id: act1-mine-fight
+  note: Cinematic mine rescue. Spatial clarity and crawler presence may be enhanced. Required outcomes, injuries, Time, the cart, and Kimmi's lattice stay. Connecting choreography is flexible. No new magical capability.
   journey_tags:
   - track_ref: domain/anvernish/book1/spine/kimmi-arc#vitality
     role: reinforce
     status: proposed
     alignment: existing
-    beat_id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#5
-    note: Existing strength demonstration in the written mine fight. This is not a new Vitality unlock.
+    beat_id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#6
+    note: Existing strength demonstration in the written mine fight, realized when Kimmi drives the loaded cart. This is not a new Vitality unlock.
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/practiced-combat-time
     role: reinforce
     status: proposed

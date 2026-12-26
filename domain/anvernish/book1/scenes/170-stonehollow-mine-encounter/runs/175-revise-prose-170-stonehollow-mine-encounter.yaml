@@ -1,0 +1,18 @@
+id: domain/anvernish/book1/runs/175-revise-prose-170-stonehollow-mine-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose/revisions/prose-v4
+outputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose/prose
+prompt: >-
+  Author approved the cinematic mine-encounter revision. Candidate prose-v4 was
+  promoted. Previous canonical body was archived as prose-v5. Canonical hash is
+  c5b4a02e9bf0921ad47f138e917f9101a139ddedabe748b34625ecbb82379e5b.
+  The author then approved the promoted prose. No other creative changes were
+  introduced.
+next_action: Complete observation approval and downstream reconciliation.

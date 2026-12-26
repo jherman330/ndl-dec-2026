@@ -824,7 +824,11 @@ She was already looking for the turn.
 
 Something struck wood hard enough to make the rails at the mouth of the mine sing. Kimmi went in with her shield up. Kaelin caught the edge of a hanging lamp with the back of his hand before it could strike her head, and the flame swayed down the tunnel ahead of them.
 
-Dain had said first left, and that the pick rack meant they had gone too far. Kaelin had pictured a stair going down. The road itself went down, two iron rails laid between a gutter and a row of props, until it widened under a roof high enough to lose the lamplight. Three steps rose out of the loading floor on the left. At the top, two hands were hauling a door shut against a crooked black leg.
+Dain had said first left, and that the pick rack meant they had gone too far. Kaelin had pictured a stair going down. The road itself went down, two iron rails laid between a gutter and a row of props. The grade was steep enough that the lamp’s light ran ahead of their feet. Then the roof lifted, and the road opened into a loading chamber high enough to lose the flame in the dark.
+
+He took the place in as they came off the slope. The rails ran straight through the floor and down again toward a low lip at the far end, where the ore pass dropped out of sight. On the left, three steps rose out of the loading floor to a tally door. A loaded ore cart stood on the weighing plate in the middle of the chamber, ore showing over its rim, one wheel sunk where the edge of the plate had buckled. An empty cart waited on a siding to the right, its tip-board up. At the back, a hoist beam crossed the dark with a chain hanging from its wheel. Behind them, the road they had come down narrowed again between two grooved oak posts. That was the way out. The tally door was the reason they were here.
+
+At the top of the steps, two hands were hauling the door shut against a crooked black leg.
 
 “Renn!” Kimmi called.
 
@@ -832,13 +836,19 @@ The hands let go. The door flew inward and a man fell across the opening. A chil
 
 Kimmi put her shield through the gap between the leg and the frame. She drove up a step, then another, and the leg came away with a sound like a nail being pulled out of green wood. A length of plated body swung out of the dark above the lintel. Its weight came down on her shield and pushed her back to the bottom step.
 
+The rest of the creature was still on the wall.
+
+It ran along the dressed stone above the door, longer than the stair was wide, four or five feet across the back, charcoal plates overlapping like roof tiles. Little feet found the joints in the stone and held. The head hung over the lintel, jaws working sideways. Mud hung in strings from one of them. When it shifted, the plates parted and closed again with a dry click, and dust sifted down onto Kimmi’s shield.
+
 “Garrick, with me. Brenna, get to that door.” Kimmi caught the next blow squarely. “Torven, keep our road open.”
 
-Torven stopped where the entrance road passed between two grooved oak posts. Kaelin went wide around a loaded ore cart standing on the weighing floor. Ore showed over its rim. One wheel sat below the level of the rail where the edge of the weighing plate had buckled. He struck the cart with his hip as he went by. Nothing moved but him.
+Torven stopped where the entrance road passed between the oak posts. Garrick came up on Kimmi’s left as the steps narrowed. Brenna started wide of the weighing plate, spear level, keeping the loaded cart between herself and the wall. Kaelin went the other way, around the cart’s downhill side. He struck it with his hip as he went by. Nothing moved but him. The load sat as if the mine had grown it there.
 
-The thing came off the wall headfirst. Kaelin had heard men talk about cavern crawlers, usually far from any place where they might have to produce one. Nobody had told him how neatly the plates would part when it bent, or how the little feet underneath could find purchase on a wall faced with dressed stone. Its jaws opened sideways. Mud hung in strings from one of them.
+The thing came off the wall headfirst.
 
-Garrick set his shield against Kimmi’s where the steps narrowed. The crawler felt along their rims. Kaelin drew his sword and stepped onto the end of one of the iron sleepers, where the rails lay clear of the weighing plate.
+Kaelin had heard men talk about cavern crawlers, usually far from any place where they might have to produce one. Nobody had told him how quickly a body that long could fold, or how the little feet underneath could find purchase on a wall faced with dressed stone. It dropped the last of the height in a rush of plates and landed on the loading floor between the stairs and the weighing plate. The floor took the weight. The rails jumped. For a moment its length filled the space between Kimmi’s shield and the cart, jaws toward the steps, hind feet still on the wall as if it had not finished deciding where to stand.
+
+Garrick set his shield against Kimmi’s. The crawler felt along their rims. Kaelin drew his sword and stepped onto the end of one of the iron sleepers, where the rails lay clear of the weighing plate. From there he could see the crawler’s flank, the stairs, and the door above them. The creature’s head was turned toward the shields. Its nearer jaw was already lifting toward the iron under his boot.
 
 The stone was full of threads.
 
@@ -856,7 +866,7 @@ The sleeper jumped under him. Garrick looked over his shield, first at the mark 
 
 “Good,” he said, a little late.
 
-The crawler recoiled up the wall and curled into the recess above the steps. Brenna got beneath it. She backed through the door with her spear level and her shield turned far enough to let the lamplight in.
+The crawler recoiled up the wall and curled into the recess above the steps. Its wounded head tucked under the plates. The body still covered the lintel. Brenna got beneath it. She backed through the door with her spear level and her shield turned far enough to let the lamplight in.
 
 There were three children. The one who had pulled Renn out of the doorway still had both fists in his coat. Another stood on the tally bench in bare feet. A third lay under it with her face pressed into her arms. Broad chalk marks ran down the board above her, one row crossed through where somebody had counted wrong. Kaelin could see the room only when Garrick shifted, but he saw Renn reach up, take one small fist in his hand, and peel it loose.
 
@@ -870,11 +880,11 @@ He tried to get one foot under him. It slid. There was enough blood on his trous
 
 “Sit still,” Brenna told him. “I’ve got more use for you sitting up than flat on your face.” She laid her spear along the bench within reach and crouched far enough to see the child underneath. “There you are. Give me a hand. Either one will do.”
 
-Above the door, one hooked foot moved. Kimmi saw it too. She left Garrick the stair and swung her shield into the crawler’s flank as it lowered itself toward the lintel. The blow took its front feet off the wall. It caught the top of the shield in its jaws, and she went with the pull, stepping in close enough that the rim drove into it. Kaelin saw her sword go deep between two plates. She bore down to widen the gap. The crawler twisted in the other direction and the sword came out with the last third of it bent sideways.
+Above the door, one hooked foot moved. Kimmi saw it too. She left Garrick the stair and swung her shield into the crawler’s flank as it lowered itself toward the lintel. The blow took its front feet off the wall. It caught the top of the shield in its jaws, and she went with the pull, stepping in close enough that the rim drove into it. The creature’s body filled the stairwell. There was no room to cut around the plates. Kaelin saw her sword go deep between two of them. She bore down to widen the gap. The crawler twisted in the other direction and the sword came out with the last third of it bent sideways.
 
 Kimmi looked at the blade for the space of one breath. She flung it off the steps and drew a dagger.
 
-From the back of the chamber came the clatter of a chain running through its guides. No one was at the hoist. A second crawler came over the beam that held it, shaking loose a black rain of grit. It had to draw itself out almost to its full length before it found the wall. The tail was still up by the chain when the head came down level with the door.
+From the back of the chamber came the clatter of a chain running through its guides. No one was at the hoist. A second crawler came over the beam that held it, shaking loose a black rain of grit. It had to draw itself out almost to its full length before it found the wall. The tail was still up by the chain when the head came down level with the door. For a moment the two creatures occupied the chamber as a pair of dark lengths: one curled above the stairs, one stretched from hoist to lintel, and the soldiers standing in the narrow floor between them.
 
 “That’s two,” Torven said from the throat of the road. He sounded offended.
 
@@ -886,7 +896,7 @@ Kaelin held still. From behind Garrick came the scrape of a bench leg. The wound
 
 “They’re listening through the floor,” Torven said.
 
-Kimmi glanced down the rails. They ran past the foot of the stairs, down to a low lip at the ore pass. An empty cart waited on a siding, its tip-board up. The full one on the weighing plate stood between Kimmi and the road out.
+Kimmi glanced down the rails. They ran past the foot of the stairs, down to the low lip at the ore pass. The empty cart on the siding was too light to matter. The full one on the weighing plate stood between Kimmi and the road out, and the wounded crawler now stood on the rails in front of it, head toward the stairs, body across the grade.
 
 “Garrick, when the track’s clear, take the children to Torven.” She shoved the dagger through her belt. “Kaelin, I need that one in front of the cart.”
 
@@ -894,7 +904,7 @@ He looked down at the fallen sword. It lay close enough to reach without steppin
 
 The wounded crawler came around so quickly its hind feet slid. Kaelin struck again. This time he felt the answer through his boots. He caught the three threads and pulled them into place. He could see the head rise, see which jaw would go over the rail, but the knowledge came less cleanly now. The pain behind one eye went down into his teeth. He backed up without crossing his feet and hit the iron a third time. The crawler put its head between the rails.
 
-Behind him Kimmi set her shield down. The cart gave a low creak. Kaelin risked a glance and saw her braced against its back, both hands below the rim. A wheel rocked in its hollow and fell in again. She moved one foot nearer and got her shoulder under the overhanging box. There was nothing easy in the way she stood. The leather across her back went tight; her boot slid until its heel caught a sleeper.
+Behind him Kimmi set her shield down against the weighing plate. The cart gave a low creak. Kaelin risked a glance and saw her braced against its back, both hands below the rim. A wheel rocked in its hollow and fell in again. She moved one foot nearer and got her shoulder under the overhanging box. There was nothing easy in the way she stood. The leather across her back went tight; her boot slid until its heel caught a sleeper.
 
 Then he saw what he had seen once before, when a stone stair had come down and she had held it off him long enough for him to crawl. He had half persuaded himself there had been colored glass in the dust.
 
@@ -906,9 +916,9 @@ Kaelin jumped into the drainage gutter. The wounded crawler tried to climb over 
 
 “Now,” Kimmi said.
 
-Kaelin let the bent sword fall and put a hand on the rail to climb out. Garrick came off the steps with the barefoot child under one arm and the smallest held against the front of his shield. The third had hold of his belt. Brenna followed with Renn’s arm across her shoulders, her shield slung and her spear in her free hand. They almost made the weighing plate before the hoist chain stirred again.
+Kaelin let the bent sword fall and put a hand on the rail to climb out. Garrick came off the steps with the barefoot child under one arm and the smallest held against the front of his shield. The third had hold of his belt. Brenna followed with Renn’s arm across her shoulders, her shield slung and her spear in her free hand. They crossed the empty weighing plate. The road out was open. They almost reached the oak posts before the hoist chain stirred again.
 
-Kaelin saw the end of it dance. The second crawler had gone up into the dark when the cart came down. Now it was coming over their heads. He reached for the weave. The second thread kept sliding past the crossing, a small mistake he could have put right with his eyes shut on any other day. When the figure closed he saw a foot come down beside his hand.
+Kaelin saw the end of it dance. The second crawler had gone up into the dark when the cart came down. Now it was coming over their heads, plates clicking along the roof, body stretched from the hoist toward the throat of the road. He reached for the weave. The second thread kept sliding past the crossing, a small mistake he could have put right with his eyes shut on any other day. When the figure closed he saw a foot come down beside his hand.
 
 It was already coming down. He got his hand away and not his arm. A hook caught the mail below his shoulder and jerked him sideways. His head struck the cart rail. For a moment the lamp was a smear along the floor.
 

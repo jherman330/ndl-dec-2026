@@ -1,0 +1,16 @@
+id: domain/anvernish/book1/runs/173-capture-beats-170-stonehollow-mine-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+outputs:
+  - domain/anvernish/book1/beats/170-stonehollow-mine-encounter
+prompt: >-
+  Author asked to support cinematic combat without overprescribing attacks.
+  Beats now ask for spatial anchors, crawler physical presence, and flexible
+  connecting choreography. Required outcomes remain: rescue, Time weave,
+  sword damage, cart, lattice, vibration discovery, fatigue, and withdrawal.
+next_action: Refresh context selection if stale, then revise prose as a candidate. Do not promote until the author asks.

@@ -86,6 +86,18 @@ literary_intent: >
   Deliver inventive, visceral combat with genuine danger,
   moments of spectacle, reversals, and physical consequences.
 
+  The reader should be able to visualize the battle as
+  though watching a well-directed movie. Establish the
+  loading chamber, stairs, rails, carts, hoist, walls,
+  and the road out as a coherent three-dimensional place.
+  Keep combatant positions, reach, and lines of attack
+  intelligible. Target cinematic tactical clarity rather
+  than exhaustive blow-by-blow choreography. Expand
+  consequential exchanges and tactical reversals.
+  Compress routine movement. Connecting attacks and
+  positions may be reinvented. Required outcomes,
+  injuries, equipment damage, and rescue results stay.
+
   Make magical exertion tangible. Kaelin's diminishing
   temporal advantage should progressively affect
   both his internal experience and the extraordinary
@@ -136,6 +148,9 @@ reader_learning:
     and influences military decisions.
   - Extraordinary individuals remain vulnerable to
     dangerous circumstances.
+  - The mine fight is a readable three-dimensional
+    battle in a working loading chamber, not an
+    abstract melee.
 
 reader_wonder:
   - question_id: domain/anvernish/book1/questions/can-the-soldiers-reach-and-protect-renn-and-the-children
@@ -229,6 +244,21 @@ transition: >
   Leave extended medical assessment, civilian reunions,
   injuries, consequences, unresolved questions, and the
   party's next course of action for the aftermath scene.
+
+author_requirements:
+  - Preserve the rescue of Renn and the three children as the overriding objective.
+  - Preserve the child dragging Renn by his coat, like a bird trying to drag a boot.
+  - Preserve Kaelin's deliberate three-thread Time weave and the discovery of magical craftsmanship.
+  - Preserve Kaelin exploiting foreknowledge rather than moving at supernatural speed.
+  - "Preserve Garrick's line: \"Good,\" he said, a little late."
+  - Preserve the discovery that the crawlers detect vibrations and the soldiers' exploitation of that behavior.
+  - Preserve Kimmi's extraordinary strength under genuine physical strain, the ore-cart solution, and Kaelin's sight of the red, green, and gold lattice.
+  - Preserve "The cart was what there was to see."
+  - Preserve Kaelin's accumulating magical exhaustion and eventual vulnerability.
+  - Preserve established injuries, the bent sword, rescue outcomes, and the crawler remaining alive below.
+  - "Preserve the closing: \"The rails were quiet now. He could hear the children breathing.\""
+  - Do not introduce new magical capabilities.
+  - Connecting choreography is flexible. Do not treat existing attack sequences as required merely because they exist.
 
 cast:
   appearing:

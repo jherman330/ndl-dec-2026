@@ -26,6 +26,9 @@ scores:
       featuring extraordinary abilities, dangerous
       creatures, environmental interactions, rescue
       efforts, and conventional military action.
+      Keep the fight visually intelligible: positions,
+      reach, and cause and effect should be readable
+      without exhaustive choreography.
     locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
     confidence: high
 

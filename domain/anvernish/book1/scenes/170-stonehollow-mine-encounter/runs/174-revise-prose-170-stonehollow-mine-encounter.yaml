@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/174-revise-prose-170-stonehollow-mine-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose/prose
+  - references/literary/combat/general-combat
+outputs:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose/revisions/prose-v4
+prompt: >-
+  Author asked for a cinematic combat enhancement of the mine encounter, not
+  compression or full regeneration. Baseline was canonical prose, 2733 words,
+  hash ba52edf079a1c1edc9b290a89858fd3b2defdf8a67e7f11ce1066af84b984c2b.
+  Intervention was substantial revision of the physical combat passages, with
+  required literary outcomes preserved. Candidate prose-v4 was stored. Canonical
+  prose was not replaced. Promotion was not authorized.
+next_action: Wait for author review of prose-v4. Do not promote until the author names a version.

@@ -1,4 +1,4 @@
-input_hash: b4042d11de89a23181392b936a5a7cfa46cb46160ba20ed206e6875567703fbc
+input_hash: 43968def2154a46b8cf8d899154e57c5784ba31f99d5e786639fa16150f0dcb2
 inventory_includes:
 - domain/anvernish/world/bios/monsters/cavern-crawler
 requested_sources: []
@@ -789,7 +789,7 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - World articles remain fully inventoried. Selection omitted later-book places and fights that this aftermath does not need.
-notes: Hash refreshed after approved shield and testimony promotions. Selected sources unchanged. Borrowed-kit ends on the Stonehollow approach. The Watch organization remains distinct from the traveling patrol. The last-known remaining Highmere Watch location is the tavern gathering. Hash refreshed after childhood prose-v1 promotion. Selected sources unchanged. Hash refreshed after childhood prose-v3 promotion and observation approval. Selected sources unchanged. Hash refreshed after compressed road prose-v9 promotion and observation approval. Selected sources unchanged. Hash refreshed after compressed approach prose-v3 promotion and observation approval.
+notes: Hash refreshed after approved shield and testimony promotions. Selected sources unchanged. Borrowed-kit ends on the Stonehollow approach. The Watch organization remains distinct from the traveling patrol. The last-known remaining Highmere Watch location is the tavern gathering. Hash refreshed after childhood prose-v1 promotion. Selected sources unchanged. Hash refreshed after childhood prose-v3 promotion and observation approval. Selected sources unchanged. Hash refreshed after compressed road prose-v9 promotion and observation approval. Selected sources unchanged. Hash refreshed after compressed approach prose-v3 promotion and observation approval. Hash refreshed after approved cinematic mine-encounter prose-v4 promotion and observation approval. Selected sources unchanged. Rescue outcomes, injuries, and withdrawal continuity stay.
 scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
 work: domain/anvernish/book1/work
 type: context-selection

@@ -2,12 +2,12 @@ id: domain/anvernish/book1/approvals/170-stonehollow-mine-encounter-observation
 type: approval
 work: domain/anvernish/book1/work
 reviewer: author
-decided_at: '2026-12-26T03:00:15+00:00'
+decided_at: '2026-12-26T18:15:04+00:00'
 decision: approved
 artifact_ids:
 - domain/anvernish/book1/observations/170-stonehollow-mine-encounter
 - domain/anvernish/book1/worldstate/170-stonehollow-mine-encounter
 hashes:
-  prose: ba52edf079a1c1edc9b290a89858fd3b2defdf8a67e7f11ce1066af84b984c2b
-  observation: 3707c169c4333513efb6ca23080b140722b223ee8d94bb1d3e73ce345733da53
+  prose: c5b4a02e9bf0921ad47f138e917f9101a139ddedabe748b34625ecbb82379e5b
+  observation: 48c7c436abd9d4d948f4b41ffd9fdb4d3065587a54f65c644b646613afc26360
 notes: Observation approved for domain/anvernish/book1/scenes/170-stonehollow-mine-encounter. Derived worldstate follows this observation and was not approved independently.
