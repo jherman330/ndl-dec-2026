@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/171-observe-scene-160-stonehollow-investigation
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/160-stonehollow-investigation
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/160-stonehollow-investigation
+  - domain/anvernish/book1/scenes/160-stonehollow-investigation/prose/prose
+  - domain/anvernish/book1/observations/150-stonehollow-approach
+outputs:
+  - domain/anvernish/book1/observations/160-stonehollow-investigation
+  - domain/anvernish/book1/worldstate/160-stonehollow-investigation
+prompt: >-
+  Continuity refresh after the compressed approach observation. Investigation
+  prose was not changed. The recorded before-state now matches the approach
+  duty fact: unanswered irons, an empty unhitched wagon, and downhill horse
+  prints. Accepted enrichment is preserved. The author then approved the
+  observation.
+next_action: Refresh stale context selections and the canonical manuscript.

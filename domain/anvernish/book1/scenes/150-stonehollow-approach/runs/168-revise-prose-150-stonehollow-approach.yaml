@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/runs/168-revise-prose-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  - domain/anvernish/book1/scenes/150-stonehollow-approach/prose/prose
+outputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach/prose/revisions/prose-v3
+prompt: >-
+  Author asked for a controlled structural revision of the Stonehollow approach.
+  Baseline was canonical prose hash
+  5408a3d28a85f171fd9a7b5cd84bc428b710764554fbc90eaf83eb12f1227a67, 1478 words.
+  Intervention was passage restructuring and compression: remove the owlbear
+  encounter, do not replace it with another creature or strength demonstration,
+  keep the apple return and mining-road worldbuilding, and escalate through
+  unanswered irons, the empty wagon, downhill horse prints, and the bridge.
+  Candidate prose-v3 stored at 962 words. Promotion was not authorized.
+  Canonical prose was left unchanged.
+next_action: Author review of the approach candidate. Do not promote until the author asks.

@@ -2,12 +2,12 @@ id: domain/anvernish/book1/approvals/160-stonehollow-investigation-observation
 type: approval
 work: domain/anvernish/book1/work
 reviewer: author
-decided_at: '2026-12-26T02:06:53+00:00'
+decided_at: '2026-12-26T17:45:59+00:00'
 decision: approved
 artifact_ids:
 - domain/anvernish/book1/observations/160-stonehollow-investigation
 - domain/anvernish/book1/worldstate/160-stonehollow-investigation
 hashes:
   prose: 3218dc8b90a5e76042d4188cc0f6a0985bf0988ee4c9935ab865bbe1687d5755
-  observation: 04fb50851b0e5c77699812d3055d9fbfea923bee01190a33944f0fd136edb26c
-notes: Reapproved after correcting misleading draft and enrichment wording. Accepted enrichment preserved.
+  observation: a8381123aa4b4dc62588fa86acb3cbaae5dbf25f034be5586e2459e1dae249e0
+notes: Observation approved for domain/anvernish/book1/scenes/160-stonehollow-investigation. Derived worldstate follows this observation and was not approved independently.

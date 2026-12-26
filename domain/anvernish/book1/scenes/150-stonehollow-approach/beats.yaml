@@ -29,60 +29,60 @@ beats:
 
       Preserve continuity with the conditions and
       commitments established during the preceding
-      journey scene. The party still does not know that
-      children are trapped.
+      journey scene. Kimmi takes her own shield and an
+      ordinary expedition pack. Do not restage her
+      extraordinary strength. The party still does not
+      know that children are trapped.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/150-stonehollow-approach#3
     order: 3
     beat_type: exposition
     action: >
-      Reveal meaningful aspects of the region's history,
-      commerce, resources, settlement patterns, or
-      economic relationship with the wider kingdom.
+      Reveal Stonehollow's mining economy and the
+      distinctive working of the hill road, including
+      the Stonehollow irons, ore traffic, and the
+      Silverrun landing.
 
-      Give the reader some understanding of why people
-      established settlements in this region and why
-      Stonehollow matters.
+      Give the reader some understanding of why
+      Stonehollow matters. Keep the worldbuilding
+      economical. The preceding road already carried
+      inhabited travel.
 
       Select interesting details that are consistent with
-      established fictional truth. Allow exposition,
-      conversation, observation, and character knowledge
-      to contribute naturally.
+      established fictional truth.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/150-stonehollow-approach#4
     order: 4
     beat_type: reveal
     action: >
-      Introduce distinctive aspects of the regional
-      environment that make Avernesh feel unlike an
-      ordinary medieval landscape.
+      The Stonehollow irons go unanswered. No descending
+      team replies, and the cut is empty.
 
-      Potential areas of discovery include unusual
-      wildlife, magical ecology, local adaptations to
-      dangerous creatures, regional beliefs, historical
-      remnants, or the influence of magic on civilization.
-
-      The novelist may develop appropriate details
-      consistent with established canon. Do not require
-      every potential subject to appear.
+      This is local working practice failing, not a
+      creature encounter. Do not stage an owlbear or any
+      other creature on this approach. The preceding road
+      already showed fleeing wildlife, tracks, and a
+      broken hedge.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/150-stonehollow-approach#5
     order: 5
     beat_type: recognition
     action: >
-      The party encounters further evidence that
-      conditions near Stonehollow are abnormal.
+      The party encounters more tangible evidence that
+      ordinary life around Stonehollow has broken.
 
-      Build upon the displaced wildlife, damaged
-      vegetation, and the woman's incomplete testimony
-      established during the preceding journey.
+      Build upon the woman's incomplete testimony and
+      the missing miner. Prefer human evidence such as
+      an abandoned wagon, a team taken with time, or
+      shod horse prints headed downhill.
 
-      The evidence should become more concerning as
-      the soldiers approach their destination, without
-      prematurely identifying the underlying cause.
+      Do not restage the road's deer tracks, broken
+      hedge, or fleeing-creature demonstration. The
+      evidence should become more concerning without
+      identifying the underlying cause.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/150-stonehollow-approach#6
@@ -125,7 +125,8 @@ beats:
 
       Reveal enough of the settlement or its surrounding
       conditions to create a compelling reason for the
-      reader to continue.
+      reader to continue. A small abandoned human detail
+      at the bridge may carry that apprehension.
 
       End before the substantive investigation begins.
     flexibility: required

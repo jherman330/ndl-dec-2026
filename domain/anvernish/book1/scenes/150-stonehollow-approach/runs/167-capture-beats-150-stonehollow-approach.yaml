@@ -1,0 +1,17 @@
+id: domain/anvernish/book1/runs/167-capture-beats-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+outputs:
+  - domain/anvernish/book1/beats/150-stonehollow-approach
+prompt: >-
+  Author asked to remove the owlbear encounter, avoid a replacement creature
+  encounter or strength demonstration, keep the apple return and mining-road
+  worldbuilding, and escalate through tangible last-mile evidence. Beats now
+  use unanswered irons, abandoned human work, and operational readiness. The
+  owlbear remains in world canon and is not required on this page.
+next_action: Refresh context selection if stale, then revise prose as a candidate. Do not promote until the author asks.

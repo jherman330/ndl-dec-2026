@@ -17,19 +17,21 @@ literary_intent: >
   companionship without explicitly explaining the emotional
   connection.
 
-  Reveal the distinctive regional identity of this part
-  of Avernesh. Develop the reader's understanding of the
-  relationship between civilization, commerce, history,
-  the wilderness, and magic.
+  The preceding road has already established character
+  attachment, fellowship, abnormal wildlife, creatures
+  fleeing the Elderwood, and escalating apprehension.
+  This scene should not restage those functions. It should
+  get the patrol to Stonehollow considerably sooner.
 
-  Worldbuilding should provide discovery as well as
-  immersion. The reader should learn interesting things
-  about this world, not merely observe ordinary medieval
-  life within it.
+  Retain economical worldbuilding, particularly
+  Stonehollow's mining economy and distinctive local
+  details of the hill road. Worldbuilding should still
+  provide discovery, not a second travelogue.
 
-  Gradually transform the atmosphere from companionship
-  and concern into apprehension as the party encounters
-  increasingly abnormal conditions near Stonehollow.
+  Escalate apprehension through increasingly tangible
+  evidence that something is seriously wrong: unanswered
+  local signals, abandoned human work, and a settlement
+  approach that no longer behaves like ordinary traffic.
   The woman from the road remains a personal stake.
   Kimmi still looks for her brother. The settlement's
   condition is not yet known.
@@ -39,15 +41,14 @@ reader_learning:
     the weight of their shared childhood and the happier
     youth that followed it.
   - Stonehollow exists for reasons connected to the
-    region's resources, history, and economic activity.
-  - The surrounding wilderness has a distinctive ecology
-    and relationship with nearby human settlements.
-  - Civilization in Avernesh has developed in response
-    to a world containing magic and dangerous creatures.
+    region's ore, the hill road, and the Silverrun trade.
+  - The hill road has local working practices adapted
+    to ore traffic and the danger of the cut.
   - The soldiers possess practical regional knowledge
     beyond their immediate military responsibilities.
-  - The disturbances near Stonehollow appear increasingly
-    abnormal.
+  - After the road's wildlife signs, the last approach
+    shows more tangible evidence that ordinary life
+    around Stonehollow has broken.
 
 reader_wonder:
   - question_id: domain/anvernish/book1/questions/what-has-disturbed-the-creatures-near-stonehollow
@@ -80,15 +81,14 @@ summary: >
   after the childhood and Youth Flashback memories.
   The party resumes its journey toward Stonehollow.
 
-  As they travel, the reader discovers more about the
-  region's history, economy, ecology, and distinctive
-  relationship with the wider magical world.
+  The climb shows the mining road, the Stonehollow irons,
+  and the Silverrun economy in economical detail.
 
-  Evidence of disrupted conditions becomes increasingly
-  apparent. The soldiers interpret what they encounter
-  through their different experiences and competencies.
-  Kimmi gradually transitions the party from ordinary
-  mounted travel to operational readiness.
+  Evidence becomes more tangible than the road's tracks
+  and testimony: the irons go unanswered, human work
+  stands abandoned, and the last climb is no longer
+  ordinary travel. Kimmi shifts the party to operational
+  readiness.
 
   The scene concludes at the immediate approach to
   Stonehollow, with the reader anticipating what the
@@ -103,7 +103,12 @@ author_requirements:
   - Return to the present after the existing childhood flashback and the Youth Flashback.
   - Preserve the existing 130-childhood prose without modification.
   - Preserve the existing 145-youth-flashback prose without modification.
+  - Preserve the shared-apple opening that continues the road rest.
   - Do not resolve the settlement's situation or initiate the mine encounter.
+  - Do not stage an owlbear encounter or any other creature encounter on this approach.
+  - Do not restage Kimmi's extraordinary strength. Ordinary Life already established it.
+  - "Preserve equipment continuity: Kimmi carries her own shield and an ordinary expedition pack."
+  - End at the Stonehollow bridge, with shields ready, before investigation begins.
 
 cast:
   appearing:

@@ -121,11 +121,13 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
   plan_id: act1-stonehollow-approach
+  note: Return from the apple and youth memories, then reach Stonehollow quickly. Keep mining-road worldbuilding. Escalate with tangible last-mile evidence. Do not restage fleeing wildlife or a creature encounter; the road already carries that function. Texture only.
   journey_tags:
   - track_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility
     role: texture
     status: proposed
     alignment: existing
+    note: Kaelin's practical care on the last climb. Texture only. Not a delta.
 - order: 11
   title: Stonehollow investigation
   status: written

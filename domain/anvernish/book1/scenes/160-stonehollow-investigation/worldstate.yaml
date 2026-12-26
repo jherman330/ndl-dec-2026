@@ -26,7 +26,7 @@ changes:
   subject: domain/anvernish/world/bios/kimmi
   dimension: duty
   key: outpost
-  before: Kimmi and the party have reached the Stonehollow bridge after finding further signs of flight and disturbance on the road. They still do not know that children are trapped, and they have not yet learned what happened inside the settlement.
+  before: Kimmi and the party have reached the Stonehollow bridge after unanswered irons, an empty unhitched wagon, and shod horse prints headed downhill. They still do not know that children are trapped, and they have not yet learned what happened inside the settlement.
   fact: The party now knows that creatures drove people into the mine, that Renn took children to the old tally room, and that Kimmi has ordered a rescue to the tally room and straight back. The underground encounter has begun.
   presence: known
   effect: change

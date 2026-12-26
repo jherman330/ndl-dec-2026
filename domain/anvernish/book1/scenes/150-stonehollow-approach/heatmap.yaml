@@ -8,10 +8,11 @@ status: draft
 
 scores:
   - dimension: pacing
-    value: 6
+    value: 7
     rationale: >
-      Purposeful travel with room for meaningful discovery,
-      accelerating as the destination approaches.
+      Get the patrol to Stonehollow sooner. Keep the apple
+      return, economical mining-road detail, and a short
+      last climb. Do not linger on a second travelogue.
     locator: domain/anvernish/book1/scenes/150-stonehollow-approach
     confidence: high
 
@@ -19,15 +20,15 @@ scores:
     value: 2
     rationale: >
       Physical travel and increasing readiness without
-      a required combat encounter.
+      a creature encounter or combat.
     locator: domain/anvernish/book1/scenes/150-stonehollow-approach
     confidence: high
 
   - dimension: dramatic_tension
-    value: 7
+    value: 8
     rationale: >
-      Gradually increasing concern as abnormal conditions
-      become more apparent.
+      Apprehension rises through unanswered signals,
+      abandoned work, and the silent bridge.
     locator: domain/anvernish/book1/scenes/150-stonehollow-approach
     confidence: high
 
@@ -47,38 +48,35 @@ scores:
     confidence: high
 
   - dimension: character_revelation
-    value: 6
+    value: 5
     rationale: >
       Regional knowledge and professional judgment
-      reveal additional dimensions of the soldiers.
+      remain visible without a long demonstration.
     locator: domain/anvernish/book1/scenes/150-stonehollow-approach
     confidence: medium
 
   - dimension: worldbuilding
-    value: 9
+    value: 7
     rationale: >
-      Substantial opportunity to reveal distinctive
-      regional history, economics, ecology, culture,
-      and the relationship between magic and civilization.
-      Prioritize meaningful discovery over generic
-      environmental description.
+      Economical discovery of Stonehollow's mining
+      economy and hill-road practice. The road already
+      carried broader inhabited travel.
     locator: domain/anvernish/book1/scenes/150-stonehollow-approach
     confidence: high
 
   - dimension: mystery_and_intrigue
     value: 8
     rationale: >
-      Regional discoveries and increasingly abnormal
-      conditions invite questions without resolving
-      the underlying threat.
+      Tangible last-mile evidence invites questions
+      without resolving the underlying threat.
     locator: domain/anvernish/book1/scenes/150-stonehollow-approach
     confidence: high
 
   - dimension: stakes
-    value: 7
+    value: 8
     rationale: >
       The unknown condition of Stonehollow and the
-      missing brother become increasingly immediate.
+      missing brother become immediate on the last climb.
     locator: domain/anvernish/book1/scenes/150-stonehollow-approach
     confidence: high
 
@@ -86,23 +84,23 @@ scores:
     value: 3
     rationale: >
       Established camaraderie remains present but
-      gradually yields to professional concern.
+      quickly yields to professional concern.
     locator: domain/anvernish/book1/scenes/150-stonehollow-approach
     confidence: medium
 
   - dimension: narrative_progression
-    value: 7
+    value: 8
     rationale: >
-      Advance the party to Stonehollow while developing
-      the regional and narrative context of the mission.
+      Advance the party to Stonehollow without repeating
+      the road's wildlife and fellowship work.
     locator: domain/anvernish/book1/scenes/150-stonehollow-approach
     confidence: high
 
   - dimension: wonder_and_awe
-    value: 6
+    value: 4
     rationale: >
-      Reveal intriguing and distinctive aspects of
-      Avernesh without requiring spectacular magic.
+      Distinctive local practice, especially the irons,
+      without a creature spectacle.
     locator: domain/anvernish/book1/scenes/150-stonehollow-approach
     confidence: medium
 
@@ -116,10 +114,10 @@ scores:
     confidence: high
 
   - dimension: discovery
-    value: 9
+    value: 7
     rationale: >
-      The reader learns meaningful things about the
-      region, its history, inhabitants, environment,
-      and emerging disturbances.
+      The reader learns how Stonehollow works and sees
+      that ordinary working life on the last road has
+      stopped.
     locator: domain/anvernish/book1/scenes/150-stonehollow-approach
     confidence: high

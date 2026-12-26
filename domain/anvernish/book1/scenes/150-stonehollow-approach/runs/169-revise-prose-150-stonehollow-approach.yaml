@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/169-revise-prose-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  - domain/anvernish/book1/scenes/150-stonehollow-approach/prose/revisions/prose-v3
+outputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach/prose/prose
+prompt: >-
+  Author approved the compressed approach revision at 962 words and asked not
+  to compress further. Candidate prose-v3 was promoted. Previous canonical body
+  was archived as prose-v4. Canonical hash is
+  413750358b5130ee6ce343bc096afa88de3ae5d42e0632079c8d5143bc0e4a76.
+  The author then approved the promoted prose. No other creative changes were
+  introduced.
+next_action: Complete observation approval and downstream reconciliation.

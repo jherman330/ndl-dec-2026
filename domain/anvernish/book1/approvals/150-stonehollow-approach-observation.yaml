@@ -2,12 +2,12 @@ id: domain/anvernish/book1/approvals/150-stonehollow-approach-observation
 type: approval
 work: domain/anvernish/book1/work
 reviewer: author
-decided_at: '2026-12-26T17:29:35+00:00'
+decided_at: '2026-12-26T17:45:36+00:00'
 decision: approved
 artifact_ids:
 - domain/anvernish/book1/observations/150-stonehollow-approach
 - domain/anvernish/book1/worldstate/150-stonehollow-approach
 hashes:
-  prose: 5408a3d28a85f171fd9a7b5cd84bc428b710764554fbc90eaf83eb12f1227a67
-  observation: d8ef51a569cce1983a31d6a84e69919777ecec42d602661ca1340786b7dab276
+  prose: 413750358b5130ee6ce343bc096afa88de3ae5d42e0632079c8d5143bc0e4a76
+  observation: 2423d3eefa055df56cc2a4dba7acf21d25eb46204759bf452d10353b91c1c589
 notes: Observation approved for domain/anvernish/book1/scenes/150-stonehollow-approach. Derived worldstate follows this observation and was not approved independently.

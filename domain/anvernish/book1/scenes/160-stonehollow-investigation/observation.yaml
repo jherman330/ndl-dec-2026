@@ -10,7 +10,7 @@ prior_state:
   authoritative: true
   initial_baseline: approved
   complete: true
-  include_draft: true
+  include_draft: false
   as_of: domain/anvernish/book1/scenes/150-stonehollow-approach
 events:
 - id: enter-stonehollow
@@ -99,7 +99,7 @@ worldstate_changes:
   subject: domain/anvernish/world/bios/kimmi
   dimension: duty
   key: outpost
-  before: Kimmi and the party have reached the Stonehollow bridge after finding further signs of flight and disturbance on the road. They still do not know that children are trapped, and they have not yet learned what happened inside the settlement.
+  before: Kimmi and the party have reached the Stonehollow bridge after unanswered irons, an empty unhitched wagon, and shod horse prints headed downhill. They still do not know that children are trapped, and they have not yet learned what happened inside the settlement.
   fact: The party now knows that creatures drove people into the mine, that Renn took children to the old tally room, and that Kimmi has ordered a rescue to the tally room and straight back. The underground encounter has begun.
   effect: change
   duration: immediate
@@ -314,6 +314,6 @@ enrichment:
     true_in: book-present
   character_information: []
   proposed_canon: []
-notes: Approved observation of the approved Stonehollow investigation page. Prior approach state is authoritative. The party learns children are trapped and enters the mine. Renn is identified as the missing miner. Journey placement reinforces existing command. Accepted enrichment is preserved.
+notes: Observation of the approved Stonehollow investigation page, refreshed after the compressed approach observation. Prior approach state is authoritative. Investigation prose was not changed. The party learns children are trapped and enters the mine. Renn is identified as the missing miner. Accepted enrichment is preserved.
 freshness: current
-revision: 1
+revision: 2

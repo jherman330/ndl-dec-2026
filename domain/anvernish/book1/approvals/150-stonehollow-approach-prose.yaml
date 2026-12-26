@@ -2,10 +2,10 @@ id: domain/anvernish/book1/approvals/150-stonehollow-approach-prose
 type: approval
 work: domain/anvernish/book1/work
 reviewer: author
-decided_at: '2026-12-26T03:16:21+00:00'
+decided_at: '2026-12-26T17:44:41+00:00'
 decision: approved
 artifact_ids:
 - domain/anvernish/book1/scenes/150-stonehollow-approach
 hashes:
-  prose: 5408a3d28a85f171fd9a7b5cd84bc428b710764554fbc90eaf83eb12f1227a67
+  prose: 413750358b5130ee6ce343bc096afa88de3ae5d42e0632079c8d5143bc0e4a76
 notes: Prose approved for domain/anvernish/book1/scenes/150-stonehollow-approach. Scene-card status is unchanged.

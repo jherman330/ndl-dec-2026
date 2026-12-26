@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/runs/166-specify-scene-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+  - domain/anvernish/book1/scenes/145-youth-flashback
+  - domain/anvernish/book1/scenes/160-stonehollow-investigation
+outputs:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+  - domain/anvernish/book1/heatmaps/150-stonehollow-approach
+prompt: >-
+  Author asked to compress the Stonehollow approach after the road already
+  established fellowship, fleeing wildlife, and apprehension. Updated literary
+  intent, reader learning, reader wonder states, author requirements, prescribed
+  heatmap, and the Act 1 approach note. The scene still returns from the shared
+  apple, keeps mining-road worldbuilding, and ends at the bridge. Canonical
+  prose was not changed in this pass.
+next_action: Capture revised beats, then revise prose as a candidate. Do not promote until the author asks.
