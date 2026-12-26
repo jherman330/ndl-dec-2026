@@ -13,7 +13,11 @@ scores:
     confidence: high
   - dimension: action_intensity
     value: 10
-    rationale: Overwhelming physical encounter.
+    rationale: >
+      Overwhelming physical encounter. Keep the fight visually
+      intelligible. Feline movement, soldier positions, and the
+      canopy reversal should be readable without exhaustive
+      choreography.
     locator: domain/anvernish/book1/scenes/190-panther-encounter
     confidence: high
   - dimension: dramatic_tension

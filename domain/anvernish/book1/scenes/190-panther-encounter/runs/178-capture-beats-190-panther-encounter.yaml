@@ -1,0 +1,17 @@
+id: domain/anvernish/book1/runs/178-capture-beats-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: capture-beats
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+outputs:
+  - domain/anvernish/book1/beats/190-panther-encounter
+prompt: >-
+  Author asked to support cinematic feline combat without overprescribing
+  attacks. Beats now ask for feline ambush, Brenna's competence, a thirty-foot
+  canopy climb and concealment, and flexible connecting choreography. Required
+  outcomes remain: ambush, shield loss, Brenna's death, mortal wound to Kimmi,
+  desperate kill, recognition, Sylvan, and the unresolved scream.
+next_action: Refresh context selection if stale, then revise prose as a candidate. Do not promote until the author asks.

@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/runs/179-revise-prose-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: revise-prose
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/prose
+  - references/literary/combat/general-combat
+  - references/literary/combat/feline-predator
+outputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter/prose/revisions/prose-v16
+prompt: >-
+  Author asked for a cinematic combat enhancement of the panther encounter.
+  Baseline was canonical prose, 4257 words, hash
+  b78aa7ba85524c6714d75d9002397831defb60ba4f09e568e5f49fba1489c907.
+  Intervention was substantial revision of the battle passages, with the
+  morning approach and the emotional and magical aftermath preserved.
+  Candidate prose-v16 was stored. Canonical prose was not replaced.
+  Promotion was not authorized.
+next_action: Wait for author review of prose-v16. Do not promote until the author names a version.

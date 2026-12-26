@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/runs/177-specify-scene-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/scenes/185-elderwood-hunt
+  - references/literary/combat/general-combat
+  - references/literary/combat/feline-predator
+outputs:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+  - domain/anvernish/book1/heatmaps/190-panther-encounter
+prompt: >-
+  Author asked for a cinematic combat enhancement of the panther encounter.
+  Updated literary intent, reader learning, author requirements, prescribed
+  heatmap action rationale, and the Act 1 panther note. Canopy concealment is
+  now about thirty feet. Required deaths, injuries, magical intervention, and
+  the emotional aftermath stay. Connecting choreography is flexible. Canonical
+  prose was not changed in this pass.
+next_action: Capture revised beats, then revise prose as a candidate. Do not promote until the author asks.

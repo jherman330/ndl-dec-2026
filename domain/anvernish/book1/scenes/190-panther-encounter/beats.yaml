@@ -23,7 +23,7 @@ beats:
     beat_type: other
     beat_type_label: ambush
     action: >-
-      Panther bursts from cover at Kaelin. He twists with extraordinary timing, avoiding the brunt but is struck and thrown. Kimmi is shocked.
+      Panther bursts from cover at Kaelin. He twists with extraordinary timing, avoiding the brunt but is struck and thrown. Kimmi is shocked. Make the first attack a feline ambush of speed and mass. Connecting choreography is flexible.
     flexibility: required
   - id: domain/anvernish/book1/beats/190-panther-encounter#4
     order: 4
@@ -37,14 +37,14 @@ beats:
     beat_type: other
     beat_type_label: counterattack and loss
     action: >-
-      Kaelin returns to combat and wounds the animal. Brenna is fatally raked; her death is unmistakable. Maintain competent teamwork and clear positions.
+      Kaelin returns to combat and wounds the animal. Brenna is fatally raked; her death is unmistakable. Maintain competent teamwork and clear positions. Keep Brenna's competence and dignity. Do not prescribe individual blows.
     flexibility: required
   - id: domain/anvernish/book1/beats/190-panther-encounter#6
     order: 6
     beat_type: other
     beat_type_label: vertical reversal
     action: >-
-      Panther climbs the established tree and vanishes into foliage about twenty feet above. Survivors search for it in dread.
+      Panther climbs the established tree and vanishes into foliage about thirty feet above. Make the climb physically feline. Survivors search for it in dread. The concealment and later descent are required; the exact path is flexible.
     flexibility: required
   - id: domain/anvernish/book1/beats/190-panther-encounter#7
     order: 7
@@ -58,7 +58,7 @@ beats:
     beat_type: other
     beat_type_label: desperate victory
     action: >-
-      Kaelin attacks in rage, suffering severe abdominal lacerations if not already sustained. Surviving soldiers contribute decisively with spears; the panther dies. Kaelin remains conscious.
+      Kaelin attacks in rage, suffering severe abdominal lacerations if not already sustained. Surviving soldiers contribute decisively with spears; the panther dies. Kaelin remains conscious. Preserve the contrast between his earlier precision and this desperate close. Connecting choreography is flexible.
     flexibility: required
   - id: domain/anvernish/book1/beats/190-panther-encounter#9
     order: 9
