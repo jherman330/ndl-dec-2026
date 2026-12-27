@@ -13,7 +13,7 @@ Draft for review. This file is the source of truth for places in Avernesh. Raw t
 
 This file holds geography. Character journeys, scene order, reader knowledge, and writing instructions live elsewhere. Magic is specified in `domain/anvernish/world/magic-system.md`. The world file is `domain/anvernish/world/world.md`.
 
-The working map stands as of 21 December 2026. Geography is sufficiently complete for narrative development. Travel times are approximate. Climates and population sizes stay open. Borders, exact travel paths, and distances beyond the standing approximate times stay open. The lower cave is named the Underhollow.
+The working map stands as of 21 December 2026. Geography is sufficiently complete for narrative development. Travel times are approximate. Climates and population sizes remain open except where established in approved settlement profiles. Borders, exact travel paths, and distances beyond the standing approximate times stay open. The lower cave is named the Underhollow.
 
 ## Clear up
 
@@ -105,6 +105,8 @@ Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains are su
 Other continents, kingdoms, and civilizations are undefined.
 
 ## 4. Highmere
+
+Approximately 50,000 inhabitants. See `domain/anvernish/world/highmere.md` for approved districts, establishments, gates and infrastructure.
 
 Highmere is the capital and principal economic center of Valdren and the city of the watch. The Silverrun passes through the city. The watch gathers at a tavern in it. Kimmi does not own that tavern. The troops are hers. She is a captain. She reports to a superior officer. That superior is the local leader.
 
