@@ -216,3 +216,8 @@ True, and not common knowledge:
 ## 19. Unresolved Decisions
 
 Place habitats and the map are listed in `domain/anvernish/world/geography.md`. Factions, leaders, and strengths are listed in `domain/anvernish/world/politics.md`. How the failing cage disturbs the weave. Whether Fortune, Force, and Continuity are dimensions. How common magic is. Government, economy, culture, and religion. The distance weaver's people, and when she joins the party. Whether Aurex, Vael, and Solis share one mind. Borders and climates.
+
+
+## Government of Valdren
+
+Valdren is a generally prosperous hereditary monarchy approximately 680 years old, ruled by King Edric Valemont and Queen Isolde from Highmere, with a mixed appointed and elected royal council. Its substantial middle class, established courts, broad property ownership, regional autonomy and active trade support a functioning kingdom. Frontier dissatisfaction centers on insufficient return of tax revenue and military protection. The Royal Guard, Royal Watch, Royal Army and regional forces have distinct responsibilities. The Windborne remain independent allies and the Veiled Accord remains distinct. See `domain/anvernish/world/valdren-government.md` for the approved royal family, council, institutions and diplomatic relationships.
