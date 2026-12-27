@@ -1,0 +1,22 @@
+# The Veiled Accord
+
+Author-approved and locked 26 December 2026.
+
+An ancient order of approximately 200 members, distinct from Valdren's Watch, headquartered in Timberfall with principal training grounds there. Its historic mandate of monitoring multi-weavers, sometimes helping and sometimes hindering them, and distrust of their potential danger remain intact. It also has substantial frontier defense responsibilities and frequently fights Varkesh. Generations of combat have given it the most extensive practical knowledge of Varkesh behavior in Valdren. Members include archers, scouts, swordsmen, trackers, scholars and magical specialists; not all are weavers.
+
+## Leadership and notable people
+
+- **Commander Theron Ashvale (57)** — leader. Veteran of decades of frontier warfare, patient, pragmatic and increasingly frustrated by Highmere's insufficient aid. Not necessarily hostile to the crown; tired of requesting soldiers and receiving condolences.
+- **Maera Thornwick (46)** — second-in-command. Exceptional tactician responsible for deployments, defenses and keeping an undermanned organization functioning.
+- **Corvin Blackbough (51)** — Master of Scouts. Perhaps the foremost human authority on Varkesh behavior, interpreting calls, tracks and gathering patterns.
+- **Elara Fenwood (39)** — Master of Archers. Accomplished bowyer and deadly archer, demanding instructor intolerant of arrogance.
+- **Berric Stonehand (48)** — Master of Arms. Broad, scarred former heavy infantryman, surprisingly gentle outside training. Oversees weapons and martial instruction.
+- **Ilyan Vaelthorn (age open)** — elven emissary. Reserved diplomat and accomplished woodland scout representing elven interests, with a longstanding friendship with the Accord. Formal membership remains open.
+- **Sera Whitethorn (42)** — Keeper of Records. Maintains historical accounts, magical knowledge, Varkesh intelligence and records of lost expeditions.
+- **Darian Moss (34)** — patrol captain. Aggressive and effective; favors destroying Varkesh dens rather than continually defending against raids.
+- **Lysa Redfern (27)** — field healer. Single-dimensional Vitality weaver experienced in treating severe battlefield injuries; exact healing capabilities subject to established magic rules.
+- **Tavin Reed (22)** — junior scout. Gifted tracker, enthusiastic and occasionally overconfident; has never experienced a major Varkesh gathering.
+- **Nysera** — established specialist operative, Distance weaver, archer and expert in stealth, reconnaissance, infiltration and precision. Her existing biography governs her details; exact rank remains open.
+
+## Open development
+Formal hierarchy beyond the named roles, recruitment, funding, legal relationship with the Watch and crown, distribution of members, and how the order balances its ancient mandate with frontier defense remain open. Expand later as needed. No prose changes or new mandatory Book One scenes.
