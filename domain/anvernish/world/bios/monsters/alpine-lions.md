@@ -138,3 +138,6 @@ She and Tharion are equals.
 
 ## Sanctum relationship — approved 27 December 2026
 Alpine lions have a longstanding friendship with inhabitants of the Sanctum of Embers, predating the catastrophe. They visit freely, including outdoor courtyards suitable for landing. They remain independent and are not domesticated, mounts or servants. See `domain/anvernish/world/sanctum-of-embers.md`. Existing cage geography requires later reconciliation; exact communication mode remains open.
+
+## Behavior and ecology — approved 27 December 2026
+Griffon-like bearing: fierce, alert, rapid birdlike head movements, active scanning eyes, extraordinary eyesight, stillness alternating with explosive movement. Soar for hours on mountain thermals with little flapping. Apex aerial predators, agile and precise rather than lumbering winged cats. Loosely guard Sanctum and surrounding mountains through territorial interest and longstanding friendship, not command or formal duty. Hunt independently and may enjoy the challenge of elusive prey. Signature prey are craghoppers; also hunt stonehorns, snowback elk, boulder marmots and ridge runners. See world/ashen-peaks-ecology.md. No new conscious weaving, transport role or obligation to fight Nhaleth.
