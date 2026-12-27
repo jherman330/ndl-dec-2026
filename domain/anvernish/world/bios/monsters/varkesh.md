@@ -10,122 +10,73 @@ status: draft
 
 # Varkesh
 
-Draft for review. This file is the working bio for the Varkesh as a kind. Raw talk stays in `domain/anvernish/raw/raw-monsters.md`. Where raw disagrees with this file, this file stands until a clearance item is decided.
-
-This is a species bio. It does not invent a named individual pack.
-
-## Clear up
-
-Items to decide, disambiguate, or give more attention. Answer by number.
-
-1. **Name.** The raw block names them Varkesh. Confirm the spelling.
-
-2. **Appearance.** The text uses hyenas as a behavioral model and says they can move upright or drop onto all fours. The image shows spotted hyena-like bodies, manes, and a pack in a cave. Confirm the look.
-
-3. **Weapons and gear.** The image shows spears and simple straps or armor. The text does not mention weapons. Do Varkesh use spears?
-
-4. **The horned beast.** The image includes a large horned animal. The text does not. Is that prey, a mount, or unrelated?
-
-5. **Book One.** The raw block makes them a recurring series species. Do they appear in Book One, and if so, where?
-
-6. **Territory.** Locked 21 December 2026. They rove in bands and raid various parts. Book One does not go after their homeland.
-
-7. **Culture.** They have a rudimentary culture. What does that include: packs, leaders, calls, dens, trade, or something else?
-
-8. **Magic.** The raw block gives them no weaving. Confirm they are not weavers.
-
-9. **The Kaelin fight.** The raw combat example uses Kaelen and Kimmi. The locked names are Kaelin and Kimmi. That example is design guidance and stays in raw. Confirm no Book One Varkesh fight is locked yet.
-
-10. **Flight.** The lock is that life flees because the demon is breaking free. The raw block says the demon's influence disrupts Varkesh territories and pushes larger numbers toward settlements. Confirm Varkesh are part of that flight, and that they remain independent of the demon.
+Species bio enriched through author discussion on 26 December 2026. Raw material remains in `domain/anvernish/raw/raw-monsters.md`. This describes the species, not a named individual or pack.
 
 ## 1. Identity
 
-The Varkesh are a species of Avernesh. They are a persistent ecological threat. They do not conquer the land or destroy civilization. Civilization has never successfully eliminated them.
-
-Hyenas are the behavioral model.
-
-They are cunning, persistent, opportunistic, intelligent, fast, physically dangerous, self-preserving, and adaptable.
+Nine-foot hyena-like humanoids with thick spotted hides, powerful limbs and jaws. They walk upright and can drop onto all fours to lope, track and pursue prey. Cunning, adaptable hunters with sophisticated practical and tactical intelligence. They learn from encounters and recognize human defenses and weaknesses.
 
 ## 2. Place
 
-Every frontier settlement knows about Varkesh. They rove in bands and raid various parts. Book One does not go after their homeland.
+Preferred habitats are wooded foothills, hills, lower mountain slopes and dense forests at low to medium altitude. Dens occupy caves, dense woodland, ruins or abandoned buildings. Bands can range over considerable distances to hunt and raid. Their warm hides allow solitary survival near freezing; packs survive substantially colder conditions by huddling together. Exact territories and named dens remain open.
 
-Farmers build stronger fences because of them. Caravans hire additional guards. Children are warned against wandering into the woods. Experienced travelers recognize their distinctive calls.
-
-They are part of the reason the wilderness of Avernesh has never been fully domesticated.
-
-Their homeland is not sought in Book One.
+Every frontier settlement knows the Varkesh. Farmers strengthen fences, caravans hire guards, children are warned against wandering, and experienced travelers recognize their calls. Book One does not seek their homeland.
 
 ## 3. History
 
-They have existed for centuries, possibly millennia.
+A longstanding threat for centuries, possibly millennia. Humanity has never eliminated them. Rapid reproduction, dispersed dens and fluid leadership make military victories temporary. A village may drive off a pack and encounter another within months.
 
-A village may drive off a pack and find them back three months later.
+The demon's growing influence disrupts their territories and pushes larger numbers toward settlements without making them stronger. They remain independent of the demon.
 
-The demon's growing influence disrupts their established territories and pushes larger numbers toward human settlements. That increases the danger without making the Varkesh stronger.
+Historical development directions accepted in principle; names, dates, locations and outcomes remain to be developed:
+- A great Varkesh war in which an exceptional leader united thousands, threatening a kingdom.
+- A human military campaign against foothill dens that failed to eradicate the regional population.
+- A lost human fortress occupied by a Varkesh clan.
+- A celebrated defensive victory that influenced Watch and military doctrine.
 
-They are independent of the demon. They are not the darkness threatening Avernesh. They are one of the reasons Avernesh has always been dangerous.
+## 4. Character and society
 
-## 4. Character
+A small den contains a few adult males, several adult females and roughly 12–15 young. Litters typically contain three to five. Many die young; forty years is considered old.
 
-They assess opponents, recognize weakness, and learn from previous encounters.
+Dens combine and separate as leaders rise and fall. Large clans or gatherings can exceed 300 individuals, including noncombatants. A clan leader typically directs five to ten den leaders, with additional subordinate ranks not yet defined. Leadership depends on strength; weak individuals do not lead.
 
-They prey on livestock, isolated travelers, wounded creatures, and poorly defended settlements.
-
-They communicate, coordinate, and have a rudimentary culture.
-
-They retreat when confronted with superior force. They do not die needlessly.
-
-They adjust to human settlement and changing country.
-
-They do not fight fair or predictably. Courage in the conventional sense is not their strength. Intelligence is.
+Their animalistic spoken language includes hyena-like whoops and chatter. They have no written language or manufacturing industry. They use scavenged weapons and crude pieces of armor rather than crafting their own. They subsist through hunting, scavenging and raiding.
 
 ## 5. Relationships
 
-Frontier settlements, farmers, caravans, and travelers know them as a lasting danger.
+Varkesh are humanity's most common organized nonhuman foe. Relations are persistently hostile: no trade or peaceful coexistence; they kill and pillage, raid outposts and small towns, and prey on livestock, isolated travelers and vulnerable settlements. The Watch and military regularly fight them.
 
-They are independent of the demon.
+Their presence shapes fortified settlements, frontier garrisons, caravan escorts, trade routes and the security of mining and logging operations. Valuable land near dens may remain sparsely settled. Abandoned human sites may become dens. The loss of a dominant leader can fracture a gathering without eliminating its constituent dens.
 
-Their relation to Sylvan, the Elderwood, and other fleeing creatures is open.
+Their relation to Sylvan and other creatures remains open.
 
 ## 6. Capabilities
 
-They can move upright or drop onto all fours for bursts of speed.
+Physically stronger than an average human, mobile over long distances, skilled at tracking and hunting. They coordinate ambushes and attacks, exploit vulnerable opponents and learn from previous fights.
 
-An individual is stronger than an average human.
-
-They hunt in coordination. They learn from a fight. A retreat may be a change of method rather than an end of the hunt.
-
-Distinctive calls are known to experienced travelers.
+They possess limited magical collective awareness. Pack members sense impressions of one another's thoughts, intentions, danger and direction rather than unrestricted telepathy. Larger gatherings strengthen and enrich shared awareness but become harder for leaders to direct. A pack may coordinate without audible communication. Shared panic can contribute to collective retreat. The exact range, mechanism and relationship to weaving remain open.
 
 ## 7. Limitations
 
-An individual is not overwhelmingly powerful.
+They rarely seek an evenly matched fight and can buckle against superior forces. They retreat rather than die needlessly; retreat can also be a change of method. An individual is dangerous but not overwhelmingly powerful. Even major gatherings are not an existential threat to Avernesh as a whole.
 
-They are not an existential threat to Avernesh.
-
-Driving them away rarely solves the problem for good.
-
-They have no interest in dying needlessly.
+They lack manufacturing and sophisticated permanent infrastructure. Their fluid hierarchy limits sustained centralized organization.
 
 ## 8. Knowledge and belief
 
-Frontier people know the Varkesh as a fact of the country.
-
-What the Varkesh understand of humans, weavers, and the demon is open.
+Frontier people recognize their tracks, calls and hunting behavior. Varkesh understand terrain, deception, hierarchy, human weapons and defenses. Their beliefs, understanding of weavers and knowledge of the demon remain open.
 
 ## 9. Constraints
 
-- The Varkesh are a species, not a one-book monster.
-- They are a persistent ecological threat. They do not conquer Avernesh.
+- Recurring species, not a one-book monster.
+- Persistent hostile relationship with humanity; no trade.
+- Limited collective magic, not unrestricted mind reading.
+- Larger gatherings improve shared awareness but complicate leadership.
+- Independent of the demon; its influence can displace them.
 - Civilization has never eliminated them.
-- They are independent of the demon.
-- They rove in bands and raid various parts.
-- Book One does not go after their homeland.
-- The demon's influence can push more of them toward settlements.
-- They retreat when the force against them is superior.
-- They learn from previous encounters.
+- Book One does not seek their homeland.
+- No independent weapon or armor manufacture.
 
 ## 10. Open
 
-Appearance details. Weapons. Culture. Whether they appear in Book One. Whether they weave. What they know of the demon. The horned beast in the image.
+Named dens, exact territory and seasonal movements; named wars and historical chronology; subordinate ranks; specific scavenged weapon types; the horned animal in the earlier reference image; exact magical mechanism, range and weaving relationship; further Book One appearances beyond the existing childhood raid. No additional fight or historical scene is authorized by this bio.
