@@ -139,3 +139,5 @@ After the centuries he is a tormented shell of himself who has been in hell. Whe
 ## 10. Open
 
 Eye color. Age. Origins. Leadership. Personality. Motive. The fuller shape of the bond with Sylvan. Which dimensions he held. What else he was studying when he opened the rift.
+
+Chronology lock (27 December 2026): Aldemar's historical catastrophe and Nhaleth's imprisonment occurred approximately 350 years before Book One. His survival in captivity remains governed by existing canon; exact age and chronology within the catastrophe remain open.
