@@ -36,7 +36,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 10. **Kaelin and Kimmi.** The raw block says Kaelen. The locked names are Kaelin and Kimmi.
 
-11. **Sylvan's friendships.** Confirm Sylvan has Alpine Lion friends, and that she does not command them.
+11. **Sylvan's friendships.** Confirmed 27 December 2026: Sylvan has Alpine Lion friends and does not command them.
 
 12. **Neutrality.** Confirm they sense the demon and stay out unless their territory or survival is threatened.
 
@@ -70,7 +70,7 @@ They are dangerous when provoked.
 
 ## 5. Relationships
 
-Sylvan, if the friendship is confirmed, is a friend and equal. She does not command them. They are not servants, familiars, or mounts.
+Sylvan is a friend and equal. She does not command them. They are not servants, familiars, or mounts.
 
 They sense the demon's disturbance. They are reluctant to intervene.
 
@@ -135,3 +135,6 @@ She wants to keep the bond, protect their homeland, and understand the mountain 
 If the Book One meeting is confirmed: she senses something unusual in Kaelin and Kimmi without necessarily understanding it. She shares what she has sensed of the disturbance. She remains reluctant to join the fight.
 
 She and Tharion are equals.
+
+## Sanctum relationship — approved 27 December 2026
+Alpine lions have a longstanding friendship with inhabitants of the Sanctum of Embers, predating the catastrophe. They visit freely, including outdoor courtyards suitable for landing. They remain independent and are not domesticated, mounts or servants. See `domain/anvernish/world/sanctum-of-embers.md`. Existing cage geography requires later reconciliation; exact communication mode remains open.
