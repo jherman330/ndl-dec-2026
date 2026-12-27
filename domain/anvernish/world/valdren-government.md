@@ -54,3 +54,38 @@ Diplomatic emissaries to elven kingdoms including overseas civilizations, and re
 Prosperity is unevenly protected. Highmere benefits from Stonehollow metals, Timberfall timber, Northwatch defenses and Windborne horses and cavalry. Frontier communities bear disproportionate risks from monsters, raids and wilderness and question whether tax contributions receive adequate support. Crown balances needs across the kingdom. No established civil war, succession crisis or evil king.
 
 No prose changes or mandatory Book One political scenes. Further institutional details and historical chronology remain open.
+
+
+## Expanded leadership roster — approved 27 December 2026
+
+The royal family and six council figures above remain authoritative. Additional characterization: Edric presided over decades of prosperity; Isolde often resolves disputes privately; Alaric is respected by professional soldiers; Elowen is conservative with expenditure; Mirena is fascinated by foreign cultures; Adeline is curious about forgotten history; Garran is trusted by the king; Helena is unimpressed by wealth or titles; Marcus understands the importance of the middle class; Seraphine is cautious about rediscovering multi-weaving.
+
+### Royal military leadership
+- **General Mathis Greymark (53)** — infantry commander; veteran of frontier campaigns, methodical, disciplined and protective of soldiers.
+- **General Brynn Ashford (45)** — cavalry commander; exceptional horsewoman trained with Windborne in youth, maintains close leadership ties.
+- **General Darius Flint (51)** — frontier defenses commander; oversees northern garrisons and argues for greater frontier resources.
+- **Admiral Cassian Saltmere (54)** — Royal Fleet commander; experienced seafarer responsible for coastal defense, maritime security and overseas trade protection.
+- **Colonel Hester Ironwood (43)** — military engineering commander; fortifications, bridges, siege equipment and infrastructure; works with Stonehollow engineers.
+- **Colonel Oren Marsh (48)** — Quartermaster General; logistics expert who understands the importance of food, horses, equipment and transport.
+- **Commander Veyra Sorn (41)** — military weaving commander; single-dimensional Power weaver overseeing recruitment, training and deployment of military weavers.
+
+### Royal Guard and Royal Watch
+- **Commander Roland Thorne (52)** — Royal Guard commander; personally loyal to royal family, reserved, observant and difficult to deceive.
+- **Captain Astren Hale (37)** — Crownspire Guard captain; responsible for castle security, maintains high standards.
+- **Marshal Brennar Locke (55)** — Royal Watch commander; rose from ordinary patrolman, understands policing across social classes.
+- **Captain Mara Wren (39)** — Highmere Watch captain; oversees capital patrols and investigations, intimately knows streets, merchants and criminal networks.
+- **Commander Aldric Venn (52)** — existing senior Watch officer and local Watch leader in Highmere, Kimmi's immediate superior; veteran with old leg injury, assigns Stonehollow mission and frontier patrols. Existing biography governs. Precise division of authority between Venn and Wren remains open; Wren does not supersede Venn.
+
+### Regional leadership
+Existing profiles govern Bram Keldren (Stonehollow elected Guildmaster), Captain Rusk Halden (Stonehollow local guard), Commander Theron Ashvale (Veiled Accord), Maera Thornwick (Accord deputy), High Marshal Edran Stormholt (Windborne leader) and Astrid Stormholt (Windborne cavalry commander).
+- **Commander Harlan Frost** — Northwatch garrison commander; practical, resourceful frontier veteran accustomed to insufficient soldiers.
+- **Magistrate Elspeth Fielding** — Northwatch elected civilian administrator; agricultural trade, taxation, civilian affairs and Windborne economic relationship.
+
+### Political relationships
+- Alaric and Elowen: military spending versus fiscal responsibility.
+- Flint and Blackwood: frontier protection versus kingdom-wide priorities.
+- Ashford and Windborne: mutual respect and military cooperation.
+- Barrow and Ashvale: political allies seeking greater frontier assistance.
+- Adeline and Seraphine: curiosity about ancient magic versus institutional caution.
+
+Royal Fleet and military weaving command are established institutions; detailed size, organization, bases and reporting lines remain open. No new mandatory scenes or changes to existing prose.
