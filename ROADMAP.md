@@ -2,6 +2,25 @@
 
 This is a living list of priorities and potential enhancements, not blanket authorization to implement them. Work orders define actionable implementation scope. Evaluate deferred items before adding architecture.
 
+## Report-informed literary skill refinement — candidate backlog (27 December 2026)
+
+Book One near-term objectives: enrich Avernesh sufficiently to support independent, historically and economically meaningful locations (Mithral Hall as a benchmark, not a setting to copy); rescope Book One; rebuild a coherent narrative spine; address recurring mechanical authoring issues. This entry covers the fourth objective. Use the Act I critique in [reader feedback](domain/anvernish/book1/feedback/act-1-inkshift-2026-12-26.md), independent evaluations and eventual human reader feedback as evidence. Verify findings against current prose.
+
+Candidate skill dimensions (not a mandatory implementation checklist):
+
+| Dimension | Responsibility |
+|---|---|
+| Tactical clarity | Spatially understandable, visceral, cinematic combat; clear action and consequence without tedious choreography. |
+| POV integrity | Intentional perspective, transitions and appropriate character knowledge. |
+| Prose craftsmanship | Repetitive constructions, awkward phrasing, unnecessary interpretive summaries; preserve distinctive voice and rhythm. |
+| Emotional delivery | Convey emotion through action, dialogue and physical reactions; avoid unnecessary explanation without banning interiority. |
+| Narrative economy | Detect redundant passages, repeated demonstrations and scenes that overstay their purpose; preserve worthwhile texture. |
+| Continuity and causality | Verify timing, physical state, motivation, decisions and consequences against prose and NDL. |
+| Magical clarity | Make magical action, effect, limits and cost intelligible without excessive exposition or premature revelations. |
+| Character agency | Meaningful choices and initiative rather than merely experiencing prescribed events. |
+
+Inventory existing literary skills first; extend or consolidate where appropriate rather than automatically creating eight skills. Prioritize only evidence-backed improvements with meaningful reader benefit. Skills should exercise literary judgment, distinguish intentional technique from defects, and permit no-change findings. Avoid rigid quotas, blanket bans, mandatory journey advancement or formulaic scene construction. Prefer lightweight generation guidance and independent evaluation followed by bounded revision; preserve successful prose, humor, emotional payoff and authorial intent. Use existing revision and approval lifecycle. Pilot on representative passages and compare before/after for improvements and regressions. No new infrastructure or implementation authorized by this roadmap entry; not all dimensions need separate skills or immediate work. Coordinate with higher-altitude developmental editing and independent literary review entries. Keep the focus on completing Book One.
+
 ## Act I reader-ready editorial refinement — P0, highest immediate priority
 
 Objective: prepare the assembled Act I manuscript for independent fantasy readers. Use the manuscript-wide developmental review as an evidence-backed backlog for a collaborative author/editor planning session, NOT a work order to hand off wholesale to the novelist. Review findings with the author, verify against current canonical prose and NDL, agree on scope and priorities, then authorize small revisions through NDL-004. No automatic regeneration, promotion, approval, new canon, or engineering changes. Preserve existing strong prose and the Act I climax.
