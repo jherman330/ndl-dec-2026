@@ -188,7 +188,13 @@ Crag Giants live in the mountains. Giants remain monsters, not a nation. The fam
 
 The Sanctum of Embers is old ground Sylvan knows. It is not the grotto.
 
-The Sanctum lives in the Ashen Peaks. The entrance is dilapidated and overgrown. Power is in that ground. Aurex, Vael, and Solis wake there. A temple here used to worship the dragon. People do not worship it anymore.
+The Sanctum lives in the Ashen Peaks. The entrance is dilapidated and overgrown. Power is in that ground. Aurex, Vael, and Solis wake there. The Sanctum was founded to honor what its inhabitants believed was a dragon god. That belief has largely faded into folklore, rumor and speculation.
+
+Historically the Sanctum was a thriving, extensive mountain complex, aloof from common life. Its permanent community consisted primarily of Power weavers, with some multi-weavers. It became a center for training multi-weavers and advanced magical study across dimensions. Its halls and chambers held magical wonders, persistent weaves and experiments.
+
+Approximately two centuries ago Nhaleth attacked the Sanctum directly, killing many inhabitants. Survivors participated in the demon's imprisonment and suffered further losses. The diminished community subsequently withdrew from common life. Today the complex is old, dusty and largely abandoned, with only a remnant community potentially remaining. Exact population, surviving custodians, layout, specific wonders, and Aldemar's training history remain open.
+
+The Sanctum should retain physical evidence of its former grandeur and magical scholarship, including ancient multidimensional constructions. See the narrative idea `domain/anvernish/raw/narrative-ideas/sanctum-ancient-weave-discovery.md` for Kaelin's encounter.
 
 The 20 December draft also gives ancient constructs, chambers, and trials, and the three lizards as guardians.
 
