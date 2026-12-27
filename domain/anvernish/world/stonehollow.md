@@ -5,6 +5,8 @@ Author-approved settlement development, 26 December 2026. Working worldbuilding;
 ## Settlement and economy
 Prosperous, hardworking, rough-edged frontier mining community. Working population estimate 1,800–2,500, subject to reconciliation with existing outpost depiction. The elected mining Guildmaster acts as mayor. Mining is dangerous, respected and generally well paid; successful workers can support comfortable homes and families. Gold, iron ore, refined metals and tobacco are principal products. Heavy stone walls, reinforced gates, watchtowers, substantial stone and timber housing, running water, drainage and communal bathhouses. Guild-funded guards and a Watch presence, with exact jurisdiction and staffing to reconcile. The guild supports injured workers and bereaved families.
 
+Timberfall supplies seasoned timber, beams, charcoal and finished wooden goods in exchange for Stonehollow's iron, tools, weapons and armor.
+
 ## Engineering
 Iron-bound carts run on rails through mines and processing yards toward river loading facilities. Loaded carts descend under gravity with mechanical brakes; waterwheels drive geared drums and cables to return empty carts uphill. Waterwheels also power ore crushers, bellows and drainage pumps. Smelting furnaces operate throughout the day. Barges carry gold, ore and refined metal down the Silverrun to Highmere. Exact local river alignment, loading points, gradients and water supply remain open; do not assume Stonehollow itself is directly on the main river. Running water is gravity-fed or mechanically pumped, not modern pressurized infrastructure by default.
 
