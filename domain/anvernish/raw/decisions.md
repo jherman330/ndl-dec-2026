@@ -374,6 +374,24 @@ Aldemar remains haunted by the lives taken through him before his imprisonment. 
 Nhaleth's threat grows chiefly through the removal of the cage's restraints. The devastation of a town shown through its aftermath, and using Kaelin's desirability as a replacement host to lure Nhaleth to the original prison, are proposals for mapping, not locked scene assignments or tactics. See the existing Nhaleth arc.
 
 
+## 27 December 2026 — Central narrative purpose of Book One (locked)
+
+Author-approved central story and thematic throughline: **Discovery leads to responsibility.**
+
+Kaelin and Kimmi begin as childhood friends and capable young soldiers in a world they believe they understand. The primordial opening gives the reader an initial glimpse of a much larger reality. Their experiences progressively reveal an older, wider and more extraordinary world; their emerging magical capabilities reveal that their own place in it is larger than they had understood. Growing up means recognizing the consequences of those gifts and accepting the responsibility they carry, both to the people and world around them and to each other.
+
+**Central narrative question:** Can two childhood friends grow into the extraordinary responsibilities that their emerging powers, their expanding world, and their love for one another demand of them?
+
+Three intertwined journeys:
+- **The world:** familiar surroundings and ordinary duties give way to the discovery of ancient forces, wider possibilities and extraordinary threats.
+- **Themselves:** they discover their growing capabilities and mature into the responsibility that comes with possessing them. They cannot remain immature children in the face of consequential choices.
+- **Each other:** lifelong friendship and unspoken feelings deepen into a consciously chosen adult bond, with mutual care, commitment and responsibility for the life and love they share.
+
+As their world becomes larger, their bond becomes deeper. Discovery, wonder, adventure and love remain integral; maturity does not require Kimmi to lose her exuberance or Kaelin to become a different person, nor does it require an invented moral crisis. Their existing personalities and history remain intact. The reader should experience the realization and growth through consequential experiences and choices, not be told the theme as a lesson.
+
+This is locked book-level narrative intent, not a new fictional event, magical rule, required line of dialogue or prescribed scene formula. The existing spine, character journeys, locked events and prose remain unchanged except for the explicit thematic hinge on the draft spine. Use it to guide future spine construction and assess how the three journeys reinforce one another across Book One, without demanding that every scene advance all three or revealing author-only knowledge prematurely. Specific scene placements, milestones and execution remain open to narrative development.
+
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.
