@@ -211,7 +211,7 @@ The master's name is Aldemar.
 - There is no love triangle. Her interest in Kaelin is initially professional.
 - The lizards privately tease Kimmi about Nysera watching Kaelin.
 - She has her own life, purpose, and story before she meets Kaelin and Kimmi.
-- The only multi-weavers are Kaelin and the human inside the demon.
+- The only author-established living multi-weavers in present-day Eldara are Kaelin and the human inside the demon. Overseas prevalence is unknown.
 - The locked names are Kaelin and Kimmi.
 
 ## 10. Open
