@@ -95,4 +95,4 @@ Exact populations, language, lifespans and wider political relationships open.
 These sites establish historical layers without requiring hidden artifacts, demon connections or plot visits.
 
 ## Verdant Hollow
-Sylvan's secluded woodland sanctuary, not Yigoryl's location or the staff's resting place. Sheltered clearing beside a clear spring, immense roots, moss-covered stone, herbs, simple dry shelter and space for rest and study. Living vegetation provides privacy; no new permanent magical defenses established. Sylvan travels widely and need not reside here continuously. Exact location and use in Book One remain open.
+The vast mountain-enclosed sanctuary surrounding Yigoryl, approximately 30–40 miles in diameter, containing Sylvan's elevated garden and residence, ancient terraces and the waterfall grotto. See `domain/anvernish/world/verdant-hollow.md` for the approved design, which supersedes the former small-clearing concept. Exact map placement remains open.
