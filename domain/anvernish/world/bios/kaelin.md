@@ -161,7 +161,7 @@ He and Kimmi serve on the watch. She is a captain. In the tavern he sits with hi
 
 The ride puts them where the panther is. The panther mortally wounds Kimmi. They meet Sylvan there. Kaelin manipulates Sylvan's weave and saves Kimmi. He does not access Vitality independently. That awakens Kimmi's inner weave.
 
-After the panther the party travels a fair amount to the mountains. At the Sanctum of Embers he discovers Power. Hits land harder, then bolts. The lizards wake there.
+After the panther the party travels a fair amount to the mountains. At the Sanctum of Embers he discovers Power. Hits land harder, then bolts. His planned Power discovery occurs in the Chamber of First Threads; Aurex, Vael and Solis subsequently choose to accompany him. This is a future milestone, not an opening capability; precise scene placement remains pending. See raw/narrative-ideas/sanctum-ancient-weave-discovery.md.
 
 They fight the demon and lose.
 
