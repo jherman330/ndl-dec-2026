@@ -5,4 +5,6 @@ Author-approved 27 December 2026. Initial mountain wildlife foundation; not exha
 - Snowback elk: large shaggy elk of alpine meadows and mountain valleys.
 - Boulder marmots: 40–70 pound burrowing herbivores, colonies on rocky slopes.
 - Ridge runners: 80–120 pound flightless mountain birds, fast and agile across broken terrain.
-Alpine Lions hunt these animals from the air and use mountain thermals. Prey populations and habitat vary by altitude and season. No new magical powers established for prey. Detailed distributions and mountain geography remain open.
+- Snow leopards: relatively ordinary solitary mountain predators, adapted to cold rocky slopes; no additional magical abilities established.
+- Mountain eagles: aerial predators of the high country.
+Alpine Lions hunt the established herbivores and ridge runners from the air and use mountain thermals. Prey populations and habitat vary by altitude and season. No new magical powers established for prey. Detailed distributions remain open; see [Ashen Peaks](ashen-peaks.md) for regional geography.
