@@ -75,7 +75,7 @@ Humans are the common people. The watch, Sylvan, and the imprisoned master are h
 
 Dwarves are in the world as craft: metal, stone, the finding of flaws. They are not a second cast.
 
-Elves are optional. The wood already has Yigoryl, sprites, and treants. Elves are not the source of threadweaving.
+Elves exist; a small number of elven emissaries, craftspeople and representatives live in predominantly human Timberfall. Their wider civilization remains open. The wood already has Yigoryl, sprites, and treants. Elves are not the source of threadweaving.
 
 Giants are monsters, not a nation. A giant is a body held too big by a crude weave. The family bio is `domain/anvernish/world/bios/monsters/giants.md`. The Grub Giant bio is `domain/anvernish/world/bios/monsters/grub-giant.md`.
 
@@ -129,7 +129,7 @@ High-level only. The source of truth for factions and authority is `domain/anver
 
 The watch. Kimmi is a captain. She reports to the local leader. The troops can stay a crowd.
 
-The Veiled Accord is the ancient order that has watched multi-weavers for hundreds of years. Sometimes it helped. Sometimes it hindered. It does not trust them. One woman of the Accord weaves Distance and carries a bow. Her name is Nysera. She is on the spine. No hall has been placed on the map.
+The Veiled Accord is the ancient order that has watched multi-weavers for hundreds of years. Sometimes it helped. Sometimes it hindered. It does not trust them. One woman of the Accord weaves Distance and carries a bow. Her name is Nysera. She is on the spine. The Accord has approximately 200 members and its headquarters and principal training grounds are in Timberfall. It frequently fights Varkesh and possesses Valdren's most extensive practical knowledge of them. See `domain/anvernish/world/veiled-accord.md` and `domain/anvernish/world/timberfall.md`.
 
 A crown, a royal army, a clergy, and a Circle of Weavers are proposed. Those names and leaders are not locked.
 
