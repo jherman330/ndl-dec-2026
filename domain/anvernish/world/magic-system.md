@@ -21,7 +21,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 1. **Origin and the dragon.** `raw-magic.md` says godlike beings left divine imprints, and a Dragon Lord may have brushed Avernesh and left a residue of Power. The lock is that the dragon is so powerful it cannot yet be described, and whether it is a god is open. The locked name is the dragon. This file keeps magic intrinsic to the world and leaves the imprint story, the gods, and the Dragon Lord name open.
 
-2. **Who can be a multi-weaver.** `raw-magic.md` says multi-weavers are exceptionally rare. The 19 December magic draft said a new multidimensional weaver can still emerge. The lock is that the only multi-weavers are Kaelin and the human inside the demon. This file follows the lock.
+2. **Who can be a multi-weaver.** `raw-magic.md` says multi-weavers are exceptionally rare. The 19 December magic draft said a new multidimensional weaver can still emerge. The lock is that the only author-established living multi-weavers in present-day Eldara are Kaelin and the human inside the demon. This geographic and temporal scope supersedes the earlier worldwide restriction.
 
 3. **Weaver attributes.** `raw-magic.md` uses Strength, Control, Capability, Depth, and Breadth. The 19 December magic draft proposed Affinity, Capacity, Control, Knowledge, and Persistence. This file uses the 20 December five, because that block was written as the magic system. The earlier five stay listed here until you keep one set.
 
@@ -57,7 +57,7 @@ Magic in Avernesh is threadweaving: the perception and manipulation of magical t
 
 Magic is intrinsic to the world. A weaver does not request it from a god. People who can perceive and manipulate threads can use it.
 
-Most weavers access one dimension. A weaver who accesses more than one is a multi-weaver. The only multi-weavers are Kaelin and the human inside the demon.
+Most weavers access one dimension. A weaver who accesses more than one is a multi-weaver. The only author-established living multi-weavers in present-day Eldara are Kaelin and the human inside the demon.
 
 A practitioner can become accomplished without understanding the full cosmology.
 
@@ -198,6 +198,16 @@ Locked 21 December 2026. Kaelin does multi-weave before the demon. Whether he mu
 The mage school is killed. The Veiled Accord has watched multi-weavers for hundreds of years, sometimes helping and sometimes hindering, and does not trust them.
 
 Aldemar, the human inside the demon, is a multi-weaver. The demon's name is Nhaleth. Nhaleth learned his weaving. The hold distorts his weave.
+
+### Historical decline of multi-weaving (author direction, 26 December 2026)
+
+Approximately two centuries ago, multi-weaving was uncommon but substantially more prevalent in Eldara than today. It was a recognized, taught discipline. Aldemar stood at its pinnacle.
+
+Before imprisonment, Nhaleth hunted and killed several accomplished multi-weavers. The demon's precise motives, the victims' identities and the sequence of these events remain open. The destruction of the mage school and loss of accumulated knowledge contributed to the decline. After the catastrophe, societies associated multi-weaving with the demon; teaching and deliberate cultivation were suppressed, and the practice became largely lost and feared. Exact laws, jurisdictions, enforcement and surviving records remain open. Suppression of practice does not establish that innate potential disappeared. Whether training is necessary to awaken further affinities remains open.
+
+The Veiled Accord predates the catastrophe; its existing monitoring role and distrust remain. How its mandate changed afterward is to be developed. Sylvan remembers the earlier age firsthand. Nysera inherits the historical legacy through the Accord.
+
+Kaelin and Aldemar are the only author-established living multi-weavers in present-day Eldara. This is author knowledge, not a public identification of Aldemar as alive or Kaelin as a multi-weaver before his discovery. It is not a worldwide limit. Overseas lands may have hundreds of multi-weavers and flourishing magical traditions; their actual existence, numbers and institutions are deliberately unresolved. Eldaran knowledge of those lands remains open.
 
 ## 10. Time
 
@@ -375,7 +385,7 @@ True, and not common knowledge:
 - A thread is a raw manifestation of magic. A weave is a deliberate arrangement of threads.
 - Weave-sight is a capability, not a dimension.
 - Most weavers access one dimension.
-- The only multi-weavers are Kaelin and the human inside the demon.
+- The only author-established living multi-weavers in present-day Eldara are Kaelin and the human inside the demon.
 - A multi-weaver is not inherently superior to a one-dimension weaver.
 - Sylvan accesses Nature only. She is super powerful. She is not a god.
 - Nature is life. Sylvan can heal because Nature is life.
