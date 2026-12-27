@@ -81,7 +81,7 @@ Locked 21 December 2026 from the 20 December geography draft. The Sanctum of Emb
 | River settlement | Stoneford | On the Silverrun |
 | Forest-edge settlement | Timberfall | Near the outer Elderwood |
 | Military outpost | Northwatch | Northern frontier |
-| Mining settlement | Ironreach | Foothills of the Ashen Peaks. A separate mining settlement |
+| Abandoned gem-mining settlement | Ironreach | Foothills of the Ashen Peaks. Destroyed approximately a century ago; reputedly haunted |
 | Temple | the Sanctum of Embers | In the Ashen Peaks. Dilapidated and overgrown. Power is in that ground |
 | Principal mountain range | the Ashen Peaks | High country beyond the frontier |
 | High mountain country | the White Crown | High peaks |
@@ -166,11 +166,11 @@ The choosing is in Yigoryl's canyon. It is not a separate valley. The Verdant Ho
 
 The Northern Frontier is the transitional country between established Valdren and the Elderwood and Ashen Peaks. Logging, mining, farms, military posts, and commercial routes.
 
-Stoneford sits on the Silverrun. Stonehollow is a prosperous fortified frontier mining settlement and outpost. Its detailed working settlement profile, industry, infrastructure and local cast are in `domain/anvernish/world/stonehollow.md`. Population and existing Act One depiction require reconciliation. Timberfall sits near the outer Elderwood. Northwatch is a military outpost. Ironreach is the mining settlement in the Ashen Peaks foothills.
+Stoneford sits on the Silverrun. Stonehollow is a prosperous fortified frontier mining settlement and outpost. Its detailed working settlement profile, industry, infrastructure and local cast are in `domain/anvernish/world/stonehollow.md`. Population and existing Act One depiction require reconciliation. Timberfall sits near the outer Elderwood. Northwatch is a military outpost. Ironreach is an abandoned gem-mining settlement in the Ashen Peaks foothills. Approximately a century ago miners dug too deep and something emerged, killing most inhabitants. The crown sealed the roads and abandoned the settlement. See `domain/anvernish/world/ironreach.md` for the locked history.
 
 Varkesh raiding bands use the west and east roads.
 
-A messenger brings trouble at Stonehollow. Creatures from the wood are hitting the settlement. The watch goes there and fights inside the mine. Ironreach remains a separate mining settlement.
+A messenger brings trouble at Stonehollow. Creatures from the wood are hitting the settlement. The watch goes there and fights inside the mine. Ironreach remains a separate, abandoned gem-mining settlement.
 
 Varkesh are a lasting frontier threat. Every frontier settlement knows them. They rove in bands and raid various parts. Book One does not go after their homeland. Their bio is `domain/anvernish/world/bios/monsters/varkesh.md`.
 
@@ -254,7 +254,7 @@ A portal is not ordinary travel.
 
 Highmere sits in the southern heartland. The Elderwood lies west and north of the settled road. The Silverrun rises in the Ashen Peaks and runs south through Highmere. The frontier settlements sit between the heartland and the peaks. The Sanctum of Embers and the Hollow Mountain sit in the Ashen Peaks. Yigoryl's Canyon sits lower in the mountains, on the way down from the temple. The Frostmere Sea lies north. The Stormreach Sea lies west. The Sunward Sea lies south and east.
 
-The settlement road network runs Highmere to Stoneford, Stoneford to Stonehollow, Stonehollow to Timberfall, Timberfall to Northwatch, then Stoneford to Ironreach, then Ironreach toward the Sanctum of Embers. That network is geographic infrastructure. It is not the Book One route.
+The settlement road network runs Highmere to Stoneford, Stoneford to Stonehollow, Stonehollow to Timberfall, Timberfall to Northwatch, then Stoneford to Ironreach, then Ironreach toward the Sanctum of Embers. That network is geographic infrastructure, including historical roads. Roads to and through abandoned Ironreach are not assumed maintained, open or safe. It is not the Book One route.
 
 Locked 21 December 2026. The narrative destinations, in sequence, are Highmere, Stonehollow, the Elderwood, the Sanctum of Embers, the Underhollow, Yigoryl's Canyon, and the Hollow Mountain cage. Intermediate settlements may be visited, passed through, or bypassed. After the temple they travel down. The first fight is the Underhollow. After the first wreck they retreat to Yigoryl's Canyon. The last fight is the cage. Exact paths between destinations stay open until scenes.
 
