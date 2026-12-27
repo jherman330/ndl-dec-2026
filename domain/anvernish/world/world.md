@@ -109,7 +109,7 @@ No language, festival, or custom is locked.
 
 The world was told the demon was banished. The mage school is killed. Approximately two centuries ago, multi-weaving was a recognized discipline in Eldara. Nhaleth hunted and killed several accomplished multi-weavers before imprisonment. The catastrophe, destruction of teaching institutions and subsequent suppression of the practice led to its decline. The exact legal and institutional history remains open. Other continents may retain flourishing traditions; their actual state is unknown. See `domain/anvernish/world/magic-system.md` for the historical decline.
 
-A temple here used to worship the dragon. People do not worship it anymore.
+The Sanctum of Embers was founded to honor what its inhabitants believed was a dragon god. That belief has largely faded from Eldaran common life into folklore, rumor and speculation. The dragon never appeared physically to its worshippers. See geography.md for the Sanctum's history.
 
 Gods, nature-worship, and the study of weaving as a craft can all be true in different towns. Which theology is true is open. Yigoryl is an old power. The dragon and the demon lord are both close to gods. Whether conventional gods exist apart from the ancient powers is open.
 
@@ -145,7 +145,7 @@ Yigoryl. The mythic tree of all life. Ancient and giant. What Sylvan cares for. 
 
 The Hollow Mountain. His name is Oruun. As old as the planet. He has caged the demon for centuries. He speaks telepathically with the group. His bio is `domain/anvernish/world/bios/oruun.md`.
 
-The dragon. Power. It lives in other dimensions and cannot come into this plane in full. It is so powerful it cannot yet be described. It is close to a god. It knows the demon lord. Aurex, Vael, and Solis are a tiny projection of the dragon. They are smaller than a hand, durable, and able to speak. Whether they share one mind is open.
+The dragon. Power. It lives in other dimensions and cannot come into this plane in full: its full manifestation is incompatible with this reality's dimensional geometry and physics. When it noticed Avernesh, it perceived a possible future in which the planet's inhabitants learned to weave. It found that quaint and intriguing; this was the source of its interest, not a prophecy or grand plan. It is so powerful it cannot yet be described. It is close to a god. It knows the demon lord. Aurex, Vael, and Solis are a tiny projection of the dragon. They are smaller than a hand, durable, and able to speak. Whether they share one mind is open.
 
 The demon. Its name is Nhaleth. A venom-like symbiote. It captured Aldemar centuries ago and wears him. People believe it consumed him. The outer body is about eight and a half feet. The demon's hold distorts his weave. The prison is failing. Its bio is `domain/anvernish/world/bios/monsters/nhaleth.md`.
 
