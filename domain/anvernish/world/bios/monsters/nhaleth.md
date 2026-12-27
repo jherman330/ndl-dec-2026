@@ -54,7 +54,7 @@ Nhaleth is the venom-like demon. It is not the demon lord.
 
 It captured Aldemar centuries ago and wears him. The outer body is about eight and a half feet, immensely strong, and powerful in magic. The hold distorts what Aldemar could do, so Nhaleth does not have his full weave. It is still immensely powerful.
 
-It weaves only through the host. It has dominated Aldemar and can control him to a little extent.
+It weaves only through the host, exploiting Aldemar's multi-dimensional magical capabilities. It has dominated Aldemar and can control him to a little extent.
 
 ## 2. Place
 
@@ -86,7 +86,7 @@ Kaelin is the other multi-weaver, and the replacement host Nhaleth wants.
 
 Nhaleth weaves only through Aldemar. It learned his weaving. The hold distorts that weave.
 
-Locked 23 December 2026: its distinctive aberrant weaving takes the form of knots. It forces magical threads learned through Aldemar into violently compressed and twisted structures, rather than the master's elegant arrangements. These knots are grotesque but effective, with little concern for collateral destruction. This is not a failure of magic, an independent magical dimension, or a grant of Aldemar's full mastery. See the magic system's aberrant-weave section. The precise dimensions available to Nhaleth and the effects of individual knots remain open.
+Locked 23 December 2026: its distinctive aberrant weaving takes the form of knots. It forces magical threads learned through Aldemar into violently compressed and twisted structures, rather than the master's elegant arrangements. These knots are grotesque but effective, with little concern for collateral destruction. Locked 27 December 2026: Nhaleth's knots can still combine threads from multiple magical dimensions through Aldemar. The distortion is in how it constructs the magic, not a loss of its multi-dimensional nature. Nhaleth itself has no independent multi-weaving capability. This is not a failure of magic, an independent magical dimension, or a grant of Aldemar's full mastery. See the magic system's aberrant-weave section. The precise dimensions available to Nhaleth and the effects of individual knots remain open.
 
 The outer body is about eight and a half feet.
 
@@ -109,7 +109,7 @@ People believe the demon was banished and that it consumed the master. Both beli
 - The name is Nhaleth.
 - It is a venom-like symbiote. It wears Aldemar.
 - The outer body is about eight and a half feet.
-- It weaves only through the host.
+- It weaves only through the host; it can combine dimensions through Aldemar, but its aberrant structures are knots, not the master's elegant weaves.
 - It needs a replacement host. Kaelin is that host, or the troublesome hero it would kill so it can move to him.
 - The demon lord stays off the page. The lord hates the Dragon. They know each other. Both are close to gods.
 - The prison is failing and has not failed.

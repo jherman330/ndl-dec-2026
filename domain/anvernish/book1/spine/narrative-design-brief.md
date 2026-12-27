@@ -1,0 +1,49 @@
+# Book One — Narrative Design Brief
+
+27 December 2026 · Author direction and creative exploration
+
+This is the compact reference for what Book One is about. The spine owns the ordered story events, the arcs own character development, the world files own fictional truth, and the decision log owns author locks. This brief summarizes those intentions without replacing them or prescribing prose.
+
+## Central story — locked author direction
+
+**Discovery leads to responsibility.**
+
+Kaelin and Kimmi are childhood friends and capable young soldiers whose lives open onto a world far older, larger and stranger than they imagined. As they discover extraordinary abilities and the consequences of possessing them, they must grow beyond the relative immaturity of their earlier lives. They become responsible not only for what they can do for others, but also for the life and love they choose together.
+
+**Central narrative question:** Can two childhood friends grow into the extraordinary responsibilities that their emerging powers, their expanding world, and their love for one another demand of them?
+
+Three intertwined journeys:
+
+- **Their world:** familiar mortal life opens into ancient history, extraordinary magic, wonder and danger. The reader discovers this larger world alongside them, while the primordial opening hints at its scale.
+- **Themselves:** they learn what they are capable of and mature into the responsibility their abilities bring. Their powers create possibilities and obligations, not simply larger victories.
+- **Each other:** a childhood bond and unspoken feelings become deliberately chosen adult love, partnership and mutual responsibility.
+
+As their world becomes larger, their bond becomes deeper. Kimmi need not lose her exuberance, nor Kaelin his reserved temperament. Their existing personalities are part of the appeal.
+
+## The antagonist — established facts and thematic opportunity
+
+Nhaleth is more than a powerful demon: it possesses Aldemar, exploits his extraordinary multi-weaving capabilities and depends on a host. Its magic can still combine dimensions through him, but the elegant structures of the master become grotesque, effective knots. Nhaleth needs a replacement host; Kaelin is a potential target. Aldemar's survival remains hidden from the reader until the final confrontation.
+
+This offers a useful thematic counterpoint: the same extraordinary potential that opens Kaelin's future has already been exploited in another man. Aldemar is a victim of possession, not morally responsible for the demon's deeds. His freely chosen final act offers a contrast to Nhaleth's use of stolen power. Treat this as an opportunity to deepen the story, not a mandate to add a moral crisis or explicitly explain the parallel.
+
+## Additional thematic possibilities — exploratory, not canon
+
+- Extraordinary power need not be wielded alone: cooperation and trust may accomplish what individual mastery cannot.
+- Ancient does not mean infallible: even legendary beings can misjudge events, suffer and need help.
+- Extraordinary things matter because of the ordinary things worth protecting.
+- Love can make people both stronger and more vulnerable.
+- The world has not finished becoming; the past is not finished with the present.
+
+These are possible resonances, not competing mandatory themes. Keep the central story clear and allow secondary meaning to emerge naturally.
+
+## Scene and spine design
+
+At book level, examine whether the scenes collectively advance, reveal, reinforce, challenge, test or pay off the central narrative. A scene need not advance every journey or explicitly address the theme. Quiet intimacy, humor, atmosphere, combat, discovery, world texture and rest are legitimate contributions to the reader's experience. Assess their purpose in context rather than enforcing a scene-by-scene thematic quota.
+
+When expanding the draft spine, use the central question to look for consequential choices, credible motivation and escalating responsibility. Test whether the three journeys converge in the resolution while preserving the protagonists' agency. Use the narrative-spine assessment skill as a diagnostic lens, not a formula or a prose-generation instruction.
+
+## Creative philosophy
+
+Write an exciting fantasy adventure first: memorable characters, extraordinary magic, compelling action, a world worth exploring and a relationship worth caring about. The central narrative should arise from their experiences and choices. Do not turn it into a lecture, invent conflicts merely to satisfy a theme, or impose new scene beats or dialogue from this brief. It is author-facing design guidance for future planning and assessment.
+
+Source of locked central direction: [Author decisions](../../raw/decisions.md), 27 December 2026. See also [the working spine](spine.yaml) and [Nhaleth's bio](../../world/bios/monsters/nhaleth.md).

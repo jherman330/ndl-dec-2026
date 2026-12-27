@@ -392,6 +392,12 @@ As their world becomes larger, their bond becomes deeper. Discovery, wonder, adv
 This is locked book-level narrative intent, not a new fictional event, magical rule, required line of dialogue or prescribed scene formula. The existing spine, character journeys, locked events and prose remain unchanged except for the explicit thematic hinge on the draft spine. Use it to guide future spine construction and assess how the three journeys reinforce one another across Book One, without demanding that every scene advance all three or revealing author-only knowledge prematurely. Specific scene placements, milestones and execution remain open to narrative development.
 
 
+## 27 December 2026 — Nhaleth's multi-dimensional knots (locked)
+
+Nhaleth exploits the captive Aldemar's multi-weaving capabilities. Its aberrant magic can still combine threads from multiple dimensions, but it forces them into grotesque, effective knots rather than Aldemar's elegant weave structures. This clarifies the 23 December knot signature; it does not give Nhaleth independent access to magical dimensions, Aldemar's full mastery, or a new demonic dimension. Exact dimensions available to Nhaleth, knot mechanics and individual effects remain open. Preserve the final-fight revelation of Aldemar's survival.
+
+The consolidated [Book One narrative design brief](../book1/spine/narrative-design-brief.md) records the central story and separates locked author direction from exploratory thematic possibilities. It is design guidance, not new fictional truth or a prescribed prose prompt.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.
