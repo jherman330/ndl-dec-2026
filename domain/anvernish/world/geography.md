@@ -77,7 +77,7 @@ Locked 21 December 2026 from the 20 December geography draft. The Sanctum of Emb
 | Sea | the Frostmere Sea | North |
 | Sea | the Stormreach Sea | West |
 | Sea | the Sunward Sea | South and east |
-| River | the Silverrun | Rises in the Ashen Peaks and runs south |
+| River | the Silverrun | Rises in the Ashen Peaks and runs south through Highmere |
 | River settlement | Stoneford | On the Silverrun |
 | Forest-edge settlement | Timberfall | Near the outer Elderwood |
 | Military outpost | Northwatch | Northern frontier |
@@ -106,7 +106,7 @@ Other continents, kingdoms, and civilizations are undefined.
 
 ## 4. Highmere
 
-Highmere is the capital of Valdren and the city of the watch. The watch gathers at a tavern in it. Kimmi does not own that tavern. The troops are hers. She is a captain. She reports to a superior officer. That superior is the local leader.
+Highmere is the capital and principal economic center of Valdren and the city of the watch. The Silverrun passes through the city. The watch gathers at a tavern in it. Kimmi does not own that tavern. The troops are hers. She is a captain. She reports to a superior officer. That superior is the local leader.
 
 It sits in the fertile heartland, with walls, markets, taverns, guild halls, barracks, and Crownspire castle. Roads and trade routes reach it. Agricultural outskirts lie around the city. The ordinary-life opening takes place there. Kimmi then returns from patrol. The opening tavern is the watch tavern in Highmere.
 
@@ -228,7 +228,9 @@ A settlement in the vicinity of Highmere. A memory. Not a country traveled back 
 
 Cities can sit on rivers, trade, farms, or mines. Old places are not all on a road, and they are not all on a map.
 
-The Silverrun rises in the Ashen Peaks and runs south through the frontier into the heartland, carrying timber, ore, and trade.
+The Silverrun rises in the Ashen Peaks and runs south through the frontier into the heartland and through Highmere, carrying timber, gold, ore, metal and other trade. Mining settlements including Stonehollow supply the downstream economy through this river network; exact loading points and processing locations remain open.
+
+Valdren has an ocean coastline with fishing villages. Their names, locations, fisheries, ports, coastal trade routes and the Silverrun's eventual outlet remain open. The map must show the Silverrun passing through Highmere; graphical map reconciliation is pending.
 
 Travel uses roads, river craft, frontier trails, and mountain passes, and grows harder away from settled country.
 
@@ -250,7 +252,7 @@ A portal is not ordinary travel.
 
 ## 17. Layout
 
-Highmere sits in the southern heartland. The Elderwood lies west and north of the settled road. The Silverrun rises in the Ashen Peaks and runs south. The frontier settlements sit between the heartland and the peaks. The Sanctum of Embers and the Hollow Mountain sit in the Ashen Peaks. Yigoryl's Canyon sits lower in the mountains, on the way down from the temple. The Frostmere Sea lies north. The Stormreach Sea lies west. The Sunward Sea lies south and east.
+Highmere sits in the southern heartland. The Elderwood lies west and north of the settled road. The Silverrun rises in the Ashen Peaks and runs south through Highmere. The frontier settlements sit between the heartland and the peaks. The Sanctum of Embers and the Hollow Mountain sit in the Ashen Peaks. Yigoryl's Canyon sits lower in the mountains, on the way down from the temple. The Frostmere Sea lies north. The Stormreach Sea lies west. The Sunward Sea lies south and east.
 
 The settlement road network runs Highmere to Stoneford, Stoneford to Stonehollow, Stonehollow to Timberfall, Timberfall to Northwatch, then Stoneford to Ironreach, then Ironreach toward the Sanctum of Embers. That network is geographic infrastructure. It is not the Book One route.
 
