@@ -139,7 +139,7 @@ Kaelin is a central figure of Book One. He is human. He is 24. He is a rank-and-
 
 In the childhood scene he is 12. He is about six feet, with an average athletic build and broad shoulders. His hair is blond and cropped short. His eyes are blue. He often has a shadow of stubble. He is a strong, healthy young man, not excessively muscular or brutish.
 
-He has weave-sight and Time from the start. Power comes later, from the temple. Fortune is not his. He is one of the only two multi-weavers. The other is the human inside the demon.
+He has weave-sight and Time from the start. Power comes later, from the temple. Fortune is not his. He is one of the two author-established living multi-weavers in present-day Eldara. The other is the human inside the demon.
 
 He is an accomplished swordsman and a weaver. He is generally content with his life before Book One. He has little interest in promotion, recognition, or military prestige. His position does not reflect his potential. Kimmi becomes the more physically imposing combatant. His distinction is swordsmanship, perception, intelligence, and weaving.
 
@@ -267,7 +267,7 @@ At the end he recognizes enough of the original binding to try a weak bind. He d
 - Fortune is not his.
 - Power comes later, from the temple. Power imparts, concentrates, and releases extraordinary energy.
 - In Book One he likely will not reach wave and the broader Power set.
-- He is one of the only two multi-weavers.
+- He is one of the two author-established living multi-weavers in present-day Eldara.
 - He does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open.
 - Time and Power are different dimensions. Each draws from a different place. Both burn his available power equally.
 - At the panther Kimmi is mortally wounded, not dead. He manipulates Sylvan's weave and saves her.
