@@ -45,7 +45,7 @@ Substantial middle class; nobles, merchants, bankers, guild officials, engineers
 Local magistrates handle ordinary disputes and criminal matters; regional courts hear serious cases; High Court in Highmere hears major cases and appeals. Established property rights, contracts, inheritance and criminal law. Nobility confers influence and privilege but not automatic immunity from law.
 
 ## Magic and government
-Centuries ago accomplished multi-weavers and advanced magical institutions existed. Catastrophe approximately 200 years ago changed society's relationship with multi-weaving. Single-dimensional weavers accepted and valued in medicine, industry, agriculture, scholarship and military service. Multi-weaving largely lost, feared and distrusted; Veiled Accord monitors potential reemergence. Kaelin's emergence has potential political significance; no new mandatory plot events or public knowledge established.
+Centuries ago accomplished multi-weavers and advanced magical institutions existed. Catastrophe approximately 350 years ago changed society's relationship with multi-weaving. Single-dimensional weavers accepted and valued in medicine, industry, agriculture, scholarship and military service. Multi-weaving largely lost, feared and distrusted; Veiled Accord monitors potential reemergence. Kaelin's emergence has potential political significance; no new mandatory plot events or public knowledge established.
 
 ## Foreign relations
 Diplomatic emissaries to elven kingdoms including overseas civilizations, and representatives among northern peoples. Foreign merchants visit Highmere and coastal settlements, bringing goods, knowledge, customs and occasionally magical artifacts. Names, routes and detailed foreign governments remain open.
