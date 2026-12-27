@@ -18,5 +18,7 @@ An ancient order of approximately 200 members, distinct from Valdren's Watch, he
 - **Tavin Reed (22)** — junior scout. Gifted tracker, enthusiastic and occasionally overconfident; has never experienced a major Varkesh gathering.
 - **Nysera** — established specialist operative, Distance weaver, archer and expert in stealth, reconnaissance, infiltration and precision. Her existing biography governs her details; exact rank remains open.
 
+The Accord maintains a close relationship with the Windborne, whose open-country cavalry expertise complements its woodland knowledge of Varkesh. See `windborne.md`.
+
 ## Open development
 Formal hierarchy beyond the named roles, recruitment, funding, legal relationship with the Watch and crown, distribution of members, and how the order balances its ancient mandate with frontier defense remain open. Expand later as needed. No prose changes or new mandatory Book One scenes.
