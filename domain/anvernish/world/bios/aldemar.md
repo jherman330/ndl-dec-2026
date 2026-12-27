@@ -19,7 +19,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 1. **Role.** He was a champion people loved, Sylvan's companion, and the great weaver of his age. He was not a king. He was close: immense political power and immense magic.
 
-2. **Multi-weaver.** He is one of the only two multi-weavers. The other is Kaelin. The demon learned his weaving. The hold distorts his weave.
+2. **Multi-weaver.** He is one of the two author-established living multi-weavers in present-day Eldara. The other is Kaelin. The demon learned his weaving. The hold distorts his weave.
 
 3. **Reach.** Locked 21 December 2026. He always pushed boundaries. He accidentally opened a rift into the Demon Lord's dimension, was terrified, could not close it in time, and battled that presence until it absorbed him. The opening was an accident. The reach was the pushed boundary.
 
@@ -122,7 +122,7 @@ After the centuries he is a tormented shell of himself who has been in hell. Whe
 ## 9. Constraints
 
 - He is human.
-- He is one of the only two multi-weavers. The other is Kaelin.
+- He is one of the two author-established living multi-weavers in present-day Eldara. The other is Kaelin.
 - He was a champion people loved, Sylvan's companion, and the great weaver of his age.
 - He was not a king. He was close.
 - He always pushed boundaries. He accidentally opened a rift into the Demon Lord's dimension and was absorbed after he could not close it.
