@@ -30,4 +30,69 @@ Yigoryl is the primordial power whose dominion encompasses Elderwood and extends
 Human in origin, centuries of experience and intimate connection with nature make her perspective almost alien. She remembers forests consuming villages, rivers changing course, generations of animals occupying territories and kingdoms changing borders. She may recognize a clearing by a tree that stood there three centuries earlier. She experiences time, death, growth and change differently from ordinary humans, but is not emotionless. Destruction of an ancient grove may affect her more than a king's death. Her relationship with Kimmi and Kaelin can reconnect her with the immediacy of individual human lives; precise journey milestones remain open.
 
 ## Defining qualities
-Immensity, antiquity, abundance, pervasive magic and natural indifference. Elderwood was already ancient when humanity began building cities. No mandatory exposition, plot events or prose changes. Detailed ruins, Verdant Hollow, species profiles, territories and precise limits of Yigoryl's dominion remain to be developed.
+Immensity, antiquity, abundance, pervasive magic and natural indifference. Elderwood was already ancient when humanity began building cities. No mandatory exposition, plot events or prose changes. Precise limits of Yigoryl's dominion and detailed map placement remain open.
+
+## Moral ecology — approved
+Yigoryl champions life, not humanity or moral goodness. Death, predation and even deliberate cruelty by intelligent native species are not inherently opposed to life. Varkesh and hostile giants belong to the natural world; Yigoryl does not seek their extermination. Sylvan may defend villages or individuals and kill dangerous creatures without seeking extinction of their species. Nhaleth is fundamentally alien to living systems and threatens/corrupts life itself, rather than participating in its ecology. Yigoryl opposes that threat. No new power or automatic intervention is implied.
+
+## Varkesh territories
+Known or estimated populations include young and noncombatants; these are dynamic territories, not exhaustive maps.
+- Blackroot Den (40–60): tangled giant roots near Timberfall; raids logging camps.
+- Broken Fang (80–120): eastern foothill limestone caves; threatens mining and trade routes.
+- Drowned Hollow (30–50): raised islands and caves bordering marshlands.
+- Redstone Warrens (150–200): southern highland caverns, infrequent human encounters.
+- Hollow Teeth (300–400): deep interior clan territory with multiple dens, known primarily to Sylvan.
+Dens grow, relocate, compete and sometimes unite. Sylvan knows more of their distribution than the Accord and generally leaves them alone unless they threaten something she protects.
+
+## Named waters and natural wonders
+- Lake Mirrendeep: roughly 55 miles long, deep clear freshwater, wooded islands and steep forested shores. Seasonal gatherings of luminous shoalfish illuminate shallows after dusk.
+- Lake Thalewater: roughly 35 miles long, shallower, extensive reed beds, flooded woodland and beaver channels; feeds the surrounding marsh ecosystem.
+- Alderflow: northern forest river carrying rain and spring water toward settled lowlands; exact relationship to Silverrun open pending map reconciliation.
+- Sablewater: slow dark-water river through the southern marshes, colored by decaying vegetation rather than corruption.
+- Skyveil Falls: approximately 800-foot total descent in several tiers through southern mountain forest; mist nourishes ferns and moss.
+- Warmglass Basin: mineral hot springs, steaming pools and frost-sheltered flowering trees; some pools dangerously hot. Separate from Yigoryl's Canyon and its grotto.
+- Reedmere Marsh: extensive islands, channels, seasonal floods and lizardfolk settlements.
+- Thousand-Ring Grove: ancient interior grove with many trees exceeding a millennium in age; no automatic sentience or sacred artifact.
+- Lantern Bloom: seasonal emergence of vast numbers of tiny luminous fairies across moist woodland, a natural reproductive gathering, not a prophecy.
+
+## Distinctive trees and plants
+- Crownwood: exceptional mature specimens reach 400–500 feet; buttressed roots, immense layered canopy, slow growth and long life.
+- Silverbark: pale reflective bark, slender leaves; retains moisture well, common beside springs.
+- Ironroot: dense timber and deep anchoring roots, especially on mountain slopes; prized but difficult to harvest.
+- Emberwillow: warm-valley tree with copper foliage; flowers retain slight warmth overnight.
+- Lantern moss: faint innate luminescence in damp shade.
+- Stitchleaf: useful in wound dressings; supports ordinary healing rather than instant regeneration.
+- Snarevine: responds to touch by curling around supports and small animals; not conscious weaving.
+
+## Wondrous creatures
+- Unicorns: rare solitary or small-group equine herbivores, single horn, excellent senses and slight innate magical sensitivity. Wary, fast, formidable when cornered; no guaranteed healing, purity test or allegiance.
+- Nymphs: rare intelligent water-associated beings living near springs, pools and streams. Individual temperaments vary; subtle innate affinity for local water and living surroundings, territorial when disturbed. No universal conscious weaving or immortality established.
+- Fairies: tiny winged beings, often finger-sized, social seasonal gatherings, faint innate light and agile flight. Curious, playful, indifferent or malicious; not uniformly benevolent.
+- Sprites: small elusive woodland beings associated with bark, roots and leaf litter; subtle camouflage and sensitivity to disturbance. Distinct from winged fairies; intelligence and communication vary, precise limits open.
+- Luminous shoalfish: ordinary-sized schooling fish with faint innate light, seasonal spawning displays.
+- Glasswing moths: translucent wings, faint nocturnal glow; pollinators of spring-valley flowers.
+
+## Additional dangerous wildlife
+- Rootback boar: heavy tusked omnivore with thick hide and root-colored bristles; dangerous when startled or protecting young.
+- Canopy serpent: large arboreal constrictor, mottled bark camouflage; ambushes birds and small mammals, larger specimens dangerous to travelers.
+- Mirejaw: large marsh reptile, ambush predator in muddy channels; not related by established ancestry to intelligent lizardfolk.
+- Needle swarm: territorial stinging insects nesting in hollow trunks; painful mass defense, not malicious.
+- Existing giant panthers, cavern crawlers, Varkesh and briar giants retain their established profiles. No new powers assigned to existing creatures.
+
+## Lizardfolk
+Intelligent semi-aquatic reptilian people of Reedmere and other deep marshes. Scaled skin in muted greens and browns, strong tails, webbed digits, upright walking and proficient swimming; air-breathing, egg-laying, communal care of young. Fishing, reed cultivation, basketry, woodworking, clay vessels and small watercraft support settlements on raised islands and platforms. Independent communities led by elders and chosen practical leaders; no unified kingdom established. Territorial but not inherently hostile; trade dried fish, reeds and medicinal plants with occasional outsiders. Same threadweaving rules as other peoples; prevalence unknown.
+- Reedbank: small platform village at a navigable marsh edge; occasional trade.
+- Stillwater: secluded island settlement farther inside Reedmere.
+- Ssarrek: Reedbank elder, deliberate and cautious with strangers.
+- Teshra: skilled boatbuilder and trader, curious about outsiders.
+Exact populations, language, lifespans and wider political relationships open.
+
+## Ruins and forgotten places
+- Mossgate: abandoned stone settlement swallowed by roots; old road fragments and foundations remain. Former inhabitants and abandonment cause unknown.
+- The Standing Arches: isolated weathered stone arches in an ancient grove; builders and original purpose unknown, no confirmed magical function.
+- Sunken Steps: submerged dressed-stone stairs along Lake Thalewater, visible during low water; origin unknown.
+- Broken Watch: ruined human frontier watchtower on northern woodland ridge, abandoned after repeated incursions; exact date open.
+These sites establish historical layers without requiring hidden artifacts, demon connections or plot visits.
+
+## Verdant Hollow
+Sylvan's secluded woodland sanctuary, not Yigoryl's location or the staff's resting place. Sheltered clearing beside a clear spring, immense roots, moss-covered stone, herbs, simple dry shelter and space for rest and study. Living vegetation provides privacy; no new permanent magical defenses established. Sylvan travels widely and need not reside here continuously. Exact location and use in Book One remain open.
