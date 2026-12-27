@@ -94,7 +94,7 @@ She holds one dimension. She is not a multi-weaver.
 
 ## 2. Place
 
-She belongs to the Veiled Accord. No hall has been placed on the map.
+She belongs to the Veiled Accord. The Accord's headquarters and principal training grounds are in Timberfall. See `domain/anvernish/world/veiled-accord.md`.
 
 She has her own life, purpose, and story before she meets Kaelin and Kimmi.
 
