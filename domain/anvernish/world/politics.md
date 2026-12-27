@@ -9,6 +9,10 @@ status: draft
 
 # Politics of Avernesh
 
+## Canon precedence — 27 December 2026
+
+The approved `valdren-government.md`, `veiled-accord.md`, `windborne.md` and `highmere.md` supersede conflicting older proposals below. King Edric Valemont, Queen Isolde, General Aldren Blackwood, Commander Theron Ashvale and the approximately 200-member Accord headquartered in Timberfall are established. The Hall of Threads teaches single-dimensional weaving; the destroyed historical multi-weaver school remains destroyed. The proposed Circle of Weavers is not established. Older proposed leaders and contradictory statements about the absence of a king, Accord headquarters or single-dimensional school are historical draft material, not current canon. Army size and clergy remain open. Existing Watch biographies govern individual roles.
+
 Draft for review. This file is the source of truth for factions and authority in Avernesh. Raw talk stays in `domain/anvernish/raw/`. Locks stay in `domain/anvernish/raw/decisions.md`. Where raw disagrees with this file, this file stands until a clearance item is decided.
 
 This file holds political knowledge. Character journeys, scene order, reader knowledge, and writing instructions live elsewhere. Magic is specified in `domain/anvernish/world/magic-system.md`. Places are specified in `domain/anvernish/world/geography.md`. The world file is `domain/anvernish/world/world.md`.
