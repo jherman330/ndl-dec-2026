@@ -63,6 +63,42 @@ The read-only Act One editorial review of flashback transitions, cross-scene rep
 - Implement [NDL-004 — Prose Organization and Editorial Revisions](work-orders/0004-prose-organization-and-editorial-revisions.md), including the dedicated revise-prose skill, before completing Act I prose.
 - Continue NDL-003 journey integration into scene cards, beats and heatmaps; pilot editorial revision on Road to Stonehollow after its specification updates. Preserve effective existing prose, then generate remaining Act I scenes and review the continuous manuscript.
 
+## Narrative Acceptance Criteria (NACs) — High priority, planned refinement (27 December 2026)
+
+Author-directed priority: capture and evaluate this as an early refinement (fourth major roadmap entry), not as a prerequisite to completing worldbuilding, rescoping Book One, rebuilding its spine, or resuming prose generation. Existing NDL scene cards already express portions of this intent. The goal is a more polished, reliable authoring system, not a replacement architecture.
+
+### Concept and responsibility
+
+Narrative Acceptance Criteria (NACs) are explicit, author-reviewed statements of what an individual scene must accomplish. They are analogous to feature acceptance criteria in PDLC: specify the required outcomes without prescribing every implementation detail. The reader journey (what readers should learn, feel, infer, care about and anticipate), character journeys, and story spine inform the NACs. Distinguish:
+- **Narrative NACs:** required fictional events, consequences, character actions or state changes.
+- **Reader NACs:** intended reader knowledge, perception, emotional experience, attachment or anticipation. Evaluate the text's support for the experience rather than claiming a guaranteed subjective reaction.
+
+The spine establishes sequencing and causal dependencies. Each scene owns only the NACs it is responsible for delivering. If an event happens in one scene and its emotional payoff belongs in the next, specify the event in the first scene and the payoff in the next; do not require both in the first scene or invent a cross-scene delivery window. Beats describe the planned unfolding of events; NACs state what must be accomplished. Preserve flexibility in dialogue, choreography, imagery, pacing and precise prose.
+
+### Illustrative scene-level example — mine crawler and fireside aftermath
+
+This is a design example, not a canon change or authorization to introduce a death in the mine. The actual death and its placement must be reconciled with the approved spine (the current Act I feedback identifies Brenna's death in the panther sequence).
+
+| Scene | Example NACs |
+|---|---|
+| Mine crawler encounter | A guard dies; Kimmi demonstrates her extraordinary strength; the trapped children are rescued; the reader experiences fear and recognizes the soldiers' vulnerability. |
+| Subsequent fireside aftermath | Kimmi mourns the fallen guard; the reader witnesses her grief and emotional vulnerability; the reader understands that these soldiers are human beings with attachments and that the rescue carried a personal cost. |
+
+The novelist can choose how the mourning appears (tears, dialogue, a gesture or quiet companionship) consistent with the approved scene intent. It cannot omit the required mourning. If the author explicitly requires visible tears, express that in the NAC rather than assuming the technique.
+
+### Authoring and acceptance lifecycle
+
+1. Derive a small set of meaningful NACs from approved spine, character and reader journeys and scene intent; review them with the author before authoring.
+2. Deliver the NACs to the novelist in the existing literary brief, alongside relevant canon and other scene constraints.
+3. Independently evaluate the actual prose against each NAC, citing textual evidence and distinguishing met, partially met, unmet and uncertain outcomes. Required narrative omissions or contradictions block acceptance/approval, not the ability to produce a candidate draft. Experiential criteria require literary judgment; substantive failures should trigger review and revision, not arbitrary numerical gates or forced explicit exposition.
+4. Use the existing targeted editorial revision and author approval lifecycle. Reevaluate the affected criteria, check preservation and regressions, and reconcile observation/worldstate when approved prose changes. Do not automatically rewrite entire scenes or silently modify NACs to make a candidate pass.
+
+### Evidence, implementation boundaries and success
+
+Consult the [Act I external developmental feedback (labeled Inkshift; provider attribution remains to be confirmed)](domain/anvernish/book1/feedback/act-1-inkshift-2026-12-26.md) and other reader/editor evidence. Examples that NACs may help prevent or expose: insufficient acknowledgment of Brenna's death, insufficiently distinct discovery progression from repeated reports, absent chosen objective for entering Elderwood, unclear reader understanding of Time weaving and its cost, missing setup for later magical transgression, and insufficiently established character vulnerabilities. NACs do not independently solve stylistic repetition, POV integrity, mechanical line edits or every continuity issue; retain appropriate evaluators.
+
+Inventory the existing scene-card fields (literary intent, reader learning, reader wonder, reader withhold), required/flexible beats, journey milestones, brief assembly, evaluate-intent, evaluate-narrative-logic, blind-reader and prose approval/revision skills before proposing schema or workflow changes. Prefer extending existing artifacts and evaluators, with traceability to reader/character milestones where useful, over a parallel framework. Pilot on representative existing scenes and their actual feedback; test whether missing obligations are detected and bounded edits improve the reader experience without flattening good prose. No schema, code, skills, canonical scenes, or prose changes are authorized by this entry. Continue the creative work in parallel; implement only after author-approved scope and a bounded work order.
+
 ## Higher-altitude developmental editing — P0.5, discovery captured; evaluate after reader-ready Act I
 
 Objective: extend NDL from locally successful scenes to coherent sequences, acts, books and eventually series. Capture the December 25 two-pass Cursor pacing experiment as evidence, not as proof of repeatability or authorization to implement new infrastructure. P0 remains getting Act I into human hands; no engineering detour unless an actual release blocker requires it.
