@@ -166,7 +166,7 @@ The choosing is in Yigoryl's canyon. It is not a separate valley. The Verdant Ho
 
 The Northern Frontier is the transitional country between established Valdren and the Elderwood and Ashen Peaks. Logging, mining, farms, military posts, and commercial routes.
 
-Stoneford sits on the Silverrun. Stonehollow is a mine and outpost. Timberfall sits near the outer Elderwood. Northwatch is a military outpost. Ironreach is the mining settlement in the Ashen Peaks foothills.
+Stoneford sits on the Silverrun. Stonehollow is a prosperous fortified frontier mining settlement and outpost. Its detailed working settlement profile, industry, infrastructure and local cast are in `domain/anvernish/world/stonehollow.md`. Population and existing Act One depiction require reconciliation. Timberfall sits near the outer Elderwood. Northwatch is a military outpost. Ironreach is the mining settlement in the Ashen Peaks foothills.
 
 Varkesh raiding bands use the west and east roads.
 
