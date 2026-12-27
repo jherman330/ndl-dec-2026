@@ -1,0 +1,78 @@
+# Inferred reference-study spine. Draft, not the author's own outline.
+id: "references/homeland/design/spine"
+type: "spine"
+work: "references/homeland/work"
+title: "Homeland — inferred narrative spine"
+status: "draft"
+summary: "Reference-study reconstruction, not the author's outline or private intent. Derived from the chapter index, draft scene analysis and existing arc threads, against repository baseline 4af96044625ad01ef9497c1c992c5a85229ab2d2. The 16 points are interpretive book-order groupings, not chapters, acts or scene boundaries. The five published parts are retained in the source outline. Core interpretive conflict: whether Drizzt can preserve moral independence in a society that demands complicity. No original novel prose was retrieved or copied. Later-chapter scene analyses exist but their heatmap and challenge passes are incomplete."
+points:
+- order: 1
+  title: "A society built around betrayal"
+  statement: "Menzoberranzan and its hierarchy establish the conditions under which House Do'Urden plots to destroy a rival. Zaknafein's hostility toward his own rulers is introduced."
+  serves: "Establish the central value conflict before introducing the protagonist: survival and advancement demand conduct a decent person cannot easily accept. Evidence (Ch. 1): references/homeland/design/scenes/view-from-tier-breche, references/homeland/design/scenes/bargain-with-the-faceless-one, references/homeland/design/scenes/zaknafein-leaves-the-balcony."
+- order: 2
+  title: "A birth entwined with a house's destruction"
+  statement: "House Do'Urden attacks House DeVir. Drizzt is born during the assault; the death of his older brother changes his status and spares him from sacrifice."
+  serves: "Tie the protagonist's survival to the violence of his society, creating both the moral conflict and the originating grievance of the rival-house plot. Evidence (Ch. 2): references/homeland/design/scenes/march-on-house-devir, references/homeland/design/scenes/dinin-kills-nalfein, references/homeland/design/scenes/the-knife-stayed."
+- order: 3
+  title: "The survivor and the weaponization of childhood"
+  statement: "Alton DeVir takes on a concealed identity with Masoj's involvement. Meanwhile, Drizzt grows up under the religious and social discipline of his house."
+  serves: "Establish a concealed opposing thread and the protagonist's formative environment; survival does not yet equal freedom. Evidence (Chs. 3–5): references/homeland/design/scenes/the-hunett-bargain, references/homeland/design/scenes/five-years-of-weaning, references/homeland/design/scenes/purple-in-both-worlds."
+- order: 4
+  title: "A mentor and an alternative moral model"
+  statement: "Drizzt's aptitude brings him to Zaknafein for martial training. Their affinity grows, but exposure to the city's sanctioned violence complicates Drizzt's admiration and sense of belonging. Hun'ett identifies Do'Urden as the object of its grievance and directs Masoj toward Drizzt."
+  serves: "Build an emotional counterweight to indoctrination while making the central conflict personal and keeping external opposition active. Evidence (Chs. 6–9): references/homeland/design/scenes/we-think-alike, references/homeland/design/scenes/house-do-urden, references/homeland/design/scenes/eyes-in-the-academy, references/homeland/design/scenes/drow-justice, references/homeland/design/scenes/two-hands, references/homeland/design/scenes/this-one-is-different."
+- order: 5
+  title: "The house tests his obedience"
+  statement: "His family forces a lethal test despite his unwillingness. Zaknafein tries to determine whether the boy can retain his morality, but cannot resolve what the Academy will demand of him. Drizzt is sent there."
+  serves: "Turn disagreement with the culture into a survival dilemma and strain the one relationship capable of sustaining his resistance. Evidence (Chs. 10–11): references/homeland/design/scenes/ch10-finish-the-strike, references/homeland/design/scenes/ch11-to-lose-is-to-die."
+- order: 6
+  title: "Excellence cannot buy belonging"
+  statement: "Drizzt excels in the Academy's martial training, but betrayal teaches him that ability and trust operate differently there. He increasingly relies on his own skills."
+  serves: "Show capability growth without treating it as moral progress; sharpen the conflict between successful adaptation and personal integrity. Evidence (Chs. 12–13): references/homeland/design/scenes/ch12-it-is-our-way, references/homeland/design/scenes/ch13-unscathed."
+- order: 7
+  title: "The truth of his family's rise"
+  statement: "An exercise involving a vulnerable child confronts Drizzt with the institution's cruelty; he subsequently learns the history of the destruction of House DeVir and his own family's involvement."
+  serves: "Break the assumption that his home is exempt from the system and connect the book's opening events to what Drizzt now understands. Evidence (Ch. 14): references/homeland/design/scenes/ch14-steal-the-child, references/homeland/design/scenes/ch14-it-never-happened."
+- order: 8
+  title: "Companionship amid the Academy's final tests"
+  statement: "Alton's attack introduces immediate danger and Guenhwyvar becomes an unexpected source of attachment. Drizzt's rejection of religious cruelty places him under a renewed threat, but the house preserves him for his usefulness."
+  serves: "Bring the concealed revenge thread into contact with the protagonist and establish the companion who can later challenge coerced allegiance. Evidence (Chs. 15–16): references/homeland/design/scenes/ch15-guenhwyvar, references/homeland/design/scenes/ch16-to-become-a-drider."
+- order: 9
+  title: "Homecoming into impending conflict"
+  statement: "Drizzt returns from the Academy, and mutual misunderstandings estrange him from Zaknafein. House Do'Urden prepares for rivalry while Hun'ett obtains tacit room to pursue it."
+  serves: "Recast the apparent homecoming as a loss of refuge; align domestic conflict with growing external pressure. Evidence (Chs. 17–18): references/homeland/design/scenes/ch17-two-hands-is-dead, references/homeland/design/scenes/ch17-ninth-house, references/homeland/design/scenes/ch18-we-never-met."
+- order: 10
+  title: "The surface raid ends his moral uncertainty"
+  statement: "Seeking evidence that might justify his people's doctrine, Drizzt encounters its victims and covertly spares a child. His companions believe he has complied."
+  serves: "Convert private doubt into a consequential act of resistance; plant the hidden act that will later threaten his family and mentor. Evidence (Chs. 19–20): references/homeland/design/scenes/ch20-sparkling-eyes, references/homeland/design/scenes/ch19-a-surface-raid."
+- order: 11
+  title: "Mercy becomes costly among enemies"
+  statement: "Drizzt's disillusionment extends to Zaknafein. In conflict with the deep gnomes he encounters mercy outside his culture, and manages to save Belwar's life without preventing his punishment. Masoj's hostility becomes overt to the reader."
+  serves: "Challenge the society's claims about outsiders, deepen the protagonist's isolation, and escalate the concealed assassination plot. Evidence (Chs. 21–23): references/homeland/design/scenes/ch21-foolish-devir, references/homeland/design/scenes/ch23-cut-off-the-gnomes-hands, references/homeland/design/scenes/ch22-enemy-saved-his-life, references/homeland/design/scenes/ch23-a-single-clean-blow."
+- order: 12
+  title: "Reconciliation and exposure"
+  statement: "As the houses move toward conflict, Drizzt and Zaknafein confront their mutual misconceptions. Drizzt's admission about the spared child brings them together, with Zak acknowledging their father-son bond; Malice learns the truth and rejects mercy."
+  serves: "Pay off the long mentor thread and give Drizzt hope at the precise point the reader understands why that hope is endangered. Evidence (Chs. 24–25): references/homeland/design/scenes/ch24-finish-the-deed, references/homeland/design/scenes/ch25-so-now-we-know, references/homeland/design/scenes/ch25-my-son, references/homeland/design/scenes/ch25-no-longer-alone."
+- order: 13
+  title: "Loyalty resists coercion"
+  statement: "Drizzt sees no satisfactory way to remain in his society or leave it. Masoj orders Guenhwyvar to destroy him, but the panther's attachment enables it to rescue him from another danger."
+  serves: "Externalize the central theme through a companion's choices, while preparing the final confrontation and preserving uncertainty about the magic's limits. Evidence (Ch. 26): references/homeland/design/scenes/ch26-where-would-i-go, references/homeland/design/scenes/ch26-beyond-the-magic."
+- order: 14
+  title: "A father's substitution"
+  statement: "Malice demands a sacrifice in response to the child's survival and the house's political peril. Zaknafein offers himself to protect Drizzt; the scene ends with him facing the ritual."
+  serves: "Bring the protector's unresolved moral struggle to its costliest decision; reverse the opening reprieve and establish the impending personal cost of Drizzt's mercy. Evidence (Ch. 27): references/homeland/design/scenes/ch27-in-the-boys-stead."
+- order: 15
+  title: "The assassination plot reaches its end"
+  statement: "Guenhwyvar rejects the order to kill Drizzt. Drizzt faces Masoj and Alton, survives their deadly confrontation, and retrieves the figurine while the panther's fate remains uncertain."
+  serves: "Resolve the personal vengeance subplot and force Drizzt to experience the moral cost of violence even when survival requires resistance. Evidence (Ch. 28): references/homeland/design/scenes/ch28-do-as-i-bid, references/homeland/design/scenes/ch28-they-will-heal, references/homeland/design/scenes/ch28-the-figurine-was-warm."
+- order: 16
+  title: "Refusal and departure"
+  statement: "Drizzt vows not to kill his own people again, learns of Zaknafein's sacrifice, refuses the role offered by Malice, and leaves Menzoberranzan with Guenhwyvar."
+  serves: "Resolve the book's central question through an irrevocable choice rather than victory over the entire society; close the central emotional and companion arcs while opening a new journey. Evidence (Ch. 29): references/homeland/design/scenes/ch29-never-again, references/homeland/design/scenes/ch29-you-killed-him, references/homeland/design/scenes/ch29-not-likely, references/homeland/design/scenes/ch29-for-zaknafein."
+hinges:
+- "The narrative combines a moral coming-of-age progression with a long external revenge thread and a mentor/son relationship; these are interdependent rather than interchangeable. The conflict between identity and survival drives the throughline, not a continuous external quest."
+- "The opening and ending mirror a life preserved through another person's death or sacrifice, but the conditions and moral meaning of the two reprieves differ. The ending is an active choice of exile, not the defeat of the corrupt social order."
+- "The reader is given the rival house's plotting, Zaknafein's doubts, and Malice's response before Drizzt understands them; this creates dramatic irony. The child's survival is known to the reader and Drizzt before it is disclosed to Zaknafein and Malice."
+- "The Academy's training and victories demonstrate skill development while its betrayals test identity; capability and moral change should be tracked independently. The later surface and gnome episodes advance the same moral question under different conditions."
+- "The five published parts span chapters 1–5, 6–11, 12–16, 17–23 and 24–29; their existence does not establish a mandatory five-act or three-act model. This draft does not decompose acts."
