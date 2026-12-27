@@ -203,7 +203,7 @@ Aldemar, the human inside the demon, is a multi-weaver. The demon's name is Nhal
 
 Approximately two centuries ago, multi-weaving was uncommon but substantially more prevalent in Eldara than today. It was a recognized, taught discipline. Aldemar stood at its pinnacle.
 
-Before imprisonment, Nhaleth hunted and killed several accomplished multi-weavers. The demon's precise motives, the victims' identities and the sequence of these events remain open. The destruction of the mage school and loss of accumulated knowledge contributed to the decline. After the catastrophe, societies associated multi-weaving with the demon; teaching and deliberate cultivation were suppressed, and the practice became largely lost and feared. Exact laws, jurisdictions, enforcement and surviving records remain open. Suppression of practice does not establish that innate potential disappeared. Whether training is necessary to awaken further affinities remains open.
+Before imprisonment, Nhaleth hunted and killed several accomplished multi-weavers. The demon's precise motives, the victims' identities and the sequence of these events remain open. The destruction of the mage school and loss of accumulated knowledge contributed to the decline. The Sanctum of Embers was a major center of multi-weaver training, primarily staffed by Power weavers; Nhaleth attacked it directly, and survivors helped imprison the demon at further cost. Its surviving complex is largely abandoned. Whether the previously referenced mage school was identical to the Sanctum or a separate institution remains open. After the catastrophe, societies associated multi-weaving with the demon; teaching and deliberate cultivation were suppressed, and the practice became largely lost and feared. Exact laws, jurisdictions, enforcement and surviving records remain open. Suppression of practice does not establish that innate potential disappeared. Whether training is necessary to awaken further affinities remains open.
 
 The Veiled Accord predates the catastrophe; its existing monitoring role and distrust remain. How its mandate changed afterward is to be developed. Sylvan remembers the earlier age firsthand. Nysera inherits the historical legacy through the Accord.
 
@@ -335,7 +335,7 @@ Open: whether an aberrant weave can be repaired.
 
 ## 18. Ancient powers and projections
 
-The dragon lives in other dimensions and cannot enter this plane in full. It is so powerful it cannot yet be described. Locked 21 December 2026: the dragon is close to a god.
+The dragon lives in other dimensions and cannot enter this plane in full because its full manifestation is incompatible with this reality's dimensional geometry and physics. It perceived a possible future in which Avernesh's inhabitants learned to weave, and found that quaint and intriguing. This does not establish a fixed future or omniscience. It is so powerful it cannot yet be described. Locked 21 December 2026: the dragon is close to a god.
 
 Aurex, Vael, and Solis are a tiny projection of the dragon. They are smaller than a hand, durable, and able to speak. Whether they share one mind is open.
 
