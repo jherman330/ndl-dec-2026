@@ -10,70 +10,13 @@ status: draft
 
 # Grub Giant
 
-Draft for review. This file is the working bio for the Grub Giant as a kind. Raw talk stays in `domain/anvernish/raw/raw-monsters.md`. The family bio is `domain/anvernish/world/bios/monsters/giants.md`. Where raw disagrees with this file, this file stands until a clearance item is decided.
+## Identity and habitat
+12–15 feet tall, broad, heavy, filthy and thick-skinned, with disproportionately large hands and thick digging fingers. Lives in hills, foothills, ravines and caves. Lifespan approximately 80–120 years.
 
-## Clear up
+## Behavior and society
+Omnivorous; digs for roots, larvae and buried creatures. Overturned boulders, excavated hillsides and destroyed vegetation mark its territory. Generally solitary, occasionally small family groups. Extremely aggressive when disturbed and may raid farms for livestock, consuming entire animals. Rudimentary reasoning and primitive tools; no organized industry. Little interest in wealth except useful or attractive objects. A particularly large or aggressive individual may temporarily gather others into a raiding party. Likely the giant kind most commonly encountered by humans, although giants overall are rare.
 
-Items to decide, disambiguate, or give more attention. Answer by number.
+## Capabilities
+Enormous strength and innate magical reinforcement of bones, muscles, skin and other tissues, without requiring conscious weaving. Uses clubs, uprooted trees and scavenged equipment. A normal sword may pierce the hide without cutting deeply enough to matter.
 
-1. **Name.** Locked 21 December 2026. Grub Giant stands.
-
-2. **Crude weave.** The family lock is that a giant is a body held too big by a crude weave. The raw block gives the Grub Giant innate reinforcement of bone, muscle, and skin, without conscious weaving. Which stands?
-
-3. **Book One.** The raw block proposes Grub Giants as a relatively common wilderness threat in Book One. Confirm.
-
-4. **Height and look.** 12–15 feet, broad, filthy, thick-skinned. Confirm.
-
-5. **Tools.** Rudimentary reasoning and primitive tools. Confirm.
-
-6. **Groups.** Generally solitary, occasionally small family groups. Confirm.
-
-7. **Sword.** A normal sword might pierce the skin and still fail to cut deeply enough to matter. Confirm.
-
-## 1. Identity
-
-The Grub Giant is a giant kind. Ordinary people use that name.
-
-It is broad, filthy, and thick-skinned. Height is proposed at 12–15 feet.
-
-## 2. Place
-
-It lives in wilderness. It digs for roots, larvae, and buried creatures.
-
-## 3. History
-
-No Grub Giant history is locked.
-
-## 4. Character
-
-It is omnivorous. It is extremely aggressive when disturbed.
-
-It is generally solitary. Small family groups sometimes occur.
-
-## 5. Relationships
-
-The family bio is `domain/anvernish/world/bios/monsters/giants.md`.
-
-## 6. Capabilities
-
-Proposed: enormous muscle under a thick heavy body. Enormous hands and thick fingers for digging. Rudimentary reasoning. Primitive tools.
-
-Proposed innate reinforcement of bones, muscles, and skin, without conscious weaving.
-
-## 7. Limitations
-
-A normal sword may pierce the skin and still fail to wound deeply. That line is proposed.
-
-## 8. Knowledge and belief
-
-Open.
-
-## 9. Constraints
-
-- Giants are monsters, not a nation.
-- The Grub Giant lives in wilderness.
-- The crude-weave lock stands until the family clearance is decided.
-
-## 10. Open
-
-Name. Crude weave versus innate reinforcement. Book One appearance. Height. Tools. Group size. How weapons fare against the hide.
+Book One appearances and exact combat limits remain open. See giants.md for family rules.
