@@ -250,3 +250,5 @@ She studies. She knows enough to appreciate how much remains unknown.
 ## 10. Open
 
 The working Kimmi rapport. Exact age in years. The fuller shape of her companionship with the master. Confession placement. Treewalking limits. Forest awareness limits. Environmental dependence in exact terms. Magical reinforcement limits. Forest-scale weaving limits. Healing limits. How Nature healing differs from Kimmi's Vitality. Whether the demon's corruption of living systems is locked. How the weaving metrics sit against Strength, Control, Capability, Depth, and Breadth.
+
+Chronology lock (27 December 2026): Sylvan personally participated in Nhaleth's imprisonment approximately 350 years before Book One. She was already alive and capable at that time; exact age remains open.
