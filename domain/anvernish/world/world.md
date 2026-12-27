@@ -51,7 +51,7 @@ The dragon lives in other dimensions. It cannot come into this plane in full. It
 
 High-level only. The source of truth for magic is `domain/anvernish/world/magic-system.md`.
 
-A thread is a raw manifestation of magic. A weave is a deliberate arrangement of threads. Most weavers hold one dimension. A multi-weaver can join threads from different dimensions. The only multi-weavers are Kaelin and the human inside the demon.
+A thread is a raw manifestation of magic. A weave is a deliberate arrangement of threads. Most weavers hold one dimension. A multi-weaver can join threads from different dimensions. The only author-established living multi-weavers in present-day Eldara are Kaelin and the human inside the demon. Overseas prevalence is unknown.
 
 Ordinary magic is a craft. The mage school is killed.
 
@@ -107,7 +107,7 @@ No language, festival, or custom is locked.
 
 ## 11. Religion and Beliefs
 
-The world was told the demon was banished. The mage school is killed.
+The world was told the demon was banished. The mage school is killed. Approximately two centuries ago, multi-weaving was a recognized discipline in Eldara. Nhaleth hunted and killed several accomplished multi-weavers before imprisonment. The catastrophe, destruction of teaching institutions and subsequent suppression of the practice led to its decline. The exact legal and institutional history remains open. Other continents may retain flourishing traditions; their actual state is unknown. See `domain/anvernish/world/magic-system.md` for the historical decline.
 
 A temple here used to worship the dragon. People do not worship it anymore.
 
@@ -180,7 +180,7 @@ No other artifact is locked.
 ## 17. World Rules and Constraints
 
 - Most weavers hold one thread. Multi-weavers are rare.
-- The only multi-weavers are Kaelin and the human inside the demon.
+- The only author-established living multi-weavers in present-day Eldara are Kaelin and the human inside the demon. Overseas prevalence is unknown.
 - Sylvan is an ancient human nature weaver. She weaves Nature only. She is super powerful. She is nothing like the dragon or the demon lord. They live in other dimensions. They do not cross paths with her. She knows of them. They probably think she is an ant.
 - Nature is life. Sylvan can heal because Nature is life.
 - Kimmi is Vitality.
