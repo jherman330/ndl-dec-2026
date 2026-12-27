@@ -129,6 +129,8 @@ High-level only. The source of truth for factions and authority is `domain/anver
 
 The watch. Kimmi is a captain. She reports to the local leader. The troops can stay a crowd.
 
+The Windborne are an independent nomadic equestrian people of the Windreach Plains north of Northwatch, allied militarily with Valdren and economically dependent on Northwatch's farms and trade. See `domain/anvernish/world/windborne.md`.
+
 The Veiled Accord is the ancient order that has watched multi-weavers for hundreds of years. Sometimes it helped. Sometimes it hindered. It does not trust them. One woman of the Accord weaves Distance and carries a bow. Her name is Nysera. She is on the spine. The Accord has approximately 200 members and its headquarters and principal training grounds are in Timberfall. It frequently fights Varkesh and possesses Valdren's most extensive practical knowledge of them. See `domain/anvernish/world/veiled-accord.md` and `domain/anvernish/world/timberfall.md`.
 
 A crown, a royal army, a clergy, and a Circle of Weavers are proposed. Those names and leaders are not locked.
