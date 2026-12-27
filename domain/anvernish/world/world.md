@@ -93,7 +93,7 @@ How common magic is in daily work is open. How weaving is taught is open.
 
 ## 8. Government and Politics
 
-Valdren is the kingdom. Highmere is its capital and principal economic center. The Silverrun passes through Highmere, carrying gold, ore, metal and other goods from the northern mining country. Valdren has an ocean coastline with fishing villages. Detailed economic sectors, coastal geography and trade networks remain to be developed. Crownspire is the castle. The crown stands. No king, law, or border is locked. A military watch exists in Highmere. Kimmi is a captain. She reports to Commander Aldric Venn. That superior is the local leader. The watch answers to that local leader, then to the crown. Named Watch membership is listed in `domain/anvernish/world/politics.md`. Proposed king, army, and clergy are listed in `domain/anvernish/world/politics.md`.
+Valdren is the kingdom. Highmere is its capital and principal economic center. The Silverrun passes through Highmere, carrying gold, ore, metal and other goods from the northern mining country. Valdren has an ocean coastline with fishing villages. Detailed economic sectors, coastal geography and trade networks remain to be developed. Crownspire is the castle. The crown stands. King Edric Valemont and the governmental institutions are locked; exact borders remain open. A military watch exists in Highmere. Kimmi is a captain. She reports to Commander Aldric Venn. That superior is the local leader. The watch answers to that local leader, then to the crown. Named Watch membership is listed in `domain/anvernish/world/politics.md`. Approved monarchy and military are in `domain/anvernish/world/valdren-government.md`; clergy remains open.
 
 Aldemar was not a king. He was close: immense political power and immense magic. That is history, not a map of present rule.
 
@@ -221,3 +221,5 @@ Place habitats and the map are listed in `domain/anvernish/world/geography.md`. 
 ## Government of Valdren
 
 Valdren is a generally prosperous hereditary monarchy approximately 680 years old, ruled by King Edric Valemont and Queen Isolde from Highmere, with a mixed appointed and elected royal council. Its substantial middle class, established courts, broad property ownership, regional autonomy and active trade support a functioning kingdom. Frontier dissatisfaction centers on insufficient return of tax revenue and military protection. The Royal Guard, Royal Watch, Royal Army and regional forces have distinct responsibilities. The Windborne remain independent allies and the Veiled Accord remains distinct. See `domain/anvernish/world/valdren-government.md` for the approved royal family, council, institutions and diplomatic relationships.
+
+Highmere has approximately 50,000 inhabitants. Its districts, establishments, supporting cast and infrastructure are established in `domain/anvernish/world/highmere.md`.
