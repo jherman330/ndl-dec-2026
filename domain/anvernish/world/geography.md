@@ -79,7 +79,7 @@ Locked 21 December 2026 from the 20 December geography draft. The Sanctum of Emb
 | Sea | the Sunward Sea | South and east |
 | River | the Silverrun | Rises in the Ashen Peaks and runs south through Highmere |
 | River settlement | Stoneford | On the Silverrun |
-| Forest-edge settlement | Timberfall | Near the outer Elderwood |
+| Fortified logging settlement | Timberfall | Outer Elderwood; headquarters of the Veiled Accord |
 | Military outpost | Northwatch | Northern frontier |
 | Abandoned gem-mining settlement | Ironreach | Foothills of the Ashen Peaks. Destroyed approximately a century ago; reputedly haunted |
 | Temple | the Sanctum of Embers | In the Ashen Peaks. Dilapidated and overgrown. Power is in that ground |
@@ -166,7 +166,7 @@ The choosing is in Yigoryl's canyon. It is not a separate valley. The Verdant Ho
 
 The Northern Frontier is the transitional country between established Valdren and the Elderwood and Ashen Peaks. Logging, mining, farms, military posts, and commercial routes.
 
-Stoneford sits on the Silverrun. Stonehollow is a prosperous fortified frontier mining settlement and outpost. Its detailed working settlement profile, industry, infrastructure and local cast are in `domain/anvernish/world/stonehollow.md`. Population and existing Act One depiction require reconciliation. Timberfall sits near the outer Elderwood. Northwatch is a military outpost. Ironreach is an abandoned gem-mining settlement in the Ashen Peaks foothills. Approximately a century ago miners dug too deep and something emerged, killing most inhabitants. The crown sealed the roads and abandoned the settlement. See `domain/anvernish/world/ironreach.md` for the locked history.
+Stoneford sits on the Silverrun. Stonehollow is a prosperous fortified frontier mining settlement and outpost. Its detailed working settlement profile, industry, infrastructure and local cast are in `domain/anvernish/world/stonehollow.md`. Population and existing Act One depiction require reconciliation. Timberfall sits near the outer Elderwood. It trades timber and wooden goods with Stonehollow for iron and metal goods, suffers frequent Varkesh raids and receives insufficient aid from Highmere. It hosts the Veiled Accord and a small elven presence. See `domain/anvernish/world/timberfall.md`. Northwatch is a military outpost. Ironreach is an abandoned gem-mining settlement in the Ashen Peaks foothills. Approximately a century ago miners dug too deep and something emerged, killing most inhabitants. The crown sealed the roads and abandoned the settlement. See `domain/anvernish/world/ironreach.md` for the locked history.
 
 Varkesh raiding bands use the west and east roads.
 
