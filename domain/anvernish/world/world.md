@@ -107,7 +107,7 @@ No language, festival, or custom is locked.
 
 ## 11. Religion and Beliefs
 
-The world was told the demon was banished. The mage school is killed. Approximately two centuries ago, multi-weaving was a recognized discipline in Eldara. Nhaleth hunted and killed several accomplished multi-weavers before imprisonment. The catastrophe, destruction of teaching institutions and subsequent suppression of the practice led to its decline. The exact legal and institutional history remains open. Other continents may retain flourishing traditions; their actual state is unknown. See `domain/anvernish/world/magic-system.md` for the historical decline.
+The world was told the demon was banished. The mage school is killed. Approximately 350 years ago, multi-weaving was a recognized discipline in Eldara. Nhaleth hunted and killed several accomplished multi-weavers before imprisonment. The catastrophe, destruction of teaching institutions and subsequent suppression of the practice led to its decline. The exact legal and institutional history remains open. Other continents may retain flourishing traditions; their actual state is unknown. See `domain/anvernish/world/magic-system.md` for the historical decline.
 
 The Sanctum of Embers was founded to honor what its inhabitants believed was a dragon god. That belief has largely faded from Eldaran common life into folklore, rumor and speculation. The dragon never appeared physically to its worshippers. See geography.md for the Sanctum's history.
 
@@ -223,3 +223,7 @@ Place habitats and the map are listed in `domain/anvernish/world/geography.md`. 
 Valdren is a generally prosperous hereditary monarchy approximately 680 years old, ruled by King Edric Valemont and Queen Isolde from Highmere, with a mixed appointed and elected royal council. Its substantial middle class, established courts, broad property ownership, regional autonomy and active trade support a functioning kingdom. Frontier dissatisfaction centers on insufficient return of tax revenue and military protection. The Royal Guard, Royal Watch, Royal Army and regional forces have distinct responsibilities. The Windborne remain independent allies and the Veiled Accord remains distinct. See `domain/anvernish/world/valdren-government.md` for the approved royal family, council, institutions and diplomatic relationships.
 
 Highmere has approximately 50,000 inhabitants. Its districts, establishments, supporting cast and infrastructure are established in `domain/anvernish/world/highmere.md`.
+
+## Established factions and historical chronology
+
+The catastrophe involving Nhaleth occurred approximately 350 years before Book One. Mainstream dragon worship gave way to the Church of the Singular Path; the Keepers of the First Flame preserve dragon worship at the isolated Sanctum of Embers. The Gutter Crown, Grand Federation of Guilds and Argent Consortium are established. See `domain/anvernish/world/factions.md` for leadership and institutional details.
