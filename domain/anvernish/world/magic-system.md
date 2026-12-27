@@ -201,7 +201,7 @@ Aldemar, the human inside the demon, is a multi-weaver. The demon's name is Nhal
 
 ### Historical decline of multi-weaving (author direction, 26 December 2026)
 
-Approximately two centuries ago, multi-weaving was uncommon but substantially more prevalent in Eldara than today. It was a recognized, taught discipline. Aldemar stood at its pinnacle.
+Approximately 350 years ago, multi-weaving was uncommon but substantially more prevalent in Eldara than today. It was a recognized, taught discipline. Aldemar stood at its pinnacle.
 
 Before imprisonment, Nhaleth hunted and killed several accomplished multi-weavers. The demon's precise motives, the victims' identities and the sequence of these events remain open. The destruction of the mage school and loss of accumulated knowledge contributed to the decline. The Sanctum of Embers was a major center of multi-weaver training, primarily staffed by Power weavers; Nhaleth attacked it directly, and survivors helped imprison the demon at further cost. Its surviving complex is largely abandoned. Whether the previously referenced mage school was identical to the Sanctum or a separate institution remains open. After the catastrophe, societies associated multi-weaving with the demon; teaching and deliberate cultivation were suppressed, and the practice became largely lost and feared. Exact laws, jurisdictions, enforcement and surviving records remain open. Suppression of practice does not establish that innate potential disappeared. Whether training is necessary to awaken further affinities remains open.
 
