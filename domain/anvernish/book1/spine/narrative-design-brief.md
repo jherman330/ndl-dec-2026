@@ -20,6 +20,20 @@ Three intertwined journeys:
 
 As their world becomes larger, their bond becomes deeper. Kimmi need not lose her exuberance, nor Kaelin his reserved temperament. Their existing personalities are part of the appeal.
 
+## Explicit Book One journeys — author direction
+
+- **Avernesh:** The world is recovering from an ancient evil that devastated it centuries ago. The old wound has not fully healed, and the danger is returning.
+- **Kaelin — identity:** He is emerging as a multi-weaver in a land that distrusts and disdains multi-weaving. He must come to terms with what he is and what his capabilities mean.
+- **Kaelin — emotional:** He loves Kimmi but struggles to acknowledge and accept that love. His journey is toward vulnerability and deliberately chosen partnership.
+- **Kimmi — emotional:** Reckless and fiercely independent, she wants to love Kaelin openly but struggles with commitment. She eventually recognizes that she already loves him and chooses to embrace that love without losing her exuberance.
+- **Shared responsibility:** Both grow from soldiers with familiar local duties into people who recognize a responsibility to the wider land.
+- **Sylvan — emotional:** She cannot remain detached from living. Caring for life is not the same as participating in it; she must reengage with the world and its people.
+- **Nysera — emotional:** She learns to trust Kaelin as a person despite her distrust of multi-weavers.
+- **Kaelin — power:** Limited Time weaving and weave-sight develop into the discovery of Power and the beginnings of multidimensional weaving.
+- **Kimmi — power:** Her unusual strength and resilience develop into awakened Vitality and a deepening relationship with Yigoryl and the staff.
+
+These are book-level directions, not mandatory scene beats. The existing arc files own detailed milestones and deltas. Demonstrating an established state is distinct from advancing a journey. Do not force every journey into every scene or invent conflict merely to satisfy an overlay.
+
 ## The antagonist — established facts and thematic opportunity
 
 Nhaleth is more than a powerful demon: it possesses Aldemar, exploits his extraordinary multi-weaving capabilities and depends on a host. Its magic can still combine dimensions through him, but the elegant structures of the master become grotesque, effective knots. Nhaleth needs a replacement host; Kaelin is a potential target. Aldemar's survival remains hidden from the reader until the final confrontation.
