@@ -17,7 +17,7 @@ Noncanonical governance record. Do not ingest as fictional truth. No canonical f
 - [ ] R01 Geography (in progress, batches 1–3 approved; remaining source coverage pending)
 - [ ] R02 Government, society and economy (prior visible approvals recovered; batch 1 approved; remaining coverage pending)
 - [ ] R03 Religion, factions and history (batch 1 approved; coverage pending)
-- [ ] R04 Magic
+- [ ] R04 Magic (batch 1 pending)
 - [ ] R05 Ecology and creatures
 - [ ] R06 Ancient locations
 - [ ] R07 Primordial entities, antagonists and champions
@@ -319,3 +319,59 @@ R01 remains open for full source/map coverage and cross-domain review. No source
 | sanctum-of-embers.md | opening/architecture/archives (reviewed earlier) | current | R03/R06 | partial | R03-C-002 |
 
 R02 coverage remains open pending full audit. Canonical migration still separate.
+
+## R04 — Magic: Batch 1, awaiting author review
+
+### R04-C-001 — Matter and Force
+- Old: historical magic-system.md §5 establishes Time, Power, Vitality, Nature, Distance; Force unresolved, additional dimensions possible; effects do not prove dimensions.
+- New: current stonehollow.md Industrial weavers establishes Hadrik's mineral sensing, Maren's stress sensing/support, Dorran's Power assistance; Matter and Force explicitly candidate only.
+- Recommendation: retain their approved bounded industrial effects; do not lock Matter or Force as dimensions yet. Exact affinities/mechanisms for Hadrik and Maren remain open; Dorran explicitly Power. Preserve mundane engineering and exhaustion limits.
+- Owner: magic-system.md taxonomy, stonehollow.md individual applications. Downstream: mine setting and Kaelin learning.
+- Decision: pending.
+
+### R04-C-002 — Persistent magical infrastructure
+- Old: historical magic-system.md §15 recognizes persistent bindings/artifacts, but creation, energy, maintenance and longevity mechanics deferred.
+- New: current sanctum-of-embers.md Architecture/Everyday magical infrastructure establishes ancient still-functioning elevators/ascension platforms, aqueducts, lighting, thermal systems, reinforced architecture and fountains; some work, others fail, and Keepers can operate some without reproducing them.
+- Recommendation: preserve newer concrete examples and general principle that operating a persistent weave does not imply knowing how to create/repair it. Keep construction, energy source and maintenance open. No general availability of ancient infrastructure across Valdren.
+- Owner: magic-system.md persistent weave principle; sanctum-of-embers.md local devices. Downstream: distinction ancient vs current craft.
+- Decision: pending.
+
+### R04-C-003 — Magical archive mental interface
+- Old: historical magic-system.md §5 cautions that an effect doesn't prove a dimension; Perception unestablished. §4 distinguishes seeing a weave from understanding it.
+- New: sanctum-of-embers.md Archivist's Stations establishes mental catalog impressions and possible illuminated paths; not universal knowledge, consciousness, or a general telepathy dimension.
+- Recommendation: preserve the device as a specialized persistent weave without adding a general telepathic/knowledge-manipulation capability or confirming dimensional composition. It retrieves cataloged information only.
+- Owner: sanctum-of-embers.md for artifact; magic-system.md for principle/unknown dimension. Downstream: library discovery scene.
+- Decision: pending.
+
+### R04-C-004 — The Chamber of First Threads
+- Old: historical magic-system.md §§4,7,20: perception distinct from understanding, cultivation through practice; origin of affinity and acquisition open.
+- New: sanctum-of-embers.md Chamber of First Threads explicitly presents accessible structured threads for discovery/training; novice compatibility required, no guaranteed new affinities/mastery.
+- Recommendation: preserve new chamber as magical training aid; it makes discovery and experimentation easier but does not automatically grant dimensions or mastery. Keep mechanics of Kaelin's Power awakening separate from generic teaching rules.
+- Owner: sanctum-of-embers.md for chamber, magic-system.md for progression; Kaelin's bio for character-specific awakening. Downstream: temple sequence.
+- Decision: pending.
+
+### R04-A-001 — Innate magic versus conscious weaving
+- Old: historical magic-system.md §14 distinguishes innate displacement/sensing/carpace from conscious weaving.
+- New: current elderwood.md Ecology and magic gives abundant minor magical traits in plants and wildlife (luminous insects, warmth-retaining flowers, sensitive rabbits); intelligent peoples follow common threading rules.
+- Recommendation: preserve and explicitly generalize older distinction to plants/animals across regions. Innate effects can resemble purposeful weaves, but do not prove the organism accesses a named dimension or consciously weaves.
+- Owner: magic-system.md general boundary, ecology/species profiles particular traits. Downstream: wonder and classification.
+- Decision: pending.
+
+### Previously settled magical topics (no repeat approval)
+- R04-D-001: Everyday specialist magic and nonmagical majority approved R02-B-004.
+- R04-D-002: Hall of Threads and destroyed Sanctum multi-weaving curriculum approved R02-B-005, R03-C-002.
+- R04-D-003: Same fundamental magic for clergy approved R03-A-002; current elves-and-dwarves.md and elderwood.md extend common rules to other intelligent peoples.
+- R04-D-004: Current magic-system.md §§1,9,21 scopes two author-established living multi-weavers to present-day Eldara; older global wording superseded, other continents unknown.
+- R04-D-005: Nhaleth multi-dimensional knots explicitly locked in current magic-system.md §17 and bios/monsters/nhaleth.md §6, host dependent; no new dimension, no independent multi-weaving.
+
+### Coverage additions
+| Source | Sections | Snapshot | Pass | Status | Findings |
+|---|---|---|---|---|---|
+| magic-system.md | §§4–5,7,9,14–15,17,20–21 | historical/current | R04 | partial | R04-C-001–004, A-001, D-001–005 |
+| stonehollow.md | Industrial weavers | current | R04/R02 | partial | R04-C-001 |
+| sanctum-of-embers.md | Architecture, everyday infrastructure, Archivist stations, Chamber | current | R04/R06 | partial | R04-C-002–004 |
+| elderwood.md | Ecology and magic | current | R04/R05 | partial | R04-A-001 |
+| elves-and-dwarves.md | Relationships and magic | current | R04/R05 | partial | R04-D-003 |
+| bios/monsters/nhaleth.md | §6 | current | R04/R07 | partial | R04-D-005 |
+
+R03 coverage remains open for full audit. No canonical file changes.
