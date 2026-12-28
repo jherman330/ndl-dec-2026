@@ -14,7 +14,7 @@ Noncanonical governance record. Do not ingest as fictional truth. No canonical f
 - [x] P01a Historical baseline identified and tree retrieved
 - [x] P01b Current comparison snapshot pinned and tree retrieved
 - [ ] P02 Inventory and source-section coverage complete
-- [ ] R01 Geography (in progress, batch 1 approved; batch 2 pending)
+- [ ] R01 Geography (in progress, batches 1–2 approved; batch 3 pending)
 - [ ] R02 Government, society and economy (prior author review reported; verify evidence and all decisions)
 - [ ] R03 Religion, factions and history
 - [ ] R04 Magic
@@ -95,15 +95,15 @@ All paths below are relative to `domain/anvernish/world/`. Historical and curren
 ## Prior author decisions to recover
 Author indicated in earlier conversation that R02 recommendations presented on laptop were accepted, with mundane specialist magic (e.g., some smiths/bakers) permitted and nonmagical people vastly more numerous. Screenshot shows Crown power limits, king, commerce and government recommendations; verify against pinned sources before applying. Do not infer decisions for unseen findings or claim R02 complete. This ledger makes no canon changes.
 
-## R01 — Batch 2, awaiting author review
+## R01 — Batch 2 — author approved (27 December 2026; implementation pending)
 
 ### R01-B-002 — Sanctum's surviving dragon worship
 - Old: historical `geography.md` §12: temple used to worship the dragon; people do not worship it anymore; entrance dilapidated and overgrown.
 - New: current `sanctum-of-embers.md` opening/Architecture and `factions.md` Church of the Singular Path/Keepers of the First Flame: mainstream worship declined, a small surviving tradition occupies part of the vast complex.
-- Current foundation: `geography.md` §12 retains obsolete blanket claim.
+- Current foundation correction: `geography.md` §12 already states that Keepers maintain dragon worship in relative isolation; the obsolete blanket claim persists in current `politics.md` Clear up #10. Geography is already substantially reconciled; clean the stale politics statement, not a nonexistent geography contradiction.
 - Recommendation: new canon wins; worship survives among Keepers, mainstream society abandoned it. Retain dilapidated/overgrown entrance as compatible with largely empty complex, without implying the entire complex is unoccupied.
-- Owner: religious tradition `factions.md`; site `sanctum-of-embers.md`; update geography summary. Downstream: setting continuity; no scene changes.
-- Decision: pending.
+- Owner: religious tradition `factions.md`; site `sanctum-of-embers.md`; clean stale politics wording and retain geography summary. Downstream: setting continuity; no scene changes.
+- Decision: Approved: Keepers preserve dragon worship; mainstream abandoned it. Retain dilapidated entrance compatible with partial occupancy.
 
 ### R01-C-002 — Alpine Lions and the prison
 - Old: historical `geography.md` §§11,14, `bios/monsters/alpine-lions.md` Place/History: lions live at and guard the mountain-top cage.
@@ -111,7 +111,7 @@ Author indicated in earlier conversation that R02 recommendations presented on l
 - Current foundation: `geography.md` §§11,14 and `bios/oruun.md` Place still state cage guardianship.
 - Recommendation: preserve alpine lions' association with the prison region along with their newer temple friendship, but don't establish formal prison guard duty or change cage location until author settles their role.
 - Owner: `bios/monsters/alpine-lions.md` and geographic references. Downstream: cage encounters and regional ecology.
-- Decision: pending.
+- Decision: Approved, with correction to the recommendation: Alpine Lions are independent friends of the dragon Sanctum; they live in its surrounding mountain country, soar and hunt in the established active biosphere. They are not primarily guards of the temple, and remove the old claim that they live at or are assigned guardians of the prison. No change to prison location or any mandatory encounter.
 
 ### R01-C-003 — Ironreach road and travel duration
 - Old: historical `geography.md` §§10,16–17: separate mining settlement, Stoneford–Ironreach travel 3–5 days, onward road toward Sanctum.
@@ -119,7 +119,7 @@ Author indicated in earlier conversation that R02 recommendations presented on l
 - Current foundation: `geography.md` §§10,16–17 correctly marks abandonment and unsafe/unmaintained historical roads, but retains 3–5 day historical estimate in general table.
 - Recommendation: keep road as historical infrastructure and historic/nominal 3–5 day benchmark only; present accessibility and travel duration remain open. No required visit.
 - Owner: `geography.md` for routing, `ironreach.md` for site status. Downstream: maps and route planning.
-- Decision: pending.
+- Decision: Approved: newer Ironreach canon wins. It was abandoned about a century ago and Crown sealed its roads. Do not present the old travel time as a current usable route; historical route references only if clearly identified as such.
 
 ### R01-C-004 — Stonehollow scale
 - Old: historical `geography.md` §§2,10: mine and outpost; no fixed population.
@@ -127,14 +127,14 @@ Author indicated in earlier conversation that R02 recommendations presented on l
 - Current foundation: `geography.md` §10 already adopts prosperous settlement but flags scale unresolved.
 - Recommendation: treat expanded mining community as the canonical settlement and approve approximate population of 1,800–2,500 if author agrees; retain outpost as military presence within/associated with settlement, don't infer geography of its guard facility. Record downstream prose discrepancy for later review only.
 - Owner: `stonehollow.md`; geography summary. Downstream: Act One setting/scale review; no edits now.
-- Decision: pending.
+- Decision: Approved: adopt newer Stonehollow settlement and its approximate 1,800–2,500 population; retain military presence consistent with the newer profile. Record older prose/outpost depiction for downstream review.
 
 ### R01-B-003 — Underhollow naming
 - Old: historical `geography.md` §2 place table says lower cave name waits for scenes; §§13 and related locks already name it Underhollow.
 - New/current: current `geography.md` introduction, Clear up #6 and §13 explicitly lock Underhollow, while §2 table still says name waits.
 - Recommendation: use Underhollow consistently for the lower cave / first confrontation location; keep distinct from the original cage at Hollow Mountain. No change to battle or prison mechanism.
 - Owner: `geography.md`. Downstream: place-name consistency only.
-- Decision: pending.
+- Decision: Approved: use Underhollow consistently for the lower cave, distinct from original prison.
 
 ### Coverage additions
 | Source | Sections | Snapshot | Pass | Status | Findings |
@@ -148,3 +148,54 @@ Author indicated in earlier conversation that R02 recommendations presented on l
 | stonehollow.md | Settlement and economy | current | R01/R02 | partial | R01-C-004 |
 
 Implementation remains separate from author review; no canon changes in this decision-ledger commit.
+
+## R01 — Batch 3, awaiting author review
+
+### R01-C-005 — Elderwood extent
+- Old: historical geography.md §§6,17 describes forest across northern Valdren and west/north of settled road.
+- New: current elderwood.md Geography and scale establishes 600–800 miles north–south and 250–400 at widest; extends far south beyond Valdren into southern mountains, exact boundaries open.
+- Current: geography.md §§6,17 still emphasizes only northern/western position.
+- Recommendation: retain older local orientation as the northern frontier portion, not a limit on the whole forest. Adopt new vast extent including southern mountains; map boundaries remain open.
+- Owner: elderwood.md; geography index/map. Downstream: map scale and journeys.
+- Decision: pending.
+
+### R01-B-004 — Geographic climate uncertainty
+- Old: historical geography.md introduction/§20 says climates undecided.
+- New: current ashen-peaks.md Terrain and climate establishes gray peaks, high snowcaps, cold winds and freezing nights, with ordinary mountain travel not generally in deep snow. Current elderwood.md Environments establishes varied local environments.
+- Current: geography.md introduction/§20 still generalizes that climates are open.
+- Recommendation: newer regional environmental/climate facts win; leave only unspecified regional climates and seasonal details open.
+- Owner: ashen-peaks.md and elderwood.md, with geography summary. Downstream: weather consistency, no scene decisions.
+- Decision: pending.
+
+### R01-C-006 — Travel time to Verdant Hollow
+- Old: historical geography.md §§16–17 locks Highmere to Yigoryl's Canyon at 2–3 weeks; location lower in mountains.
+- New: verdant-hollow.md Geography/Protection establishes vast mountain-enclosed basin, difficult to discover without guidance, and exact route/canyon relationship open. R01-C-001 approves new sanctuary.
+- Current: geography.md §16 retains old timing and label.
+- Recommendation: preserve 2–3 weeks as a provisional historical planning benchmark, not an established duration for the new sanctuary, until route and map are reconciled. Exact access requires Sylvan's guidance or another established means; no guaranteed discovery.
+- Owner: geography.md for travel, verdant-hollow.md for access. Downstream: itinerary timing.
+- Decision: pending.
+
+### R01-C-007 — Alderflow river
+- Old: historical geography.md §§2,16–17 establishes Silverrun as main river rising in Ashen Peaks and running south.
+- New: elderwood.md Named waters establishes Alderflow in northern forest, draining toward settled lowlands; its relation to Silverrun is explicitly unresolved. Current geography.md §16 confirms Silverrun runs through Highmere.
+- Recommendation: keep both named rivers, but do not assume Alderflow is a tributary of Silverrun until map reconciliation; leave the exact confluence/outlet open. Silverrun continues through Highmere.
+- Owner: elderwood.md for Alderflow, geography.md for hydrology/map. Downstream: map and trade route clarity.
+- Decision: pending.
+
+### R01-C-008 — Windreach Plains in the geographic index
+- Old: historical geography.md §§2,10 identifies Northwatch as northern outpost but gives little geography beyond it.
+- New: windborne.md Geography and society gives extensive rolling plains immediately north of Northwatch, independent nomadic Windborne and seasonal trade stations.
+- Current: geography.md §10 preserves this; §2 places table does not list Windreach Plains.
+- Recommendation: new canon stands; add Windreach Plains to the main place index with reference to windborne.md, preserving Northwatch as the principal connection, not assuming plains are ruled by Valdren or defining exact borders.
+- Owner: windborne.md; geography index. Downstream: map label and future regional context.
+- Decision: pending.
+
+### Coverage additions
+| Source | Sections | Snapshot | Pass | Status | Findings |
+|---|---|---|---|---|---|
+| geography.md | §§2,6,10,16–17,20 | historical/current | R01 | partial | R01-C-005–007, B-004, C-008 |
+| elderwood.md | Geography and scale, Environments, Named waters | current | R01/R05 | partial | R01-C-005, B-004, C-007 |
+| ashen-peaks.md | Terrain and climate | current | R01 | partial | R01-B-004 |
+| verdant-hollow.md | Geography and Protection | current | R01 | partial | R01-C-006 |
+| windborne.md | Geography and society, Economy | current | R01/R02 | partial | R01-C-008 |
+| politics.md | Clear up #10 | current | R02/R03 | partial | R01-B-002 stale religious assertion |
