@@ -434,3 +434,55 @@ R03 coverage remains open for full audit. No canonical file changes.
 | bios/monsters/briar-giant.md | Behavior and society | current | R05 | partial | R05-B-002 |
 
 R04 remains open for final coverage including cross-domain review. No canon changes.
+
+## R05 — Ecology and creatures: Batch 2, awaiting author review
+
+### R05-C-003 — Dreadstalker versus Giant Panther
+- Old: historical bios/monsters/dreadstalker.md Clear up #2,6, §§5–6 proposes a solitary apex predator with innate apparent displacement; whether it is Kimmi's panther explicitly open.
+- New: current bios/monsters/giant-panther.md establishes natural giant feline, patient ambush predator, tough but vulnerable to conventional weapons; no conscious weaving or new powers, abnormal conduct in Book One.
+- Current: dreadstalker.md and world.md §15 still hold older unresolved identity link.
+- Recommendation: keep giant panther as ordinary (albeit enormous) natural species without displacement. Treat Dreadstalker as a separate possible future creature/idea, not a confirmed identity or ability of this panther.
+- Owner: giant-panther.md for Book One predator; Dreadstalker retained as distinct proposal pending approval. Downstream: panther encounter; no scene edits.
+- Decision: pending.
+
+### R05-C-004 — Why the panther is behaving abnormally
+- Old: historical world.md §15 and geography.md §6 lock migration as Nhaleth's prison fails; panther one of creatures that fled.
+- New: giant-panther.md Elderwood specimen says organized patrol attack is atypical, ecological explanation unresolved; no corruption/possession established. Elderwood.md Moral ecology distinguishes native wildlife from alien Nhaleth.
+- Recommendation: preserve Nhaleth-driven ecological displacement as established context; don't make panther a demon servant or grant new abilities. Exact cause of attacking an organized patrol remains open (rather than inventing hunger, desperation or direct compulsion).
+- Owner: giant-panther.md for specimen, world.md for wider disturbance. Downstream: tactical/emotional scene context.
+- Decision: pending.
+
+### R05-B-003 — Elves and dwarves as independent civilizations
+- Old: historical world.md §6 treats elves as optional, dwarves primarily as craft, homelands/lifespans/relations open; excludes elven origin of weaving.
+- New: elves-and-dwarves.md Elves/Dwarves/Relationships establishes independent distant kingdoms and mountain communities; approximate lifespans 400–600 and 180–250 years respectively, trading and diplomacy, diverse occupations, same fundamental threadweaving.
+- Current: world.md §6 retains outdated "homelands, lifespans and relations open" blanket wording and reductive dwarven statement.
+- Recommendation: newer detailed peoples stand. Preserve no special elven origin of threadweaving and no requirement for major Book One participation; actual homeland names/details remain open.
+- Owner: elves-and-dwarves.md; world.md overview. Downstream: supporting cast and world scope.
+- Decision: pending.
+
+### R05-C-005 — Rare Varkesh coalitions and historical wars
+- Old: historical varkesh.md §1 says Varkesh do not conquer land or destroy civilization; politics.md §8 contains proposed Kharzug rumor/stronghold.
+- New: current varkesh.md §3 accepts in principle rare exceptional leader uniting thousands and threatening kingdom, occupied lost fortress, failed eradication campaign; exact details not developed.
+- Recommendation: Varkesh are persistent dispersed raiders normally, but rare large coalitions can seriously threaten a kingdom. Do not promote rumored Kharzug or a specific historical war/name/outcome to established fact yet.
+- Owner: varkesh.md species/history. Downstream: military history and rare threats.
+- Decision: pending.
+
+### R05-B-004 — Scope of Nhaleth's historical catastrophe
+- Old: historical world.md §12 says terrorized "the world" for decades, not geographically specific.
+- New: current elves-and-dwarves.md Historical and narrative boundaries establishes regional rather than global catastrophe, no elven/dwarven civilizational participation in defeat/imprisonment; some living elves could remember that era.
+- Current: world.md §12 retains worldwide-sounding language.
+- Recommendation: preserve decades of terror and newer developed catastrophe, but clarify regional impact (not literal worldwide war). Preserve nonparticipation of distant civilizations, and allow individual historical knowledge to remain open.
+- Owner: world.md historical overview and elves-and-dwarves.md historical boundary; bio chronology references. Downstream: avoid accidental global backstory.
+- Decision: pending.
+
+### Coverage additions
+| Source | Sections | Snapshot | Pass | Status | Findings |
+|---|---|---|---|---|---|
+| world.md | §§6,12,15 | historical/current | R03/R05 | partial | R05-C-003–004, B-003–004 |
+| bios/monsters/dreadstalker.md | Clear up, §§5–6 | historical/current | R05 | partial | R05-C-003 |
+| bios/monsters/giant-panther.md | identity, behavior, specimen | current | R05 | partial | R05-C-003–004 |
+| elves-and-dwarves.md | Elves, Dwarves, Relationships, historical boundaries | current | R05 | partial | R05-B-003–004 |
+| bios/monsters/varkesh.md | §§1,3–4 | historical/current | R05 | partial | R05-C-005 |
+| politics.md | §8 | historical/current | R02/R05 | partial | R05-C-005 |
+
+Other next topics: review creature profiles and ancient-location/primordial/character connections; no canon changes.
