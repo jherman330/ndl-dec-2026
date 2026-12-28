@@ -19,8 +19,8 @@ Noncanonical governance record. Do not ingest as fictional truth. No canonical f
 - [ ] R03 Religion, factions and history (batch 1 approved; coverage pending)
 - [ ] R04 Magic (batch 1 approved; coverage pending)
 - [ ] R05 Ecology and creatures (batches 1–2 approved; coverage pending)
-- [ ] R06 Ancient locations
-- [ ] R07 Primordial entities, antagonists and champions
+- [ ] R06 Ancient locations (batch 1 pending)
+- [ ] R07 Primordial entities, antagonists and champions (initial overlapping findings pending)
 - [ ] R08 Characters
 - [ ] R09 Cross-domain consistency
 - [ ] V01 Coverage verified
@@ -486,3 +486,63 @@ R04 remains open for final coverage including cross-domain review. No canon chan
 | politics.md | §8 | historical/current | R02/R05 | partial | R05-C-005 |
 
 Other next topics: review creature profiles and ancient-location/primordial/character connections; no canon changes.
+
+## R06/R07 — Ancient locations and primordial beings: Batch 1, awaiting author review
+
+### R06-C-001 — The original prison's physical location
+- Old: historical geography.md §§13–14 and bios/oruun.md §2 establish original cage at mountain-top ledge on Hollow Mountain, Underhollow lower and distinct.
+- New: current raw/narrative-ideas/act-one-cage-fraying-foreshadowing.md proposes vast cavern beneath mountain with pillars anchoring immense multicolored morphing web; explicitly marked proposed literary direction and requires location/mechanism reconciliation.
+- Current: geography.md and bios/oruun.md retain mountain-top ledge.
+- Recommendation: adopt cavern as physical setting of original cage if author explicitly chooses it, because it matches the later visual concept; retain Underhollow as distinct lower emergence point, exact elevation/route within mountain open. Do not treat proposed cutaway or full escape timing as canon automatically.
+- Owner: geography.md and bios/oruun.md; magic-system.md for binding. Downstream: map, opening foreshadowing, finale; no scene edit.
+- Decision: pending.
+
+### R06-C-002 — The Sanctum's ancient trials
+- Old: historical geography.md §12 references 20 December draft's ancient constructs, chambers and trials, guardian lizards. Draft trial details not locked.
+- New: current sanctum-of-embers.md Architecture explicitly prioritizes wonder, civilization and loss over puzzle-solving. New Chamber is elementary training now approved for children (R04-C-004); current bios/dragon-guardians.md establishes curious companions, no prophecy/boons.
+- Current: geography.md §12 still carries old trial reference.
+- Recommendation: keep extraordinary structures, instructional experiences and ancient learning; discard generic temple puzzles or guardian-imposed trials as mandatory canon. Children's exercise can be called a test without actual magical gatekeeping or reward.
+- Owner: sanctum-of-embers.md; guardian bio for behavior. Downstream: temple scene design.
+- Decision: pending.
+
+### R06-B-001 — Verdant Hollow's protective nature
+- Old: historical bios/yigoryl.md §§2,7 and geography.md §8 call canyon protected from evil, not entirely.
+- New: verdant-hollow.md Protection describes resistance to hostile supernatural corruption, difficult access but not perfect immunity. Current elderwood.md Moral ecology makes native predation, cruelty, Varkesh and giants part of life; Nhaleth is incompatible alien corruption.
+- Current: bios/yigoryl.md still says protected from evil.
+- Recommendation: new nuanced protection wins; sanctuary resists hostile supernatural corruption in particular, not moral evil or ordinary predators/death. It is a refuge, not invulnerable fortress.
+- Owner: verdant-hollow.md for protection, bios/yigoryl.md for entity/moral alignment. Downstream: sanctuary stakes.
+- Decision: pending.
+
+### R07-B-001 — Yigoryl's physical identity
+- Old: historical/current bios/yigoryl.md §1 describes immense tree, age unknown, repeatedly uses "it"; author truth planet's life energy to a degree; Nature affinity.
+- New: current verdant-hollow.md Yigoryl explicitly female primordial tree, approximate height 1,500–2,000 feet, trunk 250–350 feet in diameter, canopy nearly a mile, roots for miles; does not collectively shed leaves or enter winter dormancy. Older primordial nature/limits remain.
+- Recommendation: adopt newer female identity and scale, retain older Nature and life-energy truth, unknown origins and agency limits; no need to disclose all physical metrics or planetary nature to reader.
+- Owner: bios/yigoryl.md entity identity; verdant-hollow.md references location/ecosystem. Downstream: description/continuity.
+- Decision: pending.
+
+### R07-A-001 — Yigoryl and Sylvan's communication
+- Old: historical/current bios/yigoryl.md §§5–7 establishes caretaker/reverence, communication rare and not ready answers; fuller relationship unspecified.
+- New: verdant-hollow.md Personality and communication says centuries-developed relationship; rarely if ever recognizable telepathic speech, impressions/emotions, subtle physical motions and surrounding life, sometimes corrective or teasing. Current elderwood.md establishes Sylvan's perspective.
+- Recommendation: preserve both reverence and familiar relationship; favor nonverbal impressions rather than ordinary dialogue, no general new telepathy capability or convenient exposition. Staff's connection with Kimmi remains separate and its communication can develop.
+- Owner: bios/yigoryl.md and bios/sylvan.md relationship, verdant-hollow.md setting reference. Downstream: character interaction.
+- Decision: pending.
+
+### Coverage additions and known earlier approvals
+- R06-D-001: New Verdant Hollow contains tree, home and grotto (R01-C-001); research collection (R01-A-001); old travel estimate superseded (R01-C-006).
+- R06-D-002: Sanctum's surviving Keepers, former unique multi-weaving school and infrastructure already approved (R01-B-002, R03-C-002, R04-C-002–004).
+- R06-D-003: The Underhollow label and distinct first emergence point approved R01-B-003.
+- R07-D-001: Yigoryl supports life rather than moral good; approved Elderwood ecology and R05 decisions reinforce; specific sanctuary boundary is R06-B-001.
+- R07-D-002: Pending narrative ideas first-demon-fight-retreat-and-yigoryl.md and yigoryl-distress-staff-release.md do not change locked chronology, gift or defeat automatically. Record downstream for separate spine review.
+
+| Source | Sections | Snapshot | Pass | Status | Findings |
+|---|---|---|---|---|---|
+| geography.md | §§8,12–14 | historical/current | R06 | partial | R06-C-001–002, B-001 |
+| bios/oruun.md | §2 | historical/current | R06/R07 | partial | R06-C-001 |
+| raw/narrative-ideas/act-one-cage-fraying-foreshadowing.md | Visual direction/status | current | R06 | read as proposal | R06-C-001 |
+| sanctum-of-embers.md | architecture/Chamber | current | R06 | partial | R06-C-002 |
+| bios/dragon-guardians.md | identity/limitations | current | R06/R07 | partial | R06-C-002 |
+| bios/yigoryl.md | §§1–2,5–7 | historical/current | R06/R07 | partial | R06-B-001, R07-B-001, A-001 |
+| verdant-hollow.md | Yigoryl, Protection, Personality and communication | current | R06/R07 | partial | R06-B-001, R07-B-001, A-001 |
+| raw/narrative-ideas/first-demon-fight-retreat-and-yigoryl.md; yigoryl-distress-staff-release.md; sanctum-ancient-weave-discovery.md | status and setting boundaries | current | R06/R07 | read as proposal/literary direction | R06-C-002, R07-D-002 |
+
+No canonical file or narrative artifact changes.
