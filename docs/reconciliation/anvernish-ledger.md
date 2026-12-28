@@ -16,7 +16,7 @@ Noncanonical governance record. Do not ingest as fictional truth. No canonical f
 - [ ] P02 Inventory and source-section coverage complete
 - [ ] R01 Geography (in progress, batches 1–3 approved; remaining source coverage pending)
 - [ ] R02 Government, society and economy (prior visible approvals recovered; batch 1 approved; remaining coverage pending)
-- [ ] R03 Religion, factions and history
+- [ ] R03 Religion, factions and history (batch 1 pending)
 - [ ] R04 Magic
 - [ ] R05 Ecology and creatures
 - [ ] R06 Ancient locations
@@ -260,3 +260,62 @@ Source evidence checked against pinned historical/current snapshots; author's ea
 | geography.md | §5, §16 | historical/current | R02/R04 | partial | R02-B-002, B-005 |
 
 R01 remains open for full source/map coverage and cross-domain review. No source files migrated in this commit.
+
+## R03 — Religion, factions and history: Batch 1, awaiting author review
+
+### R03-A-001 — Diversity of belief
+- Old: historical world.md §11 allows differing local beliefs, nature worship and weaving-as-craft; which theology is true and existence of conventional gods apart from ancient powers are open.
+- New: current factions.md Church of the Singular Path and Keepers of the First Flame establish prominent Valdren traditions, internal dissent and historical transition; no claim of universal adherence.
+- Current: world.md §11 retains theological uncertainty.
+- Recommendation: keep newer named institutions and preserve pluralism across towns and peoples; no claim that other gods exist or that a single church represents all Avernesh.
+- Owner: world.md (world-level belief boundary), factions.md (institutional doctrines). Downstream: religious characterization.
+- Decision: pending.
+
+### R03-A-002 — Clergy and magical ability
+- Old: historical politics.md §7 explicitly states religious office does not grant weaving, clerics can be weavers, no separate divine magic system; belief may be partly right or wrong.
+- New: factions.md establishes a Vitality-weaving charity administrator and a Power-weaving Keeper, with no new mechanism. Church doctrine is explicitly not literal mechanics.
+- Current: politics.md §7 preserves this older detail within a stale proposed-clergy section.
+- Recommendation: retain the distinction; clergy can weave under normal rules, religion neither grants nor automatically excludes magic, no separate divine magic system. Preserve it while removing superseded clergy proposals.
+- Owner: magic-system.md for mechanism; factions.md for examples.
+- Decision: pending.
+
+### R03-C-001 — Duration of Nhaleth's historical terror
+- Old: historical world.md §12 and bios/aldemar.md §3 describe decades of terror before imprisonment.
+- New: current factions.md opening, magic-system.md historical decline, and bios/aldemar.md chronology lock place catastrophe and imprisonment approximately 350 years before Book One; exact sequence and dates open.
+- Current: world.md §12 and aldemar.md §3 retain decades language.
+- Recommendation: retain prolonged terror over decades as compatible with approximate historical epoch, avoid treating 350 years as exact date for every event. Exact onset, attack on Sanctum, and imprisonment dates remain open.
+- Owner: world.md historical overview; bios/aldemar.md and bios/monsters/nhaleth.md for individual chronology. Downstream: chronology checks.
+- Decision: pending.
+
+### R03-C-002 — Historical mage school and the Sanctum
+- Old: historical world.md §§4,11 and magic-system.md §§9,20 establish destruction of mage school, without developed institutional identity.
+- New: current magic-system.md Historical decline names Sanctum as a major teaching center attacked by Nhaleth and explicitly leaves whether mage school was the Sanctum or separate open; current sanctum-of-embers.md establishes surviving diminished complex.
+- Recommendation: preserve loss of multi-weaving instruction, establish Sanctum as one known historical teaching center, but leave whether the referenced destroyed school was identical or separate open unless author wants to settle it. No additional surviving school established.
+- Owner: magic-system.md for teaching history; sanctum-of-embers.md for location. Downstream: referents in historical exposition.
+- Decision: pending.
+
+### R03-A-003 — Physical scars of the historical conflict
+- Old: historical world.md §12 states bloody fighting tore giant rifts and leaves volcanic wreckage placement for later.
+- New: current factions.md and magic-system.md describe historical catastrophe, deaths and collapse of multi-weaving practice but do not establish particular physical scars or causes.
+- Current: world.md §12 retains statement.
+- Recommendation: preserve that conflict left enormous physical scars, including rifts in the land; leave exact locations, volcanic connections and current appearance open. Do not conflate those scars with Aldemar's dimensional rift or the failing prison crack.
+- Owner: world.md history; geography/region profiles only when author identifies locations. Downstream: optional historical landscape context.
+- Decision: pending.
+
+### Already-settled historical facts (no repeat approval)
+- R03-D-001: Approximate 350-year epoch explicitly approved in current factions.md, magic-system.md and bios/aldemar.md; supersedes earlier 200-year estimate. Exact chronology open.
+- R03-D-002: Keepers preserve dragon worship; Church distinct, mainstream doctrine not literal magical mechanics. R01-B-002 approved.
+- R03-D-003: Veiled Accord's core mandate, records and interaction with Sylvan covered by R02-A-002; historical Accord predates catastrophe per current magic-system.md.
+- R03-D-004: People were told demon was banished; actual imprisonment still retained in both versions of world.md §§11–12,18. Preserve reader/character belief separate from author truth.
+
+### Coverage additions
+| Source | Sections | Snapshot | Pass | Status | Findings |
+|---|---|---|---|---|---|
+| world.md | §§11–13,18 | historical/current | R03 | partial | R03-A-001, A-003, C-001–002, D-001–004 |
+| politics.md | §§4,7; Clear up #10 | historical/current | R02/R03 | partial | R03-A-002 |
+| factions.md | opening, Church, Keepers | current | R03 | partial | R03-A-001–002, C-001, D-001–002 |
+| magic-system.md | §§9,20, historical decline | historical/current | R03/R04 | partial | R03-C-001–002, D-001, D-003 |
+| bios/aldemar.md | §3, chronology lock | historical/current | R03/R07 | partial | R03-C-001 |
+| sanctum-of-embers.md | opening/architecture/archives (reviewed earlier) | current | R03/R06 | partial | R03-C-002 |
+
+R02 coverage remains open pending full audit. Canonical migration still separate.
