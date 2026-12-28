@@ -19,8 +19,8 @@ Noncanonical governance record. Do not ingest as fictional truth. No canonical f
 - [ ] R03 Religion, factions and history (batch 1 approved; coverage pending)
 - [ ] R04 Magic (batch 1 approved; coverage pending)
 - [ ] R05 Ecology and creatures (batches 1–2 approved; coverage pending)
-- [ ] R06 Ancient locations (batch 1 pending)
-- [ ] R07 Primordial entities, antagonists and champions (initial overlapping findings pending)
+- [ ] R06 Ancient locations (batch 1 approved; coverage pending)
+- [ ] R07 Primordial entities, antagonists and champions (initial overlapping findings approved; further review pending)
 - [ ] R08 Characters
 - [ ] R09 Cross-domain consistency
 - [ ] V01 Coverage verified
@@ -487,7 +487,7 @@ R04 remains open for final coverage including cross-domain review. No canon chan
 
 Other next topics: review creature profiles and ancient-location/primordial/character connections; no canon changes.
 
-## R06/R07 — Ancient locations and primordial beings: Batch 1, awaiting author review
+## R06/R07 — Ancient locations and primordial beings: Batch 1 — author approved (27 December 2026; implementation pending)
 
 ### R06-C-001 — The original prison's physical location
 - Old: historical geography.md §§13–14 and bios/oruun.md §2 establish original cage at mountain-top ledge on Hollow Mountain, Underhollow lower and distinct.
@@ -495,7 +495,7 @@ Other next topics: review creature profiles and ancient-location/primordial/char
 - Current: geography.md and bios/oruun.md retain mountain-top ledge.
 - Recommendation: adopt cavern as physical setting of original cage if author explicitly chooses it, because it matches the later visual concept; retain Underhollow as distinct lower emergence point, exact elevation/route within mountain open. Do not treat proposed cutaway or full escape timing as canon automatically.
 - Owner: geography.md and bios/oruun.md; magic-system.md for binding. Downstream: map, opening foreshadowing, finale; no scene edit.
-- Decision: pending.
+- Decision: Approved: newer prison design wins — original cage is within a vast cavern beneath/inside the mountain, stone pillars anchor a moving multicolored weave, not the old exposed mountain-top ledge. Final prison name unresolved; Hollow Mountain remains a working reference until naming resolved. Underhollow remains distinct lower emergence location unless later canon explicitly changes it. Exact routes, binding mechanics and escape chronology remain open.
 
 ### R06-C-002 — The Sanctum's ancient trials
 - Old: historical geography.md §12 references 20 December draft's ancient constructs, chambers and trials, guardian lizards. Draft trial details not locked.
@@ -503,7 +503,7 @@ Other next topics: review creature profiles and ancient-location/primordial/char
 - Current: geography.md §12 still carries old trial reference.
 - Recommendation: keep extraordinary structures, instructional experiences and ancient learning; discard generic temple puzzles or guardian-imposed trials as mandatory canon. Children's exercise can be called a test without actual magical gatekeeping or reward.
 - Owner: sanctum-of-embers.md; guardian bio for behavior. Downstream: temple scene design.
-- Decision: pending.
+- Decision: Approved: newer Sanctum design; retain educational experiences, ancient wonders and training chamber, retire generic mandatory puzzles/trials and guardian-imposed gatekeeping.
 
 ### R06-B-001 — Verdant Hollow's protective nature
 - Old: historical bios/yigoryl.md §§2,7 and geography.md §8 call canyon protected from evil, not entirely.
@@ -511,21 +511,21 @@ Other next topics: review creature profiles and ancient-location/primordial/char
 - Current: bios/yigoryl.md still says protected from evil.
 - Recommendation: new nuanced protection wins; sanctuary resists hostile supernatural corruption in particular, not moral evil or ordinary predators/death. It is a refuge, not invulnerable fortress.
 - Owner: verdant-hollow.md for protection, bios/yigoryl.md for entity/moral alignment. Downstream: sanctuary stakes.
-- Decision: pending.
+- Decision: Approved: newer sanctuary protection resists hostile supernatural corruption; not impervious or impregnable, does not exclude ordinary native life/death or moral wrongdoing by definition.
 
 ### R07-B-001 — Yigoryl's physical identity
 - Old: historical/current bios/yigoryl.md §1 describes immense tree, age unknown, repeatedly uses "it"; author truth planet's life energy to a degree; Nature affinity.
 - New: current verdant-hollow.md Yigoryl explicitly female primordial tree, approximate height 1,500–2,000 feet, trunk 250–350 feet in diameter, canopy nearly a mile, roots for miles; does not collectively shed leaves or enter winter dormancy. Older primordial nature/limits remain.
 - Recommendation: adopt newer female identity and scale, retain older Nature and life-energy truth, unknown origins and agency limits; no need to disclose all physical metrics or planetary nature to reader.
 - Owner: bios/yigoryl.md entity identity; verdant-hollow.md references location/ecosystem. Downstream: description/continuity.
-- Decision: pending.
+- Decision: Approved: adopt newer female primordial identity, monumental physical description and ecology; compatible earlier Nature/life-energy truth and mystery remain.
 
 ### R07-A-001 — Yigoryl and Sylvan's communication
 - Old: historical/current bios/yigoryl.md §§5–7 establishes caretaker/reverence, communication rare and not ready answers; fuller relationship unspecified.
 - New: verdant-hollow.md Personality and communication says centuries-developed relationship; rarely if ever recognizable telepathic speech, impressions/emotions, subtle physical motions and surrounding life, sometimes corrective or teasing. Current elderwood.md establishes Sylvan's perspective.
 - Recommendation: preserve both reverence and familiar relationship; favor nonverbal impressions rather than ordinary dialogue, no general new telepathy capability or convenient exposition. Staff's connection with Kimmi remains separate and its communication can develop.
 - Owner: bios/yigoryl.md and bios/sylvan.md relationship, verdant-hollow.md setting reference. Downstream: character interaction.
-- Decision: pending.
+- Decision: Approved: preserve centuries-old affectionate/familiar caretaker relationship and reverence, primarily nonverbal impressions/emotions and subtle manifestations, rare if any recognizable spoken telepathy; no convenient exposition or generalized telepathy.
 
 ### Coverage additions and known earlier approvals
 - R06-D-001: New Verdant Hollow contains tree, home and grotto (R01-C-001); research collection (R01-A-001); old travel estimate superseded (R01-C-006).
