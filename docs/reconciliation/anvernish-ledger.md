@@ -18,7 +18,7 @@ Noncanonical governance record. Do not ingest as fictional truth. No canonical f
 - [ ] R02 Government, society and economy (prior visible approvals recovered; batch 1 approved; remaining coverage pending)
 - [ ] R03 Religion, factions and history (batch 1 approved; coverage pending)
 - [ ] R04 Magic (batch 1 approved; coverage pending)
-- [ ] R05 Ecology and creatures (batch 1 approved; batch 2 pending)
+- [ ] R05 Ecology and creatures (batches 1–2 approved; coverage pending)
 - [ ] R06 Ancient locations
 - [ ] R07 Primordial entities, antagonists and champions
 - [ ] R08 Characters
@@ -435,7 +435,7 @@ R03 coverage remains open for full audit. No canonical file changes.
 
 R04 remains open for final coverage including cross-domain review. No canon changes.
 
-## R05 — Ecology and creatures: Batch 2, awaiting author review
+## R05 — Ecology and creatures: Batch 2 — author approved (27 December 2026; implementation pending)
 
 ### R05-C-003 — Dreadstalker versus Giant Panther
 - Old: historical bios/monsters/dreadstalker.md Clear up #2,6, §§5–6 proposes a solitary apex predator with innate apparent displacement; whether it is Kimmi's panther explicitly open.
@@ -443,14 +443,14 @@ R04 remains open for final coverage including cross-domain review. No canon chan
 - Current: dreadstalker.md and world.md §15 still hold older unresolved identity link.
 - Recommendation: keep giant panther as ordinary (albeit enormous) natural species without displacement. Treat Dreadstalker as a separate possible future creature/idea, not a confirmed identity or ability of this panther.
 - Owner: giant-panther.md for Book One predator; Dreadstalker retained as distinct proposal pending approval. Downstream: panther encounter; no scene edits.
-- Decision: pending.
+- Decision: Approved: retain giant panther as established Book One natural predator without displacement; Dreadstalker is a separate future creature idea, not the panther.
 
 ### R05-C-004 — Why the panther is behaving abnormally
 - Old: historical world.md §15 and geography.md §6 lock migration as Nhaleth's prison fails; panther one of creatures that fled.
 - New: giant-panther.md Elderwood specimen says organized patrol attack is atypical, ecological explanation unresolved; no corruption/possession established. Elderwood.md Moral ecology distinguishes native wildlife from alien Nhaleth.
 - Recommendation: preserve Nhaleth-driven ecological displacement as established context; don't make panther a demon servant or grant new abilities. Exact cause of attacking an organized patrol remains open (rather than inventing hunger, desperation or direct compulsion).
 - Owner: giant-panther.md for specimen, world.md for wider disturbance. Downstream: tactical/emotional scene context.
-- Decision: pending.
+- Decision: Approved: retain Nhaleth-driven ecological displacement and normal predator behavior; abnormal patrol attack remains partly unexplained, no possession or corruption established.
 
 ### R05-B-003 — Elves and dwarves as independent civilizations
 - Old: historical world.md §6 treats elves as optional, dwarves primarily as craft, homelands/lifespans/relations open; excludes elven origin of weaving.
@@ -458,14 +458,14 @@ R04 remains open for final coverage including cross-domain review. No canon chan
 - Current: world.md §6 retains outdated "homelands, lifespans and relations open" blanket wording and reductive dwarven statement.
 - Recommendation: newer detailed peoples stand. Preserve no special elven origin of threadweaving and no requirement for major Book One participation; actual homeland names/details remain open.
 - Owner: elves-and-dwarves.md; world.md overview. Downstream: supporting cast and world scope.
-- Decision: pending.
+- Decision: Approved: newer elves/dwarves civilizations and approximate lifespans, trade, diplomacy and independent political status stand. No special origin of threadweaving or mandatory major Book One involvement.
 
 ### R05-C-005 — Rare Varkesh coalitions and historical wars
 - Old: historical varkesh.md §1 says Varkesh do not conquer land or destroy civilization; politics.md §8 contains proposed Kharzug rumor/stronghold.
 - New: current varkesh.md §3 accepts in principle rare exceptional leader uniting thousands and threatening kingdom, occupied lost fortress, failed eradication campaign; exact details not developed.
 - Recommendation: Varkesh are persistent dispersed raiders normally, but rare large coalitions can seriously threaten a kingdom. Do not promote rumored Kharzug or a specific historical war/name/outcome to established fact yet.
 - Owner: varkesh.md species/history. Downstream: military history and rare threats.
-- Decision: pending.
+- Decision: Approved: newer Varkesh canon is foundation; retain compatibility with normal dispersed raiders and rare exceptional large coalitions threatening kingdoms. No specific Kharzug/war details inferred.
 
 ### R05-B-004 — Scope of Nhaleth's historical catastrophe
 - Old: historical world.md §12 says terrorized "the world" for decades, not geographically specific.
@@ -473,7 +473,7 @@ R04 remains open for final coverage including cross-domain review. No canon chan
 - Current: world.md §12 retains worldwide-sounding language.
 - Recommendation: preserve decades of terror and newer developed catastrophe, but clarify regional impact (not literal worldwide war). Preserve nonparticipation of distant civilizations, and allow individual historical knowledge to remain open.
 - Owner: world.md historical overview and elves-and-dwarves.md historical boundary; bio chronology references. Downstream: avoid accidental global backstory.
-- Decision: pending.
+- Decision: Approved: newer regional geographic scope of catastrophe, not worldwide; retain prolonged devastating history and physical evidence/scars as already approved. Distant elven/dwarven civilizations did not participate.
 
 ### Coverage additions
 | Source | Sections | Snapshot | Pass | Status | Findings |
