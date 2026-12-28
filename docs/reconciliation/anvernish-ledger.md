@@ -15,7 +15,7 @@ Noncanonical governance record. Do not ingest as fictional truth. No canonical f
 - [x] P01b Current comparison snapshot pinned and tree retrieved
 - [ ] P02 Inventory and source-section coverage complete
 - [ ] R01 Geography (in progress, batches 1–3 approved; remaining source coverage pending)
-- [ ] R02 Government, society and economy (prior visible approvals recovered; batch 1 pending)
+- [ ] R02 Government, society and economy (prior visible approvals recovered; batch 1 approved; remaining coverage pending)
 - [ ] R03 Religion, factions and history
 - [ ] R04 Magic
 - [ ] R05 Ecology and creatures
@@ -210,14 +210,14 @@ Source evidence checked against pinned historical/current snapshots; author's ea
 - R02-B-003 — Government. Historical politics.md §§1,5–6,13 and world.md §8 leave ruler/institutions largely open; current valdren-government.md locks 680-year monarchy, royal council, courts, taxes, regional autonomy and distinct forces. Current politics.md still contains superseded proposals despite precedence notice. **Decision: Approved (previous laptop review): newer government wins.** Owner: valdren-government.md.
 - R02-B-004 — Everyday trade magic. Historical world.md §7 leaves commonness and instruction open; current valdren-government.md Magic and government establishes accepted single-dimensional weaving in industry, agriculture, medicine, scholarship and military; stonehollow.md Industrial weavers and highmere.md Medicine/commerce establish examples. **Decision: Approved (previous explicit author clarification): magic is part of normal life, not every aspect; some ordinary tradespeople (e.g., smiths or bakers) use relevant magic; nonmagical people vastly outnumber weavers. No new dimensions or specific unapproved effects.** Owner: magic-system.md for prevalence/limits, world.md for social summary, domain profiles for specific professions.
 
-## R02 — Batch 1, awaiting author review
+## R02 — Batch 1 — author approved (27 December 2026; implementation pending)
 
 ### R02-C-001 — Army size
 - Old: historical politics.md §6 proposes 12,000 professional soldiers with a detailed force breakdown and war mobilization.
 - New: valdren-government.md Military and expanded leadership establishes branches, commanders and regional forces. Current politics.md precedence explicitly leaves army size open.
 - Recommendation: keep newer organization and leave numerical strength undecided; retain 12,000 only as a historical planning proposal, not canon.
 - Owner: valdren-government.md. Downstream: avoid implying fixed army strength.
-- Decision: pending.
+- Decision: Approved: keep newer military organization; numerical force strength remains undecided. 12,000 is only a historical proposal.
 
 ### R02-C-002 — Royal Watch responsibilities
 - Old: historical politics.md §2/clear up #2 describes military Watch, patrols, Kimmi as captain; Kaelin rank and file.
@@ -225,28 +225,28 @@ Source evidence checked against pinned historical/current snapshots; author's ea
 - Current: politics.md §2 retains terminology military watch; newer model more specific.
 - Recommendation: preserve the Watch as an armed uniformed protective force, not identical to the standing Royal Army; its patrol and law-enforcement functions coexist with frontier deployments such as Kimmi's. No change to roles.
 - Owner: valdren-government.md; politics.md summary and existing bios. Downstream: Watch scenes.
-- Decision: pending.
+- Decision: Approved: Royal Watch combines armed protective/patrol and frontier deployment functions with law enforcement, distinct from Royal Army.
 
 ### R02-C-003 — Highmere Watch command
 - Old: historical politics.md §2 and existing bios establish Commander Aldric Venn as local Watch leader and Kimmi's immediate superior.
 - New: current valdren-government.md expanded roster establishes Marshal Brennar Locke as Royal Watch commander, Captain Mara Wren as Highmere Watch captain, explicitly retaining Venn and leaving command boundaries open.
 - Recommendation: retain all existing roles without inventing reporting lines between Wren and Venn; Venn remains Kimmi's commander. Exact division of city duties can be developed when necessary.
 - Owner: valdren-government.md and individual biographies. Downstream: mission orders; no scene edits.
-- Decision: pending.
+- Decision: Approved: keep all current Watch leaders, including Venn as Kimmi's immediate superior; division of Wren/Venn responsibilities remains open.
 
 ### R02-A-002 — Accord's restraint and historical records
 - Old: historical politics.md §4 proposes observation before intervention, records of exceptional weavers, intervention when credible threat emerges. It states no authority over Sylvan; whether it keeps specific records about her is proposed.
 - New: veiled-accord.md opening and named Keeper of Records Sera Whitethorn establish multi-weaver monitoring, archive of history/magical knowledge, practical frontier defense; no explicit authority over Sylvan or observation protocol.
 - Recommendation: retain the compatible monitoring/credible threat approach and no formal authority over Sylvan. General historical records of exceptional weavers fit its mandate; leave specific Sylvan records undecided rather than inventing a dossier.
 - Owner: veiled-accord.md. Downstream: Nysera's mission characterization, not changed.
-- Decision: pending.
+- Decision: Approved with author clarification: the Accord's primary purpose is monitoring multi-weavers and other extraordinary matters of note/threats; multi-weavers are a central concern. Preserve observation, recordkeeping and credible-threat intervention; frontier and Varkesh defense are additional responsibilities, not a replacement for the core mandate. No formal authority over Sylvan; specific records about her remain open.
 
 ### R02-B-005 — Hall of Threads versus Circle of Weavers
 - Old: historical politics.md §3 and geography.md §5 say no single-thread school; proposed Circle of Weavers with 300 affiliates and Archweaver Theron never locked.
 - New: highmere.md Medicine, scholarship and magic establishes Hall of Threads teaching single-dimensional weaving under Magister Arwen Dacre. Current politics.md precedence says Circle not established, historic multi-weaver school remains destroyed, but §3 still says no school.
 - Recommendation: newer Hall of Threads stands; distinguish its single-dimensional study/training from destroyed historical multi-weaver teaching institutions. Drop unapproved Circle/300-member proposal from active canon. No mandatory Kaelin visit or restored multi-weaving curriculum.
 - Owner: highmere.md, magic-system.md for limits, politics/geography summaries. Downstream: R04 overlaps; do not ask twice.
-- Decision: pending.
+- Decision: Approved: newer Hall of Threads stands, teaches single-dimensional weaving; unapproved Circle proposal removed from active canon; historic multi-weaver school remains destroyed.
 
 ### Coverage additions
 | Source | Sections | Snapshot | Pass | Status | Findings |
