@@ -16,7 +16,7 @@ Noncanonical governance record. Do not ingest as fictional truth. No canonical f
 - [ ] P02 Inventory and source-section coverage complete
 - [ ] R01 Geography (in progress, batches 1–3 approved; remaining source coverage pending)
 - [ ] R02 Government, society and economy (prior visible approvals recovered; batch 1 approved; remaining coverage pending)
-- [ ] R03 Religion, factions and history (batch 1 pending)
+- [ ] R03 Religion, factions and history (batch 1 approved; coverage pending)
 - [ ] R04 Magic
 - [ ] R05 Ecology and creatures
 - [ ] R06 Ancient locations
@@ -261,7 +261,7 @@ Source evidence checked against pinned historical/current snapshots; author's ea
 
 R01 remains open for full source/map coverage and cross-domain review. No source files migrated in this commit.
 
-## R03 — Religion, factions and history: Batch 1, awaiting author review
+## R03 — Religion, factions and history: Batch 1 — author approved (27 December 2026; implementation pending)
 
 ### R03-A-001 — Diversity of belief
 - Old: historical world.md §11 allows differing local beliefs, nature worship and weaving-as-craft; which theology is true and existence of conventional gods apart from ancient powers are open.
@@ -269,7 +269,7 @@ R01 remains open for full source/map coverage and cross-domain review. No source
 - Current: world.md §11 retains theological uncertainty.
 - Recommendation: keep newer named institutions and preserve pluralism across towns and peoples; no claim that other gods exist or that a single church represents all Avernesh.
 - Owner: world.md (world-level belief boundary), factions.md (institutional doctrines). Downstream: religious characterization.
-- Decision: pending.
+- Decision: Approved with clarification: preserve diverse beliefs across communities/peoples, with Church of the Singular Path the dominant religious institution in Valdren. Keepers retain minority dragon-worship tradition. No claim of universal adherence or objectively confirmed theology.
 
 ### R03-A-002 — Clergy and magical ability
 - Old: historical politics.md §7 explicitly states religious office does not grant weaving, clerics can be weavers, no separate divine magic system; belief may be partly right or wrong.
@@ -277,7 +277,7 @@ R01 remains open for full source/map coverage and cross-domain review. No source
 - Current: politics.md §7 preserves this older detail within a stale proposed-clergy section.
 - Recommendation: retain the distinction; clergy can weave under normal rules, religion neither grants nor automatically excludes magic, no separate divine magic system. Preserve it while removing superseded clergy proposals.
 - Owner: magic-system.md for mechanism; factions.md for examples.
-- Decision: pending.
+- Decision: Approved: all magic follows the threadweaving system; religious office grants no separate power. Clerics can be weavers under ordinary rules.
 
 ### R03-C-001 — Duration of Nhaleth's historical terror
 - Old: historical world.md §12 and bios/aldemar.md §3 describe decades of terror before imprisonment.
@@ -285,14 +285,14 @@ R01 remains open for full source/map coverage and cross-domain review. No source
 - Current: world.md §12 and aldemar.md §3 retain decades language.
 - Recommendation: retain prolonged terror over decades as compatible with approximate historical epoch, avoid treating 350 years as exact date for every event. Exact onset, attack on Sanctum, and imprisonment dates remain open.
 - Owner: world.md historical overview; bios/aldemar.md and bios/monsters/nhaleth.md for individual chronology. Downstream: chronology checks.
-- Decision: pending.
+- Decision: Approved: decades of Nhaleth's terror culminating in imprisonment approximately 350 years before Book One; exact sequence and dates remain open.
 
 ### R03-C-002 — Historical mage school and the Sanctum
 - Old: historical world.md §§4,11 and magic-system.md §§9,20 establish destruction of mage school, without developed institutional identity.
 - New: current magic-system.md Historical decline names Sanctum as a major teaching center attacked by Nhaleth and explicitly leaves whether mage school was the Sanctum or separate open; current sanctum-of-embers.md establishes surviving diminished complex.
 - Recommendation: preserve loss of multi-weaving instruction, establish Sanctum as one known historical teaching center, but leave whether the referenced destroyed school was identical or separate open unless author wants to settle it. No additional surviving school established.
 - Owner: magic-system.md for teaching history; sanctum-of-embers.md for location. Downstream: referents in historical exposition.
-- Decision: pending.
+- Decision: Approved with author resolution: the historical multi-weaving school was the Sanctum of Embers itself; it was the only multi-weaving teaching institution in the established setting, not a separate school. The complex still exists with a small surviving community as established in newer canon; its multi-weaving instruction was destroyed/lost, no present active multi-weaving teaching established. Do not infer claims about wholly undefined overseas traditions.
 
 ### R03-A-003 — Physical scars of the historical conflict
 - Old: historical world.md §12 states bloody fighting tore giant rifts and leaves volcanic wreckage placement for later.
@@ -300,7 +300,7 @@ R01 remains open for full source/map coverage and cross-domain review. No source
 - Current: world.md §12 retains statement.
 - Recommendation: preserve that conflict left enormous physical scars, including rifts in the land; leave exact locations, volcanic connections and current appearance open. Do not conflate those scars with Aldemar's dimensional rift or the failing prison crack.
 - Owner: world.md history; geography/region profiles only when author identifies locations. Downstream: optional historical landscape context.
-- Decision: pending.
+- Decision: Approved: keep the extensively developed newer catastrophe history and add compatible physical scars in the landscape; exact locations and volcanic connections remain open.
 
 ### Already-settled historical facts (no repeat approval)
 - R03-D-001: Approximate 350-year epoch explicitly approved in current factions.md, magic-system.md and bios/aldemar.md; supersedes earlier 200-year estimate. Exact chronology open.
