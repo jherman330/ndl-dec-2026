@@ -30,9 +30,15 @@ As their world becomes larger, their bond becomes deeper. Kimmi need not lose he
 - **Sylvan — emotional:** She cannot remain detached from living. Caring for life is not the same as participating in it; she must reengage with the world and its people.
 - **Nysera — emotional:** She learns to trust Kaelin as a person despite her distrust of multi-weavers.
 - **Kaelin — power:** Limited Time weaving and weave-sight develop into the discovery of Power and the beginnings of multidimensional weaving.
-- **Kimmi — power:** Her unusual strength and resilience develop into awakened Vitality and a deepening relationship with Yigoryl and the staff.
+- **Kimmi — power:** Her unusual strength and resilience develop into awakened Vitality and a deepening relationship with Yigoryl, culminating in receipt of the staff.
 
 These are book-level directions, not mandatory scene beats. The existing arc files own detailed milestones and deltas. Demonstrating an established state is distinct from advancing a journey. Do not force every journey into every scene or invent conflict merely to satisfy an overlay.
+
+## Book One scope and ending — locked author direction, 28 December 2026
+
+Book One culminates in the confrontation with Nhaleth at the original cage while it is still restrained. The battered party retreats, with Oruun's intervention closing the escape passage, and reaches Yigoryl to recover. They believe Nhaleth remains entombed. While they are licking their wounds, the world shudders and Yigoryl reacts. Yigoryl gives Kimmi the staff, expressing sorrow at placing this burden upon her: “I am sorry, child. You should not have to bear this burden.” Exact wording remains provisional.
+
+Cut immediately. End scene, act and Book One. Do not confirm Nhaleth's escape to the reader, explain the staff, demonstrate its powers or append a further scene. The ultimate confrontation and Aldemar's final act are outside Book One. This scope gives the world, magic and character journeys room to develop.
 
 ## The antagonist — established facts and thematic opportunity
 
