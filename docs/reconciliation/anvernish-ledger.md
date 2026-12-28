@@ -14,7 +14,7 @@ Noncanonical governance record. Do not ingest as fictional truth. No canonical f
 - [x] P01a Historical baseline identified and tree retrieved
 - [x] P01b Current comparison snapshot pinned and tree retrieved
 - [ ] P02 Inventory and source-section coverage complete
-- [ ] R01 Geography (in progress, batches 1–2 approved; batch 3 pending)
+- [ ] R01 Geography (in progress, batches 1–3 approved; remaining source coverage pending)
 - [ ] R02 Government, society and economy (prior author review reported; verify evidence and all decisions)
 - [ ] R03 Religion, factions and history
 - [ ] R04 Magic
@@ -149,7 +149,7 @@ Author indicated in earlier conversation that R02 recommendations presented on l
 
 Implementation remains separate from author review; no canon changes in this decision-ledger commit.
 
-## R01 — Batch 3, awaiting author review
+## R01 — Batch 3 — author approved (27 December 2026; implementation pending)
 
 ### R01-C-005 — Elderwood extent
 - Old: historical geography.md §§6,17 describes forest across northern Valdren and west/north of settled road.
@@ -157,7 +157,7 @@ Implementation remains separate from author review; no canon changes in this dec
 - Current: geography.md §§6,17 still emphasizes only northern/western position.
 - Recommendation: retain older local orientation as the northern frontier portion, not a limit on the whole forest. Adopt new vast extent including southern mountains; map boundaries remain open.
 - Owner: elderwood.md; geography index/map. Downstream: map scale and journeys.
-- Decision: pending.
+- Decision: Approved: adopt newer enormous Elderwood extent (600–800 miles north–south and 250–400 at widest); older north/west descriptions are local orientation only, not the forest's extent. Exact boundaries remain open.
 
 ### R01-B-004 — Geographic climate uncertainty
 - Old: historical geography.md introduction/§20 says climates undecided.
@@ -165,7 +165,7 @@ Implementation remains separate from author review; no canon changes in this dec
 - Current: geography.md introduction/§20 still generalizes that climates are open.
 - Recommendation: newer regional environmental/climate facts win; leave only unspecified regional climates and seasonal details open.
 - Owner: ashen-peaks.md and elderwood.md, with geography summary. Downstream: weather consistency, no scene decisions.
-- Decision: pending.
+- Decision: Approved: adopt newer regional climates and environments; leave unspecified climatic and seasonal details open.
 
 ### R01-C-006 — Travel time to Verdant Hollow
 - Old: historical geography.md §§16–17 locks Highmere to Yigoryl's Canyon at 2–3 weeks; location lower in mountains.
@@ -173,14 +173,14 @@ Implementation remains separate from author review; no canon changes in this dec
 - Current: geography.md §16 retains old timing and label.
 - Recommendation: preserve 2–3 weeks as a provisional historical planning benchmark, not an established duration for the new sanctuary, until route and map are reconciled. Exact access requires Sylvan's guidance or another established means; no guaranteed discovery.
 - Owner: geography.md for travel, verdant-hollow.md for access. Downstream: itinerary timing.
-- Decision: pending.
+- Decision: Approved: use newer Verdant Hollow sanctuary geography and access constraints; supersede old 2–3 week travel estimate rather than carry it forward even provisionally. Duration and exact route remain open until mapped.
 
 ### R01-C-007 — Alderflow river
 - Old: historical geography.md §§2,16–17 establishes Silverrun as main river rising in Ashen Peaks and running south.
 - New: elderwood.md Named waters establishes Alderflow in northern forest, draining toward settled lowlands; its relation to Silverrun is explicitly unresolved. Current geography.md §16 confirms Silverrun runs through Highmere.
 - Recommendation: keep both named rivers, but do not assume Alderflow is a tributary of Silverrun until map reconciliation; leave the exact confluence/outlet open. Silverrun continues through Highmere.
 - Owner: elderwood.md for Alderflow, geography.md for hydrology/map. Downstream: map and trade route clarity.
-- Decision: pending.
+- Decision: Approved: preserve Alderflow and Silverrun as distinct named rivers; keep their connection or outlet unresolved until mapping. Silverrun passes through Highmere.
 
 ### R01-C-008 — Windreach Plains in the geographic index
 - Old: historical geography.md §§2,10 identifies Northwatch as northern outpost but gives little geography beyond it.
@@ -188,7 +188,7 @@ Implementation remains separate from author review; no canon changes in this dec
 - Current: geography.md §10 preserves this; §2 places table does not list Windreach Plains.
 - Recommendation: new canon stands; add Windreach Plains to the main place index with reference to windborne.md, preserving Northwatch as the principal connection, not assuming plains are ruled by Valdren or defining exact borders.
 - Owner: windborne.md; geography index. Downstream: map label and future regional context.
-- Decision: pending.
+- Decision: Approved: add Windreach Plains to geography index and map backlog, retaining location north of Northwatch and Windborne independence; exact political boundaries remain open.
 
 ### Coverage additions
 | Source | Sections | Snapshot | Pass | Status | Findings |
