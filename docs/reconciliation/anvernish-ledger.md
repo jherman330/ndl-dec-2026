@@ -20,7 +20,7 @@ Noncanonical governance record. Do not ingest as fictional truth. No canonical f
 - [ ] R04 Magic (batch 1 approved; coverage pending)
 - [ ] R05 Ecology and creatures (batches 1–2 approved; coverage pending)
 - [ ] R06 Ancient locations (batch 1 approved; coverage pending)
-- [ ] R07 Primordial entities, antagonists and champions (initial overlapping findings approved; further review pending)
+- [ ] R07 Primordial entities, antagonists and champions (initial overlapping findings approved; batch 2 pending)
 - [ ] R08 Characters
 - [ ] R09 Cross-domain consistency
 - [ ] V01 Coverage verified
@@ -546,3 +546,63 @@ Other next topics: review creature profiles and ancient-location/primordial/char
 | raw/narrative-ideas/first-demon-fight-retreat-and-yigoryl.md; yigoryl-distress-staff-release.md; sanctum-ancient-weave-discovery.md | status and setting boundaries | current | R06/R07 | read as proposal/literary direction | R06-C-002, R07-D-002 |
 
 No canonical file or narrative artifact changes.
+
+## R07 — Primordial entities and antagonists: Batch 2, awaiting author review
+
+### R07-C-001 — Oruun's memory of the primordial dragon
+- Old: historical bios/oruun.md §§1,3,8: mountain as old as planet, remembers primordial entity before time. Historical raw/decisions.md confirms dragon looking upon barren earth rock and making a sun; Oruun remembers the entity but references it discreetly.
+- New: current magic-system.md §18 clarifies dragon's full manifestation is dimensionally incompatible, possible future vision inspires curiosity rather than prophecy.
+- Current: bios/oruun.md still says saw the primordial entity before time and is as old as planet.
+- Recommendation: preserve Oruun as ancient mountain who remembers dragon's primordial encounter with Avernesh; do not state that Oruun predates the planet or define literal physical chronology before time. He may remember the dragon without knowing all of its nature. Preserve mystery and discreet disclosure.
+- Owner: bios/oruun.md; world.md cosmology/magic-system.md for dragon. Downstream: primordial reference; no scene edits.
+- Decision: pending.
+
+### R07-B-002 — Dragon lizards' role
+- Old: historical geography.md §12 mentions guardians/trials; historical magic-system.md §18 projects three tiny talking lizards, and raw/decisions.md open list refers to potential rare boon.
+- New: current bios/dragon-guardians.md establishes Aurex, Vael, Solis as curious independent noncombatant companions drawn to Kaelin's multi-weaver potential, with no bestowed Power, prophecy or boons; exceptional brief eye flash only a momentary distraction.
+- Recommendation: adopt newer companions and remove stale boon/test-gatekeeper assumptions. Keep source dragon, tiny form, elevated speech/chorus, shared-mind mechanics open. No additional combat capability.
+- Owner: bios/dragon-guardians.md; magic-system.md projection rules. Downstream: guardian encounter and companionship.
+- Decision: pending.
+
+### R07-A-002 — Aldemar's extraordinary breadth
+- Old: historical bios/aldemar.md Clear up #13/§6 leaves exact dimensions open, proposal lists Time, Power, Vitality, Distance.
+- New: current raw/decisions.md 23 December Aldemar's mastery and final act (author-approved journey design) directs mastery across four or five dimensions, persistent weaves, one or more familiars, magical items developed in his study; exact dimensions and mechanics open.
+- Current: bios/aldemar.md still lacks that broader approved characterization.
+- Recommendation: preserve his four-or-five-dimensional breadth, persistent weaves, familiars and developed artifacts as established capability/design direction, without fixing exact dimension names, points in chronology or individual mechanics. Do not infer familiar creation is universal magic.
+- Owner: bios/aldemar.md with reference to approved journey design; magic-system.md for mechanics. Downstream: historical story presentation, no spine edit.
+- Decision: pending.
+
+### R07-A-003 — Aldemar's guilt
+- Old: historical bios/aldemar.md describes centuries of torment and beloved former champion, but fuller emotional motivation open.
+- New: current raw/decisions.md 23 December Aldemar's mastery and final act documents haunted by lives taken through him, does not forgive himself, reassures Sylvan she was not to blame; his choice to do good is not objective responsibility for Nhaleth's acts.
+- Current: bios/aldemar.md retains general tortured state but the specific approved emotional truth is absent.
+- Recommendation: keep the former beloved champion and newer guilt/shame despite lack of moral culpability; keep compassion toward Sylvan. Treat exact final-act execution and book placement separately from this character truth.
+- Owner: bios/aldemar.md. Downstream: future emotional journey, not changed.
+- Decision: pending.
+
+### R07-C-002 — Nhaleth and the Demon Lord's motivations
+- Old: historical/current bios/monsters/nhaleth.md §§4–5 locks need for replacement host (Kaelin), escape, survival; Demon Lord hates Dragon, separate beings.
+- Raw draft current raw/raw-monsters.md Nhaleth origin and motivation proposes Demon Lord maliciously harming a world associated with the dragon, rather than conquering for territory, and Nhaleth introduced through the opening. Lock in raw/decisions.md confirms hatred, off-page lord, accidental rift, host need; does not explicitly lock every draft motive.
+- New: current magic-system.md §18 clarifies dragon's curiosity and interest in Avernesh; current Nhaleth bio locks multidimensional knots. No established explicit direct command/control relationship from lord to Nhaleth.
+- Recommendation: preserve host survival/escape and the larger alien rivalry as background; author may confirm malicious harm to the dragon-associated world as the Demon Lord's motive. Do not infer Nhaleth is a puppet or that the lord will appear. Keep Nhaleth's precise independent motives open beyond established survival/escape and host need.
+- Owner: bios/monsters/nhaleth.md and world.md cosmology.
+- Decision: pending.
+
+### Already settled (no repeat approval)
+- R07-D-003: Dragon's curiosity about possible future and dimensional incompatibility already carried in current magic-system.md §18/world.md §14.
+- R07-D-004: Host-dependent multidimensional knots explicitly locked; R04-D-005.
+- R07-D-005: Regional catastrophe, prolonged history, former champion and no global elven/dwarven participation covered earlier.
+- R07-D-006: Adopted cavern physical design, name open (R06-C-001); check all old ledge references in migration. Full escape and ending remain in proposed narrative restructuring, not automatic change from physical design approval.
+
+### Coverage additions
+| Source | Sections | Snapshot | Pass | Status | Findings |
+|---|---|---|---|---|---|
+| bios/oruun.md | identity, history, knowledge | historical/current | R07 | partial | R07-C-001 |
+| magic-system.md | §18 | historical/current | R07/R04 | partial | R07-C-001–002, B-002 |
+| bios/dragon-guardians.md | identity/limitations | current | R07 | reviewed for role | R07-B-002 |
+| bios/aldemar.md | capabilities, emotional history | historical/current | R07/R08 | partial | R07-A-002–003 |
+| raw/decisions.md | Dec 21, Dec 23 mastery/final act, Dec 27 locks | current | R07 | partial | R07-C-001–002, B-002, A-002–003 |
+| raw/raw-monsters.md | Nhaleth origin/motivation draft and author answers | current | R07 | partial | R07-C-002 |
+| bios/monsters/nhaleth.md | §§4–6 | historical/current | R07 | partial | R07-C-002, D-004 |
+
+No canon edits.
