@@ -38,6 +38,49 @@ Purpose: Preserve the author's required experiences, preferred existing material
 - This is setup for a meaningful post-panther progression. Once Kimmi awakens, their existing collaborative practice can deepen as they learn to increase and shape her capabilities, including reinforcement of her core rather than merely visible superficial/"beach" muscles. Exact capabilities, mechanics and sequence remain to be reconciled with her established journey and magic canon.
 - Avoid turning these early demonstrations into additional magical dimensions or implying she already possesses her post-awakening level of control.
 
+## Installment 2 — Larger world, character arcs, Sanctum and Book One climax
+
+### Early historical glimpse — Aldemar at his pinnacle
+
+- Include an early historical scene of the former champion Aldemar in his prime fighting giants (the prior idea used Grub Giants). Show awe-inspiring multidimensional mastery, precision, breadth, and combat power at the height of what a multi-weaver can accomplish. This is a deliberate glimpse of the pinnacle against which Kaelin's emerging capabilities can later be measured.
+- This competes for early attention with Kaelin's training scene and the cold opener, but all serve different reader experiences. Candidate architects should find an effective position and pacing; show Aldemar's mastery without prematurely explaining his eventual possession or survival. Reuse compatible material from the prior hero scene if available; exact choreography and dimensions remain subject to canon.
+- Continue to expose the living world organically, including everyday economic life, industry, commerce, magical craft, institutions and regional diversity. Experiences rather than exposition should enlarge the characters' and reader's sense of Avernesh.
+
+### Central emotional and thematic progression
+
+- Discovery leads to responsibility. As Kaelin and Kimmi encounter a world much bigger than their immediate home and recognize that their capabilities differ from ordinary people, they must also recognize their responsibility to that wider world. Alongside this progress, deepen their responsibility to one another: discovery -> recognition of unique capabilities -> responsibility to the world -> responsibility and vulnerability to each other. These are interwoven themes, not rigid scene-order requirements.
+- Kimmi knows Kaelin can see weaves and is special. She understands the tension between the Church's restrictive attitude (which she views dismissively) and the possibility of multi-weaving, even though she does not understand the magic in depth. They are discreet about his abilities; she does not openly discuss them. Do not imply that early Kaelin has already acquired or publicly demonstrated multiple dimensions.
+- Kimmi lives in the moment, is reckless, and her recklessness gets them into genuine trouble at some point; they survive or are saved. She is reluctant to commit emotionally because as a Watch captain she sees how easily people die; attachment creates the possibility of devastating loss. This should not erase her deeply established affection, attraction, friendship or existing attachment to Kaelin. It explains her reluctance to deepen the commitment.
+- Kaelin sees himself as Kimmi's protector. He struggles to reconcile that role with openly loving her and the possibility of exposing himself emotionally, changing or losing a cherished friendship. Both eventually realize that attachment and taking that emotional risk are necessary, not merely an obstacle to survival.
+- The panther encounter is a major emotional turning point for Kimmi: she first comprehends the depth of Kaelin's attachment/love through what he does to save her. His action changes how she understands their relationship, alongside her magical awakening and power advancement. Treat the emotional recognition and magical awakening as intimately connected narrative beats; do not establish love as a dimension or automatic magical mechanism. Preserve the existing rescue and established Vitality/active-weave mechanics; exact staging of her awareness in the aftermath remains open.
+- The prior installment's early shared experimentation is important setup for their later collaboration and increasing physical/magical capabilities.
+
+### Sanctum of Embers — extended narrative experience
+
+- Spend a substantial amount of Book One at the Sanctum, now developed as a vast ancient center of magical learning, architecture and scholarship. It is an experience of world scale, wonder, and magical education rather than a brief power-up stop.
+- Sylvan recognizes the extraordinary significance of Kaelin's emerging multidimensional potential through what happens around the panther. One of very few such people in this setting, he warrants cultivation, observation and guidance in her assessment. She therefore takes or directs the pair to the Sanctum.
+- Sylvan may accompany them to the site or simply send them; exact travel participation open. Author favors the Sanctum's primary discovery experience being Kaelin and Kimmi's together, with Sylvan not entering the complex alongside them. Confirm the precise division of their journeys while assessing candidates; do not invent a reason she cannot enter.
+- Kaelin discovers Power through his own capability and the Sanctum's teaching/discovery infrastructure, not via a lizard gift. He is now a multi-weaver but initially poor at integrating dimensions. Show the progression rather than instantaneous competence:
+  1. Power enhances physical blows.
+  2. He develops projected energy attacks.
+  3. He experiments with and begins integrating Time and Power.
+  His effective use and control improve through experimentation, effort and practice; new capabilities not yet established remain proposals. Contrast his early inelegance with the earlier glimpse of Aldemar's mastery.
+- Retain the established lizard companionship and the newer literary possibilities for the Sanctum (archive, infrastructure, children's training chamber) where they advance the relevant journeys; do not make every world profile a mandatory scene.
+
+### Nysera and the Veiled Accord
+
+- Introduce Nysera (the author said Nystra) and the Veiled Accord (formerly referred to in conversation as Watchers) earlier than the final confrontation, so her involvement is earned and readers have context for her capabilities, mandate and distrust.
+- Account for the timing and cause of her convergence with Kaelin, Kimmi and Sylvan; make it believable that she intervenes at the climax rather than appearing as a convenient rescue. Specific introduction, approach and degree of disclosure open. Preserve her independent judgment and established Distance progression; no automatic alliance or new powers.
+
+### Worsening disturbance and the new Book One climax
+
+- After the Sanctum, intensify signs of Nhaleth's disruption; the extent of the threat becomes progressively harder to ignore.
+- Establish a compelling, credible reason why Sylvan judges it necessary or prudent to go to the original cage. She is immensely experienced and knows what she once helped imprison; she must not simply choose a suicidal confrontation without adequate character motivation/evidence. The candidate architect should propose the rationale and how the situation changes from her expectations. Leave novel facts or new mechanics subject to author review.
+- **New Book One scope direction:** the climactic confrontation is at the original mountain cage as Nhaleth begins to emerge while still restrained, not a separate complete defeat of Nhaleth followed by a repeat battle. The team fights and is badly injured/exhausted; Kaelin recognizes that the demon is still held back, understands the danger of staying, and urges retreat. The climax tests the characters' newfound responsibility, limits, teamwork and judgment rather than delivering immediate mastery or victory over the demon. Preserve the distinction between original cage and Underhollow geography; the older separate-confrontation/complete-victory spine is not binding on these candidates. Exact confrontation geometry, degree of emergence, and binding status remain undecided.
+- Nysera intervenes with a very powerful bow shot/bolt; the author envisions dislodging a huge mass of stone to block or seal the gate/escape passage and give the group a chance to flee. One shot versus multiple shots, structural failure mechanism, location and temporary effectiveness remain open. Do not assume the rockfall restores the ancient magical containment or permanently defeats Nhaleth, or introduce unapproved bow powers. Establish plausible physical, magical and character setup.
+- Possible closing movement: survivors retreat toward Verdant Hollow/Yigoryl after the confrontation. Exact final image, subsequent staff-gift timing, whether the retreat forms Book One's closing scene, and the precise resolution of this book's emotional and external arcs remain for narrative design. Do not automatically apply the legacy final battle's Aldemar revelation/death or demon defeat; those major payoffs require an explicit new-scope decision.
+- Candidate spines must deliver a satisfying Book One conclusion despite an unresolved larger adversary, not merely stop during a battle. The author wants a strong new narrative rather than a forced conversion of the old scene list.
+
 ## Next installment
 
-Author has paused to preserve these notes and intends to provide more required narrative experiences before candidate spines are generated.
+Further author guidance may be added; no candidate spine generated yet. 
