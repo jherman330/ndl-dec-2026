@@ -37,7 +37,8 @@ It is a living animal and can be wounded and killed. No additional magical attac
 
 ## Elderwood specimen — Book One
 
-This individual is unusually large but biologically normal. Its behavior and presence in the affected area are abnormal. Directly engaging an organized Watch patrol rather than patiently isolating vulnerable prey is contrary to its usual hunting strategy. The underlying reason is not yet established in this bio. Do not invent corruption, possession or a new magical mechanism to explain it.
+This individual is unusually large but biologically normal. Its behavior and presence in the affected area are abnormal. Directly engaging an organized Watch patrol rather than patiently isolating vulnerable prey is contrary to its usual hunting strategy. The specimen is among wildlife displaced by Nhaleth's failing prison. The exact reason for deliberately attacking the patrol remains open. Do not invent corruption, possession or a new magical mechanism to explain it.
+No displacement powers; the Dreadstalker is a distinct future proposal.
 
 Sylvan is tracking this animal. Its encounter with the Watch belongs in the scene specification, not the species baseline.
 

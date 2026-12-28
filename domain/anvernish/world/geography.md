@@ -13,7 +13,7 @@ Draft for review. This file is the source of truth for places in Avernesh. Raw t
 
 This file holds geography. Character journeys, scene order, reader knowledge, and writing instructions live elsewhere. Magic is specified in `domain/anvernish/world/magic-system.md`. The world file is `domain/anvernish/world/world.md`.
 
-The working map stands as of 21 December 2026. Geography is sufficiently complete for narrative development. Travel times are approximate. Climates and population sizes remain open except where established in approved settlement profiles. Borders, exact travel paths, and distances beyond the standing approximate times stay open. The lower cave is named the Underhollow.
+The working map is provisional where newer regional profiles and routes require reconciliation. Established regional climates and populations stand; unspecified boundaries, seasonal detail and exact paths remain open. The lower emergence cave is Underhollow.
 
 ## Clear up
 
@@ -29,21 +29,21 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 ### Needs more attention
 
-4. **The mage school.** Locked 21 December 2026. The mage school is killed. The childhood scene can be the kids in a classroom. That classroom is not a mage school.
-5. **The valley.** Locked 21 December 2026. The choosing and Yigoryl are one place: the canyon. Multiple scenes. The waterfall, the lake, and the feeling of being held live there. Timing lives in scenes and beats. The Verdant Hollow remains Sylvan's home.
+4. **The mage school.** The Sanctum of Embers was the historical multi-weaving school; its multi-weaving instruction was lost. Highmere's Hall of Threads teaches single-dimensional weaving. The childhood classroom is neither institution.
+5. **The sanctuary.** Verdant Hollow encompasses Yigoryl, Sylvan's home and the grotto. See `verdant-hollow.md`. The older canyon label is not a separate destination.
 6. **The first field.** The first field is the Underhollow, the new cave entrance lower on the Hollow Mountain. It is not the cage site. The failing prison can still yank the demon back there. Locked 21 December 2026: the name is the Underhollow.
-7. **The cage.** Locked 21 December 2026. The original cage is at the mountain-top ledge of the Hollow Mountain. Alpine Lions live there and guard it. Remaining shape on that ledge can wait.
+7. **The cage.** The original prison is in a vast cavern within/beneath the mountain, with ancient stone pillars anchoring a moving multicolored containment weave. See §14.
 8. **The childhood place.** Locked 22 December 2026. The childhood scene takes precedent. The attack happens in a schoolhouse in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults. The childhood scene is a memory, not a country traveled back to in this book. Kimmi is 8. Kaelin is 12. Varkesh attack. The settlement name and the exact beats wait for scenes.
-9. **Alpine Lions.** Locked 21 December 2026. They live and guard the original cage at the mountain-top ledge of the Hollow Mountain. When and where the party encounters them waits for scenes and beats.
+9. **Alpine Lions.** Independent friends of the Sanctum, living and hunting in its surrounding mountains; no prison guard duty. Encounters remain open.
 10. **Cavern Crawlers.** Locked 21 December 2026. They can live in any underground place. Whether they appear in Book One, and where, waits for scenes and beats. Geography is updated after that.
-11. **Varkesh.** Locked 21 December 2026. They rove in bands and raid various parts. Book One does not go after their homeland.
+11. **Varkesh.** They rove in bands and raid various parts. Book One does not go after their homeland.
 12. **Giant kinds.** Locked 21 December 2026. Grub Giants live in wilderness. Crag Giants live in mountains. Briar Giants live in woodland.
-13. **Map.** Locked 21 December 2026. The working map stands with the locked names. Approximate travel times are locked. Borders and climates stay open.
+13. **Map.** Established routes retain applicable approximate times; revised sanctuary access and prison geography require mapping.
 14. The Fractured Plateau and the Waters Below stay ignored for now. Hollow Coin and the Fractured Watch stay out until they are reconciled with a scene.
-15. **Book One destinations.** Locked 21 December 2026. The narrative destinations, in sequence, are Highmere, Stonehollow, the Elderwood, the Sanctum of Embers, the Underhollow, Yigoryl's Canyon, and the Hollow Mountain cage. The settlement road network is geographic infrastructure. It is not the Book One route. Intermediate settlements may be visited, passed through, or bypassed. Visits to Timberfall, Northwatch, Ironreach, or a return to Stoneford are not required unless a scene needs them. Exact travel paths between destinations stay open until scenes. Yigoryl's Canyon is not an outbound stop before the temple.
+15. **Book One destinations.** Existing story route contains Highmere, Stonehollow, Elderwood, Sanctum, Underhollow, Verdant Hollow and the original prison. This is not the road network; intermediate settlements are optional. Exact paths remain open.
 16. **Opening places.** Locked 21 December 2026. Ordinary life takes place in the agricultural outskirts of Highmere. Kimmi then returns from patrol. The opening tavern is the watch tavern in Highmere. Kimmi does not own it.
-17. Whether the Dreadstalker is the panther is open. The panther lives in the Elderwood and fled. The woodland catalog is still proposed. The world file still lists unicorns, sprites, an owlbear, and a treant.
-18. **The grotto.** Locked 21 December 2026. The grotto is a feature within Yigoryl's Canyon. It is not a separate geographic location. Its physical details wait for scenes.
+17. The Giant Panther is the natural predator that fled the Elderwood; Dreadstalker is a distinct future creature proposal. See `elderwood.md` for active ecology.
+18. **The grotto.** Within Verdant Hollow; see its profile.
 19. After the panther the party travels a fair amount to the Sanctum of Embers. The exact path stays open until scenes. The settlement roads remain available infrastructure.
 
 ## 1. Overview
@@ -56,11 +56,11 @@ Avernesh holds forests, ranges, rivers, and wild country. Cities, villages, and 
 
 Human civilization occupies part of the land. Magical creatures, and older places, sit beyond the settled roads.
 
-Other continents, kingdoms, and civilizations are undefined. Borders stay open. The working map and approximate travel times are locked.
+Other continents and specific kingdoms remain largely undefined; see `elves-and-dwarves.md` for established distant civilizations. Borders and revised routes remain open.
 
 ## 2. Places
 
-Locked 21 December 2026 from the 20 December geography draft. The Sanctum of Embers lives in the Ashen Peaks.
+Current place index, including reconciled approved regional profiles. The Sanctum of Embers lies in the Ashen Peaks.
 
 | Place | Name | What it is |
 |---|---|---|
@@ -69,24 +69,26 @@ Locked 21 December 2026 from the 20 December geography draft. The Sanctum of Emb
 | Kingdom | Valdren | The kingdom of Book One |
 | Capital | Highmere | City of the watch. The watch tavern is here |
 | Royal castle | Crownspire | Castle in Highmere |
-| Mage school | none | Killed 21 December 2026 |
+| Weaving schools | Sanctum of Embers (historical); Hall of Threads (current) | Lost multi-weaving curriculum; current single-dimensional instruction |
 | Principal forest | the Elderwood | Life flees out of it |
-| Sylvan's home | the Verdant Hollow | Deep in the Elderwood |
-| The tree | Yigoryl, in Yigoryl's Canyon | Heart of life on the planet. Lower in the mountains. Still deep in woods and nature. The grotto is a feature of this canyon |
-| Mine and outpost | Stonehollow | Opening outpost. Combat happens inside the mine |
+| Sanctuary | Verdant Hollow | Mountain-enclosed basin containing Sylvan's home, Yigoryl and grotto |
+| The tree | Yigoryl | At heart of Verdant Hollow |
+| Mining settlement | Stonehollow | Fortified community (~1,800–2,500); Watch presence and mine |
 | Sea | the Frostmere Sea | North |
 | Sea | the Stormreach Sea | West |
 | Sea | the Sunward Sea | South and east |
-| River | the Silverrun | Rises in the Ashen Peaks and runs south through Highmere |
+| River | the Silverrun | Rises in Ashen Peaks and flows through Highmere |
+| River | Alderflow | Northern Elderwood toward settled lowlands; connection to Silverrun/outlet open |
 | River settlement | Stoneford | On the Silverrun |
 | Fortified logging settlement | Timberfall | Outer Elderwood; headquarters of the Veiled Accord |
 | Military outpost | Northwatch | Northern frontier |
+| Plains | Windreach Plains | North of Northwatch; independent Windborne; boundaries open |
 | Abandoned gem-mining settlement | Ironreach | Foothills of the Ashen Peaks. Destroyed approximately a century ago; reputedly haunted |
 | Temple | the Sanctum of Embers | In the Ashen Peaks. Dilapidated and overgrown. Power is in that ground |
 | Principal mountain range | the Ashen Peaks | High country beyond the frontier |
 | High mountain country | the White Crown | High peaks |
-| First fight with the demon | new cave entrance, lower on the Hollow Mountain | Name waits for scenes and beats. Not the cage site. The failing prison can still yank the demon back |
-| Original prison | the Hollow Mountain, mountain-top ledge | The cage. Alpine Lions live and guard it |
+| First demon confrontation | Underhollow | Lower emergence cave; not original prison |
+| Original prison | Hollow Mountain (working name) | Vast interior cavern; moving multicolored containment anchored to pillars |
 | Childhood place | A settlement in the vicinity of Highmere | A memory. Not a country traveled back to in this book. Highmere remains the town they serve in as adults |
 
 Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains are superseded names.
@@ -102,7 +104,7 @@ Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains are su
 - Principal mountain range: the Ashen Peaks
 - Principal river: the Silverrun
 
-Other continents, kingdoms, and civilizations are undefined.
+See `elves-and-dwarves.md` for established distant peoples; exact homeland names and overseas geography remain open.
 
 ## 4. Highmere
 
@@ -112,11 +114,11 @@ Highmere is the capital and principal economic center of Valdren and the city of
 
 It sits in the fertile heartland, with walls, markets, taverns, guild halls, barracks, and Crownspire castle. Roads and trade routes reach it. Agricultural outskirts lie around the city. The ordinary-life opening takes place there. Kimmi then returns from patrol. The opening tavern is the watch tavern in Highmere.
 
-The city's size and trade volume are open. The crown, the king, and the army are politics, specified in `domain/anvernish/world/politics.md`.
+The city's physical extent, population distribution and trade volume remain open. Government is detailed in `valdren-government.md`.
 
 ## 5. The mage school
 
-The mage school is killed. There is no school of one-thread weaving.
+The Sanctum's historic multi-weaving instruction was lost; the Hall of Threads in Highmere teaches single-dimensional weaving.
 
 A childhood schoolhouse can exist. It is not a mage school. The childhood attack happens in a settlement in the vicinity of Highmere.
 
@@ -124,9 +126,9 @@ A childhood schoolhouse can exist. It is not a mage school. The childhood attack
 
 The Elderwood is the old forest. Life flees out of it. The wood is seen before Sylvan is named. Old, alive, and large.
 
-It extends across northern Valdren and beyond its established borders. Human work sits mostly on the outer edge.
+The northern portion extends west and north of settled roads; the entire Elderwood extends far south into southern mountains, roughly 600–800 miles north–south and 250–400 miles at its widest. See `elderwood.md`.
 
-The first walk through it shows unicorns, sprites, an owlbear, a treant, waterfalls, mountains, and trees. The prison is not on that walk.
+The Elderwood includes unicorns, sprites, rare Grovekeepers, waterfalls, mountains and trees; specific encounters are narrative decisions.
 
 A panther lives in that country, and it is one of the creatures that fled.
 
@@ -136,7 +138,7 @@ Proposed woodland creatures are catalogued in `domain/anvernish/world/woodland-c
 
 ## 7. The Verdant Hollow
 
-The Verdant Hollow is Sylvan's principal home, deep in the Elderwood. Living trees, roots, stone, pools, and concealment. Shaped by centuries of Nature weaving. Her home holds centuries of journals, maps, observations, specimens, handwritten books, and records of magical phenomena.
+Verdant Hollow is the vast mountain-enclosed sanctuary containing Sylvan's residence, Yigoryl and the grotto. Her research collection is detailed in `bios/sylvan.md`; see `verdant-hollow.md`.
 
 She is not always there. She travels.
 
@@ -150,25 +152,25 @@ The Hollow Mountain is the prison, in the Ashen Peaks. She still knows the old p
 
 Yigoryl is the mythic tree of all life. Ancient and giant. What Sylvan cares for. Its bio is `domain/anvernish/world/bios/yigoryl.md`.
 
-The tree stands in Yigoryl's Canyon, lower in the mountains, on the way down from the temple. The canyon is still deep in woods and nature. It is not a conventional temple.
+Yigoryl stands at the heart of Verdant Hollow. The sanctuary is not a conventional temple. Its route and exact map position remain open.
 
-Yigoryl is the heart of life on the planet. The canyon is protected from evil, not entirely. It is a retreat to heal.
+The sanctuary resists hostile supernatural corruption but is not impregnable; ordinary life and death continue. See `verdant-hollow.md`.
 
-The grotto is a feature within Yigoryl's Canyon. It is not a separate geographic location. Its physical details wait for scenes.
+The grotto is a feature within Verdant Hollow, not an independent destination.
 
 The staff comes from Yigoryl's heart. After the wreck they retreat here to heal. That gift happens after the wreck, later than the temple.
 
-They rest here and choose each other. That choosing is a later scene in this same canyon. Timing lives in scenes and beats. The waterfall, the lake, and the feeling of being held live here.
+The existing choosing sequence takes place within the same sanctuary; timing lives in scenes and beats.
 
 ## 9. The choosing
 
-The choosing is in Yigoryl's canyon. It is not a separate valley. The Verdant Hollow remains Sylvan's home in the Elderwood.
+The choosing is in Verdant Hollow, not an independent canyon or valley.
 
 ## 10. The Northern Frontier
 
 The Northern Frontier is the transitional country between established Valdren and the Elderwood and Ashen Peaks. Logging, mining, farms, military posts, and commercial routes.
 
-Stoneford sits on the Silverrun. Stonehollow is a prosperous fortified frontier mining settlement and outpost. Its detailed working settlement profile, industry, infrastructure and local cast are in `domain/anvernish/world/stonehollow.md`. Population and existing Act One depiction require reconciliation. Timberfall sits near the outer Elderwood. It trades timber and wooden goods with Stonehollow for iron and metal goods, suffers frequent Varkesh raids and receives insufficient aid from Highmere. It hosts the Veiled Accord and a small elven presence. See `domain/anvernish/world/timberfall.md`. Northwatch is a military outpost supported by surrounding farms and a frontier economy. North of Northwatch lie the Windreach Plains, home to the nomadic Windborne, independent horse breeders and allied cavalry who trade with and depend on Northwatch. See `domain/anvernish/world/windborne.md`. Ironreach is an abandoned gem-mining settlement in the Ashen Peaks foothills. Approximately a century ago miners dug too deep and something emerged, killing most inhabitants. The crown sealed the roads and abandoned the settlement. See `domain/anvernish/world/ironreach.md` for the locked history.
+Stoneford sits on the Silverrun. Stonehollow is a prosperous fortified frontier mining settlement and outpost. Its detailed working settlement profile, industry, infrastructure and local cast are in `domain/anvernish/world/stonehollow.md`. Population is approximately 1,800–2,500; existing Act One portrayal remains a downstream review. Timberfall sits near the outer Elderwood. It trades timber and wooden goods with Stonehollow for iron and metal goods, suffers frequent Varkesh raids and receives insufficient aid from Highmere. It hosts the Veiled Accord and a small elven presence. See `domain/anvernish/world/timberfall.md`. Northwatch is a military outpost supported by surrounding farms and a frontier economy. North of Northwatch lie the Windreach Plains, home to the nomadic Windborne, independent horse breeders and allied cavalry who trade with and depend on Northwatch. See `domain/anvernish/world/windborne.md`. Ironreach is an abandoned gem-mining settlement in the Ashen Peaks foothills. Approximately a century ago miners dug too deep and something emerged, killing most inhabitants. The crown sealed the roads and abandoned the settlement. See `domain/anvernish/world/ironreach.md` for the locked history.
 
 Varkesh raiding bands use the west and east roads.
 
@@ -182,9 +184,9 @@ The Flight of Life riverside settlement is not a lock. The assignment is Stoneho
 
 The Ashen Peaks are the range beyond the frontier. Snow, valleys, caverns, plateaus, volcanic formations, ruins, and high country largely untouched by human rule.
 
-Alpine Lions are sapient mountain beings. Their bio is `domain/anvernish/world/bios/monsters/alpine-lions.md`. They live and guard the original cage at the mountain-top ledge of the Hollow Mountain. When and where the party encounters them waits for scenes and beats. The White Crown remains high mountain country.
+Alpine Lions are independent sapient beings of the mountain country around the Sanctum; see `bios/monsters/alpine-lions.md`. White Crown is a named high mountain area within the Ashen Peaks.
 
-Crag Giants live in the mountains. Giants remain monsters, not a nation. The family bio is `domain/anvernish/world/bios/monsters/giants.md`.
+Crag Giants live in mountains and form independent clans; see `bios/monsters/giants.md`.
 
 ## 12. The Sanctum of Embers
 
@@ -192,29 +194,29 @@ The Sanctum of Embers is old ground Sylvan knows. It is not the grotto.
 
 The Sanctum lives in the Ashen Peaks. The entrance is dilapidated and overgrown. Power is in that ground. Aurex, Vael, and Solis wake there. The Sanctum was founded to honor what its inhabitants believed was a dragon god. That belief has largely faded into folklore, rumor and speculation.
 
-Historically the Sanctum was a thriving, extensive mountain complex, aloof from common life. Its permanent community consisted primarily of Power weavers, with some multi-weavers. It became a center for training multi-weavers and advanced magical study across dimensions. Its halls and chambers held magical wonders, persistent weaves and experiments.
+Historically the Sanctum was a thriving, extensive mountain complex, aloof from common life. Its permanent community consisted primarily of Power weavers, with some multi-weavers. It was the only established historical institution teaching multi-weaving and advanced magical study across dimensions. Its halls and chambers held magical wonders, persistent weaves and experiments.
 
-Approximately 350 years ago Nhaleth attacked the Sanctum directly, killing many inhabitants. Survivors participated in the demon's imprisonment and suffered further losses. The diminished community subsequently withdrew from common life. Today the complex is old, dusty and largely abandoned, with a small surviving community, the Keepers of the First Flame, maintaining dragon worship in relative isolation. See `domain/anvernish/world/factions.md` for named custodians. Exact population, layout, specific wonders, and Aldemar's training history remain open.
+Approximately 350 years ago Nhaleth attacked the Sanctum directly, killing many inhabitants. Survivors participated in the demon's imprisonment and suffered further losses. The diminished community subsequently withdrew from common life. Today the complex is old, dusty and largely abandoned, with a small surviving community, the Keepers of the First Flame, maintaining dragon worship in relative isolation. See `domain/anvernish/world/factions.md` for named custodians. See `sanctum-of-embers.md` for established infrastructure and wonders; exact population, remaining layout and Aldemar's training history remain open.
 
 The Sanctum should retain physical evidence of its former grandeur and magical scholarship, including ancient multidimensional constructions. See the narrative idea `domain/anvernish/raw/narrative-ideas/sanctum-ancient-weave-discovery.md` for Kaelin's encounter.
 
-The 20 December draft also gives ancient constructs, chambers, and trials, and the three lizards as guardians.
+Ancient educational and architectural wonders survive. No mandatory trials or guardian gatekeeping; see `sanctum-of-embers.md` and `bios/dragon-guardians.md`.
 
 ## 13. The first field
 
 The first fight with the demon is at the Underhollow, a new cave entrance lower on the Hollow Mountain. The first field is not the cage site. The failing prison can still yank the demon back.
 
-Locked 21 December 2026, for now. During the centuries, water dripped and eroded the rock. The demon saw a small crack and exploited it over time. He dug down. He is still caged, only stretched and weaker. They meet him at that lower entrance.
+The original binding is deteriorating; exact failure and emergence mechanics remain open. Current story planning retains the distinct Underhollow encounter.
 
 ## 14. The Hollow Mountain
 
-The Hollow Mountain is the original prison, in the Ashen Peaks. The cage is at the mountain-top ledge. Alpine Lions live there and guard it. The last fight is at the original prison.
+The original prison lies within a vast cavern inside/beneath the mountain in the Ashen Peaks. Ancient stone pillars anchor moving multicolored containment weaves. Hollow Mountain is a working name; the final site name remains open.
 
-The mountain is older than the imprisonment. It was not originally made as a prison. His name is Oruun. Hollow Mountain remains the place name.
+The mountain is older than the imprisonment; it was not originally made as a prison. His name is Oruun.
 
-The cage is failing and has not failed. Locked 21 December 2026, for now: water dripped and eroded the rock over the centuries. The demon saw a small crack and exploited it. He dug down. He is still caged, only stretched and weaker.
+The original binding is deteriorating; exact mechanics and escape chronology remain open.
 
-The cage is at the mountain-top ledge. Remaining shape on that ledge can wait.
+Exact cavern geometry, pillar layout, binding mechanics and access are open.
 
 Sylvan and other weavers fought and imprisoned the demon. The other weavers' names are open. They are not multi-weavers. The 20 December draft's life-force sacrifice is not locked.
 
@@ -244,21 +246,21 @@ Approximate travel times, locked 21 December 2026. These are road and country ti
 | Stoneford to Stonehollow | 2–4 days |
 | Stonehollow to Timberfall | 2–4 days |
 | Timberfall to Northwatch | 3–6 days |
-| Stoneford to Ironreach | 3–5 days |
-| Highmere to Yigoryl's Canyon | 2–3 weeks |
-| Sanctum of Embers to the Hollow Mountain | 1–2 days |
+| Stoneford to Ironreach | Historical estimate only: 3–5 days; sealed roads, current access and duration unresolved |
+| Highmere to Verdant Hollow | Unmapped; previous canyon estimate superseded |
+| Sanctum of Embers to original prison | Historical planning estimate 1–2 days; applicability to interior cavern requires mapping |
 
-Yigoryl's Canyon is not an outbound stop before the temple. Exact paths between the locked destinations stay open until scenes. Travel still has to fit the country and these times.
+Verdant Hollow is not an established outbound stop before the temple. Exact routes and sanctuary access remain open.
 
 A portal is not ordinary travel.
 
 ## 17. Layout
 
-Highmere sits in the southern heartland. The Elderwood lies west and north of the settled road. The Silverrun rises in the Ashen Peaks and runs south through Highmere. The frontier settlements sit between the heartland and the peaks. The Sanctum of Embers and the Hollow Mountain sit in the Ashen Peaks. Yigoryl's Canyon sits lower in the mountains, on the way down from the temple. The Frostmere Sea lies north. The Stormreach Sea lies west. The Sunward Sea lies south and east.
+Highmere sits in the southern heartland. The Elderwood locally lies west and north of settled roads and also extends far south. Silverrun rises in Ashen Peaks and runs through Highmere; Alderflow's relationship to it is open. The Sanctum and mountain prison lie in the Ashen Peaks. Exact Verdant Hollow placement remains open. Frostmere Sea lies north, Stormreach Sea west, Sunward Sea south and east.
 
 The settlement road network runs Highmere to Stoneford, Stoneford to Stonehollow, Stonehollow to Timberfall, Timberfall to Northwatch, then Stoneford to Ironreach, then Ironreach toward the Sanctum of Embers. That network is geographic infrastructure, including historical roads. Roads to and through abandoned Ironreach are not assumed maintained, open or safe. It is not the Book One route.
 
-Locked 21 December 2026. The narrative destinations, in sequence, are Highmere, Stonehollow, the Elderwood, the Sanctum of Embers, the Underhollow, Yigoryl's Canyon, and the Hollow Mountain cage. Intermediate settlements may be visited, passed through, or bypassed. After the temple they travel down. The first fight is the Underhollow. After the first wreck they retreat to Yigoryl's Canyon. The last fight is the cage. Exact paths between destinations stay open until scenes.
+The existing narrative destinations are Highmere, Stonehollow, Elderwood, Sanctum, Underhollow, Verdant Hollow and original prison; exact journeys remain open. The road network is not the required itinerary.
 
 ## 18. Creature habitats
 
@@ -267,18 +269,18 @@ A creature should have a place it lives. Populations are not locked to rigid bor
 | Creature | Country |
 |---|---|
 | Ordinary animals | The land |
-| Unicorns, sprites, owlbear, treant | The Elderwood, on the first walk |
+| Unicorns, sprites, Grovekeepers | Elderwood |
 | Panther | The Elderwood. One of the creatures that fled |
 | Proposed woodland catalog | Forests. See `domain/anvernish/world/woodland-creatures.md` |
 | Varkesh | Rove in bands. Raid various parts, including the west and east roads. Homeland not sought in Book One |
-| Dreadstalker | Ordinary range open. Whether it is the panther is open |
+| Dreadstalker | Future creature proposal only; distinct from Giant Panther |
 | Grub Giant | Wilderness |
 | Crag Giant | Mountains |
 | Briar Giant | Woodland |
 | Cavern Crawler | Any underground place |
-| Alpine Lions | Mountain-top ledge of the Hollow Mountain. They guard the original cage |
+| Alpine Lions | Mountain country around the Sanctum; independent hunters and friends |
 
-The 20 December draft adds a fuller distribution: heartland wildlife; outer-forest fairies, sprites, and grazers; deep-forest panthers, Moonharts, Grovekeepers, and River Nymphs; foothill Grub Giants and Varkesh; underground Crawlers; high-mountain Alpine Lions and Crag Giants. That distribution is proposed. It does not drop unicorns, the owlbear, or the treant from the world file.
+See `elderwood.md`, `ashen-peaks-ecology.md` and current species profiles for established distribution. Other compatible older catalog entries are proposals only.
 
 Trolls, wyverns, elementals, and the rest of the older lists are not locked.
 
@@ -292,4 +294,4 @@ An underwater civilization, a subterranean kingdom, and a city in the clouds wer
 
 ## 20. Open
 
-Borders and climates. Exact travel paths. Distances beyond the standing approximate times.
+Borders, unspecified climates and seasonal details, exact travel paths, revised prison and sanctuary routes, Alderflow connection/outlet, and map placement remain open.

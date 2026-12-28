@@ -46,7 +46,7 @@ facts:
 
 # Aldric Venn
 
-Draft for review. This file is the working bio for Commander Aldric Venn. It is independently authored supporting canon. Existing prose does not need to use his name. He is not the proposed King Aldric IV.
+Draft for review. This file is the working bio for Commander Aldric Venn. It is independently authored supporting canon. Existing prose does not need to use his name. He is a Watch officer, not the king.
 
 ## 1. Identity
 
@@ -87,7 +87,7 @@ He knows Kimmi's competence well enough to trust her with the outpost assignment
 - He is Kimmi's immediate superior.
 - He has an old leg injury.
 - He assigns Kimmi the Stonehollow mission.
-- He is not King Aldric IV.
+- He is a Watch officer, not a monarch.
 
 ## 10. Open
 

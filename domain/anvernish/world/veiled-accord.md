@@ -2,7 +2,7 @@
 
 Author-approved and locked 26 December 2026.
 
-An ancient order of approximately 200 members, distinct from Valdren's Watch, headquartered in Timberfall with principal training grounds there. Its historic mandate of monitoring multi-weavers, sometimes helping and sometimes hindering them, and distrust of their potential danger remain intact. It also has substantial frontier defense responsibilities and frequently fights Varkesh. Generations of combat have given it the most extensive practical knowledge of Varkesh behavior in Valdren. Members include archers, scouts, swordsmen, trackers, scholars and magical specialists; not all are weavers.
+An ancient order of approximately 200 members, distinct from Valdren's Watch, headquartered in Timberfall with principal training grounds there. Its primary mandate is monitoring multi-weavers and other extraordinary matters of note or credible threats, with observation, records and intervention when credible threats arise. It sometimes helps and sometimes hinders; it distrusts their potential danger. No formal authority over Sylvan; specific records concerning her remain open. It also has substantial frontier defense responsibilities and frequently fights Varkesh. Generations of combat have given it the most extensive practical knowledge of Varkesh behavior in Valdren. Members include archers, scouts, swordsmen, trackers, scholars and magical specialists; not all are weavers.
 
 ## Leadership and notable people
 

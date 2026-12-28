@@ -11,13 +11,13 @@ status: draft
 
 Draft for review. This file is the working bio for the mountain. Raw talk stays in `domain/anvernish/raw/raw-bios.md`. Where raw disagrees with this file, this file stands until a clearance item is decided.
 
-Oruun is his locked name. Hollow Mountain is the locked name of the prison.
+Oruun is his locked name. Hollow Mountain is the working name of the original prison; site naming remains open.
 
 ## Clear up
 
 Items to decide, disambiguate, or give more attention. Answer by number.
 
-1. **The crack.** Water eroded the rock. The demon exploited the crack. How much of that he noticed, and when, is open.
+1. **Binding failure.** Exact failure and escape mechanics remain open, including when Oruun notices deterioration.
 
 The exact words of his speech and when he first speaks to the group live in scenes and beats. Locked 21 December 2026: Sylvan asked him to help cage the demon. The amount of time was easy for the mountain.
 
@@ -29,17 +29,17 @@ He is not a human, and he is not a weaver.
 
 ## 2. Place
 
-He is the Hollow Mountain, in the Ashen Peaks. The original prison is at his mountain-top ledge. Alpine Lions live there and guard it. The last fight is there.
+He is the mountain in the Ashen Peaks. The original prison is in a vast cavern within/beneath him, with anchored multicolored containment weaves. See `../geography.md`. The narrative ending remains subject to separate story planning.
 
-The first fight is at a new cave entrance lower on him. That entrance is not the cage site.
+The Underhollow is a distinct lower emergence cave, not the original cage.
 
 ## 3. History
 
-He saw the primordial entity before time, the one in the cold open, and he remembers him.
+Oruun is as old as Avernesh itself. The Dragon existed before him and was present when he came into existence; he remembers its primordial encounter. Exact cosmological chronology remains unknown.
 
 He has caged the demon for centuries. Sylvan and other weavers fought the demon and imprisoned it with him. Sylvan asked him for a sacrifice. They imprisoned a howling, thrashing, wounded demon.
 
-The cage is failing and has not failed. Water dripped and eroded the rock over the centuries. The demon saw a small crack, exploited it, and dug down. He is still caged, only stretched and weaker.
+The binding is deteriorating. Exactly how the failure progresses and how the demon escapes remain open.
 
 At the end he wakes and binds the demon hard, after Kaelin's weak attempt, angry that it escaped.
 
@@ -89,7 +89,7 @@ He refers to the dragon only very discretely.
 
 ## 8. Knowledge and belief
 
-He remembers the primordial entity from before time.
+He remembers the Dragon's primordial encounter with Avernesh; no literal chronology before time is established.
 
 He knows the demon. He has held it for centuries.
 
@@ -97,7 +97,7 @@ What he understands of Kaelin, Kimmi, and Sylvan, beyond the imprisonment, the t
 
 ## 9. Constraints
 
-- He is Oruun, the Hollow Mountain.
+- He is Oruun; Hollow Mountain is his working geographic name.
 - He is as old as the planet and lives for eons.
 - He has caged the demon for centuries.
 - He dislikes the demon.
@@ -113,4 +113,4 @@ What he understands of Kaelin, Kimmi, and Sylvan, beyond the imprisonment, the t
 
 ## 10. Open
 
-When he noticed the crack. What he understands of the living people. Speech words, first telepathy, and the sacrifice's content live in scenes and beats.
+When he noticed deterioration, exact failure mechanics, what he understands of living people, and speech details remain open.

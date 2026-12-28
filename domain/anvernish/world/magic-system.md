@@ -44,7 +44,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 11. Power and Force still need a boundary. Whether Force is its own dimension is open.
 12. Fortune and Continuity are unconfirmed. Continuity and Fortune are not the confirmed means of the prison binding.
 13. Formal energy limits and replenishment are deferred. The costly spend on Kimmi's body is the one locked cost.
-14. Permanent binding creation, persistence, and dismantling are deferred. The prison is a binding. Locked for now: water eroded a crack over the centuries, and the demon exploited it. He is still caged, only stretched and weaker.
+14. Persistent bindings exist; the original prison's binding is deteriorating. Exact failure, creation, maintenance and dismantling mechanisms remain open.
 15. Kaelin can manipulate Sylvan's weave at the panther. Whether a weaver can do that in general is open.
 16. Time has two modes. Combat Time is about half a second ahead and shrinks with fatigue. Focused Time can reach up to a few seconds and requires deliberate concentration. Whether that future is fixed, and whether Time can do more than perceive, is open. Time and Power are different dimensions. Each draws from a different place. Both burn Kaelin's available power equally.
 17. Portal limits are open. A portal is not ordinary travel, and it is not how the group reaches the cage.
@@ -195,7 +195,7 @@ Accessing more than one dimension does not automatically confer the ability to c
 
 Locked 21 December 2026. Kaelin does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open.
 
-The mage school is killed. The Veiled Accord has watched multi-weavers for hundreds of years, sometimes helping and sometimes hindering, and does not trust them.
+The Sanctum of Embers was the only established historical multi-weaving school; its instruction was lost. The independent Veiled Accord monitors multi-weavers and extraordinary threats, sometimes helping or hindering them.
 
 Aldemar, the human inside the demon, is a multi-weaver. The demon's name is Nhaleth. Nhaleth learned his weaving. The hold distorts his weave.
 
@@ -203,7 +203,7 @@ Aldemar, the human inside the demon, is a multi-weaver. The demon's name is Nhal
 
 Approximately 350 years ago, multi-weaving was uncommon but substantially more prevalent in Eldara than today. It was a recognized, taught discipline. Aldemar stood at its pinnacle.
 
-Before imprisonment, Nhaleth hunted and killed several accomplished multi-weavers. The demon's precise motives, the victims' identities and the sequence of these events remain open. The destruction of the mage school and loss of accumulated knowledge contributed to the decline. The Sanctum of Embers was a major center of multi-weaver training, primarily staffed by Power weavers; Nhaleth attacked it directly, and survivors helped imprison the demon at further cost. Its surviving complex is largely abandoned. Whether the previously referenced mage school was identical to the Sanctum or a separate institution remains open. After the catastrophe, societies associated multi-weaving with the demon; teaching and deliberate cultivation were suppressed, and the practice became largely lost and feared. Exact laws, jurisdictions, enforcement and surviving records remain open. Suppression of practice does not establish that innate potential disappeared. Whether training is necessary to awaken further affinities remains open.
+Before imprisonment, Nhaleth hunted and killed several accomplished multi-weavers. The demon's precise motives, the victims' identities and the sequence of these events remain open. The destruction of the mage school and loss of accumulated knowledge contributed to the decline. The Sanctum of Embers was a major center of multi-weaver training, primarily staffed by Power weavers; Nhaleth attacked it directly, and survivors helped imprison the demon at further cost. Its surviving complex is largely abandoned. The Sanctum was the historical multi-weaving school itself and the only such teaching institution in the established setting. No present multi-weaving teaching is established in Eldara; overseas traditions remain unknown. After the catastrophe, societies associated multi-weaving with the demon; teaching and deliberate cultivation were suppressed, and the practice became largely lost and feared. Exact laws, jurisdictions, enforcement and surviving records remain open. Suppression of practice does not establish that innate potential disappeared. Whether training is necessary to awaken further affinities remains open.
 
 The Veiled Accord predates the catastrophe; its existing monitoring role and distrust remain. How its mandate changed afterward is to be developed. Sylvan remembers the earlier age firsthand. Nysera inherits the historical legacy through the Accord.
 
@@ -291,7 +291,7 @@ Dynamic shimmer, extended relocation, external displacement, passenger blink, ap
 
 Nysera, the Veiled Accord archer, holds this one dimension. Her bio is `domain/anvernish/world/bios/nysera.md`.
 
-Some creatures may have innate magical properties without understanding threads. The Dreadstalker's displacement, if confirmed, is instinctive and limited. It is not Distance weaving. The Cavern Crawler's reinforced carapace and vibration sensitivity, if confirmed, are also innate. Alpine Lions sense magical disturbance without weaving.
+Plants and creatures can have innate magical properties without consciously weaving. Innate effects do not establish named dimensional affinities. Alpine Lions sense magical disturbance without weaving. The Dreadstalker is a separate unapproved future species concept; its proposed displacement is not a power of the Giant Panther.
 
 Portal limits are open: whether the destination must be known or visited, range, duration, size, how many can pass, whether an anchor is required, whether a binding can prevent a portal, and whether a portal can cross planes.
 
@@ -301,7 +301,7 @@ A binding is a weave that persists within or upon a body, object, creature, loca
 
 Magical weaves can exist within or be bound to physical objects. Some artifacts have extraordinary properties because of their origin, their maker, or the weaves they hold.
 
-The prison containing the demon is a binding. Bindings can deteriorate or fail. Locked for now: water eroded a crack over the centuries, and the demon exploited it. He is still caged, only stretched and weaker.
+The prison is a persistent binding and is deteriorating. Exact physical and magical failure mechanisms remain open. Other persistent weaves can survive for centuries and sometimes be operated without understanding how to create or repair them; see `sanctum-of-embers.md`.
 
 The detailed mechanics of creating, sustaining, modifying, and dismantling permanent bindings are deferred.
 
@@ -357,7 +357,7 @@ Formal energy limits and replenishment are deferred.
 
 ## 20. Knowledge and teaching
 
-The mage school is killed. Contemporary weavers may know techniques without knowing their dimensional source. How weaving is taught is open.
+The Hall of Threads in Highmere teaches single-dimensional weaving. The Sanctum's historical multi-weaving school was destroyed as a teaching institution, although the complex and some ancient systems survive. Its Chamber of First Threads was originally designed to teach children; it facilitates compatible practitioners' discovery and practice, not automatic access or mastery. Contemporary weavers may know techniques without knowing their dimensional source. Nonweavers vastly outnumber weavers; some ordinary tradespeople, including smiths and bakers, use applicable magic. Religious office confers no different magic; clerics may weave under ordinary rules.
 
 A technique can be learned by instruction, observation, repetition, or experiment. Successful use does not require knowledge of the cosmology.
 
@@ -405,4 +405,4 @@ True, and not common knowledge:
 
 ## 22. Open
 
-The complete dimensional taxonomy. The origin of magic. Whether an aberrant weave can be repaired. The relationship between dimensions and planes. The origin of dimensional affinity. Whether affinity can be learned. How common weavers are. The difference between holding a weave and being a weaver. Energy limits and replenishment. Binding persistence and failure. Unweaving and repair. Advanced multi-weaving. Counterweaving. How Nature healing and Vitality differ. How the weaving metrics sit against the five weaver attributes. The Power and Force boundary. Fortune. Continuity. Whether Time shows a fixed or possible future. Healing limits. Portal requirements. The staff's magical structure. The prison's deterioration. Whether an aberrant weave can be repaired. The lizards' shared mind, or lack of it.
+The complete dimensional taxonomy. The origin of magic. Whether an aberrant weave can be repaired. The relationship between dimensions and planes. The origin of dimensional affinity. Whether affinity can be learned. Exact prevalence and distribution of weavers. Matter and Force are unconfirmed dimensions; approved industrial effects do not prove either. The difference between holding a weave and being a weaver. Energy limits and replenishment. Binding persistence and failure. Unweaving and repair. Advanced multi-weaving. Counterweaving. How Nature healing and Vitality differ. How the weaving metrics sit against the five weaver attributes. The Power and Force boundary. Fortune. Continuity. Whether Time shows a fixed or possible future. Healing limits. Portal requirements. The staff's magical structure. The prison's deterioration. Whether an aberrant weave can be repaired. The lizards' shared mind, or lack of it.

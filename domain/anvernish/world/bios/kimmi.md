@@ -120,7 +120,7 @@ facts:
     confidence: observed
     stance: fact
     true_in: domain/anvernish/book1/scenes/yigoryl
-  - statement: Kimmi and Kaelin choose each other at Yigoryl's Canyon.
+  - statement: Kimmi and Kaelin choose each other at Verdant Hollow.
     confidence: observed
     stance: fact
     true_in: domain/anvernish/book1/scenes/choosing
@@ -209,7 +209,7 @@ After the panther the party travels a fair amount to the mountains. She is seen 
 
 They fight the demon and lose. The cage yanks the demon back, or thrashes it until it retreats.
 
-After the wreck they retreat to Yigoryl to heal. Yigoryl gives the staff. Sylvan's face is horror. The staff sings to Kimmi. In a later scene in that same canyon they rest, and she and Kaelin choose each other.
+After the wreck they retreat to Yigoryl to heal. Yigoryl gives the staff. Sylvan's face is horror. The staff sings to Kimmi. In a later scene in the same sanctuary they rest, and she and Kaelin choose each other.
 
 At the last battle she fights the demon. She dies only in this last battle. The human brings her back as his last gesture.
 
@@ -255,7 +255,7 @@ She trusts him with her life. She understands his habits, humor, capabilities, a
 
 She has largely kept the depth of her romantic feelings private. Her reluctance to initiate a romantic relationship is not a lack of attraction, and it is not uncertainty about whether Kaelin matters to her. She is afraid of taking a step that could fundamentally change one of the most important relationships in her life. She is comfortable with their existing partnership. Committing to something more requires a kind of vulnerability she generally avoids. Her adult feelings for Kaelin are longstanding, unusually deep, and largely unspoken, and that adult distinction is not current childhood. Those feelings are qualitatively different from her casual attractions and encounters, and that adult distinction is not current childhood. She trusts him profoundly, and that adult distinction is not current childhood. Acknowledging the depth of her feelings and making herself emotionally vulnerable to him are difficult for her, and that adult distinction is not current childhood. At the start of Book One this remains unspoken, and that adult distinction is not current childhood. Romantic commitment, mutual confession, and later developments are not established early, and that adult distinction is not current childhood.
 
-At the start of Book One they have not yet chosen each other as romantic partners. The relationship already has familiar closeness, banter, unspoken affection, mutual trust, attraction, and companionship. The choosing at Yigoryl's Canyon is an act of courage for her. She allows herself to commit to something meaningful beyond the immediate moment.
+At the start of Book One they have not yet chosen each other as romantic partners. The relationship already has familiar closeness, banter, unspoken affection, mutual trust, attraction, and companionship. The choosing at Verdant Hollow is an act of courage for her. She allows herself to commit to something meaningful beyond the immediate moment.
 
 She becomes the more physically imposing combatant.
 

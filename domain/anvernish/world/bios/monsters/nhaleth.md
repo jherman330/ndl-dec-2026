@@ -22,9 +22,9 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 2. **Kind.** Locked. Nhaleth is a venom-like symbiote. It captured Aldemar centuries ago and wears him. People believe it consumed him. The outer body is about eight and a half feet. The hold distorts his weave. The demon learned his weaving.
 
-3. **Lord.** The demon lord lives in other dimensions, stays off the page, and is never met. The venom-like demon is what came through, not the lord. Destroying Nhaleth does not defeat the lord. Locked later the same day: the lord hates the Dragon. They know each other. Both are close to gods. The hatred stays off the page and may be referenced.
+3. **Lord.** The demon lord lives in other dimensions, stays off the page, and is never met. The venom-like demon is what came through, not the lord. Destroying Nhaleth does not defeat the lord. Locked later the same day: the lord hates the Dragon. They know each other. Both are close to gods. The hatred stays off the page and may be referenced. The Demon Lord seeks malicious harm to the Dragon-associated world rather than conquest. Nhaleth is not its puppet.
 
-4. **Prison.** Oruun has caged it for centuries. The cage is failing and has not failed. Water eroded a crack. Nhaleth exploited it, dug down, and is still caged, only stretched and weaker. The lower cave is named the Underhollow.
+4. **Prison.** Oruun has held Nhaleth for centuries. The binding is deteriorating; exact failure and escape mechanics remain open. Underhollow is the distinct lower emergence cave.
 
 5. **Fights.** First fight: the Underhollow. They lose. It could finish them. The cage yanks it back, or thrashes it until it is weak enough to retreat. It laughs and tears off. That is not mercy. Last fight: the original prison. They defeat it. They do not imprison it again.
 
@@ -42,7 +42,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 11. **Cage weave.** How the failing cage disturbs the weave stays TBD.
 
-12. **Cage shape.** The remaining shape of the cage stays TBD.
+12. **Cage shape.** Vast cavern with stone pillars anchoring moving multicolored containment; see geography. Exact geometry remains open.
 
 13. **Naming on the page.** When Nhaleth is named waits for scenes and beats.
 
@@ -58,17 +58,17 @@ It weaves only through the host, exploiting Aldemar's multi-dimensional magical 
 
 ## 2. Place
 
-The prison is the Hollow Mountain. The cage is at the mountain-top ledge. After the crack, Nhaleth dug down. The first Book One fight is the Underhollow, the new cave entrance lower on the mountain. The last fight is the original prison.
+The original prison is an immense cavern within/beneath the mountain. Underhollow is the distinct lower emergence cave; the existing confrontation structure is not changed by this geography decision.
 
 ## 3. History
 
-Aldemar accidentally opened a rift into the Demon Lord's dimension. Nhaleth came through and absorbed him. It terrorized the world for decades. Sylvan could stand against it at first. Later the possessed master was more than she was. Sylvan and other weavers fought and imprisoned it. The world was told the demon was banished.
+Aldemar accidentally opened a rift into the Demon Lord's dimension. Nhaleth came through and absorbed him. It terrorized the affected region for decades, culminating in imprisonment approximately 350 years before Book One. Sylvan could stand against it at first. Later the possessed master was more than she was. Sylvan and other weavers fought and imprisoned it. The world was told the demon was banished.
 
 ## 4. Character
 
 Nhaleth has no human morality. It uses Aldemar's gifts.
 
-It needs a replacement host. Kaelin is that host, or at least the troublesome hero it would like to kill so it can move to him. It wants to escape the failing prison and keep existing in Avernesh.
+It needs a replacement host. Kaelin is that host, or at least the troublesome hero it would like to kill so it can move to him. It wants to escape the failing prison and keep existing in Avernesh. Nhaleth acts independently; its survival and replacement-host motives are distinct from the Demon Lord's malicious rivalry with the Dragon.
 
 ## 5. Relationships
 
@@ -119,4 +119,4 @@ People believe the demon was banished and that it consumed the master. Both beli
 
 ## 10. Open
 
-Whether an aberrant weave can be repaired. How the failing cage disturbs the weave. The remaining cage shape. When Nhaleth is named. Fight beats. The other weavers' names. Bulk, Seam, and Oath if scenes need a shell name.
+Whether an aberrant weave can be repaired. How the failing cage disturbs the weave. Exact cage geometry and binding/escape mechanics. When Nhaleth is named. Fight beats. The other weavers' names. Bulk, Seam, and Oath if scenes need a shell name.

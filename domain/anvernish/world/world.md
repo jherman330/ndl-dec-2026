@@ -45,7 +45,7 @@ Physical life sits among other dimensions. A weaver draws on a dimension as thre
 
 Most people do not know what a dimension is. A one-thread weaver can be wrong about the source of the craft and still be good at it.
 
-The dragon lives in other dimensions. It cannot come into this plane in full. It is so powerful it cannot yet be described. Whether it is a god is open. A demon lord lives in other dimensions as well: so powerful it cannot yet be described, never met, and off this plane. Whether it is a god is open. Whether those two know each other is open. They do not cross paths with Sylvan. She knows of them. They probably think she is an ant.
+The dragon lives in other dimensions. It cannot come into this plane in full. It is so powerful it cannot yet be described. Whether it is a god is open. A demon lord lives in other dimensions as well: so powerful it cannot yet be described, never met, and off this plane. Whether it is a god is open. They know each other; the Demon Lord hates the Dragon. They do not cross paths with Sylvan. She knows of them. They probably think she is an ant.
 
 ## 4. Magic System
 
@@ -53,53 +53,53 @@ High-level only. The source of truth for magic is `domain/anvernish/world/magic-
 
 A thread is a raw manifestation of magic. A weave is a deliberate arrangement of threads. Most weavers hold one dimension. A multi-weaver can join threads from different dimensions. The only author-established living multi-weavers in present-day Eldara are Kaelin and the human inside the demon. Overseas prevalence is unknown.
 
-Ordinary magic is a craft. The mage school is killed.
+Ordinary magic is a craft. Nonweavers vastly outnumber weavers; some tradespeople use relevant single-dimensional magic. The Hall of Threads teaches it; the Sanctum's historical multi-weaving curriculum was lost.
 
 A body can hold a lasting weave. A costly spend can buy a little strength when that lasting weave is gone. Kimmi is Vitality. Nature is life. Sylvan can heal because Nature is life. Potency, Scale, Control, Reach, Complexity, and Efficiency and endurance apply to every dimension a weaver uses.
 
-How common practical magic is, and whether it has remade trade and war, is open.
+Exact prevalence, local distribution and economic effects beyond established examples remain open.
 
 ## 5. Geography
 
 High-level only. The source of truth for places is `domain/anvernish/world/geography.md`.
 
-Avernesh is the world. Eldara is a continent. Valdren is a kingdom. Highmere is the capital and the city of the watch. The Elderwood is the old forest. The Ashen Peaks are the high range. Detailed places, the working map, and approximate travel times live in `domain/anvernish/world/geography.md`. That file owns detailed geographic information. Climates stay open.
+Avernesh is the world. Eldara is a continent. Valdren is a kingdom. Highmere is the capital and the city of the watch. The Elderwood is the old forest. The Ashen Peaks are the high range. Detailed places, the working map, and approximate travel times live in `domain/anvernish/world/geography.md`. That file owns detailed geographic information. Established regional climates stand; unspecified details remain open.
 
-Sylvan belongs to the Elderwood, the Verdant Hollow, Yigoryl, and the old prison country. Yigoryl lives in Yigoryl's Canyon, lower in the mountains, still deep in woods and nature. The grotto is a feature within that canyon. It is the heart of life on the planet, and a retreat to heal. They rest there and choose each other, in a later scene than the healing and the staff. The Sanctum of Embers is ground she knows, in the Ashen Peaks. It is not the grotto. The temple entrance is dilapidated and overgrown.
+Sylvan belongs to the Elderwood and Verdant Hollow, the vast sanctuary containing Yigoryl, her residence and the grotto. It is a retreat to heal. The Sanctum is distinct; see detailed geography and profiles.
 
-The demon is fought in two places. The first field is the Underhollow, a new cave entrance lower on the Hollow Mountain. It is not the cage site. The last fight is at the original prison. The Hollow Mountain is the prison. The cage is at the mountain-top ledge. Alpine Lions live there and guard it. Water eroded a crack over the centuries. The demon exploited it, dug down, and is still caged, only stretched and weaker.
+The Underhollow is a distinct lower emergence cave, not the original prison. The original cage is in a vast mountain cavern anchored to pillars; see `geography.md`. Its binding is deteriorating; exact failure and escape mechanics remain open.
 
 ## 6. Races and Species
 
 Humans are the common people. The watch, Sylvan, and the imprisoned master are human. Kaelin's bio is `domain/anvernish/world/bios/kaelin.md`. Kimmi's bio is `domain/anvernish/world/bios/kimmi.md`. The imprisoned master's name is Aldemar. His bio is `domain/anvernish/world/bios/aldemar.md`.
 
-Dwarves are in the world as craft: metal, stone, the finding of flaws. They are not a second cast.
+Dwarves have independent mountain civilizations, diverse occupations and traditions of craft; see `elves-and-dwarves.md`.
 
-Elves exist; a small number of elven emissaries, craftspeople and representatives live in predominantly human Timberfall. Their wider civilization remains open. The wood already has Yigoryl, sprites, and treants. Elves are not the source of threadweaving.
+Elves have independent distant kingdoms, trade and diplomatic relations; some emissaries and craftspeople live in Timberfall. They are not the source of threadweaving. See `elves-and-dwarves.md`.
 
-Giants are monsters, not a nation. A giant is a body held too big by a crude weave. The family bio is `domain/anvernish/world/bios/monsters/giants.md`. The Grub Giant bio is `domain/anvernish/world/bios/monsters/grub-giant.md`.
+Giants have innate bodily reinforcement, not necessarily conscious weaving. Independent individuals and clans are typical; unified nations extraordinarily rare, none established. See `bios/monsters/giants.md`.
 
 The distance weaver has no people named yet. Her working bio is `domain/anvernish/world/bios/nysera.md`.
 
 Sylvan is an ancient human nature weaver. She weaves one dimension, Nature, and she is super powerful. She is nothing like the dragon or the demon lord. Her bio is `domain/anvernish/world/bios/sylvan.md`.
 
-Homelands, lifespans, and relations among peoples are open.
+Established lifespans and relations are detailed in `elves-and-dwarves.md`; specific homeland names and further details remain open.
 
 ## 7. Civilization
 
 Medieval craft. Farms, smiths, mines, rivers, stone walls, taverns, a watch. A childhood schoolhouse can exist. It is not a mage school.
 
-How common magic is in daily work is open. How weaving is taught is open.
+Single-dimensional magic is part of ordinary life for a minority, including some smiths and bakers. Instruction exists at the Hall of Threads and through practical craft; nonweavers greatly predominate.
 
 ## 8. Government and Politics
 
-Valdren is the kingdom. Highmere is its capital and principal economic center. The Silverrun passes through Highmere, carrying gold, ore, metal and other goods from the northern mining country. Valdren has an ocean coastline with fishing villages. Detailed economic sectors, coastal geography and trade networks remain to be developed. Crownspire is the castle. The crown stands. King Edric Valemont and the governmental institutions are locked; exact borders remain open. A military watch exists in Highmere. Kimmi is a captain. She reports to Commander Aldric Venn. That superior is the local leader. The watch answers to that local leader, then to the crown. Named Watch membership is listed in `domain/anvernish/world/politics.md`. Approved monarchy and military are in `domain/anvernish/world/valdren-government.md`; clergy remains open.
+Valdren is governed by King Edric Valemont and Queen Isolde. Highmere is the capital and economic center; Crownspire is the castle. The Royal Watch has protective, patrol, frontier and law-enforcement functions distinct from the Royal Army. Kimmi reports to Commander Aldric Venn. See `valdren-government.md`, `politics.md` and `factions.md`.
 
 Aldemar was not a king. He was close: immense political power and immense magic. That is history, not a map of present rule.
 
 ## 9. Economy and Commerce
 
-Trade, rivers, mines, and merchants exist. No currency, guild, or route is locked.
+Trade, rivers, mines and merchants support established guilds and commerce; see `factions.md`, `highmere.md`, `stonehollow.md` and `geography.md`. Currency and unestablished route details remain open.
 
 ## 10. Cultures and Customs
 
@@ -107,19 +107,19 @@ No language, festival, or custom is locked.
 
 ## 11. Religion and Beliefs
 
-The world was told the demon was banished. The mage school is killed. Approximately 350 years ago, multi-weaving was a recognized discipline in Eldara. Nhaleth hunted and killed several accomplished multi-weavers before imprisonment. The catastrophe, destruction of teaching institutions and subsequent suppression of the practice led to its decline. The exact legal and institutional history remains open. Other continents may retain flourishing traditions; their actual state is unknown. See `domain/anvernish/world/magic-system.md` for the historical decline.
+The world was told the demon was banished. The Sanctum's historic multi-weaving school was lost. Approximately 350 years ago, multi-weaving was a recognized discipline in Eldara. Nhaleth hunted and killed several accomplished multi-weavers before imprisonment. The catastrophe, destruction of teaching institutions and subsequent suppression of the practice led to its decline. The exact legal and institutional history remains open. Other continents may retain flourishing traditions; their actual state is unknown. See `domain/anvernish/world/magic-system.md` for the historical decline.
 
 The Sanctum of Embers was founded to honor what its inhabitants believed was a dragon god. That belief has largely faded from Eldaran common life into folklore, rumor and speculation. The dragon never appeared physically to its worshippers. See geography.md for the Sanctum's history.
 
-Gods, nature-worship, and the study of weaving as a craft can all be true in different towns. Which theology is true is open. Yigoryl is an old power. The dragon and the demon lord are both close to gods. Whether conventional gods exist apart from the ancient powers is open.
+Beliefs vary across communities and peoples, including nature worship, belief in conventional gods, and the study of weaving as a craft. The Church of the Singular Path dominates Valdren; minority Keepers preserve dragon worship. No theology is objectively confirmed; whether conventional gods exist apart from primordial powers remains open. Religious office grants no magical dimension. See `factions.md`.
 
 ## 12. History
 
 Aldemar was a champion people loved, Sylvan's companion, and the great weaver of his age. He always pushed boundaries. He accidentally opened a rift into the Demon Lord's dimension and was absorbed. A venom-like demon, a symbiote named Nhaleth, captured him centuries ago. People believe it consumed him. The demon learned his weaving. At first Sylvan could stand against it. Later the possessed master was more than she was. Sylvan and other weavers fought and imprisoned the demon. The world was told the demon was banished. Those other weavers are not multi-weavers. Their names are open.
 
-He terrorized the world for decades. The bloody fight killed many people and tore giant rifts. Volcanoes and the rest of that wreckage can be placed later.
+Nhaleth terrorized the affected region for decades, culminating in imprisonment approximately 350 years before Book One. Prolonged conflict killed many and scarred the landscape, including immense rifts; exact locations and volcanic connections remain open. Distant elven and dwarven civilizations did not participate.
 
-The cage is failing and has not failed. Locked for now: water eroded a crack over the centuries, and the demon exploited it. Other weavers helped lock the prison. Their names are open.
+The original binding is deteriorating; exact failure and escape mechanisms remain open.
 
 The proposed ages — Primordial, Ancient, Great Civilizations, Catastrophe, Present — are scaffolding, not locked history.
 
@@ -131,11 +131,11 @@ The watch. Kimmi is a captain. She reports to the local leader. The troops can s
 
 The Windborne are an independent nomadic equestrian people of the Windreach Plains north of Northwatch, allied militarily with Valdren and economically dependent on Northwatch's farms and trade. See `domain/anvernish/world/windborne.md`.
 
-The Veiled Accord is the ancient order that has watched multi-weavers for hundreds of years. Sometimes it helped. Sometimes it hindered. It does not trust them. One woman of the Accord weaves Distance and carries a bow. Her name is Nysera. She is on the spine. The Accord has approximately 200 members and its headquarters and principal training grounds are in Timberfall. It frequently fights Varkesh and possesses Valdren's most extensive practical knowledge of them. See `domain/anvernish/world/veiled-accord.md` and `domain/anvernish/world/timberfall.md`.
+The Veiled Accord's core mandate is monitoring multi-weavers and other extraordinary matters or threats, with observation, records and credible-threat intervention. Frontier defense is additional. See `veiled-accord.md` for its Timberfall headquarters, approximately 200 members and leadership.
 
-A crown, a royal army, a clergy, and a Circle of Weavers are proposed. Those names and leaders are not locked.
+The monarchy, Royal Army, Royal Watch and Hall of Threads are established; see government and settlement profiles.
 
-Merchant guilds, religious orders, and criminal groups are not locked.
+Established religious, commercial and criminal groups are in `factions.md`.
 
 ## 14. Ancient Powers
 
@@ -143,33 +143,33 @@ Ancient powers may assist, teach, empower, and fight alongside people. They do n
 
 Sylvan is an ancient human nature weaver. She is not an ancient power of the same kind as the dragon or Yigoryl. She weaves one dimension, Nature, and she is super powerful. She likes order. She fought with other weavers and helped imprison the demon long ago. She believes it consumed her friend. She knows of the dragon and the demon lord. They do not cross paths with her. They probably think she is an ant. Forest deterioration does not weaken her.
 
-Yigoryl. The mythic tree of all life. Ancient and giant. What Sylvan cares for. She is its caretaker. Its bio is `domain/anvernish/world/bios/yigoryl.md`.
+Yigoryl is a female primordial tree and the heart of life; see `bios/yigoryl.md` and `verdant-hollow.md`. Sylvan is her caretaker.
 
-The Hollow Mountain. His name is Oruun. As old as the planet. He has caged the demon for centuries. He speaks telepathically with the group. His bio is `domain/anvernish/world/bios/oruun.md`.
+Oruun is as old as Avernesh; the Dragon predates him and he remembers its primordial encounter. He has held the prison for centuries; see `bios/oruun.md`.
 
 The dragon. Power. It lives in other dimensions and cannot come into this plane in full: its full manifestation is incompatible with this reality's dimensional geometry and physics. When it noticed Avernesh, it perceived a possible future in which the planet's inhabitants learned to weave. It found that quaint and intriguing; this was the source of its interest, not a prophecy or grand plan. It is so powerful it cannot yet be described. It is close to a god. It knows the demon lord. Aurex, Vael, and Solis are a tiny projection of the dragon. They are smaller than a hand, durable, and able to speak. Whether they share one mind is open.
 
 The demon. Its name is Nhaleth. A venom-like symbiote. It captured Aldemar centuries ago and wears him. People believe it consumed him. The outer body is about eight and a half feet. The demon's hold distorts his weave. The prison is failing. Its bio is `domain/anvernish/world/bios/monsters/nhaleth.md`.
 
-The demon lord. It lives in other dimensions. Off the page. Never met. So powerful it cannot yet be described. It is close to a god. It hates the dragon. They know each other. The hatred stays off the page and may be referenced. The venom-like demon is what came through, not the lord.
+The demon lord. It lives in other dimensions. Off the page. Never met. So powerful it cannot yet be described. It is close to a god. It hates the dragon. They know each other. The hatred stays off the page and may be referenced. The venom-like demon is what came through, not the lord. The Demon Lord desires malicious harm to the Dragon-associated world rather than territorial conquest; Nhaleth acts independently, not as a puppet.
 
 ## 15. Creatures and Ecology
 
-The demon is breaking free slowly. Life notices, and life flees. Creatures leave the deep wood and come toward the settlements. How the failing cage disturbs the weave is open. The physical failure, locked for now, is water erosion, a crack, and the demon exploiting it over centuries.
+The failing prison drives ecological displacement. Life flees toward settlements; exact magical and physical mechanisms remain open.
 
-The Elderwood holds unicorns, sprites, an owlbear, a treant, waterfalls, mountains, and trees. A panther lives in that country, and it is one of the creatures that fled. Proposed woodland creatures are catalogued in `domain/anvernish/world/woodland-creatures.md`.
+The Elderwood is rich in native life, including unicorns, sprites and rare Grovekeepers; see `elderwood.md`. The Giant Panther is one of the displaced creatures. `woodland-creatures.md` is a proposal catalog, not active canon.
 
 Ordinary animals live here. A creature should have a place it lives. Trolls, wyverns, elementals, and the rest of the older lists are not locked.
 
 The Varkesh are a lasting frontier threat. They rove in bands and raid various parts. They are independent of the demon. Book One does not go after their homeland. Their bio is `domain/anvernish/world/bios/monsters/varkesh.md`.
 
-The Dreadstalker is a working name for a solitary apex predator with innate displacement. Whether it is the panther is open. Its bio is `domain/anvernish/world/bios/monsters/dreadstalker.md`.
+The Dreadstalker is a distinct future creature proposal, not the Giant Panther.
 
-Giants are monsters. Grub Giants live in wilderness. Crag Giants live in mountains. Briar Giants live in woodland. The family bio is `domain/anvernish/world/bios/monsters/giants.md`.
+Giants are native beings, often monsters from humanity's perspective; see the family and individual profiles.
 
 The Cavern Crawler is an underground predator. It can live in any underground place. Its bio is `domain/anvernish/world/bios/monsters/cavern-crawler.md`.
 
-Alpine Lions are sapient mountain beings. They live and guard the original cage at the mountain-top ledge of the Hollow Mountain. Their bio is `domain/anvernish/world/bios/monsters/alpine-lions.md`.
+Alpine Lions are independent sapient hunters and friends of the Sanctum; see `bios/monsters/alpine-lions.md`.
 
 ## 16. Artifacts and Relics
 
@@ -177,7 +177,7 @@ The staff. White. About six feet. About forty pounds. Gold inlaid. Close to inde
 
 The cage is a binding. Continuity and Fortune are not confirmed as the means of that binding.
 
-No other artifact is locked.
+Ancient persistent magical artifacts and infrastructure are established in `sanctum-of-embers.md`; other artifacts remain open unless individually established.
 
 ## 17. World Rules and Constraints
 
@@ -215,7 +215,7 @@ True, and not common knowledge:
 
 ## 19. Unresolved Decisions
 
-Place habitats and the map are listed in `domain/anvernish/world/geography.md`. Factions, leaders, and strengths are listed in `domain/anvernish/world/politics.md`. How the failing cage disturbs the weave. Whether Fortune, Force, and Continuity are dimensions. How common magic is. Government, economy, culture, and religion. The distance weaver's people, and when she joins the party. Whether Aurex, Vael, and Solis share one mind. Borders and climates.
+Open: exact prison failure mechanisms, dimension taxonomy, precise geographic boundaries and routes, unspecified climates, additional cultural and religious details, Nysera's rank and party-joining timing, and the lizards' shared mind. Established government, economy, belief institutions and relative prevalence of magic are no longer open.
 
 
 ## Government of Valdren
