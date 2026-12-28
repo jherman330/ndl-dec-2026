@@ -606,3 +606,43 @@ No canonical file or narrative artifact changes.
 | bios/monsters/nhaleth.md | §§4–6 | historical/current | R07 | partial | R07-C-002, D-004 |
 
 No canon edits.
+
+## R09 — Cross-domain consistency: Batch 1 — author approved (28 December 2026; implementation pending)
+
+These are approved downstream impact dispositions, not authorization to regenerate narrative artifacts or to change the existing plot. Review against pinned current snapshot `333334f8a0f9ac0dd0895e9960409a55d448b2cf`.
+
+### R09-B-001 — Verdant Hollow destination
+- Existing spine: points 9, 13, 14 and gaps refer to Verdant Hollow and Yigoryl's Canyon as separate destinations or use the canyon for recovery, staff gift and choosing.
+- Approved canon: R01-C-001, R01-C-006 establish Verdant Hollow as the encompassing sanctuary with Yigoryl, Sylvan's home and grotto; old travel time superseded.
+- Decision: Approved: update downstream narrative artifacts to use Verdant Hollow as the destination; preserve emotional events and reassess travel distances separately. Do not establish the older canyon name as an independent destination.
+- Impact: spine, acts, journeys, scene/beat references, worldstate and prose where relevant; mapping remains open.
+
+### R09-B-002 — Alpine Lions
+- Existing spine: hinge states Alpine Lions live and guard the cage.
+- Approved canon: R01-C-002 establishes independent creatures of the mountain country surrounding the Sanctum, not prison guards.
+- Decision: Approved: remove prison guardianship from spine and associated narrative plans; allow natural encounters in the mountain journey without requiring one.
+- Impact: spine hinge, any derivative scene/beat or journey references, geography.
+
+### R09-C-001 — Stonehollow scale
+- Existing narrative: spine points 3 and 7 mention mining outpost and mine fight; older depiction may be inconsistent with expanded settlement.
+- Approved canon: R01-C-004 establishes a fortified prosperous settlement of approximately 1,800–2,500 inhabitants, with military presence.
+- Decision: Approved: review Act One scenes for inconsistencies with the expanded settlement; preserve mine encounter, character interactions and emotional beats; revise only what is necessary.
+- Impact: scene cards, beats, setting context and existing prose targeted for later audit, not automatic rewrites.
+
+### R09-C-002 — Sanctum narrative experience
+- Existing spine: point 11 centers on Power discovery and awakening the three lizards.
+- Approved canon: R01-B-002, R03-C-002, R04-C-002–004, R06-C-002 and R07-B-002 establish ancient center of civilization, lost multi-weaving instruction, surviving worship, infrastructure and educational discoveries.
+- Decision: Approved: preserve Kaelin's awakening but substantially enrich the Sanctum experience in future scene planning; it should be more than a brief visit. No additional mandatory scenes, beats, instruction in multi-weaving, or powers established.
+- Impact: spine/act expansion review, character and reader journeys, scene and beat planning.
+
+### R09-B-003 — Original prison design and separate ending decision
+- Existing spine: points 12 and 16, related hinges/gaps and historical geography retain the original prison concept and return for final battle.
+- Approved canon: R06-C-001 locates the original cage in an immense mountain cavern with pillars anchoring moving multicolored containment; exact location name, mechanics and escape chronology remain open.
+- Decision: Approved: propagate the new physical design throughout NDL including planned Act One foreshadowing cutaway; keep proposed Book One ending restructuring as a separate story decision rather than changing it automatically during canon reconciliation.
+- Impact: geography, spine, cage foreshadowing proposal, acts, journeys, scenes, beats and relevant prose; preserve distinction from Underhollow and withhold host identity as established.
+
+### Coverage and checkpoint
+- Reviewed: `domain/anvernish/book1/spine/spine.yaml` (points, hinges, gaps), `domain/anvernish/book1/spine/narrative-design-brief.md` (central narrative purpose and antagonist), `domain/anvernish/raw/narrative-ideas/act-one-cage-fraying-foreshadowing.md`, `first-demon-fight-retreat-and-yigoryl.md`, and `yigoryl-distress-staff-release.md` (proposals only).
+- Approved decisions: 55 cumulative (50 prior, 5 R09 batch 1).
+- Remaining: R09 additional downstream review and final source-section coverage verification. R01 geographic naming, maps and routes remain partially deferred; no claim of exhaustive source coverage. R08 surfaced no additional decisions in the previous review, but coverage verification remains pending.
+- No canonical files, journeys, scene cards, beats or prose edited; no merge authorized.
