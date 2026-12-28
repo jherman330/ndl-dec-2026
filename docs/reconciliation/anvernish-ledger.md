@@ -18,7 +18,7 @@ Noncanonical governance record. Do not ingest as fictional truth. No canonical f
 - [ ] R02 Government, society and economy (prior visible approvals recovered; batch 1 approved; remaining coverage pending)
 - [ ] R03 Religion, factions and history (batch 1 approved; coverage pending)
 - [ ] R04 Magic (batch 1 approved; coverage pending)
-- [ ] R05 Ecology and creatures
+- [ ] R05 Ecology and creatures (batch 1 pending)
 - [ ] R06 Ancient locations
 - [ ] R07 Primordial entities, antagonists and champions
 - [ ] R08 Characters
@@ -375,3 +375,62 @@ R02 coverage remains open pending full audit. Canonical migration still separate
 | bios/monsters/nhaleth.md | §6 | current | R04/R07 | partial | R04-D-005 |
 
 R03 coverage remains open for full audit. No canonical file changes.
+
+## R05 — Ecology and creatures: Batch 1, awaiting author review
+
+### R05-A-001 — Owlbear
+- Old: historical world.md §15 and geography.md §§6,18 list owlbear among Elderwood creatures; woodland-creatures.md clearance #5 explicitly notes it is not in proposed catalog.
+- New: current elderwood.md Ecology and magic/Wondrous creatures establishes extensive ecological catalog including unicorns, fairies, sprites, nymphs and other native wildlife, but no owlbear.
+- Current: geography.md §§6,18 retains old list.
+- Recommendation: choose whether to retain owlbear as an existing rare creature or retire it in favor of newly developed fauna. Prefer retire from active canon if the newer ecosystem is intended to be the creature foundation; no mandatory encounter. Do not confuse omission with automatic supersession.
+- Owner: elderwood.md/ecology and geography index. Downstream: earlier encounter proposal, not changed.
+- Decision: pending.
+
+### R05-C-001 — Treants and Grovekeepers
+- Old: historical geography.md §§6,18 lists treant; woodland-creatures.md proposes Grovekeeper, ancient tree-like being, and explicitly asks whether same creature, relative or distinct.
+- New: elderwood.md establishes rich forest ecosystem and living ancient trees but neither specific creature is profiled.
+- Current: geography.md retains treant; woodland-creatures.md remains proposed.
+- Recommendation: retain a single rare tree-like being if desired, use distinctive Grovekeeper name rather than creating two nearly redundant species. Origin and conscious weaving remain open. If author prefers not to include either, retire both from active world canon.
+- Owner: elderwood.md/ecology. Downstream: no required appearance.
+- Decision: pending.
+
+### R05-C-002 — Moss Sprites and older proposed catalog
+- Old: woodland-creatures.md proposed Moss Sprites as tiny moss/leaf/root beings; also Wispflies, Barklings, Silverhart, Bramblehorn and others, all explicitly proposals. Fairies already proposed separately.
+- New: elderwood.md Wondrous creatures locks sprites as small bark/root/leaf-associated beings distinct from winged fairies; fairies, luminous insects and similar minor wildlife present.
+- Recommendation: new sprite description wins; Moss Sprite may be a local name/variety only if approved later, not automatically a separate species. Keep other unapproved catalog entries as idea backlog, not canon; no wholesale promotion.
+- Owner: elderwood.md; older proposed catalog archived/referenced as ideas. Downstream: avoid duplicate creatures.
+- Decision: pending.
+
+### R05-B-001 — Varkesh named dens and territories
+- Old: historical varkesh.md §§2,10 and politics.md §8 leave territories unnamed; bands roam, no Book One homeland visit.
+- New: elderwood.md Varkesh territories establishes named Blackroot Den, Broken Fang, Drowned Hollow, Redstone Warrens and Hollow Teeth, with approximate dynamic population ranges including noncombatants. New varkesh.md §4 develops den/clan hierarchy.
+- Current: varkesh.md §§2,10 still says exact territories and named dens open, despite specific Elderwood locations.
+- Recommendation: newer named dens and population estimates stand as snapshots, not exhaustive fixed borders; cross-reference them in species bio. No change to Book One scope.
+- Owner: elderwood.md for place-specific territories, varkesh.md for species behavior.
+- Decision: pending.
+
+### R05-B-002 — Giants as monsters and societies
+- Old: historical giants.md §§1,6,9 treats giants as monsters, not a nation, with body held too big by crude weave; culture undecided.
+- New: current giants.md Identity and ecology resolves related Grub/Briar/Crag kinds, innate bodily reinforcement not conscious weaving; crag-giant.md describes independent fortified clans, craftsmanship and industry, not a unified nation.
+- Current: older summary language in politics.md and world/geography foundations remains less specific.
+- Recommendation: newer biology and Crag Giant society stand. Giants are dangerous native beings, often monsters from human perspective, not one unified nation; Crag clans can be genuine societies. No Mire/Pale/Elder species established.
+- Owner: giants.md family, individual giant profiles, geography references. Downstream: encounters and species depiction.
+- Decision: pending.
+
+### Already-settled ecological points
+- R05-D-001: Alpine Lions live/hunt around Sanctum, independent allies not prison guards (R01-C-002).
+- R05-D-002: Innate ecological magic distinct from conscious weaving (R04-A-001).
+- R05-D-003: Varkesh remain independent native species; Nhaleth's disturbance drives movement without enhancing them (current varkesh.md §3 preserves historical statement).
+- R05-D-004: Unicorns and fairies are explicitly established in new Elderwood profile; no reason to ask to approve again. River Nymph older proposal now has newer nymph profile.
+
+### Coverage additions
+| Source | Sections | Snapshot | Pass | Status | Findings |
+|---|---|---|---|---|---|
+| woodland-creatures.md | Clear up, catalog, constraints | historical/current | R05 | reviewed for catalog status; individual proposal disposition pending | R05-A-001, C-001–002 |
+| elderwood.md | Ecology, Wondrous creatures, Varkesh territories | current | R05 | partial | R05-A-001, C-001–002, B-001 |
+| bios/monsters/varkesh.md | §§2–4,10 | historical/current | R05 | partial | R05-B-001, D-003 |
+| bios/monsters/giants.md | Identity, capabilities, constraints | historical/current | R05 | partial | R05-B-002 |
+| bios/monsters/crag-giant.md | Society and industry | current | R05 | partial | R05-B-002 |
+| bios/monsters/briar-giant.md | Behavior and society | current | R05 | partial | R05-B-002 |
+
+R04 remains open for final coverage including cross-domain review. No canon changes.
