@@ -18,7 +18,7 @@ Nine-foot hyena-like humanoids with thick spotted hides, powerful limbs and jaws
 
 ## 2. Place
 
-Preferred habitats are wooded foothills, hills, lower mountain slopes and dense forests at low to medium altitude. Dens occupy caves, dense woodland, ruins or abandoned buildings. Bands can range over considerable distances to hunt and raid. Their warm hides allow solitary survival near freezing; packs survive substantially colder conditions by huddling together. Exact territories and named dens remain open.
+Preferred habitats are wooded foothills, hills, lower mountain slopes and dense forests at low to medium altitude. Dens occupy caves, dense woodland, ruins or abandoned buildings. Bands can range over considerable distances to hunt and raid. Their warm hides allow solitary survival near freezing; packs survive substantially colder conditions by huddling together. Named dens and approximate dynamic populations are established in `../../elderwood.md`; exact boundaries and seasonal movements remain open.
 
 Every frontier settlement knows the Varkesh. Farmers strengthen fences, caravans hire guards, children are warned against wandering, and experienced travelers recognize their calls. Book One does not seek their homeland.
 
@@ -79,4 +79,4 @@ Frontier people recognize their tracks, calls and hunting behavior. Varkesh unde
 
 ## 10. Open
 
-Named dens, exact territory and seasonal movements; named wars and historical chronology; subordinate ranks; specific scavenged weapon types; the horned animal in the earlier reference image; exact magical mechanism, range and weaving relationship; further Book One appearances beyond the existing childhood raid. No additional fight or historical scene is authorized by this bio.
+Exact territory boundaries and seasonal movements; named wars and historical chronology; subordinate ranks; specific scavenged weapon types; the horned animal in the earlier reference image; exact magical mechanism, range and weaving relationship; further Book One appearances beyond the existing childhood raid. No additional fight or historical scene is authorized by this bio.

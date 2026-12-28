@@ -3,7 +3,7 @@
 Author-approved 27 December 2026. Nhaleth's historical catastrophe, attack on the Sanctum and imprisonment occurred approximately 350 years before Book One, superseding the former 200-year estimate. Exact chronology within that catastrophe remains open.
 
 ## Veiled Accord
-Independent order of approximately 200 headquartered in Timberfall under Commander Theron Ashvale. Monitors dangerous multi-weavers, fights Varkesh, cooperates with crown. Distrust based on potential threat rather than categorical religious condemnation. Existing veiled-accord.md governs.
+Independent order of approximately 200 headquartered in Timberfall under Commander Theron Ashvale. Primarily monitors multi-weavers and other extraordinary matters and threats; also fights Varkesh and cooperates with crown. Distrust based on potential threat rather than categorical religious condemnation. Existing veiled-accord.md governs.
 
 ## Gutter Crown
 Loosely centralized thieves' guild primarily in Highmere with smaller networks across Valdren. Theft, smuggling, fencing, illegal gambling, bribery, blackmail and information trading; contacts among merchants, dockworkers, tavernkeepers and occasionally corrupt officials. Competes with independent criminals and is investigated by Royal Watch.
@@ -14,7 +14,7 @@ Loosely centralized thieves' guild primarily in Highmere with smaller networks a
 - Brann Hollow (41), enforcer: intimidating former soldier, internal discipline and debt collection.
 
 ## Church of the Singular Path
-Before the catastrophe 350 years ago much of the clergy revered the primordial dragon, celebrating creation, interconnected magic and weavers' capabilities. After Nhaleth's emergence and Aldemar's catastrophe, mainstream clergy abandoned dragon worship. Across generations developed doctrine that each individual should follow a single magical dimension; combining dimensions associated with arrogance, corruption and unnatural ambition. Maxim: One soul. One thread. One path. This is religious doctrine, not literal magical mechanics.
+Before the catastrophe 350 years ago much of the clergy revered the primordial dragon, celebrating creation, interconnected magic and weavers' capabilities. After Nhaleth's emergence and Aldemar's catastrophe, mainstream clergy abandoned dragon worship. Across generations developed doctrine that each individual should follow a single magical dimension; combining dimensions associated with arrogance, corruption and unnatural ambition. Maxim: One soul. One thread. One path. This is religious doctrine, not literal magical mechanics. Religious office grants no magical dimension; clerics may weave under ordinary rules.
 Celebrates single-dimensional weavers serving communities; increasingly suspicious of multi-weavers, foreign magical traditions and doctrinal dissent. Emerging cultural nationalism, isolationism and bigotry, not universal outright persecution. Provides education, charity, orphan care, funerals, gatherings and aid to poor. Internal dissent exists.
 - High Prelate Mereth (67), head: intelligent, influential, sincerely believes restricting multi-weaving protects civilization.
 - Prelate Severin Dacre (48), conservative theologian: advocates magical purity and Valdren cultural superiority.

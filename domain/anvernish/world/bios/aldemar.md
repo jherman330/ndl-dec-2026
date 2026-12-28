@@ -47,7 +47,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 12. **Sylvan.** He was her companion. Proposed: intellectual and magical peers; they studied, fought, trusted, and enjoyed each other; profound personal attachment; he could surprise her and make her laugh. Whether the bond was romantic or an exceptionally close friendship stays open.
 
-13. **Dimensions.** He is a multi-weaver. Proposed mastery: Time, Power, Vitality, and Distance. The draft does not give him Nature. Sylvan's Nature stays special. Which dimensions he actually held stays open. Time manipulation is not an established Time capability. Whether Time can influence time rather than only perceive it stays open.
+13. **Dimensions.** Aldemar mastered four or five dimensions, created persistent weaves and artifacts, and had one or more familiars. Exact affinities and mechanisms remain open; Time manipulation beyond established capabilities is not implied.
 
 14. **Awareness inside the demon.** Locked 21 December 2026. He is a tormented shell of himself who has been in hell. Nhaleth has dominated him and can control him to a little extent.
 
@@ -69,13 +69,13 @@ His name is Aldemar. He is 6 feet 3 inches and about 225 pounds, strong and broa
 
 ## 2. Place
 
-He belonged to the world of his age. He is now inside the demon. The demon wears him. The outer body is about eight and a half feet. The prison is the Hollow Mountain. The cage is at the mountain-top ledge.
+He is trapped inside Nhaleth in the original mountain prison, an interior cavern described in `../geography.md`.
 
 ## 3. History
 
 He always pushed boundaries. He accidentally opened a rift into the Demon Lord's dimension, was terrified, could not close it in time, and battled that presence until it absorbed him. A venom-like demon, a symbiote named Nhaleth, captured him centuries ago. People believe it consumed him. The demon learned his weaving. After the centuries he is a tormented shell who has been in hell.
 
-He terrorized the world for decades. At first Sylvan could stand against the demon. Later the possessed master was more than she was. Sylvan and other weavers fought and imprisoned the demon. The world was told the demon was banished.
+Nhaleth terrorized the affected region for decades, culminating in imprisonment approximately 350 years before Book One. Sylvan and other weavers fought and imprisoned him; people were told the demon was banished.
 
 The imprisoned master is inside the demon all along. That is not revealed until the end.
 
@@ -83,13 +83,13 @@ The imprisoned master is inside the demon all along. That is not revealed until 
 
 People loved him. That is the standing reputation.
 
-His motives, temperament, and flaw stay open. The draft proposes a good man trying to understand an extraordinary universe. That proposal is not locked.
+A beloved champion, he remains haunted by lives taken through him. He feels shame and guilt despite not being morally culpable for Nhaleth's deeds; he longs to redeem the damage and reassures Sylvan she was not to blame. Other unestablished personality details remain open.
 
 He was never the demon. The demon used him.
 
 ## 5. Relationships
 
-Sylvan was his companion. She believes the demon consumed him. She helped imprison it. Discovering that he remained alive is one of the rare occasions when her composure breaks. The fuller shape of the companionship stays open.
+Sylvan was his companion. She believes the demon consumed him. She helped imprison it. Discovering that he remained alive is one of the rare occasions when her composure breaks. The fuller shape of the companionship stays open. He retains compassion for Sylvan and does not blame her.
 
 Kaelin is the other multi-weaver. At the end, the master gives Kaelin one nod. The nod is for Kaelin, not for Sylvan.
 
@@ -103,7 +103,7 @@ The other weavers who helped imprison the demon are not multi-weavers. Their nam
 
 He is a multi-weaver. The demon learned his weaving. The hold distorts his weave.
 
-He was the great weaver of his age. Which dimensions he held, and how he combined them, stay open.
+He was the great weaver of his age: mastery across four or five dimensions, persistent weaves, one or more familiars, and magical artifacts developed through study. Exact dimensions, individual capabilities and mechanics remain open.
 
 A multi-weaver is not inherently superior to a one-dimension weaver. Sylvan has extraordinary mastery of Nature and accesses only that one dimension.
 

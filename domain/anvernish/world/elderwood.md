@@ -50,7 +50,7 @@ Dens grow, relocate, compete and sometimes unite. Sylvan knows more of their dis
 - Alderflow: northern forest river carrying rain and spring water toward settled lowlands; exact relationship to Silverrun open pending map reconciliation.
 - Sablewater: slow dark-water river through the southern marshes, colored by decaying vegetation rather than corruption.
 - Skyveil Falls: approximately 800-foot total descent in several tiers through southern mountain forest; mist nourishes ferns and moss.
-- Warmglass Basin: mineral hot springs, steaming pools and frost-sheltered flowering trees; some pools dangerously hot. Separate from Yigoryl's Canyon and its grotto.
+- Warmglass Basin: mineral hot springs, steaming pools and frost-sheltered flowering trees; some pools dangerously hot. Separate from Verdant Hollow and its grotto.
 - Reedmere Marsh: extensive islands, channels, seasonal floods and lizardfolk settlements.
 - Thousand-Ring Grove: ancient interior grove with many trees exceeding a millennium in age; no automatic sentience or sacred artifact.
 - Lantern Bloom: seasonal emergence of vast numbers of tiny luminous fairies across moist woodland, a natural reproductive gathering, not a prophecy.
@@ -69,6 +69,7 @@ Dens grow, relocate, compete and sometimes unite. Sylvan knows more of their dis
 - Nymphs: rare intelligent water-associated beings living near springs, pools and streams. Individual temperaments vary; subtle innate affinity for local water and living surroundings, territorial when disturbed. No universal conscious weaving or immortality established.
 - Fairies: tiny winged beings, often finger-sized, social seasonal gatherings, faint innate light and agile flight. Curious, playful, indifferent or malicious; not uniformly benevolent.
 - Sprites: small elusive woodland beings associated with bark, roots and leaf litter; subtle camouflage and sensitivity to disturbance. Distinct from winged fairies; intelligence and communication vary, precise limits open.
+- Grovekeeper: rare tree-like being; origin and powers remain open. This is the distinctive established creature rather than a separate treant species.
 - Luminous shoalfish: ordinary-sized schooling fish with faint innate light, seasonal spawning displays.
 - Glasswing moths: translucent wings, faint nocturnal glow; pollinators of spring-valley flowers.
 

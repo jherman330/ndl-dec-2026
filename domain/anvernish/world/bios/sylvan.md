@@ -68,7 +68,7 @@ She is nothing like the dragon or the demon lord.
 
 ## 2. Place
 
-She belongs to the Elderwood, the Verdant Hollow, Yigoryl, and the old prison country. She is Yigoryl's caretaker. Yigoryl lives in Yigoryl's Canyon, lower in the mountains, still deep in woods and nature. The tree is the heart of life on the planet.
+She belongs to the Elderwood, the Verdant Hollow, Yigoryl, and the old prison country. She is Yigoryl's caretaker. Yigoryl stands at the heart of Verdant Hollow, the vast sanctuary containing Sylvan's home and grotto. The tree is the heart of life on the planet.
 
 Her chosen environment is nature. She can appreciate architecture, craftsmanship, books, food, and human ingenuity without wanting to live in a city. Her home holds centuries of journals, maps, observations, specimens, handwritten books, and records of magical phenomena.
 
@@ -124,7 +124,7 @@ Kaelin is a multi-weaver. After the panther she does not yet know that. She take
 
 Kimmi is Vitality. She is the woman the panther nearly kills, and the woman who comes back stronger. Kimmi is loud, expressive, playful, and impulsive. Sylvan is reserved, graceful, deliberate, and composed. A working direction is that Kimmi tries to make her laugh, and that Sylvan can come to care for Kimmi's enthusiasm for life. That direction is not locked. Not every exchange between them is a lesson.
 
-Yigoryl is the life she tends. She reveres Yigoryl. Its bio is `domain/anvernish/world/bios/yigoryl.md`.
+Yigoryl is the life she tends. Their centuries-old bond is affectionate, familiar and reverent, primarily understood through impressions and subtle manifestations. Her bio is `domain/anvernish/world/bios/yigoryl.md`.
 
 The dragon and the demon lord are known to her and distant from her.
 

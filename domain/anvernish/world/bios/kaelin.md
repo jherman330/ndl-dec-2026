@@ -76,7 +76,7 @@ facts:
     confidence: observed
     stance: fact
     true_in: domain/anvernish/book1/scenes/sanctum
-  - statement: Kimmi and Kaelin choose each other at Yigoryl's Canyon.
+  - statement: Kimmi and Kaelin choose each other at Verdant Hollow.
     confidence: observed
     stance: fact
     true_in: domain/anvernish/book1/scenes/choosing
@@ -189,7 +189,7 @@ Aldemar always pushed boundaries. He accidentally opened a rift into the Demon L
 
 ## 5. Relationships
 
-Kimmi is Vitality. They have known each other since the childhood attack. Both families died in that attack. The community raised them. Their relationship is already substantial when Book One begins. They operate as partners. There is attraction and attachment. They have not yet chosen each other as romantic partners. They choose each other at Yigoryl's Canyon.
+Kimmi is Vitality. They have known each other since the childhood attack. Both families died in that attack. The community raised them. Their relationship is already substantial when Book One begins. They operate as partners. There is attraction and attachment. They have not yet chosen each other as romantic partners. They choose each other at Verdant Hollow.
 
 Kimmi is a capable, independent woman whom he respects and trusts. She becomes the more physically imposing combatant.
 
@@ -272,7 +272,7 @@ At the end he recognizes enough of the original binding to try a weak bind. He d
 - Time and Power are different dimensions. Each draws from a different place. Both burn his available power equally.
 - At the panther Kimmi is mortally wounded, not dead. He manipulates Sylvan's weave and saves her.
 - Kimmi is Vitality.
-- They choose each other at Yigoryl's Canyon.
+- They choose each other at Verdant Hollow.
 - They defeat the demon. He notices the thread and weakly tries to bind. The mountain wakes and binds hard.
 - He cannot complete the final bind alone.
 

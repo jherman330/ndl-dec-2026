@@ -10,7 +10,7 @@ status: draft
 
 # Dreadstalker
 
-Draft for review. This file is the working bio for the Dreadstalker as a kind. Raw talk stays in `domain/anvernish/raw/raw-monsters.md`. Magic rules live in `domain/anvernish/world/magic-system.md`. Where raw disagrees with this file, this file stands until a clearance item is decided.
+Future creature proposal only: not active Book One canon and explicitly distinct from the Giant Panther. All unapproved traits remain proposals.
 
 Dreadstalker is a working name. This is a species bio. It does not invent a named individual.
 
@@ -20,7 +20,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 1. **Name.** The raw block calls Dreadstalker a working name. Confirm or replace it.
 
-2. **The panther.** The lock is that a panther mortally wounds Kimmi, and that a panther lives in the Elderwood and fled. The raw Dreadstalker block says Kimmi's defeat becomes more believable, and that Sylvan wonders why one is hunting in this territory. Is the Dreadstalker the panther, a replacement for the panther, or a different creature?
+2. **Identity.** Dreadstalker is a distinct future creature concept, not the Giant Panther that fought Kimmi.
 
 3. **Kimmi.** The lock is that Kimmi is mortally wounded and does not die at that fight. The raw block says she is not killed, and also says Kimmi's defeat. Confirm the panther lock stands.
 
@@ -36,7 +36,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 9. **Territory.** Where does a Dreadstalker normally hunt? Why would one be in the territory of Kimmi's fight?
 
-10. **Book One.** Does a Dreadstalker appear in Book One? If it is the panther, that is already locked as the wounding fight.
+10. **Book One.** No appearance is established for this proposed creature.
 
 11. **Older displacer.** Older files used a displacer-type beast. The later lock is a panther. Confirm the Dreadstalker does not restore the displacer-beast name.
 
@@ -74,7 +74,7 @@ The Varkesh are a pack species. The Dreadstalker is solitary.
 
 Nysera weaves Distance. The Dreadstalker's displacement is innate.
 
-Kimmi's fight with a great cat is locked as the panther until clearance item 2 is decided.
+Kimmi's fight is with the established natural Giant Panther, not this proposed creature.
 
 ## 6. Capabilities
 
@@ -112,8 +112,8 @@ Sylvan knows what it is.
 - Displacement is innate, instinctive, and limited.
 - Nysera's Distance weaving is deliberate, learned, and able to progress.
 - Kimmi is mortally wounded in the locked great-cat fight, and she does not die there.
-- The locked creature of that fight remains the panther until you say otherwise.
+- The Giant Panther is distinct from this proposed creature.
 
 ## 10. Open
 
-Final name. Whether this is the panther. Confirmed size and coat. Displacement limits. Ordinary territory. Whether innate creature magic is a general world rule. Whether it appears in Book One under this name.
+Final name, size, coat, proposed displacement limits, ordinary territory and potential future use remain open.

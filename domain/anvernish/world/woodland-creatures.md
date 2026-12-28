@@ -19,17 +19,17 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 1. **Approval.** The raw file says every name, description, and magical property is a proposal. Which entries stay?
 
-2. **Sprites.** The world file already says the Elderwood holds sprites. Are Moss Sprites those sprites, or a different creature?
+2. **Sprites.** The established sprite profile in `elderwood.md` takes precedence. Moss Sprite remains a possible local name or variety, not a distinct established species.
 
 3. **Fairies.** Fairies are new. Confirm they belong in Avernesh.
 
-4. **Grovekeeper and treant.** The world file already lists a treant. Is the Grovekeeper that treant, a relative, or a different being?
+4. **Grovekeeper.** Established as a rare tree-like being in `elderwood.md`; no separate treant species established.
 
-5. **Unicorns and owlbear.** Those remain in the world file and are not in this catalog. Confirm they stay.
+5. **Catalog status.** Unicorns are established in `elderwood.md`; all here remain proposals unless explicitly accepted in an authoritative profile.
 
 6. **Book One.** Which of these, if any, appear in Book One?
 
-7. **Innate magic.** Confirm woodland creatures may have innate magical properties without conscious weaving.
+7. **Innate magic.** Plants and creatures can have innate magical traits without conscious weaving; see `magic-system.md`.
 
 8. **Sylvan.** Confirm she knows these living systems and does not own or control every woodland creature.
 
@@ -80,4 +80,4 @@ The forests of Avernesh hold ordinary wildlife and naturally magical creatures. 
 
 ## Open
 
-Which entries are kept. Overlap with sprites, treants, unicorns, and the owlbear. Book One appearances. Grovekeeper origin. Moonhart awareness. River Nymph appearance and origin.
+Compatible unapproved entries remain future ideas. See `elderwood.md` for active canon, including sprites (Moss Sprite not separately established). Grovekeeper origins and other unestablished characteristics remain open.

@@ -699,3 +699,33 @@ Read-only audit at pinned snapshot `333334f8a0f9ac0dd0895e9960409a55d448b2cf`. R
 - No new creative decisions approved here. Stonehollow crisis logistics may need a later bounded scene-design choice; no new definitive locations, specialist absence explanations, or plot events established.
 - Final inventory/section coverage verification of historical and current foundations, domain profiles and applicable author decision records remains pending; maps/naming and route details still deferred. Do not mark all passes complete solely because 60 decisions are recorded.
 - Canon migration, derived artifact regeneration, runtime validation and merge remain pending. No canonical file, scene artifact, code or generated index changed by this audit.
+
+
+## Stages 1–3 migration checkpoint — 28 December 2026
+
+Author authorized stages 1–3 only: canon inventory, approved canon migration and validation. No merge, generated context/catalog, spine, scenes, beats, prose, or worldstate changes in this checkpoint. Ten R09 author-approved downstream dispositions remain deferred to stage 4.
+
+### Inventory and coverage
+
+Compared pinned world inventories: 29 historical Markdown files, 46 current Markdown files; every historical world file still has a current counterpart. Retrieved both inventories and all their Markdown contents. Reviewed applicable ledger decisions and current decision-log headings. The previously recorded scene audit remains evidence, not a new scene-edit authorization. Raw conversation archives and every historical source section have not been exhaustively audited; retain P02/V01 as partial, not complete. No new creative choice was required for this migration. The old water-erosion mechanism is no longer a fixed claim because the approved prison decision leaves failure mechanics open. Historical preliminary route durations are not current geographic locks when incompatible with new geography.
+
+### Canon implementation trace
+
+| Decision set | Canon changes / authoritative home |
+|---|---|
+| R01 all 15 | geography, Verdant Hollow, Sylvan, Ashen Peaks, Stonehollow, Alpine Lions, Highmere; established map facts summarized, route/name gaps retained |
+| R02 all 10 (including five recovered approvals) | government, politics overview, world, Accord, Highmere, magic-system and factions; Venn/Wren authority and army strength remain open |
+| R03 all 5 | world, factions, magic-system, Sanctum, Aldemar and Nhaleth; regional decades/350 years and physical scars, historical school and belief distinctions |
+| R04 all 5 | magic-system, Stonehollow, Sanctum, Elderwood; some items already established and verified rather than rewritten |
+| R05 all 10 | Elderwood, woodland proposal catalog, world, geography, Giant Panther/Dreadstalker, Varkesh and giants; species and ecology scope resolved |
+| R06/R07 all 10 combined | geography, Sanctum, Verdant Hollow, Yigoryl, Sylvan, Oruun, guardians, Aldemar, Nhaleth, magic-system and relevant character locations; no new plot ending |
+| R09 all 10 | Deferred to stage 4; not implemented in narrative artifacts |
+
+The original ledger counts 60 detailed decision headings including downstream decisions, plus five earlier recovered R02 approvals listed separately. Therefore 50 detailed pre-R09 headings plus five recovered approvals are addressed here (55 canon dispositions counting those recovered separately); 10 R09 headings remain downstream. The earlier cumulative count of 60 excluded the separately formatted recovered approvals. The decision IDs and original approvals are retained above.
+
+### Validation results
+
+- 50 targeted positive textual checks passed, representing the canon topics; nine targeted stale-assertion patterns absent across all 46 current world Markdown files (old mountaintop ledge, original cage guardianship, obsolete canyon destination, owlbear, old one-thread school negation, old king proposal, fixed water-erosion assertions, absolute giant-nation prohibition, worldwide terror).
+- No historical world file dropped, no world article/bio removed, and no new authoritative lore introduced deliberately. Two character YAML frontmatters have only the approved sanctuary place-name substitutions; other frontmatters unchanged. Older draft material remains available in Git and raw archives. Politics is now an overview pointing to specialized authoritative files, preserving Watch roster and power asymmetry rather than maintaining contradictory legacy proposals.
+- Changed 29 world files: `bios/aldric-venn.md`, `bios/aldemar.md`, `ashen-peaks.md`, `bios/dragon-guardians.md`, `bios/kaelin.md`, `bios/monsters/crag-giant.md`, `bios/monsters/alpine-lions.md`, `bios/kimmi.md`, `bios/monsters/nhaleth.md`, `bios/monsters/giants.md`, `bios/monsters/dreadstalker.md`, `bios/monsters/varkesh.md`, `bios/monsters/giant-panther.md`, `bios/oruun.md`, `factions.md`, `bios/yigoryl.md`, `bios/sylvan.md`, `elderwood.md`, `sanctum-of-embers.md`, `geography.md`, `politics.md`, `stonehollow.md`, `highmere.md`, `magic-system.md`, `woodland-creatures.md`, `world.md`, `veiled-accord.md`, `verdant-hollow.md`, `valdren-government.md`.
+- Targeted separate consistency review performed, not independent-agent semantic sign-off, full line-by-line proof, runtime NDL validation or complete raw archive coverage. Runtime retrieval and temporal scope validation belong with stage 4 because generated/indexed context remains unchanged. Before merge, finish remaining coverage verification and validate actual downstream context retrieval. No merge authorization given.

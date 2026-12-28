@@ -30,7 +30,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 7. **Magical perception.** Confirm innate sensing without weaving, and set its limits.
 
-8. **Mountains.** Locked 21 December 2026. They live and guard the original cage at the mountain-top ledge of the Hollow Mountain.
+8. **Mountains.** They live and hunt in mountain country surrounding the Sanctum of Embers; no assigned prison or temple guardianship.
 
 9. **Book One.** When and where the party encounters them waits for scenes and beats. The raw block gives Tharion and Vaelora a mountain meeting with Sylvan and her companions. Those two names are not confirmed.
 
@@ -54,13 +54,13 @@ They are neither inherently good nor evil.
 
 ## 2. Place
 
-They live and guard the original cage at the mountain-top ledge of the Hollow Mountain, in the Ashen Peaks.
+They inhabit mountain country surrounding the Sanctum, where they soar and hunt; see `../../ashen-peaks-ecology.md`.
 
 They typically live in bonded pairs. Those bonds may last for centuries.
 
 ## 3. History
 
-They live and guard the original cage. No further Alpine Lion history is locked beyond their long lives and Sylvan's proposed friendships.
+They have long-standing friendships with the Sanctum inhabitants and Sylvan; no assigned prison guard duty. Other history remains open.
 
 ## 4. Character
 
@@ -97,7 +97,7 @@ They know their mountains. They can sense that something unnatural is stirring. 
 ## 9. Constraints
 
 - Alpine Lions are sapient mountain beings.
-- They live and guard the original cage at the mountain-top ledge of the Hollow Mountain.
+- Independent mountain inhabitants and friends of the Sanctum, not guardians of the prison.
 - They do not weave as humans weave.
 - Sylvan does not command them.
 - They are not mounts or permanent companions.
@@ -137,7 +137,7 @@ If the Book One meeting is confirmed: she senses something unusual in Kaelin and
 She and Tharion are equals.
 
 ## Sanctum relationship — approved 27 December 2026
-Alpine lions have a longstanding friendship with inhabitants of the Sanctum of Embers, predating the catastrophe. They visit freely, including outdoor courtyards suitable for landing. They remain independent and are not domesticated, mounts or servants. See `domain/anvernish/world/sanctum-of-embers.md`. Existing cage geography requires later reconciliation; exact communication mode remains open.
+Alpine lions have a longstanding friendship with inhabitants of the Sanctum of Embers, predating the catastrophe. They visit freely, including outdoor courtyards suitable for landing. They remain independent and are not domesticated, mounts or servants. See `domain/anvernish/world/sanctum-of-embers.md`. No prison guardianship or primary temple defense role is established. Exact communication mode remains open.
 
 ## Behavior and ecology — approved 27 December 2026
-Griffon-like bearing: fierce, alert, rapid birdlike head movements, active scanning eyes, extraordinary eyesight, stillness alternating with explosive movement. Soar for hours on mountain thermals with little flapping. Apex aerial predators, agile and precise rather than lumbering winged cats. Loosely guard Sanctum and surrounding mountains through territorial interest and longstanding friendship, not command or formal duty. Hunt independently and may enjoy the challenge of elusive prey. Signature prey are craghoppers; also hunt stonehorns, snowback elk, boulder marmots and ridge runners. See world/ashen-peaks-ecology.md. No new conscious weaving, transport role or obligation to fight Nhaleth.
+Griffon-like bearing: fierce, alert, rapid birdlike head movements, active scanning eyes, extraordinary eyesight, stillness alternating with explosive movement. Soar for hours on mountain thermals with little flapping. Apex aerial predators, agile and precise rather than lumbering winged cats. Independent territorial hunters and long-standing friends of the Sanctum, without primary guard duties. Hunt independently and may enjoy the challenge of elusive prey. Signature prey are craghoppers; also hunt stonehorns, snowback elk, boulder marmots and ridge runners. See world/ashen-peaks-ecology.md. No new conscious weaving, transport role or obligation to fight Nhaleth.

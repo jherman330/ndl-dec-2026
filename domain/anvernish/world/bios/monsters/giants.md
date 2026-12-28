@@ -13,7 +13,7 @@ status: draft
 ## Identity and ecology
 Giants comprise three related kinds: Grub, Briar and Crag. No Mire, Pale or Elder Giant kinds are established. Giants are rare relative to humans and Varkesh, long-lived, slow to reproduce and territorial. Innate magical reinforcement sustains their bones, muscles, organs and connective tissues at extraordinary sizes; conscious weaving is not required. This resolves the earlier crude-weave versus innate-reinforcement question.
 
-Most are hostile monsters from humanity's perspective, though individual exceptions are possible. They generally live alone or in small groups. Loose raiding parties of up to roughly two dozen occasionally form, but rarely endure because giants are independent and difficult to unite. Crag Giants are the exception in maintaining small permanent fortified communities and industry; there is no unified giant nation.
+Most are hostile monsters from humanity's perspective, though individual exceptions are possible. They generally live alone or in small groups. Loose raiding parties of up to roughly two dozen occasionally form, but rarely endure because giants are independent and difficult to unite. Crag Giants are the exception in maintaining small permanent fortified communities and industry; unified giant nations are extraordinarily rare; no particular unified nation is established.
 
 | Kind | Habitat | Height | Lifespan | Society |
 |---|---|---|---|---|

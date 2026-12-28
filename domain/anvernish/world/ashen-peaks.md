@@ -3,6 +3,7 @@
 Author-approved regional foundation, 27 December 2026. Sufficient for Book One planning; enrich as narrative needs arise.
 
 ## Terrain and climate
+White Crown is the named high mountain area within the range; plateaus, volcanic formations and ruins survive. Exact boundaries and volcanic history remain open.
 Immense jagged gray peaks, rocky crags, exposed faces, deep chasms and permanent snowcaps at higher elevations. Cold winds, gray skies, intermittent snowfall and freezing nights; ordinary mountain travel is not generally through deep snow. Conditions vary with altitude and weather. Alpine meadows, hardy grasses, wildflowers, scattered evergreen forests, clear streams, glacial lakes and tall waterfalls occupy valleys and lower slopes. Natural caves, caverns, underground pools, abandoned shelters and ancient excavations occur throughout the range.
 
 ## Travel and infrastructure
