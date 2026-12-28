@@ -1,7 +1,7 @@
 # Book One — Spine V2
 
 Status: **Draft candidate; not approved canon or a replacement for the working spine.**
-Author-supplied candidate, 28 December 2026. Preserve proposed events for evaluation against the narrative brief, seed, journeys and canon.
+Author-supplied candidate, 28 December 2026. Ending updated to reflect the latest locked author direction; other points remain provisional. Preserve proposed events for evaluation against the narrative brief, seed, journeys and canon.
 
 ## Act I — The Kingdom of Valdren
 
@@ -101,7 +101,7 @@ This is our major lost-civilization experience. I would give the Sanctum substan
 61. **The truth beneath the mountains.** Sylvan and the Keepers uncover or confirm evidence that the ancient prison is deteriorating. Kaelin learns that the historical catastrophe was more complicated than the Church teaches.
 62. **The decision to descend.** The party decides to investigate Hollow Mountain. Establish why Sylvan believes they can safely examine or potentially stabilize the prison. They are not knowingly undertaking a suicidal confrontation.
 
-## Act V — The Breaking of the Prison
+## Act V — The Cage and the Burden
 
 **Target: 15,000 words**
 
@@ -116,15 +116,10 @@ Deliver the major confrontation, reveal the scale of the threat and fundamentall
 67. **The attempted intervention.** Sylvan examines the prison. Kaelin uses weave-sight to perceive the extraordinary complexity of the ancient bindings. They discover that the situation is worse than anticipated.
 68. **Nhaleth.** The demon becomes perceptible within the prison. Establish its intelligence, malice and unnatural presence. It recognizes something about Kaelin.
 69. **The first demon battle.** Nhaleth reaches beyond its failing confinement. Kimmi, Kaelin, Sylvan and Nysera fight together. Kaelin demonstrates his newly combined capabilities, but the demon remains terrifyingly superior.
-70. **The retreat.** The prison and mountain become active participants in the confrontation. Kaelin recognizes that victory is impossible and helps orchestrate their escape. Everyone pays a price.
+70. **The retreat.** Sylvan appeals to Oruun, who closes the physical escape passage without necessarily repairing the magical cage. Kaelin recognizes that victory is impossible and helps orchestrate their escape. Everyone pays a price.
 71. **Escape from Underhollow.** A desperate journey through the collapsing or destabilized subterranean environment. The characters survive through cooperation, intelligence and sacrifice rather than raw power.
-72. **The breaking of the prison.** From a distance, the party experiences an immense disturbance within the mountains. Sylvan realizes that the ancient confinement has finally failed.
-73. **Return to Verdant Hollow.** The wounded and exhausted party seeks refuge. The sanctuary's beauty contrasts sharply with what they have witnessed.
-74. **Yigoryl's distress.** The primordial tree shudders in response to Nhaleth's escape. Sylvan witnesses something she has never experienced in centuries of companionship.
-75. **The Staff of Yigoryl.** The ancient staff is released or presented to Kimmi. Establish its significance and the beginning of her larger responsibility without immediately granting mastery.
-76. **The grotto.** Kimmi and Kaelin share a deeply personal moment. After everything they have experienced, their emotional relationship reaches a meaningful milestone. Neither can continue pretending that their feelings are insignificant.
-77. **The decision.** Kaelin accepts what he is becoming. Kimmi recognizes that strength alone will not be enough. Sylvan acknowledges that the world she has known is about to change.
-78. **Closing scene — The world beyond the Hollow.** A brief glimpse of Nhaleth's freedom and its implications. End with a sense of danger, but also determination and possibility.
+72. **Return to Verdant Hollow.** The wounded and exhausted party reaches Yigoryl and tends its wounds, believing Nhaleth remains entombed. Allow recovery and emotional consequences before the final escalation.
+73. **The final gift.** The world shudders. Yigoryl reacts and gives Kimmi the staff, expressing sorrow: “I am sorry, child. You should not have to bear this burden.” Exact wording remains provisional. Cut immediately: end scene, act and Book One. Do not confirm Nhaleth's escape to the reader or explain the staff.
 
 # Estimated book size
 
@@ -134,7 +129,7 @@ Deliver the major confrontation, reveal the scale of the threat and fundamentall
 | II — The Northern Frontier | 20,000 | 73 |
 | III — The Ancient World | 17,000 | 62 |
 | IV — The Sanctum of Embers | 18,000 | 65 |
-| V — The Breaking of the Prison | 15,000 | 55 |
+| V — The Cage and the Burden | 15,000 | 55 |
 | **Total** | **87,000** | **317** |
 
 # The geographical journey
@@ -170,5 +165,5 @@ I've taken creative liberty with several things in this draft:
 - Adding Timberfall as a substantial destination.
 - Introducing Nysera before the Sanctum.
 - Delaying the panther encounter until approximately 37,000 words into the book.
-- Having the demon battle occur beneath Hollow Mountain, followed by the conclusion at Verdant Hollow.
+- Exact staging of the cage battle and retreat remains open; the closing destination and final gift are locked.
 - Giving the Sanctum nearly an entire act.
