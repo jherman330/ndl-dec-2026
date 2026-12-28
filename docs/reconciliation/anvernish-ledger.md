@@ -14,7 +14,7 @@ Noncanonical governance record. Do not ingest as fictional truth. No canonical f
 - [x] P01a Historical baseline identified and tree retrieved
 - [x] P01b Current comparison snapshot pinned and tree retrieved
 - [ ] P02 Inventory and source-section coverage complete
-- [ ] R01 Geography (in progress, batch 1)
+- [ ] R01 Geography (in progress, batch 1 approved; batch 2 pending)
 - [ ] R02 Government, society and economy (prior author review reported; verify evidence and all decisions)
 - [ ] R03 Religion, factions and history
 - [ ] R04 Magic
@@ -29,7 +29,7 @@ Noncanonical governance record. Do not ingest as fictional truth. No canonical f
 - [ ] V02 Independent validation
 - [ ] V03 Downstream impacts recorded
 
-## R01 — Batch 1, awaiting author review
+## R01 — Batch 1 — author approved (27 December 2026; implementation pending)
 
 All paths below are relative to `domain/anvernish/world/`. Historical and current references point to the pinned snapshots above. Recommendations are not canon.
 
@@ -39,7 +39,7 @@ All paths below are relative to `domain/anvernish/world/`. Historical and curren
 - Current foundation: `geography.md` §§7–9, 17 and `world.md` §5 retain older distinction.
 - Recommendation: accept the new sanctuary as the encompassing region; retain Yigoryl's Canyon only as a named feature within it if author wants that name, otherwise retire the name. Exact relative position and route remain open.
 - Owner: `verdant-hollow.md`; geographic index cross-reference in `geography.md`. Downstream: map labels, travel destinations; no scene edits.
-- Decision: pending.
+- Decision: Approved: newer Verdant Hollow is the encompassing sanctuary and contains Yigoryl, Sylvan's home and grotto. Do not retain an independent canyon destination; exact status of the older canyon name (local feature or retired label) remains unspecified. No new placement or route invented.
 
 ### R01-A-001 — Sylvan's accumulated research
 - Old: historical `geography.md` §7 and `bios/sylvan.md` Person/Study locks: centuries of journals, maps, observations, specimens, handwritten books and magical records.
@@ -47,7 +47,7 @@ All paths below are relative to `domain/anvernish/world/`. Historical and curren
 - Current foundation: current `geography.md` §7 and `bios/sylvan.md` retain the detail. Not a lost fact.
 - Recommendation: preserve; explicitly reference the research collection from the sanctuary profile, with the biography as authoritative owner of her scholarly activities and collection. No new inventory or architecture required.
 - Owner: `bios/sylvan.md`, reference from `verdant-hollow.md`. Downstream: possible context for later discovery scenes; no edits.
-- Decision: pending.
+- Decision: Approved: keep both the new garden/residence and the historic journals, maps, specimens, observations and magical research; preserve the collection and reference it in the sanctuary profile.
 
 ### R01-A-002 — The White Crown
 - Old: historical `geography.md` §§2, 11 identifies White Crown as high mountain country/high peaks; no exact boundary.
@@ -55,7 +55,7 @@ All paths below are relative to `domain/anvernish/world/`. Historical and curren
 - Current foundation: `geography.md` §§2, 11 still retains the name.
 - Recommendation: preserve White Crown as a named high mountain area within the Ashen Peaks, without defining boundaries or moving the prison there.
 - Owner: `ashen-peaks.md`; retain geographic index reference. Downstream: future map labels.
-- Decision: pending.
+- Decision: Approved: newer Ashen Peaks profile stands; explicitly add the White Crown as the named high mountain area.
 
 ### R01-A-003 — Ashen Peaks terrain
 - Old: historical `geography.md` §11 lists plateaus, volcanic formations and ruins alongside snow, valleys and caverns. Historical `world.md` §12 leaves placement of volcanic wreckage open.
@@ -63,7 +63,7 @@ All paths below are relative to `domain/anvernish/world/`. Historical and curren
 - Current foundation: `geography.md` §11 still lists them.
 - Recommendation: preserve compatible plateaus, volcanic formations and ancient ruins in the regional profile. Do not establish active volcanoes, the Fractured Plateau as a named location, or a causal connection to Nhaleth.
 - Owner: `ashen-peaks.md`. Downstream: optional landscape details only.
-- Decision: pending.
+- Decision: Approved: keep both new terrain and older plateaus, volcanic formations and ruins; no new causal history.
 
 ### R01-B-001 — Highmere population
 - Old: historical `geography.md` §4 leaves city size and trade volume open.
@@ -71,7 +71,7 @@ All paths below are relative to `domain/anvernish/world/`. Historical and curren
 - Current foundation: `geography.md` §4 says approximately 50,000 then later says city size is open.
 - Recommendation: retain 50,000 as approximate population; remove the stale open-size statement, keeping physical extent, district distribution and trade volume open to the extent unspecified.
 - Owner: `highmere.md`; geographic index summary. Downstream: no prose changes.
-- Decision: pending (new population already author-locked; cleanup proposed).
+- Decision: Approved: Highmere approximately 50,000 inhabitants; remove stale uncertainty about population.
 
 ## Coverage ledger (partial, not exhaustive)
 
@@ -94,3 +94,57 @@ All paths below are relative to `domain/anvernish/world/`. Historical and curren
 
 ## Prior author decisions to recover
 Author indicated in earlier conversation that R02 recommendations presented on laptop were accepted, with mundane specialist magic (e.g., some smiths/bakers) permitted and nonmagical people vastly more numerous. Screenshot shows Crown power limits, king, commerce and government recommendations; verify against pinned sources before applying. Do not infer decisions for unseen findings or claim R02 complete. This ledger makes no canon changes.
+
+## R01 — Batch 2, awaiting author review
+
+### R01-B-002 — Sanctum's surviving dragon worship
+- Old: historical `geography.md` §12: temple used to worship the dragon; people do not worship it anymore; entrance dilapidated and overgrown.
+- New: current `sanctum-of-embers.md` opening/Architecture and `factions.md` Church of the Singular Path/Keepers of the First Flame: mainstream worship declined, a small surviving tradition occupies part of the vast complex.
+- Current foundation: `geography.md` §12 retains obsolete blanket claim.
+- Recommendation: new canon wins; worship survives among Keepers, mainstream society abandoned it. Retain dilapidated/overgrown entrance as compatible with largely empty complex, without implying the entire complex is unoccupied.
+- Owner: religious tradition `factions.md`; site `sanctum-of-embers.md`; update geography summary. Downstream: setting continuity; no scene changes.
+- Decision: pending.
+
+### R01-C-002 — Alpine Lions and the prison
+- Old: historical `geography.md` §§11,14, `bios/monsters/alpine-lions.md` Place/History: lions live at and guard the mountain-top cage.
+- New: current `sanctum-of-embers.md` Alpine lions, `bios/monsters/alpine-lions.md` approved Sanctum relationship/Behavior: independent territorial allies; visit the temple freely; no command/formal obligation, established cage geography explicitly awaits reconciliation.
+- Current foundation: `geography.md` §§11,14 and `bios/oruun.md` Place still state cage guardianship.
+- Recommendation: preserve alpine lions' association with the prison region along with their newer temple friendship, but don't establish formal prison guard duty or change cage location until author settles their role.
+- Owner: `bios/monsters/alpine-lions.md` and geographic references. Downstream: cage encounters and regional ecology.
+- Decision: pending.
+
+### R01-C-003 — Ironreach road and travel duration
+- Old: historical `geography.md` §§10,16–17: separate mining settlement, Stoneford–Ironreach travel 3–5 days, onward road toward Sanctum.
+- New: `ironreach.md` History/Present day: abandoned after catastrophe about a century ago, Crown sealed roads.
+- Current foundation: `geography.md` §§10,16–17 correctly marks abandonment and unsafe/unmaintained historical roads, but retains 3–5 day historical estimate in general table.
+- Recommendation: keep road as historical infrastructure and historic/nominal 3–5 day benchmark only; present accessibility and travel duration remain open. No required visit.
+- Owner: `geography.md` for routing, `ironreach.md` for site status. Downstream: maps and route planning.
+- Decision: pending.
+
+### R01-C-004 — Stonehollow scale
+- Old: historical `geography.md` §§2,10: mine and outpost; no fixed population.
+- New: current `stonehollow.md` Settlement and economy: prosperous fortified community, working population estimate 1,800–2,500 subject to reconciling existing outpost depiction.
+- Current foundation: `geography.md` §10 already adopts prosperous settlement but flags scale unresolved.
+- Recommendation: treat expanded mining community as the canonical settlement and approve approximate population of 1,800–2,500 if author agrees; retain outpost as military presence within/associated with settlement, don't infer geography of its guard facility. Record downstream prose discrepancy for later review only.
+- Owner: `stonehollow.md`; geography summary. Downstream: Act One setting/scale review; no edits now.
+- Decision: pending.
+
+### R01-B-003 — Underhollow naming
+- Old: historical `geography.md` §2 place table says lower cave name waits for scenes; §§13 and related locks already name it Underhollow.
+- New/current: current `geography.md` introduction, Clear up #6 and §13 explicitly lock Underhollow, while §2 table still says name waits.
+- Recommendation: use Underhollow consistently for the lower cave / first confrontation location; keep distinct from the original cage at Hollow Mountain. No change to battle or prison mechanism.
+- Owner: `geography.md`. Downstream: place-name consistency only.
+- Decision: pending.
+
+### Coverage additions
+| Source | Sections | Snapshot | Pass | Status | Findings |
+|---|---|---|---|---|---|
+| geography.md | §§2,10–14,16–17 | historical/current | R01 | partial | R01-B-002, C-002–004, B-003 |
+| bios/monsters/alpine-lions.md | Place, History, approved Sanctum relationship and behavior | historical/current | R01/R05 | partial | R01-C-002 |
+| bios/oruun.md | Place | current | R01/R07 | partial | R01-C-002 |
+| factions.md | Church and Keepers | current | R01/R03 | partial | R01-B-002 |
+| sanctum-of-embers.md | Opening, architecture, lions | current | R01/R06 | partial | R01-B-002, C-002 |
+| ironreach.md | History, Present day | current | R01 | partial | R01-C-003 |
+| stonehollow.md | Settlement and economy | current | R01/R02 | partial | R01-C-004 |
+
+Implementation remains separate from author review; no canon changes in this decision-ledger commit.
