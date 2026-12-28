@@ -21,7 +21,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 2. **Sprites.** The established sprite profile in `elderwood.md` takes precedence. Moss Sprite remains a possible local name or variety, not a distinct established species.
 
-3. **Fairies.** Fairies are new. Confirm they belong in Avernesh.
+3. **Fairies.** Fairies are established in `elderwood.md`; catalog-specific traits remain proposals unless explicitly confirmed.
 
 4. **Grovekeeper.** Established as a rare tree-like being in `elderwood.md`; no separate treant species established.
 
@@ -31,9 +31,9 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 7. **Innate magic.** Plants and creatures can have innate magical traits without conscious weaving; see `magic-system.md`.
 
-8. **Sylvan.** Confirm she knows these living systems and does not own or control every woodland creature.
+8. **Sylvan.** Her Nature weaving and its limits are established in her bio and `elderwood.md`; knowledge of specific proposed creatures and their attributes remains open.
 
-9. **Flight.** Confirm their behavior can show the demon's disruption: abandoned nests, strange migrations, silent woods, animals out of place.
+9. **Flight.** Displacement of native wildlife by Nhaleth's disturbance is established in `world.md`. Abandoned nests, strange migrations, silent woods and animals out of place remain possible manifestations, not established specific events.
 
 10. **Writing guidance.** The narrative-guidance section stays in raw.
 

@@ -111,7 +111,7 @@ The world was told the demon was banished. The Sanctum's historic multi-weaving 
 
 The Sanctum of Embers was founded to honor what its inhabitants believed was a dragon god. That belief has largely faded from Eldaran common life into folklore, rumor and speculation. The dragon never appeared physically to its worshippers. See geography.md for the Sanctum's history.
 
-Beliefs vary across communities and peoples. The Church of the Singular Path dominates Valdren; minority Keepers preserve dragon worship. No theology is objectively confirmed; religious office grants no magical dimension. See `factions.md`.
+Beliefs vary across communities and peoples, including nature worship, belief in conventional gods, and the study of weaving as a craft. The Church of the Singular Path dominates Valdren; minority Keepers preserve dragon worship. No theology is objectively confirmed; whether conventional gods exist apart from primordial powers remains open. Religious office grants no magical dimension. See `factions.md`.
 
 ## 12. History
 
