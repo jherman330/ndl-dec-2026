@@ -646,3 +646,40 @@ These are approved downstream impact dispositions, not authorization to regenera
 - Approved decisions: 55 cumulative (50 prior, 5 R09 batch 1).
 - Remaining: R09 additional downstream review and final source-section coverage verification. R01 geographic naming, maps and routes remain partially deferred; no claim of exhaustive source coverage. R08 surfaced no additional decisions in the previous review, but coverage verification remains pending.
 - No canonical files, journeys, scene cards, beats or prose edited; no merge authorized.
+
+## R09 — Cross-domain consistency: Batch 2 — author approved (28 December 2026; implementation pending)
+
+### R09-B-004 — Nysera and the Veiled Accord
+- Existing: book1/spine/nysera-arc.yaml and act-2.yaml leave headquarters location and ranks unnamed; this is compatible with reader withholding but stale as a statement of author knowledge.
+- New: world/veiled-accord.md and R02-A-002 establish Timberfall headquarters, approximately 200 members, named leaders and central multi-weaver monitoring mandate alongside frontier defense.
+- Decision: Approved: incorporate the established institutional facts into Nysera's journey and future scene context when relevant, while preserving the reader-facing mystery and her unresolved distrust of Kaelin. Do not require all leaders or headquarters to appear, invent formal authority over Sylvan, or establish Nysera's exact rank.
+- Impact: Nysera arc, Act 2/4 plans, relevant scene context and character-versus-reader knowledge.
+
+### R09-B-005 — Initial worldstate stale uncertainties
+- Existing: book1/worldstate/initial.yaml lists king's name and possible Dreadstalker/panther identity as open, and describes the Watch as military.
+- New: world/valdren-government.md establishes King Edric Valemont; R05-C-003 distinguishes the natural giant panther from Dreadstalker as a separate future creature idea; R02-C-002 establishes Royal Watch roles.
+- Decision: Approved: reconcile initial worldstate with approved canon; remove stale uncertainties, distinguish the two creatures without promoting Dreadstalker to active Book One canon, and retain protective, law-enforcement and patrol functions of the Watch. Do not introduce later developments into earlier temporal scopes. Persistent static truth remains in authoritative world files; reference rather than unnecessarily duplicate it.
+- Impact: initial state, affected state/context projections, continuity validation and state provenance; preserve historical snapshots.
+
+### R09-B-006 — Discovery of Power versus mastery
+- Existing: book1/spine/kimmi-arc.yaml says Kaelin is "handed Power"; kaelin-arc.yaml and spine.yaml describe him following the weave and discovering a second dimension.
+- New: R04-C-004 establishes the Chamber of First Threads as a teaching aid, never an automatic grant of access/mastery; R07-B-002 establishes no lizard boon.
+- Decision: Approved: align journey wording and milestones to distinguish discovery of a dimension, development of capabilities, and mastery. Kaelin discovers Power through his own capabilities; infrastructure can facilitate discovery; the lizards grant no magic. Exact discovery choreography remains open.
+- Impact: Kaelin and Kimmi arcs, Act 2 scene planning, milestone/delta tags, magic context and reader disclosure.
+
+### R09-C-003 — Aldemar rift placement
+- Existing: book1/spine/act-1.yaml has optional unplaced act1-rift; act-3.yaml includes act3-rift as an explicit alternative, not a second occurrence. Current spine.yaml hinge directs early Act 1 after Kaelin's deliberate weave-sight and Time demonstration; aldemar-arc.yaml includes mastery and horror.
+- Decision: Approved: align act plans with the spine's early Act 1 direction; retain one rift interlude after Kaelin's established demonstrations, showcase Aldemar's extraordinary mastery without revealing eventual possession or survival. Exact placement remains open. Do not remove other distinct historical flashbacks or create a duplicate interlude.
+- Impact: Act 1 and Act 3 planning, Aldemar and reader journeys, scene prerequisites and disclosure.
+
+### R09-C-004 — Nhaleth and earlier reader foreshadowing
+- Existing: book1/spine/nhaleth-arc.yaml and act-2.yaml set cryptic prison stretching during journey to Sanctum; initial worldstate already distinguishes objective imprisonment, failing cage and displaced creatures from public belief and reader knowledge.
+- New: proposed Act One cage-fraying cutaway and R09-B-003 establish earlier foreshadowing direction; R07-C-002 establishes independent Nhaleth agency and distinct Demon Lord motives.
+- Decision: Approved: align Nhaleth journey and reader-disclosure progression with earlier Act One foreshadowing direction, withholding identity, Aldemar's survival and precise disturbance mechanism. Distinguish Nhaleth's survival/escape/replacement host from the Demon Lord's motive. Do not reveal full escape early or promote the proposed revised Book One ending; final scene placement/wording and implementation remain subject to narrative planning.
+- Impact: Nhaleth arc, Act 1 and Act 2 plans, reader learn/wonder/withhold and context selection; the later escalation and ultimate book ending require separate narrative decision.
+
+### Coverage additions and checkpoint
+- Reviewed pinned current tree and book1/spine/{aldemar,kaelin,kimmi,nhaleth,nysera,sylvan}-arc.yaml, act-1 through act-4.yaml, book1/worldstate/initial.yaml, world/veiled-accord.md, world/valdren-government.md, scenes/100-ordinary-life/scene.yaml and prose/prose.md, scenes/190-panther-encounter/scene.yaml. Coverage remains partial, not exhaustive.
+- Existing Aldemar mastery and guilt, Kaelin and Kimmi mature capabilities and emotional trajectories, Nhaleth knotting and hidden host, Nysera's distrust and cooperation are substantially compatible; retain rather than rebuild. Prior R09 sanctuary/lion/prison decisions also apply to explicit stale references in Sylvan arc and act plans.
+- Approved decisions: 60 cumulative (55 prior, 5 R09 batch 2).
+- No canon or downstream narrative files changed; implementation and independent validation pending; no merge authorized.
