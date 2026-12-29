@@ -1,0 +1,16 @@
+id: domain/anvernish/book1/runs/180-write-scene-135-failing-weave
+type: run
+work: domain/anvernish/book1/work
+skill: write-scene
+target: domain/anvernish/book1/scenes/135-failing-weave
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/135-failing-weave
+  - domain/anvernish/book1/beats/135-failing-weave
+  - domain/anvernish/book1/heatmaps/135-failing-weave
+  - domain/anvernish/voice
+  - domain/anvernish/book1/scenes/135-failing-weave/context/selection
+outputs:
+  - domain/anvernish/book1/scenes/135-failing-weave
+prompt: Fresh brief assembled from a current context selection after requesting Nhaleth, Aldemar, Sylvan, and Oruun biographies. Voice loaded. Previous prose omitted. Scene card and prose.md were opened for the author's requested card review before generation, then generation used the assembled brief. Novelist received only the creative prompt. The writing call still inherited Cursor rules and conversation context. Canonical hash 7db67bffb97c52b42fbad4469024491564aa19721814b0f47f393410d441c2af. Word count 435.
+next_action: Author review of the failing-weave prose. Do not evaluate, observe, or approve until the author asks. Do not rebuild the manuscript until the author asks.

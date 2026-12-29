@@ -1,4 +1,4 @@
-input_hash: d00db5009f8dbe49dc3fed5fb5aebeae81d9762e9f949dad2e1a7bc00abdaef6
+input_hash: 049848bde131ca16456b185d83f2e87675ecead0edd08c64d82336e7b12bd0af
 inventory_includes: []
 requested_sources: []
 selected:
@@ -427,7 +427,7 @@ selected:
   rationale: Creatures from the wood and the northern forest sit beyond the settled road.
 - source_id: domain/anvernish/world/geography
   section_id: 10-the-northern-frontier
-  rationale: Direct location dependency. Stonehollow is a mine and outpost on the frontier.
+  rationale: Direct location dependency. Stonehollow is a fortified mining settlement on the frontier.
 - source_id: domain/anvernish/world/geography
   section_id: 15-the-childhood-place
   rationale: Author knowledge for the childhood hook. The memory is not a country traveled back to.
@@ -442,31 +442,10 @@ selected:
   rationale: Ordinary animals and frontier threats can appear without locking a fight.
 - source_id: domain/anvernish/world/geography
   section_id: 20-open
-  rationale: Exact paths, climates, and distances beyond standing times stay open.
-- source_id: domain/anvernish/world/politics
-  section_id: politics-of-avernesh
-  rationale: Required politics source. Proposed political names are not locked.
-- source_id: domain/anvernish/world/politics
-  section_id: contradictions-from-raw-and-the-standing-world-files
-  rationale: Watch locks, crown standing, and Commander Aldric Venn as local leader.
-- source_id: domain/anvernish/world/politics
-  section_id: 1-working-institutions
-  rationale: Watch, crown, and proposed names beside standing institutions.
+  rationale: Exact paths and distances beyond standing times stay open.
 - source_id: domain/anvernish/world/politics
   section_id: 2-the-watch
   rationale: Direct faction dependency. Military watch, captain, named party members.
-- source_id: domain/anvernish/world/politics
-  section_id: 5-proposed-crown
-  rationale: Crown stands. King is not locked.
-- source_id: domain/anvernish/world/politics
-  section_id: 6-proposed-army
-  rationale: Proposed royal army does not replace the watch.
-- source_id: domain/anvernish/world/politics
-  section_id: 8-the-varkesh
-  rationale: Frontier threat known to settlements. This scene is travel, not a required Varkesh fight.
-- source_id: domain/anvernish/world/politics
-  section_id: 13-open
-  rationale: Remaining political opens stay unresolved. The king name is not locked.
 - source_id: domain/anvernish/world/world
   section_id: avernesh
   rationale: World identity. The land is Avernesh.
@@ -551,6 +530,12 @@ selected:
 - source_id: domain/anvernish/book1/questions/what-accounts-for-the-ease-between-kimmi-and-kaelin
   section_id: question
   rationale: Linked reader question. Romantic resolution remains withheld.
+- source_id: domain/anvernish/world/politics
+  section_id: authoritative-institutions
+  rationale: Valdren has an established crown and guilds.
+- source_id: domain/anvernish/book1/scenes/135-failing-weave
+  section_id: preceding-events
+  rationale: Reader knowledge only. The patrol witnessed none of the interlude.
 projection:
 - kind: character
   text: Viewpoint familiarity for this scene. Knowing someone does not always mean using a name. Reader-facing secrets remain withheld even when the novelist knows them. Kimmi, Kaelin, Garrick, Brenna, and Torven all appear. Familiarity is personal. The viewpoint knows each name. After the tavern and outside-tavern pages, the reader has heard Kaelin and Brenna. Garrick and Torven have not yet been named on the page. This scene may introduce those names naturally. The declared cast is an expectation, not an allowlist. Incidental people, communities, and names may still appear.
@@ -562,7 +547,7 @@ projection:
   - source_id: domain/anvernish/world/bios/torven
     section_id: torven
 - kind: world
-  text: The land is Avernesh, a medieval high-fantasy world of forests, ranges, rivers, wild country, cities, villages, and frontier posts. Eldara is a continent. Valdren is a kingdom on Eldara. Book One stays inside Valdren and the wilderness beyond its northern frontier. Highmere is the capital of Valdren and the city of the watch. The series and folder are Anvernish; the land is Avernesh. Humans are the common people. How common magic is in daily work is open. No language, festival, custom, currency, guild, or locked trade route is established. Climates stay open. Adventure, humor, and genuine danger belong here.
+  text: The land is Avernesh, a medieval high-fantasy world of forests, ranges, rivers, wild country, cities, villages, and frontier posts. Eldara is a continent. Valdren is a kingdom on Eldara. Book One stays inside Valdren and the wilderness beyond its northern frontier. Highmere is the capital of Valdren and the city of the watch. The series and folder are Anvernish; the land is Avernesh. Humans are the common people. How common magic is in daily work is open. Adventure, humor, and genuine danger belong here.
   sources:
   - source_id: domain/anvernish/world/world
     section_id: avernesh
@@ -575,7 +560,7 @@ projection:
   - source_id: domain/anvernish/world/geography
     section_id: 3-hierarchy
 - kind: location
-  text: 'This scene is the mounted journey from Highmere toward Stonehollow. Highmere sits in the fertile southern heartland, with walls, markets, taverns, guild halls, barracks, and Crownspire. Roads and trade routes reach it. Agricultural outskirts lie around the city. The Northern Frontier is transitional country of logging, mining, farms, military posts, and commercial routes. Stonehollow is a mine and outpost. Stoneford sits on the Silverrun. Timberfall, Northwatch, and Ironreach exist and are not required stops. The settlement road network is geographic infrastructure, not a required Book One route. Intermediate settlements may be visited, passed through, or bypassed. Exact path from Highmere, elapsed time, and any intermediate settlement stay open. Approximate standing times: Highmere to Stoneford 5-7 days; Stoneford to Stonehollow 2-4 days. Travel still has to fit the country. A portal is not ordinary travel. The Elderwood lies west and north of the settled road. Life flees out of it. The childhood place is a memory, not a country traveled back to.'
+  text: 'This scene is the mounted journey from Highmere toward Stonehollow. Highmere sits in the fertile southern heartland, with walls, markets, taverns, guild halls, barracks, and Crownspire. Roads and trade routes reach it. Agricultural outskirts lie around the city. The Northern Frontier is transitional country of logging, mining, farms, military posts, and commercial routes. Stonehollow is a prosperous fortified mining settlement with a Watch presence. Stoneford sits on the Silverrun. Timberfall and Northwatch are optional destinations. Ironreach is abandoned. The settlement road network is geographic infrastructure, not a required Book One route. Intermediate settlements may be visited, passed through, or bypassed. Exact path from Highmere, elapsed time, and any intermediate settlement stay open. Approximate standing times: Highmere to Stoneford 5-7 days; Stoneford to Stonehollow 2-4 days. Travel still has to fit the country. A portal is not ordinary travel. The Elderwood lies west and north of the settled road. Life flees out of it. The childhood place is a memory, not a country traveled back to.'
   sources:
   - source_id: domain/anvernish/world/geography
     section_id: 4-highmere
@@ -590,12 +575,12 @@ projection:
   - source_id: domain/anvernish/world/geography
     section_id: 15-the-childhood-place
 - kind: faction
-  text: The watch exists in Highmere. It is a military watch. Kimmi is a captain. She reports to Commander Aldric Venn, the local leader. The troops love her. Kaelin is a rank-and-file soldier. Garrick, Brenna, and Torven serve under Captain Kimmi. The watch answers to the local leader, then to the crown. The crown stands. No king is locked. Kimmi does not own the watch tavern. In the tavern the superior said take four. Kimmi named three. Kaelin was already counted.
+  text: The watch exists in Highmere. The Royal Watch is distinct from the Royal Army. Kimmi is a captain. She reports to Commander Aldric Venn, the local leader. The troops love her. Kaelin is a rank-and-file soldier. Garrick, Brenna, and Torven serve under Captain Kimmi. The watch answers to the local leader, then to the crown. Kimmi does not own the watch tavern. In the tavern the superior said take four. Kimmi named three. Kaelin was already counted.
   sources:
   - source_id: domain/anvernish/world/politics
     section_id: 2-the-watch
   - source_id: domain/anvernish/world/politics
-    section_id: 5-proposed-crown
+    section_id: authoritative-institutions
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: 2-place
 - kind: character
@@ -660,12 +645,17 @@ projection:
   - source_id: domain/anvernish/book1/questions/what-accounts-for-the-ease-between-kimmi-and-kaelin
     section_id: question
 - kind: preceding
-  text: The previous book-present scene ends outside the tavern at night. Kimmi, Kaelin, Brenna, Garrick, and Torven are mounted. The page has named Kaelin and Brenna. Garrick and Torven remain unnamed to the reader. Kimmi asked how old the word was. Kaelin said it was a few days old, already old when the relay took it. Kimmi ordered that anyone coming from Stonehollow be heard out. Kaelin said he would take the other side of the road. Kimmi has a sound shield. The outside-tavern page does not revisit the borrowed pack and shield; that omitted detail may remain unspecified. The shield was properly secured at departure. The five drew up at the mouth of the yard, Kimmi and Kaelin shoulder to shoulder, facing the dark, leaving for Stonehollow. The page named the destination Stonehollow. These are preceding circumstances, not mandatory beats.
+  text: The last scene with the patrol ends outside the tavern at night. Kimmi, Kaelin, Brenna, Garrick, and Torven are mounted. The page has named Kaelin and Brenna. Garrick and Torven remain unnamed to the reader. Kimmi asked how old the word was. Kaelin said it was a few days old, already old when the relay took it. Kimmi ordered that anyone coming from Stonehollow be heard out. Kaelin said he would take the other side of the road. Kimmi has a sound shield. The outside-tavern page does not revisit the borrowed pack and shield; that omitted detail may remain unspecified. The shield was properly secured at departure. The five drew up at the mouth of the yard, Kimmi and Kaelin shoulder to shoulder, facing the dark, leaving for Stonehollow. The page named the destination Stonehollow. These are preceding circumstances, not mandatory beats.
   sources:
   - source_id: domain/anvernish/book1/scenes/120-outside-tavern
     section_id: preceding-events
   - source_id: domain/anvernish/book1/worldstate/resolved
     section_id: kimmi
+- kind: preceding
+  text: Only the reader saw the lattice tested in the preceding interlude. No member of the Watch witnessed it or knows of it. Keep that knowledge out of the patrol's thoughts, dialogue and decisions.
+  sources:
+  - source_id: domain/anvernish/book1/scenes/135-failing-weave
+    section_id: preceding-events
 - kind: scene
   text: This scene puts the five on the road from Highmere toward Stonehollow. It world-builds through compressed but inhabited travel. It establishes Garrick, Brenna, and Torven as distinct people, shows Kimmi as a field commander, and lets Kaelin exercise independent judgment. Familiarity and humor are allowed. The assignment remains serious. The party is traveling to investigate incomplete reports from Stonehollow and the mining outpost. Early travel carries unease. Tracks, then the woman's incomplete account, then a broken hedge and coarse hair, progressively escalate concern. The woman from Stonehollow raises genuine human concern without establishing a known immediate emergency. They do not yet know that people are missing or that children are trapped. Ordinary Life has already shown Kimmi's extraordinary strength. This scene must not restage that strength. Do not reopen a shield-strap problem. Adult attraction exists between Kimmi and Kaelin and should be subtly perceptible through their ordinary familiarity. Kaelin keeps that attraction compartmentalized. Their partnership remains easy. During a necessary rest, an understated moment of ordinary familiarity hooks into the existing youth flashback. Preserve the closing apple passage. The childhood memory has already been read. Do not narrate the youth events here. Do not regenerate or rewrite the childhood or youth prose.
   sources:
@@ -686,7 +676,7 @@ projection:
     section_id: point-7
 unresolved_questions:
 - Exact path from Highmere to Stonehollow, elapsed time, and any intermediate settlement stay open.
-- Climates, borders, and distances beyond standing approximate times stay open.
+- Distances beyond standing approximate times stay open.
 - How many attackers or survivors are at Stonehollow is not established.
 - What the soldiers will find on arrival waits for the Stonehollow scene.
 - What has driven the creatures toward Stonehollow remains a reader question. The cause is withheld.
@@ -694,22 +684,20 @@ unresolved_questions:
 - Garrick and Torven remain unnamed to the reader at the start of this scene.
 - The precise relationship between Kimmi preexisting physical capabilities and later weaving stays open.
 - How common magic is in daily work is open.
-- No king is locked.
 - Brenna daughter name stays open.
 - Dice-table positions for Garrick and Torven stay open.
 contradictions:
-- Manuscript reading order places the childhood memory after the tavern departure and before this road scene, then the youth flashback after this scene's closing rest. Preserve that order. Do not narrate childhood or youth events in the road prose. Do not rewrite childhood or youth prose.
+- Manuscript reading order places the childhood memory after the tavern departure and before the Failing Weave interlude and this road scene, then the youth flashback after this scene's closing rest. Preserve that order. Do not narrate childhood or youth events in the road prose. Do not rewrite childhood or youth prose.
 - Standing geography and the spine name the destination Stonehollow. Approved tavern and outside-tavern observations name Stonehollow. This scene may name Stonehollow without inventing the cause.
 - Kimmi biography says she is Vitality. The same biography also says she does not start the book as a weaver who understands Vitality. Treat opening portrayal from the opening facts.
-- Politics section 13 lists whether a kingdom exists as open, while geography, world government, and the politics crown lock state that Valdren is the kingdom and the crown stands. Preserve both wordings.
 temporal_limitations:
-- Approved initial worldstate and the approved tavern and outside-tavern observations supply last authoritative book-present conditions.
+- The last shared patrol conditions come from the departure outside the tavern. Scene 135 changes what the reader knows without adding any knowledge to the patrol.
 - Childhood facts are already reader knowledge from the preceding memory. They are not current road events.
 - Kimmi and Kaelin biographies mix opening facts with later developments. Projection keeps opening and persistent facts. Later panther, temple, staff, choosing, and last-battle events are omitted.
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - Approved outside-tavern observation records the Stonehollow departure. The woman from Stonehollow may raise concern. She must not establish missing people, a fallen settlement, or trapped children.
-notes: Selection refreshed after the road card, beats, and heatmap were revised to compress the journey, drop the shield-strap problem, and stop restaging Kimmi's strength. Selected sources unchanged. The Watch organization remains distinct from the traveling patrol.
+notes: Preserve the existing patrol departure, road events and flashback handoff. The intervening glimpse of the lattice is for the reader alone.
 scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
 work: domain/anvernish/book1/work
 type: context-selection

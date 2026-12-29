@@ -1,0 +1,246 @@
+id: domain/anvernish/book1/observations/135-failing-weave
+type: narrative-observation
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/135-failing-weave
+status: approved
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/135-failing-weave/prose/prose.md
+prose_hash: 49ebd7367f8a0010398076f6dbc14334f188adf14e4bcf1db121521ba10f40ec
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: true
+  include_draft: false
+  as_of: domain/anvernish/book1/scenes/120-outside-tavern
+events:
+- id: living-land-to-barren-wood
+  summary: The view moves from living green country into a darkened wood where birds and small life are absent.
+  basis: explicit
+  evidence:
+  - excerpt: The land still held its green.
+    basis: explicit
+  - excerpt: No bird lifted. No small life moved in the leaf-litter.
+    basis: explicit
+  - excerpt: The wood went dark without becoming night, as if the color had been drawn down out of it and not returned.
+    basis: explicit
+- id: descent-into-cavern
+  summary: The ground opens and the view descends through ancient stone into a cavern large enough that distance loses its use.
+  basis: explicit
+  evidence:
+  - excerpt: The ground opened.
+    basis: explicit
+  - excerpt: Stone took the descent.
+    basis: explicit
+  - excerpt: The cavern was large enough that distance lost its use.
+    basis: explicit
+- id: lattice-revealed
+  summary: Monumental uncut pillars anchor a moving, roughly spherical lattice of multicolored weaves. The sphere is opaque.
+  basis: explicit
+  evidence:
+  - excerpt: Pillars rose from a floor that could not be seen whole. They were not cut.
+    basis: explicit
+  - excerpt: The lattice hung between them.
+    basis: explicit
+  - excerpt: The sphere was opaque.
+    basis: explicit
+- id: darkness-presses-and-strands-break
+  summary: An obscured darkness leans against one curve of the membrane, stretches it, and a few strands break and fall.
+  basis: explicit
+  evidence:
+  - excerpt: Whatever it held could not be seen except as a darkness that did not belong to the cavern.
+    basis: explicit
+  - excerpt: It did not rush. It set itself against one curve of the membrane and pressed, slowly, until the weave stretched and the colors thinned along the strain.
+    basis: explicit
+  - excerpt: Then a few strands broke.
+    basis: explicit
+- id: unidentified-repair
+  summary: Power from no visible source closes the damaged section. The sphere is whole again.
+  basis: explicit
+  evidence:
+  - excerpt: Power came from nowhere the eye could follow.
+    basis: explicit
+  - excerpt: The damaged section drew closed. New threads found the old anchors. The sphere was whole again.
+    basis: explicit
+- id: spent-strands-accumulate
+  summary: The fallen strands join others already spent on the cavern floor. The repair does not take them back.
+  basis: explicit
+  evidence:
+  - excerpt: Below, the fallen strands did not vanish. They lay among others already spent, a pale drift of dead color on the cavern floor, thicker than a first glance allowed.
+    basis: explicit
+  - excerpt: The repair had not taken them back.
+    basis: explicit
+- id: second-deliberate-test
+  summary: The darkness withdraws, waits, and presses another curve with the same unhurried weight.
+  basis: explicit
+  evidence:
+  - excerpt: The darkness withdrew.
+    basis: explicit
+  - excerpt: It waited. Then it moved to another curve, not the one it had already tested, and pressed again, with the same unhurried weight.
+    basis: explicit
+worldstate_changes:
+- id: cage-tested-and-still-holding
+  subject: domain/anvernish/world/bios/monsters/nhaleth
+  dimension: prison
+  key: cage
+  fact: The demon remains caged. The cage is failing and has not failed. An obscured presence tests the lattice; a few strands break and are restored, while spent strands accumulate below.
+  before: The demon remains caged. The cage is failing and has not failed.
+  effect: change
+  duration: enduring
+  presence: known
+  confidence: observed
+  stance: fact
+  reused_identity: true
+  sources:
+  - domain/anvernish/book1/scenes/135-failing-weave
+  evidence:
+  - excerpt: Then a few strands broke.
+    basis: explicit
+  - excerpt: The sphere was whole again.
+    basis: explicit
+  - excerpt: The repair had not taken them back.
+    basis: explicit
+  - excerpt: Then it moved to another curve, not the one it had already tested, and pressed again, with the same unhurried weight.
+    basis: explicit
+immediate_continuity:
+- id: no-witness
+  summary: No Watch character appears or learns of this event. The glimpse ends with the presence still testing the lattice.
+  duration: immediate
+  evidence:
+  - excerpt: The darkness withdrew.
+    basis: explicit
+  - excerpt: Then it moved to another curve, not the one it had already tested, and pressed again, with the same unhurried weight.
+    basis: explicit
+- id: prison-holds
+  summary: The lattice is damaged and restored. The presence remains inside. No escape is shown.
+  duration: immediate
+  subject: domain/anvernish/world/bios/monsters/nhaleth
+  evidence:
+  - excerpt: The sphere was opaque. Whatever it held could not be seen except as a darkness that did not belong to the cavern.
+    basis: explicit
+  - excerpt: The sphere was whole again.
+    basis: explicit
+new_facts:
+- id: cavern-lattice-prison
+  statement: An immense cavern holds monumental uncut pillars anchoring a moving, roughly spherical opaque lattice of multicolored weaves. Author placement is the subterranean Hollow Mountain prison. The page does not name the place.
+  basis: explicit
+  proposed_destination: domain/anvernish/world/geography
+  evidence:
+  - excerpt: The cavern was large enough that distance lost its use.
+    basis: explicit
+  - excerpt: Pillars rose from a floor that could not be seen whole. They were not cut.
+    basis: explicit
+  - excerpt: The lattice hung between them.
+    basis: explicit
+- id: spent-strands-remain
+  statement: Broken strands fall and remain among other spent threads below the lattice. Restoration of the damaged section does not recover those fallen strands.
+  basis: explicit
+  proposed_destination: domain/anvernish/world/magic-system
+  evidence:
+  - excerpt: They lay among others already spent, a pale drift of dead color on the cavern floor, thicker than a first glance allowed.
+    basis: explicit
+  - excerpt: The repair had not taken them back.
+    basis: explicit
+character_knowledge: []
+reader_revelations:
+- id: confined-unidentified-presence
+  statement: The reader sees an immense unidentified presence confined by a vast magical lattice in a cavern. Identity, host, and place name stay withheld.
+  basis: explicit
+  evidence:
+  - excerpt: Whatever it held could not be seen except as a darkness that did not belong to the cavern.
+    basis: explicit
+  - excerpt: The lattice hung between them.
+    basis: explicit
+- id: repair-without-source
+  statement: Broken strands are replaced by power from an unidentified source, yet spent strands accumulate below.
+  basis: explicit
+  evidence:
+  - excerpt: Power came from nowhere the eye could follow.
+    basis: explicit
+  - excerpt: The repair had not taken them back.
+    basis: explicit
+- id: methodical-testing
+  statement: The presence tests one curve, withdraws, waits, and then tests another. The page does not explain that behavior.
+  basis: explicit
+  evidence:
+  - excerpt: It did not rush.
+    basis: explicit
+  - excerpt: Then it moved to another curve, not the one it had already tested, and pressed again, with the same unhurried weight.
+    basis: explicit
+unresolved:
+- id: prisoner-identity
+  question: What is imprisoned here? The page shows only an obscured darkness. Identity and host stay withheld.
+  evidence:
+  - excerpt: Whatever it held could not be seen except as a darkness that did not belong to the cavern.
+    basis: unresolved
+- id: repair-source
+  question: What sustains the prison? The restoring power has no visible source.
+  evidence:
+  - excerpt: Power came from nowhere the eye could follow.
+    basis: unresolved
+- id: woodland-connection
+  question: Is the barren woodland connected to the prison? The page shows the darkened wood before the descent and does not confirm a cause.
+  evidence:
+  - excerpt: The wood went dark without becoming night, as if the color had been drawn down out of it and not returned.
+    basis: unresolved
+  - excerpt: The ground opened.
+    basis: unresolved
+- id: binding-endurance
+  question: How long can the bindings hold? Spent strands accumulate, and the page does not quantify remaining life.
+  evidence:
+  - excerpt: They lay among others already spent, a pale drift of dead color on the cavern floor, thicker than a first glance allowed.
+    basis: unresolved
+conflicts: []
+reconciliations:
+- subject: domain/anvernish/world/bios/monsters/nhaleth
+  dimension: prison
+  key: cage
+  disposition: changed
+  notes: The cage still holds and is still failing. The page shows testing, broken strands, restoration, and accumulated spent threads.
+- subject: domain/anvernish/world/bios/monsters/nhaleth
+  dimension: prison
+  key: imprisoned
+  disposition: remains
+  notes: No escape occurs. The presence remains inside the lattice.
+- subject: domain/anvernish/world/world
+  dimension: ecology
+  key: flight-of-life
+  disposition: no_recorded_update
+  notes: The page shows a barren wood without wildlife. It does not confirm that this barrenness is the established flight of life or name its cause.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  disposition: remains
+  notes: The interlude does not move Kimmi or the Watch.
+- subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  disposition: remains
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates:
+  - id: obscured-prisoner
+    summary: An unnamed darkness is confined by the lattice and tests it. Author truth identifies Nhaleth wearing Aldemar. The page does not establish a new identity.
+    basis: explicit
+    status: proposed
+    evidence:
+    - excerpt: Whatever it held could not be seen except as a darkness that did not belong to the cavern.
+      basis: explicit
+  character_information: []
+  proposed_canon:
+  - id: cavern-pillars-lattice
+    summary: The original prison appears as an immense cavern with monumental uncut pillars and a suspended multicolored lattice. This confirms the author's cavern placement. It does not add further geography or repair mechanics.
+    subject: domain/anvernish/world/geography
+    proposed_destination: domain/anvernish/world/geography
+    basis: explicit
+    status: proposed
+    evidence:
+    - excerpt: The cavern was large enough that distance lost its use.
+      basis: explicit
+    - excerpt: From their heights, and from their buried feet, threads ran inward.
+      basis: explicit
+    - excerpt: Multicolored weaves crossed and recrossed, some fine as hair, some thick as rope, some bright enough to throw color onto the nearest stone.
+      basis: explicit
+notes: Observation of the approved Failing Weave page. No Watch character witnesses the event. Identity, repair source, and woodland cause stay unresolved for the reader. Enrichment remains unaccepted. Geography already records the author-confirmed cavern placement.
+freshness: current
+revision: 1

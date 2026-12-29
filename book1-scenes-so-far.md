@@ -1,10 +1,8 @@
 # Anvernish — Book One
 
-Scenes written so far. One current canonical text per scene.
-All Act One scenes use the promoted canonical pages.
-Reading order is Cold Open through Panther Encounter as assembled below.
+Act One. The prologue and chapter divisions are provisional. Each scene follows its current canonical text.
 
-## Cold Open
+## Prologue
 
 He existed before time and space knew which direction to go.
 
@@ -52,7 +50,7 @@ He drew his eye away, and distance came hurrying once more to fill the place whe
 
 Behind him, on the little stone, the shadows had begun to move.
 
-## Ordinary Life
+## Chapter One
 
 Elsie was in the ditch again.
 
@@ -136,7 +134,7 @@ Her husband, sitting in the wet grass, did not open his eyes. "Did she even stop
 
 "No," said his wife.
 
-## The Watch Tavern
+* * *
 
 “If you’re going to kiss me,” Kimmi said, “let me put the shield down.”
 
@@ -242,7 +240,7 @@ Kimmi took her shield from beside the door. She put her arm through the straps a
 
 She opened the door and went out. The last thing she heard from the room was the knife going through the crust of the loaf.
 
-## Outside the Tavern
+* * *
 
 Kimmi held the tavern door while Brenna and the two from the dice came out. The last was still buckling his sword belt. Behind him a bench scraped and somebody called for another round, and then the latch fell and Kimmi could hear the thin stream of water running into the trough.
 
@@ -300,7 +298,7 @@ Kimmi gave the lash a last tug on her way past. It held. She untied her gray and
 
 The woman gathered her reins. The men turned their horses. Kaelin brought his mare level with the gray, leaving Kimmi room to turn without looking back to see if she needed it. She turned, and he came with her. At the mouth of the yard they drew up shoulder to shoulder, their horses facing the dark.
 
-## Childhood
+## Chapter Two
 
 Twelve years earlier, Kaelin sat in a schoolhouse a few miles from Highmere and worked out that the miller was owed a hundred and eight sacks of barley. He got there by making the four lots of twenty-seven into thirties and taking away a dozen. At twelve he was supposed to set out his sums in columns. He knew how. He was about to do it when the spider came down off the window latch.
 
@@ -396,7 +394,39 @@ Kimmi nodded. She took the edge of the blanket and pulled it across Kaelin's lap
 
 The gate opened again. A watchman came in carrying a boy neither of them knew. They moved along the bench to make room, and when they settled back against the wall, they were still shoulder to shoulder.
 
-## The Road to Stonehollow
+* * *
+
+The land still held its green.
+
+Fields ran toward a river that kept its light. Birds crossed the air in ordinary numbers. Then the green thinned. Trees stood farther apart, then closer, then wrong. Needles browned on the branch. Bark split without wind. No bird lifted. No small life moved in the leaf-litter. The wood went dark without becoming night, as if the color had been drawn down out of it and not returned.
+
+The ground opened.
+
+Stone took the descent. Not a stair, and not a made road: a falling of the world into itself, layer under older layer, until the weight of the mountain was no longer above but around. The dark here was not empty. It had grain, and age, and a cold that belonged to rock that had never known a season.
+
+The cavern was large enough that distance lost its use.
+
+Pillars rose from a floor that could not be seen whole. They were not cut. They stood as if the world had cooled around them and left them standing, monumental, older than any name a later age might give a mountain. From their heights, and from their buried feet, threads ran inward.
+
+The lattice hung between them.
+
+It was roughly a sphere, and it was not still. Multicolored weaves crossed and recrossed, some fine as hair, some thick as rope, some bright enough to throw color onto the nearest stone. The working moved. Strain traveled. A thread took a load and passed it on. Beauty lived in that motion, and so did labor. The sphere was opaque. Whatever it held could not be seen except as a darkness that did not belong to the cavern.
+
+The darkness leaned.
+
+It did not rush. It set itself against one curve of the membrane and pressed, slowly, until the weave stretched and the colors thinned along the strain. The pillars took the pull. Dust loosened from stone that had not shed dust in a long time. Then a few strands broke. They fell, turning, and the light went out of them before they reached the floor.
+
+Power came from nowhere the eye could follow. The damaged section drew closed. New threads found the old anchors. The sphere was whole again.
+
+Below, the fallen strands did not vanish. They lay among others already spent, a pale drift of dead color on the cavern floor, thicker than a first glance allowed. The repair had not taken them back.
+
+The darkness withdrew.
+
+It waited. Then it moved to another curve, not the one it had already tested, and pressed again, with the same unhurried weight.
+
+* * *
+
+## Chapter Three
 
 A miller was coming into Highmere as they rode out, flour on the black dog trotting under his cart. The gatekeeper made him pull in against the wall to let the horses pass. Kimmi thanked him as she went by. The miller raised a hand without opening his eyes.
 
@@ -498,7 +528,7 @@ An old wall ran behind the trough. Kimmi sat on a fallen length of it and dug ou
 
 Kimmi took the piece he offered. She ate it, watching him. He was close enough that she could see the pale stubble along his jaw and the nick on his knuckle where the knife had slipped some other day. The blade paused. He did not look at her. Then he went on cutting, his shoulder against hers, and kept his eyes on the apple.
 
-## Youth Flashback
+* * *
 
 Two years earlier, the evening had gathered itself in the common yard the way evenings did when the work was done and no one was in a hurry to go home. Lanterns hung from the eaves of the long hall, their light gold and uneven, and someone had rolled a pair of barrels out from the shade so the younger folk could sit without crowding the benches. The air smelled of woodsmoke, spilled cider, and the last of the day’s bread. Beyond the yard the fields lay dark and quiet. Highmere’s walls were a rumor on the southern horizon, too far to see and close enough that people still spoke of the capital as if it were a neighbor who kept to himself.
 
@@ -648,7 +678,7 @@ They drank. The lanterns swung a little in the wind. Across the yard the poles w
 
 She looked once more at his shoulders, because she could, and because no one who mattered would make her ashamed of it. Then she turned back to her friends, and the yard went on being glad.
 
-## Stonehollow Approach
+* * *
 
 Kaelin turned the apple until he found a strip of red neither of them had bitten. He held it out to Kimmi.
 
@@ -710,7 +740,7 @@ A dinner pail sat on the far parapet. Someone had wedged a chip of slate under i
 
 Kimmi drew rein. Behind her, a bit rang once against a horse’s teeth. Then all she could hear was water running under the bridge.
 
-## Stonehollow Investigation
+## Chapter Four
 
 An elk lay across the entrance to Stonehollow. Its antlers had caught in the gate, and one leaf hung crooked against its neck. Kimmi could see the long fur under its jaw stirring. She thought it was breathing until the wind dropped.
 
@@ -818,7 +848,7 @@ Kimmi ducked under the lintel, her shield up and the lamp held low over the rail
 
 She was already looking for the turn.
 
-## Stonehollow Mine Encounter
+* * *
 
 “Back!” Renn shouted from somewhere below. “Get back from it!”
 
@@ -948,7 +978,7 @@ The child with bare feet was trying to walk without touching the sleepers. Garri
 
 Kaelin kept his sword out until they rounded the bend. The rails were quiet now. He could hear the children breathing.
 
-## Mine Aftermath
+* * *
 
 The rails climbed toward the mouth in a long, wet grade. Kimmi kept Renn’s arm across her shoulders and set her good leg first on each sleeper. The cloth above her boot had gone dark and stiff. Every step pulled the rake in her thigh, a hot line that opened and closed with the stride. She did not let him feel her hitch.
 
@@ -1124,7 +1154,7 @@ Kimmi stood a moment, long enough to be sure he was only sitting, only breathing
 
 Inside, she lay down again and listened to the settlement breathe.
 
-## Elderwood Hunt
+## Chapter Five
 
 The figure moved through the Elderwood as if the wood had a grain, and knew it.
 
@@ -1144,7 +1174,7 @@ Then the shadow was there again, farther on, still going.
 
 The figure did not look back. The walker followed the dark until even the interruption of its passing was gone. Behind, or ahead, the Elderwood kept whatever had been disturbed. The night offered no name for the thing being closed upon, and no sign of where that closing would end.
 
-## Panther Encounter
+* * *
 
 Morning came thin and gray over Stonehollow, the kind of light that made the mine head look unfinished. Kimmi woke in the storehouse with the blanket twisted around her knees and the old habit of testing the hurt before she trusted the day. She put her palm to the thigh Brenna had bound. The cloth was stiff with yesterday. Under it the three furrows had closed to a pale seam, tender if she pressed, and that was all.
 
@@ -1192,7 +1222,7 @@ The trail loosened. Trees that had crowded the path stepped back. Open ground ap
 
 They spread without being told. Garrick took the left, where a fallen trunk lay moss-dark along the edge, long enough to break a charge if a body used it. Brenna drifted right, toward a shallow dip where the ground fell away into fern and the footing looked soft. Kaelin stayed near Kimmi's shoulder, eyes already up. Roots knuckled through the open earth. A person could turn an ankle here. A spear could brace.
 
-At the far edge stood a tree older than the rest, its trunk scarred by old climbs, its branches overlapping into a dark shelf of leaves well above a man's reach. Kimmi marked it the way she marked a doorway: a place something could come from.
+At the far edge stood a tree older than the rest, its trunk scarred by old climbs, its branches overlapping into a dark shelf of leaves high enough that the trunk disappeared into them. Kimmi marked it the way she marked a doorway: a place something could come from.
 
 Kaelin lifted two fingers. Halt.
 
@@ -1210,7 +1240,7 @@ The half-second came to him as a pressure behind the moment. Something in the hi
 
 The foliage did not rustle so much as explode.
 
-The panther came out of that high dark like a piece of the tree deciding to kill. Kimmi saw black fur, a shoulder broader than a man's chest, a body longer than any cat had a right to be. It was recognizably a panther. That made it worse. There was no monster's excuse in the shape, only scale and speed. The leap covered the open ground as if distance were a courtesy the animal had declined.
+The panther came out of that high dark like a piece of the tree deciding to kill. Kimmi saw black fur, a shoulder broader than a man's chest, a body longer than any cat had a right to be. It was recognizably a panther. That made it worse. There was no monster's excuse in the shape, only scale and speed. Hindquarters bunched and released. The leap covered the open ground as if distance were a courtesy the animal had declined. For all that mass it made almost no sound until the leaves tore.
 
 It chose Kaelin.
 
@@ -1218,35 +1248,35 @@ He moved on the warning. Kimmi saw the timing she had seen a hundred times, that
 
 "Kaelin!"
 
-The panther landed in the pocket with a weight that shook fern from the depression's lip. It came down clean, turned inside its own length, tail balancing, and the yellow of its eyes was only animal. Hunger lived in that look, and a decision that made no sense: it had come at five armed soldiers as if they were one limping deer.
+The panther landed in the pocket with a weight that shook fern from the depression's lip. Roots jumped under it. It came down clean, claws biting earth for purchase, turned inside its own length with the tail balancing, and the yellow of its eyes was only animal. Hunger lived in that look, and a decision that made no sense: it had come at five armed soldiers as if they were one limping deer.
 
 Kimmi went in.
 
-The replacement sword cleared the scabbard. The sound shield came up. She did not wait for it to choose a second target. She crossed the roots at a run, shield leading, and hit the panther's shoulder with the rim hard enough to turn a horse. The animal rocked. A lesser beast would have gone down. This one slid, claws tearing earth, and came around with a snarl. Kimmi cut. The blade bit fur and hide and found meat. The panther screamed, a raw sound that filled the pocket, and for one bright moment strength was still the old answer. She was inside its reach. She could hurt it. She drove it back a step toward the fallen trunk, shield high, sword seeking the opened line.
+The replacement sword cleared the scabbard. The sound shield came up. She did not wait for it to choose a second target. She crossed the roots at a run, shield leading, and hit the panther's shoulder with the rim hard enough to turn a horse. The animal rocked. A lesser beast would have gone down. This one slid, claws tearing earth in long dark furrows, and came around with a snarl. Kimmi cut. The blade bit fur and hide and found meat. The panther screamed, a raw sound that filled the pocket, and for one bright moment strength was still the old answer. She was inside its reach. She could hurt it. She drove it back a step toward the fallen trunk, shield high, sword seeking the opened line.
 
 Then it stopped meeting her where she was strong.
 
 The next blow came around the shield's face, a long reaching swipe that hooked the rim and tore the straps against her arm. The shield ripped out of her grip and spun away across the roots, striking the fallen trunk with a hollow knock. Her left arm went dead from shoulder to fingers. Pain arrived a moment later, bright and stupid. Kimmi staggered, sword still in her right hand.
 
-It came for her again, low and fast.
+It came for her again, low and fast, belly close to the roots.
 
 "Spears!" Torven barked. "Reach! Don't close!"
 
 Garrick set his point from the fallen-trunk side, using the mossed length as a wall the animal would have to clear. Brenna came up from the depression lip, spear leveled, keeping the soft ground at her back so it could not circle behind her without climbing. Torven took the trail mouth so it could not simply leave with a kill. They shouted positions, short and ugly, the language of people who had drilled until shouting was thought.
 
-The panther checked. Spear points made a moving fence. It circled, using a thick root as cover, then sprang through the gap between Garrick and the trunk. Garrick dropped the point. The animal twisted in air, claws scoring his shield rim instead of his throat. He went to one knee and came up swearing. Brenna jabbed. The point skidded on hide and then bit. The panther screamed again and slapped her spear aside with a force that numbed her hands without taking the weapon.
+The panther checked. Spear points made a moving fence. It circled, using a thick root as cover, then gathered its hindquarters and sprang through the gap between Garrick and the trunk. Garrick dropped the point. The animal twisted in air, claws scoring his shield rim instead of his throat. He went to one knee and came up swearing. Brenna jabbed. The point skidded on hide and then bit. The panther screamed again and slapped her spear aside with a force that numbed her hands without taking the weapon.
 
 Kaelin came up from the roots with blood on his mouth and his sword already in hand. The morning's ease was gone from him. Kimmi saw him watch the panther's shoulders, not its eyes, and move when the animal gathered itself, cutting in from the off side while Brenna's spear held its attention. His blade opened a line along the ribs. The panther flinched. For a moment the fight belonged to them: wounded cat, three spears, two swords, open ground that favored reach. Torven called the turn. Garrick stepped to close the trunk gap. Kimmi, one-armed, kept her sword between the animal and Brenna's flank.
 
 The animal whirled faster than a body that size should turn.
 
-Brenna had stepped to keep the point in. The panther's rake took her across the chest and belly as if mail were cloth.
+Brenna had stepped to keep the point in. The panther's rake took her across the chest and belly as if mail were cloth. The blow carried her off her feet. She struck a root and went down on the open ground between two of them.
 
-She made a sound that never became a word. The spear she had oiled that morning struck a root and rolled. She went down on the open ground between two roots, one hand still half-raised as if she meant to catch the haft. Blood came at once, too much, soaking the mail she had tightened at the storehouse door. Garrick shouted her name and started toward her. Torven's bark stopped him: "Point! Keep the point on it!" Garrick's spear wavered, then came back up, because the animal was still moving. Kimmi saw Brenna's eyes, surprised more than afraid, the same dry look she had given the morning's theatrics. Then the surprise went out of them. Her hand dropped. The oil-dark fingers opened on empty air.
+She made a sound that never became a word. The spear she had oiled that morning struck a root and rolled. One hand was still half-raised as if she meant to catch the haft. Blood came at once, too much, soaking the mail she had tightened at the storehouse door. Garrick shouted her name and started toward her. Torven's bark stopped him: "Point! Keep the point on it!" Garrick's spear wavered, then came back up, because the animal was still moving. Kimmi saw Brenna's eyes, surprised more than afraid, the same dry look she had given the morning's theatrics. Then the surprise went out of them. Her hand dropped. The oil-dark fingers opened on empty air.
 
 Garrick made a torn breath that caught in his throat. He did not go to her. He could not. The panther was between them. Torven's jaw had gone hard. He stepped over a root so his point still covered Brenna's body, as if a dead soldier could still be flanked.
 
-The panther, wounded and suddenly less interested in the spears, bunched and sprang for the big tree. Claws bit bark. It went up the trunk in a rush of black, using the scars as holds, and vanished into the overlapping foliage above, swallowed by leaves that had hidden it once already.
+The panther, wounded and suddenly less interested in the spears, bunched and sprang for the big tree. Claws bit bark. Hind legs drove. It went up the scarred trunk in a rush of black, body flattening to the wood, tail hanging for balance, and the climb took it some thirty feet before the overlapping foliage closed over it. For a moment they saw the dark length of it against the leaves. Then even that was gone.
 
 Silence slammed down.
 
@@ -1254,7 +1284,7 @@ Silence slammed down.
 
 "Hold," Torven said. His voice had gone flat. "Hold the points up. It climbs. It'll come down."
 
-They searched the canopy with their weapons raised. Four living people and one who was not. Breath loud in the quiet wood. Kimmi's numb arm hung. She had the sword. She did not have the shield. A leaf turned over high up and drifted down. Nothing followed it. Another leaf. A branch dipped, empty. Garrick's point shook once and steadied. He kept glancing down at Brenna's open hand, then forcing his eyes back to the shelf. Torven watched the trunk, then the shelf, then the trunk again. The quiet was worse than the scream had been.
+They searched the canopy with their weapons raised. Four living people and one who was not. Breath loud in the quiet wood. Kimmi's numb arm hung. She had the sword. She did not have the shield. The shelf was high enough that a man looking up lost the animal in the leaves even if he knew the tree. A leaf turned over high up and drifted down. Nothing followed it. Another leaf. A branch dipped, empty. Garrick's point shook once and steadied. He kept glancing down at Brenna's open hand, then forcing his eyes back to the shelf. Torven watched the trunk, then the shelf, then the trunk again. The quiet was worse than the scream had been. They knew it was above them. They could not say where.
 
 Kaelin stood with his weight forward, eyes on the leaves. Kimmi saw the calculation in him, the attempt to be early to a blow he could not yet see. His mouth tightened. He turned his head a fraction, as if a sound had arrived before the sound.
 
@@ -1266,7 +1296,7 @@ Kaelin shouted.
 
 He was a moment late.
 
-The panther came down behind Kimmi, using the height and the blind side the way a patient hunter used cover. She heard the shout and turned, and the world struck her from the back. Claws opened her as if her famous toughness were a story told about someone else. She felt the hit go deep, deeper than the crawler's rake, deeper than anything that had ever taught her she could be hurt and still stand. Her knees failed. The sword left her hand. The ground came up and stayed.
+The panther came down behind Kimmi, using the height and the blind side the way a patient hunter used cover. She heard the shout and turned, and the world struck her from the back. The drop had the whole weight of the animal in it. Claws opened her as if her famous toughness were a story told about someone else. She felt the hit go deep, deeper than the crawler's rake, deeper than anything that had ever taught her she could be hurt and still stand. Her knees failed. The sword left her hand. The ground came up and stayed. She fell in the fern-shadow of the depression's edge.
 
 She understood, with a strange calm, that this was mortal. The wound would not close by morning. She could not smirk through it. Her strength had not been enough. Her body, which had carried her through every fight she had ever loved, had been opened and was letting her go.
 

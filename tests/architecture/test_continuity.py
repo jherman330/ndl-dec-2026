@@ -140,6 +140,27 @@ def _store_tavern_selection(root: Path) -> dict:
     return record
 
 
+def test_failing_weave_is_reader_only_on_the_road() -> None:
+    interlude = "domain/anvernish/book1/scenes/135-failing-weave"
+    road = "domain/anvernish/book1/scenes/140-road-to-stonehollow"
+    act = load_document(ROOT / "domain/anvernish/book1/spine/act-1.yaml")
+    ids = [row.get("scene_id") for row in act["scenes"]]
+    assert ids.count(interlude) == 1
+    index = ids.index(interlude)
+    assert ids[index - 1] == "domain/anvernish/book1/scenes/130-childhood"
+    assert ids[index + 1] == road
+
+    selection = load_document(ROOT / road / "context/selection.yaml")
+    source = {"source_id": interlude, "section_id": "preceding-events"}
+    boundary = [item for item in selection["projection"] if source in item["sources"]]
+    assert len(boundary) == 1
+    assert boundary[0]["kind"] == "preceding"
+    prompt = render_brief(assemble_brief(road, root=ROOT))
+    for rule in ("Only the reader saw the lattice", "No member of the Watch witnessed it"):
+        assert rule in boundary[0]["text"]
+        assert rule in prompt
+
+
 def test_explicit_approval_and_separation() -> None:
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)

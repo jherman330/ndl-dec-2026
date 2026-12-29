@@ -76,6 +76,12 @@ scenes:
     status: proposed
     alignment: existing
 - order: 6
+  title: The failing weave
+  status: written
+  scene_id: domain/anvernish/book1/scenes/135-failing-weave
+  plan_id: act1-failing-weave
+  note: Standalone untitled interlude after childhood and before the road. Only the reader sees an obscured presence testing a lattice in an unnamed cavern. The Watch learns nothing from this cutaway.
+- order: 7
   title: The road to Stonehollow
   status: written
   scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
@@ -87,7 +93,7 @@ scenes:
     status: accepted
     alignment: existing
     note: Realized as texture on the approved road page. Not a delta.
-- order: 7
+- order: 8
   title: Youth flashback
   status: written
   plan_id: act1-ordinary-life-after
@@ -106,17 +112,17 @@ scenes:
     role: texture
     status: proposed
     alignment: planned
-- order: 8
+- order: 9
   title: Still young
   status: maybe
   plan_id: act1-still-young
   note: Kimmi still young after the childhood attack. Optional separate scene; do not duplicate the youth flashback.
-- order: 9
+- order: 10
   title: Joining the watch
   status: maybe
   plan_id: act1-joining-the-watch
   note: Kimmi just joining the watch. Whether it is used stays open.
-- order: 10
+- order: 11
   title: Stonehollow approach
   status: written
   scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
@@ -128,7 +134,7 @@ scenes:
     status: proposed
     alignment: existing
     note: Kaelin's practical care on the last climb. Texture only. Not a delta.
-- order: 11
+- order: 12
   title: Stonehollow investigation
   status: written
   scene_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
@@ -138,7 +144,7 @@ scenes:
     role: reinforce
     status: proposed
     alignment: existing
-- order: 12
+- order: 13
   title: The mine fight
   status: written
   scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
@@ -163,7 +169,7 @@ scenes:
     role: reinforce
     status: proposed
     alignment: existing
-- order: 13
+- order: 14
   title: Mine aftermath
   status: written
   plan_id: act1-aftermath
@@ -183,13 +189,13 @@ scenes:
     status: proposed
     alignment: planned
     beat_id: domain/anvernish/book1/beats/180-mine-aftermath#6
-- order: 14
+- order: 15
   title: The hunt
   status: written
   plan_id: act1-hunt
   scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
   note: Immediately after aftermath, an unidentified figure stalks through the forest. Readers may infer a connection to the disturbances without explicit confirmation. Sylvan is actually hunting the panther. Do not reveal her identity or quarry here.
-- order: 15
+- order: 16
   title: The panther
   status: written
   plan_id: act1-panther
@@ -217,7 +223,7 @@ scenes:
     role: delta
     status: proposed
     alignment: planned
-- order: 16
+- order: 17
   title: The rift
   status: maybe
   plan_id: act1-rift

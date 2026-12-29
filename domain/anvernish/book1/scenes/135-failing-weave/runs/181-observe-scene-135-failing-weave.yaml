@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/181-observe-scene-135-failing-weave
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/135-failing-weave
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/135-failing-weave
+  - domain/anvernish/book1/scenes/135-failing-weave/prose/prose
+outputs:
+  - domain/anvernish/book1/observations/135-failing-weave
+  - domain/anvernish/book1/worldstate/135-failing-weave
+prompt: Observation of the approved 435-word Failing Weave page. The lattice is tested, a few strands break and are restored, and spent strands accumulate. Identity, repair source, and woodland cause stay unresolved for the reader. Enrichment proposals remain unaccepted.
+next_action: Refresh stale context selections and the canonical manuscript. Do not begin another editorial pass.

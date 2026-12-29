@@ -4,7 +4,7 @@ Baseline main: c65124481a6835a4c0a551780b0f06467d3c1ef4. Actual Git tag creation
 
 ## Phase 0 — Canon and Book One scope reconciliation (HITL prerequisite)
 
-Status: R00 verified. Suspect recovery precedes resuming R01. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
+Status: R00 verified. Suspect recovery complete. R01 resumed. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
 
 | Pass | Scope | Status |
 |---|---|---|
@@ -110,7 +110,7 @@ Compare `git diff --name-status 8535d2f f050af8` against enrichment at 9949c8b. 
 - S05. Alpine Lions, politics, geography and world. Suspect moved the existing guard duty underground. Retain independent hunters and Sanctum friendships. The species profile now includes mountains near dragon temples. No guard role.
 - BIO-05 overlap. Removed forced recoil and final victory from Nhaleth's profile. Preserve the earlier original-prison battle, Aldemar breaking free and destroying Nhaleth with Sylvan and Oruun's aid beyond Book One (R04/R06). R01 remains open, including the recoil in Kimmi's profile and old ending references. Recheck affected selections in R07.
 
-### Decisions pending
+### Review proposals at 0216e34 (subsequently approved)
 
 1. S06 (S3). Restore only the missing act-1 row with plan_id act1-failing-weave between childhood and road. Preserve existing tags and adjust order. No second cutaway. Carry into threat and reader journeys (R05).
 2. S07 (S3). The compilation adds the existing interlude and prologue/five-chapter divisions. Preserve divisions as a proposal. Rebuild book1-scenes-so-far.md from current canonical prose after placement approval.
@@ -119,3 +119,14 @@ Compare `git diff --name-status 8535d2f f050af8` against enrichment at 9949c8b. 
 5. S10 (S6). Leave thirteen history files on suspect. Each matches its baseline selection except for id, status and freshness. All thirteen baseline selections still match enrichment. Archive through normal refresh.
 
 Validation before and after the canon edits produced the same 24 diagnostics, including missing world metadata, the missing 135 act link and Panther observation drift. Track under R07. No prose, approvals or generated selections imported in this pass.
+
+### Recovery closed · 29 December 2026
+
+All 47 files accounted for. S01–S03 and S06–S10 approved and implemented. S04–S05 covered by the earlier decision. No outstanding recovery decisions.
+
+- S06–S07. Restored act membership without assigning the cavern a name. The provisional compilation contains all 14 canonical bodies verbatim, including the untitled interlude. Chapter divisions remain editorial proposals.
+- S08. Recovered the exact two approval records, two execution runs, observation and derived state from f050af8. Both NDL approval checks passed for the unchanged 135 text. The observation validates and regenerates the same state. No other revision inherits approval.
+- S09–S10. Preserved 135 selections as history 001/002. Rebuilt 135 and 140 selections and checked both briefs. Normal refresh archived the previous road selection as 015. No bulk import of historical selections.
+- R05 requirement. Only readers see the lattice being tested. Track their growing suspicion separately from the Watch's knowledge. Preserve uncertainty about identity, repair source, location and causality.
+- R07 requirement. A cutaway grants no knowledge to the patrol. Check subsequent actions, dialogue, interiority and projections against what characters could actually learn. Run `tests/architecture/test_continuity.py::test_failing_weave_is_reader_only_on_the_road` for act order, 135 provenance and the road prompt. This test passed. It cannot assess all later prose.
+- [Validation backlog](../docs/reconciliation/validation-backlog.md). 24 baseline diagnostics, V22 resolved, 23 unchanged and no additions. V23–V24 remain open. Do not carry the archived Panther approvals forward.

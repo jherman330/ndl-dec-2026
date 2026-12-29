@@ -1,0 +1,11 @@
+id: domain/anvernish/book1/approvals/135-failing-weave-prose
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-26T20:22:02+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/scenes/135-failing-weave
+hashes:
+  prose: 49ebd7367f8a0010398076f6dbc14334f188adf14e4bcf1db121521ba10f40ec
+notes: Prose approved for domain/anvernish/book1/scenes/135-failing-weave. Scene-card status is unchanged.
