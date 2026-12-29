@@ -76,10 +76,6 @@ facts:
     confidence: observed
     stance: fact
     true_in: domain/anvernish/book1/scenes/sanctum
-  - statement: Kimmi and Kaelin choose each other at Verdant Hollow.
-    confidence: observed
-    stance: fact
-    true_in: domain/anvernish/book1/scenes/choosing
 ---
 
 # Kaelin
@@ -104,9 +100,9 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 7. **Swordsmanship.** He is accomplished through watch training, practical experience, and years of integrating Time into combat. A finer training history stays open.
 
-8. **Kimmi.** They have known each other since childhood. In that scene they are in a schoolhouse in a settlement in the vicinity of Highmere. Varkesh attack. He saves little Kimmi. She is 8. He is 12. Time opened in that attack. Both families died in that attack. They serve on the watch together. At the start of Book One the partnership is already easy, with attraction and attachment, and they have not yet chosen each other as romantic partners. At Yigoryl they choose each other.
+8. **Kimmi.** They have known each other since childhood. In that scene they are in a schoolhouse in a settlement in the vicinity of Highmere. Varkesh attack. He saves little Kimmi. She is 8. He is 12. Time opened in that attack. Both families died in that attack. They serve on the watch together. At the start of Book One the partnership is already easy, with attraction and attachment, and they have not yet chosen each other as romantic partners.
 
-9. **Motivation.** He is generally content before Book One. After the panther he continues from curiosity, attachment to Kimmi, and a growing sense of responsibility.
+9. **Motivation.** Service comes naturally to him. He cares about the people under his protection, loves his home and wants to understand what he can do. His attachment to Kimmi and his sense of responsibility for the victims of Stonehollow deepen his reasons to act.
 
 10. **Personality.** Intelligent, curious, quietly confident, independent-minded, dry humor, loyal, competitive, grounded, courageous without theater.
 
@@ -118,9 +114,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 16. **Power.** Locked 21 December 2026. Power is the ability to impart, concentrate, and release extraordinary energy. The listed applications stand as Power capabilities. In Book One he likely will not reach wave and the broader set.
 
-17. **Multi-weaving.** Accessing, using, and expertly integrating more than one dimension stay distinct. Locked 21 December 2026: he does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open.
-
-18. **The ending.** They defeat the demon. Kaelin notices the thread and weakly tries to bind. The mountain wakes and binds hard.
+17. **Multi-weaving.** Accessing, using, and expertly integrating more than one dimension stay distinct. Locked 21 December 2026: he does multi-weave before the demon. Whether he multi-weaves against Nhaleth stays open.
 
 ### Needs resolve
 
@@ -130,8 +124,8 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 19. **Personal arc incidents.** Exact incidents in which the flaw creates negative consequences stay open.
 22. **Capacity.** Locked 21 December 2026. Time and Power are different dimensions. Each draws from a different place. Both burn his available power equally.
 24. **The master's reach.** Locked 21 December 2026. Aldemar always pushed boundaries. He accidentally opened a rift into the Demon Lord's dimension and was absorbed.
-25. **Bind mechanics.** Continuity and Fortune are not confirmed as the means of that binding.
-26. **Kimmi's view.** Kimmi's reasons and her view of the relationship are written in her bio. Experiences that deepen the relationship between the tavern and the choosing still wait for narrative development.
+25. **Bind mechanics.** Continuity and Fortune are not confirmed as the means of Nhaleth's imprisonment.
+26. **Kimmi's view.** Kimmi's reasons and her view of the relationship are written in her bio.
 
 ## 1. Identity
 
@@ -163,10 +157,6 @@ The ride puts them where the panther is. The panther mortally wounds Kimmi. They
 
 After the panther the party travels a fair amount to the mountains. At the Sanctum of Embers he discovers Power. Hits land harder, then bolts. His planned Power discovery occurs in the Chamber of First Threads; Aurex, Vael and Solis subsequently choose to accompany him. This is a future milestone, not an opening capability; precise scene placement remains pending. See raw/narrative-ideas/sanctum-ancient-weave-discovery.md.
 
-They fight the demon and lose.
-
-At the last battle they defeat the demon. Kaelin notices a thread or structural feature associated with the original binding and weakly tries to bind. He cannot complete that bind alone. The mountain wakes and binds hard. The human and Sylvan kill the demon, mainly the human. Kimmi dies only in this last battle. The human brings her back and gives Kaelin one nod.
-
 ## 4. Character
 
 He is generally content before Book One. He enjoys the work. He is not driven by wealth, rank, recognition, magical supremacy, or greatness.
@@ -175,7 +165,9 @@ He understands the vulnerability of ordinary people. Watch service has reinforce
 
 His responsibility rests on home, people, chosen service, knowledge of vulnerability, and the chance that he can help where others cannot. The childhood attack, and the community that raised him, sit under that attachment to Highmere and the surrounding communities.
 
-After the panther he continues for three reasons. He wants to understand how he manipulated Sylvan's weave. He wants to understand what happened to Kimmi and what she is becoming. As he sees the growing disturbances, he increasingly feels an obligation to investigate and help.
+He feels personally responsible for helping the victims of Stonehollow. That obligation grows out of the same duty that led him to serve on the watch. As he learns how far the threat extends, his concern grows to include people across Avernesh.
+
+After the panther he also wants to understand how he manipulated Sylvan's weave, what happened to Kimmi, and what she is becoming.
 
 He does not need prophecy, destiny, coercion, or a reluctant-hero conflict. He can be interested, and even excited, about what he might discover.
 
@@ -189,7 +181,7 @@ Aldemar always pushed boundaries. He accidentally opened a rift into the Demon L
 
 ## 5. Relationships
 
-Kimmi is Vitality. They have known each other since the childhood attack. Both families died in that attack. The community raised them. Their relationship is already substantial when Book One begins. They operate as partners. There is attraction and attachment. They have not yet chosen each other as romantic partners. They choose each other at Verdant Hollow.
+Kimmi is Vitality. They have known each other since the childhood attack. Both families died in that attack. The community raised them. Their relationship is already substantial when Book One begins. They operate as partners. There is attraction and attachment. They have not yet chosen each other as romantic partners. They trust each other with their lives. Admitting what they feel for each other is harder. They grow willing to risk that vulnerability together.
 
 Kimmi is a capable, independent woman whom he respects and trusts. She becomes the more physically imposing combatant.
 
@@ -215,13 +207,13 @@ Power is his second dimension, discovered at the temple. Power is the ability to
 
 In Book One he likely will not reach wave and the broader set. Early Book One Power is a harder strike, then bolts, then further applications as scenes allow.
 
-He can access Time and Power. Alternating between them is not the same as using both at once. Using both at once is not the same as integrating threads from both dimensions into one weave. He does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open. Proposed Book One experiments include perfect impact, delayed discharge, timed interception, and a compound strike. Those named techniques are available directions. They are not required scene beats.
+He can access Time and Power. Alternating between them is not the same as using both at once. Using both at once is not the same as integrating threads from both dimensions into one weave. He does multi-weave before the demon. Whether he multi-weaves against Nhaleth stays open. Proposed Book One experiments include perfect impact, delayed discharge, timed interception, and a compound strike. Those named techniques are available directions. They are not required scene beats.
 
 Time and Power are different dimensions. Each draws from a different place. Both burn his available power equally.
 
-His breadth stands beside Sylvan's depth. The former master, at the end, is far beyond him.
+His breadth stands beside Sylvan's depth. The former master is far beyond him.
 
-At the end he recognizes enough of the original binding to attempt a weak bind. His perception exceeds his ability to execute it.
+His weave-sight can reveal that a binding still exerts considerable force even when he cannot understand its entire construction.
 
 Magic mechanics live in `domain/anvernish/world/magic-system.md`. This bio records how he uses them.
 
@@ -235,7 +227,7 @@ He is not a Vitality weaver. He does not save Kimmi with a Vitality of his own.
 
 Seeing an attack does not make him untouchable. Multiple attackers, lack of room, superior speed, and overwhelming force can still beat the warning.
 
-He cannot complete the final bind alone. His strength does not erase Kimmi, Sylvan, Nysera, or other companions.
+Perceiving a binding gives him no mastery of it. He cannot reproduce the original binding alone. His strength does not erase Kimmi, Sylvan, Nysera, or other companions.
 
 Time and Power draw from different places. Both burn his available power equally.
 
@@ -250,8 +242,6 @@ After the panther he knows he did something he does not fully understand.
 At the Sanctum, discovering Power confirms that he can access more than one dimension. That does not give him mastery.
 
 He does not know, through most of the book, that the human is still alive inside the demon.
-
-At the end he recognizes enough of the original binding to try a weak bind. He does not necessarily understand the entire construction.
 
 ## 9. Constraints
 
@@ -268,14 +258,11 @@ At the end he recognizes enough of the original binding to try a weak bind. He d
 - Power comes later, from the temple. Power imparts, concentrates, and releases extraordinary energy.
 - In Book One he likely will not reach wave and the broader Power set.
 - He is one of the two author-established living multi-weavers in present-day Eldara.
-- He does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open.
+- He does multi-weave before the demon. Whether he multi-weaves against Nhaleth stays open.
 - Time and Power are different dimensions. Each draws from a different place. Both burn his available power equally.
 - At the panther Kimmi is mortally wounded, not dead. He manipulates Sylvan's weave and saves her.
 - Kimmi is Vitality.
-- They choose each other at Verdant Hollow.
-- They defeat the demon. He notices the thread and weakly tries to bind. The mountain wakes and binds hard.
-- He cannot complete the final bind alone.
 
 ## 10. Open
 
-Finer sword-training history. Personal interests outside the watch. Specific examples of humor. Exact incidents in which the flaw creates consequences. Exact timing of his understanding of multi-weaving. Whether he multi-weaves during the final demon fight. Specific preparatory experiences for the final binding. Whether Time shows a fixed or possible future. Weave-sight prevalence. Bind mechanics beyond the locked weak attempt and the mountain's hard bind. Whether he knows particular details of Kimmi's social or romantic experiences. The king's name.
+Finer sword-training history. Personal interests outside the watch. Specific examples of humor. Exact incidents in which the flaw creates consequences. Exact timing of his understanding of multi-weaving. Whether he multi-weaves against Nhaleth. Whether Time shows a fixed or possible future. Weave-sight prevalence. Whether he knows particular details of Kimmi's social or romantic experiences. The king's name.

@@ -120,10 +120,6 @@ facts:
     confidence: observed
     stance: fact
     true_in: domain/anvernish/book1/scenes/yigoryl
-  - statement: Kimmi and Kaelin choose each other at Verdant Hollow.
-    confidence: observed
-    stance: fact
-    true_in: domain/anvernish/book1/scenes/choosing
 ---
 
 # Kimmi
@@ -146,7 +142,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 5. **Occupation.** The tavern is a gathering place for the watch. Kimmi does not own it. The troops love her. She is a captain in the military watch. She reports to Commander Aldric Venn. That superior is the local leader, and is the officer who says take four in the tavern. She names three. She has considerable practical authority, fights alongside her soldiers, and leads through relationships, competence, courage, and camaraderie. People know her, trust her, and enjoy her company. The tavern is a gathering place for soldiers. She is not seeking political influence or advancement for its own sake.
 
-6. **Kaelin.** They have known each other since childhood. In that scene they are in a schoolhouse in a settlement in the vicinity of Highmere. Varkesh attack. Kaelin saves her. She is 8. He is 12. Time opened in that attack. They serve on the watch together. At the start of Book One the partnership is already easy. She has affection, attraction, trust, and romantic feelings, and she has largely kept the depth of those feelings private. They have not yet chosen each other as romantic partners. At Yigoryl they choose each other.
+6. **Kaelin.** They have known each other since childhood. In that scene they are in a schoolhouse in a settlement in the vicinity of Highmere. Varkesh attack. Kaelin saves her. She is 8. He is 12. Time opened in that attack. They serve on the watch together. At the start of Book One the partnership is already easy. She has affection, attraction, trust, and romantic feelings, and she has largely kept the depth of those feelings private. They have not yet chosen each other as romantic partners.
 
 7. **Personality.** Outgoing, expressive, boisterous, energetic, playful, competitive, courageous, warm, loyal, and independent. Devil-may-care. More inclined to act than hesitate.
 
@@ -162,14 +158,14 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 13. **Vitality awakening.** The awakening is not the first appearance of extraordinary physical capabilities. Those were already present. After the panther she begins developing them deliberately through meditation and internal weaving. The precise underlying relationship between the preexisting capabilities and the awakened weave stays open. This file does not establish a latent-weave mechanism.
 
-14. **Staff, in part.** Yigoryl gives the staff. White. Gold inlay. About six feet. About forty pounds. Close to indestructible. The staff sings to Kimmi. Taking the staff does not erase her earlier combat experience. Whether the weight changes, and how charging works, remain open below.
+14. **Staff.** Yigoryl gives Kimmi a white staff with gold inlay, about six feet long and about forty pounds when she receives it. It is close to indestructible and sings to her. She feels the connection without understanding its powers.
 
 ### Needs resolve
 
 4. **Origin, remaining.** Birthplace, if it is distinct from her childhood in a settlement in the vicinity of Highmere. The settlement name stays open.
 5. **Superior.** Locked 22 December 2026. The superior officer is Commander Aldric Venn.
 13. **Awakening, remaining.** The precise relationship between her preexisting capabilities and the awakened internal weave.
-14. **Staff weight and charging.** The lock is about forty pounds. The raw notes say the staff becomes heavier as she charges and attunes through meditation. Meditation is already locked as her lasting body weave. Does the staff also change weight?
+14. **Staff weight and charging.** Beyond Book One, meditation deepens her attunement and the staff grows heavier. How charging works and how much the weight can increase remain open.
 15. **Yigoryl.** Locked 21 December 2026. Yigoryl is Nature and sees Kimmi's Vitality as a way to fight the demon. The staff is that gift. Yigoryl is sorry for the responsibility. Kimmi is built for it. The song is a connection. Kimmi knows the staff is special and does not yet know how. Apostle is not a word the book tells.
 16. **Vitality aura.** The raw JSON lists an aura that makes companions feel stronger. Is that real? If so, is it passive, deliberate, controllable, or initially unconscious?
 17. **Healing, remaining.** She heals faster than most people before the panther, and faster still as her internal weave develops. How that healing differs from Nature healing stays open. How much direct healing of others she develops in Book One stays open.
@@ -206,12 +202,6 @@ In the watch tavern she names three when Commander Aldric Venn says take four, a
 The ride puts them where the panther is. The panther mortally wounds her. They meet Sylvan. Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves her. Her inner weave awakens. She comes back stronger and more rugged.
 
 After the panther the party travels a fair amount to the mountains. She is seen alive and already changing before Kaelin is handed Power at the Sanctum of Embers.
-
-They fight the demon and lose. The cage yanks the demon back, or thrashes it until it retreats.
-
-After the wreck they retreat to Yigoryl to heal. Yigoryl gives the staff. Sylvan's face is horror. The staff sings to Kimmi. In a later scene in the same sanctuary they rest, and she and Kaelin choose each other.
-
-At the last battle she fights the demon. She dies only in this last battle. The human brings her back as his last gesture.
 
 ## 4. Character
 
@@ -255,7 +245,7 @@ She trusts him with her life. She understands his habits, humor, capabilities, a
 
 She has largely kept the depth of her romantic feelings private. Her reluctance to initiate a romantic relationship is not a lack of attraction, and it is not uncertainty about whether Kaelin matters to her. She is afraid of taking a step that could fundamentally change one of the most important relationships in her life. She is comfortable with their existing partnership. Committing to something more requires a kind of vulnerability she generally avoids. Her adult feelings for Kaelin are longstanding, unusually deep, and largely unspoken, and that adult distinction is not current childhood. Those feelings are qualitatively different from her casual attractions and encounters, and that adult distinction is not current childhood. She trusts him profoundly, and that adult distinction is not current childhood. Acknowledging the depth of her feelings and making herself emotionally vulnerable to him are difficult for her, and that adult distinction is not current childhood. At the start of Book One this remains unspoken, and that adult distinction is not current childhood. Romantic commitment, mutual confession, and later developments are not established early, and that adult distinction is not current childhood.
 
-At the start of Book One they have not yet chosen each other as romantic partners. The relationship already has familiar closeness, banter, unspoken affection, mutual trust, attraction, and companionship. The choosing at Verdant Hollow is an act of courage for her. She allows herself to commit to something meaningful beyond the immediate moment.
+At the start of Book One they have not yet chosen each other as romantic partners. The relationship already has familiar closeness, banter, unspoken affection, mutual trust, attraction, and companionship. Letting Kaelin see what he means to her takes courage. She becomes willing to risk the safety of their familiar partnership for the possibility of a lasting commitment.
 
 She becomes the more physically imposing combatant.
 
@@ -263,9 +253,7 @@ Sylvan opens the weave that Kaelin manipulates to save her.
 
 Nysera is the Veiled Accord archer. There is no love triangle. The lizards privately tease Kimmi about Nysera watching Kaelin. When that teasing sits in the book is open.
 
-Yigoryl gives her the staff after the first fight and the loss. The staff connects with her. She knows it is special and does not yet know how. Yigoryl is sorry for the responsibility. Kimmi is built for it.
-
-The human inside the demon brings her back at the end.
+Yigoryl gives her the staff. Its song reaches her before she understands the connection. Yigoryl is sorry for the responsibility. Kimmi is built for it.
 
 She is a captain. She reports to Commander Aldric Venn, and that command is not current childhood. That superior is the local leader. The watch answers through that local leader to the crown.
 
@@ -285,19 +273,19 @@ Through meditation, practice, and the development of her internal weave, she bec
 
 Meditation is the lasting weave. A costly spend buys a little strength when the lasting weave is gone. That spend cannot save her on the cliff.
 
-She wields Yigoryl's staff. About six feet, about forty pounds, gold inlaid, close to indestructible. The staff can bite an aberrant creature harder than the weight explains. The staff does not, by itself, end the demon. Taking the staff does not erase her earlier combat experience.
+Yigoryl's staff is white with gold inlay, about six feet long and close to indestructible. Its initial weight is about forty pounds. The staff can bite an aberrant creature harder than the weight explains. The staff does not, by itself, end the demon. Receiving it does not erase her earlier combat experience or confer mastery.
 
 Vitality weaving does not give her Nature. Sylvan weaves Nature. Nature is life. Kimmi is Vitality. How those two differ remains open.
 
 Her Vitality mastery remains far short of Sylvan's centuries of Nature mastery.
 
-A Vitality aura, staff-weight increase, and direct healing of others are not locked. See the clearance list.
+Beyond Book One, she attunes to the staff through meditation and its weight increases. A Vitality aura and direct healing of others remain open.
 
 Magic mechanics live in `domain/anvernish/world/magic-system.md`. This bio records how she uses them.
 
 ## 7. Limitations
 
-Her strength does not make her invulnerable. She can still be cut, bruised, injured, and exhausted. The panther mortally wounds her. She dies in the last battle.
+Her strength does not make her invulnerable. She can still be cut, bruised, injured, and exhausted. The panther mortally wounds her.
 
 Her increasing physical resilience does not eliminate pain, fatigue, injury, or the possibility of death.
 
@@ -343,13 +331,12 @@ Whether she understands her inner weave as Vitality, and when, is open.
 - At the panther she is mortally wounded, not dead. Kaelin manipulates Sylvan's weave and saves her. Her inner weave awakens. She comes back stronger and more rugged.
 - Kaelin does not restore her with a Vitality of his own.
 - After the panther she continues to understand the changes in her body, explore her growing capabilities, remain alongside Kaelin, protect threatened communities, and because she can confront dangers ordinary soldiers cannot.
-- They have not yet chosen each other as romantic partners at the start of Book One. She has kept the depth of her romantic feelings private. At Yigoryl she and Kaelin choose each other.
-- Yigoryl gives the staff. About six feet, about forty pounds, gold inlaid, close to indestructible. The staff sings to her.
+- They have not yet chosen each other as romantic partners at the start of Book One. She has kept the depth of her romantic feelings private.
+- Yigoryl gives Kimmi the staff. It sings to her. She receives it without mastery or an explanation of its powers.
 - The staff does not, by itself, end the demon.
-- She dies only in the last battle. The human brings her back as his last gesture.
 - Nature is life. Sylvan weaves Nature. Kimmi weaves Vitality.
 - She remains recognizably human and feminine as her strength and durability increase.
 
 ## 10. Open
 
-Birthplace if distinct from her childhood in a settlement in the vicinity of Highmere. The settlement name. The precise relationship between preexisting capabilities and the awakened weave. Staff weight, charging, and attunement. Apostle. Vitality aura. Healing of others. How her healing differs from Nature healing. Personal arc. The statue. What she does in the temple. The rest of the additional-decisions draft after the cutoff.
+Birthplace if distinct from her childhood in a settlement in the vicinity of Highmere. The settlement name. The precise relationship between preexisting capabilities and the awakened weave. Extent of staff weight increase, charging mechanics and effects of deeper attunement. Apostle. Vitality aura. Healing of others. How her healing differs from Nature healing. Personal arc. The statue. What she does in the temple. The rest of the additional-decisions draft after the cutoff.

@@ -9,7 +9,7 @@ Status: R00 verified. Suspect recovery complete. R01 resumed. Autonomous enrichm
 | Pass | Scope | Status |
 |---|---|---|
 | R00 | Repository inventory; verify prior world canon reconciliation and application | Complete (inventory-level) |
-| R01 | Character bios: Kaelin, Kimmi, Sylvan, Nysera, Aldemar, Nhaleth, Aurex/Vael/Solis, Yigoryl, Oruun, supporting cast | In progress — batch 1 |
+| R01 | Character bios: Kaelin, Kimmi, Sylvan, Nysera, Aldemar, Nhaleth, Aurex/Vael/Solis, Yigoryl, Oruun, supporting cast | In progress — batch 2 |
 | R02 | Emotional, identity, responsibility and relationship journeys | Pending |
 | R03 | Power journeys and Book One capability ceilings | Pending |
 | R04 | Antagonist and historical journeys; defer liberation, destruction and sacrifice | Pending |
@@ -36,7 +36,7 @@ For each pass, inspect actual files before presenting findings. Use stable findi
 |---|---|---|---|---|---|
 | — | — | Inventory not yet performed | — | Pending | — |
 
-Next executable task: R01 bios, first HITL batch. No creative changes approved by this checklist alone.
+Next author review is R01 BIO-06 through BIO-10.
 
 ## Subsequent autonomous integration (blocked on Phase 0)
 
@@ -77,18 +77,18 @@ Confirmed exceptions to route:
 
 R00 inventory complete at artifact-family level; individual semantic reviews remain R01–R08. No new creative decisions or canon edits. Next: R01 bios, first HITL batch.
 
-## R01 — Bio review batch 1 (awaiting author decisions)
+## R01 — Bio review batch 1 (implemented)
 Targeted review of eight principal bios; remaining profiles not yet reviewed. No bio edits.
 
 | ID | Existing | New scope / recommendation | Status |
 |---|---|---|---|
-| BIO-01 | kaelin.md ending lock and body: weak bind, final victory, Kimmi death/resurrection | Preserve as deferred material, not Book One; end with recognizing restrained demon and choosing retreat. Do not require weak bind in first encounter. | Pending |
-| BIO-02 | kaelin.md motivation: curiosity, Kimmi, responsibility after panther | Add responsibility for Stonehollow victims as earlier emerging motivation; retain existing motives. | Pending |
-| BIO-03 | kimmi.md and kaelin.md: choose each other at Verdant Hollow; Kimmi bio explicitly places choosing after staff gift | Retain relationship destination but move choosing before final gift, potentially first sanctuary visit or return before shudder; author to decide timing or defer commitment. | Pending |
-| BIO-04 | kimmi.md staff weight/charging open; Yigoryl gift and song established | Lock receipt only at Book One ending; preserve future meditation/weight direction as post-book capability, no mastery or explanation at cut. | Pending |
-| BIO-05 | nhaleth.md first fight at Underhollow, cage yanks/thrashes it back; last fight at original prison | Reconcile first encounter location and mechanism with V2 cage confrontation and Oruun-assisted retreat; recommend keep exact staging open, no mercy, demon restrained, actual escape author-only, final destruction deferred. | Pending |
+| BIO-01 | kaelin.md ending lock and body: weak bind, final victory, Kimmi death/resurrection | Preserve as deferred material, not Book One; end with recognizing restrained demon and choosing retreat. Do not require weak bind in first encounter. | Implemented per author corrections |
+| BIO-02 | kaelin.md motivation: curiosity, Kimmi, responsibility after panther | Add responsibility for Stonehollow victims as earlier emerging motivation; retain existing motives. | Implemented per author corrections |
+| BIO-03 | kimmi.md and kaelin.md: choose each other at Verdant Hollow; Kimmi bio explicitly places choosing after staff gift | Retain relationship destination but move choosing before final gift, potentially first sanctuary visit or return before shudder; author to decide timing or defer commitment. | Implemented per author corrections |
+| BIO-04 | kimmi.md staff weight/charging open; Yigoryl gift and song established | Lock receipt only at Book One ending; preserve future meditation/weight direction as post-book capability, no mastery or explanation at cut. | Implemented per author corrections |
+| BIO-05 | nhaleth.md first fight at Underhollow, cage yanks/thrashes it back; last fight at original prison | Reconcile first encounter location and mechanism with V2 cage confrontation and Oruun-assisted retreat; recommend keep exact staging open, no mercy, demon restrained, actual escape author-only, final destruction deferred. | Implemented per author corrections |
 
-Additional confirmed issues queued: Aldemar final act, Oruun final bind, Yigoryl exceptional communication, Sylvan reengagement, Nysera early investigative role and trust/power limits. Lizard bio already reconciled. Counts: 5 presented, 0 approved, 0 applied; remaining findings not yet enumerated.
+Additional confirmed issues queued: Aldemar final act, Oruun final bind, Yigoryl exceptional communication, Sylvan reengagement, Nysera early investigative role and trust/power limits. Lizard bio already reconciled. The table records the original proposals. The author corrections below govern implementation.
 
 ### Batch 1 author decisions — 2026-12-29
 - BIO-01 approved as recommended; defer final victory/bind/resurrection, no required weak bind in Book One.
@@ -97,7 +97,7 @@ Additional confirmed issues queued: Aldemar final act, Oruun final bind, Yigoryl
 - BIO-04 approved as recommended; receipt only at ending, future staff development preserved.
 - BIO-05 approved with scope correction: staging belongs in spine, not bio. Demon is in deteriorating cage; party fights, Kaelin notices it is still bound and retreats. Oruun collapsing entrance is proposed by author as a question; recommend physical entrance collapse on Sylvan's appeal, not repair of magical binding; exact staging pending confirmation. Preserve no mercy and reader uncertainty.
 - Authoring rule: bios own enduring character truth, not scene sequencing; route scene timing and battle choreography to R06, book-specific progression to journeys. Preserve deferred material separately.
-Counts: 5 decisions received, 4 approved and 1 approved with staging detail pending confirmation; implementation pending.
+All five bio decisions implemented. The later author clarification leaves the physical escape mechanism open for beats. Decision 0047 governs the confrontation location.
 
 ## Historical recovery checkpoint, 29 December 2026
 
@@ -130,3 +130,26 @@ All 47 files accounted for. S01–S03 and S06–S10 approved and implemented. S0
 - R05 requirement. Only readers see the lattice being tested. Track their growing suspicion separately from the Watch's knowledge. Preserve uncertainty about identity, repair source, location and causality.
 - R07 requirement. A cutaway grants no knowledge to the patrol. Check subsequent actions, dialogue, interiority and projections against what characters could actually learn. Run `tests/architecture/test_continuity.py::test_failing_weave_is_reader_only_on_the_road` for act order, 135 provenance and the road prompt. This test passed. It cannot assess all later prose.
 - [Validation backlog](../docs/reconciliation/validation-backlog.md). 24 baseline diagnostics, V22 resolved, 23 unchanged and no additions. V23–V24 remain open. Do not carry the archived Panther approvals forward.
+
+Recovery commit 9e62201 was pushed and verified against origin/book1-integrated-enrichment.
+
+## R01 implementation and next author review
+
+BIO-01–04 applied to Kaelin and Kimmi following recovery. BIO-05 applied to Nhaleth in 0216e34. Preserve the following outside the active biographies.
+
+- R02/R06. Duty expands to personal responsibility for Stonehollow's victims and eventually Avernesh. Curiosity and attachment remain. At the first post-panther grotto visit the pair begin opening up. No exact confession or intimacy is specified.
+- R03/R06. End on Kimmi receiving the staff. Its song signals connection. Meditation, attunement and increasing weight develop beyond Book One. Charging mechanics remain open.
+- R04/R06. At Underhollow Kaelin recognizes how much restraint remains and chooses retreat. No required weak bind. Oruun facilitates escape. Physical closure on Sylvan's appeal remains an option for beats. Keep the old weak bind, Oruun completing it, Aldemar breaking free and destroying Nhaleth with Sylvan, Kimmi dying and Aldemar restoring her, his nod and death as deferred material without assigning a book.
+- R07. Rechecked 135 and refreshed 140 after the bio edits. Both briefs render. Reader boundary and two temporal classification tests passed. The broader temporal prompt test stopped on stale selection freshness. Childhood, Tavern and Ordinary Life already had stale selections in an isolated copy of 0216e34. Rebuild semantically in R07 and rerun tests/architecture/test_temporal_projection.py. This is separate from the 23 validator diagnostics.
+
+### Batch 2 · pending author decisions
+
+| ID | Profile | Current conflict and recommendation |
+|---|---|---|
+| BIO-06 | aldemar.md | The old finale still determines his Book One role. Retain captivity, guilt, agency and desire to make amends. Defer the specific final acts above. Keep his survival hidden through Book One. |
+| BIO-07 | oruun.md | Repeated hard-bind instructions conflate ancient capacity with the old ending. Keep binding capacity and exceptional assistance. Remove mandatory sequencing and leave retreat mechanics open. |
+| BIO-08 | sylvan.md | Discovery of Aldemar's survival currently drives a last-battle reaction. Preserve her belief he was consumed through Book One. Let responsibility for the living draw her back into action. Reserve outrage and shame for discovery. |
+| BIO-09 | yigoryl.md | Speech remains uncertain in the profile. Adopt the seed's exceptional apology to Kimmi heard by the group. Keep the staff song distinct, ordinary communication nonverbal and exact words open. |
+| BIO-10 | nysera.md | Temple-journey debut and a prescribed rescue conflict with earlier independent investigation. Retain Accord duty, cautious trust and Distance limits. Keep the rescue optional within the inquiry and place the monitoring assignment later if evidence warrants it. |
+
+Five decisions implemented, five pending. Supporting profiles remain in scope. Autonomous enrichment stays paused.
