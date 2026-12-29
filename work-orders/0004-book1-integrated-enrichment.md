@@ -4,7 +4,7 @@ Baseline main: c65124481a6835a4c0a551780b0f06467d3c1ef4. Actual Git tag creation
 
 ## Phase 0 — Canon and Book One scope reconciliation (HITL prerequisite)
 
-Status: R00–R03 and suspect recovery complete. R04 is next. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
+Status: R00–R03 and suspect recovery complete. R04 is in author review. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
 
 | Pass | Scope | Status |
 |---|---|---|
@@ -12,7 +12,7 @@ Status: R00–R03 and suspect recovery complete. R04 is next. Autonomous enrichm
 | R01 | Character bios: Kaelin, Kimmi, Sylvan, Nysera, Aldemar, Nhaleth, Aurex/Vael/Solis, Yigoryl, Oruun, supporting cast | Complete |
 | R02 | Emotional, identity, responsibility and relationship journeys | Complete |
 | R03 | Power journeys and Book One capability ceilings | Complete |
-| R04 | Antagonist and historical journeys; defer liberation, destruction and sacrifice | Pending |
+| R04 | Antagonist and historical journeys; defer liberation, destruction and sacrifice | In progress, author review |
 | R05 | World, threat and reader knowledge journeys | Pending |
 | R06 | Book/work definition, narrative brief, original spine, V2 and act definitions | Pending |
 | R07 | Cross-artifact verification: scene cards, beats, prose, world-state snapshots, tags, heatmaps, visualizations, schemas, tooling, instructions and roadmap | Pending |
@@ -36,7 +36,7 @@ For each pass, inspect actual files before presenting findings. Use stable findi
 |---|---|---|---|---|---|
 | — | — | Inventory not yet performed | — | Pending | — |
 
-Next review covers R04 antagonist and historical journeys.
+R04 review follows below.
 
 ## Subsequent autonomous integration (blocked on Phase 0)
 
@@ -219,3 +219,20 @@ R02 verified on origin/book1-integrated-enrichment at 5493654. Journey tests ret
 4. **PWR-04.** Shimmer is established. Nysera achieves short combat relocation with concentration, fatigue and vulnerability still relevant. Defer sustained chaining, extended relocation, carrying others and portals. Preserve other undeveloped Distance concepts as proposals.
 
 Sylvan and historical Aldemar use the existing discovery track kind. Their mastery is established. The change is in what readers appreciate. All tracks retain their identifiers. R05 should distinguish demonstrations from advances in reader-facing magic scale. R06 determines the forms and placements, with no new required scenes or techniques. Preserve optional demonstrations from 2c7ccfa as possibilities only.
+
+## R04 historical and antagonist journeys
+
+R03 published and verified at fcb234a. R04 applies the approved cutoff to aldemar-arc.yaml and nhaleth-arc.yaml. The historical rift cuts on the hand and horror. Sylvan believes Aldemar was consumed. His captivity and Nhaleth’s escape after the party withdraws remain private author knowledge. R05 should audit reader and character disclosure separately. R06 must reconcile older act and spine proposals before placement.
+
+### Deferred material
+
+Complete prior versions remain in both arc files at fcb234a. No later volume is assigned.
+
+- Nhaleth — retain devastation (attack on defenders or settlement aftermath), returns-to-the-cage (lure to the original prison, possible Kaelin bait and Oruun completing the attempt) and severed-knots (Aldemar’s elegant counterwork without establishing a universal solution). Older erosion, digging, recoil and laughter details remain archived proposals.
+- Aldemar — retain liberation (breaking free and coughing up black liquid), cathartic-destruction (joint destruction with Sylvan instead of renewed imprisonment) and one-last-uncertain-act (nod to Kaelin, “I hope this helps.”, restoring Kimmi without establishing general resurrection, dying before confirmation or self-forgiveness).
+
+### Pending author decisions
+
+- HIST-01 Show the warmth and trust behind Sylvan’s loss alongside historical mastery. Keep the giant fight optional and avoid duplicating the rift.
+- HIST-02 Defer the anonymous interior struggle. Use the existing 135 interlude and external effects to protect the survival secret.
+- HIST-03 Let Nhaleth first recognize Kaelin’s potential as a replacement at Underhollow. Allow readers to notice focused attention while withholding its cause. Leave detection mechanics open.
