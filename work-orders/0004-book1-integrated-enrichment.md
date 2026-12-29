@@ -4,13 +4,13 @@ Baseline main: c65124481a6835a4c0a551780b0f06467d3c1ef4. Actual Git tag creation
 
 ## Phase 0 — Canon and Book One scope reconciliation (HITL prerequisite)
 
-Status: R00 verified. Suspect recovery complete. R01 resumed. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
+Status: R00 and R01 complete. Suspect recovery complete. R02 in author review. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
 
 | Pass | Scope | Status |
 |---|---|---|
 | R00 | Repository inventory; verify prior world canon reconciliation and application | Complete (inventory-level) |
-| R01 | Character bios: Kaelin, Kimmi, Sylvan, Nysera, Aldemar, Nhaleth, Aurex/Vael/Solis, Yigoryl, Oruun, supporting cast | In progress — supporting cast and creatures |
-| R02 | Emotional, identity, responsibility and relationship journeys | Pending |
+| R01 | Character bios: Kaelin, Kimmi, Sylvan, Nysera, Aldemar, Nhaleth, Aurex/Vael/Solis, Yigoryl, Oruun, supporting cast | Complete |
+| R02 | Emotional, identity, responsibility and relationship journeys | In progress — first author review |
 | R03 | Power journeys and Book One capability ceilings | Pending |
 | R04 | Antagonist and historical journeys; defer liberation, destruction and sacrifice | Pending |
 | R05 | World, threat and reader knowledge journeys | Pending |
@@ -19,7 +19,7 @@ Status: R00 verified. Suspect recovery complete. R01 resumed. Autonomous enrichm
 
 ### Execution checklist
 - [x] R00 Inventory actual paths and dependencies; verify prior world decisions against current files; report exceptions only.
-- [ ] R01 Reconcile bios against latest canon and scope; preserve lifetime facts.
+- [x] R01 Reconcile bios against latest canon and scope; preserve lifetime facts.
 - [ ] R02 Reconcile emotional/relationship/identity/responsibility milestones and destinations.
 - [ ] R03 Reconcile power milestones, demonstrations and end-of-book ceilings; staff received, not mastered.
 - [ ] R04 Reconcile Nhaleth and Aldemar tracks; actual escape author-only; preserve later material.
@@ -36,7 +36,7 @@ For each pass, inspect actual files before presenting findings. Use stable findi
 |---|---|---|---|---|---|
 | — | — | Inventory not yet performed | — | Pending | — |
 
-Next step is the R01 closing audit and R02 journey review.
+Next author review is R02 J01–J05 below.
 
 ## Subsequent autonomous integration (blocked on Phase 0)
 
@@ -175,3 +175,19 @@ Screened the remaining Watch and creature profiles against the current scenes an
 - BIO-13. Kimmi's costly emergency expenditure provides limited extra strength after her lasting weave is exhausted. **Deferred, optional scenario:** in the earlier post-gift cliff sequence that expenditure cannot save her. Preserve this outcome if that scenario is revisited. No future scene or volume is required. The original raw decision remains historical evidence.
 
 Thirteen decisions implemented. Both 135 and 140 selections were reviewed against the revised sources and refreshed through NDL. Both prompts rendered. Three targeted tests passed. The same 23 [open diagnostics](../docs/reconciliation/validation-backlog.md) remain.
+
+### R01 closing audit · 29 December 2026
+
+BIO-11–13 verified on origin/book1-integrated-enrichment at 35aec0f. All 27 profile IDs and types checked against their paths. Rechecked the active profiles for obsolete reveal and battle timing, assignment and romance sequencing, guard duty, the split lip, cliff and unresolved Crawler appearance. The current 170 page owns the mine encounter. Scene 190 explicitly retains Brenna's permanent death. No historical approvals, prose bodies or raw decisions changed. R01 closes at biography scope. The R07 selection backlog and Panther evidence review remain open.
+
+## R02 · first author review · proposed
+
+Reviewed the four protagonist arcs, design brief and candidate against the thirteen decisions. The original scenes and tracks still express earlier plans. Preserve stable IDs where meanings agree and audit act references before moving milestones. No journey edits approved by this review.
+
+1. **J01 · Kaelin's identity.** kaelin-arc has mastery and protection tracks but no equivalent progression from social stigma to self-acceptance. Propose a separate identity track. Let him question what he was taught, recognize that the feared category includes him, and choose whom to trust with that knowledge. Accept responsibility for his conduct without a mandatory public disclosure. Candidate points 6 and 59 suggest opportunities only.
+2. **J02 · Responsibility and command.** kaelin-arc protection-and-responsibility moves from chosen-duty straight to the panther. kimmi-arc courage-and-maturity centers her mortality and still relies on a staff attack and resurrection. Propose Stonehollow as Kaelin's first personal obligation beyond orders, and Brenna's loss as a test of Kimmi's responsibility for others. At Underhollow he can choose withdrawal and she can exercise command to bring others out. Her acceptance of the staff widens that duty. Keep the old battle payoff deferred.
+3. **J03 · Partnership.** Both romantic-vulnerability tracks and Sylvan's scene list put the choosing after the gift. Keep the first post-panther grotto opening. Propose a brief, asymmetric hesitation before it, followed by a distinct mutual choice before Underhollow. Let the retreat test their respect for each other's judgment. No mandatory confession, physical sequence or additional scene.
+4. **J04 · Sylvan.** Keep buried grief, old fear and growing-attachment from guilt-and-forgiveness. Propose that she goes beyond accepting practical help by letting the others share a decision she would have made alone. Preserve her mistaken belief. Defer discovery, absolution and self-forgiveness together for R04.
+5. **J05 · Nysera.** acknowledged-cooperation currently ends with unresolved personal distrust. Propose an independent evidence baseline before convergence, then cooperation from shared interests, then a consequential choice to rely on Kaelin's judgment despite uncertainty about his power. Preserve Accord loyalty and independent scrutiny. Initial assignment and exact proof remain open.
+
+Five proposals pending. Reconcile both scene summaries and milestones after decisions. R03 owns capability progression, R04 historical and antagonist payoffs, R05 reader knowledge, R06 placement and R07 downstream checks.
