@@ -30,7 +30,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 7. **Magical perception.** Confirm innate sensing without weaving, and set its limits.
 
-8. **Mountains.** They live and hunt in mountain country surrounding the Sanctum of Embers; no assigned prison or temple guardianship.
+8. **Mountains.** They live and hunt in mountain country near dragon temples, including the Sanctum of Embers. They have no assigned prison or temple guardianship.
 
 9. **Book One.** When and where the party encounters them waits for scenes and beats. The raw block gives Tharion and Vaelora a mountain meeting with Sylvan and her companions. Those two names are not confirmed.
 

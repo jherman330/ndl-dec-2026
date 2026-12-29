@@ -11,7 +11,7 @@ status: draft
 
 Draft for review. This file is the working bio for the mountain. Raw talk stays in `domain/anvernish/raw/raw-bios.md`. Where raw disagrees with this file, this file stands until a clearance item is decided.
 
-Oruun is his locked name. Hollow Mountain is the working name of the original prison; site naming remains open.
+Oruun is his locked name. Hollow Mountain is the working name of the mountain.
 
 ## Clear up
 
@@ -29,7 +29,7 @@ He is not a human, and he is not a weaver.
 
 ## 2. Place
 
-He is the mountain in the Ashen Peaks. The original prison is in a vast cavern within/beneath him, with anchored multicolored containment weaves. See `../geography.md`. The narrative ending remains subject to separate story planning.
+He is the mountain in the Ashen Peaks. His role in maintaining the original binding is established. The precise location of the cavern remains open. See `../geography.md`.
 
 The Underhollow is a distinct lower emergence cave, not the original cage.
 

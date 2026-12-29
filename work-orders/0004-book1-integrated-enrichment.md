@@ -4,7 +4,7 @@ Baseline main: c65124481a6835a4c0a551780b0f06467d3c1ef4. Actual Git tag creation
 
 ## Phase 0 — Canon and Book One scope reconciliation (HITL prerequisite)
 
-Status: pending inventory verification. Autonomous enrichment below is paused until author approval of this phase. Previously approved world canon is not reopened except for concrete contradictions; verify decisions were actually applied. Preserve lifetime character truth and post–Book One material; do not assign deferred events to Book Two without approval.
+Status: R00 verified. Suspect recovery precedes resuming R01. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
 
 | Pass | Scope | Status |
 |---|---|---|
@@ -98,3 +98,24 @@ Additional confirmed issues queued: Aldemar final act, Oruun final bind, Yigoryl
 - BIO-05 approved with scope correction: staging belongs in spine, not bio. Demon is in deteriorating cage; party fights, Kaelin notices it is still bound and retreats. Oruun collapsing entrance is proposed by author as a question; recommend physical entrance collapse on Sylvan's appeal, not repair of magical binding; exact staging pending confirmation. Preserve no mercy and reader uncertainty.
 - Authoring rule: bios own enduring character truth, not scene sequencing; route scene timing and battle choreography to R06, book-specific progression to journeys. Preserve deferred material separately.
 Counts: 5 decisions received, 4 approved and 1 approved with staging detail pending confirmation; implementation pending.
+
+## Historical recovery checkpoint, 29 December 2026
+
+Compare `git diff --name-status 8535d2f f050af8` against enrichment at 9949c8b. All 47 files inspected (3 + 7 + 2 + 9 + 13 + 13). Three decisions approved and implemented. The seven world files yield no additional decision. Five recommendations await review. Keep suspect unchanged.
+
+### S1 and S2
+
+- S01–S03. [Decision 0047](../docs/decisions/0047-underhollow.md) records the author correction. Leave suspect 0046, its index row and its raw log changes behind. Preserve the active raw log.
+- S04. Aldemar, Nhaleth, Oruun, geography and world. The baseline's ledge became a cavern deep inside Hollow Mountain in suspect. Retain the established cavern and pillars without fixing the site. Geography, Oruun and Nhaleth now reflect S01. Aldemar and world already allow this. The encounter is at Underhollow during attempted escape. R06 must reconcile the candidate with this location. Keep recognition of restraint and retreat. R07 beats own the mechanism.
+- S05. Alpine Lions, politics, geography and world. Suspect moved the existing guard duty underground. Retain independent hunters and Sanctum friendships. The species profile now includes mountains near dragon temples. No guard role.
+- BIO-05 overlap. Removed forced recoil and final victory from Nhaleth's profile. Preserve the earlier original-prison battle, Aldemar breaking free and destroying Nhaleth with Sylvan and Oruun's aid beyond Book One (R04/R06). R01 remains open, including the recoil in Kimmi's profile and old ending references. Recheck affected selections in R07.
+
+### Decisions pending
+
+1. S06 (S3). Restore only the missing act-1 row with plan_id act1-failing-weave between childhood and road. Preserve existing tags and adjust order. No second cutaway. Carry into threat and reader journeys (R05).
+2. S07 (S3). The compilation adds the existing interlude and prologue/five-chapter divisions. Preserve divisions as a proposal. Rebuild book1-scenes-so-far.md from current canonical prose after placement approval.
+3. S08 (S4). Keep identical 135 prose. Recover the two approvals, observation, derived state and runs 180/181 with original provenance. Both approval hashes verified, observation validation returned no errors and derived state matched exactly. Run 180 hashes CRLF bytes. Preserve the draft card and disclosure constraints. Check subsequent continuity before promotion.
+4. S09 (S4/S5). Preserve both 135 selections as history only. They reflect superseded location assumptions. Rebuild from current sources. Carry the road's reader-only knowledge boundary forward with 135 as provenance instead of childhood. The other twelve current selections change only input_hash. Never copy stale hashes.
+5. S10 (S6). Leave thirteen history files on suspect. Each matches its baseline selection except for id, status and freshness. All thirteen baseline selections still match enrichment. Archive through normal refresh.
+
+Validation before and after the canon edits produced the same 24 diagnostics, including missing world metadata, the missing 135 act link and Panther observation drift. Track under R07. No prose, approvals or generated selections imported in this pass.

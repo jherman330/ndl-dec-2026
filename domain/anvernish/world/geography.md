@@ -31,8 +31,8 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 4. **The mage school.** The Sanctum of Embers was the historical multi-weaving school; its multi-weaving instruction was lost. Highmere's Hall of Threads teaches single-dimensional weaving. The childhood classroom is neither institution.
 5. **The sanctuary.** Verdant Hollow encompasses Yigoryl, Sylvan's home and the grotto. See `verdant-hollow.md`. The older canyon label is not a separate destination.
-6. **The first field.** The first field is the Underhollow, the new cave entrance lower on the Hollow Mountain. It is not the cage site. The failing prison can still yank the demon back there. Locked 21 December 2026: the name is the Underhollow.
-7. **The cage.** The original prison is in a vast cavern within/beneath the mountain, with ancient stone pillars anchoring a moving multicolored containment weave. See §14.
+6. **Underhollow.** The lower emergence cave on the Hollow Mountain is distinct from the original cage. See [decision 0047](../../../docs/decisions/0047-underhollow.md).
+7. **The cage.** Ancient stone pillars anchor a moving multicolored containment weave in a vast cavern. Its precise location remains open. See §14.
 8. **The childhood place.** Locked 22 December 2026. The childhood scene takes precedent. The attack happens in a schoolhouse in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults. The childhood scene is a memory, not a country traveled back to in this book. Kimmi is 8. Kaelin is 12. Varkesh attack. The settlement name and the exact beats wait for scenes.
 9. **Alpine Lions.** Independent friends of the Sanctum, living and hunting in its surrounding mountains; no prison guard duty. Encounters remain open.
 10. **Cavern Crawlers.** Locked 21 December 2026. They can live in any underground place. Whether they appear in Book One, and where, waits for scenes and beats. Geography is updated after that.
@@ -40,7 +40,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 12. **Giant kinds.** Locked 21 December 2026. Grub Giants live in wilderness. Crag Giants live in mountains. Briar Giants live in woodland.
 13. **Map.** Established routes retain applicable approximate times; revised sanctuary access and prison geography require mapping.
 14. The Fractured Plateau and the Waters Below stay ignored for now. Hollow Coin and the Fractured Watch stay out until they are reconciled with a scene.
-15. **Book One destinations.** Existing story route contains Highmere, Stonehollow, Elderwood, Sanctum, Underhollow, Verdant Hollow and the original prison. This is not the road network; intermediate settlements are optional. Exact paths remain open.
+15. **Book One destinations.** Highmere, Stonehollow, Elderwood, the Sanctum, Underhollow and Verdant Hollow appear in the route planning. The confrontation at Underhollow requires no journey to the original cage. Exact paths remain open.
 16. **Opening places.** Locked 21 December 2026. Ordinary life takes place in the agricultural outskirts of Highmere. Kimmi then returns from patrol. The opening tavern is the watch tavern in Highmere. Kimmi does not own it.
 17. The Giant Panther is the natural predator that fled the Elderwood; Dreadstalker is a distinct future creature proposal. See `elderwood.md` for active ecology.
 18. **The grotto.** Within Verdant Hollow; see its profile.
@@ -88,7 +88,7 @@ Current place index, including reconciled approved regional profiles. The Sanctu
 | Principal mountain range | the Ashen Peaks | High country beyond the frontier |
 | High mountain country | the White Crown | High peaks |
 | First demon confrontation | Underhollow | Lower emergence cave; not original prison |
-| Original prison | Hollow Mountain (working name) | Vast interior cavern; moving multicolored containment anchored to pillars |
+| Original prison | Site open | Vast cavern with moving multicolored containment anchored to pillars |
 | Childhood place | A settlement in the vicinity of Highmere | A memory. Not a country traveled back to in this book. Highmere remains the town they serve in as adults |
 
 Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains are superseded names.
@@ -146,7 +146,7 @@ Sylvan belongs to the Elderwood, the Verdant Hollow, Yigoryl, and the old prison
 
 Her relationship with nature is not limited to one wood. Forest deterioration does not weaken her.
 
-The Hollow Mountain is the prison, in the Ashen Peaks. She still knows the old prison country.
+She still knows the old prison country.
 
 ## 8. Yigoryl
 
@@ -204,13 +204,11 @@ Ancient educational and architectural wonders survive. No mandatory trials or gu
 
 ## 13. The first field
 
-The first fight with the demon is at the Underhollow, a new cave entrance lower on the Hollow Mountain. The first field is not the cage site. The failing prison can still yank the demon back.
-
-The original binding is deteriorating; exact failure and emergence mechanics remain open. Current story planning retains the distinct Underhollow encounter.
+The party confronts Nhaleth at Underhollow as he attempts to escape. The original binding still constrains him there. How he reaches the cave while restrained remains open.
 
 ## 14. The Hollow Mountain
 
-The original prison lies within a vast cavern inside/beneath the mountain in the Ashen Peaks. Ancient stone pillars anchor moving multicolored containment weaves. Hollow Mountain is a working name; the final site name remains open.
+Oruun helped bind Nhaleth. Ancient stone pillars anchor moving multicolored containment weaves in the original cavern. Its position relative to Oruun remains open. Hollow Mountain is a working name.
 
 The mountain is older than the imprisonment; it was not originally made as a prison. His name is Oruun.
 
@@ -260,7 +258,7 @@ Highmere sits in the southern heartland. The Elderwood locally lies west and nor
 
 The settlement road network runs Highmere to Stoneford, Stoneford to Stonehollow, Stonehollow to Timberfall, Timberfall to Northwatch, then Stoneford to Ironreach, then Ironreach toward the Sanctum of Embers. That network is geographic infrastructure, including historical roads. Roads to and through abandoned Ironreach are not assumed maintained, open or safe. It is not the Book One route.
 
-The existing narrative destinations are Highmere, Stonehollow, Elderwood, Sanctum, Underhollow, Verdant Hollow and original prison; exact journeys remain open. The road network is not the required itinerary.
+See “Book One destinations” above. The road network does not prescribe an itinerary.
 
 ## 18. Creature habitats
 

@@ -26,9 +26,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 4. **Prison.** Oruun has held Nhaleth for centuries. The binding is deteriorating; exact failure and escape mechanics remain open. Underhollow is the distinct lower emergence cave.
 
-5. **Fights.** First fight: the Underhollow. They lose. It could finish them. The cage yanks it back, or thrashes it until it is weak enough to retreat. It laughs and tears off. That is not mercy. Last fight: the original prison. They defeat it. They do not imprison it again.
-
-6. **Ending.** Aldemar breaks free. Aldemar and Sylvan kill Nhaleth, mainly Aldemar, with the mountain's help.
+5. **Restraint.** Even substantially restrained, Nhaleth can overwhelm the party. It shows no mercy.
 
 7. **Replacement host.** Locked 21 December 2026. Nhaleth needs a replacement host. Kaelin is that host, or at least the troublesome hero Nhaleth would like to kill so it can move to Kaelin.
 
@@ -46,8 +44,6 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 13. **Naming on the page.** When Nhaleth is named waits for scenes and beats.
 
-14. **Fight beats.** How Nhaleth puts Kaelin down, and the other last-fight beats, wait for scenes and beats.
-
 ## 1. Identity
 
 Nhaleth is the venom-like demon. It is not the demon lord.
@@ -58,7 +54,7 @@ It weaves only through the host, exploiting Aldemar's multi-dimensional magical 
 
 ## 2. Place
 
-The original prison is an immense cavern within/beneath the mountain. Underhollow is the distinct lower emergence cave; the existing confrontation structure is not changed by this geography decision.
+The original prison is an immense cavern whose precise location remains open. Underhollow is a separate lower emergence cave.
 
 ## 3. History
 
@@ -94,7 +90,7 @@ The outer body is about eight and a half feet.
 
 The demon lord cannot enter this plane in full. Nhaleth is what came through.
 
-The prison still holds it, though the cage is failing. After the first fight, the cage yanks it back or thrashes it weak enough to retreat.
+The binding deteriorates but still constrains Nhaleth even at Underhollow. The mechanism remains open.
 
 Without a host it can live, but that is painful and it will soon expire.
 
@@ -113,9 +109,7 @@ People believe the demon was banished and that it consumed the master. Both beli
 - It needs a replacement host. Kaelin is that host, or the troublesome hero it would kill so it can move to him.
 - The demon lord stays off the page. The lord hates the Dragon. They know each other. Both are close to gods.
 - The prison is failing and has not failed.
-- The first fight is the Underhollow. They lose. The retreat is not mercy.
-- The last fight is the original prison. They defeat it. They do not imprison it again.
-- Aldemar and Sylvan kill it, mainly Aldemar, with the mountain's help.
+- Its reach extends to Underhollow while the original cage still holds.
 
 ## 10. Open
 
