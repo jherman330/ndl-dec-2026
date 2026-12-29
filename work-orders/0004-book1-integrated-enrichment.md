@@ -36,7 +36,7 @@ For each pass, inspect actual files before presenting findings. Use stable findi
 |---|---|---|---|---|---|
 | — | — | Inventory not yet performed | — | Pending | — |
 
-Next executable task: R01 supporting profiles and creatures.
+Next author review is R01 BIO-11 through BIO-13.
 
 ## Subsequent autonomous integration (blocked on Phase 0)
 
@@ -155,3 +155,17 @@ The author clarifications below supersede contrary timing in the draft arcs, fou
 **Deferred beyond Book One, no assigned volume.** Preserve the earlier release and final acts recorded above. Aldemar emerges coughing black liquid, gaunt, haunted, weak and still regal. Emotion briefly lets him weave with extraordinary brilliance. He takes the leading role alongside Sylvan against Nhaleth with Oruun's help. Discovering the truth breaks Sylvan's composure in outrage and shame. Seeing Kimmi and Kaelin's bond, Aldemar risks a final, uncertain act of restoration. The nod is for Kaelin. Aldemar dies. This does not establish resurrection as a general ability.
 
 **Optional Nysera material.** While tracking someone, she finds people exploiting a vulnerable person they intend to kill. Discovered or trapped, she uses lethal force in defense. Keep the victim, attackers and crime unspecified. This could show her severity and conscience within the inquiry. Neither this rescue nor the old mysterious instruction to watch Kaelin determines her first assignment.
+
+### R01 remaining profiles · review checkpoint
+
+Batch 2 commit c42baf6 verified on origin/book1-integrated-enrichment. All 27 bio identities checked. Both 135 and 140 briefs refreshed and verified. Three targeted tests passed. Repository validation returned the same 23 open diagnostics. The older R07 freshness issue remains separate.
+
+Screened the remaining Watch and creature profiles against the current scenes and world files. Keep the five scene-derived identities (Dain, Renn, Mara, Lissa, Tamsin) linked to the observations. Their short profiles do not warrant invented history. The dice-table positions remain open. Preserve the dragon manifestations, independent Alpine Lions, established Varkesh and three giant kinds. Keep the future Dreadstalker proposal distinct from the natural Giant Panther. Route the candidate's incorrect label to R06 and the Panther approval discrepancy to R07.
+
+| ID | Evidence | Recommendation pending author review |
+|---|---|---|
+| BIO-11 | brenna.md identifies the split lip in 120. That identification appears in revisions/001. The current prose and observation identify Brenna lacing her boot at the trough. | Preserve her glove, family and identity. Retire the split lip as current evidence without ruling out an unmentioned injury. Retain archived records and stable observation IDs. |
+| BIO-12 | monsters/cavern-crawler.md and geography item 10 still question an appearance established by 170. The profile speculates about Nysera and a Power lesson. | Keep armor and vibration sense in the species profile. Recognize 170 as established, preserve a possible later armor test separately and avoid adding Nysera or Power to the mine fight. Route capability timing to R03. |
+| BIO-13 | kimmi.md and magic-system.md repeat the cliff limitation from raw/decisions.md. The older spine places that episode after staff acquisition. | Keep the small costly reserve and its established failure in the deferred cliff scenario. Remove the implied Book One event from the active profile and general rules. Do not impose a later volume or revise the raw decision. |
+
+Ten implemented, three pending. No edits to the pending subjects on the basis of this review.
