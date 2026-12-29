@@ -15,7 +15,7 @@ scenes:
   happens: Before the catastrophe Aldemar and Sylvan share a life of service and scholarship. Both have extraordinary command of their respective gifts.
   learn: The man behind the legend was loved for reasons beyond his power.
   wonder: What did he mean to Sylvan, and what became of their partnership?
-  intent: Preserve the possibility of showing them at work together. Their precise relationship, the occasion and its placement remain open.
+  intent: Develop Aldemar's warmth, personality and bond with Sylvan independently of his feats. The spine determines historical scene count and placement.
 - order: 2
   title: The rift
   happens: >-
@@ -42,7 +42,7 @@ scenes:
     reaching beyond one's knowledge. Let the reader experience magic through
     the act of weaving, not an explanation of its taxonomy. The hand and the
     master's horror are the final image; the abrupt cut creates the mystery.
-    Keep the man behind the achievement in view. The ensuing struggle
+    The ensuing struggle
     and capture are author knowledge. Nhaleth came through the rift.
     The Demon Lord remains off the page. Preserve one early rift
     interlude after Kaelin's established demonstrations of weave-sight
@@ -92,7 +92,7 @@ tracks:
     before: A gifted weaver before the catastrophe.
     after: A beloved champion with extraordinary mastery and the curiosity to challenge its limits.
     disclosure: >-
-      Let readers admire the person, not just the spectacle.
+      Let readers come to mourn the man Sylvan lost. His humanity and mastery may emerge in separate scenes. The historical giant encounter remains optional.
       The exact nature of his prior relationship with Sylvan remains open.
   - id: rift-catastrophe
     title: The fall into horror
@@ -121,6 +121,6 @@ tracks:
       A survivor whose proud identity and desire to resist remain
       beneath centuries of suffering and unresolved self-blame.
     disclosure: >-
-      Keep his survival and inner experience concealed throughout Book One.
+      Conceal his survival and struggle throughout Book One. Defer any viewpoint suggesting a second consciousness within Nhaleth. External signs may remain ambiguous only if their combined effect still protects the secret.
       His guilt is real even though he did not choose the harm done through
       him. The particular victims and extent of the destruction remain open.

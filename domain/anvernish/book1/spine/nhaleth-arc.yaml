@@ -114,17 +114,18 @@ tracks:
   - id: identifies-kaelin
     title: A possible replacement host
     delta: >-
-      As Nhaleth becomes aware of Kaelin's emerging multi-weaving,
-      he represents a possible replacement for its deteriorating
+      At Underhollow Nhaleth recognizes Kaelin's multi-weaver potential.
+      Kaelin represents a possible replacement for its deteriorating
       host. Its interest in him informs its conduct and raises a
       threat distinct from merely destroying the party.
     before: Needs to escape and continue existing through a host.
-    after: Has identified or begun to identify a potential new host.
+    after: Has identified Kaelin as a possible new host.
     disclosure: >-
-      Locked need for a replacement host; exact recognition moment,
-      means and immediate intention toward Kaelin stay open. Do not
-      disclose Aldemar's survival or imply that the demon spared the
-      group out of mercy.
+      Readers may notice unusual interest in Kaelin. Leave its meaning
+      unexplained to readers and the party. Withhold replacement, transfer
+      mechanics and any connection to Aldemar. No internal viewpoint or
+      pattern of external signs may betray his survival or struggle.
+      Leave the means of recognition and immediate intent open.
   - id: freedom-and-pursuit
     title: Freedom makes pursuit possible
     delta: Escape removes the barrier to pursuing a replacement host.

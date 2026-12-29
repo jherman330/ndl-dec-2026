@@ -4,7 +4,7 @@ Baseline main: c65124481a6835a4c0a551780b0f06467d3c1ef4. Actual Git tag creation
 
 ## Phase 0 — Canon and Book One scope reconciliation (HITL prerequisite)
 
-Status: R00–R03 and suspect recovery complete. R04 is in author review. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
+Status: R00–R04 and suspect recovery complete. R05 is in progress. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
 
 | Pass | Scope | Status |
 |---|---|---|
@@ -12,8 +12,8 @@ Status: R00–R03 and suspect recovery complete. R04 is in author review. Autono
 | R01 | Character bios: Kaelin, Kimmi, Sylvan, Nysera, Aldemar, Nhaleth, Aurex/Vael/Solis, Yigoryl, Oruun, supporting cast | Complete |
 | R02 | Emotional, identity, responsibility and relationship journeys | Complete |
 | R03 | Power journeys and Book One capability ceilings | Complete |
-| R04 | Antagonist and historical journeys; defer liberation, destruction and sacrifice | In progress, author review |
-| R05 | World, threat and reader knowledge journeys | Pending |
+| R04 | Antagonist and historical journeys; defer liberation, destruction and sacrifice | Complete |
+| R05 | World, threat and reader knowledge journeys | In progress |
 | R06 | Book/work definition, narrative brief, original spine, V2 and act definitions | Pending |
 | R07 | Cross-artifact verification: scene cards, beats, prose, world-state snapshots, tags, heatmaps, visualizations, schemas, tooling, instructions and roadmap | Pending |
 
@@ -22,7 +22,7 @@ Status: R00–R03 and suspect recovery complete. R04 is in author review. Autono
 - [x] R01 Reconcile bios against latest canon and scope; preserve lifetime facts.
 - [x] R02 Reconcile emotional/relationship/identity/responsibility milestones and destinations.
 - [x] R03 Reconcile power milestones, demonstrations and end-of-book ceilings; staff received, not mastered.
-- [ ] R04 Reconcile Nhaleth and Aldemar tracks; actual escape author-only; preserve later material.
+- [x] R04 Reconcile Nhaleth and Aldemar tracks; actual escape author-only; preserve later material.
 - [ ] R05 Reconcile world and reader journeys; distinguish truth, character knowledge, reader knowledge and inference.
 - [ ] R06 Reconcile book definition, brief, spine and acts; preserve V2 as candidate until approved.
 - [ ] R07 Classify downstream artifacts retain/revise/relocate/defer/regenerate; preserve valid historical snapshots and existing prose; check generic NDL remains book-agnostic.
@@ -231,8 +231,12 @@ Complete prior versions remain in both arc files at fcb234a. No later volume is 
 - Nhaleth — retain devastation (attack on defenders or settlement aftermath), returns-to-the-cage (lure to the original prison, possible Kaelin bait and Oruun completing the attempt) and severed-knots (Aldemar’s elegant counterwork without establishing a universal solution). Older erosion, digging, recoil and laughter details remain archived proposals.
 - Aldemar — retain liberation (breaking free and coughing up black liquid), cathartic-destruction (joint destruction with Sylvan instead of renewed imprisonment) and one-last-uncertain-act (nod to Kaelin, “I hope this helps.”, restoring Kimmi without establishing general resurrection, dying before confirmation or self-forgiveness).
 
-### Pending author decisions
+### Approved historical decisions
 
-- HIST-01 Show the warmth and trust behind Sylvan’s loss alongside historical mastery. Keep the giant fight optional and avoid duplicating the rift.
-- HIST-02 Defer the anonymous interior struggle. Use the existing 135 interlude and external effects to protect the survival secret.
-- HIST-03 Let Nhaleth first recognize Kaelin’s potential as a replacement at Underhollow. Allow readers to notice focused attention while withholding its cause. Leave detection mechanics open.
+- HIST-01 Develop Aldemar’s personality, warmth and relationship with Sylvan independently of his established mastery. Separate scenes are possible. Preserve the optional giant encounter and established rift. The spine determines count and placement.
+- HIST-02 Conceal his survival and struggle throughout Book One. Defer viewpoints implying another consciousness. Assess ambiguous external effects cumulatively for accidental disclosure.
+- HIST-03 Nhaleth recognizes Kaelin’s multi-weaver potential at Underhollow. Unusual interest may be visible. Its meaning, host replacement, transfer and Aldemar connection stay private. Execution belongs to the spine, cards and beats.
+
+## R05 knowledge and disclosure
+
+Audit author truth, individual knowledge, reader evidence and inference separately. Carry forward the approved R04 boundaries, the reader-only lattice glimpse in 135, and the distinction between mastery and discovery. Track discrepancies for R06 and R07 without rewriting prose or observations.
