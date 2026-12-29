@@ -307,7 +307,7 @@ She does not start the book as a weaver who understands Vitality.
 
 She is aware that she is unusually strong and durable. She does not necessarily understand the full nature of those capabilities. She is stronger than she generally lets on and heals faster than most people realize.
 
-She does not know, through most of the book, that the human is still alive inside the demon.
+She does not know that Aldemar survives inside Nhaleth.
 
 Whether she understands her inner weave as Vitality, and when, is open.
 

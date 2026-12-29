@@ -27,10 +27,6 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 15. **Personality, in part.** Locked 21 December 2026: she has morals, and she is severe. Working direction the same day: she is quiet because she is observant and guarded. She is not permanently cold.
 
-18. **On the spine.** Locked 21 December 2026. The archer is on the spine. She first appears in cut scenes during the journey to the temple. She is told, in a mysterious way, to monitor Kaelin. When she joins the party is still open.
-
-24. **Separate mission.** Locked 21 December 2026. The mission is somewhat mundane. She is tracking someone. Bad people are doing bad things. They are using a lesser person and intend to kill that person. They see her or trap her. She fights back and kills. She has morals. She is severe. The names of those people, and the exact crime, stay unnamed.
-
 25. **Combat identity.** Working direction 21 December 2026: she is a specialist in stealth, misdirection, and precision. She is a glass cannon. She cannot absorb punishment like Kimmi. She is an excellent archer and infiltrator even without magic.
 
 26. **Lizards.** Working direction 21 December 2026: the lizards privately tease Kimmi about Nysera watching Kaelin. Nysera is not pursuing him. There is no love triangle. The sample dialogue stays in raw. When that teasing sits in the book is open.
@@ -61,13 +57,11 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 13. **Short jumps and combat blink.** Locked 21 December 2026. Short jumps are blinks. A blink changes actual location. Early blinks are a few feet, need concentration, and cannot enter occupied solid matter. Combat blink uses that relocation inside a fight. Repeated blinks are demanding. Fatigue reduces range, precision, and frequency. She remains vulnerable between relocations. Exact range stays open.
 
-14. **Portal.** A portal is not ordinary travel, and it is not how the group reaches the cage. Full personal portals, group transportation, and long-distance portal weaving stay beyond Book One. Portal mechanics stay proposals.
+14. **Portal.** A portal is not ordinary travel. Full personal portals, group transportation, and long-distance portal weaving stay beyond Book One. Portal mechanics stay proposals.
 
 33. **Progression, remaining.** Dynamic shimmer, extended relocation, external displacement, passenger blink, aperture, portal archery, and the precise Book One endpoint stay proposals.
 
 16. **Loyalty.** Whether her allegiance to the Accord changes. How far she will go when her judgment conflicts with the Accord stays open.
-
-19. **The cage.** She is not the unnamed person at the cage. She is not locked as indispensable there.
 
 20. **Displacer beast.** The raw notes compare her shimmer to a displacer beast. The panther lock replaced that older creature. Confirm the comparison stays out.
 
@@ -80,7 +74,6 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 31. **Arc.** Proposed: observer, then participant, then trusted companion. The joining event stays open.
 
 32. **Family and interests.** Living family, other relationships, and what she enjoys when she is not working stay open.
-
 
 ## 1. Identity
 
@@ -98,21 +91,13 @@ She belongs to the Veiled Accord. The Accord's headquarters and principal traini
 
 She has her own life, purpose, and story before she meets Kaelin and Kimmi.
 
-She is on the spine. She first appears in cut scenes during the journey to the temple. When she joins the party is open. She is not the unnamed person at the cage.
-
 ## 3. History
 
 The Veiled Accord has watched multi-weavers for hundreds of years.
 
-A separate cut scene shows a somewhat mundane mission. She is tracking someone. She finds bad people doing bad things. They are using a lesser person and intend to kill that person. They see her or trap her. She fights back and kills. The names of those people, and the exact crime, stay unnamed. That mission establishes her moral character before she meets the protagonists.
-
-During the journey to the temple, cut scenes introduce the Veiled Accord and her. She is told, in a mysterious way, to monitor Kaelin. She does not meet the party in those first scenes.
-
-Whether she later travels with the party is open. Her part in the last battle is open.
-
 ## 4. Character
 
-She has morals. She is severe. She does not kill for sport. She kills when bad people doing bad things see her or trap her, or when a lesser person they are using is about to be killed.
+She is severe. She will use lethal force to defend herself or someone at the mercy of an attacker. She does not kill for sport.
 
 She is quiet in a different way from Sylvan. Sylvan is quiet because she is ancient and comfortable with silence. Nysera is quiet because she is observant, guarded, and accustomed to revealing as little about herself as possible.
 
@@ -120,7 +105,7 @@ She notices exits, hands, weapons, unusual behavior, and changes in her surround
 
 She is not permanently cold or hostile. She can enjoy good food, appreciate a joke, and develop friendships. She is a person who happens to be exceptionally good at dangerous work.
 
-Her motivations are duty to the Accord, protecting ordinary people from dangerous weavers, understanding Kaelin's emerging capabilities, and exercising her own judgment about potential threats. She considers the assignment to observe Kaelin important. She has no reason yet to believe he is evil. She also has no reason to assume that his intentions today guarantee his behavior tomorrow.
+Her motivations are duty to the Accord, protecting ordinary people from dangerous weavers, understanding Kaelin's emerging capabilities, and exercising her own judgment about potential threats. She has no reason yet to believe he is evil. She also has no reason to assume that his intentions today guarantee his behavior tomorrow.
 
 She does not trust in general. She has difficulty trusting people when she cannot adequately assess or control the risk they represent. Training encourages her to observe, evaluate, and keep contingency plans. That works professionally and can limit personal relationships. She may withhold information, assume hidden motives, or put the assignment ahead of relationships. Kaelin is difficult for her because his capabilities evolve faster than she can reliably assess them.
 
@@ -152,7 +137,7 @@ Combat blink uses that relocation inside a fight. She can evade and counter, mov
 
 She remains an archer as Distance develops. Martial skill still matters.
 
-A portal is not ordinary travel. A portal is not how the group reaches the cage. Full personal portals, group transportation, and long-distance portal weaving stay beyond Book One.
+A portal is not ordinary travel. Full personal portals, group transportation, and long-distance portal weaving stay beyond Book One.
 
 She does not begin with unrestricted spatial weaving. Dynamic shimmer and the stages after combat blink stay proposals. The precise Book One endpoint stays open.
 
@@ -201,13 +186,11 @@ The master's name is Aldemar.
 - Short jumps are blinks. A blink changes actual location. She cannot casually relocate into occupied solid matter.
 - Combat blink uses that relocation inside a fight. Fatigue reduces range, precision, and frequency. She remains vulnerable between relocations.
 - Full personal portals, group transportation, and long-distance portal weaving stay beyond Book One.
-- A portal is not ordinary travel, and it is not how the group reaches the cage.
+- A portal is not ordinary travel.
 - She carries a bow and two long daggers.
 - She is a specialist in stealth, misdirection, and precision. She is a glass cannon.
 - She has morals. She is severe. She does not kill for sport.
-- She is on the spine. She first appears in cut scenes during the journey to the temple.
-- When she joins the party is open.
-- She is not the unnamed person at the cage. She is not locked as indispensable there.
+
 - There is no love triangle. Her interest in Kaelin is initially professional.
 - The lizards privately tease Kimmi about Nysera watching Kaelin.
 - She has her own life, purpose, and story before she meets Kaelin and Kimmi.
@@ -216,4 +199,4 @@ The master's name is Aldemar.
 
 ## 10. Open
 
-Rank. Background, family, and recruitment. Sylvan. The bow's origin and how it accumulates power. Dynamic shimmer. Extended relocation, external displacement, passenger blink, aperture, and portal archery. The precise Book One endpoint. Portal mechanics. Loyalty. When she joins the party. The names and exact crime on her separate mission. Her part in the last fight. Personal interests. When the lizards tease Kimmi.
+Rank. Background, family, and recruitment. Sylvan. The bow's origin and how it accumulates power. Dynamic shimmer. Extended relocation, external displacement, passenger blink, aperture, and portal archery. The precise Book One endpoint. Portal mechanics. Loyalty. Personal interests. When the lizards tease Kimmi.

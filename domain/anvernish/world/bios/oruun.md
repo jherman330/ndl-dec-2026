@@ -41,8 +41,6 @@ He has caged the demon for centuries. Sylvan and other weavers fought the demon 
 
 The binding is deteriorating. Exactly how the failure progresses and how the demon escapes remain open.
 
-At the end he wakes and binds the demon hard, after Kaelin's weak attempt, angry that it escaped.
-
 ## 4. Character
 
 He dislikes the demon.
@@ -53,7 +51,7 @@ His relationship with time makes even Sylvan seem small. She is centuries old. T
 
 The sacrifice she asks is so-called. She asked him to help cage the demon. The amount of time was easy for the mountain. What she names as a sacrifice is small beside his span.
 
-The demon's escape is the exception. He wakes and binds because the demon got out.
+The threat of Nhaleth breaking free can stir him to anger.
 
 He does not mention the primordial entity at first. He can refer to that dragon later, and only very discretely.
 
@@ -64,8 +62,6 @@ The demon is what he dislikes, and what he has held.
 Sylvan asked him for a so-called sacrifice. She does not command him. Beside him she seems small.
 
 The other weavers of the imprisonment are unnamed. They are not multi-weavers.
-
-Kaelin notices the thread and weakly tries to bind. The mountain finishes that bind.
 
 The primordial entity is a memory. The page of the cold open does not name him. Oruun can refer to that dragon later, very discretely.
 
@@ -81,7 +77,7 @@ He does not weave as a human weaver weaves.
 
 ## 7. Limitations
 
-He does not independently resolve the central conflict or take away a person's agency. The ending bind follows Kaelin's weak attempt.
+His help is exceptional. He makes his own choices and leaves others responsible for theirs. Closing a physical passage would not by itself restore the magical binding.
 
 He does not care for the ordinary span of a human life.
 
@@ -93,7 +89,7 @@ He remembers the Dragon's primordial encounter with Avernesh; no literal chronol
 
 He knows the demon. He has held it for centuries.
 
-What he understands of Kaelin, Kimmi, and Sylvan, beyond the imprisonment, the telepathy, and the ending, is open.
+What he understands of Kaelin, Kimmi, and Sylvan, beyond the imprisonment and the telepathy, is open.
 
 ## 9. Constraints
 
@@ -108,7 +104,7 @@ What he understands of Kaelin, Kimmi, and Sylvan, beyond the imprisonment, the t
 - He does not mention that memory at first.
 - He can refer to that dragon later, very discretely.
 - He speaks telepathically with the group.
-- At the end he wakes and binds hard after Kaelin's weak attempt.
+
 - Ancient powers may assist. They do not independently resolve the central conflict.
 
 ## 10. Open

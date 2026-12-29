@@ -37,7 +37,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 16. **Confession placement.** The prison confession is locked. When it sits in the book is open.
 
-17. **The master's wound.** She helped imprison someone she cared about, believing he had been consumed. Discovering that he remained alive is one of the rare occasions when her composure breaks. That ending lock stands.
+17. **The master's wound.** She helped imprison Nhaleth believing it had consumed Aldemar. She grieves for the companion she believes she lost.
 
 ### Needs more attention
 
@@ -80,15 +80,13 @@ She has watched settlements emerge, grow, and disappear. She has known generatio
 
 She fought the demon with other weavers and helped imprison it. Her younger self, approaching the height of her power, was already capable of extraordinary feats in those confrontations. Imprisoning the demon required a tremendous effort.
 
-The master was her companion. In the imprisonment flashback she finally accepts that the human is consumed. She asks the mountain for a sacrifice. To him that sacrifice is so-called, and small. She does not think a man remains inside. The flashback does not reveal that he is still alive.
+By the time of the imprisonment she had accepted that Aldemar was gone. She asked Oruun for a sacrifice he regarded as small.
 
 She later meets Kaelin and Kimmi at the panther. Kimmi is mortally wounded. Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves Kimmi.
 
 After the panther she takes them a fair way into the mountains, to the Sanctum of Embers. She is seeking answers to see whether Kaelin is a multi-weaver. After centuries of studying magic, something she cannot readily explain is genuinely interesting to her.
 
 She tells them she helped imprison the demon. She does not say a man is inside, because she believes none remains. When that confession sits in the book is open.
-
-At the last battle she learns the human is still alive. She is outraged and ashamed. Her composure breaks. She and the human kill the demon, mainly the human, with the mountain's help.
 
 ## 4. Character
 
@@ -106,7 +104,7 @@ She is dryly humorous. Occasional remarks can be unexpectedly funny, particularl
 
 She is emotionally private. She experiences affection, grief, anger, and amusement, and she rarely displays them openly. She is reserved. She is not empty.
 
-She is independent. She does not require companionship, approval, or recognition, although she can genuinely enjoy companionship.
+She is independent. She enjoys companionship without needing it, approval or recognition. As she lets herself care about particular people again, their dangers become urgent to her. She wants them to live and wants a place in their lives.
 
 Her centuries give her a different perspective on urgency, loss, and change. She understands impermanence. She is not indifferent to individual lives. Her connection to life makes a single existence meaningful to her, even when it is fleeting.
 
@@ -114,7 +112,7 @@ She is ancient and curious, reserved and affectionate, graceful and devastatingl
 
 She will open a weave to end pain she judges past saving. She will fight the demon. She will not become a second copy of another weaver's craft.
 
-Her flaws are excessive self-reliance, emotional reserve, a long-term perspective that can underestimate human urgency, intellectual confidence that can slow reconsideration, and buried grief over the master. She is accustomed to handling problems herself. Others cannot always understand what she feels or needs. Centuries of experience can make her slow to reconsider certain conclusions. Discovering that the master remained alive is one of the rare occasions when her composure breaks.
+Her flaws are excessive self-reliance, emotional reserve, a long-term perspective that can underestimate human urgency, intellectual confidence that can slow reconsideration, and buried grief over the master. She is accustomed to handling problems herself. Others cannot always understand what she feels or needs. Centuries of experience can make her slow to reconsider certain conclusions.
 
 ## 5. Relationships
 
@@ -222,8 +220,6 @@ She believes the demon consumed the master.
 
 She knows of the dragon and the demon lord.
 
-She does not know, through most of the book, that the human is still alive inside the demon. She learns that at the last battle.
-
 She studies. She knows enough to appreciate how much remains unknown.
 
 ## 9. Constraints
@@ -241,7 +237,7 @@ She studies. She knows enough to appreciate how much remains unknown.
 - Forest deterioration does not weaken her.
 - The dragon and the demon lord do not cross paths with her. She knows of them. They probably think she is an ant.
 - At the panther she opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves Kimmi.
-- She believes the demon consumed the man. She learns at the last battle that he is still alive. Her composure breaks.
+- She believes Nhaleth consumed Aldemar.
 - To Oruun, her centuries and the sacrifice she asks are small.
 - Treewalking is Nature passage through living trees. It is not Distance weaving.
 - She is a practitioner and a scholar. She does not speak in riddles as a habit.

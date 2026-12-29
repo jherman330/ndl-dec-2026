@@ -27,7 +27,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 4. **Sylvan.** Her caretaker and companion over centuries, affectionate, familiar and reverent. Apostle is not a word the book tells.
 
-5. **Staff.** Locked. After the first fight and the loss, Yigoryl gives the staff. About six feet, about forty pounds, gold inlaid, close to indestructible. From Yigoryl's heart. Sylvan's face is horror. The staff sings to Kimmi. The song means the staff connects with her. She knows it is special and does not yet know how.
+5. **Staff.** The staff comes from Yigoryl's heart. It is about six feet long, about forty pounds, gold inlaid and close to indestructible. Its song is a connection Kimmi feels before she understands it.
 
 5a. **Gift.** Locked 21 December 2026. Yigoryl is Nature. Yigoryl sees Kimmi's Vitality as a way to fight the demon and gifts her the staff. Yigoryl is sorry to give her that responsibility. Kimmi is built for it.
 
@@ -67,7 +67,7 @@ The sanctuary contains waterfalls, pools and grotto and resists hostile supernat
 
 ## 3. History
 
-Yigoryl has stood as the heart of life on the planet. After the first demon fight, the party retreats here to heal. She gives the staff from her heart.
+Yigoryl has stood as the heart of life on the planet.
 
 ## 4. Character
 
@@ -77,7 +77,7 @@ She champions life rather than moral goodness, accepting ordinary predation, dec
 
 ## 5. Relationships
 
-Sylvan is her centuries-long caretaker. Their bond is affectionate, familiar and reverent. Yigoryl communicates primarily through impressions, emotion and subtle manifestations, sometimes teasing or correcting Sylvan; recognizable telepathic speech is rare if it occurs at all.
+Sylvan is her centuries-long caretaker. Their bond is affectionate, familiar and reverent. Yigoryl communicates primarily through impressions, emotion and subtle manifestations, sometimes teasing or correcting Sylvan.
 
 Kimmi is Vitality. Yigoryl sees that as a way to fight the demon and gifts her the staff. Yigoryl is sorry to give her that responsibility. Kimmi is built for it. The staff connects with her. She knows it is special and does not yet know how.
 
@@ -89,7 +89,7 @@ Yigoryl can give a staff from her heart. The staff stands against the demon and 
 
 Healing happens in Verdant Hollow as a retreat. The exact mechanism remains open.
 
-Communication with Sylvan is primarily nonverbal; no generalized telepathy or convenient exposition. Staff communication with Kimmi may develop separately.
+On rare occasions Yigoryl can speak directly into a mind. Others present may hear the words as well. Sylvan ordinarily understands her through impressions. The staff's song is a separate connection with Kimmi. Neither gives anyone a reliable means to question Yigoryl.
 
 ## 7. Limitations
 
@@ -112,7 +112,7 @@ Her true nature and origins stay largely unknown.
 - Yigoryl is Nature. Kimmi is Vitality.
 - She stands in Verdant Hollow, which also contains Sylvan's home and grotto.
 - Sylvan is her caretaker and reveres her.
-- After the first fight and loss she gives the staff. The song is a connection; Kimmi knows it is special but does not know how.
+- Direct telepathic speech is exceptional. The staff has its own bond with Kimmi.
 - Verdant Hollow is a retreat to heal.
 - Ancient powers must not independently resolve the central conflict.
 

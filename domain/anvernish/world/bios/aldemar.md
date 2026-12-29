@@ -23,11 +23,11 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 3. **Reach.** Locked 21 December 2026. He always pushed boundaries. He accidentally opened a rift into the Demon Lord's dimension, was terrified, could not close it in time, and battled that presence until it absorbed him. The opening was an accident. The reach was the pushed boundary.
 
-4. **Possession.** A venom-like demon, a symbiote, captured him centuries ago. Its name is Nhaleth. People believe it consumed him. He is still inside. That stays hidden until the cage fight.
+4. **Possession.** A venom-like demon, a symbiote, captured him centuries ago. Its name is Nhaleth. People believe it consumed him. He is still inside.
 
 5. **Imprisonment.** Sylvan and other weavers fought the demon. Sylvan believed the human was consumed. She asked the mountain for a sacrifice. They imprisoned a howling, thrashing, wounded demon. Those other weavers are not multi-weavers. Their names are open.
 
-6. **Ending.** He stays hidden until the cage fight. He breaks free, coughing black liquid. The human and Sylvan kill the demon, mainly the human, with the mountain's help. He brings Kimmi back as his last gesture. He gives Kaelin one nod. His death stays.
+6. **Responsibility.** He still wants to make amends for the harm Nhaleth has done through him.
 
 7. **Name.** Locked 21 December 2026. The name is Aldemar.
 
@@ -51,10 +51,6 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 14. **Awareness inside the demon.** Locked 21 December 2026. He is a tormented shell of himself who has been in hell. Nhaleth has dominated him and can control him to a little extent.
 
-15. **Final battle.** Locked: he and Sylvan kill the demon, mainly him, with the mountain's help. When he comes out he is broken down, gaunt, haunted, and weak, and still regal. He uses emotion to weave in glory for a short stint.
-
-16. **Restoration.** Locked: he brings Kimmi back as his last gesture. The restoration is not guaranteed. He sees the bond and tries to do one good thing to amend the damage the demon did.
-
 17. **Origins and leadership.** Whether he was born into an ordinary family, and whether he led an organization, an alliance, or simply commanded respect, stay open.
 
 18. **Encounter.** Locked 21 December 2026. He accidentally opened a rift into the Demon Lord's dimension. What else he was studying in that work stays open.
@@ -77,8 +73,6 @@ He always pushed boundaries. He accidentally opened a rift into the Demon Lord's
 
 Nhaleth terrorized the affected region for decades, culminating in imprisonment approximately 350 years before Book One. Sylvan and other weavers fought and imprisoned him; people were told the demon was banished.
 
-The imprisoned master is inside the demon all along. That is not revealed until the end.
-
 ## 4. Character
 
 People loved him. That is the standing reputation.
@@ -89,13 +83,11 @@ He was never the demon. The demon used him.
 
 ## 5. Relationships
 
-Sylvan was his companion. She believes the demon consumed him. She helped imprison it. Discovering that he remained alive is one of the rare occasions when her composure breaks. The fuller shape of the companionship stays open. He retains compassion for Sylvan and does not blame her.
+Sylvan was his companion. She believes the demon consumed him. She helped imprison it. The fuller shape of the companionship stays open. He retains compassion for Sylvan and does not blame her.
 
-Kaelin is the other multi-weaver. At the end, the master gives Kaelin one nod. The nod is for Kaelin, not for Sylvan.
+Kaelin is the other known living multi-weaver in Eldara.
 
-Kimmi dies only in the last battle. He sees the bond and tries to do one good thing to amend the demon's damage. The restoration is not guaranteed. He brings her back as his last gesture.
-
-Oruun held the prison for centuries. At the end the mountain binds hard, and the human and Sylvan kill the demon with the mountain's help.
+Oruun has held the prison for centuries.
 
 The other weavers who helped imprison the demon are not multi-weavers. Their names are open.
 
@@ -109,15 +101,13 @@ A multi-weaver is not inherently superior to a one-dimension weaver. Sylvan has 
 
 ## 7. Limitations
 
-The demon's hold distorts his weave. Nhaleth has dominated him and can control him to a little extent. He could not free himself from the prison. When he comes out he is broken down, gaunt, haunted, and weak, and still regal. He does not survive the last fight.
-
-His death stays.
+The demon's hold distorts his weave. Nhaleth has dominated him and can control him to a little extent. He could not free himself from the prison.
 
 ## 8. Knowledge and belief
 
 People believe the demon consumed him. Sylvan believes that. He is still inside.
 
-After the centuries he is a tormented shell of himself who has been in hell. Whether he is still himself when he comes out is shown in that last fight.
+Centuries of torment have left him a shell of the man Sylvan remembers.
 
 ## 9. Constraints
 
@@ -128,10 +118,7 @@ After the centuries he is a tormented shell of himself who has been in hell. Whe
 - He always pushed boundaries. He accidentally opened a rift into the Demon Lord's dimension and was absorbed after he could not close it.
 - The demon captured him centuries ago. People believe it consumed him. He is still inside.
 - The demon learned his weaving. The hold distorts his weave.
-- He stays hidden until the cage fight.
-- He breaks free, coughing black liquid. He and Sylvan kill the demon, mainly him, with the mountain's help.
-- He brings Kimmi back as his last gesture. The restoration is not guaranteed. He gives Kaelin one nod. His death stays.
-- When he comes out he is broken down, gaunt, haunted, and weak, and still regal. He uses emotion to weave in glory for a short stint.
+
 - The name is Aldemar.
 - He is 6 feet 3 inches and about 225 pounds. Strong, broad-shouldered.
 - Dark hair with silver. A regal beard. A strong, chiseled chin. A heroic look, admired for a reason, kept quiet rather than costume-loud.

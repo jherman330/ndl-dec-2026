@@ -1,4 +1,4 @@
-input_hash: 6767f317c9d34b67fd3813cc20ef037dff43d4c8112fdb27e9b941173c0304ee
+input_hash: 61417764b0ae6042b341ea4a37278da192eb1ee997efd01230c6b3fd9349b70a
 inventory_includes:
 - domain/anvernish/world/bios/monsters/nhaleth
 - domain/anvernish/world/bios/aldemar
@@ -140,7 +140,7 @@ selected:
   rationale: He is inside the demon. The demon wears him. Cage geography is author knowledge.
 - source_id: domain/anvernish/world/bios/aldemar
   section_id: 3-history
-  rationale: Survival inside the demon is withheld until the end.
+  rationale: Aldemar's survival remains author knowledge. Keep his presence and survival hidden from the reader.
 - source_id: domain/anvernish/world/bios/aldemar
   section_id: 7-limitations
   rationale: He could not free himself from the prison. No escape occurs here.
@@ -194,7 +194,7 @@ selected:
   rationale: The next movement returns to the road. The party does not witness this event.
 projection:
 - kind: character
-  text: 'Viewpoint familiarity for this scene. There is no named viewpoint and no declared cast. The declared cast is an expectation, not an allowlist. The reader sees an obscured dark form. Author truth: that form is Nhaleth, the venom-like demon, wearing Aldemar. The outer body is about eight and a half feet, immensely strong, and powerful in magic. The page must not resolve the shape, name the prisoner, show a human host, or confirm a face, limbs, or heroic look. Aldemar is still inside. Nhaleth has no human morality, wants to escape and keep existing, and needs a replacement host. Those motives may appear only as patient, deliberate testing. Do not explain them.'
+  text: 'Viewpoint familiarity for this scene. There is no named viewpoint and no declared cast. The declared cast is an expectation, not an allowlist. The reader sees an obscured dark form. Author truth: that form is Nhaleth, the venom-like demon, wearing Aldemar. The outer body is about eight and a half feet, immensely strong, and powerful in magic. The page must not resolve the shape, name the prisoner, show a human host, or confirm a face, limbs, or heroic look. Author knowledge only: Aldemar survives inside Nhaleth. The reader must see no evidence of a second presence or a surviving human consciousness. Nhaleth has no human morality, wants to escape and keep existing, and needs a replacement host. Those motives may appear only as patient, deliberate testing. Do not explain them.'
   sources:
   - source_id: domain/anvernish/world/bios/monsters/nhaleth
     section_id: 1-identity
@@ -206,6 +206,8 @@ projection:
     section_id: 9-constraints
   - source_id: domain/anvernish/world/world
     section_id: 14-ancient-powers
+  - source_id: domain/anvernish/world/bios/aldemar
+    section_id: 3-history
 - kind: world
   text: Avernesh is a medieval high-fantasy land of forests, ranges, rivers, wild country, ruins, and primordial beings older than the present kingdoms. What is particular is threadweaving, the old powers, and a prison that is failing. The world feels ancient, expansive, beautiful, dangerous, and mysterious. Book One stays in Valdren and the wilderness beyond its northern frontier. This interlude has no protagonist knowledge. After childhood, the next presented movement returns to the Watch on the road, unaware of what the reader has seen.
   sources:
@@ -290,7 +292,7 @@ projection:
   - source_id: domain/anvernish/book1/worldstate/resolved
     section_id: world
 - kind: limitation
-  text: Do not name the prisoner, the human host, Sylvan, Oruun, or the location. Do not reveal mountain consciousness or the repair source. Do not confirm a causal explanation for the woodland disturbance. Do not show escape. Do not invent a new magical capability or a definitive repair mechanic. An unknown capability is not established merely because it is possible. Ordinary people cannot see threads; this interlude is a disembodied view, not a Watch observation.
+  text: Do not name the prisoner, the human host, Sylvan, Oruun, or the location. Keep the host and his survival hidden. Do not reveal mountain consciousness or the repair source. Do not confirm a causal explanation for the woodland disturbance. Do not show escape. Do not invent a new magical capability or a definitive repair mechanic. An unknown capability is not established merely because it is possible. Ordinary people cannot see threads; this interlude is a disembodied view, not a Watch observation.
   sources:
   - source_id: domain/anvernish/world/magic-system
     section_id: 4-weave-sight
@@ -315,7 +317,7 @@ temporal_limitations:
 - Resolved worldstate for this book-present scene is as of 120-outside-tavern. Later Act One scenes exist on disk, but this interlude is placed after childhood and before the road. Do not import Stonehollow or panther conditions into this glimpse.
 - Childhood is a different temporal scope and is presentation predecessor only.
 - No relationship artifacts were found.
-notes: The reader alone sees the test. Names and binding history are author knowledge. No Watch character experiences this view. The exact site remains open under decision 0047.
+notes: Only the reader sees the lattice tested. The identity of the prisoner, survival of the host and the binding history are author knowledge. The Watch has no knowledge of the interlude. The exact site remains open under decision 0047.
 scene_id: domain/anvernish/book1/scenes/135-failing-weave
 work: domain/anvernish/book1/work
 type: context-selection

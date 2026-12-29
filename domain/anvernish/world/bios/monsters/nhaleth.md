@@ -68,7 +68,7 @@ It needs a replacement host. Kaelin is that host, or at least the troublesome he
 
 ## 5. Relationships
 
-Aldemar is the host. He is still inside. That stays hidden until the cage fight. After the centuries he is a tormented shell.
+Aldemar is the host. He is still inside. After the centuries he is a tormented shell.
 
 The Demon Lord hates the Dragon. They know each other. Both are close to gods. The lord stays off this plane.
 

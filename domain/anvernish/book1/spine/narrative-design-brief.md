@@ -27,8 +27,8 @@ As their world becomes larger, their bond becomes deeper. Kimmi need not lose he
 - **Kaelin — emotional:** He loves Kimmi but struggles to acknowledge and accept that love. His journey is toward vulnerability and deliberately chosen partnership.
 - **Kimmi — emotional:** Reckless and fiercely independent, she wants to love Kaelin openly but struggles with commitment. She eventually recognizes that she already loves him and chooses to embrace that love without losing her exuberance.
 - **Shared responsibility:** Both grow from soldiers with familiar local duties into people who recognize a responsibility to the wider land.
-- **Sylvan — emotional:** She cannot remain detached from living. Caring for life is not the same as participating in it; she must reengage with the world and its people.
-- **Nysera — emotional:** She learns to trust Kaelin as a person despite her distrust of multi-weavers.
+- **Sylvan — emotional:** She risks caring deeply about individual lives again. What happens to these people draws her back into the world while she still believes Aldemar is gone.
+- **Nysera — emotional:** Her independent investigation exposes her to the developing threat before her path converges with Kaelin's. The initial assignment remains open for spine development. She learns to trust Kaelin as a person despite her distrust of multi-weavers.
 - **Kaelin — power:** Limited Time weaving and weave-sight develop into the discovery of Power and the beginnings of multidimensional weaving.
 - **Kimmi — power:** Her unusual strength and resilience develop into awakened Vitality and a deepening relationship with Yigoryl, culminating in receipt of the staff.
 
@@ -36,13 +36,13 @@ These are book-level directions, not mandatory scene beats. The existing arc fil
 
 ## Book One scope and ending — locked author direction, 28 December 2026
 
-Book One culminates in the confrontation with Nhaleth at the original cage while it is still restrained. The battered party retreats, with Oruun's intervention closing the escape passage, and reaches Yigoryl to recover. They believe Nhaleth remains entombed. While they are licking their wounds, the world shudders and Yigoryl reacts. Yigoryl gives Kimmi the staff, expressing sorrow at placing this burden upon her: “I am sorry, child. You should not have to bear this burden.” Exact wording remains provisional.
+At Underhollow the party confronts Nhaleth as he tries to escape. Kaelin realizes how much the original binding still restrains their overwhelming opponent and chooses retreat. Oruun helps them escape. The specific intervention belongs in the beats. Closing a passage would leave the magical prison unrestored. They reach Yigoryl believing Nhaleth remains contained. The world shudders and Yigoryl reacts. In a rare act of direct telepathic speech, she apologizes to Kimmi for the burden she is giving her. The others hear her too. The exact words and mechanics remain open. Yigoryl gives Kimmi the staff.
 
 Cut immediately. End scene, act and Book One. Do not confirm Nhaleth's escape to the reader, explain the staff, demonstrate its powers or append a further scene. The ultimate confrontation and Aldemar's final act are outside Book One. This scope gives the world, magic and character journeys room to develop.
 
 ## The antagonist — established facts and thematic opportunity
 
-Nhaleth is more than a powerful demon: it possesses Aldemar, exploits his extraordinary multi-weaving capabilities and depends on a host. Its magic can still combine dimensions through him, but the elegant structures of the master become grotesque, effective knots. Nhaleth needs a replacement host; Kaelin is a potential target. Aldemar's survival remains hidden from the reader until the final confrontation.
+Nhaleth is more than a powerful demon: it possesses Aldemar, exploits his extraordinary multi-weaving capabilities and depends on a host. Its magic can still combine dimensions through him, but the elegant structures of the master become grotesque, effective knots. Nhaleth needs a replacement host; Kaelin is a potential target. Aldemar's continued survival inside Nhaleth is author knowledge. Keep that survival concealed from readers and protagonists throughout Book One. Historical scenes may show his extraordinary capabilities before possession without confirming his present fate. Sylvan believes Nhaleth consumed him.
 
 This offers a useful thematic counterpoint: the same extraordinary potential that opens Kaelin's future has already been exploited in another man. Aldemar is a victim of possession, not morally responsible for the demon's deeds. His freely chosen final act offers a contrast to Nhaleth's use of stolen power. Treat this as an opportunity to deepen the story, not a mandate to add a moral crisis or explicitly explain the parallel.
 

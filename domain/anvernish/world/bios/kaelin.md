@@ -241,7 +241,7 @@ After the panther he knows he did something he does not fully understand.
 
 At the Sanctum, discovering Power confirms that he can access more than one dimension. That does not give him mastery.
 
-He does not know, through most of the book, that the human is still alive inside the demon.
+He does not know that Aldemar survives inside Nhaleth.
 
 ## 9. Constraints
 

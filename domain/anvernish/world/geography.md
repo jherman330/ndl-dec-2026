@@ -25,7 +25,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 2. **Other weavers.** Locked 21 December 2026: Sylvan and other weavers imprison the demon. Their names are open. They are not multi-weavers. The 20 December draft's numerous life-force sacrifices are not locked.
 
-3. **Mountain spirit.** Locked 21 December 2026. The Hollow Mountain is an ancient being. His name is Oruun. His bio is `domain/anvernish/world/bios/oruun.md`. He speaks telepathically with the group. Speech words, first telepathy, and the sacrifice's content live in scenes and beats. The mountain waking and binding is a story lock, not geography.
+3. **Mountain spirit.** Locked 21 December 2026. The Hollow Mountain is an ancient being. His name is Oruun. His bio is `domain/anvernish/world/bios/oruun.md`. He speaks telepathically with the group. Speech words, first telepathy, and the sacrifice's content live in scenes and beats.
 
 ### Needs more attention
 

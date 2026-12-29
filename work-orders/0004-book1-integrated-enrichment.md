@@ -9,7 +9,7 @@ Status: R00 verified. Suspect recovery complete. R01 resumed. Autonomous enrichm
 | Pass | Scope | Status |
 |---|---|---|
 | R00 | Repository inventory; verify prior world canon reconciliation and application | Complete (inventory-level) |
-| R01 | Character bios: Kaelin, Kimmi, Sylvan, Nysera, Aldemar, Nhaleth, Aurex/Vael/Solis, Yigoryl, Oruun, supporting cast | In progress — batch 2 |
+| R01 | Character bios: Kaelin, Kimmi, Sylvan, Nysera, Aldemar, Nhaleth, Aurex/Vael/Solis, Yigoryl, Oruun, supporting cast | In progress — supporting cast and creatures |
 | R02 | Emotional, identity, responsibility and relationship journeys | Pending |
 | R03 | Power journeys and Book One capability ceilings | Pending |
 | R04 | Antagonist and historical journeys; defer liberation, destruction and sacrifice | Pending |
@@ -36,7 +36,7 @@ For each pass, inspect actual files before presenting findings. Use stable findi
 |---|---|---|---|---|---|
 | — | — | Inventory not yet performed | — | Pending | — |
 
-Next author review is R01 BIO-06 through BIO-10.
+Next executable task: R01 supporting profiles and creatures.
 
 ## Subsequent autonomous integration (blocked on Phase 0)
 
@@ -142,14 +142,16 @@ BIO-01–04 applied to Kaelin and Kimmi following recovery. BIO-05 applied to Nh
 - R04/R06. At Underhollow Kaelin recognizes how much restraint remains and chooses retreat. No required weak bind. Oruun facilitates escape. Physical closure on Sylvan's appeal remains an option for beats. Keep the old weak bind, Oruun completing it, Aldemar breaking free and destroying Nhaleth with Sylvan, Kimmi dying and Aldemar restoring her, his nod and death as deferred material without assigning a book.
 - R07. Rechecked 135 and refreshed 140 after the bio edits. Both briefs render. Reader boundary and two temporal classification tests passed. The broader temporal prompt test stopped on stale selection freshness. Childhood, Tavern and Ordinary Life already had stale selections in an isolated copy of 0216e34. Rebuild semantically in R07 and rerun tests/architecture/test_temporal_projection.py. This is separate from the 23 validator diagnostics.
 
-### Batch 2 · pending author decisions
+### Batch 2 · approved and implemented, 29 December 2026
 
-| ID | Profile | Current conflict and recommendation |
-|---|---|---|
-| BIO-06 | aldemar.md | The old finale still determines his Book One role. Retain captivity, guilt, agency and desire to make amends. Defer the specific final acts above. Keep his survival hidden through Book One. |
-| BIO-07 | oruun.md | Repeated hard-bind instructions conflate ancient capacity with the old ending. Keep binding capacity and exceptional assistance. Remove mandatory sequencing and leave retreat mechanics open. |
-| BIO-08 | sylvan.md | Discovery of Aldemar's survival currently drives a last-battle reaction. Preserve her belief he was consumed through Book One. Let responsibility for the living draw her back into action. Reserve outrage and shame for discovery. |
-| BIO-09 | yigoryl.md | Speech remains uncertain in the profile. Adopt the seed's exceptional apology to Kimmi heard by the group. Keep the staff song distinct, ordinary communication nonverbal and exact words open. |
-| BIO-10 | nysera.md | Temple-journey debut and a prescribed rescue conflict with earlier independent investigation. Retain Accord duty, cautious trust and Distance limits. Keep the rescue optional within the inquiry and place the monitoring assignment later if evidence warrants it. |
+The author clarifications below supersede contrary timing in the draft arcs, four-act spine and candidate. Ten bio decisions implemented. Autonomous enrichment remains paused.
 
-Five decisions implemented, five pending. Supporting profiles remain in scope. Autonomous enrichment stays paused.
+- **BIO-06 · Aldemar.** R04/R05/R06 must conceal his continued survival from the reader and protagonists throughout Book One, including the confrontation. Historical scenes may show his extraordinary abilities. The contrast between elegant weaving and distorted knots cannot establish his survival. Preserve guilt without moral culpability. No present-day captive viewpoint that identifies him.
+- **BIO-07 · Oruun.** Keep his ancient power, anger at the threat of escape and independent relationship with Sylvan. R06 establishes exceptional assistance during retreat. Beats decide its form. A blocked passage supplies no evidence of magical repair.
+- **BIO-08 · Sylvan.** R02 follows renewed participation through attachment to living people. She believes Nhaleth consumed her companion throughout Book One. The nature of their companionship remains open.
+- **BIO-09 · Yigoryl.** Ordinary impressions, exceptional direct telepathic speech and the staff's bond with Kimmi are distinct. R06 keeps the shared apology and gift. No fixed dialogue, communication mechanism or routine access to answers. The earlier suggestion of Sylvan's visible horror remains optional staging.
+- **BIO-10 · Nysera.** R02/R06 preserve her independent judgment and distrust of multi-weavers. Her investigation brings her evidence of the threat before convergence with Kaelin. Leave the initial assignment, first placement, orders to observe Kaelin and timing of convergence open. Preserve existing Distance limits. No portal shortcut to the confrontation.
+
+**Deferred beyond Book One, no assigned volume.** Preserve the earlier release and final acts recorded above. Aldemar emerges coughing black liquid, gaunt, haunted, weak and still regal. Emotion briefly lets him weave with extraordinary brilliance. He takes the leading role alongside Sylvan against Nhaleth with Oruun's help. Discovering the truth breaks Sylvan's composure in outrage and shame. Seeing Kimmi and Kaelin's bond, Aldemar risks a final, uncertain act of restoration. The nod is for Kaelin. Aldemar dies. This does not establish resurrection as a general ability.
+
+**Optional Nysera material.** While tracking someone, she finds people exploiting a vulnerable person they intend to kill. Discovered or trapped, she uses lethal force in defense. Keep the victim, attackers and crime unspecified. This could show her severity and conscience within the inquiry. Neither this rescue nor the old mysterious instruction to watch Kaelin determines her first assignment.
