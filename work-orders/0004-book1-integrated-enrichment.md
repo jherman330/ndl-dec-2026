@@ -4,13 +4,13 @@ Baseline main: c65124481a6835a4c0a551780b0f06467d3c1ef4. Actual Git tag creation
 
 ## Phase 0 — Canon and Book One scope reconciliation (HITL prerequisite)
 
-Status: R00 and R01 complete. Suspect recovery complete. R02 in author review. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
+Status: R00–R02 and suspect recovery complete. R03 is next. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
 
 | Pass | Scope | Status |
 |---|---|---|
 | R00 | Repository inventory; verify prior world canon reconciliation and application | Complete (inventory-level) |
 | R01 | Character bios: Kaelin, Kimmi, Sylvan, Nysera, Aldemar, Nhaleth, Aurex/Vael/Solis, Yigoryl, Oruun, supporting cast | Complete |
-| R02 | Emotional, identity, responsibility and relationship journeys | In progress — first author review |
+| R02 | Emotional, identity, responsibility and relationship journeys | Complete |
 | R03 | Power journeys and Book One capability ceilings | Pending |
 | R04 | Antagonist and historical journeys; defer liberation, destruction and sacrifice | Pending |
 | R05 | World, threat and reader knowledge journeys | Pending |
@@ -20,7 +20,7 @@ Status: R00 and R01 complete. Suspect recovery complete. R02 in author review. A
 ### Execution checklist
 - [x] R00 Inventory actual paths and dependencies; verify prior world decisions against current files; report exceptions only.
 - [x] R01 Reconcile bios against latest canon and scope; preserve lifetime facts.
-- [ ] R02 Reconcile emotional/relationship/identity/responsibility milestones and destinations.
+- [x] R02 Reconcile emotional/relationship/identity/responsibility milestones and destinations.
 - [ ] R03 Reconcile power milestones, demonstrations and end-of-book ceilings; staff received, not mastered.
 - [ ] R04 Reconcile Nhaleth and Aldemar tracks; actual escape author-only; preserve later material.
 - [ ] R05 Reconcile world and reader journeys; distinguish truth, character knowledge, reader knowledge and inference.
@@ -36,7 +36,7 @@ For each pass, inspect actual files before presenting findings. Use stable findi
 |---|---|---|---|---|---|
 | — | — | Inventory not yet performed | — | Pending | — |
 
-Next author review is R02 J01–J05 below.
+Next author review concerns R03 capability ceilings.
 
 ## Subsequent autonomous integration (blocked on Phase 0)
 
@@ -180,14 +180,22 @@ Thirteen decisions implemented. Both 135 and 140 selections were reviewed agains
 
 BIO-11–13 verified on origin/book1-integrated-enrichment at 35aec0f. All 27 profile IDs and types checked against their paths. Rechecked the active profiles for obsolete reveal and battle timing, assignment and romance sequencing, guard duty, the split lip, cliff and unresolved Crawler appearance. The current 170 page owns the mine encounter. Scene 190 explicitly retains Brenna's permanent death. No historical approvals, prose bodies or raw decisions changed. R01 closes at biography scope. The R07 selection backlog and Panther evidence review remain open.
 
-## R02 · first author review · proposed
+## R02 · approved and implemented, 29 December 2026
 
-Reviewed the four protagonist arcs, design brief and candidate against the thirteen decisions. The original scenes and tracks still express earlier plans. Preserve stable IDs where meanings agree and audit act references before moving milestones. No journey edits approved by this review.
+J01–J05 were approved with clarifications. Updated the four draft profiles of development in the spine folder, including their legacy scene summaries. These are logical changes, not a request for one scene per milestone. Keep act associations and exact timing for spine integration. No act tags or prose changed.
 
-1. **J01 · Kaelin's identity.** kaelin-arc has mastery and protection tracks but no equivalent progression from social stigma to self-acceptance. Propose a separate identity track. Let him question what he was taught, recognize that the feared category includes him, and choose whom to trust with that knowledge. Accept responsibility for his conduct without a mandatory public disclosure. Candidate points 6 and 59 suggest opportunities only.
-2. **J02 · Responsibility and command.** kaelin-arc protection-and-responsibility moves from chosen-duty straight to the panther. kimmi-arc courage-and-maturity centers her mortality and still relies on a staff attack and resurrection. Propose Stonehollow as Kaelin's first personal obligation beyond orders, and Brenna's loss as a test of Kimmi's responsibility for others. At Underhollow he can choose withdrawal and she can exercise command to bring others out. Her acceptance of the staff widens that duty. Keep the old battle payoff deferred.
-3. **J03 · Partnership.** Both romantic-vulnerability tracks and Sylvan's scene list put the choosing after the gift. Keep the first post-panther grotto opening. Propose a brief, asymmetric hesitation before it, followed by a distinct mutual choice before Underhollow. Let the retreat test their respect for each other's judgment. No mandatory confession, physical sequence or additional scene.
-4. **J04 · Sylvan.** Keep buried grief, old fear and growing-attachment from guilt-and-forgiveness. Propose that she goes beyond accepting practical help by letting the others share a decision she would have made alone. Preserve her mistaken belief. Defer discovery, absolution and self-forgiveness together for R04.
-5. **J05 · Nysera.** acknowledged-cooperation currently ends with unresolved personal distrust. Propose an independent evidence baseline before convergence, then cooperation from shared interests, then a consequential choice to rely on Kaelin's judgment despite uncertainty about his power. Preserve Accord loyalty and independent scrutiny. Initial assignment and exact proof remain open.
+1. **J01 · Kaelin.** The new internal track `multi-weaver-identity` distinguishes questioning received beliefs, personal recognition, selective disclosure and self-acceptance from access, control and technique. No public declaration required.
+2. **J02 · Shared responsibility.** Stonehollow makes Kaelin personally answerable beyond his orders and brings Kimmi's obligations to civilians and soldiers into focus. Her grief for Brenna establishes no command error or culpability. Underhollow tests both characters' judgment. Responsibility ultimately extends beyond the Watch.
+3. **J03 · Partnership.** Preserve familiarity, humor and attraction through brief hesitation. In the panther crisis Kimmi grasps the depth of Kaelin's attachment. The first post-panther grotto visit is their emotional opening. The earlier proposal to fix commitment before Underhollow is superseded. Keep the form, timing and placement of mutual commitment flexible.
+4. **J04 · Sylvan.** Keep `guilt-and-forgiveness` as a stable reference. Participation in other people's lives and willingness to share judgment are the Book One destination. Her guilt and belief that Aldemar is gone remain.
+5. **J05 · Nysera.** She gathers independent evidence before convergence. Cooperation and respect are intermediate changes. Trust in Kaelin personally coexists with independent scrutiny of his power and loyalty to the Accord. No fixed mission, report or trust demonstration.
 
-Five proposals pending. Reconcile both scene summaries and milestones after decisions. R03 owns capability progression, R04 historical and antagonist payoffs, R05 reader knowledge, R06 placement and R07 downstream checks.
+### Deferred milestones and verification
+
+The pre-review records are preserved at 35aec0f. These five local IDs no longer belong to active Book One tracks. None were referenced by act tags. Keep them available for later development without assigning a volume.
+
+- Kaelin `ancient-binding-attempt`. Recognition of restraint in Book One demonstrates perception. Preserve the weak attempt and Oruun's completion separately.
+- Kimmi `first-staff-channel`. Preserve a possible earlier demonstration against an aberrant creature and the later deliberate channel that weakens Nhaleth. Her commitment can focus her efforts without supplying limitless power. Book One ends on receipt.
+- Sylvan `final-battle-nature-mastery`, `aldemar-absolution` and `self-forgiveness`. Preserve the joint victory, discovery of his survival, his reassurance and the beginning of forgiveness without erasing grief. R04 must align historical and antagonist tracks.
+
+The four schemas and live journey projection pass. The journey tests check stable milestones, the actual Panther link and whether projection preserves approved Childhood prose. The separate whole-repository check still fails on the same 23 [open diagnostics](../docs/reconciliation/validation-backlog.md). R03 owns remaining capability ceilings. R05 and R06 own reader disclosure and overlay placement.

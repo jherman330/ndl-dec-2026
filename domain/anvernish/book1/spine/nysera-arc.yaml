@@ -3,53 +3,47 @@ type: arc
 work: domain/anvernish/book1/work
 title: Nysera
 status: draft
-summary: Draft for review. Nysera moves from observer to participant. At the end she still distrusts Kaelin, because he is or could be the multi-weaver. Her first scenes happen during the journey to the temple, and she does not meet the party there. When she joins the party stays open. The Accord hall is not on the map. Named ranks stay unnamed. Internal journey from Accord duty and general distrust through fear of an unassessable multi-weaver, grudging acknowledgment of good actions, and contingent cooperation. Shared objectives and respect are not full trust. Where that relationship eventually lands beyond Book One stays open.
+summary: >-
+  Nysera brings evidence of a wider threat to her encounter with Kaelin.
+  Their interests align before she trusts him. Experience earns him her
+  personal trust, including a willingness to rely on his judgment when a
+  mistake would cost her. She remains loyal to the Veiled Accord and
+  cautious about what a multi-weaver can do. These movements can overlap.
+  The spine determines their placement.
 scenes:
 - order: 1
-  title: The Accord
-  happens: A cut scene during the journey to the temple. The Veiled Accord appears as a mysterious order with leaders and a headquarters. They speak of beings and events across the east and the mountains. The hall is not placed on the map. Named ranks stay unnamed. Nysera need not be the focus of this first look. Proposed internal movement. The institution provides purpose and a framework for assessing danger; she believes in its duty to protect ordinary people.
-  learn: An order is watching more of the world than the party can see. It is informed, secretive, and already aware of trouble beyond Highmere.
-  wonder: Who these people are, what they want, and why they are watching the east and the mountains.
-  intent: Introduce the Veiled Accord as mysterious and informed before Nysera is shown at work.
+  title: An inquiry of her own
+  happens: Nysera investigates indications of danger and gathers evidence before her path converges with Kaelin's. Her duty to ordinary people shapes which risks she takes seriously.
+  learn: Her field judgment and her reasons for serving the Accord exist independently of Kaelin.
+  wonder: How much of the disturbance can she account for from what she has found?
+  intent: Establish her competence and a separate source of evidence. Keep the first assignment, exact findings and timing open. The reader's glimpse of the prison supplies her with no information.
 - order: 2
-  title: Nysera at work
-  happens: A separate cut scene, geographically apart from Kaelin and Kimmi. Nysera tracks someone. Bad people are using a lesser person and intend to kill that person. They see her or trap her. She fights with the bow, shimmer, and close fighting, and she kills. The method is brutal. The purpose is to restore or keep order. The names of those people, the exact crime, and the mission place stay unnamed. Proposed internal movement. She acts on duty and moral judgment rather than cruelty. Her severe methods reflect the perceived risk, not a desire to harm.
-  learn: She is a severe, competent fighter. She has morals. She does not kill for sport. The Accord's work can look brutal and still be aimed at order.
-  wonder: Who she is, what she serves, and how far she will go.
-  intent: Show her bow, shimmer, and fighting, and show that the severity has a purpose. Possible embedded beat. Let a restrained interaction or decision about the endangered person show a moral boundary before she is seen judging Kaelin.
+  title: A danger she cannot measure
+  happens: Credible evidence of Kaelin's emerging abilities unsettles her. His protective choices complicate her assessment without establishing how much danger his power represents.
+  learn: She has grounds for caution about multi-weavers and can distinguish those grounds from evidence about this man.
+  wonder: What would persuade her to risk working with him?
+  intent: Limit her knowledge to what she can observe or reliably learn. Leave any orders to monitor him and the circumstances of convergence open.
 - order: 3
-  title: The dispatch
-  happens: A short callback. The Accord sends Nysera to follow Kaelin. They need not name him. She is told, in a mysterious way, to monitor him. She does not meet the party in this scene. Proposed internal movement. She accepts the assignment out of loyalty and her own conviction that dangerous weaving deserves attention. She does not assume good intent is sufficient protection.
-  learn: The Accord has noticed someone on the party's road, and Nysera is the one they send.
-  wonder: Who she is following, why the Accord wants him watched, and what she has been told.
-  intent: Give her the watch without joining her to the party yet. Possible embedded beat. A brief question to her superior or a private decision about what evidence she needs can show independent judgment within loyalty.
+  title: A common interest
+  happens: Protecting others gives Nysera and the party reason to cooperate while she still questions Kaelin's judgment. She weighs their evidence against her own.
+  learn: She can contribute substantially while retaining her doubts.
+  wonder: When their judgments differ, whose evidence will she credit?
+  intent: Let common purpose precede trust. Their first meeting need not settle when she joins them.
 - order: 4
-  title: Observation and fear
-  happens: Proposed character movement after the dispatch and before meaningful cooperation. From a distance or through credible evidence, Nysera recognizes that Kaelin's capabilities are beyond what she can confidently assess or control. He frightens her as a potential threat, not because she knows him to be evil. Later observations of his actions for others create a first contradiction in that assessment. Neither a meeting nor a precise observation location is fixed.
-  learn: Her fear is professional and personal in the sense that uncertainty matters to her; her distrust is not malice. She can notice a good act without treating it as proof of safety.
-  wonder: Will she distinguish the man from the danger his capabilities represent?
-  intent: Can be embedded in a watcher cutaway around the temple journey or before the later meeting, provided she has credible access to the evidence and does not meet the party early. Her awareness must not outrun what she could observe or learn.
+  title: Respect earned in company
+  happens: Shared risks let her judge how Kaelin treats others and how he responds when he might be wrong. She begins to give weight to his assessment even when it differs from hers.
+  learn: Nysera can revise a judgment without setting aside her duty.
+  wonder: Will she depend on him where she cannot check his conclusions for herself?
+  intent: Give respect time to grow through experience. Preserve the possibility of friction and mutual respect with Kimmi without romantic rivalry.
 - order: 5
-  title: The meeting
-  happens: A later, larger scene with the group. Kimmi is present. Nysera meets them. She is distrustful and still goes along, keeping them close rather than walking away. Whether this is the joining stays open. Proposed internal movement. After evidence that Kaelin has helped people, she begrudgingly recognizes that he may be doing good. She sees a common objective for now and chooses cooperation without trusting him.
-  learn: She is not only a distant watcher. She can stand with the party and still withhold trust.
-  wonder: Whether she is an ally, a spy, or both, and what she already knows about Kaelin.
-  intent: Put her with the group under distrust, with keep-your-friends-close as the pressure. Possible embedded beat. Let her question his judgment or the limits of his abilities. Kimmi can defend him without demanding blind faith. Nysera should have a valid concern, and the party can accept practical alignment without resolving it.
-- order: 6
-  title: The report
-  happens: Later she learns more of the demon and of multi-weaving. She reports to the Accord. They tell her to stick with the group. She stays through greater risk. At the end she still distrusts Kaelin, because he is or could be the multi-weaver. She may come to respect him, Kimmi, or the shared danger. Full trust in Kaelin does not arrive. Proposed internal movement. Experience complicates her assessment. Good actions can earn respect without making his future capabilities safe; she follows the Accord's instructions and keeps exercising her own judgment.
-  learn: The danger is larger than a watch. The Accord wants her near the group. Kaelin remains a risk she cannot fully assess.
-  wonder: Whether Kaelin can be trusted, and what the Accord will do if he cannot.
-  intent: Move her from observer to participant, and leave distrust of Kaelin unresolved. Possible embedded beat. Her report can distinguish observable good actions from unknown risks. She may voluntarily help the group on the return road because the present goal aligns with hers, not because she has renounced the Accord or fully trusts Kaelin.
-- order: 7
-  title: Shared adversity
-  happens: Proposed movement after practical cooperation. After her report, on the return road or in an existing later danger, seeing Kaelin's choices can further challenge her original assessment. She can acknowledge good intentions and accept help while maintaining caution about evolving power. Whether friendship, loyalty conflict or greater trust develops later is not fixed. The Book One endpoint remains unresolved distrust.
-  learn: Participation, respect and trust are distinct.
-  wonder: What evidence or future decision will be enough to change her judgment, if anything?
-  intent: Prefer an embedded action, conversation or small gesture over a standalone reconciliation scene. No romantic competition, no obligatory defiance of the Accord, and no premature trust. Her final-battle contribution stays open.
+  title: Trust at a cost
+  happens: She chooses to rely on Kaelin's judgment when the outcome matters and she cannot remove the uncertainty herself. She trusts him personally and continues to assess the danger of his power.
+  learn: Her reliance on him is a judgment she owns as an Accord agent.
+  wonder: How will she handle a future disagreement with someone she trusts?
+  intent: Keep the consequential choice and its placement open. Preserve her professional scrutiny, independent conscience and allegiance to the Accord.
 tracks:
 - id: acknowledged-cooperation
-  title: Acknowledged fear and cooperation
+  title: From wary cooperation to personal trust
   kind: relational
   participants:
   - domain/anvernish/world/bios/nysera
@@ -57,63 +51,40 @@ tracks:
   milestones:
   - id: fear-of-unassessable-power
     title: Fear of unassessable power
-    delta: She treats Kaelin as a threat she cannot confidently assess or control.
-    disclosure: No meeting during the temple journey. Observation location stays open.
+    delta: The danger Nysera associates with multi-weavers becomes personal when Kaelin's changing abilities outpace her ability to assess them.
+    before: Her caution rests on history and training.
+    after: She has a specific concern about a particular weaver whose intentions she cannot yet judge.
+    disclosure: Her evidence must be available to her. Leave the point of first contact open.
   - id: observes-protective-actions
-    title: Evidence contradicts her first assessment
-    delta: >-
-      Through credible observation or reports, Nysera sees indications
-      that Kaelin uses his abilities to protect other people rather than
-      seeking status or domination. This complicates her perception of
-      him as an unassessable threat, without making the threat imaginary.
-    before: Fear and suspicion dominate her assessment.
-    after: Acknowledges a distinction between his present intentions and his potential for harm.
-    disclosure: >-
-      She cannot know events she did not witness or learn from a
-      credible source. Do not insert an early meeting on the temple
-      journey. A single good action does not earn her trust.
+    title: Evidence complicates her first assessment
+    delta: Kaelin's choices on behalf of other people give her a reason to distinguish his intentions from the harm he might be capable of.
+    before: Fear dominates her assessment.
+    after: She recognizes good intentions while withholding personal trust.
+    disclosure: Direct observation or credible reports can supply evidence. A single good act cannot settle the question.
   - id: cooperate-without-trust
     title: Cooperate without trust
-    delta: She acknowledges his good actions and cooperates on aligned aims without trusting him.
-    disclosure: Whether the meeting is the joining stays open. Full trust does not arrive.
+    delta: Shared interests make her willing to work with Kaelin while she still checks his judgment against her own evidence.
+    before: She has reasons to question her first impression.
+    after: They can pursue a common objective despite personal distrust.
+    disclosure: This is an intermediate position. The circumstances of joining remain open.
   - id: begrudging-respect
     title: Respect grows through shared adversity
-    delta: >-
-      Working beside Kaelin and his companions exposes Nysera to their
-      competence, disagreements, care for others and willingness to
-      accept danger. She may acknowledge Kaelin's good judgment or
-      Kimmi's reliability, accept help and contribute her own skills
-      without ceasing to evaluate the risk of his expanding abilities.
-    before: Practical cooperation on aligned aims, without trust.
-    after: >-
-      A more nuanced assessment of the people she works with and
-      growing practical respect, still distinct from confidence in
-      Kaelin's future power.
-    disclosure: >-
-      Prefer small gestures, a deserved compliment, an accepted warning
-      or a moment of mutual reliance rather than a reconciliation
-      speech. Kimmi's directness and Nysera's guarded manner may
-      create friction; respect is not obligatory intimacy or friendship.
-      No romantic attraction to Kaelin or love triangle.
+    delta: Experience of Kaelin's judgment under pressure makes his view worth seeking, even when she disagrees with him.
+    before: Cooperation depends on aligned aims.
+    after: She respects how he weighs the interests of others and takes his objections seriously.
+    disclosure: Let earned respect coexist with disagreement, including possible friction with Kimmi. No romantic competition.
   - id: chooses-shared-danger
     title: Stands with the group by choice
-    delta: >-
-      As the danger becomes clear, Nysera willingly contributes to the
-      shared effort against Nhaleth because protecting ordinary people
-      and stopping the threat align with her own values as well as
-      her assignment. She chooses to be present in the face of
-      danger rather than behaving as a merely detached observer.
-    before: Cooperating with the group while monitoring Kaelin under Accord orders.
-    after: >-
-      Voluntary practical commitment to the shared objective, with
-      her independent judgment, loyalty to the Accord and unresolved
-      distrust of Kaelin intact.
-    disclosure: >-
-      Proposed culmination near the final confrontation. Her precise
-      battle role and whether a lasting friendship develops remain open.
-      She can believe Kaelin has acted well without believing his
-      potential is safe. Do not manufacture a break with the Accord
-      or make her indispensable to the established victory.
+    delta: Nysera willingly shares the group's danger because the people at risk matter to her and she believes the others can help protect them.
+    before: She contributes where their immediate objectives coincide.
+    after: She takes personal responsibility for their common effort, even when doing so costs her.
+    disclosure: Her exact contribution stays open. Voluntary participation alone does not demonstrate personal trust.
+  - id: trusts-kaelin
+    title: Trusts Kaelin personally
+    delta: Nysera stakes something that matters on Kaelin's judgment despite uncertainty she cannot independently resolve.
+    before: She respects him but still needs to satisfy herself of his conclusions before relying on him.
+    after: She trusts him personally. She can still question his decisions and recognize the danger of multi-weaving.
+    disclosure: Leave the proof and placement open. Trust requires no pledge, friendship declaration or breach with the Accord.
 - id: distance-mastery
   title: Distance, precision and the hidden archer
   kind: capability
@@ -222,72 +193,31 @@ tracks:
   milestones:
   - id: loyal-accord-agent
     title: Duty to the Veiled Accord
-    delta: >-
-      Nysera's professional identity and purpose are grounded in her
-      allegiance to the Veiled Accord and its work to protect ordinary
-      people from dangerous weavers. Historical knowledge of
-      multi-weavers informs her caution; she prizes evidence,
-      preparation and control of risk.
-    before: Reader has not yet understood her service or motivations.
-    after: >-
-      Established institutional loyalty and personal conviction,
-      rather than mindless obedience or an appetite for violence.
-    disclosure: >-
-      Establish through her conduct and choices, not an explanation
-      of all Accord history. Rank, recruitment, personal background
-      and exact knowledge remain open.
+    delta: Her work reveals the conviction behind her service to the Accord and her caution about dangerous weavers.
+    before: The reader has little basis for judging her allegiance or motives.
+    after: The reader recognizes a professional commitment to protecting ordinary people.
+    disclosure: The Accord is headquartered in Timberfall. Nysera's rank, assignment and exact historical knowledge remain open.
   - id: moral-boundary-revealed
     title: Severity in service of conscience
-    delta: >-
-      Her independent early mission reveals that she has moral
-      boundaries. When confronted with people exploiting a vulnerable
-      person they intend to kill, she intervenes and fights severely
-      without taking pleasure in suffering. Her actions demonstrate
-      why she considers restoring order worthwhile.
-    before: A mysterious and potentially threatening Accord operative.
-    after: >-
-      Reader knows she has principles and actively exercises judgment
-      rather than killing for sport or merely carrying out orders.
-    disclosure: >-
-      Preserve the existing geographically separate mission. The
-      precise crime, identities and location are open. No new
-      atrocity or predetermined personal history needed. A small
-      act of care or decision can reveal her humanity as effectively
-      as a speech.
+    delta: Her treatment of people at risk reveals the conscience that governs her willingness to use force.
+    before: Her severity can make her motives hard to read.
+    after: The reader can see what she is trying to protect and why cruelty would offend her.
+    disclosure: No particular rescue, confrontation or independent antagonist is required. Her own choices can establish this alongside her investigative work.
+  - id: independent-evidence
+    title: Evidence gathered before convergence
+    delta: Her investigation yields indications of a threat beyond the immediate circumstances. She begins to distinguish patterns she can substantiate from explanations she can only suspect.
+    before: She has cause to investigate.
+    after: She brings an independent assessment of danger to her encounter with the party.
+    disclosure: Leave the exact evidence open. She cannot infer the prisoner's identity or the cause of the disturbances from the reader's knowledge.
   - id: doctrine-meets-evidence
     title: Institutional caution meets individual evidence
-    delta: >-
-      Her assignment to monitor Kaelin challenges her ability to
-      assess the threat as his capabilities change rapidly. She
-      confronts the practical difference between the Accord's
-      historical warnings and the choices of the individual in
-      front of her, while retaining the validity of her concern.
-    before: Confident in her framework for assessing ordinary risks.
-    after: >-
-      Growing recognition that neither assumptions about danger nor
-      evidence of good intentions alone can settle this particular
-      judgment.
-    disclosure: >-
-      Recurring conversations can engage duty, accountability,
-      safeguards and uncertainty. Kaelin and Kimmi can disagree
-      without Nysera becoming an unreasonable antagonist. Do not
-      invent a specific Accord doctrine, ultimatum or defection.
+    delta: Kaelin's conduct gives Nysera grounds to reassess the man while the Accord's warnings about the potential of multi-weavers remain relevant.
+    before: She can weigh the threat independently but has limited evidence about Kaelin himself.
+    after: She distinguishes observed conduct, professional risk and what she still cannot know.
+    disclosure: Orders to observe Kaelin remain optional. Do not invent a specific doctrine, ultimatum or defection.
   - id: loyal-independent-judgment
     title: Independent judgment within continuing duty
-    delta: >-
-      Through observation, shared danger and her report to the Accord,
-      Nysera becomes more willing to distinguish observed facts from
-      unresolved risk. She reports honestly, continues to weigh the
-      evidence for herself, and helps the group when their objectives
-      serve her chosen duty to protect others.
-    before: Her assignment and risk assessment largely define her relationship with the group.
-    after: >-
-      Continues to serve the Accord while taking ownership of her
-      own moral and practical judgments, neither blindly trusting
-      Kaelin nor condemning him for his potential alone.
-    disclosure: >-
-      Book One does not require conflict with orders, renunciation
-      of the Accord or a complete resolution of her general distrust.
-      Show her own priorities, dry observations and possible warmth
-      as well as professional severity. Long-term institutional
-      allegiance and personal relationships remain open.
+    delta: She takes responsibility for her assessment of Kaelin even when her growing attachment makes clear judgment harder.
+    before: She weighs personal evidence against professional caution.
+    after: She remains loyal to the Accord and responsible for identifying danger, including danger arising from someone she trusts.
+    disclosure: Any report should distinguish verified conduct from unresolved risk. Neither a report nor a conflict with orders is required to demonstrate the change.

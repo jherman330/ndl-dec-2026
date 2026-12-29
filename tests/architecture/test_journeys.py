@@ -14,6 +14,7 @@ from jsonschema import Draft202012Validator
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 
+from ndl.approve import prose_is_approved  # noqa: E402
 from ndl.journeys import (  # noqa: E402
     journey_errors,
     load_documents,
@@ -35,7 +36,6 @@ OTHER_SCENE = "domain/demo/book1/scenes/later"
 OTHER_BEATS = "domain/demo/book1/beats/later"
 BIO = "domain/demo/world/bios/hero"
 CHILDHOOD = "domain/anvernish/book1/scenes/130-childhood"
-CHILDHOOD_HASH = "495a042f160af5fad940fec66287d88b11123c639fa003fbfb769b9ea640e6e2"
 BASELINE_VALIDATE: list[str] = []
 
 
@@ -574,7 +574,10 @@ def test_delta_requires_milestone_and_texture_may_use_track() -> None:
 
 
 def test_live_pilot_projection_and_legacy_arcs() -> None:
+    assert prose_is_approved(CHILDHOOD, root=ROOT)
+    childhood_before = scene_prose_hash(CHILDHOOD, root=ROOT)
     projection = project_journeys("domain/anvernish/book1/work", root=ROOT)
+    assert projection["diagnostics"] == []
     plan_ids = [row["plan_id"] for row in projection["plan"]]
     assert "act1-panther" in plan_ids
     assert "act3-meeting" in plan_ids
@@ -582,7 +585,7 @@ def test_live_pilot_projection_and_legacy_arcs() -> None:
     alternatives = {row["plan_id"]: row for row in projection["alternatives"]}
     assert alternatives["act3-rift"]["alternative_to"] == "act1-rift"
     panther = next(row for row in projection["plan"] if row["plan_id"] == "act1-panther")
-    assert panther["scene_id"] is None
+    assert panther["scene_id"] == "domain/anvernish/book1/scenes/190-panther-encounter"
     assert panther["journey_tags"][0]["role"] == "delta"
     assert panther["journey_tags"][0]["status"] == "proposed"
     mine = next(row for row in projection["plan"] if row["plan_id"] == "act1-mine-fight")
@@ -591,14 +594,33 @@ def test_live_pilot_projection_and_legacy_arcs() -> None:
     assert "domain/anvernish/book1/spine/kimmi-arc#vitality/first-deliberate-weave" in unmapped
     titles = [row["title"] for row in projection["plan"]]
     assert titles.index("The panther") < titles.index("The meeting")
-    kimmi = load_document(ROOT / "domain/anvernish/book1/spine/kimmi-arc.yaml")
-    assert kimmi["scenes"][9]["title"] == "The panther"
-    assert any(track["id"] == "vitality" for track in kimmi["tracks"])
-    nysera = load_document(ROOT / "domain/anvernish/book1/spine/nysera-arc.yaml")
-    assert nysera["scenes"][4]["title"] == "The meeting"
-    kaelin = load_document(ROOT / "domain/anvernish/book1/spine/kaelin-arc.yaml")
-    assert kaelin.get("tracks")
-    assert any(track["id"] == "protection-and-responsibility" for track in kaelin["tracks"])
-    live_errors = validate_repo(ROOT)
-    assert live_errors == BASELINE_VALIDATE
-    assert scene_prose_hash(CHILDHOOD, root=ROOT) == CHILDHOOD_HASH
+    assert scene_prose_hash(CHILDHOOD, root=ROOT) == childhood_before
+
+
+def test_book_one_journey_milestones_are_independent_of_scene_positions() -> None:
+    tracks = {}
+    for name in ("kaelin", "kimmi", "sylvan", "nysera"):
+        arc = load_document(ROOT / f"domain/anvernish/book1/spine/{name}-arc.yaml")
+        Draft202012Validator(load_schema("arc.schema.json")).validate(arc)
+        tracks[name] = {track["id"]: track for track in arc["tracks"]}
+
+    def ids(name: str, track: str) -> list[str]:
+        return [m["id"] for m in tracks[name][track]["milestones"]]
+
+    assert tracks["kaelin"]["multi-weaver-identity"]["kind"] == "internal"
+    assert tracks["kaelin"]["magical-mastery"]["kind"] == "capability"
+    assert "self-acceptance" in ids("kaelin", "multi-weaver-identity")
+    assert "stonehollow-becomes-personal" in ids("kaelin", "protection-and-responsibility")
+    assert "grieving-as-captain" in ids("kimmi", "courage-and-maturity")
+    assert ids("kimmi", "vitality")[-1] == "staff-of-yigoryl"
+    for name in ("kaelin", "kimmi"):
+        assert "grotto-opening" in ids(name, "romantic-vulnerability")
+    sylvan = ids("sylvan", "guilt-and-forgiveness")
+    assert "shared-judgment" in sylvan
+    assert not {"aldemar-absolution", "self-forgiveness"}.intersection(sylvan)
+    trust = ids("nysera", "acknowledged-cooperation")
+    assert trust.index("cooperate-without-trust") < trust.index("trusts-kaelin")
+
+
+def test_live_repository_validation_baseline() -> None:
+    assert validate_repo(ROOT) == BASELINE_VALIDATE

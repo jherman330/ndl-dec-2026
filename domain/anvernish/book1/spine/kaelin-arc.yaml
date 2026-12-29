@@ -3,98 +3,73 @@ type: arc
 work: domain/anvernish/book1/work
 title: Kaelin
 status: draft
-summary: Draft for review. Kaelin's line is already well represented on the spine. This arc records the scenes named so far, from the childhood memory through the last fight. A second flashback of ordinary life with Kimmi is proposed. Aftermath is named and not yet written. A few scenes after Yigoryl are still needed. The choosing at Yigoryl's Canyon is locked and is placed after healing and the staff gift. He does multi-weave before the demon. Whether he multi-weaves in the last fight stays open. Power comes at the temple. He cannot complete the final bind alone. Internal journey from familiar duty and attachment through widening responsibility, curiosity and the limits of individual power. Proposals below are character-order movements, not fixed book positions.
+summary: >-
+  The boy who protected Kimmi has become a soldier who takes other people's
+  safety personally. Stonehollow widens his sense of duty. He must learn
+  what he owes others when he cannot guarantee their safety, what it means
+  to love Kimmi openly, and how to live as a multi-weaver. The entries
+  below describe development across the book. Placement belongs to the spine.
 scenes:
 - order: 1
-  title: The kid scene
-  happens: A childhood flashback. Kaelin is 12. Kimmi is 8. They are in a schoolhouse in a settlement in the vicinity of Highmere. Varkesh attack. He saves her. Time opens in that attack. Both families die in that attack. The classroom is not a mage school. The settlement name and exact beats wait for scenes. This is a memory, not a country they travel back to. Proposed internal movement. His early helplessness and decision to protect Kimmi are roots of his adult duty, not the sole explanation for his character.
-  learn: They have known each other since childhood. Time is already his. The attack taught him the vulnerability of ordinary people.
-  wonder: What that day cost them, and how they lived after it.
-  intent: Show the boy who saves Kimmi, and the first opening of Time.
+  title: Childhood
+  happens: At twelve, Kaelin saves eight-year-old Kimmi during the Varkesh attack that costs both children their families.
+  learn: The impulse to protect her was there when Time first opened to him.
+  wonder: How did they build a life after that day?
+  intent: Give his sense of responsibility a personal history.
 - order: 2
-  title: Ordinary life after
-  happens: Proposed. Another flashback of Kaelin and Kimmi after the childhood attack, trying to live a normal life. The community raised them. They have grown up, built lives, and found happiness since then. The shared loss is not the subject of every conversation. Exact years, place, and beats stay open. Whether this flashback is used stays open.
-  learn: They did not stay frozen in that attack. A normal life was possible, and they built one.
-  wonder: What that ordinary life looked like, and what still remains from the attack.
-  intent: Bridge the kid scene and the adult watch, if a second memory is needed.
+  title: Growing up together
+  happens: Raised in the same community, he discovers that Kimmi increasingly holds her own.
+  learn: Their friendship thrives on competition, laughter and mutual help.
+  wonder: Where does her strength leave his instinct to protect her?
+  intent: Allow his idea of protection to change as she grows.
 - order: 3
-  title: The tavern
-  happens: The watch gathers at a tavern in Highmere. Kimmi does not own it. The troops love her. She is a captain. Kaelin sits with his head down. A messenger brings trouble at Stonehollow. Creatures from the wood are hitting the settlement. Her superior says take four. She names three. The take-four talk stays inside the tavern. Proposed internal movement. He is content with chosen service and does not seek rank, fame or a larger destiny.
-  learn: This is his home, his people, and the life the ending will spend. Kimmi leads. He is already part of the job.
-  wonder: What the wood is sending toward Stonehollow, and why he sits apart.
-  intent: Start the adult assignment from the watch he already serves. Possible embedded beat. Show his quieter participation and dry humor alongside the trust of his comrades; the mission is an ordinary obligation.
+  title: Service
+  happens: He makes a life in the Watch, serving the people who raised him.
+  learn: He values the work more than recognition.
+  wonder: How far will this loyalty take him?
+  intent: Establish an adult who already cares about people beyond Kimmi.
 - order: 4
-  title: Outside the tavern
-  happens: Kimmi meets Kaelin waiting outside. He is already at the horses. She counted him without looking.
-  learn: The partnership already works. She does not have to ask him to come.
-  wonder: How far this job will take them from Highmere.
-  intent: Show the partnership already in motion before the road.
+  title: The unspoken partnership
+  happens: Kimmi counts him in the patrol before she has to ask.
+  learn: Long practice and affection let them anticipate each other.
+  wonder: What do they still hesitate to say?
+  intent: Ground the relationship in mutual competence.
 - order: 5
-  title: Travel
-  happens: Adult Kimmi and Kaelin travel toward Stonehollow with the party. The journey world-builds. Exact path from Highmere, elapsed time, and any intermediate settlement stay open. Proposed internal movement. Duty is shared with Kimmi and the watch, and their partnership is already substantial without being an established romance.
-  learn: The country between Highmere and Stonehollow is real, and the party is on the road together.
-  wonder: What waits at Stonehollow, and what the wood is doing.
-  intent: Put Kaelin on the road with the party, between the tavern and the mine. Possible embedded beat. Use an ordinary break in the journey to let them talk about home, their companions or an interest outside work. A brief exchange about what he sees when he weaves can show curiosity without exposition.
+  title: On the road
+  happens: They enjoy each other's company on the way to Stonehollow.
+  learn: He can acknowledge attraction privately while keeping it separate from duty.
+  wonder: How long will that distinction hold?
+  intent: Preserve the ease of a relationship that matters to them both.
 - order: 6
-  title: The mine fight
-  happens: They fight inside the mine at Stonehollow. The job answers the messenger's trouble.
-  learn: The watch can meet the creatures coming out of the wood. The trouble is larger than a settlement raid.
-  wonder: What drove those creatures into the mine, and what comes after the fight.
-  intent: Spend the Stonehollow job, and put the party where the panther is.
+  title: The people behind the assignment
+  happens: The Watch rescues people in the Stonehollow mine. The danger reaches beyond the rescue.
+  learn: For Kaelin, finishing the job and meeting his obligation to the people are different things.
+  wonder: How far does that obligation extend?
+  intent: Let a familiar duty acquire personal stakes.
 - order: 7
-  title: Aftermath
-  happens: After the mine fight, the aftermath. After the aftermath they go deeper into the woods. That movement is locked. The flight of life is what sends the watch into the wood. What on-page motive carries them past the finished Stonehollow job remains open. This scene is not yet written. Proposed internal movement. The rescue is finished, but the danger to people has not ended. He begins to feel that the ability to help creates responsibility beyond the immediate assignment.
-  learn: The mine fight is finished, and the road is not. Something in the wood is still moving.
-  wonder: Why they go deeper, and what they are walking toward.
-  intent: Carry Kaelin from the finished job into the wood, and into the panther. Possible embedded beat. He and Kimmi consider the next decision from different instincts, curiosity and evidence versus immediate protection of people. Both remain competent and duty-bound. Let a soldier ask what he did in the mine and let his answer acknowledge what he sees but does not yet understand.
+  title: What he cannot bear to lose
+  happens: Brenna dies. Faced with losing Kimmi too, Kaelin intervenes in Sylvan's weave.
+  learn: The prospect of losing Kimmi breaks through his habitual restraint.
+  wonder: What did he do, and what has it cost?
+  intent: Preserve uncertainty on the page about the outcome of his intervention.
 - order: 8
-  title: The panther
-  happens: A panther mortally wounds Kimmi. She does not die there. They meet Sylvan. Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves her. That awakens Kimmi's inner weave. He does not restore her with a vitality of his own. She comes back stronger and more rugged. His flaw is difficulty accepting that something cannot be understood, changed, or fixed. That refusal is part of why he will not accept her impending death. Proposed internal movement. His inability to accept an apparently final limit collides with Sylvan's judgment. Love and refusal are present before he can name or explain them.
-  learn: He can touch a weave Sylvan opened. He will not spend Kimmi's life. She comes back changed.
-  wonder: What he did to Sylvan's weave, and what Kimmi is becoming.
-  intent: Make the panther the turn from ordinary watch work into a larger power he does not yet understand. Possible embedded beat. The disagreement is urgent and sincere, not an intellectual debate during the rescue. Afterward his fear can remain apparent through his behavior even as he withdraws emotionally, without claiming Kimmi as someone he is entitled to protect against her wishes.
+  title: Letting Kimmi see him
+  happens: Their first post-panther visit to the grotto gives them room to begin opening up.
+  learn: The ease they have always shared can survive honesty about their fears.
+  wonder: Can he trust her with what he wants as readily as he trusts her with his life?
+  intent: Allow their humor and attraction to carry the change without fixing a point of commitment.
 - order: 9
-  title: After the panther
-  happens: After the panther the party travels a fair amount to the mountains. Kimmi is seen alive and already changing. Sylvan takes them because she is seeking answers to see whether Kaelin is a multi-weaver. Kaelin continues from curiosity about what he did to Sylvan's weave, attachment to Kimmi and what she is becoming, and a growing sense of responsibility. Exact path, elapsed time, and any intermediate settlement stay open. Proposed internal movement. He wants knowledge and the means to protect others, not power for status. Sylvan's caution challenges his confidence that an answer can always be found.
-  learn: He wants to understand what he did, and what Kimmi is becoming. The disturbances give him a growing obligation to help.
-  wonder: Whether he is a multi-weaver, and what the temple will show.
-  intent: Carry him from the panther toward the temple, still asking what he is. Possible embedded beat. In a quiet moment on the road ask what is possible versus what should be attempted. Let him listen, probe and sometimes disagree; Kimmi can tease him for never leaving a question alone.
+  title: A feared identity
+  happens: His search for an explanation leads him to recognize himself in a class of weavers his society fears.
+  learn: He can weigh the dangers of his gifts without accepting a verdict about his character.
+  wonder: Whom can he trust with what he knows?
+  intent: Separate the social and moral consequences of discovery from learning to weave.
 - order: 10
-  title: The temple
-  happens: The party arrives at the Sanctum of Embers. The entrance is dilapidated and overgrown. Kaelin follows a weave he has never felt. Sylvan slips off. She does not vanish by magic. Power is his second dimension. Hits land harder, then bolts. Aurex, Vael, and Solis wake there. Discovering Power confirms that he can access more than one dimension. That does not give him mastery. Proposed internal movement. Discovery is exhilarating, but access is not mastery. He has more to learn and potentially more responsibility than before.
-  learn: Power is his. He is a multi-weaver. The lizards wake. The world is larger than the watch.
-  wonder: What Power will become, what the lizards are, and why Sylvan slipped off.
-  intent: Give him his second dimension by his own sight, and wake the dragon's attention without a quest. Possible embedded beat. A later exchange with Sylvan can reveal his desire to understand and her discomfort with unchecked inquiry without giving away Aldemar's fate.
-- order: 11
-  title: The demon fight
-  happens: After the temple they travel down. They meet the demon at the Underhollow. He is still caged, only stretched and weaker. They fight and lose. He could finish them. The cage yanks him back, or it thrashes him until he is weak enough to retreat. He laughs and tears off. That is not mercy. Nhaleth needs a replacement host. Kaelin is that host, or the troublesome hero it would like to kill so it can move to him. After this fight, the demon arc has him break free fully. Proposed internal movement. Failure is a shock to his confidence that understanding or skill can solve the immediate danger. His responsibility now extends beyond people he already knows.
-  learn: What they brought is the wrong size. Kaelin is marked by the demon, whether as host or as the hero it wants dead.
-  wonder: How they can face it again, and what it wants from him.
-  intent: Break the first attempt, and make the later fight necessary. Possible embedded beat. In the aftermath let him confront uncertainty and listen to Kimmi and Sylvan, rather than instantly produce a perfect plan.
-- order: 12
-  title: Recovery in the grotto
-  happens: After the wreck they retreat to Yigoryl's Canyon to recover and heal. The grotto is a feature of that canyon. They are wrecked. Healing comes before the staff. Proposed internal movement. He has to accept help and that survival is not the same as having solved the problem.
-  learn: The first demon fight nearly ended them. This canyon is where they can recover.
-  wonder: Whether they can heal in time, and what this place will ask of them.
-  intent: Give Kaelin the recovery after the loss, in the grotto of that canyon. Possible embedded beat. Make room for gratitude, frustration and ordinary companionship without making him brooding or resentful.
-- order: 13
-  title: Yigoryl
-  happens: In that canyon, Yigoryl gives Kimmi the staff. About six feet, about forty pounds, gold inlaid, close to indestructible. Sylvan's face is horror. The staff connects with Kimmi. She knows it is special and does not yet know how. Yigoryl is sorry for the responsibility. Kimmi is built for it. The page does not say that Yigoryl is the planet's life energy. Proposed internal movement. He wants Kimmi safe but respects her independent judgment about the responsibility she accepts.
-  learn: Kimmi is given a weapon for the demon. The gift costs Yigoryl and Sylvan. Kaelin sees that burden land on her.
-  wonder: What the staff will do, and what it will cost Kimmi.
-  intent: Put the staff in the story after healing, and before the last road. Possible embedded beat. A disagreement about risk may expose the difference between caring for someone and trying to decide for them.
-- order: 14
-  title: The choosing
-  happens: Later at Yigoryl's Canyon after recovery and the staff gift, Kaelin and Kimmi choose each other. Proposed internal movement. He expresses his attachment as a choice rather than a claim over her, and accepts the vulnerability of having something to lose.
-  learn: Their longstanding trust and attraction become a chosen romantic commitment, freely made by both.
-  wonder: What this commitment will mean when they return to danger.
-  intent: Give the existing choosing scene emotional weight. Their conversation can grow from familiar humor and companionship into honesty, without jealousy, possessiveness or a prescribed confession.
-- order: 15
-  title: The final fight
-  happens: They lure the demon to the original prison at the Hollow Mountain cage. Many people beat on the demon. Kaelin notices the thread and weakly tries to bind. He cannot complete that bind alone. The mountain wakes and binds hard. Aldemar breaks free. Aldemar and Sylvan kill the demon, mainly Aldemar, with the mountain's help. They do not imprison it again. Kimmi dies only in this last battle. Aldemar brings her back as his last gesture. He gives Kaelin one nod. His death stays. Whether Kaelin multi-weaves during this fight stays open. Proposed internal movement. He acts on what he can perceive while accepting the practical limit that he cannot finish the bind alone; responsibility is not solitary omnipotence.
-  learn: His perception exceeds his ability to finish the bind. The mountain finishes what he starts. Aldemar's nod is for him.
-  wonder: What that nod means, and what responsibility now sits on him.
-  intent: End his Book One line on capability, understanding, and responsibility, still recognizably the same man. Possible embedded beat. Pay off his prior curiosity and limits through action rather than a speech. Aldemar's nod leaves open the meaning of the parallel between them.
+  title: Responsibility beyond control
+  happens: At Underhollow he recognizes that Nhaleth is still restrained and that they must retreat.
+  learn: He can choose to protect life even when he has no solution to the larger danger.
+  wonder: What can he offer Avernesh against an enemy this powerful?
+  intent: Let his judgment matter alongside the strength and judgment of others.
 tracks:
 - id: protection-and-responsibility
   title: Protection, responsibility and control
@@ -167,6 +142,15 @@ tracks:
       His quieter temperament contrasts with Kimmi's larger-than-life
       presence without implying weakness, passivity or resentment.
       Adult baseline can be demonstrated in existing scenes.
+  - id: stonehollow-becomes-personal
+    title: The obligation outlasts the assignment
+    delta: >-
+      The people hurt at Stonehollow stay on his mind even once the immediate
+      rescue is over. His questions about the disturbance now carry a debt
+      to people he has met.
+    before: His orders give him a clear task and a measure of success.
+    after: He feels responsible for understanding what still threatens these families.
+    disclosure: His concern grows from the same decency that led him to serve.
   - id: control-meets-mortality
     title: The limits of protection become real
     delta: >-
@@ -197,10 +181,43 @@ tracks:
     after: >-
       A growing ability to distinguish responsibility from the need to
       personally guarantee everyone's safety.
-    disclosure: >-
-      This is a continuing development, not a sudden abandonment of
-      curiosity or the wish to protect. The first demon defeat and
-      incomplete final bind are existing anchors; no new scenes are required.
+    disclosure: Choosing retreat at Underhollow is one expression of this change.
+  - id: wider-duty
+    title: A stake in the fate of Avernesh
+    delta: >-
+      He recognizes the same claim on him in people he has never met.
+      Extraordinary understanding brings an obligation to help even where
+      his commission ends and he cannot count on success.
+    before: He feels personally answerable to familiar people and communities.
+    after: He accepts a share of responsibility for the wider land.
+- id: multi-weaver-identity
+  title: Living with a feared identity
+  kind: internal
+  participants:
+  - domain/anvernish/world/bios/kaelin
+  milestones:
+  - id: inherited-beliefs
+    title: A danger he thought he understood
+    delta: Kaelin knows the received account of multi-weavers and the fear attached to them.
+    disclosure: Familiarity with a belief need not imply unqualified agreement.
+  - id: questions-the-account
+    title: The limits of the received history
+    delta: Evidence that the familiar account is incomplete makes him question whose judgment he has inherited.
+    after: He can entertain another account without dismissing the danger.
+  - id: recognizes-himself
+    title: The name applies to him
+    delta: He realizes that people who already trust him might judge him differently if they knew what he was.
+    disclosure: The personal impact may take longer to register than the magical discovery.
+  - id: selective-disclosure
+    title: Deciding whom to trust
+    delta: He begins weighing who needs to know and whose judgment he trusts against the consequences of being known.
+    disclosure: No fixed confidant or public declaration.
+  - id: self-acceptance
+    title: Answerable for his choices
+    delta: He accepts being a multi-weaver and takes responsibility for the risks his decisions create.
+    before: He fears that the category itself might determine what he becomes.
+    after: He can own his identity without assuming good intentions make him safe.
+    disclosure: This change requires neither new magical skill nor public acceptance.
 - id: romantic-vulnerability
   title: Attachment, restraint and choosing to live
   kind: relational
@@ -252,53 +269,29 @@ tracks:
       Tied to the panther encounter, not a requirement for an explicit
       romantic declaration during the emergency.
   - id: emotional-withdrawal
-    title: He retreats into restraint
+    title: A moment of hesitation
     delta: >-
-      After the panther, Kaelin tries to restore his emotional control by
-      becoming markedly colder and less forthcoming with Kimmi. She may
-      seek answers or closeness, but he deflects her questions rather than
-      discussing the feelings that have surfaced.
-    before: Emotional restraint has failed under the pressure of nearly losing her.
-    after: >-
-      Guarded and emotionally distant despite continuing care, trust and
-      shared obligations; his avoidance may create tension between them.
-    disclosure: >-
-      Coldness is defensive repression, not cruelty, punishment, jealousy
-      or abandonment. He remains a competent and caring partner in their
-      duties. Exact exchanges, intensity and duration are open; avoid
-      forcing him into premature emotional candor.
+      He can still tease Kimmi and enjoy being close to her. What catches
+      him short is the prospect of telling her how frightened he was.
+    after: He recognizes the cost of keeping that part of himself private.
+    disclosure: A brief hesitation suffices. Preserve warmth and everyday trust.
+  - id: grotto-opening
+    title: The first opening
+    delta: At their first grotto visit after the panther, he lets Kimmi see some of the fear behind his restraint.
+    after: He has experienced being vulnerable with her and still feeling at ease.
+    disclosure: Neither a confession nor a commitment is required here.
   - id: chooses-vulnerability
-    title: The choosing at the grotto
+    title: Willing to be known
     delta: >-
-      Kaelin comes to understand that avoiding intimacy cannot guarantee
-      that Kimmi will remain safe or that neither of them will be hurt.
-      Living fully entails the risk of hurting others and being hurt.
-      He stops treating emotional self-denial as protection and freely
-      chooses connection with Kimmi.
-    before: Love acknowledged inwardly but withheld to preserve control.
-    after: >-
-      Mutual romantic commitment, with willingness to be vulnerable
-      instead of continually repressing what he feels.
-    disclosure: >-
-      Locked choosing at Yigoryl's Canyon, after recovery and the staff
-      gift. It is mutual and earned through their history. No prescribed
-      confession, dialogue or physical sequence is required.
+      Self-denial cannot keep either of them safe. He becomes willing to
+      acknowledge his love and risk a future they choose together.
+    after: He can tell her what he wants and leave her free to answer.
+    disclosure: The form and timing of mutual commitment remain open for spine integration.
   - id: accepts-the-risk-of-living
-    title: A life worth living despite uncertainty
-    delta: >-
-      Their new connection allows him to live more honestly and accept
-      uncertainty rather than attempting to eliminate every emotional
-      risk. The danger ahead, including Kimmi's death in the final battle,
-      makes the stakes of that choice real without invalidating it.
-    before: Has chosen intimacy despite years of restraint.
-    after: >-
-      More emotionally open while still recognizably reserved, curious,
-      duty-bound and protective.
-    disclosure: >-
-      The grotto is the major emotional resolution; later moments may
-      reinforce it without inventing a new conflict or a personality
-      reversal. The final battle retains Kimmi's agency and Aldemar's
-      one-off restoration. No post-battle emotional reaction is prescribed.
+    title: Loving someone who takes risks
+    delta: His desire to keep Kimmi safe leaves more room for respect for the risks she chooses for herself.
+    after: Love and respect for her judgment can coexist with fear of losing her.
+    disclosure: This can develop alongside their growing openness, without a separate scene.
 - id: magical-mastery
   title: Weave-sight, Time, Power and multi-weaving
   kind: capability
@@ -523,25 +516,8 @@ tracks:
       advanced Power applications remain open. Timing is not confirmed
       manipulation of time itself. Multi-weaving remains demanding and
       does not equal Aldemar's mastery.
-  - id: ancient-binding-attempt
-    title: Perceiving and attempting the ancient binding
-    delta: >-
-      At the final confrontation, Kaelin recognizes a thread or
-      structural feature of the original prison binding and reaches
-      for it. He attempts a weak bind, beyond his capacity to complete
-      unaided. Oruun wakes and binds the demon with vastly greater force.
-    before: >-
-      Emerging multi-weaver with broad perception, limited experience
-      and incomplete understanding of complex ancient magic.
-    after: >-
-      Has demonstrated the ability to perceive and act on a structure
-      far beyond his mastery, but cannot finish the binding himself.
-    disclosure: >-
-      Locked final battle anchor. Do not assign Fortune, Continuity
-      or any other unconfirmed dimensional mechanism to the binding.
-      Whether he multi-weaves during the final battle remains open.
-      Aldemar and Sylvan defeat the demon, principally Aldemar with the
-      mountain's help. Kaelin has not reached Aldemar's level or
-      surpassed Sylvan's centuries of single-dimension mastery.
-      Aldemar's earlier demonstration and final emergence establish
-      a ceiling and leave readers wondering what Kaelin may become.
+  - id: recognizes-restraint
+    title: Recognizes the continuing restraint
+    delta: At Underhollow Kaelin perceives how much of the binding still holds despite Nhaleth's overwhelming strength.
+    after: He understands why they must retreat. The construction of the binding remains beyond him.
+    disclosure: A use of existing perception. No binding attempt or new dimension is implied.
