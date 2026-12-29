@@ -89,3 +89,12 @@ Targeted review of eight principal bios; remaining profiles not yet reviewed. No
 | BIO-05 | nhaleth.md first fight at Underhollow, cage yanks/thrashes it back; last fight at original prison | Reconcile first encounter location and mechanism with V2 cage confrontation and Oruun-assisted retreat; recommend keep exact staging open, no mercy, demon restrained, actual escape author-only, final destruction deferred. | Pending |
 
 Additional confirmed issues queued: Aldemar final act, Oruun final bind, Yigoryl exceptional communication, Sylvan reengagement, Nysera early investigative role and trust/power limits. Lizard bio already reconciled. Counts: 5 presented, 0 approved, 0 applied; remaining findings not yet enumerated.
+
+### Batch 1 author decisions — 2026-12-29
+- BIO-01 approved as recommended; defer final victory/bind/resurrection, no required weak bind in Book One.
+- BIO-02 approved as recommended; Stonehollow responsibility accumulates with existing motives.
+- BIO-03 approved with correction: remove scene timing from both bios; retain relationship characterization. Spine requirement: first grotto visit after panther, where they open to each other. Do not infer exact confession/intimacy beats.
+- BIO-04 approved as recommended; receipt only at ending, future staff development preserved.
+- BIO-05 approved with scope correction: staging belongs in spine, not bio. Demon is in deteriorating cage; party fights, Kaelin notices it is still bound and retreats. Oruun collapsing entrance is proposed by author as a question; recommend physical entrance collapse on Sylvan's appeal, not repair of magical binding; exact staging pending confirmation. Preserve no mercy and reader uncertainty.
+- Authoring rule: bios own enduring character truth, not scene sequencing; route scene timing and battle choreography to R06, book-specific progression to journeys. Preserve deferred material separately.
+Counts: 5 decisions received, 4 approved and 1 approved with staging detail pending confirmation; implementation pending.
