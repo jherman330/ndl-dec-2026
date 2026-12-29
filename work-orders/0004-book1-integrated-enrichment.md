@@ -8,7 +8,7 @@ Status: pending inventory verification. Autonomous enrichment below is paused un
 
 | Pass | Scope | Status |
 |---|---|---|
-| R00 | Repository inventory; verify prior world canon reconciliation and application | Pending |
+| R00 | Repository inventory; verify prior world canon reconciliation and application | Complete (inventory-level) |
 | R01 | Character bios: Kaelin, Kimmi, Sylvan, Nysera, Aldemar, Nhaleth, Aurex/Vael/Solis, Yigoryl, Oruun, supporting cast | Pending |
 | R02 | Emotional, identity, responsibility and relationship journeys | Pending |
 | R03 | Power journeys and Book One capability ceilings | Pending |
@@ -18,7 +18,7 @@ Status: pending inventory verification. Autonomous enrichment below is paused un
 | R07 | Cross-artifact verification: scene cards, beats, prose, world-state snapshots, tags, heatmaps, visualizations, schemas, tooling, instructions and roadmap | Pending |
 
 ### Execution checklist
-- [ ] R00 Inventory actual paths and dependencies; verify prior world decisions against current files; report exceptions only.
+- [x] R00 Inventory actual paths and dependencies; verify prior world decisions against current files; report exceptions only.
 - [ ] R01 Reconcile bios against latest canon and scope; preserve lifetime facts.
 - [ ] R02 Reconcile emotional/relationship/identity/responsibility milestones and destinations.
 - [ ] R03 Reconcile power milestones, demonstrations and end-of-book ceilings; staff received, not mastered.
@@ -36,7 +36,7 @@ For each pass, inspect actual files before presenting findings. Use stable findi
 |---|---|---|---|---|---|
 | — | — | Inventory not yet performed | — | Pending | — |
 
-Next executable task: R00 repository inventory, then R01 bios. No creative changes approved by this checklist alone.
+Next executable task: R01 bios, first HITL batch. No creative changes approved by this checklist alone.
 
 ## Subsequent autonomous integration (blocked on Phase 0)
 
@@ -58,3 +58,21 @@ Next executable task: R00 repository inventory, then R01 bios. No creative chang
 - [ ] 16 Promote only after approval.
 
 Acceptance: preserve locked ending, no confirmed escape to reader, no new canon without review, distinguish demonstration from advancement, keep candidate separate from authoritative spine, minimize word growth. No prose regeneration. Record evidence and outstanding decisions here.
+
+## R00 inventory checkpoint — 2026-12-29
+
+Verified recursive tree (not truncated): 46 world Markdown files including 27 bios/creature profiles; six arc YAMLs; four original act YAMLs; original spine, V2 candidate, seed, brief; 14 current scene cards; book work definition, initial and scene worldstates, context selections, approvals, questions, heatmaps, schemas and journey tooling. Historical records excluded from mutation.
+
+Prior canon verification: docs/reconciliation/anvernish-ledger.md records 55 implemented canon dispositions and independent semantic QA, with ten downstream R09 dispositions deferred. GitHub compare canon-reconciliation...main reports main 11 commits ahead, zero behind; prior canon branch is incorporated. Do not repeat world creative reconciliation. Prior QA was not exhaustive raw archive or runtime retrieval validation.
+
+Carry forward the ten original R09 decisions by ID from the old ledger into R07, including catalog/context registration, raw-log precedence, opening worldstate stale entries, scene 135 integration, Stonehollow logistics, and temporal retrieval checks. Preserve existing panther scene and historical approvals. New scope reconciliation remains separate.
+
+Confirmed exceptions to route:
+- R01: dragon manifestations bio is already updated; candidate point 57 still uses guardian terminology (route R06). Other bios require individual review.
+- R04: Nhaleth and Aldemar arc files retain full escape disclosure, ravaging, liberation and final destruction/sacrifice as Book One events; defer rather than delete.
+- R02/R06: Nysera arc assumes later introduction and distrust endpoint; reconcile with new direction.
+- R06: work.yaml lacks explicit new ending and points to legacy authority summaries; reconcile references and scope. Original four acts remain alongside five-act candidate.
+- R06: candidate point 29 labels encounter Dreadstalker, whereas prior canon QA explicitly distinguishes Giant Panther from unapproved Dreadstalker proposal; correct in candidate after review.
+- R07: prior ledger documents ten downstream dispositions not yet applied; verify current status before edits.
+
+R00 inventory complete at artifact-family level; individual semantic reviews remain R01–R08. No new creative decisions or canon edits. Next: R01 bios, first HITL batch.
