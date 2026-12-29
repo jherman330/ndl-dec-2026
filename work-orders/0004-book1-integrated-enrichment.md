@@ -248,8 +248,22 @@ Audit author truth, individual knowledge, reader evidence and inference separate
 - KNOW-04. Sylvan speaks from sincere belief. Protect Aldemar’s survival across all viewpoints.
 - KNOW-05. Escape is author truth. Preserve strong reader suspicion and distinct character limits through the gift. Neither Sylvan nor Yigoryl automatically knows the full cause.
 
-## R06 initial comparison
+## R06 integrated spine — SPN-01 through SPN-05 approved
 
-Keep work.yaml as the book record and spine-v2.md as a candidate. Reconcile the old 16 points and four acts with the approved ending. Act 3 discloses the host motive and escape. Act 4 carries deferred events. V2 point 69 and the route need separate treatment of Underhollow and the original prison. Preserve the existing opening, scene 135 and the historical rift without duplication.
+The working spine and five draft acts now use V2’s structure. Keep the original V2 candidate for comparison. The pre-integration plans at 5272046 preserve superseded alternatives including the interior viewpoint, dispatch, ravaging, staff bite, cliff and later battle. No volume is assigned to deferred events. Keep the original prison distinct from Underhollow. R04 and R05 govern disclosure.
 
-Pending structural review covers the five-act framework, Panther pacing, two Verdant Hollow visits, Timberfall and Nysera’s independent investigation. No new placements approved.
+- SPN-01. Working boundaries, titles, scene counts and lengths remain flexible. Keep historical plan IDs stable across act moves. Act II provisionally starts at scene 150. Only the act links change on cards 150 through 190. The alternative rift row represents the same interlude.
+- SPN-02. Keep the opening intact. Brenna helps Renn and holds the crawler while Kaelin times his defense to her spear. The exhausted soldiers’ exchanges and watch arrangements make them individuals. The protagonists’ shared memories, practiced trust and concern already support the Panther’s emotional stakes. No additional scene or 37,000-word target.
+- SPN-03. This supersedes the December geography placing the waterfall grotto inside Verdant Hollow. Preserve Sylvan’s residence in the Hollow. Personal recovery and emotional opening at the grotto precede the first visit to Yigoryl. Return after defeat. Only the ending grants the staff and connection. No prescribed love scene or fixed travel distances.
+- SPN-04. Timberfall is an established logging community on the outer Elderwood with Stonehollow trade. Verify travel and a distinct contribution before committing page space. No invented crisis.
+- SPN-05. Nysera’s Accord investigation develops her evidence and judgment before convergence. The assignment, introduction, possible rescue and timing remain open.
+
+R07 must review downstream scene references and the held selections. Current 135 and 140 selections retain the road and Stonehollow sources at integrated points 7 and 10. Preserve historical selections and approval provenance.
+
+### Next author review, pending
+
+- SPN-06 Give the Sanctum enough space for discovery and changed choices without a fixed length or mandatory tour.
+- SPN-07 Give Kimmi an independent line of inquiry and agency alongside Kaelin’s archive work.
+- SPN-08 Let historical testimony and records complicate inherited beliefs. Keep the original binding distinct from what Sylvan believes about Aldemar.
+- SPN-09 Integrate Power and Time through experimentation. Preserve separate recognition, naming and consequences. Keep the three manifestations independent of any test or guardian duty.
+- SPN-10 Establish credible evidence and a limited objective for entering Underhollow. Keep the exact route, means and stakes for later development.

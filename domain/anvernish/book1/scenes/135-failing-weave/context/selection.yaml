@@ -1,4 +1,4 @@
-input_hash: 6b121cf0c48b04332f4502515805abfcfe04e462752a1ab19c2617e93d28cf66
+input_hash: 23221897eca43924d67ce7491e96dded95f32abb5184844fd1995b8975ee510d
 inventory_includes:
 - domain/anvernish/world/bios/monsters/nhaleth
 - domain/anvernish/world/bios/aldemar
@@ -190,7 +190,7 @@ selected:
   section_id: point-5
   rationale: Childhood is the preceding book point.
 - source_id: domain/anvernish/book1/spine
-  section_id: point-6
+  section_id: point-7
   rationale: The next movement returns to the road. The party does not witness this event.
 projection:
 - kind: character
@@ -220,7 +220,7 @@ projection:
   - source_id: domain/anvernish/book1/spine
     section_id: point-5
   - source_id: domain/anvernish/book1/spine
-    section_id: point-6
+    section_id: point-7
 - kind: location
   text: The original cage occupies a vast cavern. Ancient pillars anchor a moving, multicolored containment weave. The precise site is open. Underhollow is a separate lower emergence cave. Oruun helped bind Nhaleth centuries ago. Keep the mountain consciousness, place names, host and source of repair hidden. The descent from barren woodland through stone does not establish a cause for the disturbance.
   sources:
@@ -280,7 +280,7 @@ projection:
   - source_id: domain/anvernish/book1/spine
     section_id: point-5
   - source_id: domain/anvernish/book1/spine
-    section_id: point-6
+    section_id: point-7
 - kind: condition
   text: The demon remains caged. The cage is failing and has not failed.
   sources:

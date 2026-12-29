@@ -1,4 +1,4 @@
-input_hash: b4766a4944441fb200f461f5a6b8b5a4f010c45ac561feb04d39c26f4b872f02
+input_hash: 9cf659c5aeb228170514615b37505209e2f9319c4c7098ec1ca2f207589db5a6
 inventory_includes: []
 requested_sources: []
 selected:
@@ -519,7 +519,7 @@ selected:
   section_id: point-5
   rationale: Childhood is a memory. This scene hooks into that existing flashback and does not narrate it.
 - source_id: domain/anvernish/book1/spine
-  section_id: point-6
+  section_id: point-7
   rationale: Road point. Journey world-builds. Exact path stays open.
 - source_id: domain/anvernish/book1/questions/what-has-driven-the-creatures-toward-stonehollow
   section_id: question
@@ -660,7 +660,7 @@ projection:
   text: This scene puts the five on the road from Highmere toward Stonehollow. It world-builds through compressed but inhabited travel. It establishes Garrick, Brenna, and Torven as distinct people, shows Kimmi as a field commander, and lets Kaelin exercise independent judgment. Familiarity and humor are allowed. The assignment remains serious. The party is traveling to investigate incomplete reports from Stonehollow and the mining outpost. Early travel carries unease. Tracks, then the woman's incomplete account, then a broken hedge and coarse hair, progressively escalate concern. The woman from Stonehollow raises genuine human concern without establishing a known immediate emergency. They do not yet know that people are missing or that children are trapped. Ordinary Life has already shown Kimmi's extraordinary strength. This scene must not restage that strength. Do not reopen a shield-strap problem. Adult attraction exists between Kimmi and Kaelin and should be subtly perceptible through their ordinary familiarity. Kaelin keeps that attraction compartmentalized. Their partnership remains easy. During a necessary rest, an understated moment of ordinary familiarity hooks into the existing youth flashback. Preserve the closing apple passage. The childhood memory has already been read. Do not narrate the youth events here. Do not regenerate or rewrite the childhood or youth prose.
   sources:
   - source_id: domain/anvernish/book1/spine
-    section_id: point-6
+    section_id: point-7
   - source_id: domain/anvernish/book1/questions/what-will-the-soldiers-find-when-they-arrive
     section_id: question
 - kind: constraint
@@ -673,7 +673,7 @@ projection:
   - source_id: domain/anvernish/world/geography
     section_id: 20-open
   - source_id: domain/anvernish/book1/spine
-    section_id: point-7
+    section_id: point-10
 unresolved_questions:
 - Exact path from Highmere to Stonehollow, elapsed time, and any intermediate settlement stay open.
 - Distances beyond standing approximate times stay open.

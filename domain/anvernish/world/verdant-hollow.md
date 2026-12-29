@@ -1,5 +1,5 @@
 # Verdant Hollow
-Author-approved 27 December 2026. Verdant Hollow is the encompassing sanctuary containing Yigoryl, Sylvan's residence and grotto. The older canyon name is not an independent destination; its possible local usage and exact routes remain open.
+The sanctuary design was approved 27 December 2026. SPN-03 revises the geography. Verdant Hollow contains Yigoryl and Sylvan's residence, deeper in Elderwood than the separate waterfall grotto. The older canyon name is not an independent destination; its possible local usage and exact routes remain open.
 
 ## Geography
 Mountain-enclosed basin approximately 30–40 miles in diameter, surrounded by towering peaks and forested ridges. Ancient forests, expansive meadows, crystal-clear rivers, waterfalls, lakes and abundant wildlife. Elevated terraces, wooded hills, deep ravines and cliffs overlook spectacular wilderness. Mountains provide natural protection. At its heart stands Yigoryl.
@@ -19,8 +19,8 @@ Yigoryl's presence makes sanctuary profoundly resistant to hostile supernatural 
 ## Personality and communication
 Yigoryl's relationship with Sylvan developed over centuries. Sylvan understands impressions, emotions, subtle movements and changes in surrounding life. Direct telepathic speech is exceptional. See [Yigoryl](bios/yigoryl.md). Yigoryl sometimes corrects Sylvan, expresses displeasure or teases her. Ancient personality without conventional talking-tree dialogue.
 
-## Grotto
-Within Verdant Hollow, crystal-clear river emerges from deep within surrounding mountain, passes through ancient rock and cascades over cliffs. Behind and beneath waterfalls are secluded pools, smooth stone ledges, flowering vegetation and naturally heated springs. Sunlight through falling water casts shifting patterns on stone. At night stars visible through canopy openings, luminous moss and tiny creatures give faint light. Some pools cool, others comfortably warm, steam rising into evening air. Intended setting for Kimmi and Kaelin's quiet intimate scene; exact choreography and placement remain open.
+## Waterfall grotto outside the sanctuary
+Elsewhere in Elderwood, a crystal-clear river emerges from deep within surrounding mountain, passes through ancient rock and cascades over cliffs. Behind and beneath waterfalls are secluded pools, smooth stone ledges, flowering vegetation and naturally heated springs. Sunlight through falling water casts shifting patterns on stone. At night stars visible through canopy openings, luminous moss and tiny creatures give faint light. Some pools cool, others comfortably warm, steam rising into evening air. Intended setting for Kimmi and Kaelin's quiet intimate scene; exact choreography and placement remain open.
 
 ## Literary intent
 Nature at its most magnificent: a place of beauty, abundance, tranquility and wonder that shows what is worth protecting through experience rather than exposition. Contrast with natural cruelty and Nhaleth's corruption. No mandatory new scenes, powers or prose changes.

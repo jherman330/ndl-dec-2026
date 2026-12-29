@@ -50,7 +50,7 @@ Dens grow, relocate, compete and sometimes unite. Sylvan knows more of their dis
 - Alderflow: northern forest river carrying rain and spring water toward settled lowlands; exact relationship to Silverrun open pending map reconciliation.
 - Sablewater: slow dark-water river through the southern marshes, colored by decaying vegetation rather than corruption.
 - Skyveil Falls: approximately 800-foot total descent in several tiers through southern mountain forest; mist nourishes ferns and moss.
-- Warmglass Basin: mineral hot springs, steaming pools and frost-sheltered flowering trees; some pools dangerously hot. Separate from Verdant Hollow and its grotto.
+- Warmglass Basin: mineral hot springs, steaming pools and frost-sheltered flowering trees; some pools dangerously hot. Separate from both Verdant Hollow and the waterfall grotto.
 - Reedmere Marsh: extensive islands, channels, seasonal floods and lizardfolk settlements.
 - Thousand-Ring Grove: ancient interior grove with many trees exceeding a millennium in age; no automatic sentience or sacred artifact.
 - Lantern Bloom: seasonal emergence of vast numbers of tiny luminous fairies across moist woodland, a natural reproductive gathering, not a prophecy.
@@ -96,4 +96,4 @@ Exact populations, language, lifespans and wider political relationships open.
 These sites establish historical layers without requiring hidden artifacts, demon connections or plot visits.
 
 ## Verdant Hollow
-The vast mountain-enclosed sanctuary surrounding Yigoryl, approximately 30–40 miles in diameter, containing Sylvan's elevated garden and residence, ancient terraces and the waterfall grotto. See `domain/anvernish/world/verdant-hollow.md` for the approved design, which supersedes the former small-clearing concept. Exact map placement remains open.
+The vast mountain-enclosed sanctuary surrounding Yigoryl, approximately 30–40 miles in diameter, containing Sylvan's elevated garden and residence and ancient terraces. See `domain/anvernish/world/verdant-hollow.md` for the approved design, which supersedes the former small-clearing concept. Exact map placement remains open.

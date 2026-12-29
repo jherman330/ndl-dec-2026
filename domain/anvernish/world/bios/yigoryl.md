@@ -19,11 +19,11 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 ### Already decided, listed so the raw notes can be closed
 
-1. **Name and place.** Yigoryl stands at the heart of Verdant Hollow, the sanctuary containing Sylvan's home and grotto.
+1. **Name and place.** Yigoryl stands at the heart of Verdant Hollow, the sanctuary containing Sylvan's home.
 
 2. **Life.** Yigoryl is the heart of planetary life, and its life energy to a degree; that truth is not told. Sanctuary protection is resistance to hostile supernatural corruption, not absolute exclusion of evil.
 
-3. **Grotto.** A feature within Verdant Hollow with waterfalls and pools; see sanctuary profile.
+3. **Grotto.** A separate refuge in Elderwood outside Verdant Hollow.
 
 4. **Sylvan.** Her caretaker and companion over centuries, affectionate, familiar and reverent. Apostle is not a word the book tells.
 
@@ -61,9 +61,9 @@ Yigoryl is an old power. She is not human, and she is not Sylvan.
 
 ## 2. Place
 
-She stands at the heart of Verdant Hollow. Sylvan's residence and the grotto are within the same sanctuary; exact map routes remain open.
+She stands at the heart of Verdant Hollow. Sylvan's residence is in the sanctuary. The waterfall grotto lies outside it in Elderwood. Exact routes remain open.
 
-The sanctuary contains waterfalls, pools and grotto and resists hostile supernatural corruption, but is not impregnable.
+The sanctuary contains waterfalls and pools and resists hostile supernatural corruption, but is not impregnable.
 
 ## 3. History
 
@@ -110,7 +110,7 @@ Her true nature and origins stay largely unknown.
 - The name is Yigoryl.
 - She is the mythic tree of all life, the heart of life on the planet, and the planet's life energy to a degree. That last fact is not told.
 - Yigoryl is Nature. Kimmi is Vitality.
-- She stands in Verdant Hollow, which also contains Sylvan's home and grotto.
+- She stands in Verdant Hollow, which also contains Sylvan's home.
 - Sylvan is her caretaker and reveres her.
 - Direct telepathic speech is exceptional. The staff has its own bond with Kimmi.
 - Verdant Hollow is a retreat to heal.

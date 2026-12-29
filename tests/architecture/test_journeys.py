@@ -592,8 +592,7 @@ def test_live_pilot_projection_and_legacy_arcs() -> None:
     assert any(tag["role"] == "reinforce" and tag["is_delta"] is False for tag in mine["journey_tags"])
     unmapped = {item["ref"] for item in projection["unmapped_milestones"]}
     assert "domain/anvernish/book1/spine/kimmi-arc#vitality/first-deliberate-weave" in unmapped
-    titles = [row["title"] for row in projection["plan"]]
-    assert titles.index("The panther") < titles.index("The meeting")
+    assert plan_ids.index("act1-panther") < plan_ids.index("act3-meeting")
     assert scene_prose_hash(CHILDHOOD, root=ROOT) == childhood_before
 
 

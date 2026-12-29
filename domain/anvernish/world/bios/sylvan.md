@@ -68,7 +68,7 @@ She is nothing like the dragon or the demon lord.
 
 ## 2. Place
 
-She belongs to the Elderwood, the Verdant Hollow, Yigoryl, and the old prison country. She is Yigoryl's caretaker. Yigoryl stands at the heart of Verdant Hollow, the vast sanctuary containing Sylvan's home and grotto. The tree is the heart of life on the planet.
+She belongs to the Elderwood, the Verdant Hollow, Yigoryl, and the old prison country. She is Yigoryl's caretaker. Yigoryl stands at the heart of Verdant Hollow, the vast sanctuary containing Sylvan's home. The tree is the heart of life on the planet.
 
 Her chosen environment is nature. She can appreciate architecture, craftsmanship, books, food, and human ingenuity without wanting to live in a city. Her home holds centuries of journals, maps, observations, specimens, handwritten books, and records of magical phenomena.
 

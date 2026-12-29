@@ -30,7 +30,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 ### Needs more attention
 
 4. **The mage school.** The Sanctum of Embers was the historical multi-weaving school; its multi-weaving instruction was lost. Highmere's Hall of Threads teaches single-dimensional weaving. The childhood classroom is neither institution.
-5. **The sanctuary.** Verdant Hollow encompasses Yigoryl, Sylvan's home and the grotto. See `verdant-hollow.md`. The older canyon label is not a separate destination.
+5. **The sanctuary.** Verdant Hollow lies deeper in Elderwood than the separate waterfall grotto. It contains Yigoryl and Sylvan's home. See `verdant-hollow.md`. The older canyon label is not a separate destination.
 6. **Underhollow.** The lower emergence cave on the Hollow Mountain is distinct from the original cage. See [decision 0047](../../../docs/decisions/0047-underhollow.md).
 7. **The cage.** Ancient stone pillars anchor a moving multicolored containment weave in a vast cavern. Its precise location remains open. See §14.
 8. **The childhood place.** Locked 22 December 2026. The childhood scene takes precedent. The attack happens in a schoolhouse in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults. The childhood scene is a memory, not a country traveled back to in this book. Kimmi is 8. Kaelin is 12. Varkesh attack. The settlement name and the exact beats wait for scenes.
@@ -43,7 +43,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 15. **Book One destinations.** Highmere, Stonehollow, Elderwood, the Sanctum, Underhollow and Verdant Hollow appear in the route planning. The confrontation at Underhollow requires no journey to the original cage. Exact paths remain open.
 16. **Opening places.** Locked 21 December 2026. Ordinary life takes place in the agricultural outskirts of Highmere. Kimmi then returns from patrol. The opening tavern is the watch tavern in Highmere. Kimmi does not own it.
 17. The Giant Panther is the natural predator that fled the Elderwood; Dreadstalker is a distinct future creature proposal. See `elderwood.md` for active ecology.
-18. **The grotto.** Within Verdant Hollow; see its profile.
+18. **The grotto.** A separate refuge in Elderwood outside Verdant Hollow.
 19. After the panther the party travels a fair amount to the Sanctum of Embers. The exact path stays open until scenes. The settlement roads remain available infrastructure.
 
 ## 1. Overview
@@ -71,7 +71,7 @@ Current place index, including reconciled approved regional profiles. The Sanctu
 | Royal castle | Crownspire | Castle in Highmere |
 | Weaving schools | Sanctum of Embers (historical); Hall of Threads (current) | Lost multi-weaving curriculum; current single-dimensional instruction |
 | Principal forest | the Elderwood | Life flees out of it |
-| Sanctuary | Verdant Hollow | Mountain-enclosed basin containing Sylvan's home, Yigoryl and grotto |
+| Sanctuary | Verdant Hollow | Mountain-enclosed basin containing Sylvan's home and Yigoryl |
 | The tree | Yigoryl | At heart of Verdant Hollow |
 | Mining settlement | Stonehollow | Fortified community (~1,800–2,500); Watch presence and mine |
 | Sea | the Frostmere Sea | North |
@@ -138,7 +138,7 @@ Proposed woodland creatures are catalogued in `domain/anvernish/world/woodland-c
 
 ## 7. The Verdant Hollow
 
-Verdant Hollow is the vast mountain-enclosed sanctuary containing Sylvan's residence, Yigoryl and the grotto. Her research collection is detailed in `bios/sylvan.md`; see `verdant-hollow.md`.
+Verdant Hollow is the vast mountain-enclosed sanctuary containing Sylvan's residence and Yigoryl. Her research collection is detailed in `bios/sylvan.md`; see `verdant-hollow.md`.
 
 She is not always there. She travels.
 
@@ -156,7 +156,7 @@ Yigoryl stands at the heart of Verdant Hollow. The sanctuary is not a convention
 
 The sanctuary resists hostile supernatural corruption but is not impregnable; ordinary life and death continue. See `verdant-hollow.md`.
 
-The grotto is a feature within Verdant Hollow, not an independent destination.
+The waterfall grotto is a secluded refuge in Elderwood. Verdant Hollow lies farther into the forest.
 
 The staff comes from Yigoryl's heart. After the wreck they retreat here to heal. That gift happens after the wreck, later than the temple.
 

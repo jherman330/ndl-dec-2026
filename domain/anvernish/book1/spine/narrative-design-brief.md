@@ -69,3 +69,14 @@ When expanding the draft spine, use the central question to look for consequenti
 Write an exciting fantasy adventure first: memorable characters, extraordinary magic, compelling action, a world worth exploring and a relationship worth caring about. The central narrative should arise from their experiences and choices. Do not turn it into a lecture, invent conflicts merely to satisfy a theme, or impose new scene beats or dialogue from this brief. It is author-facing design guidance for future planning and assessment.
 
 Source of locked central direction: [Author decisions](../../raw/decisions.md), 27 December 2026. See also [the working spine](spine.yaml) and [Nhaleth's bio](../../world/bios/monsters/nhaleth.md).
+
+## Integrated spine working foundation — SPN-01 through SPN-03
+
+Use V2's five movements. Titles, boundaries and lengths remain flexible. The five act files carry provisional placements. Preserve stable plan IDs when a row moves between acts. Individual V2 proposals still require reconciliation.
+
+1. The Kingdom of Valdren. Preserve the canonical opening, the protagonists’ familiarity and the reader-only glimpse of the lattice.
+2. The Northern Frontier. Follow the Watch through Stonehollow to the Panther. The rescue shows Brenna supporting Renn and holding the crawler while Kaelin trusts her spear. The aftermath gives Garrick, Torven and Brenna distinct rhythms away from combat. The existing sequence earns the loss without a word-count delay. Add material only for a specific unmet need.
+3. The Ancient World. After the Panther, Sylvan leads the party to the secluded waterfall grotto in Elderwood for safety and healing. Allow grief for Brenna and Sylvan’s growing attachment. Kaelin and Kimmi open up here. A love scene remains optional. They subsequently travel farther into Elderwood to Verdant Hollow, where familiarity with Yigoryl and Sylvan’s relationship with the ancient tree can grow through wonder.
+   Nysera independently investigates the developing threat before convergence. Her initial assignment and the timing of her introduction remain open. Timberfall is a candidate only if travel and narrative purpose support the detour.
+4. The Sanctum of Embers. The Sanctum lies in the Ashen Peaks. Preserve genuine but incomplete integration of Time and Power before Underhollow.
+5. The Cage and the Burden. Underhollow is distinct from the original prison. Preserve withdrawal with Oruun’s help, return to Verdant Hollow, the shudder and Yigoryl’s reaction. End with the staff gift and connection. Escape remains unconfirmed for readers.

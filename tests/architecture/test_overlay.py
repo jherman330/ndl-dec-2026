@@ -22,7 +22,6 @@ from test_journeys import (  # noqa: E402
     ARC,
     BEATS,
     CHILDHOOD,
-    CHILDHOOD_HASH,
     SCENE,
     WORK,
     _base_repo,
@@ -221,14 +220,22 @@ def test_filters_are_encoded_in_overlay_data() -> None:
 
 
 def test_live_book_overlay_uses_current_projection() -> None:
+    childhood_before = scene_prose_hash(CHILDHOOD, root=ROOT)
     projection = project_journeys(LIVE_WORK, root=ROOT)
     model = overlay_model(LIVE_WORK, root=ROOT)
-    assert model["counts"]["primary_plan_rows"] == len(projection["plan"]) == 39
+    assert model["counts"]["primary_plan_rows"] == len(projection["plan"]) == 30
     assert model["counts"]["alternatives"] == 1
-    assert model["counts"]["tracks"] == 15
+    assert model["counts"]["tracks"] == 18
     assert model["counts"]["unmapped_milestones"] == len(projection["unmapped_milestones"])
     assert "act3-rift" not in {column["plan_id"] for column in model["columns"]}
-    assert {column["act_order"] for column in model["columns"]} == {1, 2, 3, 4}
+    assert {column["act_order"] for column in model["columns"]} == {1, 2, 3, 4, 5}
+    ids = [row["plan_id"] for row in projection["plan"]]
+    route = ["act1-panther", "act2-after-the-panther", "first-verdant-hollow",
+             "act2-temple", "act3-underhollow", "withdrawal", "act4-yigoryl", "act4-choosing"]
+    assert [key for key in ids if key in route] == route
+    assert ids[-1] == "act4-choosing"
+    assert ids.index("act2-nysera-at-work") < ids.index("act3-meeting")
+    assert not {"act2-inside-the-demon", "act3-fully-free", "act4-final-fight"}.intersection(ids)
     html = render_overlay_html(model)
     payload = _html_payload(html)
     assert payload["work"] == LIVE_WORK
@@ -238,7 +245,7 @@ def test_live_book_overlay_uses_current_projection() -> None:
     assert mine["beat_action"]
     panther = next(node for node in payload["nodes"] if node["plan_id"] == "act1-panther")
     assert panther["scene_level"] is True
-    assert scene_prose_hash(CHILDHOOD, root=ROOT) == CHILDHOOD_HASH
+    assert scene_prose_hash(CHILDHOOD, root=ROOT) == childhood_before
     childhood = next(row for row in payload["plan"] if row["plan_id"] == "act1-childhood")
     assert childhood["literary_source"] == "scene"
     assert childhood["scene_path"]

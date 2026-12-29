@@ -1,0 +1,40 @@
+id: domain/anvernish/book1/spine/act-5
+type: act
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+confidence: inferred
+order: 5
+label: The Cage and the Burden
+premise: Defeat leads to refuge and the gift. Readers can suspect escape without confirmation.
+scenes:
+- order: 1
+  title: Underhollow
+  status: proposed
+  plan_id: act3-underhollow
+  note: At Underhollow, distinct from the original prison, the party is overmatched despite the restraints. Nhaleth privately recognizes Kaelin's multi-weaver potential. Interest may show. Conceal the motive, host and Aldemar's survival.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/nhaleth-arc#escape-and-replacement/identifies-kaelin
+    role: delta
+    status: proposed
+    alignment: planned
+- order: 2
+  title: Withdrawal
+  status: proposed
+  plan_id: withdrawal
+  note: Kaelin recognizes the restraints and chooses withdrawal. Oruun helps the party escape. They believe containment holds. No repair is established.
+- order: 3
+  title: Return to Verdant Hollow
+  status: proposed
+  plan_id: act4-yigoryl
+  note: Defeated, the party returns to Yigoryl in Verdant Hollow for refuge and recovery. Nhaleth escapes after withdrawal in author truth alone.
+- order: 4
+  title: The staff gift
+  status: proposed
+  plan_id: act4-choosing
+  note: The world shudders and Yigoryl reacts. Readers may strongly suspect escape. Neither Sylvan nor Yigoryl is presumed fully informed. Only now does Kimmi receive and connect with the staff. End here.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/nhaleth-arc#reader-and-containment/suspected-escape
+    role: delta
+    status: proposed
+    alignment: planned

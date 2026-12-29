@@ -5,50 +5,107 @@ status: draft
 origin: authored
 confidence: inferred
 order: 2
-label: The larger world
-premise: Draft for review. Act 2 runs from the temple road through the Sanctum. It ends when Kaelin takes Power and the lizards wake. The reader learns that Sylvan is real and ancient, that Kimmi is changing, that the Veiled Accord and Nysera are watching, that Kaelin is a multi-weaver, and that the dragon's attention is awake. Spine points 9 through 11 belong here. Nysera's first cut scenes belong on this journey. She does not meet the party in those first scenes.
-evidence:
-- The road to the temple
-- The archer
-- The Sanctum
+label: The Northern Frontier
+premise: Stonehollow tests the Watch. The Panther changes the survivors without establishing fault for Brenna's death. No target length.
 scenes:
 - order: 1
-  title: After the panther
-  status: proposed
-  plan_id: act2-after-the-panther
-  note: The fair journey to the mountains. Kimmi is alive and already changing. Sylvan takes them to see whether Kaelin is a multi-weaver. Proposed embedded beats. Kimmi reckons with vulnerability and enjoys discovering her changing strength; Kaelin and Kimmi can discuss the risk without him directing her choices. Kaelin and Sylvan discuss curiosity, limits and responsibility, with Sylvan's buried guilt informing restraint but no premature revelation. Include familiar humor and companionship.
+  title: Stonehollow approach
+  status: written
+  scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
+  plan_id: act1-stonehollow-approach
+  note: Return from the apple and youth memories, then reach Stonehollow quickly. Keep mining-road worldbuilding. Escalate with tangible last-mile evidence. Do not restage fleeing wildlife or a creature encounter; the road already carries that function. Texture only.
+  journey_tags:
+  - track_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility
+    role: texture
+    status: proposed
+    alignment: existing
+    note: Kaelin's practical care on the last climb. Texture only. Not a delta.
 - order: 2
-  title: The Accord
-  status: proposed
-  plan_id: act2-accord
-  note: Cut scene. The Veiled Accord is mysterious and informed. The hall is not on the map.
+  title: Stonehollow investigation
+  status: written
+  scene_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
+  plan_id: act1-stonehollow-investigation
+  journey_tags:
+  - track_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity
+    role: reinforce
+    status: proposed
+    alignment: existing
 - order: 3
-  title: Nysera at work
-  status: proposed
-  plan_id: act2-nysera-at-work
-  note: Separate cut scene. Bow, shimmer, fighting. Brutal method, aimed at order. A small decision or exchange with the endangered person can establish her duty and moral limits, independently of the protagonists.
+  title: The mine fight
+  status: written
+  scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+  plan_id: act1-mine-fight
+  note: Cinematic mine rescue. Spatial clarity and crawler presence may be enhanced. Required outcomes, injuries, Time, the cart, and Kimmi's lattice stay. Connecting choreography is flexible. No new magical capability.
+  journey_tags:
+  - track_ref: domain/anvernish/book1/spine/kimmi-arc#vitality
+    role: reinforce
+    status: proposed
+    alignment: existing
+    beat_id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#6
+    note: Existing strength demonstration in the written mine fight, realized when Kimmi drives the loaded cart. This is not a new Vitality unlock.
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/practiced-combat-time
+    role: reinforce
+    status: proposed
+    alignment: existing
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/recognizes-kimmi-inner-weave
+    role: reinforce
+    status: proposed
+    alignment: existing
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/heroics-reinforced
+    role: reinforce
+    status: proposed
+    alignment: existing
 - order: 4
-  title: The dispatch
-  status: proposed
-  plan_id: act2-dispatch
-  note: The Accord sends Nysera to follow Kaelin. They need not name him. She does not meet the party. Show her loyalty and independent judgment; her initial threat assessment starts here.
+  title: Mine aftermath
+  status: written
+  plan_id: act1-aftermath
+  scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
+  note: Rescue payoff, escalating ecological disturbance, soldier reactions and decision to investigate the Elderwood after overnight rest.
+  journey_tags:
+  - track_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility
+    role: texture
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#romantic-vulnerability/lives-in-the-moment
+    role: reinforce
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/practiced-combat-time
+    role: reinforce
+    status: proposed
+    alignment: planned
+    beat_id: domain/anvernish/book1/beats/180-mine-aftermath#6
 - order: 5
-  title: Imprisoned
-  status: proposed
-  plan_id: act2-imprisoned
-  note: Cryptic stretching. Can be shared. The man inside stays hidden.
+  title: The hunt
+  status: written
+  plan_id: act1-hunt
+  scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
+  note: Immediately after aftermath, an unidentified figure stalks through the forest. Readers may infer a connection to the disturbances without explicit confirmation. Sylvan is actually hunting the panther. Do not reveal her identity or quarry here.
 - order: 6
-  title: The slow break
-  status: proposed
-  plan_id: act2-slow-break
-  note: The cage is failing. Life flees. The demon is still caged.
-- order: 7
-  title: Inside the demon
-  status: maybe
-  plan_id: act2-inside-the-demon
-  note: Proud, desperate struggle inside. Cannot reveal that Aldemar is still alive.
-- order: 8
-  title: The temple
-  status: proposed
-  plan_id: act2-temple
-  note: Act 2 ends here. Kaelin follows a weave he has never felt. Power is his second dimension. The lizards wake. Kaelin's exhilaration contrasts with Sylvan's concern about his potential. A remote Nysera observation cutaway is a proposed placement for her fear of his emerging capability, only if her position and access make sense; otherwise show this movement in Act 3 before the meeting. No meeting with the group during the temple journey.
+  title: The panther
+  status: written
+  plan_id: act1-panther
+  scene_id: domain/anvernish/book1/scenes/190-panther-encounter
+  note: Cinematic panther fight. Feline speed, climb, and canopy concealment may be enhanced. Brenna dies; Kimmi is mortally wounded. Sylvan arrives to ease her passage. Kaelin desperately opens Sylvan's weave and uncontrolled Vitality enters Kimmi. Author truth is survival and awakening; end on unconscious Kaelin and screaming Kimmi without confirming either outcome. Kimmi recognizes his attachment during the crisis; fuller emotional response belongs later. Connecting choreography is flexible. No new magical capability. Preserve the emotional and magical aftermath.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#vitality/vitality-awakens
+    role: delta
+    status: proposed
+    alignment: planned
+    note: Locked panther awakening. Proposed planning intent only.
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/touches-sylvan-weave
+    role: delta
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/attachment-breaks-through
+    role: delta
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility/control-meets-mortality
+    role: delta
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/confronts-mortality
+    role: delta
+    status: proposed
+    alignment: planned
