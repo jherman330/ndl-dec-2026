@@ -28,17 +28,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 5. **Weakness.** Exposed joints and softer underside. Confirm.
 
-6. **Book One.** Whether a Cavern Crawler appears in Book One, and where, waits for scenes and beats. Geography is updated after that.
-
-7. **Power.** Locked Power applications are a harder hit, then bolts. Confirm whether a Crawler fight is where Kaelin learns Power can beat armor his sword cannot.
-
 8. **Mines.** Locked 21 December 2026. Crawlers can live in any underground place. They are not tied to Ironreach.
-
-9. **Nysera.** The raw fight note assumes Nysera is present. She is on the spine. Confirm that fight is not locked.
-
-10. **Kaelin and Kimmi.** The raw block says Kaelen. The locked names are Kaelin and Kimmi.
-
-11. **Writing guidance.** The narrative-value section stays in raw as design talk. Confirm no Crawler fight is locked yet.
 
 ## 1. Identity
 
@@ -109,8 +99,7 @@ Miners know the danger. How widely the name Cavern Crawler is used is open.
 - It is a natural creature of Avernesh.
 - Armor and vibration sense are innate. They are not conscious weaving.
 - It is solitary and territorial.
-- The locked names are Kaelin and Kimmi.
 
 ## 10. Open
 
-Confirmed look, including eyes and antennae. Size. Whether a Crawler fight teaches Kaelin something new about Power. Whether Nysera is present for any such fight. Book One appearance waits for scenes and beats.
+Confirmed look, including eyes and antennae. Size.

@@ -36,7 +36,7 @@ For each pass, inspect actual files before presenting findings. Use stable findi
 |---|---|---|---|---|---|
 | — | — | Inventory not yet performed | — | Pending | — |
 
-Next author review is R01 BIO-11 through BIO-13.
+Next step is the R01 closing audit and R02 journey review.
 
 ## Subsequent autonomous integration (blocked on Phase 0)
 
@@ -162,10 +162,16 @@ Batch 2 commit c42baf6 verified on origin/book1-integrated-enrichment. All 27 bi
 
 Screened the remaining Watch and creature profiles against the current scenes and world files. Keep the five scene-derived identities (Dain, Renn, Mara, Lissa, Tamsin) linked to the observations. Their short profiles do not warrant invented history. The dice-table positions remain open. Preserve the dragon manifestations, independent Alpine Lions, established Varkesh and three giant kinds. Keep the future Dreadstalker proposal distinct from the natural Giant Panther. Route the candidate's incorrect label to R06 and the Panther approval discrepancy to R07.
 
-| ID | Evidence | Recommendation pending author review |
+| ID | Evidence | Approved disposition |
 |---|---|---|
 | BIO-11 | brenna.md identifies the split lip in 120. That identification appears in revisions/001. The current prose and observation identify Brenna lacing her boot at the trough. | Preserve her glove, family and identity. Retire the split lip as current evidence without ruling out an unmentioned injury. Retain archived records and stable observation IDs. |
 | BIO-12 | monsters/cavern-crawler.md and geography item 10 still question an appearance established by 170. The profile speculates about Nysera and a Power lesson. | Keep armor and vibration sense in the species profile. Recognize 170 as established, preserve a possible later armor test separately and avoid adding Nysera or Power to the mine fight. Route capability timing to R03. |
 | BIO-13 | kimmi.md and magic-system.md repeat the cliff limitation from raw/decisions.md. The older spine places that episode after staff acquisition. | Keep the small costly reserve and its established failure in the deferred cliff scenario. Remove the implied Book One event from the active profile and general rules. Do not impose a later volume or revise the raw decision. |
 
-Ten implemented, three pending. No edits to the pending subjects on the basis of this review.
+### Batch 3 · approved and implemented
+
+- BIO-11. Removed the split lip from Brenna's structured fact and profile. Her glove, daughter and relationships stand. Scene 190 retains her permanent death. Historical revisions and observation IDs are unchanged.
+- BIO-12. Geography records the existing Stonehollow encounter in 170. The species profile owns the natural armor, vibration sensitivity, habitat and limitations. R03 may consider a later demonstration of Kaelin's Power against armor his sword could not penetrate. This is optional, requires no second Crawler fight and establishes no new capability in the mine.
+- BIO-13. Kimmi's costly emergency expenditure provides limited extra strength after her lasting weave is exhausted. **Deferred, optional scenario:** in the earlier post-gift cliff sequence that expenditure cannot save her. Preserve this outcome if that scenario is revisited. No future scene or volume is required. The original raw decision remains historical evidence.
+
+Thirteen decisions implemented. Both 135 and 140 selections were reviewed against the revised sources and refreshed through NDL. Both prompts rendered. Three targeted tests passed. The same 23 [open diagnostics](../docs/reconciliation/validation-backlog.md) remain.

@@ -35,7 +35,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 7. **The cage.** Ancient stone pillars anchor a moving multicolored containment weave in a vast cavern. Its precise location remains open. See §14.
 8. **The childhood place.** Locked 22 December 2026. The childhood scene takes precedent. The attack happens in a schoolhouse in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults. The childhood scene is a memory, not a country traveled back to in this book. Kimmi is 8. Kaelin is 12. Varkesh attack. The settlement name and the exact beats wait for scenes.
 9. **Alpine Lions.** Independent friends of the Sanctum, living and hunting in its surrounding mountains; no prison guard duty. Encounters remain open.
-10. **Cavern Crawlers.** Locked 21 December 2026. They can live in any underground place. Whether they appear in Book One, and where, waits for scenes and beats. Geography is updated after that.
+10. **Cavern Crawlers.** They can live in any underground place. The Watch encounters them in the [Stonehollow mine](../book1/scenes/170-stonehollow-mine-encounter/scene.yaml).
 11. **Varkesh.** They rove in bands and raid various parts. Book One does not go after their homeland.
 12. **Giant kinds.** Locked 21 December 2026. Grub Giants live in wilderness. Crag Giants live in mountains. Briar Giants live in woodland.
 13. **Map.** Established routes retain applicable approximate times; revised sanctuary access and prison geography require mapping.

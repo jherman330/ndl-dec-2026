@@ -271,7 +271,7 @@ After the panther she is Vitality. The awakening is not the first appearance of 
 
 Through meditation, practice, and the development of her internal weave, she becomes progressively stronger, more durable, more resistant to physical impacts, more resistant to cutting and penetrating injuries, more capable of handling extraordinary physical loads, and faster at healing. Her skin eventually becomes increasingly difficult to cut. Those developments occur progressively. They do not arrive all at once after the panther.
 
-Meditation is the lasting weave. A costly spend buys a little strength when the lasting weave is gone. That spend cannot save her on the cliff.
+Meditation sustains her lasting weave. Once it is exhausted, she can still gain a little strength at considerable cost.
 
 Yigoryl's staff is white with gold inlay, about six feet long and close to indestructible. Its initial weight is about forty pounds. The staff can bite an aberrant creature harder than the weight explains. The staff does not, by itself, end the demon. Receiving it does not erase her earlier combat experience or confer mastery.
 
@@ -291,7 +291,7 @@ Her increasing physical resilience does not eliminate pain, fatigue, injury, or 
 
 Her courage does not depend on believing herself invulnerable. Recklessness can still put her in danger she has not fully assessed.
 
-The costly spend cannot save her on the cliff.
+The emergency expenditure gives her only a small increase in strength. She can spend it all and still lack the strength she needs.
 
 Early understanding of Vitality is limited. Her capabilities develop. They do not arrive at full strength in the moment of awakening.
 
@@ -327,7 +327,7 @@ Whether she understands her inner weave as Vitality, and when, is open.
 - Before the staff she fights with sword, shield, and daggers. Taking the staff does not erase that experience.
 - She is Vitality.
 - The panther awakening is not the first appearance of extraordinary physical capabilities. After the panther she develops those capabilities deliberately through meditation and internal weaving.
-- Meditation is the lasting weave. A costly spend buys a little strength when that weave is gone. It cannot save her on the cliff.
+- Meditation is the lasting weave. A costly spend buys a little strength when that weave is gone.
 - At the panther she is mortally wounded, not dead. Kaelin manipulates Sylvan's weave and saves her. Her inner weave awakens. She comes back stronger and more rugged.
 - Kaelin does not restore her with a Vitality of his own.
 - After the panther she continues to understand the changes in her body, explore her growing capabilities, remain alongside Kaelin, protect threatened communities, and because she can confront dangers ordinary soldiers cannot.

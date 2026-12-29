@@ -46,7 +46,7 @@ facts:
     confidence: observed
     stance: fact
     true_in: book-present
-  - statement: Brenna is the woman with the glove in the tavern and the woman with the split lip outside the tavern.
+  - statement: Brenna is the woman repairing her glove in the tavern.
     confidence: observed
     stance: fact
     true_in: book-present
@@ -66,7 +66,7 @@ She belongs to the Watch in Highmere. She serves under Captain Kimmi. She also h
 
 ## 3. History
 
-In the tavern she is the woman with the glove. Outside the tavern she is the woman with the split lip. Kimmi selects her for the Stonehollow party. She is one of the five who leave: Kimmi, Kaelin, Garrick, Brenna, and Torven.
+In the tavern she is the woman with the glove. Kimmi selects her for the Stonehollow party. She is one of the five who leave: Kimmi, Kaelin, Garrick, Brenna, and Torven.
 
 ## 4. Character
 
@@ -95,7 +95,7 @@ She knows Kimmi as her captain.
 - She is a Watch soldier under Captain Kimmi.
 - She is an experienced spear and shield fighter.
 - She has a young daughter.
-- She is the woman with the glove in the tavern and the woman with the split lip outside the tavern.
+- She is the woman with the glove in the tavern.
 
 ## 10. Open
 

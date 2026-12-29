@@ -311,7 +311,7 @@ Yigoryl's staff comes from the heart of the mythic tree of all life. White. Gold
 
 A living body can hold a lasting magical weave. That weave can give physical capability beyond ordinary limits.
 
-Kimmi is Vitality. Her body holds two weaves. Meditation is the lasting weave. A costly spend buys a little strength when the lasting weave is gone. That spend cannot save her on the cliff.
+Kimmi is Vitality. Her body holds two weaves. Meditation is the lasting weave. A costly emergency expenditure buys a little strength when the lasting weave is gone. Some physical demands still exceed what she can manage even with that extra strength.
 
 At the panther, Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves her. That awakens Kimmi's inner weave. Kimmi comes back stronger and more rugged.
 
