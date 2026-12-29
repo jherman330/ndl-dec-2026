@@ -4,14 +4,14 @@ Baseline main: c65124481a6835a4c0a551780b0f06467d3c1ef4. Actual Git tag creation
 
 ## Phase 0 — Canon and Book One scope reconciliation (HITL prerequisite)
 
-Status: R00–R02 and suspect recovery complete. R03 is next. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
+Status: R00–R02 and suspect recovery complete. R03 is in author review. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
 
 | Pass | Scope | Status |
 |---|---|---|
 | R00 | Repository inventory; verify prior world canon reconciliation and application | Complete (inventory-level) |
 | R01 | Character bios: Kaelin, Kimmi, Sylvan, Nysera, Aldemar, Nhaleth, Aurex/Vael/Solis, Yigoryl, Oruun, supporting cast | Complete |
 | R02 | Emotional, identity, responsibility and relationship journeys | Complete |
-| R03 | Power journeys and Book One capability ceilings | Pending |
+| R03 | Power journeys and Book One capability ceilings | In progress — PWR-01 through PWR-04 |
 | R04 | Antagonist and historical journeys; defer liberation, destruction and sacrifice | Pending |
 | R05 | World, threat and reader knowledge journeys | Pending |
 | R06 | Book/work definition, narrative brief, original spine, V2 and act definitions | Pending |
@@ -199,3 +199,23 @@ The pre-review records are preserved at 35aec0f. These five local IDs no longer 
 - Sylvan `final-battle-nature-mastery`, `aldemar-absolution` and `self-forgiveness`. Preserve the joint victory, discovery of his survival, his reassurance and the beginning of forgiveness without erasing grief. R04 must align historical and antagonist tracks.
 
 The four schemas and live journey projection pass. The journey tests check stable milestones, the actual Panther link and whether projection preserves approved Childhood prose. The separate whole-repository check still fails on the same 23 [open diagnostics](../docs/reconciliation/validation-backlog.md). R03 owns remaining capability ceilings. R05 and R06 own reader disclosure and overlay placement.
+
+## R03 · capability review, 29 December 2026
+
+R02 verified on origin/book1-integrated-enrichment at 5493654. Journey tests returned 13 passes and the separate repository baseline failure. The final four arc schemas passed, with 87 milestones and zero projection diagnostics. Repository validation matched the 23 remaining diagnostics exactly.
+
+### Established limits
+
+- Kaelin's practiced Time and weave-sight precede Stonehollow. Changing Sylvan's existing weave saves Kimmi without granting him independent Vitality or Nature. His identity development is tracked separately. Recognition at Underhollow demonstrates existing perception.
+- Kimmi already has unusual strength, endurance and healing. Awakening permits deliberate development. The emergency reserve remains small and costly. Receipt of the staff ends Book One.
+- Nysera starts with shimmer and trained martial skills. A blink actually moves her. Full portals and group transportation remain beyond this book.
+- Sylvan's Nature track reveals existing mastery. Underhollow offers less living material than forest. R06 and the beats must establish which resources are present before relying on them. No new control over bare rock or loss of innate skill. Aldemar's historic displays belong in R04.
+
+### First author batch · four proposed, none applied
+
+1. **PWR-01 · Kaelin, magical-mastery.** Keep amplified strikes, then bolts, then genuine integration of Time and Power before facing Nhaleth. Propose one narrow integrated use he can achieve under favorable conditions. Keep a precisely shaped discharge optional and leave reliable combat repetition beyond the required ceiling. No compulsory compound attack in the confrontation.
+2. **PWR-02 · Kaelin and Kimmi, helps-kimmi-balance-weave and structural-mastery.** Their draft tracks allow limited direct adjustment of another weave. Propose that he identifies imbalances and helps her interpret the effects, while she makes the deliberate adjustments herself. Leave whether he can repeat his extraordinary intervention open.
+3. **PWR-03 · Kimmi, vitality.** Show better structural support, impact tolerance and faster recovery from minor injuries. Defer consistently hard-to-cut skin and the hour-scale scratch example as possible later development. Keep wounds, pain and exhaustion consequential.
+4. **PWR-04 · Nysera, distance-mastery.** The current aspiration is a highly mobile combat archer. Propose deliberate short relocation and a credible combat use under pressure, with safe destinations, concentration and fatigue still binding. Leave seamless repeated repositioning for later development.
+
+These are possible ceilings and demonstrations. No scene placement, fixed technique or mandatory training sequence follows from this review.
