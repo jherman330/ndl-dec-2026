@@ -109,24 +109,14 @@ tracks:
       vision powers. No extra magical discipline, enhanced vision
       mechanics or wider sensory range is established.
   - id: shimmer-revealed
-    title: Attacks miss where she appears to stand
-    delta: >-
-      Nysera demonstrates her established Distance shimmer when an
-      opponent attacks her apparent position and misses her actual body.
-      She exploits the misjudgment with positioning, her bow or two
-      long daggers as the circumstances require.
-    before: Reader has seen her mundane stealth and martial competence.
-    after: >-
-      Reader understands her unsettling ability to make targeting
-      unreliable, while the source and exact mechanics may remain
-      mysterious to an observer.
+    title: Apparent position
+    delta: The reader discovers that Nysera can make her position appear displaced even while her body stays put.
+    before: Her evasiveness could be attributed to fieldcraft alone.
+    after: The reader can distinguish her existing shimmer from a change in physical location.
     disclosure: >-
-      Shimmer is present at the start of Book One. It displaces
-      apparent position; it is not invisibility, a duplicate,
-      teleportation or physical invulnerability. This is a reader
-      revelation, not a sudden new capability. Her actual body can
-      still be hit; wide-area hazards and attacks on its real
-      position remain dangerous.
+      Shimmer is an opening capability. Her actual body remains vulnerable
+      to a well-directed blow or a wide-area attack. No particular attack
+      or display is required.
   - id: charged-bow-revealed
     title: The extraordinary shot
     delta: >-
@@ -146,45 +136,21 @@ tracks:
       remain open. Do not assign its first extraordinary shot to a
       fixed scene or establish a universal damage threshold.
   - id: first-blink
-    title: First true relocation
-    delta: >-
-      Nysera progresses beyond displacing her apparent position to
-      weaving a brief change of her real location. Initial blinks
-      cover only a few feet and require deliberate concentration
-      and a safe destination.
-    before: Established shimmer without reliable actual relocation.
-    after: >-
-      Initial short true blinks, with limited consistency, control
-      and range under pressure.
-    disclosure: >-
-      Early Book One progression after shimmer is established; the
-      exact first scene and timing remain open. A blink cannot
-      casually place her inside occupied solid matter. It is not a
-      portal usable by the group, a universal escape, or protection
-      against all attacks.
+    title: True relocation
+    delta: She learns to move her body a short distance rather than displace its apparent position.
+    before: Shimmer can mislead an observer while she remains physically exposed.
+    after: She can reach a nearby unoccupied destination with concentration.
+    disclosure: No fixed range or required practice sequence.
   - id: combat-blink-integration
-    title: The mobile, precise combatant
-    delta: >-
-      Practice lets Nysera integrate actual short relocations with
-      archery, concealment, evasive movement and dagger work. She
-      can leave close combat, exploit an opening or reposition to
-      another firing angle, using the bow and Distance together
-      rather than treating relocation as a replacement for martial
-      skill. Her mobility and precision make her exceptionally
-      difficult to catch.
-    before: A ranged specialist with established shimmer and early short blinks.
-    after: >-
-      An effective combat-blink archer with a distinctive mobility,
-      positioning and precision advantage and limited charged bow shots.
+    title: Short relocation under pressure
+    delta: Nysera succeeds in using a short blink under combat pressure.
+    before: She can change location deliberately under favorable conditions.
+    after: She can create a brief positional advantage and must still rely on her own martial skill.
     disclosure: >-
-      Book One aspiration and proposed endpoint, not unlimited
-      teleportation. Fatigue reduces blink range, frequency and accuracy;
-      she remains vulnerable between relocations and cannot withstand
-      damage like Kimmi. Exact range and advanced applications remain
-      open. No full portals, group transport or long-distance portal
-      weaving in Book One; retain those as later-series possibilities.
-      Additional abilities, including magical vision, are not required
-      for this progression.
+      Concentration and a safe destination matter. Fatigue erodes range
+      and precision, and she remains vulnerable between relocations.
+      Leave the specific use and its placement open. Sustained chaining,
+      extended relocation, carrying others and portals lie beyond Book One.
 - id: duty-and-independent-judgment
   title: Accord duty, conscience and independent judgment
   kind: internal

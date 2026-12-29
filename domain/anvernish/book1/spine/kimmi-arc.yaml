@@ -155,65 +155,42 @@ tracks:
       progressive, not an immediate increase in every physical attribute.
       Exact realization and timing remain unplaced.
   - id: unbalanced-growth
-    title: Unbalanced growth and injury
+    title: Strength outruns support
     delta: >-
-      Strength outpaces the supporting structures and control of her body.
-      She develops core instability and ligament or other strain-related
-      injuries despite becoming stronger, and initially cannot understand
-      why increasing power is making her feel worse.
-    before: Exhilarated by strength gains and focusing on muscular power.
-    after: >-
-      Stronger but physically unbalanced and vulnerable to injuries from
-      exertion; she needs a different approach.
-    disclosure: >-
-      Genuine setback, not a loss of intelligence or bravery. Injury
-      severity, frequency and recovery are open for scene design.
+      Deliberate muscular gains outpace the support her body can provide.
+      The harder she pushes, the more strain she puts on structures that
+      have yet to catch up. Simply adding strength makes the problem worse.
+    before: She expects greater strength to make familiar exertions easier.
+    after: She recognizes the imbalance and needs a different approach.
+    disclosure: Leave the symptoms, degree of injury and timing to scene design.
   - id: structural-mastery
-    title: Balanced bodily development
+    title: Strength her body can sustain
     delta: >-
-      Kimmi and Kaelin investigate her internal weave together. Kaelin's
-      weave-sight helps identify imbalance; after the awakening he may
-      influence existing structures in small ways and help her learn to
-      correct them. Kimmi learns to develop her core, tendons, ligaments
-      and other supporting structures alongside muscular strength.
-    before: Growing power outruns bodily support and causes injuries.
-    after: >-
-      Deliberate internal weaving becomes more balanced and her expanding
-      strength is better supported by the rest of her body.
+      Comparing Kaelin's observations with her own experience, Kimmi
+      experiments with the balance of her inner weave. She deliberately
+      reinforces the supporting structures of her body alongside muscle.
+    before: Gains in force expose weaknesses in support and control.
+    after: She can sustain substantially greater loads with more control.
     disclosure: >-
-      The ability to adjust an existing weave is limited and does not
-      establish independent Vitality weaving for Kaelin. Kimmi's own
-      meditation and experimentation drive her mastery. An optional humorous
-      closeness moment during their practice may also express a relational
-      track; no scene, beat or dialogue is assigned here.
+      Kimmi makes the adjustments. Kaelin's weave-sight and coaching help
+      her investigate their effects. Their collaboration leaves the limits
+      of his intervention in Sylvan's weave unresolved.
   - id: enhanced-durability
-    title: Increased durability
-    delta: >-
-      As she develops a more balanced internal weave, her body becomes
-      increasingly resilient to physical impact, and her skin becomes
-      tougher and increasingly difficult to cut.
-    before: Exceptional strength with less developed structural and physical protection.
-    after: >-
-      More durable and resistant to injury without becoming invulnerable
-      or requiring a larger body.
+    title: Greater resilience under strain
+    delta: Better support increases her tolerance for impact and physical stress.
+    before: She was unusually resilient even before the awakening.
+    after: She can withstand more and still be cut, exhausted or fatally hurt.
     disclosure: >-
-      Progressive development. The exact thresholds and time at which she
-      gains them remain open. Pain, fatigue, penetration and mortal injury
-      remain possible.
+      Leave precise thresholds open. Her eventual resistance to cutting
+      and penetration need not reach its full extent in Book One.
   - id: accelerated-recovery
-    title: Accelerated healing
-    delta: >-
-      Her already superior natural recovery accelerates as her internal
-      Vitality weave develops. Later, minor scratches may heal within
-      roughly an hour.
-    before: Faster-than-ordinary natural healing.
-    after: >-
-      Noticeably accelerated healing and recovery, especially for minor
-      wounds; serious trauma still requires time and may kill her.
+    title: Faster recovery
+    delta: Her deliberate development further improves her already unusual healing.
+    before: She healed faster than most people before the panther.
+    after: Recovery can be noticeably quicker, with serious injuries still consequential.
     disclosure: >-
-      The hour is an example for minor scratches rather than a universal
-      healing rate. No instant regeneration, general healing of others or
-      immunity to lethal wounds is established.
+      No fixed healing rate, instant regeneration or ability to heal others
+      follows. These gains can overlap without separate demonstrations.
   - id: staff-of-yigoryl
     title: Receives the Staff of Yigoryl
     delta: Yigoryl entrusts the staff to Kimmi. Its song signals a connection she does not yet understand.

@@ -59,7 +59,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 14. **Portal.** A portal is not ordinary travel. Full personal portals, group transportation, and long-distance portal weaving stay beyond Book One. Portal mechanics stay proposals.
 
-33. **Progression, remaining.** Dynamic shimmer, extended relocation, external displacement, passenger blink, aperture, portal archery, and the precise Book One endpoint stay proposals.
+33. **Progression.** Short combat relocation is within her Book One capabilities. Sustained chaining, extended relocation, carrying others and portals are deferred. Dynamic shimmer, external displacement, aperture and portal archery remain proposals.
 
 16. **Loyalty.** Whether her allegiance to the Accord changes. How far she will go when her judgment conflicts with the Accord stays open.
 
@@ -139,7 +139,7 @@ She remains an archer as Distance develops. Martial skill still matters.
 
 A portal is not ordinary travel. Full personal portals, group transportation, and long-distance portal weaving stay beyond Book One.
 
-She does not begin with unrestricted spatial weaving. Dynamic shimmer and the stages after combat blink stay proposals. The precise Book One endpoint stays open.
+A successful short blink in combat does not make repeated relocation reliable. More advanced uses of Distance remain open beyond Book One.
 
 Magic mechanics live in `domain/anvernish/world/magic-system.md`. This bio records how she uses them.
 
@@ -199,4 +199,4 @@ The master's name is Aldemar.
 
 ## 10. Open
 
-Rank. Background, family, and recruitment. Sylvan. The bow's origin and how it accumulates power. Dynamic shimmer. Extended relocation, external displacement, passenger blink, aperture, and portal archery. The precise Book One endpoint. Portal mechanics. Loyalty. Personal interests. When the lizards tease Kimmi.
+Rank. Background, family, and recruitment. Sylvan. The bow's origin and how it accumulates power. Dynamic shimmer. Extended relocation, external displacement, passenger blink, aperture, and portal archery. Portal mechanics. Loyalty. Personal interests. When the lizards tease Kimmi.

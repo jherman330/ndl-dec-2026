@@ -201,13 +201,13 @@ He has weave-sight and an unusual aptitude for perceiving weave structure. Seein
 
 Time is his first dimension. Combat Time is relatively instinctive through practice. It gives him about half a second, used for swordsmanship, dodging, and positioning. That horizon shrinks with fatigue. Focused Time requires deliberate concentration and can reach up to a few seconds, for anticipating an event or examining an immediate future. Focused Time comes in short, demanding bursts and is difficult to maintain while actively fighting. Seeing an attack does not guarantee he can avoid it.
 
-At the panther he manipulates Sylvan's weave. Whether he can manipulate another person's weave in general is open.
+At the panther he changes Sylvan's existing weave. How he managed it, whether he can repeat it and what else he might do with that ability remain open. He can help Kimmi study her weave by comparing what he sees with what she feels. She makes the deliberate adjustments herself.
 
 Power is his second dimension, discovered at the temple. Power is the ability to impart, concentrate, and release extraordinary energy. The Sanctum facilitates discovery. Applications include amplification of a sword strike, a short discharge on contact, a projected bolt, an impulse that throws an opponent back, a wider wave, concentration of greater Power into a smaller release, and counterforce against an incoming impact. Concentrated impact at the moment of contact is a signature use. Power stays raw, direct, and formidable. It is not elaborate constructs or a universal solution.
 
 In Book One he likely will not reach wave and the broader set. Early Book One Power is a harder strike, then bolts, then further applications as scenes allow.
 
-He can access Time and Power. Alternating between them is not the same as using both at once. Using both at once is not the same as integrating threads from both dimensions into one weave. He does multi-weave before the demon. Whether he multi-weaves against Nhaleth stays open. Proposed Book One experiments include perfect impact, delayed discharge, timed interception, and a compound strike. Those named techniques are available directions. They are not required scene beats.
+He can access Time and Power. Alternating between them differs from using them simultaneously. Genuine integration joins threads from both in one weave. He achieves this before confronting Nhaleth, with incomplete mastery. Whether he can rely on it under combat pressure remains open. Perfect impact, delayed discharge, timed interception and a compound strike are possible experiments.
 
 Time and Power are different dimensions. Each draws from a different place. Both burn his available power equally.
 

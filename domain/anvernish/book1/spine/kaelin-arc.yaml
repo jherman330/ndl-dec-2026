@@ -399,12 +399,12 @@ tracks:
       that what she has witnessed should not be possible for an ordinary
       single-dimension weaver and begins to suspect his wider potential.
     before: >-
-      Practical Time and broad weave-sight, without deliberate access
-      to another dimension or mastery of other people's weaves.
+      Practical Time and broad weave-sight. He has no established method
+      for changing another person's weave.
     after: >-
-      An exceptional, not-yet-understood intervention in an existing
-      weave; evidence of multi-weaver potential, not reproducible
-      independent Vitality or Nature weaving.
+      He has changed an existing weave once under extraordinary pressure.
+      The mechanism, repeatability and potential applications remain unknown.
+      This supplies no evidence of independent Vitality or Nature weaving.
     disclosure: >-
       Locked panther anchor: Kimmi is mortally wounded, not dead; Sylvan
       opens the weave and Kaelin changes it. No premature confirmation
@@ -413,25 +413,16 @@ tracks:
       may be shown through her reaction or private thought if appropriate
       to the scene's perspective; exact presentation stays open.
   - id: helps-kimmi-balance-weave
-    title: Investigating and influencing an existing weave
+    title: Learning to interpret an imbalance
     delta: >-
-      Following Kimmi's awakening, their earlier experiments gain practical
-      value. Kaelin uses weave-sight to examine her changing internal
-      weave, identify imbalances and help her learn to develop her body
-      more evenly. He may make small adjustments to existing structures
-      as his understanding improves.
-    before: >-
-      Longstanding familiarity with Kimmi's magic and one extraordinary
-      intervention he cannot fully explain.
-    after: >-
-      Increasing ability to reason about and potentially influence
-      existing weaves in a limited, collaborative setting.
+      Kaelin compares what he sees in Kimmi's weave with what she feels
+      under strain. He can help her identify where support falls short
+      and work with her to understand the results of her experiments.
+    before: He can see unusual structures without knowing what each one does.
+    after: He can coach Kimmi as she makes and evaluates her own adjustments.
     disclosure: >-
-      Cross-track link to Kimmi's unbalanced-growth and structural-mastery
-      milestones. She remains the active Vitality weaver; Kaelin is
-      not granted independent Vitality, general counterweaving or the
-      ability to alter every weave. Exact interventions and placement
-      remain open, including optional humorous closeness during practice.
+      This collaboration does not settle whether he could directly change
+      her weave. Leave the extraordinary intervention at the panther unexplained.
   - id: power-awakens
     title: Power opens at the Sanctum
     delta: >-
@@ -477,45 +468,25 @@ tracks:
       constructs. Their appearance, range, rate and cost remain open.
       Ranged Power does not remove the need for close combat skill.
   - id: precise-power-discharge
-    title: Concentration and directed impact
-    delta: >-
-      Proposed next step after projected bolts: rather than only making
-      larger attacks, Kaelin learns to concentrate a release into a
-      smaller area or direct its impulse more precisely. Possible
-      expressions include a close-range concussive discharge that
-      throws a larger foe backward, and a narrow, penetrating lance
-      of concentrated Power that may appear lightning-like.
-    before: Basic contact strikes and projected bolts.
-    after: >-
-      Potential for more efficient or penetrating releases and
-      greater control of impact, without a new magical dimension.
+    title: Experimental control of a release
+    delta: A more tightly directed release is a possible refinement of his bolts.
     disclosure: >-
-      Proposed development, not a locked list of Book One abilities.
-      Choose the form and timing during scene design; the lance is raw
-      Power, not confirmed electricity or elemental lightning. Exact
-      penetration, cost and scale stay open. Do not automatically grant
-      wide-area waves or the broader Power repertoire in Book One.
+      Optional experiment only. A more focused impulse or a narrow lance
+      would still be raw Power. Neither success nor a particular technique
+      is a prerequisite for integrating Time and Power.
   - id: compound-time-and-power
-    title: First true compound weaving
+    title: First genuine integration
     delta: >-
-      Kaelin progresses from using Time and Power separately or
-      alternating between them toward coordinating and ultimately
-      integrating their threads into a single compound weave. A possible
-      signature is a precisely timed strike: Time reveals an opening
-      before it appears, and Power is concentrated into the exact
-      instant of contact.
-    before: Independent access to Time and Power with early practical control.
-    after: >-
-      First genuine multi-weaving, with a new way of coordinating
-      dimensions rather than merely accumulating larger spells.
+      Before he faces Nhaleth, Kaelin succeeds in combining threads of
+      Time and Power in one weave. Alternating between them or maintaining
+      two independent effects at once would fall short of this change.
+    before: He can use each dimension independently.
+    after: He has achieved integration but lacks dependable control under pressure.
     disclosure: >-
-      He does multi-weave before the demon; preserve this established
-      ordering. Alternation, simultaneous separate weaves and genuinely
-      integrated weaves are distinct. The precise compound technique,
-      visual presentation, success rate and order relative to optional
-      advanced Power applications remain open. Timing is not confirmed
-      manipulation of time itself. Multi-weaving remains demanding and
-      does not equal Aldemar's mastery.
+      Leave the form, frequency and placement of the demonstration open.
+      No compound attack is required at Underhollow. His narrow success
+      gives him neither Aldemar's practiced breadth nor power comparable
+      to the force Nhaleth can exert even under restraint.
   - id: recognizes-restraint
     title: Recognizes the continuing restraint
     delta: At Underhollow Kaelin perceives how much of the binding still holds despite Nhaleth's overwhelming strength.

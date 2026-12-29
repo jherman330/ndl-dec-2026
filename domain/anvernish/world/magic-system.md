@@ -193,7 +193,7 @@ Illustrative combinations, not established techniques:
 
 Accessing more than one dimension does not automatically confer the ability to combine them safely. The mechanics, limits, and risks of combination remain open.
 
-Locked 21 December 2026. Kaelin does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open.
+Kaelin integrates threads of Time and Power in a single weave before confronting Nhaleth. This is distinct from alternating dimensions or sustaining separate effects simultaneously. His control remains incomplete.
 
 The Sanctum of Embers was the only established historical multi-weaving school; its instruction was lost. The independent Veiled Accord monitors multi-weavers and extraordinary threats, sometimes helping or hindering them.
 
@@ -285,9 +285,7 @@ Combat blink is that relocation used inside a fight. Blink becomes an available 
 
 Distance does not grant physical strength, durability, healing, or immunity. It does not provide an unrestricted escape from every danger. Fatigue makes shimmer less stable, shortens blink range, and raises the concentration required.
 
-A portal is not ordinary travel. A portal is not how the group reaches the cage. Full personal portals, group transportation, and long-distance portal weaving stay beyond Book One. Portal mechanics stay proposals.
-
-Dynamic shimmer, extended relocation, external displacement, passenger blink, aperture, portal archery, and the precise Book One endpoint stay proposals.
+Nysera can achieve a short combat blink in Book One. Sustained chaining, extended relocation, transporting others and portals lie beyond that ceiling. A portal is no shortcut to the confrontation. Dynamic shimmer, external displacement, aperture and portal archery remain proposals. Portal mechanics remain open.
 
 Nysera, the Veiled Accord archer, holds this one dimension. Her bio is `domain/anvernish/world/bios/nysera.md`.
 
@@ -313,7 +311,7 @@ A living body can hold a lasting magical weave. That weave can give physical cap
 
 Kimmi is Vitality. Her body holds two weaves. Meditation is the lasting weave. A costly emergency expenditure buys a little strength when the lasting weave is gone. Some physical demands still exceed what she can manage even with that extra strength.
 
-At the panther, Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves her. That awakens Kimmi's inner weave. Kimmi comes back stronger and more rugged.
+At the panther, Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves her. That awakens Kimmi's inner weave. She comes back stronger and more rugged. The mechanism, repeatability and broader applications of Kaelin's intervention remain unresolved. His later coaching draws on weave-sight. Kimmi deliberately adjusts her own internal weave as she learns to support her growing strength.
 
 Locked 21 December 2026. Extraordinary physical capabilities were already present before the panther. The awakening is a fundamental change in her ability to develop, strengthen, and sustain those capabilities. Through meditation, practice, and the development of her internal weave, she becomes progressively stronger, more durable, more resistant to impact, cutting, and penetration, more capable of extraordinary loads, and faster at healing. Her skin eventually becomes increasingly difficult to cut. Those developments are progressive. They do not eliminate pain, fatigue, injury, or death. Increasing strength does not require a corresponding increase in physical size.
 
@@ -394,7 +392,7 @@ True, and not common knowledge:
 - Fortune is not Kaelin's.
 - Kaelin has weave-sight and Time to start. Combat Time is about half a second ahead and shrinks with fatigue. Focused Time can reach up to a few seconds. Power comes later, from the temple. Power imparts, concentrates, and releases extraordinary energy.
 - Time and Power are different dimensions. Each draws from a different place. Both burn Kaelin's available power equally.
-- Kaelin does multi-weave before the demon. Whether he multi-weaves during the final demon fight stays open.
+- Kaelin achieves genuine but incompletely mastered Time and Power integration before the confrontation. Its use against Nhaleth remains open.
 - Distance runs shimmer, then short jumps, then a portal. Shimmer displaces apparent position. Short jumps are blinks and change actual location.
 - Meditation is Kimmi's lasting weave. A costly spend buys a little strength when that weave is gone.
 - A portal is not ordinary travel.

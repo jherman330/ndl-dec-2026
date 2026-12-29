@@ -76,7 +76,7 @@ scenes:
 tracks:
 - id: master-weaver-revelation
   title: The full measure of the master weaver
-  kind: capability
+  kind: discovery
   participants:
   - domain/anvernish/world/bios/aldemar
   milestones:
@@ -95,20 +95,12 @@ tracks:
     before: Reader understands only fragments of what multi-dimensional weaving might allow.
     after: Reader has witnessed a complete and immensely capable master of multiple dimensions.
     disclosure: >-
-      One capability-revelation milestone, not an incremental power
-      progression. Give the early historical material a spectacular
-      showcase of multi-weaving, preferably in the existing before-the-fall
-      battle or in the study and moments preceding the rift. Demonstrate
-      abilities through action, not a catalog. Preserve the established
-      rift ending: the clawed hand reaches through, horror crosses his
-      face, cut immediately. The battle with and absorption by Nhaleth
-      after that cut are author-only truth and are not shown at this
-      point. The exact four or five dimensions, familiar species,
-      number and mechanics, artifact forms, persistent weave costs and
-      rules remain open; do not casually establish time travel or
-      unrestricted power, or take Nature mastery away from Sylvan.
-      His final exhausted burst may reinforce this milestone, not
-      constitute an additional power unlock.
+      Historical material reveals expertise Aldemar already possessed.
+      Choose examples and placement in the spine. No individual feat,
+      familiar, artifact or exact set of dimensions is required. Preserve
+      the contrast with Sylvan's depth in Nature, Kaelin's first integrated
+      weave and Nhaleth's distorted use of stolen skill. The reader and
+      protagonists must not learn that Aldemar survives in Book One.
 - id: horror-and-final-act
   title: The fallen champion and one last act of good
   kind: internal

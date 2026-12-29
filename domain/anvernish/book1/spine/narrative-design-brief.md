@@ -29,8 +29,10 @@ As their world becomes larger, their bond becomes deeper. Kimmi need not lose he
 - **Shared responsibility:** Both grow from soldiers with familiar local duties into people who recognize a responsibility to the wider land.
 - **Sylvan — emotional:** She risks caring deeply about individual lives again. What happens to these people draws her back into the world while she still believes Aldemar is gone.
 - **Nysera — emotional:** Her independent investigation exposes her to the developing threat before her path converges with Kaelin's. The initial assignment remains open for spine development. She learns to trust Kaelin as a person despite her distrust of multi-weavers.
-- **Kaelin — power:** Limited Time weaving and weave-sight develop into the discovery of Power and the beginnings of multidimensional weaving.
-- **Kimmi — power:** Her unusual strength and resilience develop into awakened Vitality and a deepening relationship with Yigoryl, culminating in receipt of the staff.
+- **Kaelin — power:** He integrates Time and Power before confronting Nhaleth. This early success falls far short of reliable mastery. His intervention in Sylvan's weave remains unexplained.
+- **Kimmi — power:** Already exceptionally strong, resilient and quick to heal, she learns to reinforce her body after uneven growth. Kaelin helps her investigate. She adjusts her own weave. The staff's gift and connection end her Book One progression.
+- **Nysera — power:** Shimmer is familiar. She gains short combat relocation, with sustained chaining, extended relocation, carrying others and portals deferred.
+- **Reader discovery:** Sylvan's depth and historical Aldemar's breadth are established mastery. Readers discover what those gifts can do and how formidable Nhaleth remains even under restraint. Choose specific demonstrations during spine integration.
 
 These are book-level directions, not mandatory scene beats. The existing arc files own detailed milestones and deltas. Demonstrating an established state is distinct from advancing a journey. Do not force every journey into every scene or invent conflict merely to satisfy an overlay.
 

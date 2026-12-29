@@ -4,14 +4,14 @@ Baseline main: c65124481a6835a4c0a551780b0f06467d3c1ef4. Actual Git tag creation
 
 ## Phase 0 — Canon and Book One scope reconciliation (HITL prerequisite)
 
-Status: R00–R02 and suspect recovery complete. R03 is in author review. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
+Status: R00–R03 and suspect recovery complete. R04 is next. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
 
 | Pass | Scope | Status |
 |---|---|---|
 | R00 | Repository inventory; verify prior world canon reconciliation and application | Complete (inventory-level) |
 | R01 | Character bios: Kaelin, Kimmi, Sylvan, Nysera, Aldemar, Nhaleth, Aurex/Vael/Solis, Yigoryl, Oruun, supporting cast | Complete |
 | R02 | Emotional, identity, responsibility and relationship journeys | Complete |
-| R03 | Power journeys and Book One capability ceilings | In progress — PWR-01 through PWR-04 |
+| R03 | Power journeys and Book One capability ceilings | Complete |
 | R04 | Antagonist and historical journeys; defer liberation, destruction and sacrifice | Pending |
 | R05 | World, threat and reader knowledge journeys | Pending |
 | R06 | Book/work definition, narrative brief, original spine, V2 and act definitions | Pending |
@@ -21,7 +21,7 @@ Status: R00–R02 and suspect recovery complete. R03 is in author review. Autono
 - [x] R00 Inventory actual paths and dependencies; verify prior world decisions against current files; report exceptions only.
 - [x] R01 Reconcile bios against latest canon and scope; preserve lifetime facts.
 - [x] R02 Reconcile emotional/relationship/identity/responsibility milestones and destinations.
-- [ ] R03 Reconcile power milestones, demonstrations and end-of-book ceilings; staff received, not mastered.
+- [x] R03 Reconcile power milestones, demonstrations and end-of-book ceilings; staff received, not mastered.
 - [ ] R04 Reconcile Nhaleth and Aldemar tracks; actual escape author-only; preserve later material.
 - [ ] R05 Reconcile world and reader journeys; distinguish truth, character knowledge, reader knowledge and inference.
 - [ ] R06 Reconcile book definition, brief, spine and acts; preserve V2 as candidate until approved.
@@ -36,7 +36,7 @@ For each pass, inspect actual files before presenting findings. Use stable findi
 |---|---|---|---|---|---|
 | — | — | Inventory not yet performed | — | Pending | — |
 
-Next author review concerns R03 capability ceilings.
+Next review covers R04 antagonist and historical journeys.
 
 ## Subsequent autonomous integration (blocked on Phase 0)
 
@@ -211,11 +211,11 @@ R02 verified on origin/book1-integrated-enrichment at 5493654. Journey tests ret
 - Nysera starts with shimmer and trained martial skills. A blink actually moves her. Full portals and group transportation remain beyond this book.
 - Sylvan's Nature track reveals existing mastery. Underhollow offers less living material than forest. R06 and the beats must establish which resources are present before relying on them. No new control over bare rock or loss of innate skill. Aldemar's historic displays belong in R04.
 
-### First author batch · four proposed, none applied
+### Approved and implemented · four decisions
 
-1. **PWR-01 · Kaelin, magical-mastery.** Keep amplified strikes, then bolts, then genuine integration of Time and Power before facing Nhaleth. Propose one narrow integrated use he can achieve under favorable conditions. Keep a precisely shaped discharge optional and leave reliable combat repetition beyond the required ceiling. No compulsory compound attack in the confrontation.
-2. **PWR-02 · Kaelin and Kimmi, helps-kimmi-balance-weave and structural-mastery.** Their draft tracks allow limited direct adjustment of another weave. Propose that he identifies imbalances and helps her interpret the effects, while she makes the deliberate adjustments herself. Leave whether he can repeat his extraordinary intervention open.
-3. **PWR-03 · Kimmi, vitality.** Show better structural support, impact tolerance and faster recovery from minor injuries. Defer consistently hard-to-cut skin and the hour-scale scratch example as possible later development. Keep wounds, pain and exhaustion consequential.
-4. **PWR-04 · Nysera, distance-mastery.** The current aspiration is a highly mobile combat archer. Propose deliberate short relocation and a credible combat use under pressure, with safe destinations, concentration and fatigue still binding. Leave seamless repeated repositioning for later development.
+1. **PWR-01.** Before confronting Nhaleth, Kaelin integrates Time and Power in one weave. He has incomplete control. Keep focused discharge experimental. Neither reliable repetition nor a compound attack at Underhollow is required. Preserve the gulf between Kaelin, historical Aldemar and Nhaleth even under restraint.
+2. **PWR-02.** Kaelin observes, coaches and experiments with Kimmi. She makes her own deliberate adjustments. The intervention in Sylvan's weave proves something extraordinary is possible. Its mechanism, repeatability and further applications remain unresolved. No mandated failed test.
+3. **PWR-03.** Kimmi's exceptional strength, resilience and accelerated healing predate awakening. Significant gains outstrip support before she learns to reinforce her body. No fixed injury, durability or healing thresholds. Keep the old hour-scale scratch example and extreme cutting resistance as possible later developments only. End on staff receipt and connection.
+4. **PWR-04.** Shimmer is established. Nysera achieves short combat relocation with concentration, fatigue and vulnerability still relevant. Defer sustained chaining, extended relocation, carrying others and portals. Preserve other undeveloped Distance concepts as proposals.
 
-These are possible ceilings and demonstrations. No scene placement, fixed technique or mandatory training sequence follows from this review.
+Sylvan and historical Aldemar use the existing discovery track kind. Their mastery is established. The change is in what readers appreciate. All tracks retain their identifiers. R05 should distinguish demonstrations from advances in reader-facing magic scale. R06 determines the forms and placements, with no new required scenes or techniques. Preserve optional demonstrations from 2c7ccfa as possibilities only.

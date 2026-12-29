@@ -43,7 +43,7 @@ scenes:
 tracks:
 - id: nature-revelation
   title: Revealing Sylvan's mastery of Nature
-  kind: capability
+  kind: discovery
   participants:
   - domain/anvernish/world/bios/sylvan
   milestones:
@@ -108,51 +108,28 @@ tracks:
       another dimension; Kaelin does not independently weave Vitality.
       Exact healing mechanics stay open.
   - id: tests-kaelin
-    title: The scholar tests the anomaly
+    title: The limits of even a master's knowledge
     delta: >-
-      Sylvan deliberately shows or opens a weave and asks Kaelin
-      whether he can perceive what she wants him to see. He cannot
-      reliably perceive that particular weave or reproduce the
-      extraordinary intervention from the panther. Her scholarly
-      curiosity and caution lead her to take the party toward the
-      Sanctum of Embers to investigate his potential.
-    before: She has witnessed an unprecedented intervention during a crisis.
-    after: >-
-      The reader understands Sylvan as a careful investigator with
-      deep expertise but no complete explanation for Kaelin.
-    disclosure: >-
-      A proposed embedded test on the post-panther journey; exact
-      weave, wording, location and circumstances remain open. This
-      does not remove Kaelin's established weave-sight or imply that
-      he cannot see any weaves. His independent second dimension is
-      confirmed at the temple, not by this test.
+      Sylvan's curiosity about Kaelin shows the reader how carefully she
+      distinguishes seeing threads from understanding or changing them.
+      Even she cannot yet explain what happened when he saved Kimmi.
+    before: Readers have seen the confidence of a practitioner with centuries of experience.
+    after: They see how much she knows and where that knowledge ends.
+    disclosure: No particular test or result is required. The repeatability of the intervention remains open.
   - id: underhollow-full-mastery
-    title: The terrifying depth of Nature
+    title: The depth of her mastery
     delta: >-
-      At the first demon battle, Sylvan fights ferociously and reveals
-      a scale, precision and coordination of Nature weaving the reader
-      has not yet fully experienced in the present-day story. Show her
-      using living material as formidable magical weapons, restraints
-      and attacks from multiple directions, manipulating the terrain
-      and maintaining several different Nature weaves together as the
-      environment permits. Despite that extraordinary display, the
-      group loses to the demon.
-    before: Reader has seen grace, healing, communion and restrained displays of mastery.
-    after: >-
-      Reader understands the frightening depth of her centuries of
-      expertise and the demon's ability to overcome it.
+      Readers come to appreciate the scale, precision and coordination
+      Sylvan already commands within Nature. That understanding gives
+      them a measure of what it means for Nhaleth to overwhelm the party
+      even while the binding still constrains him.
+    before: Her effortless grace can obscure the extent of her ability.
+    after: The reader understands what centuries of depth in one dimension can achieve.
     disclosure: >-
-      The Underhollow is the principal present-day showcase of her
-      offensive power. Draw from established capabilities such as
-      empowered roots, vines, thorns, needles, leaves, venoms, living
-      swarms, and treewalking where applicable; select actions consistent
-      with the cave's available living material and the surrounding
-      terrain. Carried seeds are an existing possibility, not a
-      requirement. Do not invent a forest in the cave, a universal
-      reserve of weapons, new dimensions or generic magical constructs.
-      Make the display visceral and varied rather than a checklist
-      of every trick. Earlier flashbacks may establish her formidable
-      reputation without exhausting the present-day spectacle.
+      Leave the demonstrations and their placement to spine integration.
+      Underground she has fewer living pathways and materials to work with.
+      Establish what life is available before drawing on it. Her skill
+      remains intact. Nature grants no general command of bare stone.
 - id: guilt-and-forgiveness
   title: From protecting life to taking part in it
   kind: internal

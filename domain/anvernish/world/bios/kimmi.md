@@ -267,7 +267,7 @@ Before the panther, those extraordinary physical characteristics largely exist a
 
 She remains recognizably human and feminine as her capabilities increase. Increasing strength does not require a corresponding increase in physical size.
 
-After the panther she is Vitality. The awakening is not the first appearance of extraordinary physical capabilities. It is a fundamental change in her ability to develop, strengthen, and sustain those capabilities. She begins developing them deliberately through meditation and internal weaving. She comes back stronger and more rugged.
+After the panther she can deliberately strengthen and sustain the physical gifts she already has. Her strength initially outpaces her body's ability to support it. Through meditation and experimentation she learns to reinforce the supporting structures as well. Kaelin helps her recognize imbalances with weave-sight. Kimmi adjusts her own internal Vitality weave.
 
 Through meditation, practice, and the development of her internal weave, she becomes progressively stronger, more durable, more resistant to physical impacts, more resistant to cutting and penetrating injuries, more capable of handling extraordinary physical loads, and faster at healing. Her skin eventually becomes increasingly difficult to cut. Those developments occur progressively. They do not arrive all at once after the panther.
 
