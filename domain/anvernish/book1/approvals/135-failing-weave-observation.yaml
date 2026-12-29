@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/135-failing-weave-observation
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-26T20:23:28+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/observations/135-failing-weave
+- domain/anvernish/book1/worldstate/135-failing-weave
+hashes:
+  prose: 49ebd7367f8a0010398076f6dbc14334f188adf14e4bcf1db121521ba10f40ec
+  observation: d89860cd535f65cb584849983a699b55ed0158aa353c83fde29462f6c47266f2
+notes: Observation approved for domain/anvernish/book1/scenes/135-failing-weave. Derived worldstate follows this observation and was not approved independently.

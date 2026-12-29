@@ -30,7 +30,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 7. **Magical perception.** Confirm innate sensing without weaving, and set its limits.
 
-8. **Mountains.** Locked 21 December 2026. They live and guard the original cage at the mountain-top ledge of the Hollow Mountain.
+8. **Mountains.** Locked 21 December 2026. They live and guard the original cage. Locked 26 December 2026: that cage is in the immense subterranean cavern deep within the Hollow Mountain.
 
 9. **Book One.** When and where the party encounters them waits for scenes and beats. The raw block gives Tharion and Vaelora a mountain meeting with Sylvan and her companions. Those two names are not confirmed.
 
@@ -54,7 +54,7 @@ They are neither inherently good nor evil.
 
 ## 2. Place
 
-They live and guard the original cage at the mountain-top ledge of the Hollow Mountain, in the Ashen Peaks.
+They live and guard the original cage in the immense subterranean cavern deep within the Hollow Mountain, in the Ashen Peaks.
 
 They typically live in bonded pairs. Those bonds may last for centuries.
 
@@ -97,7 +97,7 @@ They know their mountains. They can sense that something unnatural is stirring. 
 ## 9. Constraints
 
 - Alpine Lions are sapient mountain beings.
-- They live and guard the original cage at the mountain-top ledge of the Hollow Mountain.
+- They live and guard the original cage in the immense subterranean cavern deep within the Hollow Mountain.
 - They do not weave as humans weave.
 - Sylvan does not command them.
 - They are not mounts or permanent companions.

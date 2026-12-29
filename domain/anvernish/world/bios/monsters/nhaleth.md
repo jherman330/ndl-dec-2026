@@ -58,7 +58,7 @@ It weaves only through the host. It has dominated Aldemar and can control him to
 
 ## 2. Place
 
-The prison is the Hollow Mountain. The cage is at the mountain-top ledge. After the crack, Nhaleth dug down. The first Book One fight is the Underhollow, the new cave entrance lower on the mountain. The last fight is the original prison.
+The prison is the Hollow Mountain. The cage is an immense subterranean cavern deep within the mountain. After the crack, Nhaleth dug down. The first Book One fight is the Underhollow, the new cave entrance lower on the mountain. The last fight is the original prison.
 
 ## 3. History
 

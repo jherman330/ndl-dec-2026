@@ -1,4 +1,4 @@
-input_hash: d00db5009f8dbe49dc3fed5fb5aebeae81d9762e9f949dad2e1a7bc00abdaef6
+input_hash: 633c24179478eb3830bb03c1f27dee7726ef8f75a65c4bea7e6b9d20f9b1583c
 inventory_includes: []
 requested_sources: []
 selected:
@@ -684,6 +684,11 @@ projection:
     section_id: 20-open
   - source_id: domain/anvernish/book1/spine
     section_id: point-7
+- kind: preceding
+  text: Presentation order places a standalone untitled interlude after childhood and before this road. The reader has seen an obscured presence testing a lattice in an unnamed cavern. No Watch character witnessed or knows that event. Do not narrate it on the road. These are preceding circumstances, not mandatory beats.
+  sources:
+  - source_id: domain/anvernish/book1/scenes/130-childhood
+    section_id: preceding-events
 unresolved_questions:
 - Exact path from Highmere to Stonehollow, elapsed time, and any intermediate settlement stay open.
 - Climates, borders, and distances beyond standing approximate times stay open.
@@ -709,6 +714,7 @@ temporal_limitations:
 - No relationship artifacts were found. Interpersonal knowledge currently lives in biographies and world files.
 - Resolved worldstate currently lists Kimmi and Kaelin conditions. Supporting-cast current conditions live in their biographies.
 - Approved outside-tavern observation records the Stonehollow departure. The woman from Stonehollow may raise concern. She must not establish missing people, a fallen settlement, or trapped children.
+- The Failing Weave interlude is presentation predecessor only. The party does not know it.
 notes: Selection refreshed after the road card, beats, and heatmap were revised to compress the journey, drop the shield-strap problem, and stop restaging Kimmi's strength. Selected sources unchanged. The Watch organization remains distinct from the traveling patrol.
 scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
 work: domain/anvernish/book1/work

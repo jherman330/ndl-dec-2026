@@ -49,3 +49,4 @@ These records persist standing decisions so a closed question can be cited as ad
 | [0043-kimmi-does-not-own-the-tavern.md](0043-kimmi-does-not-own-the-tavern.md) | Kimmi does not own the watch tavern. |
 | [0044-observations-as-contribution-journal.md](0044-observations-as-contribution-journal.md) | Approved observations are the contribution journal. |
 | [0045-commander-aldric-venn.md](0045-commander-aldric-venn.md) | Kimmi's superior is Commander Aldric Venn. |
+| [0046-hollow-mountain-cavern.md](0046-hollow-mountain-cavern.md) | The original prison is an immense subterranean cavern deep within the Hollow Mountain. |

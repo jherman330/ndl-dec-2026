@@ -67,7 +67,7 @@ Avernesh is the world. Eldara is a continent. Valdren is a kingdom. Highmere is 
 
 Sylvan belongs to the Elderwood, the Verdant Hollow, Yigoryl, and the old prison country. Yigoryl lives in Yigoryl's Canyon, lower in the mountains, still deep in woods and nature. The grotto is a feature within that canyon. It is the heart of life on the planet, and a retreat to heal. They rest there and choose each other, in a later scene than the healing and the staff. The Sanctum of Embers is ground she knows, in the Ashen Peaks. It is not the grotto. The temple entrance is dilapidated and overgrown.
 
-The demon is fought in two places. The first field is the Underhollow, a new cave entrance lower on the Hollow Mountain. It is not the cage site. The last fight is at the original prison. The Hollow Mountain is the prison. The cage is at the mountain-top ledge. Alpine Lions live there and guard it. Water eroded a crack over the centuries. The demon exploited it, dug down, and is still caged, only stretched and weaker.
+The demon is fought in two places. The first field is the Underhollow, a new cave entrance lower on the Hollow Mountain. It is not the cage site. The last fight is at the original prison. The Hollow Mountain is the prison. The cage is an immense subterranean cavern deep within the mountain. Alpine Lions live there and guard it. Water eroded a crack over the centuries. The demon exploited it, dug down, and is still caged, only stretched and weaker.
 
 ## 6. Races and Species
 
@@ -167,7 +167,7 @@ Giants are monsters. Grub Giants live in wilderness. Crag Giants live in mountai
 
 The Cavern Crawler is an underground predator. It can live in any underground place. Its bio is `domain/anvernish/world/bios/monsters/cavern-crawler.md`.
 
-Alpine Lions are sapient mountain beings. They live and guard the original cage at the mountain-top ledge of the Hollow Mountain. Their bio is `domain/anvernish/world/bios/monsters/alpine-lions.md`.
+Alpine Lions are sapient mountain beings. They live and guard the original cage in the immense subterranean cavern deep within the Hollow Mountain. Their bio is `domain/anvernish/world/bios/monsters/alpine-lions.md`.
 
 ## 16. Artifacts and Relics
 

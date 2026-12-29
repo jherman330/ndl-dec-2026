@@ -69,7 +69,7 @@ His name is Aldemar. He is 6 feet 3 inches and about 225 pounds, strong and broa
 
 ## 2. Place
 
-He belonged to the world of his age. He is now inside the demon. The demon wears him. The outer body is about eight and a half feet. The prison is the Hollow Mountain. The cage is at the mountain-top ledge.
+He belonged to the world of his age. He is now inside the demon. The demon wears him. The outer body is about eight and a half feet. The prison is the Hollow Mountain. The cage is an immense subterranean cavern deep within the mountain.
 
 ## 3. History
 

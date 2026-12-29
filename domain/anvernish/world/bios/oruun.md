@@ -29,7 +29,7 @@ He is not a human, and he is not a weaver.
 
 ## 2. Place
 
-He is the Hollow Mountain, in the Ashen Peaks. The original prison is at his mountain-top ledge. Alpine Lions live there and guard it. The last fight is there.
+He is the Hollow Mountain, in the Ashen Peaks. The original prison is an immense subterranean cavern deep within him. Alpine Lions live there and guard it. The last fight is there.
 
 The first fight is at a new cave entrance lower on him. That entrance is not the cage site.
 

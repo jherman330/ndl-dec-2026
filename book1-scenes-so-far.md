@@ -1,10 +1,8 @@
 # Anvernish — Book One
 
-Scenes written so far. One current canonical text per scene.
-All Act One scenes use the promoted canonical pages.
-Reading order is Cold Open through Panther Encounter as assembled below.
+Act One. Canonical scene prose in reading order.
 
-## Cold Open
+## Prologue
 
 He existed before time and space knew which direction to go.
 
@@ -52,7 +50,8 @@ He drew his eye away, and distance came hurrying once more to fill the place whe
 
 Behind him, on the little stone, the shadows had begun to move.
 
-## Ordinary Life
+
+## Chapter One
 
 Elsie was in the ditch again.
 
@@ -136,7 +135,8 @@ Her husband, sitting in the wet grass, did not open his eyes. "Did she even stop
 
 "No," said his wife.
 
-## The Watch Tavern
+
+* * *
 
 “If you’re going to kiss me,” Kimmi said, “let me put the shield down.”
 
@@ -242,7 +242,8 @@ Kimmi took her shield from beside the door. She put her arm through the straps a
 
 She opened the door and went out. The last thing she heard from the room was the knife going through the crust of the loaf.
 
-## Outside the Tavern
+
+* * *
 
 Kimmi held the tavern door while Brenna and the two from the dice came out. The last was still buckling his sword belt. Behind him a bench scraped and somebody called for another round, and then the latch fell and Kimmi could hear the thin stream of water running into the trough.
 
@@ -300,7 +301,8 @@ Kimmi gave the lash a last tug on her way past. It held. She untied her gray and
 
 The woman gathered her reins. The men turned their horses. Kaelin brought his mare level with the gray, leaving Kimmi room to turn without looking back to see if she needed it. She turned, and he came with her. At the mouth of the yard they drew up shoulder to shoulder, their horses facing the dark.
 
-## Childhood
+
+## Chapter Two
 
 Twelve years earlier, Kaelin sat in a schoolhouse a few miles from Highmere and worked out that the miller was owed a hundred and eight sacks of barley. He got there by making the four lots of twenty-seven into thirties and taking away a dozen. At twelve he was supposed to set out his sums in columns. He knew how. He was about to do it when the spider came down off the window latch.
 
@@ -396,7 +398,41 @@ Kimmi nodded. She took the edge of the blanket and pulled it across Kaelin's lap
 
 The gate opened again. A watchman came in carrying a boy neither of them knew. They moved along the bench to make room, and when they settled back against the wall, they were still shoulder to shoulder.
 
-## The Road to Stonehollow
+
+* * *
+
+The land still held its green.
+
+Fields ran toward a river that kept its light. Birds crossed the air in ordinary numbers. Then the green thinned. Trees stood farther apart, then closer, then wrong. Needles browned on the branch. Bark split without wind. No bird lifted. No small life moved in the leaf-litter. The wood went dark without becoming night, as if the color had been drawn down out of it and not returned.
+
+The ground opened.
+
+Stone took the descent. Not a stair, and not a made road: a falling of the world into itself, layer under older layer, until the weight of the mountain was no longer above but around. The dark here was not empty. It had grain, and age, and a cold that belonged to rock that had never known a season.
+
+The cavern was large enough that distance lost its use.
+
+Pillars rose from a floor that could not be seen whole. They were not cut. They stood as if the world had cooled around them and left them standing, monumental, older than any name a later age might give a mountain. From their heights, and from their buried feet, threads ran inward.
+
+The lattice hung between them.
+
+It was roughly a sphere, and it was not still. Multicolored weaves crossed and recrossed, some fine as hair, some thick as rope, some bright enough to throw color onto the nearest stone. The working moved. Strain traveled. A thread took a load and passed it on. Beauty lived in that motion, and so did labor. The sphere was opaque. Whatever it held could not be seen except as a darkness that did not belong to the cavern.
+
+The darkness leaned.
+
+It did not rush. It set itself against one curve of the membrane and pressed, slowly, until the weave stretched and the colors thinned along the strain. The pillars took the pull. Dust loosened from stone that had not shed dust in a long time. Then a few strands broke. They fell, turning, and the light went out of them before they reached the floor.
+
+Power came from nowhere the eye could follow. The damaged section drew closed. New threads found the old anchors. The sphere was whole again.
+
+Below, the fallen strands did not vanish. They lay among others already spent, a pale drift of dead color on the cavern floor, thicker than a first glance allowed. The repair had not taken them back.
+
+The darkness withdrew.
+
+It waited. Then it moved to another curve, not the one it had already tested, and pressed again, with the same unhurried weight.
+
+* * *
+
+
+## Chapter Three
 
 A miller was coming into Highmere as they rode out, flour on the black dog trotting under his cart. The gatekeeper made him pull in against the wall to let the horses pass. Kimmi thanked him as she went by. The miller raised a hand without opening his eyes.
 
@@ -498,7 +534,8 @@ An old wall ran behind the trough. Kimmi sat on a fallen length of it and dug ou
 
 Kimmi took the piece he offered. She ate it, watching him. He was close enough that she could see the pale stubble along his jaw and the nick on his knuckle where the knife had slipped some other day. The blade paused. He did not look at her. Then he went on cutting, his shoulder against hers, and kept his eyes on the apple.
 
-## Youth Flashback
+
+* * *
 
 Two years earlier, the evening had gathered itself in the common yard the way evenings did when the work was done and no one was in a hurry to go home. Lanterns hung from the eaves of the long hall, their light gold and uneven, and someone had rolled a pair of barrels out from the shade so the younger folk could sit without crowding the benches. The air smelled of woodsmoke, spilled cider, and the last of the day’s bread. Beyond the yard the fields lay dark and quiet. Highmere’s walls were a rumor on the southern horizon, too far to see and close enough that people still spoke of the capital as if it were a neighbor who kept to himself.
 
@@ -648,7 +685,8 @@ They drank. The lanterns swung a little in the wind. Across the yard the poles w
 
 She looked once more at his shoulders, because she could, and because no one who mattered would make her ashamed of it. Then she turned back to her friends, and the yard went on being glad.
 
-## Stonehollow Approach
+
+* * *
 
 Kaelin turned the apple until he found a strip of red neither of them had bitten. He held it out to Kimmi.
 
@@ -710,7 +748,8 @@ A dinner pail sat on the far parapet. Someone had wedged a chip of slate under i
 
 Kimmi drew rein. Behind her, a bit rang once against a horse’s teeth. Then all she could hear was water running under the bridge.
 
-## Stonehollow Investigation
+
+## Chapter Four
 
 An elk lay across the entrance to Stonehollow. Its antlers had caught in the gate, and one leaf hung crooked against its neck. Kimmi could see the long fur under its jaw stirring. She thought it was breathing until the wind dropped.
 
@@ -818,7 +857,8 @@ Kimmi ducked under the lintel, her shield up and the lamp held low over the rail
 
 She was already looking for the turn.
 
-## Stonehollow Mine Encounter
+
+* * *
 
 “Back!” Renn shouted from somewhere below. “Get back from it!”
 
@@ -948,7 +988,8 @@ The child with bare feet was trying to walk without touching the sleepers. Garri
 
 Kaelin kept his sword out until they rounded the bend. The rails were quiet now. He could hear the children breathing.
 
-## Mine Aftermath
+
+* * *
 
 The rails climbed toward the mouth in a long, wet grade. Kimmi kept Renn’s arm across her shoulders and set her good leg first on each sleeper. The cloth above her boot had gone dark and stiff. Every step pulled the rake in her thigh, a hot line that opened and closed with the stride. She did not let him feel her hitch.
 
@@ -1124,7 +1165,8 @@ Kimmi stood a moment, long enough to be sure he was only sitting, only breathing
 
 Inside, she lay down again and listened to the settlement breathe.
 
-## Elderwood Hunt
+
+## Chapter Five
 
 The figure moved through the Elderwood as if the wood had a grain, and knew it.
 
@@ -1144,7 +1186,8 @@ Then the shadow was there again, farther on, still going.
 
 The figure did not look back. The walker followed the dark until even the interruption of its passing was gone. Behind, or ahead, the Elderwood kept whatever had been disturbed. The night offered no name for the thing being closed upon, and no sign of where that closing would end.
 
-## Panther Encounter
+
+* * *
 
 Morning came thin and gray over Stonehollow, the kind of light that made the mine head look unfinished. Kimmi woke in the storehouse with the blanket twisted around her knees and the old habit of testing the hurt before she trusted the day. She put her palm to the thigh Brenna had bound. The cloth was stiff with yesterday. Under it the three furrows had closed to a pale seam, tender if she pressed, and that was all.
 

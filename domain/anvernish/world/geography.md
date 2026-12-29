@@ -32,9 +32,9 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 4. **The mage school.** Locked 21 December 2026. The mage school is killed. The childhood scene can be the kids in a classroom. That classroom is not a mage school.
 5. **The valley.** Locked 21 December 2026. The choosing and Yigoryl are one place: the canyon. Multiple scenes. The waterfall, the lake, and the feeling of being held live there. Timing lives in scenes and beats. The Verdant Hollow remains Sylvan's home.
 6. **The first field.** The first field is the Underhollow, the new cave entrance lower on the Hollow Mountain. It is not the cage site. The failing prison can still yank the demon back there. Locked 21 December 2026: the name is the Underhollow.
-7. **The cage.** Locked 21 December 2026. The original cage is at the mountain-top ledge of the Hollow Mountain. Alpine Lions live there and guard it. Remaining shape on that ledge can wait.
+7. **The cage.** Locked 26 December 2026. The original prison is an immense subterranean cavern deep within the Hollow Mountain. This supersedes the earlier mountain-top ledge staging. Alpine Lions live and guard that cage. Remaining cavern shape beyond the established pillars and lattice can wait.
 8. **The childhood place.** Locked 22 December 2026. The childhood scene takes precedent. The attack happens in a schoolhouse in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults. The childhood scene is a memory, not a country traveled back to in this book. Kimmi is 8. Kaelin is 12. Varkesh attack. The settlement name and the exact beats wait for scenes.
-9. **Alpine Lions.** Locked 21 December 2026. They live and guard the original cage at the mountain-top ledge of the Hollow Mountain. When and where the party encounters them waits for scenes and beats.
+9. **Alpine Lions.** Locked 21 December 2026. They live and guard the original cage. Locked 26 December 2026: that cage is in the immense subterranean cavern deep within the Hollow Mountain. When and where the party encounters them waits for scenes and beats.
 10. **Cavern Crawlers.** Locked 21 December 2026. They can live in any underground place. Whether they appear in Book One, and where, waits for scenes and beats. Geography is updated after that.
 11. **Varkesh.** Locked 21 December 2026. They rove in bands and raid various parts. Book One does not go after their homeland.
 12. **Giant kinds.** Locked 21 December 2026. Grub Giants live in wilderness. Crag Giants live in mountains. Briar Giants live in woodland.
@@ -86,7 +86,7 @@ Locked 21 December 2026 from the 20 December geography draft. The Sanctum of Emb
 | Principal mountain range | the Ashen Peaks | High country beyond the frontier |
 | High mountain country | the White Crown | High peaks |
 | First fight with the demon | new cave entrance, lower on the Hollow Mountain | Name waits for scenes and beats. Not the cage site. The failing prison can still yank the demon back |
-| Original prison | the Hollow Mountain, mountain-top ledge | The cage. Alpine Lions live and guard it |
+| Original prison | the Hollow Mountain, immense subterranean cavern | The cage, deep within the mountain. Alpine Lions live and guard it |
 | Childhood place | A settlement in the vicinity of Highmere | A memory. Not a country traveled back to in this book. Highmere remains the town they serve in as adults |
 
 Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains are superseded names.
@@ -180,7 +180,7 @@ The Flight of Life riverside settlement is not a lock. The assignment is Stoneho
 
 The Ashen Peaks are the range beyond the frontier. Snow, valleys, caverns, plateaus, volcanic formations, ruins, and high country largely untouched by human rule.
 
-Alpine Lions are sapient mountain beings. Their bio is `domain/anvernish/world/bios/monsters/alpine-lions.md`. They live and guard the original cage at the mountain-top ledge of the Hollow Mountain. When and where the party encounters them waits for scenes and beats. The White Crown remains high mountain country.
+Alpine Lions are sapient mountain beings. Their bio is `domain/anvernish/world/bios/monsters/alpine-lions.md`. They live and guard the original cage in the immense subterranean cavern deep within the Hollow Mountain. When and where the party encounters them waits for scenes and beats. The White Crown remains high mountain country.
 
 Crag Giants live in the mountains. Giants remain monsters, not a nation. The family bio is `domain/anvernish/world/bios/monsters/giants.md`.
 
@@ -200,13 +200,13 @@ Locked 21 December 2026, for now. During the centuries, water dripped and eroded
 
 ## 14. The Hollow Mountain
 
-The Hollow Mountain is the original prison, in the Ashen Peaks. The cage is at the mountain-top ledge. Alpine Lions live there and guard it. The last fight is at the original prison.
+The Hollow Mountain is the original prison, in the Ashen Peaks. The cage is an immense subterranean cavern deep within the mountain. Alpine Lions live there and guard it. The last fight is at the original prison.
 
 The mountain is older than the imprisonment. It was not originally made as a prison. His name is Oruun. Hollow Mountain remains the place name.
 
 The cage is failing and has not failed. Locked 21 December 2026, for now: water dripped and eroded the rock over the centuries. The demon saw a small crack and exploited it. He dug down. He is still caged, only stretched and weaker.
 
-The cage is at the mountain-top ledge. Remaining shape on that ledge can wait.
+The cage is in that immense subterranean cavern. Remaining cavern shape beyond the established pillars and lattice can wait.
 
 Sylvan and other weavers fought and imprisoned the demon. The other weavers' names are open. They are not multi-weavers. The 20 December draft's life-force sacrifice is not locked.
 
@@ -266,7 +266,7 @@ A creature should have a place it lives. Populations are not locked to rigid bor
 | Crag Giant | Mountains |
 | Briar Giant | Woodland |
 | Cavern Crawler | Any underground place |
-| Alpine Lions | Mountain-top ledge of the Hollow Mountain. They guard the original cage |
+| Alpine Lions | Immense subterranean cavern deep within the Hollow Mountain. They guard the original cage |
 
 The 20 December draft adds a fuller distribution: heartland wildlife; outer-forest fairies, sprites, and grazers; deep-forest panthers, Moonharts, Grovekeepers, and River Nymphs; foothill Grub Giants and Varkesh; underground Crawlers; high-mountain Alpine Lions and Crag Giants. That distribution is proposed. It does not drop unicorns, the owlbear, or the treant from the world file.
 
