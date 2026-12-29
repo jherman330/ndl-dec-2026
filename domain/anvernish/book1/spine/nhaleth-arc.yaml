@@ -132,3 +132,27 @@ tracks:
     before: It seeks a way out while its host deteriorates.
     after: Its need for a viable host remains unresolved beyond Book One.
     disclosure: No pursuit, victim or route is shown after the escape in this book.
+- id: reader-and-containment
+  title: What the reader can infer about the prison
+  kind: discovery
+  milestones:
+  - id: failing-lattice
+    title: Damage outpaces apparent repair
+    delta: Only the reader sees a confined presence repeatedly test the lattice. Spent strands accumulate even as replacements appear.
+    disclosure: Failure is a possibility. The Watch gains no knowledge here. Withhold identity, location, repair source and the cause of the displacement.
+  - id: regional-pattern
+    title: A possible connection
+    delta: Wildlife displacement gives readers reason to connect scattered dangers to the lattice. Investigators build their own account from local evidence.
+    disclosure: Mining may have intruded on crawler territory. Neither aggression nor proximity proves a connection to Nhaleth. Leave individual causes open.
+  - id: restrained-danger
+    title: The scale of the danger
+    delta: At Underhollow Kaelin recognizes how severely the binding still limits an overwhelming opponent. The reader can reassess the earlier signs of strain.
+    disclosure: The party withdraws believing containment holds. Unusual attention to Kaelin cannot explain the host motive.
+  - id: suspected-escape
+    title: A reason to doubt containment
+    delta: The shudder and Yigoryl's reaction can leave readers strongly suspecting escape. Escape after withdrawal is true and remains unconfirmed on the page.
+    disclosure: >-
+      Kaelin knows the restraints held during retreat. Kimmi experiences the disturbance and receives the staff.
+      Neither has confirmation of escape. Sylvan may recognize a danger without knowing its extent.
+      Yigoryl recognizes urgency. His precise understanding remains open. Oruun's assistance establishes
+      no knowledge of later events. Nysera needs independent evidence or a report. No viewpoint confirms escape.

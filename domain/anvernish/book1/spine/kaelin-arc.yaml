@@ -492,3 +492,22 @@ tracks:
     delta: At Underhollow Kaelin perceives how much of the binding still holds despite Nhaleth's overwhelming strength.
     after: He understands why they must retreat. The construction of the binding remains beyond him.
     disclosure: A use of existing perception. No binding attempt or new dimension is implied.
+- id: recognizing-multi-weaving
+  title: Who understands Kaelin's gifts
+  kind: discovery
+  milestones:
+  - id: unusual-gifts
+    title: Evidence of unusual ability
+    delta: Kaelin experiences his gifts directly. Readers can compare his perceptions with visible effects. Kimmi knows what she witnesses and what he shares.
+    disclosure: Nysera and Sylvan each require access to evidence. Familiarity with magic alone reveals nothing about Kaelin.
+  - id: naming-the-gift
+    title: Identifying a multi-weaver
+    delta: Kaelin applies the name to himself. Readers can infer the classification independently. Kimmi needs evidence or a disclosure of her own.
+    disclosure: Nysera may draw a professional conclusion and Sylvan may recognize a historical parallel. Neither conclusion automatically reaches anyone else. Nhaleth recognizes the potential at Underhollow privately.
+  - id: meaning-of-the-name
+    title: Understanding the consequences
+    delta: Kaelin confronts the personal stakes of fears he already knows. Readers reassess the history through Aldemar's mastery and Sylvan's account.
+    disclosure: >-
+      Kimmi's familiarity with Kaelin need not include historical knowledge. Nysera weighs personal trust against professional caution.
+      Sylvan brings her own experience of loss. Track each person's evidence separately during integration.
+      Recognition, naming and understanding may occur at different times for each observer. No public disclosure is required.

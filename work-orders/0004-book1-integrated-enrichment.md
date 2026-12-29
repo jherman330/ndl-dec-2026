@@ -4,7 +4,7 @@ Baseline main: c65124481a6835a4c0a551780b0f06467d3c1ef4. Actual Git tag creation
 
 ## Phase 0 — Canon and Book One scope reconciliation (HITL prerequisite)
 
-Status: R00–R04 and suspect recovery complete. R05 is in progress. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
+Status: R00–R05 and suspect recovery complete. R06 is in progress. Autonomous enrichment remains paused until author approval of this phase. Preserve lifetime character truth and post–Book One material without assigning deferred events to Book Two.
 
 | Pass | Scope | Status |
 |---|---|---|
@@ -13,8 +13,8 @@ Status: R00–R04 and suspect recovery complete. R05 is in progress. Autonomous 
 | R02 | Emotional, identity, responsibility and relationship journeys | Complete |
 | R03 | Power journeys and Book One capability ceilings | Complete |
 | R04 | Antagonist and historical journeys; defer liberation, destruction and sacrifice | Complete |
-| R05 | World, threat and reader knowledge journeys | In progress |
-| R06 | Book/work definition, narrative brief, original spine, V2 and act definitions | Pending |
+| R05 | World, threat and reader knowledge journeys | Complete |
+| R06 | Book/work definition, narrative brief, original spine, V2 and act definitions | In progress |
 | R07 | Cross-artifact verification: scene cards, beats, prose, world-state snapshots, tags, heatmaps, visualizations, schemas, tooling, instructions and roadmap | Pending |
 
 ### Execution checklist
@@ -23,7 +23,7 @@ Status: R00–R04 and suspect recovery complete. R05 is in progress. Autonomous 
 - [x] R02 Reconcile emotional/relationship/identity/responsibility milestones and destinations.
 - [x] R03 Reconcile power milestones, demonstrations and end-of-book ceilings; staff received, not mastered.
 - [x] R04 Reconcile Nhaleth and Aldemar tracks; actual escape author-only; preserve later material.
-- [ ] R05 Reconcile world and reader journeys; distinguish truth, character knowledge, reader knowledge and inference.
+- [x] R05 Reconcile world and reader journeys; distinguish truth, character knowledge, reader knowledge and inference.
 - [ ] R06 Reconcile book definition, brief, spine and acts; preserve V2 as candidate until approved.
 - [ ] R07 Classify downstream artifacts retain/revise/relocate/defer/regenerate; preserve valid historical snapshots and existing prose; check generic NDL remains book-agnostic.
 - [ ] R08 Final cross-artifact validation and author approval to resume autonomous enrichment.
@@ -240,3 +240,16 @@ Complete prior versions remain in both arc files at fcb234a. No later volume is 
 ## R05 knowledge and disclosure
 
 Audit author truth, individual knowledge, reader evidence and inference separately. Carry forward the approved R04 boundaries, the reader-only lattice glimpse in 135, and the distinction between mastery and discovery. Track discrepancies for R06 and R07 without rewriting prose or observations.
+
+### Approved KNOW-01 through KNOW-05
+
+- KNOW-01 and KNOW-02. Scene 135 links threat and reader discovery separately. Track regional suspicion without giving investigators the cutaway or treating a territorial crawler attack as proof.
+- KNOW-03. Kaelin’s discovery track separates evidence, naming and consequences for each observer. R06 should associate milestones only where supported. R07 should check each character’s evidence against the card and prose.
+- KNOW-04. Sylvan speaks from sincere belief. Protect Aldemar’s survival across all viewpoints.
+- KNOW-05. Escape is author truth. Preserve strong reader suspicion and distinct character limits through the gift. Neither Sylvan nor Yigoryl automatically knows the full cause.
+
+## R06 initial comparison
+
+Keep work.yaml as the book record and spine-v2.md as a candidate. Reconcile the old 16 points and four acts with the approved ending. Act 3 discloses the host motive and escape. Act 4 carries deferred events. V2 point 69 and the route need separate treatment of Underhollow and the original prison. Preserve the existing opening, scene 135 and the historical rift without duplication.
+
+Pending structural review covers the five-act framework, Panther pacing, two Verdant Hollow visits, Timberfall and Nysera’s independent investigation. No new placements approved.

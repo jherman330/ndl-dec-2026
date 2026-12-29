@@ -81,6 +81,15 @@ scenes:
   scene_id: domain/anvernish/book1/scenes/135-failing-weave
   plan_id: act1-failing-weave
   note: Standalone untitled interlude after childhood and before the road. Only the reader sees an obscured presence testing a lattice in an unnamed cavern. The Watch learns nothing from this cutaway.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/nhaleth-arc#release-and-aberrant-power/pressure-within-prison
+    role: delta
+    status: proposed
+    alignment: existing
+  - milestone_ref: domain/anvernish/book1/spine/nhaleth-arc#reader-and-containment/failing-lattice
+    role: delta
+    status: proposed
+    alignment: existing
 - order: 7
   title: The road to Stonehollow
   status: written
