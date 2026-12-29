@@ -9,7 +9,7 @@ Status: pending inventory verification. Autonomous enrichment below is paused un
 | Pass | Scope | Status |
 |---|---|---|
 | R00 | Repository inventory; verify prior world canon reconciliation and application | Complete (inventory-level) |
-| R01 | Character bios: Kaelin, Kimmi, Sylvan, Nysera, Aldemar, Nhaleth, Aurex/Vael/Solis, Yigoryl, Oruun, supporting cast | Pending |
+| R01 | Character bios: Kaelin, Kimmi, Sylvan, Nysera, Aldemar, Nhaleth, Aurex/Vael/Solis, Yigoryl, Oruun, supporting cast | In progress — batch 1 |
 | R02 | Emotional, identity, responsibility and relationship journeys | Pending |
 | R03 | Power journeys and Book One capability ceilings | Pending |
 | R04 | Antagonist and historical journeys; defer liberation, destruction and sacrifice | Pending |
@@ -76,3 +76,16 @@ Confirmed exceptions to route:
 - R07: prior ledger documents ten downstream dispositions not yet applied; verify current status before edits.
 
 R00 inventory complete at artifact-family level; individual semantic reviews remain R01–R08. No new creative decisions or canon edits. Next: R01 bios, first HITL batch.
+
+## R01 — Bio review batch 1 (awaiting author decisions)
+Targeted review of eight principal bios; remaining profiles not yet reviewed. No bio edits.
+
+| ID | Existing | New scope / recommendation | Status |
+|---|---|---|---|
+| BIO-01 | kaelin.md ending lock and body: weak bind, final victory, Kimmi death/resurrection | Preserve as deferred material, not Book One; end with recognizing restrained demon and choosing retreat. Do not require weak bind in first encounter. | Pending |
+| BIO-02 | kaelin.md motivation: curiosity, Kimmi, responsibility after panther | Add responsibility for Stonehollow victims as earlier emerging motivation; retain existing motives. | Pending |
+| BIO-03 | kimmi.md and kaelin.md: choose each other at Verdant Hollow; Kimmi bio explicitly places choosing after staff gift | Retain relationship destination but move choosing before final gift, potentially first sanctuary visit or return before shudder; author to decide timing or defer commitment. | Pending |
+| BIO-04 | kimmi.md staff weight/charging open; Yigoryl gift and song established | Lock receipt only at Book One ending; preserve future meditation/weight direction as post-book capability, no mastery or explanation at cut. | Pending |
+| BIO-05 | nhaleth.md first fight at Underhollow, cage yanks/thrashes it back; last fight at original prison | Reconcile first encounter location and mechanism with V2 cage confrontation and Oruun-assisted retreat; recommend keep exact staging open, no mercy, demon restrained, actual escape author-only, final destruction deferred. | Pending |
+
+Additional confirmed issues queued: Aldemar final act, Oruun final bind, Yigoryl exceptional communication, Sylvan reengagement, Nysera early investigative role and trust/power limits. Lizard bio already reconciled. Counts: 5 presented, 0 approved, 0 applied; remaining findings not yet enumerated.
