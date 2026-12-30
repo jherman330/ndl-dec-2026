@@ -61,7 +61,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 33. **Progression.** Short combat relocation is within her Book One capabilities. Sustained chaining, extended relocation, carrying others and portals are deferred. Dynamic shimmer, external displacement, aperture and portal archery remain proposals.
 
-16. **Loyalty.** Whether her allegiance to the Accord changes. How far she will go when her judgment conflicts with the Accord stays open.
+16. **Loyalty.** Nysera is loyal to the Accord and exercises independent judgment. How she would handle a disagreement remains open.
 
 20. **Displacer beast.** The raw notes compare her shimmer to a displacer beast. The panther lock replaced that older creature. Confirm the comparison stays out.
 
@@ -199,4 +199,4 @@ The master's name is Aldemar.
 
 ## 10. Open
 
-Rank. Background, family, and recruitment. Sylvan. The bow's origin and how it accumulates power. Dynamic shimmer. Extended relocation, external displacement, passenger blink, aperture, and portal archery. Portal mechanics. Loyalty. Personal interests. When the lizards tease Kimmi.
+Rank. Background, family, and recruitment. Sylvan. The bow's origin and how it accumulates power. Dynamic shimmer. Extended relocation, external displacement, passenger blink, aperture, and portal archery. Portal mechanics. Personal interests. When the lizards tease Kimmi.

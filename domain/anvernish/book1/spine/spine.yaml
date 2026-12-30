@@ -3,7 +3,7 @@ type: spine
 work: domain/anvernish/book1/work
 title: Book One
 status: draft
-summary: Five provisional acts from Highmere to the gift. Point order is working narrative order. Parallel investigations and historical material can move. Act labels, boundaries, lengths and scene counts remain flexible.
+summary: Five provisional acts from Highmere to the gift. Point order is working narrative order. Parallel investigations and historical material can move. Act labels, boundaries, lengths and scene counts remain flexible. Nysera's inspection begins early in parallel with the Watch. Point 14 marks her decision to extend it. Switch positions and frequency remain flexible.
 points:
 - order: 1
   title: Cold open
@@ -63,21 +63,24 @@ points:
   statement: Verdant Hollow lies deeper in Elderwood, separate from the waterfall grotto. The first visit to Yigoryl remains provisionally placed. Reserve the staff for the ending.
   serves: Familiarity and wonder are possibilities. Leave the visit's precise contribution and relation to Sylvan's decision open.
 - order: 14
-  title: Independent investigation
-  statement: Nysera independently investigates the developing threat. Her competence, motives, Accord loyalties and evidence matter before convergence. Assignment and introduction remain open.
-  serves: Give Nysera her own reasons to engage with the danger.
+  title: The inspection becomes an investigation
+  statement: >-
+    Nysera's routine Accord inspection of the region around the ancient prison has given her reason to keep looking.
+    Quiet territory or gradual changes in wildlife movement could have ordinary causes. As evidence accumulates she takes the old warning more seriously.
+    She extends the inquiry on her own evidence. Neither the identity of the prisoner nor a common cause for all disturbances is established for her.
+  serves: Reward the reader's suspicions while Nysera earns her conclusions independently.
 - order: 15
   title: Possible route through Timberfall
   statement: Candidate only. Test the outer Elderwood route toward the Ashen Peaks and whether Timberfall's trade with Stonehollow or an Accord connection advances an existing thread. Omit without a clear contribution. No unrelated crisis.
   serves: Test whether the frontier broadens understanding.
 - order: 16
   title: Convergence
-  statement: Provisional convergence after independent work. Preserve Nysera's judgment and caution. Leave timing, circumstances and any rescue open.
+  statement: The regional inquiry brings Nysera into contact with the party. Evidence that Kaelin may be a multi-weaver adds a second concern. She has a professional reason to stay involved. The route, circumstances and means of discovery remain open.
   serves: Bring independent evidence and conflicting judgments together.
 - order: 17
   title: Sanctum
   statement: >-
-    After bringing them to the Sanctum of Embers in the Ashen Peaks, Sylvan temporarily leaves on her own affairs. Each has room to explore independently among the Keepers. Kimmi finds her own connections and deepens her understanding of Vitality.
+    After bringing them to the Sanctum of Embers in the Ashen Peaks, Sylvan temporarily leaves on her own affairs. Each has room to explore independently among the Keepers. Kimmi finds her own connections and deepens her understanding of Vitality. Nysera has time to weigh Kaelin's choices, restraint and treatment of others. Her own relationship with Kimmi may deepen that understanding. Nysera learns to trust him personally while remaining alert to his potential and loyal to the Accord.
     Kaelin's hard-won discoveries in the Chamber of First Threads were once elementary lessons for children.
     Through experimentation he learns to integrate Time and Power before Underhollow, with much still beyond him.
     Aurex, Vael and Solis observe without disclosing their origin.
@@ -109,6 +112,9 @@ points:
   statement: The world shudders. Yigoryl reacts and expresses sorrow for the burden as Kimmi receives and connects with the staff. Readers may strongly suspect escape. No confirmation or assumption of complete knowledge for anyone in the party or Yigoryl. End immediately.
   serves: Close on the burden Kimmi accepts.
 hinges:
+- Introduce Nysera through ordinary fieldwork, with room for dry skepticism. Her original remit concerns the region alone. No inspection of the cage or assignment to pursue Kaelin is required.
+- Each switch back to Nysera must advance her understanding, change her objective or alter her assessment of danger. Readers can connect clues she has never seen. Keep institutional history, surviving Accord knowledge and her own briefing distinct.
+- Nysera eventually reports her findings to the Accord. Leave timing, contents, means and response open. Neither a confrontation nor a break with the order is implied.
 - 'Author-approved central narrative purpose (27 December 2026): discovery leads to responsibility. The world is much larger and more ancient than Kaelin and Kimmi understand at the outset, and so are their emerging capabilities and responsibilities. Two childhood friends grow into adulthood in the fullest sense: they recognize that their choices and powers carry consequences for others, and consciously accept responsibility to one another through the love and partnership they choose. The reader progressively discovers the widening world alongside them. As their world becomes larger, their bond becomes deeper. This is the book''s thematic throughline, not a new event, a change to the locked plot, or a requirement for every scene to advance all three journeys. See domain/anvernish/raw/decisions (27 December 2026, Central narrative purpose).'
 - Character arcs enumerate movements in each character's own journey, not positions in the book. Their emotional, philosophical, interpersonal and capability developments live together in the existing arc files. Act plans propose where each movement can be realized as a scene or an embedded beat, including flashbacks and interleaved POVs. Respect prerequisites and what each character could know at the moment. Keep new internal developments proposed until author review, separate from the locked plot. Do not write a character's later trust, knowledge or relationship state into an earlier scene. Existing written prose is not revised merely to add a character beat.
 - The early Aldemar rift interlude is on his arc. Its working position is in Act 1 after the reader has experienced Kaelin's deliberate weave-sight and Time weaving. Aldemar demonstrates much greater multi-dimensional mastery, accidentally opens the rift, and a clawed hand reaches through. End on his horror. His subsequent fight and capture are fictional truth, not shown in this scene. His survival and internal struggle remain concealed throughout Book One. Exact placement stays open for pacing review; the primordial cold open stays.

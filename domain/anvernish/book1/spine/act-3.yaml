@@ -31,10 +31,10 @@ scenes:
   plan_id: first-verdant-hollow
   note: Provisional placement. The waterfall grotto is separate from Yigoryl's sanctuary. Leave the first visit's contribution open. The staff comes only at the ending.
 - order: 3
-  title: Nysera investigates
+  title: Nysera extends the inquiry
   status: proposed
   plan_id: act2-nysera-at-work
-  note: Nysera independently investigates the developing threat. Her competence, motives, Accord loyalties and evidence matter before convergence. Assignment and introduction remain open.
+  note: A pattern of gradual displacement may justify going beyond a routine inspection. Her increasing concern leads toward the party. Leave route, evidence and any discovery of the Panther aftermath open.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/nysera-arc#duty-and-independent-judgment/independent-evidence
     role: delta
@@ -49,13 +49,13 @@ scenes:
   title: Converging investigations
   status: proposed
   plan_id: act3-meeting
-  note: Provisional convergence after independent work. Preserve Nysera's judgment and caution. Leave timing, circumstances and any rescue open.
+  note: The regional inquiry brings her into contact with the protagonists. Evidence of Kaelin's potential introduces a second professional concern. Leave the first encounter, discovery and circumstances of cooperation open.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/nysera-arc#acknowledged-cooperation/cooperate-without-trust
     role: delta
     status: proposed
     alignment: planned
-    note: Proposed meeting placement. She does not meet the party during the temple journey.
+    note: Provisional association only. Convergence on the journey or at the Sanctum remains possible.
 - order: 6
   title: Before the fall
   status: maybe

@@ -1,12 +1,14 @@
 # Anvernish · Book One
 
-Standalone story review after SD-01. The five acts follow the working spine. The reading order below makes the changes of focus visible. The historical passages and Nysera’s thread can move. Read through the gift before opening the author notes.
+Standalone story review after SD-02. This reading illustrates one possible order for the parallel threads. The switches, historical passages and point of convergence remain movable. Read through the gift before opening the author notes.
 
 ## I · The Kingdom of Valdren
 
 A being of immense scale turns his attention to a little stone. By the time he moves on, shadows have begun to move there.
 
 Outside Highmere, people have ordinary troubles. Kimmi is coming back from patrol. By evening a messenger has brought the Watch worrying, incomplete reports from Stonehollow. Ordered to take four, Kimmi names three. Kaelin is already waiting by the horses. She counted him without looking.
+
+Elsewhere on the frontier, Nysera has drawn one of the Veiled Accord’s oldest duties. For centuries the order has sent people into this region to look for signs of trouble around the site of an ancient imprisonment. If the old stories are to be believed, the prisoner has had centuries to plan an escape. Nysera has her doubts. She still owes the people who live here a careful inspection.
 
 The story goes back to the schoolhouse where a Varkesh attack took both their families. Kaelin was twelve and Kimmi eight when Time first opened to him and he saved her.
 
@@ -19,6 +21,8 @@ Centuries earlier, Aldemar works with the kinds of threads Kaelin can see. In hi
 ## II · The Northern Frontier
 
 At Stonehollow the assignment becomes a rescue. Renn and the children are in danger inside the mine. Brenna helps Renn out, then turns her spear on the crawler. Kaelin has enough concentration left to look ahead or to watch her spear. He chooses the spear. Their timing gets them through.
+
+On Nysera’s rounds, stretches of country seem quieter than they should. Animals move. Feeding grounds change. What matters to her is whether those ordinary explanations still hold when she considers where the animals have gone. A quiet patch of woodland is easy to explain. A pattern of abandoned territories is harder.
 
 The survivors have time to feel the cost. Kimmi finds Kaelin taking a moment alone and lets him have it. The mine could simply have crossed into a creature’s territory. That still leaves the question of what is driving so much life out of the woods.
 
@@ -38,7 +42,9 @@ Kaelin wants to understand how he saved Kimmi. Kimmi wants to understand what is
 
 Deeper in Elderwood lies Verdant Hollow, home to Yigoryl. The first visit to this ancient sanctuary still has a place in their journey. Where it falls and what it contributes remain open.
 
-Away from the group, Nysera pursues an investigation of her own. Her work for the Veiled Accord gives her reasons to fear what a multi-weaver can do. Her responsibility to ordinary people gives her reasons to follow the evidence wherever it leads. When her investigation intersects with Kaelin’s journey, cooperation and personal trust will take different amounts of time.
+Nysera has enough evidence to extend her inspection. She still cannot say what is driving the displacement. For the first time, she has to take seriously the possibility that the old warning was justified.
+
+Following that inquiry brings her into contact with Kaelin and Kimmi. Now she has a second concern. She has seen enough to suspect what Kaelin might be capable of. The Accord has good historical reasons to fear a multi-weaver’s reach. Nysera needs to know what this particular man does with it.
 
 The way toward the Ashen Peaks opens a question about the past. What kind of person was the extraordinary weaver at the rift? A return to Aldemar’s life with Sylvan lets us know his warmth and curiosity and understand something of the companion she lost.
 
@@ -47,6 +53,8 @@ The way toward the Ashen Peaks opens a question about the past. What kind of per
 In the mountains, a small community keeps faith with a place built for many more people. Ancient works of weaving still serve everyday needs. After bringing Kaelin and Kimmi here, Sylvan leaves for a time on business of her own. The two have time to explore, enjoy one another’s company and learn how people live here.
 
 Kimmi makes connections of her own. The qualities that made her a captain matter in a community she does not command. Her curiosity extends to her changing body. Strength can advance faster than the structures carrying it. Kaelin can help her observe what happens. Kimmi learns to adjust her own weave.
+
+Nysera gets to know Kimmi in her own right. She also has time to watch Kaelin at work and in company. What catches his curiosity? When does he hold back? How does he treat people who cannot match his power? Gradually she comes to trust his judgment. The old prison stories deserve more credit than she gave them. The old assumptions about people like Kaelin deserve a closer look.
 
 Kaelin finds an immense archive and a chamber in which threads are accessible to a beginner. What he struggles to achieve was once part of a child’s education. There is room for laughter in that discovery. Aurex, Vael and Solis have very different ways of observing mortals, and remarkably little needs to be said. Through experimentation Kaelin gains access to Power and learns to combine it with Time. He can do it. He has a long way to go before he can rely on it.
 
@@ -76,8 +84,10 @@ The world shudders. Yigoryl reacts. With sorrow for the burden Kimmi must bear, 
 
 **Private causality.** Nhaleth recognizes Sylvan as one of his captors. Centuries of deliberate pressure have stretched the weave enough for him to reach her while bound. The confrontation and renewed imprisonment provoke another attempt after the party reaches refuge. He succeeds. The physical seal never repaired the weave. Anger supplies motivation alone. The party did not release him. Neither the escape nor Aldemar’s survival gets a confirming viewpoint. The reader can fear the worst.
 
-**Pacing and switches.** The early return to youth and the rift currently sit close together before the rescue. The rift is the movable element. The switch to Nysera follows the first sanctuary visit in this reading. Her assignment and convergence are open. The archive, testimony and historical material can be interleaved with ordinary life at the Sanctum. The last act stays with the party through the gift.
+**Pacing and switches.** The Act I introduction, Act II reassessment and Act III extension illustrate a progression from duty through doubt to action. Wildlife is one possible line of evidence. Each return must change Nysera’s understanding, objective or assessment of danger. She never sees the reader’s lattice interlude. The unidentified Elderwood figure remains unidentified. No route, Panther connection, first meeting or method of recognizing Kaelin’s abilities is fixed. Convergence may move as late as the Sanctum. The early youth memory and rift remain close together in this reading.
 
 **SD-01 resolved at spine level.** The Panther intervention gives all three a reason to seek the Sanctum. Recovery could take about a week with little page time. What recalls Aldemar to Sylvan remains open, as does a brief glimpse of her perspective. Protect the history and survival secret. Leave experiments, Watch duties, reporting Brenna’s death, the first sanctuary visit, route and Sylvan’s absence and return for later discussion.
 
-**Still open for author discussion.** SD-02 covers Nysera’s independent narrative and switching. SD-03 covers adventure between Elderwood and the Sanctum. SD-04 covers the Sanctum experience. SD-05 covers historical interlude placement. Current positions are provisional.
+**SD-02 resolved at spine level.** Nysera’s loyalty and professional caution endure. She eventually reports her findings to the Accord. Timing, contents, means and response remain open. No conflict with the order is assumed. Timberfall remains its headquarters whether or not the party visits.
+
+**Still open for author discussion.** SD-03 covers adventure between Elderwood and the Sanctum. SD-04 covers the Sanctum experience. SD-05 covers historical interlude placement. Current positions are provisional.

@@ -13,10 +13,10 @@ summary: >-
 scenes:
 - order: 1
   title: An inquiry of her own
-  happens: Nysera investigates indications of danger and gathers evidence before her path converges with Kaelin's. Her duty to ordinary people shapes which risks she takes seriously.
+  happens: Nysera takes a routine inspection seriously even if she doubts the old stories. A pattern she cannot dismiss turns professional diligence into genuine concern.
   learn: Her field judgment and her reasons for serving the Accord exist independently of Kaelin.
   wonder: How much of the disturbance can she account for from what she has found?
-  intent: Establish her competence and a separate source of evidence. Keep the first assignment, exact findings and timing open. The reader's glimpse of the prison supplies her with no information.
+  intent: Let dry humor and field judgment reveal her personality. Her information comes from her own sources. The reader's glimpse of the prison supplies her with none.
 - order: 2
   title: A danger she cannot measure
   happens: Credible evidence of Kaelin's emerging abilities unsettles her. His protective choices complicate her assessment without establishing how much danger his power represents.
@@ -34,7 +34,7 @@ scenes:
   happens: Shared risks let her judge how Kaelin treats others and how he responds when he might be wrong. She begins to give weight to his assessment even when it differs from hers.
   learn: Nysera can revise a judgment without setting aside her duty.
   wonder: Will she depend on him where she cannot check his conclusions for herself?
-  intent: Give respect time to grow through experience. Preserve the possibility of friction and mutual respect with Kimmi without romantic rivalry.
+  intent: Let Nysera and Kimmi build a relationship of their own without romantic rivalry. Kimmi need not argue Kaelin's case. Nysera draws her own conclusions over time.
 - order: 5
   title: Trust at a cost
   happens: She chooses to rely on Kaelin's judgment when the outcome matters and she cannot remove the uncertainty herself. She trusts him personally and continues to assess the danger of his power.
@@ -162,7 +162,7 @@ tracks:
     delta: Her work reveals the conviction behind her service to the Accord and her caution about dangerous weavers.
     before: The reader has little basis for judging her allegiance or motives.
     after: The reader recognizes a professional commitment to protecting ordinary people.
-    disclosure: The Accord is headquartered in Timberfall. Nysera's rank, assignment and exact historical knowledge remain open.
+    disclosure: Her regional duty does not grant access to everything the Accord once knew or still knows. Rank and exact briefing remain open.
   - id: moral-boundary-revealed
     title: Severity in service of conscience
     delta: Her treatment of people at risk reveals the conscience that governs her willingness to use force.
@@ -171,7 +171,7 @@ tracks:
     disclosure: No particular rescue, confrontation or independent antagonist is required. Her own choices can establish this alongside her investigative work.
   - id: independent-evidence
     title: Evidence gathered before convergence
-    delta: Her investigation yields indications of a threat beyond the immediate circumstances. She begins to distinguish patterns she can substantiate from explanations she can only suspect.
+    delta: She tests ordinary explanations against accumulating observations. The old warning gains credibility and she extends her inquiry without claiming certainty about the cause.
     before: She has cause to investigate.
     after: She brings an independent assessment of danger to her encounter with the party.
     disclosure: Leave the exact evidence open. She cannot infer the prisoner's identity or the cause of the disturbances from the reader's knowledge.
@@ -186,4 +186,4 @@ tracks:
     delta: She takes responsibility for her assessment of Kaelin even when her growing attachment makes clear judgment harder.
     before: She weighs personal evidence against professional caution.
     after: She remains loyal to the Accord and responsible for identifying danger, including danger arising from someone she trusts.
-    disclosure: Any report should distinguish verified conduct from unresolved risk. Neither a report nor a conflict with orders is required to demonstrate the change.
+    disclosure: Reporting remains compatible with personal trust. Preserve her independence without requiring a conflict with the Accord.

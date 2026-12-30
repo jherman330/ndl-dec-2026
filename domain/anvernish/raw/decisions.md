@@ -408,6 +408,16 @@ Sylvan decides to take them to the Sanctum of Embers, an ancient center of magic
 
 The grotto is separate from Verdant Hollow. Leave the first visit to Yigoryl’s sanctuary and its contribution flexible. Exact duration, experiments, thoughts, dialogue, Watch duties, reporting Brenna’s death, route, intermediate destinations and Sylvan’s business and return remain open.
 
+## 30 December 2026 — SD-02 · Nysera’s investigation and narrative switching (approved)
+
+Option A retains Timberfall as headquarters and principal training site, with the established membership, command and frontier responsibilities. The protagonists’ visit remains conditional. See [the Accord profile](../world/veiled-accord.md) for the enduring regional watch. Distinguish historical knowledge, surviving institutional knowledge and what Nysera personally learns.
+
+Introduce Nysera relatively early on a routine regional inspection. Dry skepticism and professional care can coexist. Show her evaluating evidence. Subtle changes in wildlife may have ordinary explanations. As a pattern becomes harder to dismiss she extends her inquiry. Each return changes her understanding, objective or assessment of danger. Readers may connect clues unavailable to her. Preserve uncertainty about individual causes.
+
+Her investigation leads to convergence. Kaelin becomes a second concern only then. Over time at the Sanctum she judges his conduct for herself and has room for a relationship with Kimmi independent of him. The old warning gains credibility while inherited judgments about individuals grow less reliable. Personal trust coexists with professional caution and loyalty. She eventually reports her findings. No institutional conflict is required.
+
+Operational geography, procedures, exact evidence, route, Panther aftermath, first meeting, discovery of Kaelin’s capabilities, interactions, report details, response and switch positions remain open. Preserve disclosure and capability limits.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

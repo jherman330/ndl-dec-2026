@@ -269,7 +269,7 @@ R07 must review downstream scene references and the held selections. Current 135
 
 ### R06 checkpoint for standalone author review
 
-Read [Book One as a story](../docs/reconciliation/book-one-story-review.md) before detailed overlay work. The last section is private author context. Review the remaining structural findings below. Timberfall remains conditional. The older act3-meeting tag note excluding convergence on the temple journey is a legacy proposal only. SPN-05 leaves timing open. Preserve the tag until overlay review.
+Read [Book One as a story](../docs/reconciliation/book-one-story-review.md) before detailed overlay work. The last section is private author context. Review the remaining structural findings below. Timberfall remains conditional. SD-02 removes the obsolete timing exclusion from the meeting note while preserving the milestone link.
 
 The five acts, six arcs and spine pass schema and sequence checks. Journey tags unchanged. Both active contexts refreshed and archived. 22 focused tests passed. Full validation retains the 21 header issues and both Panther observation discrepancies. No prose or approvals changed. R06 stays in review. No autonomous enrichment or comprehensive tagging before author review.
 
@@ -277,9 +277,12 @@ The five acts, six arcs and spine pass schema and sequence checks. Journey tags 
 
 [SD-01 in the author decision log](../domain/anvernish/raw/decisions.md) resolves motivation for the Sanctum at spine level. The unexplained rescue, the pair’s questions and Sylvan’s renewed investment lead to her decision. Sylvan leaves temporarily after arrival. The first Yigoryl visit remains flexible. See the [standalone review](../docs/reconciliation/book-one-story-review.md).
 
-Open for author discussion without independent enrichment or detailed tagging
+SD-02 resolved at spine level · 30 December 2026
 
-- SD-02 — Nysera’s independent narrative and switching.
+Option A retains the Timberfall headquarters and training grounds. The regional inspection becomes an investigation before Kaelin becomes a second concern. Each switch changes understanding, objective or risk assessment. Keep the report unplaced and the meeting flexible. See the author decision log and standalone review. No comprehensive tagging or enrichment.
+
+Open for collaborative discussion
+
 - SD-03 — Adventure between Elderwood and the Sanctum.
 - SD-04 — Experiences within the Sanctum.
 - SD-05 — Placement of historical interludes.

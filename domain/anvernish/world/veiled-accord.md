@@ -4,6 +4,16 @@ Author-approved and locked 26 December 2026.
 
 An ancient order of approximately 200 members, distinct from Valdren's Watch, headquartered in Timberfall with principal training grounds there. Its primary mandate is monitoring multi-weavers and other extraordinary matters of note or credible threats, with observation, records and intervention when credible threats arise. It sometimes helps and sometimes hinders; it distrusts their potential danger. No formal authority over Sylvan; specific records concerning her remain open. It also has substantial frontier defense responsibilities and frequently fights Varkesh. Generations of combat have given it the most extensive practical knowledge of Varkesh behavior in Valdren. Members include archers, scouts, swordsmen, trackers, scholars and magical specialists; not all are weavers.
 
+## Protection and institutional judgment
+
+The order has considerable influence and generally acts to protect people from dangerous magical developments. History gives it good reason to take the potential of multi-weavers seriously. Centuries of institutional prejudice can also lead members to mistake a person's capacity for harm for evidence of intent. Individual agents exercise their own judgment.
+
+## The old prison watch
+
+For centuries the Accord has periodically surveyed the region around Nhaleth's prison for unusual activity. The obligation can outlast the knowledge that first informed it. The order retains the general location and historical significance of the imprisonment. Neither the extent of its surviving records nor its knowledge of the exact site, construction, mechanics or present condition is established.
+
+Regional observation requires no approach to the cage. An agent knows only what training, briefing, records and personal evidence support. Patrol boundaries, regional offices, procedures, reporting arrangements and operational reach remain open where unspecified.
+
 ## Leadership and notable people
 
 - **Commander Theron Ashvale (57)** — leader. Veteran of decades of frontier warfare, patient, pragmatic and increasingly frustrated by Highmere's insufficient aid. Not necessarily hostile to the crown; tired of requesting soldiers and receiving condolences.

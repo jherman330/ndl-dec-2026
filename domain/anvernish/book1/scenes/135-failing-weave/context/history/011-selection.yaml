@@ -1,0 +1,326 @@
+input_hash: 5ae6099aa6bdca498d06fad63d2fac6546a388abc341f731c9a5700d4edfd658
+inventory_includes:
+- domain/anvernish/world/bios/monsters/nhaleth
+- domain/anvernish/world/bios/aldemar
+- domain/anvernish/world/bios/sylvan
+- domain/anvernish/world/bios/oruun
+requested_sources: []
+selected:
+- source_id: domain/anvernish/world/world
+  section_id: avernesh
+  rationale: Required world artifact. The land is Avernesh.
+- source_id: domain/anvernish/world/world
+  section_id: 1-world-identity
+  rationale: Avernesh includes a prison that is failing as a standing world fact.
+- source_id: domain/anvernish/world/world
+  section_id: 2-tone-and-atmosphere
+  rationale: Ancient, expansive, beautiful, dangerous, and mysterious tone.
+- source_id: domain/anvernish/world/world
+  section_id: 3-cosmology
+  rationale: Ancient powers and dimensional caution. Do not invent a new magical substance.
+- source_id: domain/anvernish/world/world
+  section_id: 4-magic-system
+  rationale: Magic identity pointer. The magic-system file remains the source of truth.
+- source_id: domain/anvernish/world/world
+  section_id: 14-ancient-powers
+  rationale: Author knowledge of Nhaleth, Aldemar, Sylvan, Yigoryl, and Oruun. Names stay withheld on the page.
+- source_id: domain/anvernish/world/world
+  section_id: 15-creatures-and-ecology
+  rationale: The demon is breaking free slowly and life flees. The disturbance mechanism remains open.
+- source_id: domain/anvernish/world/world
+  section_id: 16-artifacts-and-relics
+  rationale: The cage is a binding. Continuity and Fortune are not confirmed as the means.
+- source_id: domain/anvernish/world/world
+  section_id: 17-world-rules-and-constraints
+  rationale: Standing constraints, including the two multi-weavers and ancient-power limits.
+- source_id: domain/anvernish/world/world
+  section_id: 18-mysteries-and-hidden-truths
+  rationale: Hidden truths available as author knowledge. The page withholds identity, host, Sylvan, and escape.
+- source_id: domain/anvernish/world/world
+  section_id: 19-unresolved-decisions
+  rationale: How the failing cage disturbs the weave remains open.
+- source_id: domain/anvernish/world/geography
+  section_id: geography-of-avernesh
+  rationale: Required geography artifact.
+- source_id: domain/anvernish/world/geography
+  section_id: 1-overview
+  rationale: Book One stays in Valdren and the wilderness beyond its northern frontier.
+- source_id: domain/anvernish/world/geography
+  section_id: 2-places
+  rationale: The original cavern is distinct from Underhollow. Its precise position remains open. Withhold all place names.
+- source_id: domain/anvernish/world/geography
+  section_id: 6-the-elderwood
+  rationale: Life flees the old forest. The prison is not on the first Elderwood walk.
+- source_id: domain/anvernish/world/geography
+  section_id: 7-the-verdant-hollow
+  rationale: Author knowledge of Sylvan's home and the old prison country. Do not name those places.
+- source_id: domain/anvernish/world/geography
+  section_id: 11-the-ashen-peaks
+  rationale: The original cavern is distinct from Underhollow. Its precise position remains open. Withhold all place names.
+- source_id: domain/anvernish/world/geography
+  section_id: 13-the-first-field
+  rationale: The later Underhollow is not the original cage site. The failing prison can still hold.
+- source_id: domain/anvernish/world/geography
+  section_id: 14-the-hollow-mountain
+  rationale: Original prison, failing cage, mountain consciousness, and open disturbance mechanism.
+- source_id: domain/anvernish/world/geography
+  section_id: 17-layout
+  rationale: Hollow Mountain sits in the Ashen Peaks. Location name stays withheld.
+- source_id: domain/anvernish/world/geography
+  section_id: 18-creature-habitats
+  rationale: Wildlife has country. A barren wood devoid of wildlife is a disturbance, not ordinary habitat.
+- source_id: domain/anvernish/world/magic-system
+  section_id: threadweaving
+  rationale: Required magic-system artifact.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 1-identity
+  rationale: Magic is intrinsic. A weaver does not request it from a god.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 3-threads-and-weaves
+  rationale: Threads and weaves are the established substance of the lattice.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 4-weave-sight
+  rationale: Ordinary observers do not automatically see threads. This interlude is a disembodied view of the working.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 5-dimensions
+  rationale: Established dimensions. Do not invent a Demonic dimension or a new repair dimension.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 15-bindings-and-artifacts
+  rationale: The prison is a binding that can deteriorate. Detailed repair mechanics remain deferred.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 17-aberrant-weaves-and-the-demon
+  rationale: Author knowledge of the demon, host, and knot signature. The page keeps the form obscured and does not name the magic.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 21-constraints
+  rationale: An unknown capability is not established merely because it is possible.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 22-open
+  rationale: Prison deterioration, binding persistence, and repair remain open.
+- source_id: domain/anvernish/world/bios/monsters/nhaleth
+  section_id: nhaleth
+  rationale: Requested demon biography. Author knowledge only. The page does not name Nhaleth.
+- source_id: domain/anvernish/world/bios/monsters/nhaleth
+  section_id: 1-identity
+  rationale: The prisoner is the venom-like demon wearing Aldemar. Outer scale is author knowledge. The page keeps the form indistinct.
+- source_id: domain/anvernish/world/bios/monsters/nhaleth
+  section_id: 2-place
+  rationale: Prison place and later Underhollow distinction. Location name stays withheld.
+- source_id: domain/anvernish/world/bios/monsters/nhaleth
+  section_id: 3-history
+  rationale: Imprisonment history is author knowledge. This scene does not retell it.
+- source_id: domain/anvernish/world/bios/monsters/nhaleth
+  section_id: 4-character
+  rationale: No human morality. Escape and continued existence motivate patient testing. Do not explain that motive on the page.
+- source_id: domain/anvernish/world/bios/monsters/nhaleth
+  section_id: 5-relationships
+  rationale: Host, mountain, and Sylvan relationships stay author knowledge.
+- source_id: domain/anvernish/world/bios/monsters/nhaleth
+  section_id: 6-capabilities
+  rationale: Host-dependent weaving and knot signature. Do not display named magic or resolve the body.
+- source_id: domain/anvernish/world/bios/monsters/nhaleth
+  section_id: 7-limitations
+  rationale: The prison still holds it. Escape does not occur here.
+- source_id: domain/anvernish/world/bios/monsters/nhaleth
+  section_id: 8-knowledge-and-belief
+  rationale: Public beliefs are false. This scene does not teach those beliefs.
+- source_id: domain/anvernish/world/bios/monsters/nhaleth
+  section_id: 9-constraints
+  rationale: Locked constraints, including that the prison is failing and has not failed.
+- source_id: domain/anvernish/world/bios/monsters/nhaleth
+  section_id: 10-open
+  rationale: Naming, disturbance mechanism, and remaining cage shape stay open.
+- source_id: domain/anvernish/world/bios/aldemar
+  section_id: aldemar
+  rationale: Requested host biography. The human stays hidden.
+- source_id: domain/anvernish/world/bios/aldemar
+  section_id: 1-identity
+  rationale: Author knowledge of the man inside. Do not show a human face, name, or heroic look.
+- source_id: domain/anvernish/world/bios/aldemar
+  section_id: 2-place
+  rationale: He is inside the demon. The demon wears him. Cage geography is author knowledge.
+- source_id: domain/anvernish/world/bios/aldemar
+  section_id: 3-history
+  rationale: Aldemar's survival remains author knowledge. Keep his presence and survival hidden from the reader.
+- source_id: domain/anvernish/world/bios/aldemar
+  section_id: 7-limitations
+  rationale: He could not free himself from the prison. No escape occurs here.
+- source_id: domain/anvernish/world/bios/aldemar
+  section_id: 9-constraints
+  rationale: Aldemar remains hidden in this interlude.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: sylvan
+  rationale: Requested Sylvan biography. She does not appear. Involvement stays withheld.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: 3-history
+  rationale: She helped imprison the demon. That history is author knowledge and is not shown.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: 8-knowledge-and-belief
+  rationale: She believes the master was consumed. Irrelevant to the page except as withheld history.
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: 9-constraints
+  rationale: Locked Sylvan constraints. She is not present in this interlude.
+- source_id: domain/anvernish/world/bios/oruun
+  section_id: oruun
+  rationale: Requested mountain biography. Consciousness and name stay withheld.
+- source_id: domain/anvernish/world/bios/oruun
+  section_id: 1-identity
+  rationale: The mountain is ancient and as old as the planet. Do not name or personify him on the page.
+- source_id: domain/anvernish/world/bios/oruun
+  section_id: 2-place
+  rationale: The original cavern is distinct from Underhollow. Its precise position remains open. Withhold all place names.
+- source_id: domain/anvernish/world/bios/oruun
+  section_id: 3-history
+  rationale: He has caged the demon for centuries. The cage is failing and has not failed.
+- source_id: domain/anvernish/world/bios/oruun
+  section_id: 6-capabilities
+  rationale: He holds a prison. Repair source stays unidentified on the page.
+- source_id: domain/anvernish/world/bios/oruun
+  section_id: 9-constraints
+  rationale: Locked mountain constraints. Do not reveal consciousness.
+- source_id: domain/anvernish/book1/worldstate/resolved
+  section_id: nhaleth
+  rationale: Current condition. The demon remains caged. The cage is failing and has not failed.
+- source_id: domain/anvernish/book1/worldstate/resolved
+  section_id: world
+  rationale: Life is fleeing. Public banishment belief is not the objective condition.
+- source_id: domain/anvernish/book1/scenes/130-childhood
+  section_id: preceding-events
+  rationale: Presentation predecessor. This interlude follows childhood and does not continue that memory.
+- source_id: domain/anvernish/book1/spine
+  section_id: point-5
+  rationale: Childhood is the preceding book point.
+- source_id: domain/anvernish/book1/spine
+  section_id: point-7
+  rationale: The next movement returns to the road. The party does not witness this event.
+projection:
+- kind: character
+  text: 'Viewpoint familiarity for this scene. There is no named viewpoint and no declared cast. The declared cast is an expectation, not an allowlist. The reader sees an obscured dark form. Author truth: that form is Nhaleth, the venom-like demon, wearing Aldemar. The outer body is about eight and a half feet, immensely strong, and powerful in magic. The page must not resolve the shape, name the prisoner, show a human host, or confirm a face, limbs, or heroic look. Author knowledge only: Aldemar survives inside Nhaleth. The reader must see no evidence of a second presence or a surviving human consciousness. Nhaleth has no human morality, wants to escape and keep existing, and needs a replacement host. Those motives may appear only as patient, deliberate testing. Do not explain them.'
+  sources:
+  - source_id: domain/anvernish/world/bios/monsters/nhaleth
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/bios/monsters/nhaleth
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/aldemar
+    section_id: 2-place
+  - source_id: domain/anvernish/world/bios/aldemar
+    section_id: 9-constraints
+  - source_id: domain/anvernish/world/world
+    section_id: 14-ancient-powers
+  - source_id: domain/anvernish/world/bios/aldemar
+    section_id: 3-history
+- kind: world
+  text: Avernesh is a medieval high-fantasy land of forests, ranges, rivers, wild country, ruins, and primordial beings older than the present kingdoms. What is particular is threadweaving, the old powers, and a prison that is failing. The world feels ancient, expansive, beautiful, dangerous, and mysterious. Book One stays in Valdren and the wilderness beyond its northern frontier. This interlude has no protagonist knowledge. After childhood, the next presented movement returns to the Watch on the road, unaware of what the reader has seen.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: 1-world-identity
+  - source_id: domain/anvernish/world/world
+    section_id: 2-tone-and-atmosphere
+  - source_id: domain/anvernish/world/geography
+    section_id: 1-overview
+  - source_id: domain/anvernish/book1/spine
+    section_id: point-5
+  - source_id: domain/anvernish/book1/spine
+    section_id: point-7
+- kind: location
+  text: The original cage occupies a vast cavern. Ancient pillars anchor a moving, multicolored containment weave. The precise site is open. Underhollow is a separate lower emergence cave. Oruun helped bind Nhaleth centuries ago. Keep the mountain consciousness, place names, host and source of repair hidden. The descent from barren woodland through stone does not establish a cause for the disturbance.
+  sources:
+  - source_id: domain/anvernish/world/geography
+    section_id: 2-places
+  - source_id: domain/anvernish/world/geography
+    section_id: 6-the-elderwood
+  - source_id: domain/anvernish/world/geography
+    section_id: 11-the-ashen-peaks
+  - source_id: domain/anvernish/world/geography
+    section_id: 13-the-first-field
+  - source_id: domain/anvernish/world/geography
+    section_id: 14-the-hollow-mountain
+  - source_id: domain/anvernish/world/bios/oruun
+    section_id: 1-identity
+  - source_id: domain/anvernish/world/bios/oruun
+    section_id: 2-place
+  - source_id: domain/anvernish/world/bios/oruun
+    section_id: 3-history
+- kind: magic
+  text: Magic in Avernesh is threadweaving. A thread is a raw manifestation of magic. A weave is a deliberate arrangement of threads. The prison containing the demon is a binding. Bindings can deteriorate or fail. The cage is a binding. Continuity and Fortune are not confirmed as the means of that binding. Detailed mechanics of creating, sustaining, modifying, and dismantling permanent bindings are deferred. The prison's deterioration remains open. The scene may show multicolored threads and weaves, broken strands, unidentified restoring power, and spent strands accumulating below. Do not establish a new definitive repair mechanic, name the repair source, or quantify remaining lifespan. Nhaleth weaves only through the host, and its distinctive aberrant weaving takes the form of knots. That signature is author knowledge. This scene keeps the lattice and the obscured form visible without naming knot magic or displaying a resolved weaver.
+  sources:
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 3-threads-and-weaves
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 15-bindings-and-artifacts
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 17-aberrant-weaves-and-the-demon
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 21-constraints
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 22-open
+  - source_id: domain/anvernish/world/world
+    section_id: 16-artifacts-and-relics
+  - source_id: domain/anvernish/world/bios/monsters/nhaleth
+    section_id: 6-capabilities
+- kind: entity
+  text: The demon remains caged. The cage is failing and has not failed. The demon is imprisoned, not banished. People were told it was banished, and that it consumed the master. Both beliefs are false. Sylvan and other weavers fought and imprisoned the demon. Sylvan believes it consumed Aldemar. Oruun holds the prison and dislikes the demon. None of those names, histories, or consciousnesses belong on this page. The imprisonment history records a howling, thrashing, wounded demon. This scene asks for patient, methodical testing rather than indiscriminate thrashing. No escape occurs.
+  sources:
+  - source_id: domain/anvernish/book1/worldstate/resolved
+    section_id: nhaleth
+  - source_id: domain/anvernish/world/world
+    section_id: 18-mysteries-and-hidden-truths
+  - source_id: domain/anvernish/world/bios/sylvan
+    section_id: 3-history
+  - source_id: domain/anvernish/world/bios/oruun
+    section_id: 3-history
+  - source_id: domain/anvernish/world/bios/monsters/nhaleth
+    section_id: 7-limitations
+  - source_id: domain/anvernish/world/bios/monsters/nhaleth
+    section_id: 9-constraints
+- kind: continuity
+  text: The immediately preceding presented scene is the childhood flashback, a different temporal scope. This interlude is book-present and standalone. It does not continue the schoolhouse, and no Watch character witnesses or knows this event. Childhood established that Kaelin and Kimmi have known each other since childhood and that Time opened for Kaelin. Those facts are not used here. After this glimpse, the book returns to adult Kimmi and Kaelin traveling toward Stonehollow.
+  sources:
+  - source_id: domain/anvernish/book1/scenes/130-childhood
+    section_id: preceding-events
+  - source_id: domain/anvernish/book1/spine
+    section_id: point-5
+  - source_id: domain/anvernish/book1/spine
+    section_id: point-7
+- kind: condition
+  text: The demon remains caged. The cage is failing and has not failed.
+  sources:
+  - source_id: domain/anvernish/book1/worldstate/resolved
+    section_id: nhaleth
+- kind: condition
+  text: Creatures leave the deep wood and come toward the settlements. The population was told the demon was banished. That collective account is belief, not the objective imprisonment.
+  sources:
+  - source_id: domain/anvernish/book1/worldstate/resolved
+    section_id: world
+- kind: limitation
+  text: Do not name the prisoner, the human host, Sylvan, Oruun, or the location. Keep the host and his survival hidden. Do not reveal mountain consciousness or the repair source. Do not confirm a causal explanation for the woodland disturbance. Do not show escape. Do not invent a new magical capability or a definitive repair mechanic. An unknown capability is not established merely because it is possible. Ordinary people cannot see threads; this interlude is a disembodied view, not a Watch observation.
+  sources:
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 4-weave-sight
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 21-constraints
+  - source_id: domain/anvernish/world/world
+    section_id: 18-mysteries-and-hidden-truths
+  - source_id: domain/anvernish/world/bios/oruun
+    section_id: 9-constraints
+unresolved_questions:
+- How the failing cage disturbs the weave remains open.
+- The prison's deterioration mechanics remain open.
+- Binding persistence, failure, unweaving, and repair remain open.
+- Whether Continuity or Fortune is the means of the cage is unconfirmed.
+- The remaining cage shape is open.
+- When Nhaleth is named is open.
+- Whether the barren woodland in this glimpse is the Elderwood, and whether that barrenness is caused by the prison, is not confirmed for the reader.
+contradictions:
+- Imprisonment history records a howling, thrashing, wounded demon. This scene requires patient, deliberate testing rather than indiscriminate thrashing. Present behavior may be patient without rewriting the imprisonment.
+- The scene summary identifies the imprisoned demon within Aldemar testing the ancient mountain prison. Reader withhold keeps identity, host, location name, Sylvan, mountain consciousness, repair source, and escape off the page.
+temporal_limitations:
+- Resolved worldstate for this book-present scene is as of 120-outside-tavern. Later Act One scenes exist on disk, but this interlude is placed after childhood and before the road. Do not import Stonehollow or panther conditions into this glimpse.
+- Childhood is a different temporal scope and is presentation predecessor only.
+- No relationship artifacts were found.
+notes: Only the reader sees the lattice tested. The identity of the prisoner, survival of the host and the binding history are author knowledge. The Watch has no knowledge of the interlude. The exact site remains open under decision 0047.
+scene_id: domain/anvernish/book1/scenes/135-failing-weave
+work: domain/anvernish/book1/work
+type: context-selection
+status: superseded
+freshness: historical
+id: domain/anvernish/book1/scenes/135-failing-weave/context/history/011-selection
