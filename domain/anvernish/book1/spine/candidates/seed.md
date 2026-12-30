@@ -111,6 +111,8 @@ Status: Author-approved literary direction for integration; not final scene desi
 - The item can recur naturally as a practical convenience, comedic device and emotional keepsake. Sample dialogue such as “Best. Present. Ever.” is illustrative, not required prose. Do not force a callback every time she fights.
 - Reader experience / candidate NACs: observe commercial weaving; notice the gift's emotional significance without knowing its function; learn its function only at the payoff and connect the earlier beats; preserve possession and functional limits thereafter.
 
+- Additional author idea: Kaelin also visits a professional cleaner in Highmere (an in-world garment/armor cleaner, launderer, or equivalent of a dry cleaner). This can be a separate, short beat from his visit to the commercial weaver. What business could Kaelin possibly have here? Let the apparently mundane visit deepen reader curiosity and expose another aspect of ordinary city life. Do not disclose the intended gift, its function, or explicitly connect the two visits before the reveal. The cleaner may provide useful practical expertise, but exact connection, dialogue, purpose and ordering are open; design the beat so it does not telegraph the solution. Treat this as a preferred enrichment opportunity, not a mandatory separate scene.
+
 ### Literary idea B — Alpine lions: regal wild creatures who adore Kimmi
 
 - Alpine lions are imposing, regal, reclusive and normally impassive or aloof; they are wild creatures, not trained pets or comic mascots. Their surprising affection for Kimmi contrasts with their usual reserve.
@@ -135,6 +137,8 @@ Status: Author-approved literary direction for integration; not final scene desi
 - **Default: omit this callback.** The brooch, lions, prank and warm memory already carry abundant narrative and emotional value without it. No NAC, required setup/payoff dependency, or canon claim should be created for the dropped token. Reconsider only by explicit author decision if a later design makes it genuinely earned.
 
 ### Integration handoff for Codex
+
+The brooch, cleaner visit, alpine lions, mint prank and Sylvan flashback are not a prescribed sequence or a single coupled scene. Distribute them independently across natural scene boundaries and pacing opportunities. Preserve only meaningful causal dependencies (e.g. commission/gift before reveal; a memory or other credible trigger for Sylvan's flashback); the lion encounter and flashback need not be adjacent. Do not force the brooch into the lion sequence or the sprig into the climax.
 
 Read current spine, scene cards, NDL, canon and character/reader journeys. Propose placement and cross-scene dependencies for literary ideas A–C; prefer enriching existing scenes where appropriate, while allowing Sylvan's brief POV mini-scene if pacing benefits. Preserve existing approved scene content and character journeys. Identify appropriate NACs and any canon/continuity questions; especially ensure the brooch reveal is delayed and the lion scratch follows the appropriate healing milestone. Separate approved intent from illustrative lines and provisional mechanics. Return affected scenes, proposed changes and unresolved questions for author review before modifying NDL or generating prose. Do not integrate the optional Hollow Mountain token by default.
 
