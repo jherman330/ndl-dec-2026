@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/history/initial-worldstate-004
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-30T16:13:12+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/worldstate/initial
+hashes:
+  worldstate: 01a08fcef8f09ef217fce02d029242f8e150902a29d3cf9912a4166efeb72390
+notes: 'Decision 0048: author adopted revised pre-awakening strength and flagged scenes 100 and 145 for later review. Other initial conditions carried forward. No prose approval.'
+historical: true
+revision: 4

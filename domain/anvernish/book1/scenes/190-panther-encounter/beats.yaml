@@ -30,7 +30,7 @@ beats:
     beat_type: other
     beat_type_label: shield lost
     action: >-
-      Kimmi engages; the animal knocks her shield away and numbs her arm. Soldiers adapt, using spear reach and shouted coordination.
+      Kimmi times a shield deflection to turn the attack briefly. The animal knocks her shield away and numbs her arm. Soldiers adapt, using spear reach and shouted coordination.
     flexibility: required
   - id: domain/anvernish/book1/beats/190-panther-encounter#5
     order: 5

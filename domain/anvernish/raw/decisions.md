@@ -442,6 +442,10 @@ Place [107](../book1/scenes/107-the-training-grounds/scene.yaml) after Riverward
 
 Brenna’s dry humor and independent expertise should affect training. Ordinary Life assigns her no specific role. At the tavern her ease with Kimmi and selection for Stonehollow carry professional trust. Preserve the fourth-soldier question and avoid ominous attention. Leave any practice without Time, individual soldiers’ knowledge, dialogue, other participants and exact exchanges open. Preserve all existing prose.
 
+## 30 December 2026 — SD-06 · Opening integration
+
+[Decision 0049](../../../docs/decisions/0049-kimmi-opening-strength.md) revises 0048. The author set a professional linebacker’s strength as the opening comparison and confirmed instinctive weave support, existing quick healing and gradual guided growth after the Panther. Plan a shared pull in 100, bench tip in 110, removal of the trough demonstration in 145, visible weave support in 170 and timed deflection in 190. Existing pages and their approvals retain their original scope.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

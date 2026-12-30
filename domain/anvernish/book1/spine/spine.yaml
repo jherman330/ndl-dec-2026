@@ -24,7 +24,7 @@ points:
 - order: 5
   title: The watch tavern
   statement: The watch gathers at a tavern in Highmere. Kimmi does not own it. The troops love her. She is a captain. Kaelin sits with his head down. A messenger brings incomplete reports from Stonehollow and the mining outpost. The mystery is what is happening there. Her superior says take four. She names Brenna out of established professional trust and chooses the two soldiers at the dice. The take-four talk stays inside the tavern. The party leaves the same night.
-  serves: Start the life the ending will spend, and give the watch a job that puts them on the road.
+  serves: Give the assignment to Kimmi at the height of the room's affection for her. Let readers recognize Kaelin while leaving the fourth selection unconfirmed.
 - order: 6
   title: Outside the tavern
   statement: Kimmi meets Kaelin waiting outside. He is already at the horses. She counted him without looking.
@@ -32,14 +32,14 @@ points:
 - order: 7
   title: Childhood
   statement: A childhood flashback. Kaelin is 12. Kimmi is 8. They are in a schoolhouse in a settlement in the vicinity of Highmere. Varkesh attack. He saves her. Time opens in that attack. Both families die in that attack. The classroom is not a mage school. Preserve the existing childhood memory.
-  serves: Show that they have known each other since childhood, and that Time is already his.
+  serves: Revisit the ease of their partnership through its cost. Readers now recognize the unbidden beginnings of what adult Kaelin deliberately does.
 - order: 8
   title: The failing weave
   statement: An unidentified presence tests a lattice that still holds despite accumulating damage.
   serves: Give readers a suspicion unavailable to the Watch.
 - order: 9
   title: The road to Stonehollow
-  statement: After the childhood memory, adult Kimmi and Kaelin travel toward Stonehollow with the party. The journey world-builds. Exact path from Highmere, elapsed time, and any intermediate settlement stay open.
+  statement: After the reader alone sees the lattice, the Watch rides toward Stonehollow. The road gradually gives them independent reasons for concern. Exact route, intermediate stops and elapsed time stay flexible.
   serves: Return to the adult assignment, put the party on the road, and let the country between Highmere and Stonehollow become visible.
 - order: 10
   title: Youth
@@ -51,12 +51,12 @@ points:
   serves: Reveal historical mastery and its limits.
 - order: 12
   title: Stonehollow
-  statement: They fight inside the mine at Stonehollow. After the aftermath they go deeper into the woods.
-  serves: Answer the messenger's trouble, and put them where the panther is.
+  statement: Kimmi directs the search for survivors at Stonehollow. In the mine Kaelin deliberately opens his sight, works familiar Time threads and glimpses a pattern in Kimmi he cannot explain. The patrol rescues Renn and the children before following the disturbance into Elderwood.
+  serves: Put their partnership under pressure. Kaelin can see more than he can use. His curiosity has to yield to the rescue.
 - order: 13
   title: The Panther
   statement: Brenna dies permanently. Sylvan means to end the mortally wounded Kimmi's suffering. Kaelin intervenes in Sylvan's active weave, saving Kimmi and awakening her inner weave. Sylvan is startled and intrigued. She cannot readily explain how he did it. Mechanics and repeatability remain open.
-  serves: Preserve the uncertainty at the end of the encounter and its emotional cost without assigning blame.
+  serves: Preserve the uncertainty at the end of the encounter and its emotional cost without assigning blame. The surprise is interference in another person's working. Recognizing threads is already familiar.
 - order: 14
   title: Waterfall grotto
   statement: >-

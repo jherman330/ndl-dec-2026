@@ -9,7 +9,7 @@ notes: 'Initial worldstate for primordial, childhood, youth, and book-present. C
 uncertainties:
 - Kimmi's birthplace, if distinct from her childhood in a settlement in the vicinity of Highmere, is open.
 - The precise relationship between Kimmi's preexisting capabilities and the later awakened weave is open.
-- Whether Kimmi's preexisting strength, durability, endurance, and healing are latent Vitality is open.
+- Kimmi's internal weave supplies strength instinctively. Its exact mechanics and role in durability, endurance and healing remain open.
 - Kaelin's finer sword-training history is open.
 - Whether weave-sight is unique, rare, or common is open.
 - The king's name is open.
@@ -25,7 +25,7 @@ uncertainties:
 - Kaelin's childhood weave-sight and Time first manifest during the attack. They are not current conditions at the start of the childhood scope.
 - Whether Kimmi or Kaelin has already joined the watch at the youth scope is open.
 - Youth appearance beyond the locked ages is not separately established.
-- Youth strength has no exact measure. How far her resilience and healing had developed at eighteen remains open. Scene 145 awaits author review under decision 0048.
+- Youth strength has no exact measure. How far her resilience and healing had developed at eighteen remains open. Decision 0049 removes the planned trough demonstration.
 scopes:
 - id: primordial
   label: Primordial cold open
@@ -126,12 +126,12 @@ scopes:
   - subject: domain/anvernish/world/bios/kimmi
     dimension: capabilities
     key: physical-strength
-    fact: Kimmi's starting strength is broadly comparable to a typical adult man's. She is exceptionally athletic and highly trained.
+    fact: Kimmi's internal weave instinctively supplies the strength of a large, exceptionally strong trained athlete. She is highly trained.
     presence: known
     duration: enduring
     sources:
     - domain/anvernish/world/bios/kimmi
-    - docs/decisions/0048-kimmi-initial-strength.md
+    - docs/decisions/0049-kimmi-opening-strength.md
   - subject: domain/anvernish/world/bios/kimmi
     dimension: capabilities
     key: durability

@@ -1,4 +1,4 @@
-input_hash: 0d2fd361566f9122e8f0c76630ae10d9b14be970080353f6ead4b5283dfcfe8c
+input_hash: a75dfe7bf38312a5e4b3623ce68b7d6d77111942f8493b7957e27fb52773da96
 inventory_includes: []
 requested_sources: []
 selected:
@@ -584,7 +584,7 @@ projection:
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: 2-place
 - kind: character
-  text: Kimmi is a human woman, twenty at the beginning of Book One. She is five feet seven inches and about one hundred forty-five pounds. Her eyes are green. Her hair is black and cut short. She is pretty, feminine, athletic, and curvy. Her strength is broadly comparable to a typical adult man's. She is a captain. Highmere is her home. She fights alongside her soldiers, joins their banter, and understands their lives. She is outgoing, expressive, brave, and warm. She enjoys teasing, physical challenges, and demonstrating capability. Her humor is overt. She is an experienced field commander as well as a charismatic personality. Recklessness and living in the moment are weaknesses; she still understands danger. She is highly trained, exceptionally athletic, resilient and quick to heal. She fights with sword, shield, and daggers. She does not start the book as a weaver who understands Vitality. The true nature and extent of her latent abilities remain withheld.
+  text: Kimmi is a human woman, twenty at the beginning of Book One. She is five feet seven inches and about one hundred forty-five pounds. Her eyes are green. Her hair is black and cut short. She is pretty, feminine, athletic, and curvy. Her strength is broadly comparable to the strength of a large, exceptionally strong trained athlete. She is a captain. Highmere is her home. She fights alongside her soldiers, joins their banter, and understands their lives. She is outgoing, expressive, brave, and warm. She enjoys teasing, physical challenges, and demonstrating capability. Her humor is overt. She is an experienced field commander as well as a charismatic personality. Recklessness and living in the moment are weaknesses; she still understands danger. She is highly trained, exceptionally athletic, resilient and quick to heal. She fights with sword, shield, and daggers. She does not start the book as a weaver who understands Vitality. The true nature and extent of her latent abilities remain withheld.
   sources:
   - source_id: domain/anvernish/world/bios/kimmi
     section_id: 1-identity

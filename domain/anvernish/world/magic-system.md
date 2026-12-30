@@ -247,7 +247,7 @@ Vitality concerns biological life and bodily energy.
 
 Kimmi is Vitality. After the panther, her inner weave is Vitality weaving. Meditation is the lasting weave. A costly spend buys a little strength when that lasting weave is gone.
 
-Before the panther she already has extraordinary strength, unusual durability, above-average endurance, and accelerated natural healing. Those qualities largely exist as inherent qualities. The awakening is not their first appearance. After the panther she begins developing them deliberately through meditation and internal weaving. The precise relationship between those preexisting qualities and the awakened weave stays open. This file does not establish a latent-weave mechanism. Her pre-panther healing is not locked as Nature healing or as conscious Vitality weaving.
+Before the Panther, Kimmi’s internal weave instinctively gives her the strength of a large, exceptionally strong trained athlete. She already has unusual durability, endurance and accelerated natural healing. The precise mechanism and the weave’s role in healing remain open. The Panther awakening enables deliberate development. With Kaelin observing and guiding experiments, Kimmi adjusts her own internal weave and gradually increases strength and Vitality. See decision 0049.
 
 A living body can hold a persistent weave. A body can gain extraordinary physical capability through magical enhancement. A costly spend can buy temporary strength when a lasting weave is unavailable.
 

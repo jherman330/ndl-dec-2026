@@ -48,7 +48,7 @@ facts:
     confidence: observed
     stance: fact
     true_in: book-present
-  - statement: Before awakening, Kimmi has physical strength broadly comparable to a typical adult man's, exceptional athleticism, unusual durability and endurance, and accelerated natural healing.
+  - statement: Before awakening, her internal weave instinctively supplies the strength of a large, exceptionally strong trained athlete. She already has exceptional athleticism, unusual durability and endurance, and accelerated natural healing.
     confidence: observed
     stance: fact
     true_in: book-present
@@ -150,7 +150,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 9. **Character flaw.** Recklessness, a preference for living in the moment, and difficulty committing to things with uncertain long-term consequences. She can confront extraordinary physical danger while struggling to make herself emotionally vulnerable.
 
-10. **Initial strength.** The author revised the baseline on 30 December 2026. See decision 0048. Her strength at the opening is broadly comparable to a typical adult man's. Preserve unusual resilience, endurance and accelerated healing. The relationship of these traits to latent Vitality stays open.
+10. **Initial strength.** Decision 0049 revises the opening scale in 0048. Her internal weave contributes strength instinctively. The exact mechanism and its relationship to rapid healing remain open.
 
 11. **Weapons before the staff.** Sword, shield, and daggers. She is an experienced close-quarters combatant. Taking the staff does not erase that experience.
 
@@ -259,7 +259,7 @@ She is a captain. She reports to Commander Aldric Venn, and that command is not 
 
 ## 6. Capabilities
 
-At the start of Book One her strength is broadly comparable to a typical adult man's. She is exceptionally athletic, highly trained and physically resilient. She has unusual endurance and heals much faster than most people. Her martial skill, judgment, personality and leadership make her an effective warrior and captain.
+At the start of Book One her internal weave gives her the strength of a large, exceptionally strong trained athlete without conscious direction. She is highly trained, unusually resilient and enduring in the field, and heals much faster than most people. Her martial skill, judgment, personality and leadership make her an effective warrior and captain.
 
 Before the staff she fights with sword, shield and daggers. Her close-quarters training lets her use the shield offensively and choose when to commit her weight to a strike.
 
@@ -323,7 +323,7 @@ Whether she understands her inner weave as Vitality, and when, is open.
 - Adult social and romantic life belongs only to the book-present scope. It is not current childhood.
 - Casual attractions and encounters are ordinary adult background. They are not a defining caricature, and they are not required in every scene. That adult social life is not current childhood.
 - Feelings for Kaelin remain qualitatively different from casual attractions. Do not prematurely establish romantic commitment or mutual confession. That adult distinction is not current childhood.
-- Her opening strength is broadly comparable to a typical adult man's. Her unusual durability, endurance and accelerated healing precede the awakening. Major strength gains follow it.
+- Her weave already supplies exceptional athletic strength instinctively. Unusual durability, endurance and accelerated healing precede awakening. Major further gains follow it.
 - Before the staff she fights with sword, shield, and daggers. Taking the staff does not erase that experience.
 - She is Vitality.
 - The panther awakening is not the first appearance of extraordinary physical capabilities. After the panther she develops those capabilities deliberately through meditation and internal weaving.

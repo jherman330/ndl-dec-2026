@@ -20,16 +20,16 @@ beats:
       along the cart road, returning toward Highmere. Kimmi notices
       the family struggling to free Elsie. She is carrying her
       sword, her own shield, a second large shield, and a
-      mule-weight pack.
+      patrol pack. Allow her to put gear down to help.
   - id: domain/anvernish/book1/beats/100-ordinary-life#3
     order: 3
     beat_type: payoff
     action: >
-      Without interrupting her playful banter with her soldiers or
-      breaking stride, Kimmi takes hold of the rope and hauls Elsie
-      free as she walks past. The haul is effortless for her and
-      is help, not a display. She releases or returns the rope,
-      acknowledges the family with a casual nod or grin, and
+      Kimmi directs a few soldiers on the rope. They struggle,
+      so she grabs it too. With everyone still pulling, her
+      added strength gets Elsie free. Her soldiers laugh about
+      her exploits and she gives as good as she gets. She
+      acknowledges the family with a casual nod or grin and
       continues toward Highmere. The husband falls into the ditch
       if that fall still follows naturally from the haul.
     state_change: Elsie is out of the ditch. The family's predicament is resolved.

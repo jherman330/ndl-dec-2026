@@ -6,17 +6,17 @@ Standalone story review including both SD-06 draft cards. This reading illustrat
 
 A being of immense scale turns his attention to a little stone. By the time he moves on, shadows have begun to move there.
 
-Outside Highmere, people have ordinary troubles. Kimmi is coming back from patrol.
+Outside Highmere, Elsie is in the ditch again. Kimmi sets a few soldiers to pulling. When they struggle she gets her hands on the rope too. That does it. The soldiers have a fine time laughing about their captain's latest exploit on the way home.
 
 In Highmere, Kaelin buys a favorite breakfast and settles where he can watch fishermen casting their nets on the Silverrun. One of them works a little magic into the job. Kaelin opens his weave-sight deliberately. He can follow some of the threads and loses the pattern in others. He has no idea how to reproduce the whole working. Trying to follow it is one of the pleasures of a morning to himself.
 
-In the Watch Quarter, Kaelin spars with Brenna and the other soldiers. Here we discover what he can do with Time. For an instant he knows what is about to happen. He can afford a small, unhurried movement because he begins it so early. His companions have to find openings they can recognize for themselves. Helping one of them improve gives him as much pleasure as getting it right himself. Brenna has a practiced eye of her own, a dry tongue and no hesitation about putting his ideas to the test.
+In the Watch Quarter, Kaelin spars with Brenna and the other soldiers. Among the threads he can see, Time is one he knows how to use. For an instant he knows what is about to happen. He can afford a small, unhurried movement because he begins it so early. His companions have to find openings they can recognize for themselves. Helping one of them improve gives him as much pleasure as getting it right himself. Brenna has a practiced eye of her own, a dry tongue and no hesitation about putting his ideas to the test.
 
 At the tavern, Brenna and Kimmi have the easy familiarity of people used to working together. By evening a messenger has brought the Watch worrying, incomplete reports from Stonehollow. Ordered to take four, Kimmi names Brenna and picks the two soldiers at the dice. She trusts Brenna's judgment in the field. That still leaves one. Kaelin is already waiting by the horses. She counted him without looking.
 
 Elsewhere on the frontier, Nysera has drawn one of the Veiled Accord’s oldest duties. For centuries the order has sent people into this region to look for signs of trouble around the site of an ancient imprisonment. If the old stories are to be believed, the prisoner has had centuries to plan an escape. Nysera has her doubts. She still owes the people who live here a careful inspection.
 
-The story goes back to the schoolhouse where a Varkesh attack took both their families. Kaelin was twelve and Kimmi eight when Time first opened to him and he saved her.
+The story goes back to the schoolhouse where a Varkesh attack took both their families. Kaelin was twelve and Kimmi eight when the threads first came into focus unbidden and he saved her.
 
 Elsewhere, something immense tests a lattice. New strands replace broken ones. The spent strands keep accumulating.
 
@@ -26,7 +26,7 @@ Centuries earlier, Aldemar works with the kinds of threads Kaelin can see. In hi
 
 ## II · The Northern Frontier
 
-At Stonehollow the assignment becomes a rescue. Renn and the children are in danger inside the mine. Brenna helps Renn out, then turns her spear on the crawler. Kaelin has enough concentration left to look ahead or to watch her spear. He chooses the spear. Their timing gets them through.
+At Stonehollow the assignment becomes a rescue. Renn and the children are in danger inside the mine. Kaelin can pick out threads in stone and see a pattern inside Kimmi lending her strength as she gets a loaded cart moving. How it works escapes him. Brenna helps Renn out, then turns her spear on the crawler. Kaelin has enough concentration left to look ahead or to watch her spear. He chooses the spear. Their timing gets them through.
 
 On Nysera’s rounds, stretches of country seem quieter than they should. Animals move. Feeding grounds change. What matters to her is whether those ordinary explanations still hold when she considers where the animals have gone. A quiet patch of woodland is easy to explain. A pattern of abandoned territories is harder.
 
@@ -34,7 +34,7 @@ The survivors have time to feel the cost. Kimmi finds Kaelin taking a moment alo
 
 In the Elderwood, an unidentified figure follows a trail in the dark.
 
-Morning brings Kimmi an unexpected delight. The wounds Brenna dressed have already closed. Before long the patrol is facing a panther in the trees. Brenna dies. Kimmi is mortally wounded. Sylvan reaches for the dying woman’s pain and Kaelin intervenes in her weave. He lies motionless while Kimmi screams.
+Morning brings Kimmi an unexpected delight. The wounds Brenna dressed have already closed. Before long the patrol is facing a panther in the trees. Brenna dies. Kimmi is mortally wounded. Sylvan reaches for the dying woman’s pain and Kaelin sees the working take shape. For the first time he reaches into another weaver's active working and changes it. He lies motionless while Kimmi screams.
 
 ## III · The Ancient World
 

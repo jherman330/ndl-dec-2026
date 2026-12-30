@@ -39,7 +39,7 @@ scenes:
   status: proposed
   scene_id: domain/anvernish/book1/scenes/107-the-training-grounds
   plan_id: act1-training-grounds
-  note: Ordinary practice among peers. Show Kaelin's practiced combat Time and investment in others' progress. Brenna influences the exercise through her own expertise. Exact adjacency remains open.
+  note: Ordinary practice among peers. Show Kaelin's practiced combat Time and investment in others' progress. Brenna influences the exercise through her own expertise. Exact adjacency remains open. A brief shift from perception to his own practiced Time can distinguish what he sees from what he does.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/practiced-combat-time
     role: reinforce
@@ -108,7 +108,7 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
   plan_id: act1-road-to-stonehollow
-  note: Banter, civilian assistance and watch competence establish shared duty, personal lives and the leads' easy partnership. Adult attraction exists and is kept compartmentalized inside that ease. Texture only. Do not restage Kimmi's strength on this road; Ordinary Life has a pending continuity review under decision 0048. Private conversation and weave-sight stay optional and are not required by this pilot.
+  note: Keep the Watch's banter, the stranded family's needs and the first signs of displacement in front. An optional moment of deliberate sight during the Silverrun crossing can show curiosity about a natural pattern. No diagnosis, new ferry magic or repeated lesson. Protect the apple handoff.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/compartmentalized-attraction
     role: texture
@@ -120,12 +120,8 @@ scenes:
   status: written
   plan_id: act1-ordinary-life-after
   scene_id: domain/anvernish/book1/scenes/145-youth-flashback
-  note: Two years before the present; Kimmi eighteen, Kaelin twenty-two. Warm social gathering, trough demonstration pending author review under decision 0048, playful attraction and friends' exasperation.
+  note: Two years earlier, Kimmi at eighteen enjoys her friends and tries to catch Kaelin's eye. Keep the teasing and his ambiguous response at twenty-two.
   journey_tags:
-  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#vitality/adolescent-strength
-    role: reinforce
-    status: proposed
-    alignment: planned
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#romantic-vulnerability/lives-in-the-moment
     role: delta
     status: proposed

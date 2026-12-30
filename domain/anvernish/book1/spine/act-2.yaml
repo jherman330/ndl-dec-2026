@@ -35,14 +35,14 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
   plan_id: act1-mine-fight
-  note: Cinematic mine rescue. Spatial clarity and crawler presence may be enhanced. Required outcomes, injuries, Time, the cart, and Kimmi's lattice stay. Connecting choreography is flexible. No new magical capability.
+  note: Cinematic mine rescue. Spatial clarity and crawler presence may be enhanced. Required outcomes, injuries, Time, the cart, and Kimmi's lattice stay. Connecting choreography is flexible. No new magical capability. Contrast the stone's unfamiliar patterns with his own practiced Time. He observes Kimmi's internal structure without touching or interpreting it.
   journey_tags:
   - track_ref: domain/anvernish/book1/spine/kimmi-arc#vitality
     role: reinforce
     status: proposed
     alignment: existing
     beat_id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#6
-    note: Existing strength demonstration in the written mine fight, realized when Kimmi drives the loaded cart. This is not a new Vitality unlock.
+    note: The cart tactic lets Kaelin glimpse the internal weave giving Kimmi strength under load. Deliberate Vitality development comes later.
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/practiced-combat-time
     role: reinforce
     status: proposed
@@ -86,7 +86,7 @@ scenes:
   status: written
   plan_id: act1-panther
   scene_id: domain/anvernish/book1/scenes/190-panther-encounter
-  note: Cinematic panther fight. Feline speed, climb, and canopy concealment may be enhanced. Brenna dies; Kimmi is mortally wounded. Sylvan arrives to ease her passage. Kaelin desperately opens Sylvan's weave and uncontrolled Vitality enters Kimmi. Author truth is survival and awakening; end on unconscious Kaelin and screaming Kimmi without confirming either outcome. Kimmi recognizes his attachment during the crisis; fuller emotional response belongs later. Connecting choreography is flexible. No new magical capability. Preserve the emotional and magical aftermath.
+  note: Cinematic panther fight. Feline speed, climb, and canopy concealment may be enhanced. Brenna dies; Kimmi is mortally wounded. Sylvan arrives to ease her passage. Kaelin desperately opens Sylvan's weave and uncontrolled Vitality enters Kimmi. Author truth is survival and awakening; end on unconscious Kaelin and screaming Kimmi without confirming either outcome. Kimmi recognizes his attachment during the crisis; fuller emotional response belongs later. Connecting choreography is flexible. No new magical capability. Preserve the emotional and magical aftermath. Let readers recognize the familiar act of looking before the unprecedented intervention.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#vitality/vitality-awakens
     role: delta

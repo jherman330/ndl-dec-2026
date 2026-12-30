@@ -289,10 +289,10 @@ The journey from Elderwood to the Ashen Peaks can cover real distance with selec
 
 **SD-05 — Historical interlude placement remains open for collaborative discussion.** Detailed overlays, prose work and autonomous enrichment remain paused.
 
-### SD-06 · Opening narrative and protagonist establishment — open
+### SD-06 · Opening narrative and protagonist establishment — resolved at planning level
 
-A Morning by the Water is approved as a concept. The [105 draft card](../domain/anvernish/book1/scenes/105-a-morning-by-the-water/scene.yaml) and Act I plan place Kaelin’s morning between 100 and 110. Await card review before expanding to beats, intensity or prose. The [107 draft card](../domain/anvernish/book1/scenes/107-the-training-grounds/scene.yaml) follows 105 before the tavern. It reinforces practiced combat Time and gives Brenna an independent contribution. Both new cards await review. Exact adjacency remains flexible. Continue collaborative review of protagonist balance, recurring weave-sight and Kimmi’s revised baseline. SD-05 remains open.
+A Morning by the Water is approved as a concept. The [105 draft card](../domain/anvernish/book1/scenes/105-a-morning-by-the-water/scene.yaml) and Act I plan place Kaelin’s morning between 100 and 110. Await card review before expanding to beats, intensity or prose. The [107 draft card](../domain/anvernish/book1/scenes/107-the-training-grounds/scene.yaml) follows 105 before the tavern. It reinforces practiced combat Time and gives Brenna an independent contribution. Both new cards await review. Exact adjacency remains flexible. Opening integration complete. SD-05 remains open.
 
 R07 should review the held contexts against renumbered spine points from the tavern onward, including the older tavern anonymity assumptions. Keep archival records intact. The two active selections follow their original source points under the new numbering.
 
-Baseline review flag. The pre-Panther paragraph in magic-system.md section 12 and the tavern card still use the older extraordinary strength wording. Decision 0048 governs. Include both with the pending review of 100 and 145.
+[SD-06 review](../docs/reconciliation/sd-06-opening-review.md) closes the five planning findings under [0049](../docs/decisions/0049-kimmi-opening-strength.md). Carry the five page differences into R07. No new prose approvals. Next collaborative discussion is SD-05.
