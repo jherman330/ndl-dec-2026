@@ -71,23 +71,37 @@ points:
   serves: Bring independent evidence and conflicting judgments together.
 - order: 17
   title: Sanctum
-  statement: At the Sanctum of Embers in the Ashen Peaks, Kaelin develops Power. Establish genuine but incomplete integration with Time before Underhollow. Separate ability, recognition and implications for each observer.
-  serves: Connect discovery with responsibility.
+  statement: >-
+    The Sanctum of Embers in the Ashen Peaks gives the party time to live among the Keepers. Kimmi finds her own connections and deepens her understanding of Vitality.
+    Kaelin's hard-won discoveries in the Chamber of First Threads were once elementary lessons for children.
+    Through experimentation he learns to integrate Time and Power before Underhollow, with much still beyond him.
+    Aurex, Vael and Solis observe without disclosing their origin.
+    The Great Archive preserves fragments of history. The Keepers carry its cultural consequences.
+    Historical interludes bring the past to life. Sylvan knows what it cost to imprison Nhaleth and sincerely believes Aldemar gone.
+  serves: Let curiosity, intimacy and humor coexist with a growing awareness of danger. Withhold Aldemar's survival throughout.
 - order: 18
   title: Underhollow
-  statement: At Underhollow, distinct from the original prison, the party is overmatched despite the restraints. Nhaleth privately recognizes Kaelin's multi-weaver potential. Interest may show. Conceal the motive, host and Aldemar's survival.
-  serves: Reveal the scale of the threat.
+  statement: >-
+    Sylvan senses a disturbance and leads the party to investigate Underhollow. They neither seek a confrontation nor knowingly approach the distant cage.
+    Nhaleth senses Sylvan, recognizes one of his captors and stretches the failing containment weave to reach her.
+    Sylvan had no reason to think he could reach this far. Oruun fights to contain him, yet Nhaleth overwhelms them.
+    His recognition of Kaelin's multi-weaver potential remains private. His interest may show without explanation.
+  serves: Recast the danger when Kaelin realizes how much power the binding is still holding back.
 - order: 19
   title: Withdrawal
-  statement: Kaelin recognizes the restraints and chooses withdrawal. Oruun helps the party escape. They believe containment holds. No repair is established.
-  serves: Make survival a deliberate choice.
+  statement: Kaelin knows they cannot win and initiates retreat. Oruun seals the physical entrance. The ancient weave pulls the battle-weakened Nhaleth back toward his original cage. Containment succeeds one last time.
+  serves: Give the survivors sound reason to believe Nhaleth imprisoned. Closing the entrance does not repair the weave.
 - order: 20
   title: Return to Verdant Hollow
-  statement: Defeated, the party returns to Yigoryl in Verdant Hollow for refuge and recovery. Nhaleth escapes after withdrawal in author truth alone.
+  statement: >-
+    The party returns to Yigoryl in Verdant Hollow to recover from defeat.
+    Author truth only. Enraged by the confrontation and return to confinement, Nhaleth renews his efforts and finally breaks free.
+    Centuries of strain precede failure. Anger renews resolve without granting power. The party does not release him.
+    Do not attribute mechanical failure to the battle or show the escape.
   serves: Return to a sanctuary readers know.
 - order: 21
   title: The final gift
-  statement: The world shudders and Yigoryl reacts. Readers may strongly suspect escape. Neither Sylvan nor Yigoryl is presumed fully informed. Only now does Kimmi receive and connect with the staff. End here.
+  statement: The world shudders. Yigoryl reacts and expresses sorrow for the burden as Kimmi receives and connects with the staff. Readers may strongly suspect escape. No confirmation or assumption of complete knowledge for anyone in the party or Yigoryl. End immediately.
   serves: Close on the burden Kimmi accepts.
 hinges:
 - 'Author-approved central narrative purpose (27 December 2026): discovery leads to responsibility. The world is much larger and more ancient than Kaelin and Kimmi understand at the outset, and so are their emerging capabilities and responsibilities. Two childhood friends grow into adulthood in the fullest sense: they recognize that their choices and powers carry consequences for others, and consciously accept responsibility to one another through the love and partnership they choose. The reader progressively discovers the widening world alongside them. As their world becomes larger, their bond becomes deeper. This is the book''s thematic throughline, not a new event, a change to the locked plot, or a requirement for every scene to advance all three journeys. See domain/anvernish/raw/decisions (27 December 2026, Central narrative purpose).'
@@ -102,4 +116,4 @@ hinges:
 - Kimmi's body holds two weaves after the panther. Meditation is the lasting weave. Whether Book One shows that teaching on the page, and when, is not locked as a spine event.
 gaps:
 - between: the grotto and Underhollow
-  statement: Resolve travel, independent investigation, historical disclosures and Sanctum development during integration.
+  statement: Leave routes, distances, evidence of disturbance, interleaving and exact containment mechanics open. Preserve the final containment success and later escape.

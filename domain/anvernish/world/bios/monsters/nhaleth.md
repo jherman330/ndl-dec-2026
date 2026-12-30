@@ -54,7 +54,7 @@ It weaves only through the host, exploiting Aldemar's multi-dimensional magical 
 
 ## 2. Place
 
-The original prison is an immense cavern whose precise location remains open. Underhollow is a separate lower emergence cave.
+The original prison is an immense cavern deep within or beneath Hollow Mountain. Underhollow is a separate lower emergence cave.
 
 ## 3. History
 
@@ -90,7 +90,7 @@ The outer body is about eight and a half feet.
 
 The demon lord cannot enter this plane in full. Nhaleth is what came through.
 
-The binding deteriorates but still constrains Nhaleth even at Underhollow. The mechanism remains open.
+For centuries Nhaleth has tested and stretched the weave, gradually weakening it. Its increasing reach beyond the cavern can coexist with substantial restraint. Anger can renew its determination without increasing its magical power.
 
 Without a host it can live, but that is painful and it will soon expire.
 

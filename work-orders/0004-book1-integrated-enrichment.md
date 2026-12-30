@@ -260,10 +260,15 @@ The working spine and five draft acts now use V2’s structure. Keep the origina
 
 R07 must review downstream scene references and the held selections. Current 135 and 140 selections retain the road and Stonehollow sources at integrated points 7 and 10. Preserve historical selections and approval provenance.
 
-### Next author review, pending
+### SPN-06 through SPN-10 approved and reconciled
 
-- SPN-06 Give the Sanctum enough space for discovery and changed choices without a fixed length or mandatory tour.
-- SPN-07 Give Kimmi an independent line of inquiry and agency alongside Kaelin’s archive work.
-- SPN-08 Let historical testimony and records complicate inherited beliefs. Keep the original binding distinct from what Sylvan believes about Aldemar.
-- SPN-09 Integrate Power and Time through experimentation. Preserve separate recognition, naming and consequences. Keep the three manifestations independent of any test or guardian duty.
-- SPN-10 Establish credible evidence and a limited objective for entering Underhollow. Keep the exact route, means and stakes for later development.
+- SPN-06 and SPN-07. The Sanctum anchors Act IV. Give ordinary life, humor and intimacy space alongside the threat. Kimmi pursues her own relationships and discoveries. No chapter quota or new required encounter.
+- SPN-08. Separate lived history, fragmentary records, cultural memory and Sylvan’s belief. Protect Aldemar’s survival and internal struggle.
+- SPN-09. The children’s chamber reveals the scale of lost knowledge. Preserve earned, incomplete integration. The manifestations observe sparingly and never disclose their origin, judge or instruct formally.
+- SPN-10 supersedes the earlier open recoil question. Sylvan investigates a disturbance. Nhaleth recognizes her and reaches Underhollow from the distant prison. Oruun resists. Kaelin recognizes the scale of restraint and initiates retreat. Oruun seals the entrance and the existing binding draws Nhaleth back. Containment succeeds once more. After the return to refuge, Nhaleth renews his efforts and escapes off page. End immediately at the shudder, reaction and sorrowful staff gift. Exact evidence, routes and execution stay open.
+
+### R06 checkpoint for standalone author review
+
+Read [Book One as a story](../docs/reconciliation/book-one-story-review.md) before detailed overlay work. The last section is private author context. Review the early switches, the purpose of leaving the sanctuary, Nysera’s independent narrative and the balance of discovery and danger. Timberfall remains conditional. The older act3-meeting tag note excluding convergence on the temple journey is a legacy proposal only. SPN-05 leaves timing open. Preserve the tag until overlay review.
+
+The five acts, six arcs and spine pass schema and sequence checks. Journey tags unchanged. Both active contexts refreshed and archived. 22 focused tests passed. Full validation retains the 21 header issues and both Panther observation discrepancies. No prose or approvals changed. R06 stays in review. No autonomous enrichment or comprehensive tagging before author review.

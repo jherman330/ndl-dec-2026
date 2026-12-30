@@ -6,20 +6,25 @@ origin: authored
 confidence: inferred
 order: 4
 label: The Sanctum of Embers
-premise: Discovery brings responsibility. Preserve growth without requiring a catalogue of feats.
+premise: The Sanctum of Embers is the principal setting. Make room for wonder, humor, ordinary exchanges and intimacy as the threat grows. Let discoveries change choices. Act length and the interleaving of these threads remain flexible.
 scenes:
 - order: 1
   title: The Sanctum
   status: proposed
   plan_id: act2-temple
-  note: At the Sanctum of Embers in the Ashen Peaks, Kaelin develops Power. Establish genuine but incomplete integration with Time before Underhollow. Separate ability, recognition and implications for each observer.
+  note: >-
+    Kimmi pursues her own questions about Vitality and forms relationships through curiosity, leadership, humor and social insight.
+    Kaelin experiments in the Chamber of First Threads. Achievements he has struggled for belong to a child's education here.
+    Let the contrast reveal lost knowledge with humor. Time and Power come together through practice before Underhollow. Control remains incomplete.
+    Aurex, Vael and Solis observe. Preserve sparse exchanges, distinct voices and occasional irreverence. They never disclose their origin, teach formally, judge or guard.
+    Separate recognition, naming and implications for each observer.
 - order: 2
   title: Sylvan's account
   status: proposed
   plan_id: act3-prison-confession
-  note: Sylvan helped imprison Nhaleth and sincerely believes Aldemar was consumed. Her account may convince readers. Placement open.
+  note: The Archive preserves incomplete records. The Keepers convey what the catastrophe came to mean to their community. Sylvan contributes firsthand responsibility for imprisonment and her sincere belief that Aldemar was consumed. Let the accounts unfold gradually.
 - order: 3
   title: Historical imprisonment
   status: proposed
   plan_id: act3-imprisonment
-  note: Preserve the historical binding and sacrifice without revealing survival or inner struggle. Placement open.
+  note: Historical interludes reveal lived experience beyond the records, including the binding and sacrifice. Avoid repeating testimony or exposing Aldemar's survival or resistance. Placement remains flexible.

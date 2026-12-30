@@ -21,7 +21,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 ### Held because a standing lock collides
 
-1. **Yigoryl order.** Locked 21 December 2026. After the temple they travel down, fight the demon, and retreat to Yigoryl to heal. The staff still comes after the wreck, later than the temple. The 20 December route that puts Yigoryl before the temple is not used.
+1. **Verdant Hollow.** The sanctuary lies farther within Elderwood than the separate waterfall grotto. SPN-03 supersedes the single-visit route of 21 December. Visit order belongs to the Book One spine.
 
 2. **Other weavers.** Locked 21 December 2026: Sylvan and other weavers imprison the demon. Their names are open. They are not multi-weavers. The 20 December draft's numerous life-force sacrifices are not locked.
 
@@ -32,7 +32,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 4. **The mage school.** The Sanctum of Embers was the historical multi-weaving school; its multi-weaving instruction was lost. Highmere's Hall of Threads teaches single-dimensional weaving. The childhood classroom is neither institution.
 5. **The sanctuary.** Verdant Hollow lies deeper in Elderwood than the separate waterfall grotto. It contains Yigoryl and Sylvan's home. See `verdant-hollow.md`. The older canyon label is not a separate destination.
 6. **Underhollow.** The lower emergence cave on the Hollow Mountain is distinct from the original cage. See [decision 0047](../../../docs/decisions/0047-underhollow.md).
-7. **The cage.** Ancient stone pillars anchor a moving multicolored containment weave in a vast cavern. Its precise location remains open. See §14.
+7. **The cage.** Ancient stone pillars anchor a moving multicolored containment weave in a vast cavern deep within or beneath Hollow Mountain. See §14.
 8. **The childhood place.** Locked 22 December 2026. The childhood scene takes precedent. The attack happens in a schoolhouse in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults. The childhood scene is a memory, not a country traveled back to in this book. Kimmi is 8. Kaelin is 12. Varkesh attack. The settlement name and the exact beats wait for scenes.
 9. **Alpine Lions.** Independent friends of the Sanctum, living and hunting in its surrounding mountains; no prison guard duty. Encounters remain open.
 10. **Cavern Crawlers.** They can live in any underground place. The Watch encounters them in the [Stonehollow mine](../book1/scenes/170-stonehollow-mine-encounter/scene.yaml).
@@ -88,7 +88,7 @@ Current place index, including reconciled approved regional profiles. The Sanctu
 | Principal mountain range | the Ashen Peaks | High country beyond the frontier |
 | High mountain country | the White Crown | High peaks |
 | First demon confrontation | Underhollow | Lower emergence cave; not original prison |
-| Original prison | Site open | Vast cavern with moving multicolored containment anchored to pillars |
+| Original prison | Deep within or beneath Hollow Mountain | Pillar-anchored cavern, potentially miles from Underhollow |
 | Childhood place | A settlement in the vicinity of Highmere | A memory. Not a country traveled back to in this book. Highmere remains the town they serve in as adults |
 
 Rivencross, the Great Woods, the mining outpost, and the Dagger Mountains are superseded names.
@@ -158,7 +158,7 @@ The sanctuary resists hostile supernatural corruption but is not impregnable; or
 
 The waterfall grotto is a secluded refuge in Elderwood. Verdant Hollow lies farther into the forest.
 
-The staff comes from Yigoryl's heart. After the wreck they retreat here to heal. That gift happens after the wreck, later than the temple.
+The staff comes from Yigoryl's heart. The sanctuary offers refuge and healing.
 
 The existing choosing sequence takes place within the same sanctuary; timing lives in scenes and beats.
 
@@ -204,15 +204,15 @@ Ancient educational and architectural wonders survive. No mandatory trials or gu
 
 ## 13. The first field
 
-The party confronts Nhaleth at Underhollow as he attempts to escape. The original binding still constrains him there. How he reaches the cave while restrained remains open.
+Underhollow is a lower emergence cave on Hollow Mountain. The distant prison may lie miles away. A weakened containment weave can stretch beyond the original cavern while still restraining Nhaleth. Closing a physical entrance does not restore the weave.
 
 ## 14. The Hollow Mountain
 
-Oruun helped bind Nhaleth. Ancient stone pillars anchor moving multicolored containment weaves in the original cavern. Its position relative to Oruun remains open. Hollow Mountain is a working name.
+Oruun helped bind Nhaleth. Ancient stone pillars anchor the moving multicolored containment weave deep underground within or beneath Hollow Mountain. Hollow Mountain is a working name.
 
 The mountain is older than the imprisonment; it was not originally made as a prison. His name is Oruun.
 
-The original binding is deteriorating; exact mechanics and escape chronology remain open.
+Centuries of deliberate pressure have weakened the original binding. Distance from the cavern alone does not establish freedom. The exact limits and failure mechanics remain open.
 
 Exact cavern geometry, pillar layout, binding mechanics and access are open.
 

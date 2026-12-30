@@ -24,13 +24,13 @@ scenes:
   intent: Preserve the distinction between the evidence available to investigators and the reader's glimpse of the lattice. Leave the mechanism open.
 - order: 3
   title: The Underhollow
-  happens: Nhaleth attempts to escape. The party is overmatched. Kaelin recognizes how much the binding still restrains it and chooses retreat. Oruun helps them escape.
+  happens: Recognizing Sylvan, Nhaleth reaches Underhollow while bound. Kaelin recognizes the extent of the restraint and initiates retreat. The weakened adversary is drawn back toward the cage.
   learn: Even together they cannot overcome Nhaleth while the binding holds much of its strength in check.
   wonder: What could Nhaleth do without those restraints?
   intent: Underhollow is separate from the original cage. Preserve the party's agency and the distinction between escape assistance and restoration of the binding. Nhaleth shows no mercy.
 - order: 4
   title: The disturbance at Verdant Hollow
-  happens: Nhaleth escapes after the retreat. The party has reached Yigoryl believing it remains contained. The world shudders and Yigoryl reacts.
+  happens: After the party returns to Yigoryl, Nhaleth renews its efforts and finally escapes. The party believes it contained. The world shudders and Yigoryl reacts.
   learn: A disturbance has shaken their moment of safety. Yigoryl entrusts Kimmi with the staff.
   wonder: What just changed, and why is Yigoryl asking this of Kimmi now?
   intent: Keep the escape itself off the page. Neither the disturbance nor the gift confirms its cause. End at the gift.
@@ -85,13 +85,13 @@ tracks:
     before: Its danger has been inferred from disturbances.
     after: The party understands how badly it underestimated the threat.
     disclosure: >-
-      The party withdraws with Oruun's assistance. Do not assume a
-      compulsory recoil of the binding, a repaired prison or mercy.
+      Oruun seals the entrance. The existing weave draws the weakened
+      Nhaleth back toward the cage. This final success leaves the prison damaged.
       Leave the actions and exact evidence of restraint to the beats.
   - id: fully-released
     title: The loss of containment
-    delta: After the retreat Nhaleth escapes the ancient binding. Its existing abilities are no longer constrained by the prison.
-    before: Its reach is limited even while the party is in danger.
+    delta: After the party reaches refuge, fury at renewed confinement drives another effort against the centuries-weakened weave. Nhaleth escapes without gaining new power.
+    before: The ancient binding has held one last time.
     after: It is free. Its host dependence and distorted weaving remain.
     disclosure: >-
       Author knowledge only. The shudder and Yigoryl's reaction invite
@@ -109,7 +109,7 @@ tracks:
     before: Confined and dependent on its existing host.
     after: It can reach Underhollow while the binding still exerts substantial force.
     disclosure: >-
-      Leave the exact failure mechanism, route and relation of the two
+      Leave the exact failure mechanism, route and distance between the
       sites open. Keep the prisoner's plans distinct from reader knowledge.
   - id: identifies-kaelin
     title: A possible replacement host

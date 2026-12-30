@@ -77,12 +77,18 @@ scenes:
   wonder: Can she make room for a shared future and still be herself?
   intent: Keep their warmth and humor. The shape and timing of commitment remain open.
 - order: 12
+  title: Her own questions at the Sanctum
+  happens: Kimmi builds relationships of her own and comes to understand her changing abilities more fully.
+  learn: Her social intelligence, leadership, curiosity and humor shape what she discovers.
+  wonder: What will she choose to do with her growing strength?
+  intent: Give her interests independent weight. Leave particular encounters open.
+- order: 13
   title: The limits of strength
   happens: Even her developing Vitality cannot carry the party through the danger at Underhollow by force.
   learn: Bringing others out alive can require as much courage as standing her ground.
   wonder: How far beyond the Watch does her responsibility reach?
   intent: Let her judgment as a captain matter alongside Kaelin's recognition of the restraints.
-- order: 13
+- order: 14
   title: A wider charge
   happens: Yigoryl entrusts Kimmi with the staff.
   learn: Her willingness to stand for others now matters to lives far beyond her command.

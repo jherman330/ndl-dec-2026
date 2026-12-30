@@ -12,7 +12,11 @@ scenes:
   title: Underhollow
   status: proposed
   plan_id: act3-underhollow
-  note: At Underhollow, distinct from the original prison, the party is overmatched despite the restraints. Nhaleth privately recognizes Kaelin's multi-weaver potential. Interest may show. Conceal the motive, host and Aldemar's survival.
+  note: >-
+    Sylvan leads a reasonable investigation of a disturbance at Underhollow. She neither seeks Nhaleth nor knowingly approaches his cage.
+    Sensing one of his captors, Nhaleth stretches the failing weave to reach her. His arrival genuinely surprises her.
+    Oruun actively struggles to contain him. Even restrained, he overwhelms the party.
+    He privately recognizes Kaelin's potential. Withhold his motive, host and Aldemar's survival.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/nhaleth-arc#escape-and-replacement/identifies-kaelin
     role: delta
@@ -22,17 +26,17 @@ scenes:
   title: Withdrawal
   status: proposed
   plan_id: withdrawal
-  note: Kaelin recognizes the restraints and chooses withdrawal. Oruun helps the party escape. They believe containment holds. No repair is established.
+  note: Kaelin recognizes how much strength the binding still checks and initiates retreat. Oruun seals the physical entrance. The ancient weave pulls the battle-weakened Nhaleth back toward his cage. Containment succeeds without repair.
 - order: 3
   title: Return to Verdant Hollow
   status: proposed
   plan_id: act4-yigoryl
-  note: Defeated, the party returns to Yigoryl in Verdant Hollow for refuge and recovery. Nhaleth escapes after withdrawal in author truth alone.
+  note: The party returns to Yigoryl for recovery with good reason to believe the danger contained. Off page, enraged by renewed confinement, Nhaleth resumes his efforts and finally defeats the centuries-weakened weave. No new power or accidental release.
 - order: 4
   title: The staff gift
   status: proposed
   plan_id: act4-choosing
-  note: The world shudders and Yigoryl reacts. Readers may strongly suspect escape. Neither Sylvan nor Yigoryl is presumed fully informed. Only now does Kimmi receive and connect with the staff. End here.
+  note: The world shudders. Yigoryl reacts and expresses sorrow for the burden as Kimmi receives and connects with the staff. No viewpoint confirms escape. Neither Sylvan nor Yigoryl is presumed fully informed. End immediately.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/nhaleth-arc#reader-and-containment/suspected-escape
     role: delta
