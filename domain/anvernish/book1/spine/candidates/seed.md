@@ -99,45 +99,6 @@ Purpose: Preserve the author's required experiences, preferred existing material
 - **Cut. End scene, end act, end Book One.** The disturbance and transfer of the staff are the reader-facing concluding milestones; the actual escape is author knowledge, not a confirmed reader revelation. No further scene or explanation follows. Book One is not the final defeat of Nhaleth. This supersedes the provisional possibility in Installment 2 of merely retreating or leaving the gift timing open. Do not automatically inherit the old final-battle/Aldemar payoff from the previous spine.
 - Emotional effect: the reader experiences a transition from temporary relief at survival to sudden dread at the unexplained disturbance, then awe and solemn responsibility as Yigoryl entrusts Kimmi with the staff. The ending should be satisfying as the culmination of the book's discovery-to-responsibility arc even while the greater conflict remains for Book Two.
 
-## Installment 4 — Everyday enchantment, alpine lions, and Sylvan's remembered joy (30 December 2026)
-
-Status: Author-approved literary direction for integration; not final scene designs or independently established magic canon. The brooch and lion sequence are separate linked ideas; the Sylvan flashback grows out of the lions. Exact placement, dialogue, and mechanics remain for NDL integration.
-
-### Literary idea A — Kimmi's brooch: affection through practical weaving
-
-- Kaelin commissions a small enchanted brooch (preferred form over a necklace) from a commercial weaver in Highmere. Its **only magical function** is to clean blood, gore and battle-related organic filth from Kimmi's person, clothing and armor; no healing, protection, repair or generalized new powers. Exact trigger, price, appearance and craft mechanics are open for canon review.
-- The gift shows how closely Kaelin pays attention to Kimmi's everyday life and how he expresses affection through practical acts of service, without needing to declare his feelings. She genuinely cherishes it.
-- Build a small reader curiosity loop across three separated beats: (1) visit the city weaver and commission the item; use this for organic worldbuilding of ordinary magical commerce and craft, but do not disclose the requested function; (2) privately give Kimmi the brooch, showing her unexpected delight while leaving the reader wondering why; (3) reveal its function when she uses it after a gruesome encounter, preferably the Stonehollow mine aftermath, yielding a humorous and affectionate payoff. Find natural scene boundaries or POV choices; do not artificially withhold thoughts that the chosen POV would naturally reveal.
-- The item can recur naturally as a practical convenience, comedic device and emotional keepsake. Sample dialogue such as “Best. Present. Ever.” is illustrative, not required prose. Do not force a callback every time she fights.
-- Reader experience / candidate NACs: observe commercial weaving; notice the gift's emotional significance without knowing its function; learn its function only at the payoff and connect the earlier beats; preserve possession and functional limits thereafter.
-
-### Literary idea B — Alpine lions: regal wild creatures who adore Kimmi
-
-- Alpine lions are imposing, regal, reclusive and normally impassive or aloof; they are wild creatures, not trained pets or comic mascots. Their surprising affection for Kimmi contrasts with their usual reserve.
-- They cuddle with her like enormous cats, rub against her, knock her over and may fall asleep beside or against her. Roughhousing is affectionate, not malicious. One may accidentally scratch her; after observing that she heals, their play becomes more enthusiastic, including a playful clawing. Place this after her relevant healing progression and respect the established limits of her durability and healing; do not imply invulnerability or invent a new ability.
-- Sylvan, with characteristic deadpan composure, covertly places sprigs of an alpine mint/catnip-like herb in Kimmi's bag to attract them. Kaelin may notice the prank. The exact plant and effect are provisional. The herb initiates the encounter, but the lions must form a genuine preference for Kimmi independent of it. They are not magically compelled or domesticated.
-- Allow quiet tenderness as well as humor: an enormous lion resting against Kimmi is enough. Avoid overplaying the gag. A possible minor brooch joke (it does not remove ordinary shed fur) is optional and should respect its single gore-cleaning function.
-- Reader experience / candidate NACs: establish the lions' aloof dignity before the affectionate contrast; witness genuine mutual affection and noncombat evidence of Kimmi's healing; recognize Sylvan's subtle mischievousness; retain the creatures' wild agency.
-
-### Literary idea C — Sylvan's remembered joy
-
-- A short, self-contained Sylvan POV moment after the lion encounter: Kimmi's joy and the sprigs remind Sylvan of her own younger, more joyful life, when she felt connected to others and the living world rather than withdrawing into centuries of detachment.
-- Specifically, she remembers playing a similar harmless prank on the young hero Aldemar, long before his corruption and imprisonment. Show a warm fragment of their shared life, laughter and affection between friends; let the hero be recognizably human rather than only a legendary champion or tragic figure. Avoid unnecessarily canonizing a romance or precise historical chronology.
-- Prefer not identifying the young man explicitly at this point if the current reader knowledge and POV make that natural; the reader can discover the connection later. No ominous foreshadowing, grief exposition or explanation of the demon in the memory itself.
-- Let the memory lead to a small present action, perhaps placing another sprig in Kimmi's pack. This is incremental movement in Sylvan's journey from detachment to engagement: she remembers joy, chooses to participate in life again, and reveals a subtle mischievous side. It is not a completed arc or a sudden personality reversal.
-- Reader experience / candidate NACs: recognize that Sylvan once knew joy and companionship; see a small action revealing renewed engagement; preserve the potential for a later, organically earned recognition of the hero's identity and their shared history.
-- The scene is valuable by itself. It deepens Sylvan, humanizes the fallen hero, gives emotional context to her guilt, adds wildlife and everyday-life texture, and creates richer meaning on rereading. It does not require a dramatic payoff in the cage.
-
-### Optional, probably discard — a sprig at Hollow Mountain
-
-- Brainstorm only, **not approved for inclusion; author assessment is that this probably does not work.** During the first confrontation, while Nhaleth is emerging but still weak/restrained, Aldemar might briefly struggle through the demon's influence and drop a token of their shared youthful memory (initial thought: a fig from centuries ago; alternative: a tiny sprig of alpine mint). Sylvan alone might recognize it.
-- This risks being too neat, sentimental, contrived, or distracting amid the climactic danger; a preserved ancient fig or an actual plant-manifesting weave could also introduce unjustified mechanics. Do not add a new ability, change the nature of the possession, reveal Aldemar prematurely, or alter the locked Book One climax to accommodate it.
-- **Default: omit this callback.** The brooch, lions, prank and warm memory already carry abundant narrative and emotional value without it. No NAC, required setup/payoff dependency, or canon claim should be created for the dropped token. Reconsider only by explicit author decision if a later design makes it genuinely earned.
-
-### Integration handoff for Codex
-
-Read current spine, scene cards, NDL, canon and character/reader journeys. Propose placement and cross-scene dependencies for literary ideas A–C; prefer enriching existing scenes where appropriate, while allowing Sylvan's brief POV mini-scene if pacing benefits. Preserve existing approved scene content and character journeys. Identify appropriate NACs and any canon/continuity questions; especially ensure the brooch reveal is delayed and the lion scratch follows the appropriate healing milestone. Separate approved intent from illustrative lines and provisional mechanics. Return affected scenes, proposed changes and unresolved questions for author review before modifying NDL or generating prose. Do not integrate the optional Hollow Mountain token by default.
-
 ## Next installment
 
 Further author guidance may be added; no candidate spine generated yet.
