@@ -291,7 +291,7 @@ The journey from Elderwood to the Ashen Peaks can cover real distance with selec
 
 ### SD-06 · Opening narrative and protagonist establishment — open
 
-A Morning by the Water is approved as a concept. The [105 draft card](../domain/anvernish/book1/scenes/105-a-morning-by-the-water/scene.yaml) and Act I plan place Kaelin’s morning between 100 and 110. Await card review before expanding to beats, intensity or prose. The training grounds remain a separate proposal. Continue collaborative review of protagonist balance, recurring weave-sight and Kimmi’s revised baseline. SD-05 remains open.
+A Morning by the Water is approved as a concept. The [105 draft card](../domain/anvernish/book1/scenes/105-a-morning-by-the-water/scene.yaml) and Act I plan place Kaelin’s morning between 100 and 110. Await card review before expanding to beats, intensity or prose. The [107 draft card](../domain/anvernish/book1/scenes/107-the-training-grounds/scene.yaml) follows 105 before the tavern. It reinforces practiced combat Time and gives Brenna an independent contribution. Both new cards await review. Exact adjacency remains flexible. Continue collaborative review of protagonist balance, recurring weave-sight and Kimmi’s revised baseline. SD-05 remains open.
 
 R07 should review the held contexts against renumbered spine points from the tavern onward, including the older tavern anonymity assumptions. Keep archival records intact. The two active selections follow their original source points under the new numbering.
 

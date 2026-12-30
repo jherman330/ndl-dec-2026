@@ -3,7 +3,7 @@ type: spine
 work: domain/anvernish/book1/work
 title: Book One
 status: draft
-summary: Five provisional acts from Highmere to the gift. Point order is working narrative order. Parallel investigations and historical material can move. Act labels, boundaries, lengths and scene counts remain flexible. Nysera's inspection begins early in parallel with the Watch. Point 15 marks her decision to extend it. Switch positions and frequency remain flexible.
+summary: Five provisional acts from Highmere to the gift. Point order is working narrative order. Parallel investigations and historical material can move. Act labels, boundaries, lengths and scene counts remain flexible. Nysera's inspection begins early in parallel with the Watch. Point 16 marks her decision to extend it. Switch positions and frequency remain flexible.
 points:
 - order: 1
   title: Cold open
@@ -16,44 +16,48 @@ points:
 - order: 3
   title: A Morning by the Water
   statement: Kaelin buys a favorite breakfast and settles overlooking the Silverrun in Highmere's Riverward. Watching fishermen cast their nets, he deliberately opens his weave-sight to follow a working weave he only partly understands.
-  serves: Introduce Kaelin through the pleasure he takes in noticing things. Distinguish perception from control. Leave combat Time to the separate training grounds proposal.
+  serves: Introduce Kaelin through the pleasure he takes in noticing things. Distinguish perception from control. Leave combat Time to the training yard.
 - order: 4
-  title: The watch tavern
-  statement: The watch gathers at a tavern in Highmere. Kimmi does not own it. The troops love her. She is a captain. Kaelin sits with his head down. A messenger brings incomplete reports from Stonehollow and the mining outpost. The mystery is what is happening there. Her superior says take four. She names three. The take-four talk stays inside the tavern. The party leaves the same night.
-  serves: Start the life the ending will spend, and give the watch a job that puts them on the road.
+  title: The Training Grounds
+  statement: Kaelin spars with Brenna and other Watch soldiers. A glimpse ahead through Time lets him act early and move economically. He enjoys helping his peers improve. Brenna brings her own judgment and dry humor to the exercise.
+  serves: Show practiced anticipation from inside Kaelin's experience and give the reader a reason to care about the people who train together. The order relative to the river and tavern stands while exact adjacency remains open.
 - order: 5
+  title: The watch tavern
+  statement: The watch gathers at a tavern in Highmere. Kimmi does not own it. The troops love her. She is a captain. Kaelin sits with his head down. A messenger brings incomplete reports from Stonehollow and the mining outpost. The mystery is what is happening there. Her superior says take four. She names Brenna out of established professional trust and chooses the two soldiers at the dice. The take-four talk stays inside the tavern. The party leaves the same night.
+  serves: Start the life the ending will spend, and give the watch a job that puts them on the road.
+- order: 6
   title: Outside the tavern
   statement: Kimmi meets Kaelin waiting outside. He is already at the horses. She counted him without looking.
   serves: Show the partnership already working before the road.
-- order: 6
+- order: 7
   title: Childhood
   statement: A childhood flashback. Kaelin is 12. Kimmi is 8. They are in a schoolhouse in a settlement in the vicinity of Highmere. Varkesh attack. He saves her. Time opens in that attack. Both families die in that attack. The classroom is not a mage school. Preserve the existing childhood memory.
   serves: Show that they have known each other since childhood, and that Time is already his.
-- order: 7
+- order: 8
   title: The failing weave
   statement: An unidentified presence tests a lattice that still holds despite accumulating damage.
   serves: Give readers a suspicion unavailable to the Watch.
-- order: 8
+- order: 9
   title: The road to Stonehollow
   statement: After the childhood memory, adult Kimmi and Kaelin travel toward Stonehollow with the party. The journey world-builds. Exact path from Highmere, elapsed time, and any intermediate settlement stay open.
   serves: Return to the adult assignment, put the party on the road, and let the country between Highmere and Stonehollow become visible.
-- order: 9
+- order: 10
   title: Youth
   statement: The shared memory deepens the partnership on the road.
   serves: Preserve the emotional opening material.
-- order: 10
+- order: 11
   title: The rift
   statement: One early historical interlude after established Time and weave-sight. End on the hand and horror. Exact placement flexible. Conceal capture and survival.
   serves: Reveal historical mastery and its limits.
-- order: 11
+- order: 12
   title: Stonehollow
   statement: They fight inside the mine at Stonehollow. After the aftermath they go deeper into the woods.
   serves: Answer the messenger's trouble, and put them where the panther is.
-- order: 12
+- order: 13
   title: The Panther
   statement: Brenna dies permanently. Sylvan means to end the mortally wounded Kimmi's suffering. Kaelin intervenes in Sylvan's active weave, saving Kimmi and awakening her inner weave. Sylvan is startled and intrigued. She cannot readily explain how he did it. Mechanics and repeatability remain open.
   serves: Preserve the uncertainty at the end of the encounter and its emotional cost without assigning blame.
-- order: 13
+- order: 14
   title: Waterfall grotto
   statement: >-
     Sylvan leads the survivors to the secluded waterfall grotto in Elderwood. Kimmi heals extraordinarily quickly. Kaelin takes far longer to recover.
@@ -62,29 +66,29 @@ points:
     Its ancient tradition of magical learning offers Kaelin a chance to understand his intervention and Kimmi a chance to understand her changing body.
     Allow grief for Brenna and emotional openness between Kaelin and Kimmi. A love scene remains optional.
   serves: Let their questions and Sylvan's renewed investment motivate the journey. They have no mission to confront Nhaleth.
-- order: 14
+- order: 15
   title: Verdant Hollow
   statement: Verdant Hollow lies deeper in Elderwood, separate from the waterfall grotto. The first visit to Yigoryl remains provisionally placed. Reserve the staff for the ending.
   serves: Familiarity and wonder are possibilities. Leave the visit's precise contribution and relation to Sylvan's decision open.
-- order: 15
+- order: 16
   title: The inspection becomes an investigation
   statement: >-
     Nysera's routine Accord inspection of the region around the ancient prison has given her reason to keep looking.
     Quiet territory or gradual changes in wildlife movement could have ordinary causes. As evidence accumulates she takes the old warning more seriously.
     She extends the inquiry on her own evidence. Neither the identity of the prisoner nor a common cause for all disturbances is established for her.
   serves: Reward the reader's suspicions while Nysera earns her conclusions independently.
-- order: 16
+- order: 17
   title: From Elderwood to the Ashen Peaks
   statement: >-
     Let forest give way to mountain country and the remoteness of the Sanctum become apparent. A short passage can carry considerable travel time.
     Give space to conversation, a memorable experience or Nysera's convergence where it earns its place.
     Timberfall remains optional. Its trade with Stonehollow or the Accord might matter, but the journey needs no manufactured crisis.
   serves: Carry the party's questions into the mountains while reserving substantial room for life at the Sanctum.
-- order: 17
+- order: 18
   title: Convergence
   statement: The regional inquiry brings Nysera into contact with the party. Evidence that Kaelin may be a multi-weaver adds a second concern. She has a professional reason to stay involved. The route, circumstances and means of discovery remain open.
   serves: Bring independent evidence and conflicting judgments together.
-- order: 18
+- order: 19
   title: Sanctum
   statement: >-
     After bringing them to the Sanctum of Embers in the Ashen Peaks, Sylvan temporarily leaves on her own affairs. Each has room to explore independently among the Keepers. Kimmi finds her own connections and deepens her understanding of Vitality. Nysera has time to weigh Kaelin's choices, restraint and treatment of others. Her own relationship with Kimmi may deepen that understanding. Nysera learns to trust him personally while remaining alert to his potential and loyal to the Accord.
@@ -100,7 +104,7 @@ points:
     The Great Archive preserves fragments of history. The Keepers carry its cultural consequences.
     Historical interludes bring the past to life. Sylvan knows what it cost to imprison Nhaleth and sincerely believes Aldemar gone.
   serves: Make the Sanctum one of the book's major stays. Give warmth, humor and intimacy time to develop while readers increasingly fear for what survives here. Keep Aldemar's survival concealed.
-- order: 19
+- order: 20
   title: Underhollow
   statement: >-
     Sylvan senses a disturbance and leads the party to investigate Underhollow. They neither seek a confrontation nor knowingly approach the distant cage.
@@ -108,11 +112,11 @@ points:
     Sylvan had no reason to think he could reach this far. Oruun fights to contain him, yet Nhaleth overwhelms them.
     His recognition of Kaelin's multi-weaver potential remains private. His interest may show without explanation.
   serves: Recast the danger when Kaelin realizes how much power the binding is still holding back.
-- order: 20
+- order: 21
   title: Withdrawal
   statement: Kaelin knows they cannot win and initiates retreat. Oruun seals the physical entrance. The ancient weave pulls the battle-weakened Nhaleth back toward his original cage. Containment succeeds one last time.
   serves: Give the survivors sound reason to believe Nhaleth imprisoned. Closing the entrance does not repair the weave.
-- order: 21
+- order: 22
   title: Return to Verdant Hollow
   statement: >-
     The party returns to Yigoryl in Verdant Hollow to recover from defeat.
@@ -120,7 +124,7 @@ points:
     Centuries of strain precede failure. Anger renews resolve without granting power. The party does not release him.
     Do not attribute mechanical failure to the battle or show the escape.
   serves: Return to a sanctuary readers know.
-- order: 22
+- order: 23
   title: The final gift
   statement: The world shudders. Yigoryl reacts and expresses sorrow for the burden as Kimmi receives and connects with the staff. Readers may strongly suspect escape. No confirmation or assumption of complete knowledge for anyone in the party or Yigoryl. End immediately.
   serves: Close on the burden Kimmi accepts.

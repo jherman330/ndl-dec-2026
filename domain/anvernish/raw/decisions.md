@@ -436,6 +436,12 @@ Riverward’s fisheries on the Silverrun are established in [Highmere](../world/
 
 The tavern can now invite recognition while leaving its quiet soldier unnamed. Outside confirms who the fourth soldier is. Preserve existing prose. Keep the training grounds proposal separate for combat Time. Future short glimpses can reinforce perception naturally. SD-06 remains open for protagonist balance, training, recurring sight and Kimmi’s baseline review.
 
+## 30 December 2026 — SD-06 · The Training Grounds (author direction, draft card)
+
+Place [107](../book1/scenes/107-the-training-grounds/scene.yaml) after Riverward and before the tavern, with flexible adjacency. This advances the separate proposal recorded with 105. V2 point 4 suggested sparring against several soldiers to show how Kaelin’s ability exceeds his rank. That provisional emphasis gives way to peers learning together in Highmere’s Watch Quarter. Emphasize his patience, generosity and pleasure in their success. Practiced combat Time gives him a brief warning without extra speed. Seeing threads in 105 and using Time in 107 are distinct. No new dimension or multi-weaver disclosure.
+
+Brenna’s dry humor and independent expertise should affect training. Ordinary Life assigns her no specific role. At the tavern her ease with Kimmi and selection for Stonehollow carry professional trust. Preserve the fourth-soldier question and avoid ominous attention. Leave any practice without Time, individual soldiers’ knowledge, dialogue, other participants and exact exchanges open. Preserve all existing prose.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

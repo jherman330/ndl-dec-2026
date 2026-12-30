@@ -1,6 +1,6 @@
 # Anvernish · Book One
 
-Standalone story review including the first SD-06 proposal. This reading illustrates one possible arrangement of the switches, historical passages and convergence. Read through the gift before opening the author notes.
+Standalone story review including both SD-06 draft cards. This reading illustrates one possible arrangement of the switches, historical passages and convergence. Read through the gift before opening the author notes.
 
 ## I · The Kingdom of Valdren
 
@@ -10,7 +10,9 @@ Outside Highmere, people have ordinary troubles. Kimmi is coming back from patro
 
 In Highmere, Kaelin buys a favorite breakfast and settles where he can watch fishermen casting their nets on the Silverrun. One of them works a little magic into the job. Kaelin opens his weave-sight deliberately. He can follow some of the threads and loses the pattern in others. He has no idea how to reproduce the whole working. Trying to follow it is one of the pleasures of a morning to himself.
 
-By evening a messenger has brought the Watch worrying, incomplete reports from Stonehollow. Ordered to take four, Kimmi names three. Kaelin is already waiting by the horses. She counted him without looking.
+In the Watch Quarter, Kaelin spars with Brenna and the other soldiers. Here we discover what he can do with Time. For an instant he knows what is about to happen. He can afford a small, unhurried movement because he begins it so early. His companions have to find openings they can recognize for themselves. Helping one of them improve gives him as much pleasure as getting it right himself. Brenna has a practiced eye of her own, a dry tongue and no hesitation about putting his ideas to the test.
+
+At the tavern, Brenna and Kimmi have the easy familiarity of people used to working together. By evening a messenger has brought the Watch worrying, incomplete reports from Stonehollow. Ordered to take four, Kimmi names Brenna and picks the two soldiers at the dice. She trusts Brenna's judgment in the field. That still leaves one. Kaelin is already waiting by the horses. She counted him without looking.
 
 Elsewhere on the frontier, Nysera has drawn one of the Veiled Accord’s oldest duties. For centuries the order has sent people into this region to look for signs of trouble around the site of an ancient imprisonment. If the old stories are to be believed, the prisoner has had centuries to plan an escape. Nysera has her doubts. She still owes the people who live here a careful inspection.
 

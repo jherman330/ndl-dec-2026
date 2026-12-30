@@ -223,18 +223,22 @@ def test_live_book_overlay_uses_current_projection() -> None:
     childhood_before = scene_prose_hash(CHILDHOOD, root=ROOT)
     projection = project_journeys(LIVE_WORK, root=ROOT)
     model = overlay_model(LIVE_WORK, root=ROOT)
-    assert model["counts"]["primary_plan_rows"] == len(projection["plan"]) == 31
+    assert model["counts"]["primary_plan_rows"] == len(projection["plan"]) == 32
     assert model["counts"]["alternatives"] == 1
     assert model["counts"]["tracks"] == 18
     assert model["counts"]["unmapped_milestones"] == len(projection["unmapped_milestones"])
     assert "act3-rift" not in {column["plan_id"] for column in model["columns"]}
     assert {column["act_order"] for column in model["columns"]} == {1, 2, 3, 4, 5}
     ids = [row["plan_id"] for row in projection["plan"]]
-    opening = ["act1-ordinary-life", "act1-morning-by-the-water", "act1-tavern"]
+    opening = ["act1-ordinary-life", "act1-morning-by-the-water", "act1-training-grounds", "act1-tavern"]
     assert [key for key in ids if key in opening] == opening
     morning = projection["plan"][ids.index(opening[1])]
     assert morning["scene_id"] == "domain/anvernish/book1/scenes/105-a-morning-by-the-water"
     assert morning["journey_tags"][0]["role"] == "reinforce"
+    training = projection["plan"][ids.index("act1-training-grounds")]
+    assert training["scene_id"] == "domain/anvernish/book1/scenes/107-the-training-grounds"
+    assert training["journey_tags"][0]["milestone_ref"].endswith("/practiced-combat-time")
+    assert training["journey_tags"][0]["role"] == "reinforce"
     route = ["act1-panther", "act2-after-the-panther", "first-verdant-hollow",
              "act2-temple", "act3-underhollow", "withdrawal", "act4-yigoryl", "act4-choosing"]
     assert [key for key in ids if key in route] == route

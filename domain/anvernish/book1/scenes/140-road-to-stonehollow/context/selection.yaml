@@ -1,4 +1,4 @@
-input_hash: ae27d1a145424bc4b996343d56b4b74d96b4d96c9acf39b13122bc0944e3914a
+input_hash: 0d2fd361566f9122e8f0c76630ae10d9b14be970080353f6ead4b5283dfcfe8c
 inventory_includes: []
 requested_sources: []
 selected:
@@ -513,13 +513,13 @@ selected:
   section_id: kaelin
   rationale: Approved current conditions for Kaelin at the start of this scene.
 - source_id: domain/anvernish/book1/spine
-  section_id: point-5
+  section_id: point-6
   rationale: Preceding book direction. Partnership already working before the road.
 - source_id: domain/anvernish/book1/spine
-  section_id: point-6
+  section_id: point-7
   rationale: Childhood is a memory. This scene hooks into that existing flashback and does not narrate it.
 - source_id: domain/anvernish/book1/spine
-  section_id: point-8
+  section_id: point-9
   rationale: Road point. Journey world-builds. Exact path stays open.
 - source_id: domain/anvernish/book1/questions/what-has-driven-the-creatures-toward-stonehollow
   section_id: question
@@ -632,7 +632,7 @@ projection:
   - source_id: domain/anvernish/world/geography
     section_id: 15-the-childhood-place
   - source_id: domain/anvernish/book1/spine
-    section_id: point-6
+    section_id: point-7
 - kind: relationship
   text: Kimmi and Kaelin have known each other since childhood. Their adult partnership is already easy, with trust, companionship, attraction, and attachment. Adult attraction exists and should be subtly perceptible through ordinary familiarity. Kaelin keeps that attraction compartmentalized. They operate as partners. She teases him, challenges him, and enjoys his company. She has largely kept the depth of her romantic feelings private. They have not yet chosen each other as romantic partners. This scene should let that adult attraction remain perceptible through ordinary familiarity without naming or resolving it. Do not prescribe specific physical gestures, dialogue, or choreography.
   sources:
@@ -660,7 +660,7 @@ projection:
   text: This scene puts the five on the road from Highmere toward Stonehollow. It world-builds through compressed but inhabited travel. It establishes Garrick, Brenna, and Torven as distinct people, shows Kimmi as a field commander, and lets Kaelin exercise independent judgment. Familiarity and humor are allowed. The assignment remains serious. The party is traveling to investigate incomplete reports from Stonehollow and the mining outpost. Early travel carries unease. Tracks, then the woman's incomplete account, then a broken hedge and coarse hair, progressively escalate concern. The woman from Stonehollow raises genuine human concern without establishing a known immediate emergency. They do not yet know that people are missing or that children are trapped. Do not repeat the cow rescue or imply superhuman lifting strength. Do not reopen a shield-strap problem. Adult attraction exists between Kimmi and Kaelin and should be subtly perceptible through their ordinary familiarity. Kaelin keeps that attraction compartmentalized. Their partnership remains easy. During a necessary rest, an understated moment of ordinary familiarity hooks into the existing youth flashback. Preserve the closing apple passage. The childhood memory has already been read. Do not narrate the youth events here. Do not regenerate or rewrite the childhood or youth prose.
   sources:
   - source_id: domain/anvernish/book1/spine
-    section_id: point-8
+    section_id: point-9
   - source_id: domain/anvernish/book1/questions/what-will-the-soldiers-find-when-they-arrive
     section_id: question
 - kind: constraint
@@ -673,7 +673,7 @@ projection:
   - source_id: domain/anvernish/world/geography
     section_id: 20-open
   - source_id: domain/anvernish/book1/spine
-    section_id: point-11
+    section_id: point-12
 unresolved_questions:
 - Exact path from Highmere to Stonehollow, elapsed time, and any intermediate settlement stay open.
 - Distances beyond standing approximate times stay open.

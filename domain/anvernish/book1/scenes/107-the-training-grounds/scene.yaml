@@ -1,0 +1,66 @@
+id: domain/anvernish/book1/scenes/107-the-training-grounds
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 107
+act_id: domain/anvernish/book1/spine/act-1
+temporal_scope: book-present
+pov: Kaelin
+summary: >-
+  The Training Grounds. Kaelin spars with Brenna and fellow soldiers in a
+  training yard in Highmere's Watch Quarter. They know each other's habits
+  well enough to challenge one another and enjoy it. Kaelin helps someone
+  improve a technique they can use in the field. Brenna brings judgment
+  of her own. During practice Kaelin uses his familiar combat Time.
+literary_intent: >-
+  Establish Kaelin among his peers through what he notices about their
+  work and the pleasure he takes in seeing someone improve. He cares how
+  they will fare when practice is over. Let the reader share the unnerving
+  certainty of having just enough warning to act early. Give Brenna's dry
+  humor and practical expertise real influence on the exercise. Their ease
+  together should make these people worth knowing in their own right.
+reader_learning:
+  - Kaelin uses Time to anticipate the immediate future. Seeing magical threads alone could not tell him what comes next.
+  - His ordinary physical movements are economical and precisely timed. He begins while someone else would still be waiting for the cue.
+  - His patience and useful advice earn respect among equals. He takes genuine satisfaction in another soldier's progress.
+  - Brenna is a capable soldier who knows Kaelin well enough to question him and whose judgment he values.
+reader_wonder:
+  - How much of Kaelin's advantage can another soldier learn through practice?
+  - When might knowing what comes next still leave him too little room to act?
+reader_withhold:
+  - Any identification of Kaelin as a multi-weaver, access to another dimension or ability to alter someone else's active weave.
+  - The Stonehollow assignment, the fourth soldier's identity and the later fate of anyone in the yard.
+transition: >-
+  Follow the Riverward morning and precede the tavern assignment. Leave
+  adjacency and elapsed time flexible. Carry the soldiers' familiarity
+  into the tavern without requiring a direct handoff.
+author_requirements:
+  - Keep the exercise ordinary and companionable. Kaelin is a fellow soldier. Avoid a showcase, an audience or a lesson delivered from rank.
+  - Give someone a specific, reproducible improvement. Kaelin may spar without Time to help them find it. Let their success matter more to him than his own score.
+  - Let Brenna's judgment affect what someone does or understands. Her spear and shield experience could let her spot a weakness or challenge whether advice works without advance warning. Leave the choice open.
+  - From Kaelin's perspective, connect a brief use of Time to the physical choice it permits. Preserve roughly half a second when fresh, less with fatigue, without requiring a stated measurement. No superhuman speed, stopped time, certainty of victory or prolonged focused look ahead.
+  - Show mutual respect and humor. Some comrades may recognize or tease him about his anticipation. He need neither hide it nor invite admiration. Leave individual knowledge open.
+  - Avoid ominous attention to Brenna. Keep dialogue, other participants, equipment, choreography, sensory rendering and outcomes provisional.
+cast:
+  appearing:
+    - name: Kaelin
+      id: domain/anvernish/world/bios/kaelin
+    - name: Brenna
+      id: domain/anvernish/world/bios/brenna
+      familiarity: personal
+      name_known: true
+    - name: Fellow Watch soldiers
+  impacting: []
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/kaelin
+    - domain/anvernish/world/bios/brenna
+  locations:
+    - highmere
+  factions:
+    - the-watch
+  entities: []
+  artifacts:
+    - domain/anvernish/world/highmere
+    - domain/anvernish/world/magic-system
