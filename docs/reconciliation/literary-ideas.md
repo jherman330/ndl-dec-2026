@@ -1,6 +1,6 @@
 # Anvernish · Literary idea register
 
-Navigation only. Follow the linked sources for creative intent and authoritative artifacts for current facts. This initial index covers LI-01 through LI-07.
+Navigation only. Follow the linked sources for creative intent and authoritative artifacts for current facts. This index covers LI-01 through LI-08.
 
 Keep one row per idea. Use plain language for captured, under discussion, approved awaiting integration, partially integrated, integrated in planning, deferred, rejected or superseded. Link applicable decisions and replacement ideas. Record prose realization separately with a page link when verified. A dash means no evidence recorded here.
 
@@ -13,3 +13,4 @@ Keep one row per idea. Use plain language for captured, under discussion, approv
 | LI-05 | [Panther behavior](../../domain/anvernish/raw/narrative-ideas/panther-abnormal-behavior-aftermath.md) | Partially integrated, evaluation pending | [Grotto plan](../../domain/anvernish/book1/spine/act-3.yaml) | — |
 | LI-06 | [Alpine lions, installment 4B](../../domain/anvernish/book1/spine/candidates/seed.md) | Approved direction awaiting integration | — | — |
 | LI-07 | [Sylvan’s remembered joy, installment 4C](../../domain/anvernish/book1/spine/candidates/seed.md) | Approved direction awaiting integration | — | — |
+| LI-08 | [Cold open: reader orientation and cosmic clarity](../../domain/anvernish/raw/narrative-ideas/cold-open-reader-orientation.md) | Captured, disclosure review pending | [000](../../domain/anvernish/book1/scenes/000-cold-open/scene.yaml) | Revision pending |
