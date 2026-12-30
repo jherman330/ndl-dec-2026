@@ -6,13 +6,16 @@ origin: authored
 confidence: inferred
 order: 3
 label: The Ancient World
-premise: Personal recovery gives way to wonder. Nysera investigates independently. Relative placement remains flexible.
+premise: An inexplicable rescue and two young weavers' questions draw Sylvan into their lives again. She chooses to take them to the Sanctum. Nysera investigates independently. Relative placement remains flexible.
 scenes:
 - order: 1
   title: Waterfall grotto
   status: proposed
   plan_id: act2-after-the-panther
-  note: After the Panther, Sylvan leads the party to the secluded waterfall grotto in Elderwood for safety and healing. Allow grief for Brenna, Sylvan's growing attachment and emotional openness between Kaelin and Kimmi. A love scene is optional.
+  note: >-
+    Sylvan brings the survivors to the waterfall grotto for safety. Perhaps a week passes, covered briefly. Kimmi recovers extraordinarily quickly while Kaelin needs much longer.
+    Sylvan comes and goes. Their experiments intrigue her. Kaelin recalls Aldemar in a way that stirs old guilt. Leave the resemblance and any private reflection open. Protect the history and survival secret.
+    Curiosity and growing affection move her to help them seek answers at the Sanctum. Allow grief, intimacy and an optional love scene.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/grotto-opening
     role: delta
@@ -26,7 +29,7 @@ scenes:
   title: First visit to Verdant Hollow
   status: proposed
   plan_id: first-verdant-hollow
-  note: Farther into Elderwood, the first visit to Verdant Hollow establishes Yigoryl, Sylvan's relationship with the ancient tree and the sanctuary's wider significance. Reserve the staff for the ending.
+  note: Provisional placement. The waterfall grotto is separate from Yigoryl's sanctuary. Leave the first visit's contribution open. The staff comes only at the ending.
 - order: 3
   title: Nysera investigates
   status: proposed

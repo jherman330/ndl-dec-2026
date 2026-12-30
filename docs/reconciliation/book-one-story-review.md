@@ -1,6 +1,6 @@
 # Anvernish · Book One
 
-Standalone story review after SPN-10. The five acts follow the working spine. The reading order below makes the changes of focus visible. The historical passages and Nysera’s thread can move. Read through the gift before opening the author notes.
+Standalone story review after SD-01. The five acts follow the working spine. The reading order below makes the changes of focus visible. The historical passages and Nysera’s thread can move. Read through the gift before opening the author notes.
 
 ## I · The Kingdom of Valdren
 
@@ -28,9 +28,15 @@ Morning brings Kimmi an unexpected delight. The wounds Brenna dressed have alrea
 
 ## III · The Ancient World
 
-Kimmi has survived. Brenna is gone. Sylvan leads the survivors to a secluded waterfall grotto in Elderwood. Here the shock has time to settle. Kimmi has lost someone she led. Kaelin has come terribly close to losing Kimmi. They begin to speak more openly, with the warmth and humor they know how to give each other. Sylvan finds herself growing attached to the lives she has helped preserve.
+Kimmi has survived. Brenna is gone. Sylvan meant to end Kimmi’s suffering. Kaelin reached into the weave she was already working and saved her. Even Sylvan cannot readily explain what he did.
 
-Farther into Elderwood, the scale changes again. In Verdant Hollow they meet Yigoryl. The depth of Sylvan’s connection with the ancient tree gives them a first sense of the sanctuary’s place in a world far older than their kingdom.
+She leads the survivors to a secluded waterfall grotto in Elderwood. Kimmi recovers with astonishing speed. Kaelin needs much longer to recover from the effort of saving her. As his strength returns, the two begin to speak more openly about what they mean to each other. Their familiar humor has a place here alongside their grief for Brenna.
+
+Sylvan has her own affairs to attend to. She comes and goes, and each time she has more reason to take an interest in the pair. They have questions and they are trying things for themselves. Something about Kaelin keeps bringing Aldemar to mind. With the memory comes a guilt she has lived with for centuries. How far does she want to involve herself in their lives?
+
+Kaelin wants to understand how he saved Kimmi. Kimmi wants to understand what is happening inside her own body. Sylvan wants answers too, and she has begun to care what becomes of them. She decides to take them to the Sanctum of Embers, where generations of weavers went to learn.
+
+Deeper in Elderwood lies Verdant Hollow, home to Yigoryl. The first visit to this ancient sanctuary still has a place in their journey. Where it falls and what it contributes remain open.
 
 Away from the group, Nysera pursues an investigation of her own. Her work for the Veiled Accord gives her reasons to fear what a multi-weaver can do. Her responsibility to ordinary people gives her reasons to follow the evidence wherever it leads. When her investigation intersects with Kaelin’s journey, cooperation and personal trust will take different amounts of time.
 
@@ -38,7 +44,7 @@ The way toward the Ashen Peaks opens a question about the past. What kind of per
 
 ## IV · The Sanctum of Embers
 
-In the mountains, a small community keeps faith with a place built for many more people. Ancient works of weaving still serve everyday needs. The travelers have time to explore, enjoy one another’s company and learn how people live here.
+In the mountains, a small community keeps faith with a place built for many more people. Ancient works of weaving still serve everyday needs. After bringing Kaelin and Kimmi here, Sylvan leaves for a time on business of her own. The two have time to explore, enjoy one another’s company and learn how people live here.
 
 Kimmi makes connections of her own. The qualities that made her a captain matter in a community she does not command. Her curiosity extends to her changing body. Strength can advance faster than the structures carrying it. Kaelin can help her observe what happens. Kimmi learns to adjust her own weave.
 
@@ -72,4 +78,6 @@ The world shudders. Yigoryl reacts. With sorrow for the burden Kimmi must bear, 
 
 **Pacing and switches.** The early return to youth and the rift currently sit close together before the rescue. The rift is the movable element. The switch to Nysera follows the first sanctuary visit in this reading. Her assignment and convergence are open. The archive, testimony and historical material can be interleaved with ordinary life at the Sanctum. The last act stays with the party through the gift.
 
-**Open connections.** The reason to leave the first sanctuary for the Sanctum needs a clearer immediate goal. Timberfall remains outside this reading until travel and purpose justify it. The investigation’s evidence, route, distances and execution remain open. The next review should consider these connections before detailed scene placement.
+**SD-01 resolved at spine level.** The Panther intervention gives all three a reason to seek the Sanctum. Recovery could take about a week with little page time. What recalls Aldemar to Sylvan remains open, as does a brief glimpse of her perspective. Protect the history and survival secret. Leave experiments, Watch duties, reporting Brenna’s death, the first sanctuary visit, route and Sylvan’s absence and return for later discussion.
+
+**Still open for author discussion.** SD-02 covers Nysera’s independent narrative and switching. SD-03 covers adventure between Elderwood and the Sanctum. SD-04 covers the Sanctum experience. SD-05 covers historical interlude placement. Current positions are provisional.

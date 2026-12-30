@@ -47,16 +47,21 @@ points:
   serves: Answer the messenger's trouble, and put them where the panther is.
 - order: 11
   title: The Panther
-  statement: Brenna dies permanently. Kimmi is mortally wounded. Kaelin's intervention saves her and awakens her inner weave. Its mechanics and repeatability remain unresolved.
+  statement: Brenna dies permanently. Sylvan means to end the mortally wounded Kimmi's suffering. Kaelin intervenes in Sylvan's active weave, saving Kimmi and awakening her inner weave. Sylvan is startled and intrigued. She cannot readily explain how he did it. Mechanics and repeatability remain open.
   serves: Preserve the uncertainty at the end of the encounter and its emotional cost without assigning blame.
 - order: 12
   title: Waterfall grotto
-  statement: After the Panther, Sylvan leads the party to the secluded waterfall grotto in Elderwood for safety and healing. Allow grief for Brenna, Sylvan's growing attachment and emotional openness between Kaelin and Kimmi. A love scene is optional.
-  serves: Personal healing and intimacy.
+  statement: >-
+    Sylvan leads the survivors to the secluded waterfall grotto in Elderwood. Kimmi heals extraordinarily quickly. Kaelin takes far longer to recover.
+    Sylvan comes and goes, seeing their curiosity and experiments on her visits. Kaelin increasingly reminds her of Aldemar.
+    Old guilt makes her hesitate, but curiosity and affection draw her back into their lives. She decides to take them to the Sanctum of Embers.
+    Its ancient tradition of magical learning offers Kaelin a chance to understand his intervention and Kimmi a chance to understand her changing body.
+    Allow grief for Brenna and emotional openness between Kaelin and Kimmi. A love scene remains optional.
+  serves: Let their questions and Sylvan's renewed investment motivate the journey. They have no mission to confront Nhaleth.
 - order: 13
   title: Verdant Hollow
-  statement: Farther into Elderwood, the first visit to Verdant Hollow establishes Yigoryl, Sylvan's relationship with the ancient tree and the sanctuary's wider significance. Reserve the staff for the ending.
-  serves: Build wonder and familiarity before the return.
+  statement: Verdant Hollow lies deeper in Elderwood, separate from the waterfall grotto. The first visit to Yigoryl remains provisionally placed. Reserve the staff for the ending.
+  serves: Familiarity and wonder are possibilities. Leave the visit's precise contribution and relation to Sylvan's decision open.
 - order: 14
   title: Independent investigation
   statement: Nysera independently investigates the developing threat. Her competence, motives, Accord loyalties and evidence matter before convergence. Assignment and introduction remain open.
@@ -72,7 +77,7 @@ points:
 - order: 17
   title: Sanctum
   statement: >-
-    The Sanctum of Embers in the Ashen Peaks gives the party time to live among the Keepers. Kimmi finds her own connections and deepens her understanding of Vitality.
+    After bringing them to the Sanctum of Embers in the Ashen Peaks, Sylvan temporarily leaves on her own affairs. Each has room to explore independently among the Keepers. Kimmi finds her own connections and deepens her understanding of Vitality.
     Kaelin's hard-won discoveries in the Chamber of First Threads were once elementary lessons for children.
     Through experimentation he learns to integrate Time and Power before Underhollow, with much still beyond him.
     Aurex, Vael and Solis observe without disclosing their origin.

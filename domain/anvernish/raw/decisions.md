@@ -398,6 +398,16 @@ Nhaleth exploits the captive Aldemar's multi-weaving capabilities. Its aberrant 
 
 The consolidated [Book One narrative design brief](../book1/spine/narrative-design-brief.md) records the central story and separates locked author direction from exploratory thematic possibilities. It is design guidance, not new fictional truth or a prescribed prose prompt.
 
+## 30 December 2026 — SD-01 · Motivation for traveling to the Sanctum (approved)
+
+Sylvan means to end Kimmi’s suffering. Kaelin intervenes in her active weave and saves Kimmi. Sylvan cannot readily explain what he did. Surprise becomes curiosity and then personal investment.
+
+At the secluded waterfall grotto in Elderwood, Kimmi recovers extraordinarily quickly. Kaelin takes considerably longer after his exertion. Roughly a week may pass in little narrative space. Sylvan comes and goes on her own affairs. She sees both survivors questioning and experimenting with their abilities. Something in Kaelin recalls Aldemar, perhaps his magic, curiosity or personality. Old guilt makes involvement uncomfortable. Brief reflection or a Sylvan viewpoint remains possible without disclosing the full history or Aldemar’s survival.
+
+Sylvan decides to take them to the Sanctum of Embers, an ancient center of magical learning. She wants answers and has come to care about them. Kaelin wants to understand his intervention. Kimmi wants to understand her changing body. Discovery drives the journey. They have no mission to confront Nhaleth. After arrival Sylvan temporarily leaves on business of her own, giving each room for independent experiences.
+
+The grotto is separate from Verdant Hollow. Leave the first visit to Yigoryl’s sanctuary and its contribution flexible. Exact duration, experiments, thoughts, dialogue, Watch duties, reporting Brenna’s death, route, intermediate destinations and Sylvan’s business and return remain open.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.
