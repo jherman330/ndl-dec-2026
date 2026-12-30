@@ -288,3 +288,11 @@ The journey from Elderwood to the Ashen Peaks can cover real distance with selec
 [Decision 0048](../docs/decisions/0048-kimmi-initial-strength.md) records the separate author decision superseding the pre-awakening strength comparisons. R07 author review remains required for the cow in 100 and the trough in 145. Include dependent cards, observations and references such as the road card in 140. Do not reinterpret historical approvals or use unreviewed demonstrations to raise the new baseline. Childhood athleticism, accelerated healing, resilience and the later Vitality progression remain.
 
 **SD-05 — Historical interlude placement remains open for collaborative discussion.** Detailed overlays, prose work and autonomous enrichment remain paused.
+
+### SD-06 · Opening narrative and protagonist establishment — open
+
+A Morning by the Water is approved as a concept. The [105 draft card](../domain/anvernish/book1/scenes/105-a-morning-by-the-water/scene.yaml) and Act I plan place Kaelin’s morning between 100 and 110. Await card review before expanding to beats, intensity or prose. The training grounds remain a separate proposal. Continue collaborative review of protagonist balance, recurring weave-sight and Kimmi’s revised baseline. SD-05 remains open.
+
+R07 should review the held contexts against renumbered spine points from the tavern onward, including the older tavern anonymity assumptions. Keep archival records intact. The two active selections follow their original source points under the new numbering.
+
+Baseline review flag. The pre-Panther paragraph in magic-system.md section 12 and the tavern card still use the older extraordinary strength wording. Decision 0048 governs. Include both with the pending review of 100 and 145.

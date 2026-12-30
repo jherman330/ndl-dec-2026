@@ -428,6 +428,14 @@ Let the Sanctum become a temporary home and one of Book One’s major stays. Pre
 
 [Decision 0048](../../../docs/decisions/0048-kimmi-initial-strength.md) supersedes the earlier adolescent and adult strength comparisons only. Begin broadly comparable to a typical adult man. Keep athleticism, skill, leadership, resilience and accelerated healing. Preserve room for significant post-Panther gains. Flag the cow and trough for later author review. Keep all existing prose unchanged.
 
+## 30 December 2026 — SD-06 · A Morning by the Water (concept approved, card in draft)
+
+Place [105](../book1/scenes/105-a-morning-by-the-water/scene.yaml) between Ordinary Life and the Watch tavern. This revises their direct handoff while preserving the opening in decision 0003. Let Kaelin earn attention through personal tastes and curiosity. Show the deliberate shift into weave-sight while he watches working fishermen. Perception need not confer understanding, control or another dimension. The extraordinary intervention in Sylvan’s weave remains a later breakthrough.
+
+Riverward’s fisheries on the Silverrun are established in [Highmere](../world/highmere.md). Use existing capabilities under [magic §§4, 8 and 11](../world/magic-system.md). A fisherman’s brief contact impulse is a possible application only. No new local custom, named business, technique or geographical feature is established.
+
+The tavern can now invite recognition while leaving its quiet soldier unnamed. Outside confirms who the fourth soldier is. Preserve existing prose. Keep the training grounds proposal separate for combat Time. Future short glimpses can reinforce perception naturally. SD-06 remains open for protagonist balance, training, recurring sight and Kimmi’s baseline review.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

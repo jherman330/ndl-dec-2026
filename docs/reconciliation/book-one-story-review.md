@@ -1,12 +1,16 @@
 # Anvernish · Book One
 
-Standalone story review through SD-04. This reading illustrates one possible arrangement of the switches, historical passages and convergence. Read through the gift before opening the author notes.
+Standalone story review including the first SD-06 proposal. This reading illustrates one possible arrangement of the switches, historical passages and convergence. Read through the gift before opening the author notes.
 
 ## I · The Kingdom of Valdren
 
 A being of immense scale turns his attention to a little stone. By the time he moves on, shadows have begun to move there.
 
-Outside Highmere, people have ordinary troubles. Kimmi is coming back from patrol. By evening a messenger has brought the Watch worrying, incomplete reports from Stonehollow. Ordered to take four, Kimmi names three. Kaelin is already waiting by the horses. She counted him without looking.
+Outside Highmere, people have ordinary troubles. Kimmi is coming back from patrol.
+
+In Highmere, Kaelin buys a favorite breakfast and settles where he can watch fishermen casting their nets on the Silverrun. One of them works a little magic into the job. Kaelin opens his weave-sight deliberately. He can follow some of the threads and loses the pattern in others. He has no idea how to reproduce the whole working. Trying to follow it is one of the pleasures of a morning to himself.
+
+By evening a messenger has brought the Watch worrying, incomplete reports from Stonehollow. Ordered to take four, Kimmi names three. Kaelin is already waiting by the horses. She counted him without looking.
 
 Elsewhere on the frontier, Nysera has drawn one of the Veiled Accord’s oldest duties. For centuries the order has sent people into this region to look for signs of trouble around the site of an ancient imprisonment. If the old stories are to be believed, the prisoner has had centuries to plan an escape. Nysera has her doubts. She still owes the people who live here a careful inspection.
 

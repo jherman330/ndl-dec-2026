@@ -1,0 +1,60 @@
+id: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 105
+act_id: domain/anvernish/book1/spine/act-1
+temporal_scope: book-present
+pov: Kaelin
+summary: >-
+  A Morning by the Water. Kaelin buys a favorite breakfast from a baker he often
+  visits and finds a comfortable place overlooking the Silverrun in Riverward.
+  Fishermen cast their nets. One uses a practical weave in the work. Kaelin
+  deliberately opens his weave-sight for the pleasure of watching it.
+literary_intent: >-
+  Give Kaelin the morning to himself. Let his tastes, the way he spends his
+  free time and what holds his attention introduce a principal protagonist.
+  Keep close to his perception as a familiar stretch of Highmere acquires
+  another layer of detail. Let our first experience of his adult weave-sight
+  share his quiet delight in a puzzle he cannot entirely solve.
+reader_learning:
+  - Kaelin has pleasures and habits of his own outside the Watch.
+  - A fisherman can use weaving as an ordinary part of working on the river.
+  - Kaelin deliberately changes how he looks and can see magical threads and their arrangements in an active weave.
+  - He enjoys following the parts he recognizes even when the whole eludes him. Seeing the work does not give him the skill or access to reproduce it.
+reader_wonder:
+  - What else does Kaelin notice in places he passes every day?
+  - How much of the fisherman's work can he follow before he loses the pattern?
+reader_withhold:
+  - Any suggestion that Kaelin can already alter another person's active weave, copy it by looking or wield a second dimension.
+  - His later multi-weaver identification, future Power development and the Panther intervention.
+  - The Stonehollow assignment and the identity of the fourth soldier.
+transition: >-
+  Follow Kimmi's return with a change of viewpoint and pace in Highmere.
+  Leave room for the proposed training grounds demonstration of Time before
+  the tavern assignment. No continuous handoff or exact interval is required.
+author_requirements:
+  - Give the reader a concrete sense of something Kaelin likes and a choice he makes for himself. Familiarity with the baker may emerge naturally.
+  - Let the reader experience the same work first through ordinary senses and then through Kaelin's conscious opening of weave-sight. Make the change perceptible without a lesson on magic.
+  - Show where his understanding runs out while the fisherman continues working. The fisherman alone directs the working weave. Kaelin neither tests nor intervenes in it.
+  - Use established single-dimension practice. A brief contact impulse assisting a cast is one possibility. Leave the task, dimension, mechanics, visual details, dialogue, purchase and exact vantage provisional.
+  - Keep the morning warm, peaceful and lightly wondrous. Save combat anticipation for the separate training proposal. No threat, magical breakthrough or plot summons is needed.
+cast:
+  appearing:
+    - name: Kaelin
+      id: domain/anvernish/world/bios/kaelin
+    - name: Baker
+    - name: Fishermen
+  impacting: []
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/kaelin
+  locations:
+    - highmere
+  factions: []
+  entities: []
+  artifacts:
+    - domain/anvernish/world/highmere
+    - domain/anvernish/world/geography
+    - domain/anvernish/world/magic-system
