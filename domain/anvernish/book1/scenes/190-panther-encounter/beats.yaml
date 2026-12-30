@@ -9,14 +9,14 @@ beats:
     beat_type: other
     beat_type_label: morning recovery
     action: >-
-      Kimmi shows remarkably healed wounds with a smirk; Kaelin is refreshed. All five prepare and depart.
+      Kimmi shows her remarkable healing with a smirk. She checks Kaelin's recovery, injuries across the patrol and equipment, including the replacement sword. The five travel as a practiced unit. Draw on Torven's terrain judgment, Brenna's spear and candor, Garrick's shield and Kaelin's alertness. Their task is to assess access to the prospect and report back.
     flexibility: required
   - id: domain/anvernish/book1/beats/190-panther-encounter#2
     order: 2
     beat_type: other
     beat_type_label: quiet approach
     action: >-
-      Skip several uneventful hours. Establish terrain and unnaturally quiet woods; the experienced patrol grows uneasy. Kaelin and Kimmi signal a halt.
+      Compress the journey along the known approach. The patrol assesses ground and growing silence as it goes. Before they reach the prospect, Kaelin and Kimmi signal a halt. Keep the woodland pocket and game trail consistent with the route. No pursuit.
     flexibility: required
   - id: domain/anvernish/book1/beats/190-panther-encounter#3
     order: 3

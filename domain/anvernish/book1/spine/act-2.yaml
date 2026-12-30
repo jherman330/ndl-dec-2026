@@ -60,8 +60,12 @@ scenes:
   status: written
   plan_id: act1-aftermath
   scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
-  note: Rescue payoff, escalating ecological disturbance, soldier reactions and decision to investigate the Elderwood after overnight rest.
+  note: Preserve rescue payoff and soldier reactions. Kimmi restores order with local help, steadies a frightened defender and weighs the cost of sending her people to assess the woodland approach to a suspended prospect. Rest overnight. Close on Kaelin’s solitude.
   journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/responsibility-at-stonehollow
+    role: delta
+    status: proposed
+    alignment: planned
   - track_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility
     role: texture
     status: proposed
@@ -86,7 +90,7 @@ scenes:
   status: written
   plan_id: act1-panther
   scene_id: domain/anvernish/book1/scenes/190-panther-encounter
-  note: Cinematic panther fight. Feline speed, climb, and canopy concealment may be enhanced. Brenna dies; Kimmi is mortally wounded. Sylvan arrives to ease her passage. Kaelin desperately opens Sylvan's weave and uncontrolled Vitality enters Kimmi. Author truth is survival and awakening; end on unconscious Kaelin and screaming Kimmi without confirming either outcome. Kimmi recognizes his attachment during the crisis; fuller emotional response belongs later. Connecting choreography is flexible. No new magical capability. Preserve the emotional and magical aftermath. Let readers recognize the familiar act of looking before the unprecedented intervention.
+  note: Cinematic panther fight. Feline speed, climb, and canopy concealment may be enhanced. Brenna dies; Kimmi is mortally wounded. Sylvan arrives to ease her passage. Kaelin desperately opens Sylvan's weave and uncontrolled Vitality enters Kimmi. Author truth is survival and awakening; end on unconscious Kaelin and screaming Kimmi without confirming either outcome. Kimmi recognizes his attachment during the crisis; fuller emotional response belongs later. Connecting choreography is flexible. No new magical capability. Preserve the emotional and magical aftermath. Let readers recognize the familiar act of looking before the unprecedented intervention. After checking readiness the five follow the known route. The ambush interrupts reconnaissance before the prospect. Their losses establish no command error.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#vitality/vitality-awakens
     role: delta

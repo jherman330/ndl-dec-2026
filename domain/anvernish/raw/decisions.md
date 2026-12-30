@@ -446,6 +446,12 @@ Brenna’s dry humor and independent expertise should affect training. Ordinary 
 
 [Decision 0049](../../../docs/decisions/0049-kimmi-opening-strength.md) revises 0048. The author set a professional linebacker’s strength as the opening comparison and confirmed instinctive weave support, existing quick healing and gradual guided growth after the Panther. Plan a shared pull in 100, bench tip in 110, removal of the trough demonstration in 145, visible weave support in 170 and timed deflection in 190. Existing pages and their approvals retain their original scope.
 
+## LI-03 and LI-04 — Stonehollow leadership and reconnaissance
+
+Author approved planning integration of [installment 5](../book1/spine/candidates/seed.md) and the subsequent discussion. Kimmi can switch instantly between sharp command and compassion. Preserve her fallibility and the existing responsibility milestone. Coordinate with Stonehollow's own defenders, cover outstanding mine duties and send a report before taking the fit patrol out.
+
+Replace the vague woodland edge objective in the plan. Escalating incursions, a hunter's unease and a withdrawn crew warrant assessing the approach to a recently suspended prospect. The five intend to report back and can turn back early. The Panther intercepts them en route. Keep the prospect's particulars open. No named quarry, cause diagnosis or finding of blame for Brenna's death. Preserve 185 and the current pages and approvals. Reconcile 180 and 190 during prose revision.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

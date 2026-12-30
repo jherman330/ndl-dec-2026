@@ -142,6 +142,8 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 5. **Occupation.** The tavern is a gathering place for the watch. Kimmi does not own it. The troops love her. She is a captain in the military watch. She reports to Commander Aldric Venn. That superior is the local leader, and is the officer who says take four in the tavern. She names three. She has considerable practical authority, fights alongside her soldiers, and leads through relationships, competence, courage, and camaraderie. People know her, trust her, and enjoy her company. The tavern is a gathering place for soldiers. She is not seeking political influence or advancement for its own sake.
 
+**Field command (LI-03).** Kimmi can cut through confusion with a sharp order, give a frightened soldier her full attention and return immediately to the tactical problem. Her concern is genuine. She trusts experienced subordinates and can change a decision when someone sees what she missed. Her judgment comes from practice. Confidence and impatience can still get ahead of her.
+
 6. **Kaelin.** They have known each other since childhood. In that scene they are in a schoolhouse in a settlement in the vicinity of Highmere. Varkesh attack. Kaelin saves her. She is 8. He is 12. Time opened in that attack. They serve on the watch together. At the start of Book One the partnership is already easy. She has affection, attraction, trust, and romantic feelings, and she has largely kept the depth of those feelings private. They have not yet chosen each other as romantic partners.
 
 7. **Personality.** Outgoing, expressive, boisterous, energetic, playful, competitive, courageous, warm, loyal, and independent. Devil-may-care. More inclined to act than hesitate.

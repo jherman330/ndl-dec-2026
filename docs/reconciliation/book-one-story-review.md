@@ -30,11 +30,13 @@ At Stonehollow the assignment becomes a rescue. Renn and the children are in dan
 
 On Nysera’s rounds, stretches of country seem quieter than they should. Animals move. Feeding grounds change. What matters to her is whether those ordinary explanations still hold when she considers where the animals have gone. A quiet patch of woodland is easy to explain. A pattern of abandoned territories is harder.
 
-The survivors have time to feel the cost. Kimmi finds Kaelin taking a moment alone and lets him have it. The mine could simply have crossed into a creature’s territory. That still leaves the question of what is driving so much life out of the woods.
+The survivors have time to feel the cost. Kimmi works with local defenders to secure the damaged gate and organize relief. She can stop to reassure a frightened young soldier and turn straight back to giving orders. When a grateful parent asks if it’s over, she has no easy answer.
+
+The mine may simply have crossed into a creature’s territory. But animals keep fleeing toward Stonehollow along an approach where prospectors have suspended work. An experienced hunter felt something moving unseen there. Kimmi weighs what it will cost to ask her soldiers to go. With local protection and a request for support arranged, she gives them the night to recover. Later she finds Kaelin taking a moment alone and lets him have it.
 
 In the Elderwood, an unidentified figure follows a trail in the dark.
 
-Morning brings Kimmi an unexpected delight. The wounds Brenna dressed have already closed. Before long the patrol is facing a panther in the trees. Brenna dies. Kimmi is mortally wounded. Sylvan reaches for the dying woman’s pain and Kaelin sees the working take shape. For the first time he reaches into another weaver's active working and changes it. He lies motionless while Kimmi screams.
+Morning brings Kimmi an unexpected delight. The wounds Brenna dressed have already closed. After checking injuries and gear, the five set out to assess whether the approach to the old prospect is safe for workers. A panther ambushes them before they reach it. Brenna dies. Kimmi is mortally wounded. Sylvan reaches for the dying woman’s pain and Kaelin sees the working take shape. For the first time he reaches into another weaver's active working and changes it. He lies motionless while Kimmi screams.
 
 ## III · The Ancient World
 

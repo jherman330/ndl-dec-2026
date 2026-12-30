@@ -20,14 +20,14 @@ beats:
     order: 3
     beat_type: recognition
     action: >-
-      Kimmi notices Kaelin's serious demeanor, leaves the celebration and joins him, shifting naturally into her command role.
+      Kimmi notices Kaelin's serious demeanor, leaves the celebration and joins him, shifting naturally into her command role. She checks the mine tally with local leaders, ensuring any outstanding rescue has capable hands and the entrance is guarded. Coordinate care, coverage of the damaged gate and relief for tired defenders. Let local knowledge inform her orders. She pauses to steady a frightened young soldier, then goes straight back to work.
     flexibility: required
   - id: domain/anvernish/book1/beats/180-mine-aftermath#4
     order: 4
     beat_type: other
     beat_type_label: command decision
     action: >-
-      They assess the continuing threat. Kimmi determines that investigation is warranted and rallies those fit for further duty, accounting for injuries and equipment.
+      A grateful parent wants to know whether the danger has passed. Kimmi cannot promise it. Compare the direction of repeated incursions with reports from prospectors who withdrew as wildlife grew dangerous. Everyone from the prospect is accounted for. A seasoned hunter sensed something moving unseen along that approach. His unease alone proves little. Kimmi weighs the risk of sending her soldiers against leaving the route unassessed.
     flexibility: required
   - id: domain/anvernish/book1/beats/180-mine-aftermath#5
     order: 5
@@ -47,7 +47,7 @@ beats:
     order: 7
     beat_type: payoff
     action: >-
-      Establish Kimmi's decision to rest overnight and investigate the Elderwood the following morning. Leave the cause unresolved.
+      Arrange a report and request for support through local channels. Leave protection with the local Watch and guild guards. Rest overnight. At first light, if fit, the patrol will assess the approach as far as the old prospect and return with a recommendation on access and protection. Turn back sooner if risk or condition warrants. Keep the cause unknown.
     flexibility: required
   - id: domain/anvernish/book1/beats/180-mine-aftermath#8
     order: 8

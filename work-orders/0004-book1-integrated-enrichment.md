@@ -296,3 +296,7 @@ A Morning by the Water is approved as a concept. The [105 draft card](../domain/
 R07 should review the held contexts against renumbered spine points from the tavern onward, including the older tavern anonymity assumptions. Keep archival records intact. The two active selections follow their original source points under the new numbering.
 
 [SD-06 review](../docs/reconciliation/sd-06-opening-review.md) closes the five planning findings under [0049](../docs/decisions/0049-kimmi-opening-strength.md). Carry the five page differences into R07. No new prose approvals. Next collaborative discussion is SD-05.
+
+### LI-03/04 · Planning integrated
+
+See the [idea register](../docs/reconciliation/literary-ideas.md). Carry the command sequence and limited reconnaissance into later revisions of 180 and 190. Preserve the private recovery close, anonymous hunt in 185 and Panther outcomes. LI-05 remains under evaluation. SD-05 stays open.

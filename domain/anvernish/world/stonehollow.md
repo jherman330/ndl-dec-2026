@@ -7,6 +7,10 @@ Prosperous, hardworking, rough-edged frontier mining community. Approximate esta
 
 Timberfall supplies seasoned timber, beams, charcoal and finished wooden goods in exchange for Stonehollow's iron, tools, weapons and armor.
 
+## Woodland prospecting
+An established trail leads into Elderwood to an older prospect recently worked again. Increasing danger from wildlife prompted the crew to suspend work and withdraw. The crew is accounted for. The site is distinct from the settlement mine. Leave the name, mineral, distance, layout and precise route open.
+
+
 ## Engineering
 Iron-bound carts run on rails through mines and processing yards toward river loading facilities. Loaded carts descend under gravity with mechanical brakes; waterwheels drive geared drums and cables to return empty carts uphill. Waterwheels also power ore crushers, bellows and drainage pumps. Smelting furnaces operate throughout the day. Barges carry gold, ore and refined metal down the Silverrun to Highmere. Exact local river alignment, loading points, gradients and water supply remain open; do not assume Stonehollow itself is directly on the main river. Running water is gravity-fed or mechanically pumped, not modern pressurized infrastructure by default.
 
