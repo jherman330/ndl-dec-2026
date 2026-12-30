@@ -418,6 +418,16 @@ Her investigation leads to convergence. Kaelin becomes a second concern only the
 
 Operational geography, procedures, exact evidence, route, Panther aftermath, first meeting, discovery of Kaelin’s capabilities, interactions, report details, response and switch positions remain open. Preserve disclosure and capability limits.
 
+## 30 December 2026 — SD-03 and SD-04 (approved)
+
+Allocate space by narrative importance. Compress the credible transition from Elderwood to the Ashen Peaks. Keep character interaction, changes of landscape and meaningful adventure possible. Timberfall remains optional. The candidate excursions and battles in Spine V2 and the Ashen Peaks ideas remain possibilities without an itinerary or quota.
+
+Let the Sanctum become a temporary home and one of Book One’s major stays. Preserve independent discovery, intimacy, humor, the working ancient civilization and each character’s choices. Counterpoint these experiences with brief external returns to the deteriorating prison. Each return must advance the reader’s understanding, the strain or the effort. Scene 135 remains the sole opening glimpse. Later returns preserve uncertainty, distinct character knowledge, the first full appearance and Kaelin’s discovery at Underhollow. SPN-10 and the gift ending stand. No prescribed number, order, mechanics or choreography. Historical placement remains open.
+
+## 30 December 2026 — Kimmi’s initial strength (approved after author review)
+
+[Decision 0048](../../../docs/decisions/0048-kimmi-initial-strength.md) supersedes the earlier adolescent and adult strength comparisons only. Begin broadly comparable to a typical adult man. Keep athleticism, skill, leadership, resilience and accelerated healing. Preserve room for significant post-Panther gains. Flag the cow and trough for later author review. Keep all existing prose unchanged.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

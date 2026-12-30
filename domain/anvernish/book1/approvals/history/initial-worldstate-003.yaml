@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/history/initial-worldstate-003
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-24T19:15:25+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/worldstate/initial
+hashes:
+  worldstate: 0d74a7ce21905c7b3d85288d8dee043a59ab680c0925d86eebd48cc9014359d5
+notes: 'Author approved the youth temporal scope and the three youth baseline assumptions: Kimmi''s extraordinary strength at eighteen, the childhood family deaths and Kaelin''s first weave-sight and Time carried into youth, and continued community life near Highmere. Unspecified youth details remain open.'
+historical: true
+revision: 3

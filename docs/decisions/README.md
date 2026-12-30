@@ -50,3 +50,4 @@ These records persist standing decisions so a closed question can be cited as ad
 | [0044-observations-as-contribution-journal.md](0044-observations-as-contribution-journal.md) | Approved observations are the contribution journal. |
 | [0045-commander-aldric-venn.md](0045-commander-aldric-venn.md) | Kimmi's superior is Commander Aldric Venn. |
 | [0047-underhollow.md](0047-underhollow.md) | Underhollow confrontation, original cage location and Alpine Lion habitat. |
+| [0048-kimmi-initial-strength.md](0048-kimmi-initial-strength.md) | Revised initial strength and pending review of scenes 100 and 145. |

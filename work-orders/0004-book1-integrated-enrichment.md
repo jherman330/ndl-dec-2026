@@ -281,8 +281,10 @@ SD-02 resolved at spine level · 30 December 2026
 
 Option A retains the Timberfall headquarters and training grounds. The regional inspection becomes an investigation before Kaelin becomes a second concern. Each switch changes understanding, objective or risk assessment. Keep the report unplaced and the meeting flexible. See the author decision log and standalone review. No comprehensive tagging or enrichment.
 
-Open for collaborative discussion
+### SD-03 and SD-04 resolved at spine level · 30 December 2026
 
-- SD-03 — Adventure between Elderwood and the Sanctum.
-- SD-04 — Experiences within the Sanctum.
-- SD-05 — Placement of historical interludes.
+The journey from Elderwood to the Ashen Peaks can cover real distance with selective narrative attention. The Sanctum is a major stay. The [standalone story](../docs/reconciliation/book-one-story-review.md) illustrates the alternation of ordinary pleasure and reader-only dread. Scene 135 already establishes deliberate testing, stretch and repair. Later glimpses must change the evidence. The existing threat and reader tracks gain pressure-escalates and diminishing-margin without new scene associations. Preserve the full appearance and Kaelin’s recognition at Underhollow. No historical interlude placement approved here.
+
+[Decision 0048](../docs/decisions/0048-kimmi-initial-strength.md) records the separate author decision superseding the pre-awakening strength comparisons. R07 author review remains required for the cow in 100 and the trough in 145. Include dependent cards, observations and references such as the road card in 140. Do not reinterpret historical approvals or use unreviewed demonstrations to raise the new baseline. Childhood athleticism, accelerated healing, resilience and the later Vitality progression remain.
+
+**SD-05 — Historical interlude placement remains open for collaborative discussion.** Detailed overlays, prose work and autonomous enrichment remain paused.

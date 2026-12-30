@@ -21,11 +21,11 @@ uncertainties:
 - The population was told the demon was banished. That collective account is knowledge and belief, not the objective imprisonment condition.
 - The childhood settlement name is open.
 - Childhood appearance beyond the locked ages is not separately established.
-- Whether Kimmi's later extraordinary adult strength is already present at age eight is not established beyond her being unusually physically capable for her age.
+- At eight Kimmi is unusually physically capable for her age. No adult strength threshold is established in childhood.
 - Kaelin's childhood weave-sight and Time first manifest during the attack. They are not current conditions at the start of the childhood scope.
 - Whether Kimmi or Kaelin has already joined the watch at the youth scope is open.
 - Youth appearance beyond the locked ages is not separately established.
-- Kimmi's youth strength is recorded from the youth flashback card. Whether that strength already includes the later book-present durability and healing baseline is open.
+- Youth strength has no exact measure. How far her resilience and healing had developed at eighteen remains open. Scene 145 awaits author review under decision 0048.
 scopes:
 - id: primordial
   label: Primordial cold open
@@ -126,12 +126,12 @@ scopes:
   - subject: domain/anvernish/world/bios/kimmi
     dimension: capabilities
     key: physical-strength
-    fact: Kimmi already possesses extraordinary physical strength that substantially exceeds what her size suggests.
+    fact: Kimmi's starting strength is broadly comparable to a typical adult man's. She is exceptionally athletic and highly trained.
     presence: known
     duration: enduring
     sources:
     - domain/anvernish/world/bios/kimmi
-    - docs/decisions/0012-kimmi-body-weapons-awakening.md
+    - docs/decisions/0048-kimmi-initial-strength.md
   - subject: domain/anvernish/world/bios/kimmi
     dimension: capabilities
     key: durability
@@ -476,11 +476,11 @@ scopes:
   - subject: domain/anvernish/world/bios/kimmi
     dimension: capabilities
     key: youth-strength
-    fact: Kimmi already has extraordinary physical strength.
+    fact: Kimmi is athletically capable in youth. No exceptional lifting advantage over large trained adults is established.
     presence: known
     duration: enduring
     sources:
-    - domain/anvernish/book1/scenes/145-youth-flashback
+    - docs/decisions/0048-kimmi-initial-strength.md
   - subject: domain/anvernish/world/bios/kaelin
     dimension: capabilities
     key: weave-sight

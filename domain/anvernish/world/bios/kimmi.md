@@ -48,7 +48,7 @@ facts:
     confidence: observed
     stance: fact
     true_in: book-present
-  - statement: Kimmi is already extraordinarily strong, durable, and enduring, and she heals faster than most people.
+  - statement: Before awakening, Kimmi has physical strength broadly comparable to a typical adult man's, exceptional athleticism, unusual durability and endurance, and accelerated natural healing.
     confidence: observed
     stance: fact
     true_in: book-present
@@ -136,7 +136,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 2. **Age.** Locked 21 December 2026. She is 20 at the beginning of Book One. Kaelin is 24.
 
-3. **Appearance.** Locked 21 December 2026. She is 5 feet 7 inches and about 145 pounds at the beginning of Book One. Green eyes. Black hair, cut short. Pretty, feminine, athletic, and curvy. Defined abdominal muscles, powerful thighs, developed shoulders, and muscular arms, without excessive muscular bulk. Her extraordinary strength is not proportional to her size or muscular development. As her capabilities increase, she remains recognizably human and feminine. Increasing strength does not require a corresponding increase in physical size. Older talk gave about five foot six and about one hundred thirty pounds. Those measurements are superseded.
+3. **Appearance.** Locked 21 December 2026. She is 5 feet 7 inches and about 145 pounds at the beginning of Book One. Green eyes. Black hair, cut short. Pretty, feminine, athletic, and curvy. Defined abdominal muscles, powerful thighs, developed shoulders, and muscular arms, without excessive muscular bulk. Her later gains in strength need not be apparent from her build. As her capabilities increase, she remains recognizably human and feminine. Increasing strength does not require a corresponding increase in physical size. Older talk gave about five foot six and about one hundred thirty pounds. Those measurements are superseded.
 
 4. **Origin.** Childhood is in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults. Her family and Kaelin's family were killed in the same childhood attack, twelve years ago. She was 8. He was 12. The community became her home. Birthplace, if distinct from that childhood, stays open.
 
@@ -150,7 +150,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 9. **Character flaw.** Recklessness, a preference for living in the moment, and difficulty committing to things with uncertain long-term consequences. She can confront extraordinary physical danger while struggling to make herself emotionally vulnerable.
 
-10. **Initial strength.** She is already extraordinarily strong at the beginning of Book One. That strength substantially exceeds what her size suggests. She is stronger than the largest, most muscular soldiers under her command. She also has unusual durability, above-average endurance, and accelerated natural healing. Whether those qualities are latent Vitality stays open. The precise relationship between those preexisting qualities and the awakened internal weave stays open.
+10. **Initial strength.** The author revised the baseline on 30 December 2026. See decision 0048. Her strength at the opening is broadly comparable to a typical adult man's. Preserve unusual resilience, endurance and accelerated healing. The relationship of these traits to latent Vitality stays open.
 
 11. **Weapons before the staff.** Sword, shield, and daggers. She is an experienced close-quarters combatant. Taking the staff does not erase that experience.
 
@@ -181,7 +181,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 Kimmi is a central figure of Book One. She is a human woman. She is 20. The troops love her. She is a captain in the military watch. She reports to Commander Aldric Venn, and that command is not current childhood. The watch tavern is a gathering place. She does not own it.
 
-In the childhood scene she is 8. She is 5 feet 7 inches and about 145 pounds at the beginning of Book One. Her eyes are green. Her hair is black and cut short. She is pretty, feminine, athletic, and curvy. She has defined abdominal muscles, powerful thighs, developed shoulders, and muscular arms, without excessive muscular bulk. Her extraordinary strength is not proportional to her size or muscular development.
+In the childhood scene she is 8. She is 5 feet 7 inches and about 145 pounds at the beginning of Book One. Her eyes are green. Her hair is black and cut short. She is pretty, feminine, athletic, and curvy. She has defined abdominal muscles, powerful thighs, developed shoulders, and muscular arms, without excessive muscular bulk. Her later gains in strength need not be apparent from her build.
 
 Her family was killed in the childhood attack, twelve years ago. Childhood is in a settlement in the vicinity of Highmere. Highmere remains the town they serve in as adults.
 
@@ -259,11 +259,11 @@ She is a captain. She reports to Commander Aldric Venn, and that command is not 
 
 ## 6. Capabilities
 
-She is already extraordinarily strong at the beginning of Book One. Her strength substantially exceeds what her size and muscular development would suggest. She is stronger than even the largest, most muscular soldiers under her command, including men about six feet six inches tall. She also has unusual physical durability, above-average endurance, and accelerated natural healing. The disparity is noticeable.
+At the start of Book One her strength is broadly comparable to a typical adult man's. She is exceptionally athletic, highly trained and physically resilient. She has unusual endurance and heals much faster than most people. Her martial skill, judgment, personality and leadership make her an effective warrior and captain.
 
-Before the staff she fights with sword, shield, and daggers. She is an experienced close-quarters combatant. Her strength makes those weapons particularly effective. She can deliver unusually powerful sword strikes, use her shield offensively, and physically overpower opponents.
+Before the staff she fights with sword, shield and daggers. Her close-quarters training lets her use the shield offensively and choose when to commit her weight to a strike.
 
-Before the panther, those extraordinary physical characteristics largely exist as inherent qualities. The precise relationship between those qualities and later Vitality weaving stays open.
+Her pre-awakening resilience and quick healing are established. Their precise relationship to later Vitality weaving stays open.
 
 She remains recognizably human and feminine as her capabilities increase. Increasing strength does not require a corresponding increase in physical size.
 
@@ -305,7 +305,7 @@ Formal energy limits remain deferred. The costly spend is the locked cost.
 
 She does not start the book as a weaver who understands Vitality.
 
-She is aware that she is unusually strong and durable. She does not necessarily understand the full nature of those capabilities. She is stronger than she generally lets on and heals faster than most people realize.
+She knows she is highly athletic and unusually durable. She heals faster than most people realize and does not necessarily understand why.
 
 She does not know that Aldemar survives inside Nhaleth.
 
@@ -323,7 +323,7 @@ Whether she understands her inner weave as Vitality, and when, is open.
 - Adult social and romantic life belongs only to the book-present scope. It is not current childhood.
 - Casual attractions and encounters are ordinary adult background. They are not a defining caricature, and they are not required in every scene. That adult social life is not current childhood.
 - Feelings for Kaelin remain qualitatively different from casual attractions. Do not prematurely establish romantic commitment or mutual confession. That adult distinction is not current childhood.
-- She is already extraordinarily strong at the start of Book One, stronger than the largest soldiers under her command. She also has unusual durability, above-average endurance, and accelerated natural healing.
+- Her opening strength is broadly comparable to a typical adult man's. Her unusual durability, endurance and accelerated healing precede the awakening. Major strength gains follow it.
 - Before the staff she fights with sword, shield, and daggers. Taking the staff does not erase that experience.
 - She is Vitality.
 - The panther awakening is not the first appearance of extraordinary physical capabilities. After the panther she develops those capabilities deliberately through meditation and internal weaving.

@@ -9,3 +9,13 @@ Optional quieter demonstration: a lion conversing with a Keeper abruptly turns i
 
 ## Archive and Sanctum experience
 Show ancient civilization's sophistication through ordinary functioning infrastructure and largely intact Great Archive. Kaelin's curiosity draws him into study, potentially contrasting with Kimmi's interest in courtyard, lions and food. Preserve knowledge versus mastery distinction. Wonder, historical loss and possibility; intellectual awakening alongside Power discovery. Avoid mandatory exposition. See world/sanctum-of-embers.md. No prose changes.
+
+## SD-04 · The Living Sanctum
+
+Proposed extensions, 30 December 2026. Let the travelers stay long enough for a marvel to become familiar. A lift carrying people between terraces might first invite Kaelin’s close scrutiny and later carry an ordinary conversation. The same functioning infrastructure that astonishes visitors has to get the Keepers through their day. Let the Archive draw Kaelin back by questions of his own. Preserve unhurried company, private jokes and room for Kimmi to choose her own interests. See [ancient weave discovery](sanctum-ancient-weave-discovery.md).
+
+## Kimmi and the Alpine Lions
+
+An enormous winged visitor might take a liking to Kimmi. Give its size, intelligence and ability to hunt their due before the affectionate surprise. Imagine a shovel-sized tongue washing across her face. The momentary resemblance to an enthusiastic dog could be funny precisely because this independent mountain being chose to do it. No taming, special bond or magical affinity is needed.
+
+Leave Kimmi’s response open. Aurex, Vael and Solis might find the encounter immensely entertaining. They need very few words, and their favorites need not stay the same. Arrival, affection and the earlier hunting idea can stand apart. None is compulsory. The warmth may stand on its own or provide one side of [Wonder and Dread](wonder-and-dread.md).

@@ -118,17 +118,16 @@ tracks:
       become known through later recollection or conversation. Do not reveal
       conscious Vitality access or a definitive latent-weave mechanism here.
   - id: adolescent-strength
-    title: Extraordinary adolescent strength
+    title: Athletic development through adolescence
     delta: >-
-      Around sixteen or seventeen she realizes she is stronger than the
-      young men around her. By eighteen she surpasses even exceptionally
-      large, muscular men, comparable in size to a six-foot-four,
-      260-pound adult man. Endurance and recovery also exceed the ordinary
-      without yet becoming spectacular.
+      Her physical ability develops through adolescence into a trained
+      adult baseline. Strength at the opening is broadly comparable
+      to a typical adult man's. Resilience, endurance and rapid healing
+      distinguish her before awakening.
     before: Unusually athletic, tough and resilient.
     after: >-
-      Extraordinarily strong, with better-than-normal endurance and healing;
-      military service consolidates or modestly improves this baseline.
+      Athletic and highly trained, with unusual endurance and healing,
+      she can exert herself effectively without conscious weaving.
     disclosure: >-
       Historical progression and adult watch baseline; exact strength
       measurements are not locked. Adult demonstrations such as the mine
@@ -138,9 +137,9 @@ tracks:
     delta: >-
       Following the mortal wound at the panther encounter and Kaelin's
       intervention in Sylvan's weave, Kimmi's inner Vitality weave awakens.
-      Her preexisting extraordinary physical abilities become a baseline
-      she can deliberately develop beyond.
-    before: Extraordinary innate strength and resilience without conscious internal weaving.
+      The awakening gives her the ability to develop her strength
+      significantly through her own internal weaving.
+    before: Trained strength and exceptional resilience without conscious internal weaving.
     after: >-
       Able to begin deliberate development of her physical capabilities
       through meditation and internal Vitality weaving.
@@ -230,7 +229,7 @@ tracks:
       Early successes through strength, decisive action and personal
       heroics reinforce her tendency to trust that her body and courage
       can get her through situations that would stop other soldiers.
-    before: Confident in her exceptional strength and accustomed to acting boldly.
+    before: Confident in her training and physical resilience and accustomed to acting boldly.
     after: >-
       Increasingly certain that willingness to risk herself is an
       effective answer when action is needed, even when caution or

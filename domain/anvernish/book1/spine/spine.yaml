@@ -70,9 +70,12 @@ points:
     She extends the inquiry on her own evidence. Neither the identity of the prisoner nor a common cause for all disturbances is established for her.
   serves: Reward the reader's suspicions while Nysera earns her conclusions independently.
 - order: 15
-  title: Possible route through Timberfall
-  statement: Candidate only. Test the outer Elderwood route toward the Ashen Peaks and whether Timberfall's trade with Stonehollow or an Accord connection advances an existing thread. Omit without a clear contribution. No unrelated crisis.
-  serves: Test whether the frontier broadens understanding.
+  title: From Elderwood to the Ashen Peaks
+  statement: >-
+    Let forest give way to mountain country and the remoteness of the Sanctum become apparent. A short passage can carry considerable travel time.
+    Give space to conversation, a memorable experience or Nysera's convergence where it earns its place.
+    Timberfall remains optional. Its trade with Stonehollow or the Accord might matter, but the journey needs no manufactured crisis.
+  serves: Carry the party's questions into the mountains while reserving substantial room for life at the Sanctum.
 - order: 16
   title: Convergence
   statement: The regional inquiry brings Nysera into contact with the party. Evidence that Kaelin may be a multi-weaver adds a second concern. She has a professional reason to stay involved. The route, circumstances and means of discovery remain open.
@@ -81,12 +84,18 @@ points:
   title: Sanctum
   statement: >-
     After bringing them to the Sanctum of Embers in the Ashen Peaks, Sylvan temporarily leaves on her own affairs. Each has room to explore independently among the Keepers. Kimmi finds her own connections and deepens her understanding of Vitality. Nysera has time to weigh Kaelin's choices, restraint and treatment of others. Her own relationship with Kimmi may deepen that understanding. Nysera learns to trust him personally while remaining alert to his potential and loyal to the Accord.
+    Ancient lifts and other workings still serve everyday life. Curiosity draws Kaelin to the Great Archive, the Keepers and the persistent weaves around him.
     Kaelin's hard-won discoveries in the Chamber of First Threads were once elementary lessons for children.
+    Kimmi can explore, make friends among the Keepers and encounter the independent Alpine Lions.
+    Her increasing strength can outpace her body's support. She learns to balance growth with reinforcement.
     Through experimentation he learns to integrate Time and Power before Underhollow, with much still beyond him.
-    Aurex, Vael and Solis observe without disclosing their origin.
+    Aurex, Vael and Solis observe with occasional irreverence and changing favorites. Their origin stays private.
+    Between stretches of life here, brief external glimpses of the prison build on the failing lattice.
+    Each return changes what readers know about its condition, the pressure on it or the presence within.
+    The party gains no knowledge from these glimpses. Reserve the full appearance and scale of remaining restraint for Underhollow.
     The Great Archive preserves fragments of history. The Keepers carry its cultural consequences.
     Historical interludes bring the past to life. Sylvan knows what it cost to imprison Nhaleth and sincerely believes Aldemar gone.
-  serves: Let curiosity, intimacy and humor coexist with a growing awareness of danger. Withhold Aldemar's survival throughout.
+  serves: Make the Sanctum one of the book's major stays. Give warmth, humor and intimacy time to develop while readers increasingly fear for what survives here. Keep Aldemar's survival concealed.
 - order: 18
   title: Underhollow
   statement: >-

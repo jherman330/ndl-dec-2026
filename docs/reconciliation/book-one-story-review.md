@@ -1,6 +1,6 @@
 # Anvernish · Book One
 
-Standalone story review after SD-02. This reading illustrates one possible order for the parallel threads. The switches, historical passages and point of convergence remain movable. Read through the gift before opening the author notes.
+Standalone story review through SD-04. This reading illustrates one possible arrangement of the switches, historical passages and convergence. Read through the gift before opening the author notes.
 
 ## I · The Kingdom of Valdren
 
@@ -46,17 +46,29 @@ Nysera has enough evidence to extend her inspection. She still cannot say what i
 
 Following that inquiry brings her into contact with Kaelin and Kimmi. Now she has a second concern. She has seen enough to suspect what Kaelin might be capable of. The Accord has good historical reasons to fear a multi-weaver’s reach. Nysera needs to know what this particular man does with it.
 
+The shelter of Elderwood gives way to exposed mountain country. There is time on the road for conversation, and distance enough for the travelers to appreciate how far the Keepers live from the rest of the world.
+
 The way toward the Ashen Peaks opens a question about the past. What kind of person was the extraordinary weaver at the rift? A return to Aldemar’s life with Sylvan lets us know his warmth and curiosity and understand something of the companion she lost.
 
 ## IV · The Sanctum of Embers
 
-In the mountains, a small community keeps faith with a place built for many more people. Ancient works of weaving still serve everyday needs. After bringing Kaelin and Kimmi here, Sylvan leaves for a time on business of her own. The two have time to explore, enjoy one another’s company and learn how people live here.
+In the mountains, a small community keeps faith with a place built for many more people. Sylvan leaves for a time on business of her own. Kaelin and Kimmi stay long enough to get used to things that astonish them on arrival. An ancient lift carries people between levels of the Sanctum. For the Keepers it is simply how they get around.
 
-Kimmi makes connections of her own. The qualities that made her a captain matter in a community she does not command. Her curiosity extends to her changing body. Strength can advance faster than the structures carrying it. Kaelin can help her observe what happens. Kimmi learns to adjust her own weave.
+The Great Archive offers Kaelin more questions than he arrived with. He wants to understand the workings that have survived for so long. The Keepers live among those workings, and he has time to get to know the people as well as the place.
+
+Kimmi finds her own company among the Keepers. The qualities that made her a captain matter in a community she does not command. Even an enormous winged Alpine Lion might take a liking to her. For a moment the most pressing question in the mountains could be what to do with that much affection.
+
+Deep underground, the lattice strains. When we last saw it, broken strands were collecting beneath it. Now the pressure eases and some of the strands stay stretched.
+
+At the Sanctum, Kimmi is discovering how quickly strength can outpace the structures carrying it. Kaelin can help her observe what happens. Kimmi learns to adjust her own weave, reinforcing her body as her strength grows.
 
 Nysera gets to know Kimmi in her own right. She also has time to watch Kaelin at work and in company. What catches his curiosity? When does he hold back? How does he treat people who cannot match his power? Gradually she comes to trust his judgment. The old prison stories deserve more credit than she gave them. The old assumptions about people like Kaelin deserve a closer look.
 
-Kaelin finds an immense archive and a chamber in which threads are accessible to a beginner. What he struggles to achieve was once part of a child’s education. There is room for laughter in that discovery. Aurex, Vael and Solis have very different ways of observing mortals, and remarkably little needs to be said. Through experimentation Kaelin gains access to Power and learns to combine it with Time. He can do it. He has a long way to go before he can rely on it.
+Kaelin encounters ancient weaving that draws him into experiments of his own. The Chamber of First Threads makes the threads accessible to a beginner. What he struggles to achieve was once part of a child’s education. There is room for laughter in that discovery. Aurex, Vael and Solis have their own ideas about which mortals are worth watching, and their favorites can change. It takes very few words for their amusement to become apparent. Kaelin learns to combine Time and Power. He can do it. He has a long way to go before he can rely on it.
+
+The slow testing of the lattice has given way to violence. Something is striking it, again and again, with enough force to distort the weave around it. We see only part of what is there. The lattice holds.
+
+The people living among the ancient wonders above have seen none of this.
 
 As the travelers learn, the catastrophe acquires a human history. The Archive preserves fragments. The Keepers live with the losses that changed their community. Sylvan remembers her own part in imprisoning Nhaleth. She believes he consumed Aldemar. A glimpse of the imprisonment itself gives weight to what Sylvan asked of Oruun and what it took to hold the demon.
 
@@ -84,10 +96,12 @@ The world shudders. Yigoryl reacts. With sorrow for the burden Kimmi must bear, 
 
 **Private causality.** Nhaleth recognizes Sylvan as one of his captors. Centuries of deliberate pressure have stretched the weave enough for him to reach her while bound. The confrontation and renewed imprisonment provoke another attempt after the party reaches refuge. He succeeds. The physical seal never repaired the weave. Anger supplies motivation alone. The party did not release him. Neither the escape nor Aldemar’s survival gets a confirming viewpoint. The reader can fear the worst.
 
-**Pacing and switches.** The Act I introduction, Act II reassessment and Act III extension illustrate a progression from duty through doubt to action. Wildlife is one possible line of evidence. Each return must change Nysera’s understanding, objective or assessment of danger. She never sees the reader’s lattice interlude. The unidentified Elderwood figure remains unidentified. No route, Panther connection, first meeting or method of recognizing Kaelin’s abilities is fixed. Convergence may move as late as the Sanctum. The early youth memory and rift remain close together in this reading.
+**Pacing and switches.** The Nysera switches illustrate changes in judgment. No route, Panther connection, first meeting or method of recognizing Kaelin’s abilities is fixed. Convergence may move as late as the Sanctum. The unidentified Elderwood figure remains unidentified. The historical placements are provisional. The prison glimpses illustrate a progression from accumulated damage to lingering distortion to escalating effort. Their count, images and order are open. Keep the full appearance and the scale of the remaining restraint for Underhollow.
 
 **SD-01 resolved at spine level.** The Panther intervention gives all three a reason to seek the Sanctum. Recovery could take about a week with little page time. What recalls Aldemar to Sylvan remains open, as does a brief glimpse of her perspective. Protect the history and survival secret. Leave experiments, Watch duties, reporting Brenna’s death, the first sanctuary visit, route and Sylvan’s absence and return for later discussion.
 
 **SD-02 resolved at spine level.** Nysera’s loyalty and professional caution endure. She eventually reports her findings to the Accord. Timing, contents, means and response remain open. No conflict with the order is assumed. Timberfall remains its headquarters whether or not the party visits.
 
-**Still open for author discussion.** SD-03 covers adventure between Elderwood and the Sanctum. SD-04 covers the Sanctum experience. SD-05 covers historical interlude placement. Current positions are provisional.
+**SD-03 and SD-04 resolved at spine level.** A brief crossing can represent considerable time. Timberfall and any individual encounter must earn space. Let the Sanctum become a home for a while. Give pleasure and intimacy time to last before the reader sees fresh cause for dread. The Alpine Lion episode and other examples remain possibilities.
+
+**SD-05 remains open for author discussion.** Historical interlude placement.
