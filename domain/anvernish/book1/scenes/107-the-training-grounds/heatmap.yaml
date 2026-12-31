@@ -1,0 +1,80 @@
+id: domain/anvernish/book1/heatmaps/107-the-training-grounds
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/107-the-training-grounds
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: Quick exchanges give way to a pause over the missed step and two brisk attempts that land the payoff.
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: action_intensity
+    value: 6
+    rationale: A fluent combination and a tactical reversal lead into active practice at lower intensity.
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 3
+    rationale: The question of how Brenna can touch him gives way to whether the soldier can make the defense work.
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 3
+    rationale: Surprise becomes genuine admiration and then shared satisfaction.
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: character_development
+    value: 1
+    rationale: Kaelin corrects a small assumption in his teaching. His generosity and skill are established.
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: character_revelation
+    value: 8
+    rationale: His delight at being beaten and his investment in a peer’s success reveal what he values. Brenna earns his respect twice.
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: worldbuilding
+    value: 4
+    rationale: Ordinary Watch practice makes the uses and limits of combat Time concrete.
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: mystery_and_intrigue
+    value: 2
+    rationale: The brief puzzle of how to beat anticipation has a practical answer in the yard.
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: stakes
+    value: 1
+    rationale: A practice touch costs little. The value of a reliable defense gives the lesson weight.
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 6
+    rationale: Brenna’s resigned grin, her surprise and the dry correction let both friends laugh at Kaelin’s advantage.
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: narrative_progression
+    value: 2
+    rationale: A soldier learns a defense and the same company carries forward into the gift.
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 6
+    rationale: Kaelin commits to an opening just before it appears. His ordinary speed makes that certainty uncanny.
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: intimacy
+    value: 3
+    rationale: The ease of correcting one another conveys professional familiarity and affection.
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: discovery
+    value: 6
+    rationale: The reader experiences the difference between observing threads and actively using Time, then sees how positioning can defeat it.
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+objective_metrics:
+  beat_count: 7

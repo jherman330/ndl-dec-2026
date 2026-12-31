@@ -1,0 +1,41 @@
+id: domain/anvernish/book1/beats/107-the-training-grounds
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/107-the-training-grounds
+status: draft
+beats:
+  - id: domain/anvernish/book1/beats/107-the-training-grounds#1
+    order: 1
+    beat_type: setup
+    action: >-
+      Kaelin and Brenna are already sparring in the Watch Quarter, his practice sword against her spear and shield. They trade familiar remarks between exchanges while the rest of the company gets on with practice.
+  - id: domain/anvernish/book1/beats/107-the-training-grounds#2
+    order: 2
+    beat_type: gain
+    action: >-
+      Kaelin picks out the familiar threads of Time and draws them into place. He sees the line of Brenna's next thrust just early enough to start moving before she commits. She follows through with her shield and recovers into another attack. He is already stepping into the space her recovery will leave. With scarcely a wasted movement he slips inside her reach and wins the touch, perhaps resting the flat of his blade on her shoulder. Brenna looks at it, gives the beginnings of a long-suffering sigh and grins.
+  - id: domain/anvernish/book1/beats/107-the-training-grounds#3
+    order: 3
+    beat_type: reversal
+    action: >-
+      They reset. Brenna uses her reach and shield to make each easy escape cost him a little more ground. Kaelin sees the last attack coming and finds he has left himself nowhere to go. She scores a clean touch. Her surprise shows for an instant before the satisfaction takes over. Kaelin is delighted. He singles out the move that caught him and asks her to show him how she set it up.
+  - id: domain/anvernish/book1/beats/107-the-training-grounds#4
+    order: 4
+    beat_type: setup
+    action: >-
+      Seeing a fellow soldier struggle to get clear of a thrust, Kaelin offers to help. He demonstrates the economical step he uses to leave the line of attack. The soldier copies the step against Brenna and still gets tagged.
+  - id: domain/anvernish/book1/beats/107-the-training-grounds#5
+    order: 5
+    beat_type: recognition
+    action: >-
+      Brenna dryly points out how early Kaelin starts moving. By the time anyone else can tell where her point is going, he is halfway out of its path. He considers the attempt again and laughs at what he has taken for granted.
+  - id: domain/anvernish/book1/beats/107-the-training-grounds#6
+    order: 6
+    beat_type: payoff
+    action: >-
+      Kaelin lets go of Time and tries the defense himself. Working with Brenna, he finds a little more starting distance gives the soldier time to read the commitment of her leading foot and step clear. The soldier makes it work, then repeats it without prompting. Kaelin takes more pleasure in that second success than in his own winning touch.
+  - id: domain/anvernish/book1/beats/107-the-training-grounds#7
+    order: 7
+    beat_type: levity
+    action: >-
+      The three enjoy the result together. Practice winds down around them as the soldiers fall back into easy banter. Brenna stays with the company as their attention shifts away from the exercise.

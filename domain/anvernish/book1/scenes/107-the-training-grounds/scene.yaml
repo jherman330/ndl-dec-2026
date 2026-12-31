@@ -4,6 +4,7 @@ work: domain/anvernish/book1/work
 status: draft
 origin: authored
 order: 107
+beats_id: domain/anvernish/book1/beats/107-the-training-grounds
 act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
 pov: Kaelin
@@ -36,10 +37,10 @@ author_requirements:
 - Keep the exercise ordinary and companionable. Kaelin is a fellow soldier. Avoid a showcase, an audience or a lesson delivered from rank.
 - Give someone a specific, reproducible improvement. Kaelin may spar without Time to help them find it. Let their success matter more to him than his own score.
 - Let Brenna challenge a technique Kaelin is teaching because his advice quietly assumes advance warning. He takes her point seriously. Let their shared amusement and the other soldier's improvement carry the exchange.
-- Draw on Brenna's spear and shield experience and her familiarity with Kaelin's limits. Leave this bout's result open. Keep the tactical explanation brief and save the precise technique, choreography and dialogue for beat development.
+- Kaelin wins the first exchange with startling economy. Brenna almost sighs, then grins. She earns a smaller victory by denying him room to act, surprising even herself. Let his delighted admiration and curiosity about her tactics come through as one peer appreciating another. Keep the explanation brief.
 - From Kaelin's perspective, connect a brief use of Time to the physical choice it permits. Preserve roughly half a second when fresh, less with fatigue, without requiring a stated measurement. No superhuman speed, stopped time, certainty of victory or prolonged focused look ahead. Briefly recall the texture of the threads as he deliberately picks out familiar Time. Let the reader feel the difference between following a fisherman's working and using his own.
 - Show mutual respect and humor. Some comrades may recognize or tease him about his anticipation. He need neither hide it nor invite admiration. Leave individual knowledge open.
-- Avoid ominous attention to Brenna. Keep dialogue, other participants, equipment, choreography, sensory rendering and outcomes provisional.
+- Avoid ominous attention to Brenna. Preserve both victories while leaving the precise touches, dialogue, other participants, equipment and sensory rendering flexible.
 - Let the ease with which Kaelin accepts Brenna’s judgment earn his later trust in her spear.
 cast:
   appearing:
