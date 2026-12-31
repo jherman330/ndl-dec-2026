@@ -62,6 +62,42 @@ This offers a useful thematic counterpoint: the same extraordinary potential tha
 
 These are possible resonances, not competing mandatory themes. Keep the central story clear and allow secondary meaning to emerge naturally.
 
+## Opening reader exit criteria
+
+Approved author direction. Judge the cumulative reading experience at each stopping point. A passage can serve several purposes or simply give readers time to enjoy the company. These outcomes prescribe no scene, placement, viewpoint or length. Keep reader suspicion separate from character knowledge and private history.
+
+### Act I · Stonehollow bridge
+
+Move from affection and curiosity into quiet dread. Even without a supernatural threat, readers should want to travel farther with these people.
+
+- **I1 · Kaelin.** Enjoy his company, humor, compassion, curiosity and competence. Feel his pleasure in magic and glimpse potential he underestimates. Wonder what he could become.
+- **I2 · Kimmi.** Like her in her own right. Feel her warmth, humor, confidence and physical presence. See her move between familiarity, compassion and authority. Trust the soldiers’ judgment that she deserves command. Leave room for fallibility and save the strongest evidence of exceptional command for Stonehollow.
+- **I3 · Partnership.** Enjoy their lifetime of familiarity. Recognize attraction, vulnerability and why neither has resolved it. Be curious where it leads without needing to want a particular romantic outcome.
+- **I4 · Soldiers.** Look forward to seeing Brenna again for her personality, abilities and relationships. Distinguish Garrick from Torven. Enjoy the group’s camaraderie and believe in their mutual trust.
+- **I5 · Magic.** Experience deliberate weave-sight and distinguish perception from control, practiced Time from tentative work outside it. Recognize Kimmi’s unusual strength and quick healing. See ordinary people use magic without needing its theory.
+- **I6 · World and duty.** Believe in daily Highmere, the Watch and the reason for this assignment. Sense the world’s age and mysteries, including disturbances beyond the protagonists’ awareness.
+- **I7 · Anticipation.** Want to know what happened at Stonehollow, what strains the ancient binding, what befell Aldemar and where Kaelin’s gifts and the pair’s relationship might lead. Let readers suspect connections while the lattice remains unidentified and the Watch acts on its own evidence.
+
+### Act II · Panther
+
+Let adventure, excitement and earned satisfaction give way to danger and devastation. Readers enter the encounter believing in this team and leave frightened by how little that guarantees.
+
+- **II1 · Earned confidence.** Discover why Kimmi is particularly good at command under pressure. Enjoy Kaelin’s intelligent use of his gifts, Brenna’s material contribution and the other soldiers’ distinct skills. See trust shape choices.
+- **II2 · Investment.** Care who gets rescued and savor success. Leave room to feel relief, humor, affection and ordinary companionship.
+- **II3 · Reconnaissance.** The mine can have an ordinary explanation. Understand the additional evidence, destination, purpose, safeguards and why Kimmi takes these soldiers. Judge the decision from what they know then.
+- **II4 · Loss.** Feel the limits of the team, Kimmi’s physical advantages and Kaelin’s familiar abilities. Brenna’s death is permanent and matters. Readers can question decisions without the story assigning Kimmi blame.
+- **II5 · Intervention.** Recognize Sylvan’s extraordinary skill and merciful intent, Kaelin’s refusal to lose Kimmi and his unprecedented interference with an active weave. Share Sylvan’s astonishment. End on the continuing scream with Kaelin unconscious. Leave survival, consequences, mechanics and repeatability unresolved on the page.
+
+### First manuscript milestone · Immediate waterfall grotto aftermath
+
+Continue the same crisis into III. Relief, grief, tenderness, bewilderment and fragile hope should pull readers onward before extended recovery, experimentation or a decision about the Sanctum.
+
+- **G1 · Cost.** Feel relief at Kimmi’s survival and the absence of Brenna. The surviving soldiers matter. Grief and consequences beyond injury have begun and remain unresolved.
+- **G2 · Change.** Recognize healing extraordinary even for Kimmi, the price Kaelin paid and a fundamental change that Sylvan cannot yet explain. Leave its mechanism open.
+- **G3 · Sylvan.** Meet an independent person with authority, compassion grounded in experience, private concerns and hints of a long history. Sense unexpected intellectual and emotional interest in both survivors. Save deeper reengagement for later.
+- **G4 · Intimacy.** Feel what Kaelin was willing to risk and the first implications for each of them. Keep warmth, humor and attraction available alongside grief. Leave space for the fuller emotional opening later in recovery.
+- **G5 · Momentum.** Want to understand the intervention, the changes within Kimmi, Sylvan’s identity, the Panther’s behavior and how these people can live with their loss. Let those questions carry the next movement without another unrelated threat.
+
 ## Scene and spine design
 
 At book level, examine whether the scenes collectively advance, reveal, reinforce, challenge, test or pay off the central narrative. A scene need not advance every journey or explicitly address the theme. Quiet intimacy, humor, atmosphere, combat, discovery, world texture and rest are legitimate contributions to the reader's experience. Assess their purpose in context rather than enforcing a scene-by-scene thematic quota.

@@ -498,6 +498,10 @@ The author approved all seven recommendations. Use Option A for the working five
 
 Use Option C for the first manuscript review. Include both opening acts and the immediate healing aftermath at the waterfall grotto. Stop once survival, unequal recovery, Sylvan’s surprise and the human cost are apparent. The rest of recovery belongs to the continuing adventure. All word estimates are provisional. Pause individual enrichment. Allow consolidation, relocation, compression and deferral. [Agree on reader outcomes before detailed review](../../../work-orders/0004-book1-integrated-enrichment.md#comprehensive-narrative-development).
 
+## Opening reader exit criteria
+
+Author approved the [cumulative outcomes](../book1/spine/narrative-design-brief.md#opening-reader-exit-criteria) at the bridge, the Panther ending and immediate grotto stabilization. Act I earns trust in the captain. Stonehollow demonstrates exceptional command. Romantic curiosity suffices early. The diagnostic overlay and composition remain proposals pending author review.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

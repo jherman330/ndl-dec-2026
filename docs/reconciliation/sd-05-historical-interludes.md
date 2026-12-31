@@ -19,9 +19,9 @@ The associations above carry the emotional progression without another journey. 
 
 ## Approved opening structure and review scope
 
-[Option A](../../domain/anvernish/raw/decisions.md#opening-structure-and-first-manuscript-milestone) closes I at the bridge after 140 → 145 → 150. Keep Still Young and Joining the Watch unplaced unless they earn distinct jobs. Act II begins with 160 and ends on 190 exactly as written. Carry the crisis straight into III. Option C extends manuscript review through immediate stabilization at the grotto. The reader criteria below remain proposals.
+[Option A](../../domain/anvernish/raw/decisions.md#opening-structure-and-first-manuscript-milestone) closes I at the bridge after 140 → 145 → 150. Keep Still Young and Joining the Watch unplaced unless they earn distinct jobs. Act II begins with 160 and ends on 190 exactly as written. Carry the crisis straight into III. Option C extends manuscript review through immediate stabilization at the grotto.
 
-Proposed reader exit criteria for discussion
+[Approved cumulative reader outcomes](../../domain/anvernish/book1/spine/narrative-design-brief.md#opening-reader-exit-criteria) supersede the preliminary discussion prompts below.
 
 - Care about Kimmi and Kaelin separately, recognize their shared history and attraction, and know why their duty matters to them. Recall a contribution Brenna made beyond being their friend.
 - Distinguish Kaelin’s sight from his practiced Time and his tentative experiments. Recognize Kimmi’s strength and judgment without assuming she is invulnerable.
@@ -36,4 +36,4 @@ The apple interruption is resolved in the working order. The new risk is consecu
 
 **Medium priority · Causality and escalation.** In II follow evidence from the mine to the prospect and test the cost of the Panther against our investment in the soldiers. In III protect recovery, Sylvan’s decision and Nysera’s changing objective. Let the friendship deepen our understanding of Sylvan without stopping an urgent pursuit. In IV check the Archive, Keepers, Sylvan’s testimony and binding for repeated information. In V preserve Underhollow as an interception away from the prison, the shock of restrained power, credible retreat and the unconfirmed escape at the gift.
 
-Agree on reader outcomes for all three stops before detailed review. Test the opening through stabilization against the [whole adventure](book-one-story-review.md). Then interleave milestones and compare switches, density, causal links and emotional returns. Estimate unwritten passages separately.
+Compare the [standalone adventure](book-one-story-review.md) with the approved outcomes through stabilization, then test later payoffs. Keep candidate placements and edits separate from approved associations.

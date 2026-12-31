@@ -289,7 +289,7 @@ The journey from Elderwood to the Ashen Peaks can cover real distance with selec
 
 [Decision 0048](../docs/decisions/0048-kimmi-initial-strength.md) records the separate author decision superseding the pre-awakening strength comparisons. R07 author review remains required for the cow in 100 and the trough in 145. Include dependent cards, observations and references such as the road card in 140. Do not reinterpret historical approvals or use unreviewed demonstrations to raise the new baseline. Childhood athleticism, accelerated healing, resilience and the later Vitality progression remain.
 
-**SD-05 and opening structure resolved.** [Reader exit criteria next](#comprehensive-narrative-development). Keep individual enrichment and scene execution paused.
+**Opening outcomes approved.** [Diagnostic composition review next](#comprehensive-narrative-development). Keep individual enrichment and scene execution paused.
 
 ### SD-06 · Opening narrative and protagonist establishment — resolved at planning level
 
@@ -332,7 +332,7 @@ Use [integrate-literary-idea](../.cursor/skills/integrate-literary-idea/SKILL.md
 During this review, pause discretionary enrichment. Capture new ideas in the [register](../docs/reconciliation/literary-ideas.md) for later discussion. Address problems that materially affect the review as they arise. Recount the live plans and journeys when needed.
 
 - [x] [Working structure and production scope](../domain/anvernish/raw/decisions.md#opening-structure-and-first-manuscript-milestone). Act I ends at 150. Act II runs from 160 through 190. Act III continues immediately.
-- [ ] **Next author decision.** Agree separately on reader exit criteria at the bridge, at the scream and after initial stabilization at the waterfall grotto. Keep rescue mechanics open and distinguish reader inference from confirmed outcomes.
+- [x] [Cumulative reader exit criteria](../domain/anvernish/book1/spine/narrative-design-brief.md#opening-reader-exit-criteria) approved at all three stops. Review candidate placements and composition with the author before altering the plan.
 
 The first manuscript milestone covers I, II and the opening of III through Kimmi’s survival, the contrast in recovery, Sylvan’s astonishment and acknowledgment of Brenna’s death. Stop before extended experimentation, deeper romantic development and the Sanctum decision. This is a review point within the grotto material. No scene break required.
 
