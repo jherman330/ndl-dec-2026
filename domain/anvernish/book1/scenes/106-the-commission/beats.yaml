@@ -8,7 +8,7 @@ beats:
     order: 1
     beat_type: arrival
     action: >-
-      From the river Kaelin goes to the cleaner's shop. She finishes serving an ordinary customer and welcomes him back. They pick up a problem they have been working on together in the costly commission for Kimmi's cleaning brooch.
+      From the river Kaelin goes to the cleaner's shop. She finishes serving an ordinary customer and welcomes him back. He asks whether the working held when she tried making it smaller. They pick up where they left off.
   - id: domain/anvernish/book1/beats/106-the-commission#2
     order: 2
     beat_type: setup
