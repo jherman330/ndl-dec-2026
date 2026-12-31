@@ -28,10 +28,10 @@ scenes:
   plan_id: withdrawal
   note: Kaelin recognizes how much strength the binding still checks and initiates retreat. Oruun seals the physical entrance. The ancient weave pulls the battle-weakened Nhaleth back toward his cage. Containment succeeds without repair.
 - order: 3
-  title: Return to Verdant Hollow
+  title: Refuge at Verdant Hollow
   status: proposed
   plan_id: act4-yigoryl
-  note: The party returns to Yigoryl for recovery with good reason to believe the danger contained. Off page, enraged by renewed confinement, Nhaleth resumes his efforts and finally defeats the centuries-weakened weave. No new power or accidental release.
+  note: The party seeks refuge with Yigoryl for recovery with good reason to believe the danger contained. Off page, enraged by renewed confinement, Nhaleth resumes his efforts and finally defeats the centuries-weakened weave. No new power or accidental release.
 - order: 4
   title: The staff gift
   status: proposed

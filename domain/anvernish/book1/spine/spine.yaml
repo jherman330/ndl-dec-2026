@@ -83,7 +83,7 @@ points:
   serves: Let their questions and Sylvan's renewed investment motivate the journey. They have no mission to confront Nhaleth.
 - order: 20
   title: Verdant Hollow
-  statement: Verdant Hollow lies deeper in Elderwood, separate from the waterfall grotto. The first visit to Yigoryl remains provisionally placed. Reserve the staff for the ending.
+  statement: Verdant Hollow lies deeper in Elderwood, separate from the waterfall grotto. An early visit to Yigoryl is optional. Reserve the staff for the ending.
   serves: Familiarity and wonder are possibilities. Leave the visit's precise contribution and relation to Sylvan's decision open.
 - order: 21
   title: From Elderwood to the Ashen Peaks
@@ -106,9 +106,9 @@ points:
   statement: Kaelin knows they cannot win and initiates retreat. Oruun seals the physical entrance. The ancient weave pulls the battle-weakened Nhaleth back toward his original cage. Containment succeeds one last time.
   serves: Give the survivors sound reason to believe Nhaleth imprisoned. Closing the entrance does not repair the weave.
 - order: 26
-  title: Return to Verdant Hollow
-  statement: The party returns to Yigoryl in Verdant Hollow to recover from defeat. Author truth only. Enraged by the confrontation and return to confinement, Nhaleth renews his efforts and finally breaks free. Centuries of strain precede failure. Anger renews resolve without granting power. The party does not release him. Do not attribute mechanical failure to the battle or show the escape.
-  serves: Return to a sanctuary readers know.
+  title: Refuge at Verdant Hollow
+  statement: The party seeks refuge with Yigoryl in Verdant Hollow to recover from defeat. Author truth only. Enraged by the confrontation and return to confinement, Nhaleth renews his efforts and finally breaks free. Centuries of strain precede failure. Anger renews resolve without granting power. The party does not release him. Do not attribute mechanical failure to the battle or show the escape.
+  serves: Let the survivors feel safe. If this is their first visit, establish trust before the shudder.
 - order: 27
   title: The final gift
   statement: The world shudders. Yigoryl reacts and expresses sorrow for the burden as Kimmi receives and connects with the staff. Readers may strongly suspect escape. No confirmation or assumption of complete knowledge for anyone in the party or Yigoryl. End immediately.

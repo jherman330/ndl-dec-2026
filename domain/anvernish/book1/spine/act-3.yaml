@@ -93,10 +93,10 @@ scenes:
     status: proposed
     alignment: planned
 - order: 6
-  title: First visit to Verdant Hollow
+  title: First visit to Verdant Hollow (optional)
   status: proposed
   plan_id: first-verdant-hollow
-  note: Provisional placement. The waterfall grotto is separate from Yigoryl's sanctuary. Leave the first visit's contribution open. The staff comes only at the ending.
+  note: Include only if meeting Yigoryl matters to the travelers here, beyond setting up the ending. Keep the sanctuary separate from the waterfall grotto. The staff comes only at the ending.
 - order: 7
   title: Timberfall
   status: maybe

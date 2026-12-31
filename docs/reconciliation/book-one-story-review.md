@@ -68,7 +68,7 @@ Sylvan continues her investigation during some of her absences. Each time she re
 
 Kaelin wants to understand how he saved Kimmi. Kimmi wants to understand what is happening inside her own body. Sylvan wants answers too, and she has begun to care what becomes of them. She decides to take them to the Sanctum of Embers, where generations of weavers went to learn.
 
-Deeper in Elderwood lies Verdant Hollow, home to Yigoryl. The first visit to this ancient sanctuary still has a place in their journey. Where it falls and what it contributes remain open.
+Deeper in Elderwood lies Verdant Hollow, home to Yigoryl. An early visit is optional. What would draw them here on their way to the Sanctum?
 
 Following that inquiry brings her into contact with Kaelin and Kimmi. Now she has a second concern. She has seen enough to suspect what Kaelin might be capable of. The Accord has good historical reasons to fear a multi-weaver’s reach. Nysera needs to know what this particular man does with it.
 
@@ -120,7 +120,7 @@ Kaelin realizes how much of their opponent’s strength the ancient bindings are
 
 Oruun seals the physical entrance. The old weave draws the battle-weakened Nhaleth back toward his cage. It holds.
 
-Defeated, the survivors return to Verdant Hollow. They have good reason to believe Nhaleth remains imprisoned. They know this place now. They can begin to recover.
+Defeated, the survivors reach Verdant Hollow. They have good reason to believe Nhaleth remains imprisoned. With Yigoryl they can begin to recover.
 
 The world shudders. Yigoryl reacts. With sorrow for the burden Kimmi must bear, Yigoryl gives her the staff. Kimmi feels the connection.
 

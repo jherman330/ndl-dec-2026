@@ -30,7 +30,7 @@ scenes:
   intent: Underhollow is separate from the original cage. Preserve the party's agency and the distinction between escape assistance and restoration of the binding. Nhaleth shows no mercy.
 - order: 4
   title: The disturbance at Verdant Hollow
-  happens: After the party returns to Yigoryl, Nhaleth renews its efforts and finally escapes. The party believes it contained. The world shudders and Yigoryl reacts.
+  happens: After the party reaches Yigoryl, Nhaleth renews its efforts and finally escapes. The party believes it contained. The world shudders and Yigoryl reacts.
   learn: A disturbance has shaken their moment of safety. Yigoryl entrusts Kimmi with the staff.
   wonder: What just changed, and why is Yigoryl asking this of Kimmi now?
   intent: Keep the escape itself off the page. Neither the disturbance nor the gift confirms its cause. End at the gift.

@@ -28,7 +28,11 @@ The associations above carry the emotional progression without another journey. 
 - Understand why the Watch goes to Stonehollow and what gives them new cause for concern. Distinguish Nysera’s professional doubts from what the reader alone has seen.
 - Wonder what Kaelin could become and fear the cost of discovery. Leave the lattice unidentified and the connection to events on the road unproven.
 
-## Focused assessment and next comparisons
+## Composition checkpoint · 31 December 2026
+
+Reviewed planning through 202 and walked the remaining book at high level. The early Verdant Hollow visit is optional. Preserve the final refuge and staff gift either way. Extend the assessment through 202 using the dated assessment through 180 and decisions 0051–0055. Childhood now returns to the adults in 132 before the lattice. Check the new 200–202–205 transition against the urgency of evacuation. The first manuscript milestone still includes 205 and 210, pending individual review. Beat reconciliation, heatmaps and prose review remain ahead.
+
+## Earlier focused assessment and comparisons
 
 **Switching and emotional pacing.** The nine written Act I scenes total 10,834 words and the five in II total 12,215 by whitespace count. These 23,049 words exclude unwritten additions. Use the act plans for the new working order. Keep both optional memories deferred.
 
