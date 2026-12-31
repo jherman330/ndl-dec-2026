@@ -111,7 +111,7 @@ scenes:
   title: Nysera extends the inquiry
   status: proposed
   plan_id: act2-nysera-at-work
-  note: Recognize Nysera through her humor and professional judgment as she revises her assessment. A few independent observations suffice to change her objective. No wildlife subplot or shared knowledge with the Watch. Return to the local decision in 182. Provisional space ~800 words.
+  note: Keep Nysera's dry humor and reasonable doubts. A few independent observations change what she does next, preferably where she goes. Let that choice advance her own inquiry toward later convergence. No wildlife subplot or shared knowledge with the Watch. Return to the local decision in 182. Provisional space ~800 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/nysera-arc#duty-and-independent-judgment/independent-evidence
     role: delta
@@ -127,7 +127,7 @@ scenes:
   status: proposed
   plan_id: act2-prospect-route
   scene_id: domain/anvernish/book1/scenes/182-the-prospect-route
-  note: Carry forward the latter part of 180. Consult Captain Rusk Halden on coverage after losses and evidence along the prospect route. Secure local protection, reporting and support requests before a bounded patrol. Preserve private recovery and overnight rest. Provisional space ~1800 words.
+  note: Halden establishes local protection and why the prospect trail needs checking. Keep the decision brief. Kimmi hears her soldiers and waits for morning fitness and equipment checks in 190. Assess access only as far as the old prospect, turning back sooner if necessary. Preserve the private meditation ending from 180. Provisional space ~1800 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/responsibility-at-stonehollow
     role: reinforce
@@ -142,7 +142,7 @@ scenes:
   status: written
   plan_id: act1-hunt
   scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
-  note: Immediately after aftermath, an unidentified figure stalks through the forest. Readers may infer a connection to the disturbances without explicit confirmation. Sylvan is actually hunting the panther. Do not reveal her identity or quarry here. Provisional space ~360 words.
+  note: After Kimmi leaves Kaelin to his meditation in 182, an unidentified figure stalks through the forest that night. Readers may infer a connection to the disturbances without explicit confirmation. Sylvan is actually hunting the panther. Do not reveal her identity or quarry here. Provisional space ~360 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/sylvan-arc#nature-revelation/silent-hunter
     role: delta
@@ -153,7 +153,7 @@ scenes:
   status: written
   plan_id: act1-panther
   scene_id: domain/anvernish/book1/scenes/190-panther-encounter
-  note: Cinematic panther fight. Feline speed, climb, and canopy concealment may be enhanced. Brenna dies; Kimmi is mortally wounded. Sylvan arrives to ease her passage. Kaelin desperately opens Sylvan's weave and uncontrolled Vitality enters Kimmi. Author truth is survival and awakening; end on unconscious Kaelin and screaming Kimmi without confirming either outcome. Kimmi recognizes his attachment during the crisis; fuller emotional response belongs later. Connecting choreography is flexible. No new magical capability. Preserve the emotional and magical aftermath. Let readers recognize the familiar act of looking before the unprecedented intervention. After checking readiness the five follow the known route. The ambush interrupts reconnaissance before the prospect. Their losses establish no command error. Provisional space ~4800 words.
+  note: Cinematic panther fight. Feline speed, climb, and canopy concealment may be enhanced. Brenna dies; Kimmi is mortally wounded. Sylvan arrives to ease her passage. Kaelin desperately opens Sylvan's weave and uncontrolled Vitality enters Kimmi. Author truth is survival and awakening; end on unconscious Kaelin and screaming Kimmi without confirming either outcome. Between his failed grasp and breakthrough Kimmi sees his tears and touches his sleeve. Leave containment to 200. Her fuller emotional response belongs later. Connecting choreography is flexible. No new magical capability. Preserve the emotional and magical aftermath. Let readers recognize the familiar act of looking before the unprecedented intervention. Protect the morning jokes, healing and borrowed sword. After checking fitness and gear the five follow the known trail to assess access for workers. Let them enjoy Elderwood’s ancient beauty and scale before the silence puts them on guard. Unseen growls overhead bring recognition and fear. Kimmi orders withdrawal before the prospect. The panther strikes Kaelin before anyone can step back. Brenna's last look drives Kimmi to protect Kaelin. The four close ranks as the wounded cat moves overhead. Its silent descent mortally wounds Kimmi. Kaelin's recklessness costs him dearly. The soldiers' spears make the kill possible. Their losses establish no command error. Provisional space ~4800 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#vitality/vitality-awakens
     role: delta

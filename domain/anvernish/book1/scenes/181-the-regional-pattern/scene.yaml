@@ -7,10 +7,10 @@ order: 181
 act_id: domain/anvernish/book1/spine/act-2
 temporal_scope: book-present
 pov: Nysera
-summary: Displacement across territories changes Nysera’s assessment and objective.
+summary: Nysera can account for what she saw at one post. Across several territories the same explanation looks less convincing. She changes her plans to extend the inquiry, still skeptical of the old warning.
 literary_intent: Reconnect readers with Nysera through her dry judgment and willingness to reconsider her own assumptions. Give the change in her objective more weight than the evidence itself.
 reader_learning:
-- Ordinary movements remain possible individually. The aggregate warrants extending her inquiry.
+- Nysera takes the pattern seriously enough to change her next move while keeping ordinary explanations open.
 reader_wonder:
 - question_id: domain/anvernish/book1/questions/what-does-nyseras-inspection-reveal
   text: Does the old warning still matter to Nysera’s work?
@@ -19,8 +19,9 @@ reader_withhold:
 - Containment failure as diagnosis, the prisoner’s identity, the Watch’s experience or foreknowledge of the ambush.
 author_requirements:
 - Keep the regional evidence brief. Let readers recognize the conscientious skeptic from the outpost in the way she weighs ordinary explanations and decides to keep looking. Avoid an inspection recap, a catalogue of animal movements or a separate wildlife mystery.
-- Use her own evidence. Leave geography, method and later convergence open. No compulsory meeting or Panther discovery.
-transition: Return to Kimmi making her own assessment from local reports.
+- Give the decision a practical consequence before leaving Nysera. Prefer a change to her intended next stop. Make the reader understand what she would have done and why she now chooses differently. Leave the destinations, route and method open.
+- Her own observations justify the change even if the ancient warning proves unfounded. Let her dry humor survive the change of mind. No detective subplot, pursuit of the Watch or advance knowledge of the Panther.
+transition: Leave Nysera committed to her next move. Return to Kimmi weighing separate local reports in 182. Their paths can converge later without either woman knowing of the other here.
 cast:
   appearing:
   - name: Nysera

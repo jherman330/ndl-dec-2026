@@ -44,19 +44,21 @@ The survivors have time to feel the cost. Kimmi works with local defenders to se
 
 Brenna treats Kimmi’s thigh without surprise at how quickly the wound has begun to close. Readers first see her unusual healing here. Once the wounded are cared for and her thigh is bandaged, Kimmi activates the brooch. The gore goes with the dust and grime. Her trousers are still torn, the dressing still in place. Now Brenna understands that hug, and Kaelin gets to see Kimmi enjoy his gift.
 
-Nysera would still share the guard’s joke. But what she could explain away at one post is harder to dismiss across several territories. She extends her inquiry without claiming to know the cause.
+Nysera would still share the guard’s joke. But what she could explain away at one post is harder to dismiss across several territories. She revises her itinerary. She can doubt the old warning and still owe the matter another look.
 
-The mine may simply have crossed into a creature’s territory. But animals keep fleeing toward Stonehollow along an approach where prospectors have suspended work. An experienced hunter felt something moving unseen there. Captain Rusk Halden helps Kimmi assess those reports and establish how the Watch and guild guards can protect residents and secure the mine despite their losses. Kimmi weighs what it will cost to ask her soldiers to go. With local protection and a request for support arranged, she gives them the night to recover. Later she finds Kaelin taking a moment alone and lets him have it.
+The mine may simply have crossed into a creature’s territory. Captain Rusk Halden has a separate concern. Work at an old prospect has stopped, and a hunter’s account raises doubts about the safety of the trail. Halden arranges protection with the Watch and guild guards still available. Kimmi listens to her soldiers and gives them the night to recover. If fit, the five will assess the approach as far as the prospect and report what protection workers would need. They can turn back sooner. Later Kimmi finds Kaelin meditating behind the storehouse. She knows the practice well enough to leave him undisturbed.
 
 In the Elderwood, an unidentified figure follows a trail in the dark.
 
-Morning brings Kimmi an unexpected delight. The wounds Brenna dressed have already closed. After checking injuries and gear, the five set out to assess whether the approach to the old prospect is safe for workers. A panther ambushes them before they reach it. Brenna dies. Kimmi is mortally wounded. Sylvan reaches for the dying woman’s pain and Kaelin sees the working take shape. For the first time he reaches into another weaver's active working and changes it. He lies motionless while Kimmi screams.
+Morning brings Kimmi an unexpected delight. The wounds Brenna dressed have already closed. Brenna still wants proof Kimmi can dance. Kaelin can use his arm again. The five check their gear, and a local Watch soldier lends Kimmi a sword. Still enjoying yesterday's success, they take the established trail to assess whether workers can safely reach the old prospect. For a while they can enjoy the beauty and immense scale of the ancient Elderwood. The growing quiet puts them on guard. They halt short of the prospect. Growls come from overhead. They know the stories, though none has ever seen a giant panther. Their spears search the branches. Kimmi quietly orders them back. Before they can take a step, the panther erupts from the canopy at Kaelin. Brenna wounds the animal and dies looking into Kimmi’s eyes. Kimmi fights to protect Kaelin. The four close ranks beneath the canopy, covering the gap where Brenna’s spear should be. The panther drops almost silently and mortally wounds Kimmi. Kaelin throws caution away and is badly hurt. Garrick and Torven hold the animal just long enough for him to strike its heart. The kill brings no relief. Kaelin begs Sylvan for help. She offers to ease Kimmi’s passing. His first attempt to stop her fails. Kimmi sees his tears, understands his love and touches his sleeve. For the first time he reaches into another weaver's active working and changes it. He lies motionless while Kimmi screams.
 
 ## III · The Ancient World
 
-Sylvan has closed the breach. She meant to end Kimmi’s suffering, and a wounded stranger changed her working in a way she cannot readily explain. Now two people need her care.
+Sylvan struggles to close the breach. Even the soldiers can see light tracing the lattice beneath Kimmi’s skin as she absorbs the flood. When Sylvan regains control she raises moss and leaves to catch her. Both wounded soldiers live. She meant to end Kimmi’s suffering, and a wounded stranger changed her working in a way she cannot readily explain. Now two people need her care.
 
-Garrick and Torven have to decide whether to trust her. They must get their companions to safety, see to Brenna and make sure word reaches the Watch. Sylvan leads them to a secluded waterfall grotto in Elderwood. Kimmi survives. Even the speed with which her thigh healed overnight scarcely prepares her for this recovery. Kaelin needs much longer. Brenna is gone.
+Centuries earlier, before the Rift, we spend an ordinary day with two close friends. Aldemar’s curiosity, generosity and humor find an eager companion in Sylvan. She laughs easily and has plans for tomorrow.
+
+Back in the clearing, Garrick and Torven have to decide whether to trust her. They must get their companions to safety, see to Brenna and make sure word reaches the Watch. Sylvan leads them to a secluded waterfall grotto in Elderwood. Kimmi survives. Even the speed with which her thigh healed overnight scarcely prepares her for this recovery. Kaelin needs much longer. Brenna is gone.
 
 As his strength returns, the two begin to speak more openly about what they mean to each other. Their familiar humor has a place here alongside their grief for Brenna.
 
@@ -71,8 +73,6 @@ Deeper in Elderwood lies Verdant Hollow, home to Yigoryl. The first visit to thi
 Following that inquiry brings her into contact with Kaelin and Kimmi. Now she has a second concern. She has seen enough to suspect what Kaelin might be capable of. The Accord has good historical reasons to fear a multi-weaver’s reach. Nysera needs to know what this particular man does with it.
 
 The shelter of Elderwood gives way to exposed mountain country. There is time on the road for conversation, and distance enough for the travelers to appreciate how far the Keepers live from the rest of the world.
-
-On the way toward the Ashen Peaks we return to a time before the rift. We know what Aldemar’s curiosity will cost him. Now we discover how much fun it was to be curious alongside him. His quick wit, generosity and delight in figuring things out find a ready partner in Sylvan. For once we see her at ease in the life she shared with him.
 
 On the ascent, immense white wings circle above the travelers. Kaelin and Kimmi have time to be afraid before they begin to marvel at how little effort it takes those hunters to ride the air. Sylvan takes it all in stride. They catch their first sight of the Sanctum of Embers.
 

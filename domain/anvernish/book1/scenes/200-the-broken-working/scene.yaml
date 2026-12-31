@@ -7,10 +7,10 @@ order: 200
 act_id: domain/anvernish/book1/spine/act-3
 temporal_scope: book-present
 pov: Sylvan
-summary: Continue the scream in the clearing as Sylvan confronts the consequences of a stranger changing her working.
+summary: While Kimmi screams, Sylvan struggles to contain the flood through her own working. She closes the breach, cushions Kimmi’s fall and tends to both wounded strangers.
 literary_intent: Let an accomplished master’s uncertainty convey the magnitude of the intervention while both wounded people still need care.
 reader_learning:
-- She intended mercy. Something extraordinary occurred despite her precision. The onlookers cannot see what she sees.
+- She intended mercy. Something extraordinary occurred despite her precision. Everyone sees light trace Kimmi’s lattice beneath her skin. Only Sylvan can follow the working now.
 reader_wonder:
 - question_id: domain/anvernish/book1/questions/what-has-kaelin-changed
   text: What has Kaelin changed in Kimmi?
@@ -18,8 +18,12 @@ reader_wonder:
 reader_withhold:
 - Mechanism, source of the excess, repeatability, multi-weaver diagnosis and Sylvan’s full history.
 author_requirements:
-- No intervening recap or jump to shelter. She already closed the breach. Account for Kaelin’s abdominal wounds as well as exhaustion. Let practical care begin earning cooperation.
-transition: Stay with the same survivors as they confront the need to move.
+- Enter on the same scream. The breach is still open. Someone barely conscious managed interference she might expect of an exceptional Sanctum master. Her first effort to regain control fails. Let her fear register briefly even as she acts. Leave the limits of other weavers open.
+- A second shock while she fights the cascade. Kimmi hangs above the ground absorbing a volume Sylvan would expect to kill her. She has never seen a response like this. The overload produces physical light visible even to Garrick and Torven. They gain no weave-sight or understanding of its cause.
+- Draw on the contrast between her long distance from human affairs and the even longer interval since magic last frightened and baffled her this deeply. Avoid historical explanation or precise dates.
+- Sylvan finally closes the breach. Almost without thought she brings up soft moss and leaves to receive Kimmi. Let the ease of that care restore a sense of her mastery. Favor the sound of breathing in the sudden quiet.
+- Establish both are alive before leaving the clearing. Begin urgent care for Kaelin's abdominal wounds and exhaustion. Neither prognosis is secure. Brenna is beyond help. Let the soldiers judge Sylvan by what she does.
+transition: Once immediate danger is contained, cut to an independent historical scene before the Rift. Resume the same evacuation problem in 205.
 cast:
   appearing:
   - name: Sylvan

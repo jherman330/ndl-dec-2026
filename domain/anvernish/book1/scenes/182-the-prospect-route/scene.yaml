@@ -7,8 +7,14 @@ order: 182
 act_id: domain/anvernish/book1/spine/act-2
 temporal_scope: book-present
 pov: Kimmi
-summary: Kimmi consults Captain Rusk Halden about remaining defenses and local reports. With protection and reporting arranged, the five plan a limited assessment of the approach to the suspended prospect after rest and a readiness check.
-literary_intent: Let the reader judge the risk with the captain. Competence includes taking counsel and setting limits.
+summary: >-
+  Captain Rusk Halden identifies the established trail into Elderwood where
+  concerns about safe access have suspended prospecting. He arranges local
+  protection. Kimmi listens to her soldiers and agrees to rest overnight.
+  If fit in the morning, the five will assess the route as far as the old
+  prospect and return with a recommendation on access and protection.
+  Later Kimmi finds Kaelin meditating and quietly leaves him undisturbed.
+literary_intent: Let readers judge the risk from what Kimmi knows. Her respect for other people's judgment carries from the decision to wait into the quiet ending.
 reader_learning:
 - A mine intrusion need not explain displaced wildlife. Reports along one approach and a hunter’s unease justify a bounded check. All prospectors are accounted for.
 - The five bring complementary skills. Continued protection, support requests, reporting and readiness matter. Kaelin carries the rescue with him.
@@ -19,12 +25,13 @@ reader_wonder:
 reader_withhold:
 - The disturbance’s cause, Sylvan’s identity and any certainty about a predator.
 author_requirements:
-- Introduce Halden here as local guard commander. Respect his distinct jurisdiction and the local Watch's existing patrol commitments. Let his knowledge of coverage and local reports inform Kimmi's judgment. No recap of the failed rescue or added briefing scene.
-- Establish who can actually hold the gates, protect residents and restrict mine access after the losses. Account for depleted numbers through available Watch and guild guards, reassignment or returning patrols as needed. Arrange the report and support request before departure. Do not count absent patrols twice or assume reinforcements have arrived.
-- Keep the active mine separate from the suspended prospect. Ground the bounded check in local evidence along that route, independent of the crawler attack. Preserve overnight recovery, the option to turn back and the need for each of the five.
-- Reuse the decision, human concern and quiet ending of 180. Avoid retelling the rescue or replaying Nysera. Ground the choice of each soldier and establish a limit and reasons to turn back. Leave prospect details open.
-- Carry injuries and damaged gear forward. Let Kimmi respect Kaelin’s solitude during meditation without specifying mechanics or guaranteeing recovery.
-transition: Close the evening quietly. Cut to the unidentified hunter before the morning checks.
+- Introduce Halden as local guard commander. Let his knowledge of the route and recent reports establish why this particular approach needs checking. Keep the active mine separate. A brief exchange suffices without a tactical briefing, wildlife survey or rescue recap.
+- Halden accounts for available Watch and guild guards covering residents, gates and mine access despite losses and absent patrols. Arrange reporting and a request for support without assuming reinforcements have arrived.
+- Preserve Kimmi's respect for local expertise, Kaelin's concern and Torven's candid assessment of the team's condition from 180. Their complementary skills justify keeping the five together without reciting qualifications.
+- The prospect is the outer limit. Turn back sooner if danger exceeds the assignment or the team's condition deteriorates. They have no warning of an overwhelming predator and no reason to pursue one. Leave prospect details open.
+- Carry mine injuries, fatigue and damaged gear into overnight rest. Departure depends on morning checks in 190. Meditation offers no guarantee of recovery.
+- Preserve substantially intact the private ending from 180, including the woodpile memory, Kaelin's counted breathing and Kimmi's quiet withdrawal. Leave dialogue and staging for development.
+transition: Let the evening end with Kimmi respecting Kaelin's solitude. Cut to the unidentified hunter in 185 before the morning checks in 190.
 cast:
   appearing:
   - name: Kimmi

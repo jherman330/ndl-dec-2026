@@ -171,9 +171,9 @@ tracks:
     disclosure: No particular rescue, confrontation or independent antagonist is required. Her own choices can establish this alongside her investigative work.
   - id: independent-evidence
     title: Evidence gathered before convergence
-    delta: She tests ordinary explanations against accumulating observations. The old warning gains credibility and she extends her inquiry without claiming certainty about the cause.
+    delta: She tests ordinary explanations against her own observations. She takes the old warning seriously enough to reconsider her plans and acts on that judgment while still doubting the explanation.
     before: She has cause to investigate.
-    after: She brings an independent assessment of danger to her encounter with the party.
+    after: She has changed her immediate plans to extend the inquiry, preferably by changing her next stop. She will bring her own assessment of danger to the eventual encounter with the party.
     disclosure: Leave the exact evidence open. She cannot infer the prisoner's identity or the cause of the disturbances from the reader's knowledge.
   - id: doctrine-meets-evidence
     title: Institutional caution meets individual evidence

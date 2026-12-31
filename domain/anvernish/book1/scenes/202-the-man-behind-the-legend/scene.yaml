@@ -1,0 +1,38 @@
+id: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 202
+act_id: domain/anvernish/book1/spine/act-3
+temporal_scope: historical-before-rift
+pov: Undecided
+summary: Centuries earlier, before the Rift, Aldemar and Sylvan enjoy an ordinary stretch of life together as close friends.
+literary_intent: Give readers room to breathe and someone to miss. Let them discover how much fun it was to share Aldemar's curiosity and how eagerly Sylvan once looked forward to tomorrow.
+reader_learning:
+- Aldemar's wit, intelligence and generosity delight his friend. Sylvan is decisive, playful and full of plans.
+reader_wonder:
+- question_id: domain/anvernish/book1/questions/what-came-through-the-rift
+  text: What reached through, and what became of Aldemar?
+  state: reinforced
+reader_withhold:
+- The aftermath of the Rift, imprisonment, host relationship, Aldemar's survival and Sylvan's later guilt.
+author_requirements:
+- Orient readers clearly before the Rift. Independent historical viewpoint, with observer, activity and setting open. Keep their friendship deeply affectionate and entirely nonromantic.
+- Let the happiness be genuine. Leave foreboding and comparisons with Kaelin to the reader. No need for combat, magical spectacle or a lesson. Keep the giant encounter optional elsewhere and reserve the later sprig memory.
+transition: Return directly to Garrick facing the urgent needs of the survivors in the clearing.
+cast:
+  appearing:
+  - name: Aldemar
+    id: domain/anvernish/world/bios/aldemar
+  - name: Sylvan
+    id: domain/anvernish/world/bios/sylvan
+  impacting: []
+dependencies:
+  characters:
+  - domain/anvernish/world/bios/aldemar
+  - domain/anvernish/world/bios/sylvan
+  locations: []
+  factions: []
+  entities: []
+  artifacts: []

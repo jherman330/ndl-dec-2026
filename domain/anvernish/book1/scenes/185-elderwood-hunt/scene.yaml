@@ -8,7 +8,7 @@ act_id: domain/anvernish/book1/spine/act-2
 temporal_scope: book-present
 pov: External
 literary_intent: >-
-  A brief, unsettling nocturnal interlude. The intended reader inference is that a sinister presence may be stalking the Watch party. Let the reader form that suspicion from selective observation and the preceding scene's context, without asserting it as fact. On rereading after Sylvan's reveal, every action must remain consistent with her actual pursuit of the panther.
+  A brief, unsettling nocturnal interlude. Readers may fear for the patrol because they know where the five intend to go. Leave the hunter's intentions open. Every movement must remain consistent on rereading with Sylvan's pursuit of the panther.
 reader_learning:
   - An unidentified presence is moving purposefully through the Elderwood at night.
 reader_wonder:
@@ -26,7 +26,8 @@ author_requirements:
   - Use external observation without access to the figure's thoughts. Do not name Sylvan or identify the quarry, show recognizable facial features, or explicitly identify Nature weaving.
   - Convey established grace as unnerving, predatory precision rather than beauty or serenity. Keep the silhouette ambiguous; avoid reassuring animal interactions, detailed attire, or explicit animal tracks and scent that identify the quarry. Do not falsely assert that she is a monster, caused the disturbances, or is pursuing the Watch.
   - Do not establish new magical mechanics, an exact tracking range, a confrontation, or a connection to the Watch's location.
-  - Favor concrete sensory detail and restrained figurative language. Build tension through behavior rather than stock sinister adjectives. The author particularly liked the prior draft's image of walking as if the wood had a grain and knowing it; retain that image if it fits naturally, without forcing the original wording or importing the rest of the draft.
+  - Preserve the opening sentence verbatim. Keep the still vine, the water ticking from a leaf, the slight change of direction and the silence surrounding the figure's extraordinary movement.
+  - The author approved the existing prose substantially as written. Limit any later refinement to very light edits that preserve the atmosphere and brevity. Add no magical demonstration, exposition or history.
 cast:
   appearing:
     - name: Sylvan

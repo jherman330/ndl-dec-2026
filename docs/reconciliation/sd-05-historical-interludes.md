@@ -9,7 +9,7 @@ Planning integrated. Pause discretionary enrichment. This focused, single-review
 | Reading order | Existing journey association | What changes for the reader |
 |---|---|---|
 | I · The Rift | Aldemar’s full-multi-weaver-mastery and rift-catastrophe | Kaelin watches ordinary weaving for pleasure. A master follows that same curiosity to a terrifying limit. End with the hand and horror. |
-| III · The Man Behind the Legend | Aldemar’s heroic-confidence, seen in retrospect | Knowing what lies ahead makes his intelligence, generosity, humor and friendship hurt. Discover how readily Sylvan once joined in. A giant encounter earns space only if it serves them both. |
+| III · The Man Behind the Legend | Aldemar’s heroic-confidence, seen in retrospect | Knowing what lies ahead makes his intelligence, generosity, humor and friendship hurt. Discover how readily Sylvan once joined in. Place 202 between containment and withdrawal. Ordinary life and nonromantic friendship carry the scene. Reserve the optional giant encounter for separate consideration. |
 | IV · Remembered Joy | Sylvan’s growing-attachment in 310 | The old joke becomes present laughter. Keep this intimate memory inside her perspective. Avoid retelling the prank earlier. |
 | IV · The Imprisonment | Sylvan’s buried-guilt | Live through the price of the binding before Underhollow. Understand her reserve and dread a confrontation. Preserve her conviction that Aldemar is gone. |
 

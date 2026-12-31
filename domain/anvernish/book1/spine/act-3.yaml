@@ -13,7 +13,7 @@ scenes:
   status: proposed
   plan_id: act3-broken-working
   scene_id: domain/anvernish/book1/scenes/200-the-broken-working
-  note: Open III in the continuing crisis, through Sylvan. Her astonishment does not explain the intervention. Provisional space ~1000 words.
+  note: Open III in the continuing crisis, through Sylvan. She regains control, cushions Kimmi and confirms both live. Separate visible light from magical understanding. Provisional space ~1000 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/sylvan-arc#nature-revelation/nature-healing-revealed
     role: reinforce
@@ -23,7 +23,24 @@ scenes:
     role: reinforce
     status: proposed
     alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#vitality/vitality-awakens
+    role: reinforce
+    status: proposed
+    alignment: planned
+    note: Sylvan witnesses the extraordinary absorption without understanding it.
 - order: 2
+  title: The Man Behind the Legend
+  status: proposed
+  plan_id: act3-before-the-fall
+  scene_id: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+  note: After the Rift in reading order, earlier in life. Show Aldemar's intelligence, curiosity, generosity and humor through his friendship with a playful, fully engaged Sylvan. Let affection grow under the shadow of what readers have seen. Ordinary life and nonromantic friendship offer respite after containment. Allow roughly 1000-1500 words. Giant encounter optional elsewhere. Reserve the sprig memory for 310.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/aldemar-arc#horror-and-final-act/heroic-confidence
+    role: reinforce
+    status: proposed
+    alignment: planned
+    note: Deepen affection for the person behind the mastery. His fictional history runs in the opposite order.
+- order: 3
   title: Withdrawal to Safety
   status: proposed
   plan_id: act3-withdrawal-to-safety
@@ -34,7 +51,7 @@ scenes:
     role: texture
     status: proposed
     alignment: planned
-- order: 3
+- order: 4
   title: First Refuge
   status: proposed
   plan_id: act3-first-refuge
@@ -61,7 +78,7 @@ scenes:
     role: reinforce
     status: proposed
     alignment: planned
-- order: 4
+- order: 5
   title: Waterfall grotto — continued recovery
   status: proposed
   plan_id: act2-after-the-panther
@@ -75,17 +92,17 @@ scenes:
     role: delta
     status: proposed
     alignment: planned
-- order: 5
+- order: 6
   title: First visit to Verdant Hollow
   status: proposed
   plan_id: first-verdant-hollow
   note: Provisional placement. The waterfall grotto is separate from Yigoryl's sanctuary. Leave the first visit's contribution open. The staff comes only at the ending.
-- order: 6
+- order: 7
   title: Timberfall
   status: maybe
   plan_id: timberfall
   note: Candidate only. Test the outer Elderwood route toward the Ashen Peaks and whether Timberfall's trade with Stonehollow or an Accord connection advances an existing thread. Omit without a clear contribution. No unrelated crisis.
-- order: 7
+- order: 8
   title: Converging investigations
   status: proposed
   plan_id: act3-meeting
@@ -96,14 +113,3 @@ scenes:
     status: proposed
     alignment: planned
     note: Provisional association only. Convergence on the journey or at the Sanctum remains possible.
-- order: 8
-  title: The Man Behind the Legend
-  status: proposed
-  plan_id: act3-before-the-fall
-  note: After the Rift in reading order, earlier in life. Show Aldemar's intelligence, curiosity, generosity and humor through his friendship with a playful, fully engaged Sylvan. Let affection grow under the shadow of what readers have seen. Giant encounter optional. Reserve the sprig memory for 310.
-  journey_tags:
-  - milestone_ref: domain/anvernish/book1/spine/aldemar-arc#horror-and-final-act/heroic-confidence
-    role: reinforce
-    status: proposed
-    alignment: planned
-    note: Deepen affection for the person behind the mastery. His fictional history runs in the opposite order.

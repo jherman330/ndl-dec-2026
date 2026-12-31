@@ -8,4 +8,6 @@ world_truth: Nhaleth came through and captured Aldemar. His physical presence an
 events:
 - scene_id: domain/anvernish/book1/scenes/109-the-rift
   state: introduced
+- scene_id: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+  state: reinforced
 ---
