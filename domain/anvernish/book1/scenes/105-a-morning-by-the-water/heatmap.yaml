@@ -1,0 +1,80 @@
+id: domain/anvernish/book1/heatmaps/105-a-morning-by-the-water
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 3
+    rationale: Linger over breakfast and let successive casts invite closer attention. Continue into the shop without a break.
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: action_intensity
+    value: 1
+    rationale: The physical motion belongs to the ordinary work of casting a net.
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 0
+    rationale: The puzzle is a pleasure with no pressure to solve it.
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 3
+    rationale: Familiar warmth gives way to absorbed delight.
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: character_development
+    value: 0
+    rationale: Kaelin is enjoying a familiar ability he already possesses.
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: character_revelation
+    value: 7
+    rationale: His breakfast ritual and the way he forgets it reveal what he chooses to do with time to himself.
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: worldbuilding
+    value: 6
+    rationale: An ordinary trade on the Silverrun shows how practiced weaving fits into daily work.
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: mystery_and_intrigue
+    value: 3
+    rationale: A crossing he cannot follow leaves a small question open.
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: stakes
+    value: 0
+    rationale: The fisherman needs no help and Kaelin risks nothing by watching.
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 3
+    rationale: The baker’s teasing and the forgotten bite keep the morning light.
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: narrative_progression
+    value: 2
+    rationale: The morning carries Kaelin toward his appointment while establishing how he observes a working.
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 7
+    rationale: A familiar net opens onto a much larger pattern without losing its physical detail.
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: intimacy
+    value: 2
+    rationale: The easy exchange with Agnes suggests the comfort of being known.
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: discovery
+    value: 8
+    rationale: Readers share the deliberate shift from ordinary vision to threads and distinguish seeing a pattern from understanding or controlling it.
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+objective_metrics:
+  beat_count: 5

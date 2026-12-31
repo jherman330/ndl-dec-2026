@@ -1,0 +1,31 @@
+id: domain/anvernish/book1/beats/105-a-morning-by-the-water
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+status: draft
+beats:
+  - id: domain/anvernish/book1/beats/105-a-morning-by-the-water#1
+    order: 1
+    beat_type: setup
+    action: >-
+      The morning after the patrol returns, Kaelin calls at the Golden Crust. Agnes Butterfield knows his preference for honey cakes. They enjoy a little familiar teasing as he buys his breakfast.
+  - id: domain/anvernish/book1/beats/105-a-morning-by-the-water#2
+    order: 2
+    beat_type: arrival
+    action: >-
+      Kaelin settles comfortably above the Silverrun in Riverward. He eats while the fisheries stir around him. He watches the fishermen gather the weighted edges of their nets and cast, the wet twine opening wide over the water.
+  - id: domain/anvernish/book1/beats/105-a-morning-by-the-water#3
+    order: 3
+    beat_type: recognition
+    action: >-
+      One net travels farther than the easy motion of the fisherman's arm seems to warrant. Kaelin has seen this trick before. For the pleasure of seeing how the man does it, he stays to watch the next cast.
+  - id: domain/anvernish/book1/beats/105-a-morning-by-the-water#4
+    order: 4
+    beat_type: reveal
+    action: >-
+      Kaelin deliberately shifts his attention into weave-sight. The knots and droplets remain clear. Among the strands of twine he finds fine bright lines that continue past the knots, through the boat and into the river. Against those naturally occurring threads he picks out the arrangement the fisherman draws together. A small impulse of Power helps carry the net as the man releases it.
+  - id: domain/anvernish/book1/beats/105-a-morning-by-the-water#5
+    order: 5
+    beat_type: departure
+    action: >-
+      Kaelin can follow the timing of the release. Where the threads double back across one another he loses the pattern, though he can see the individual crossings clearly. Even the part he follows is beyond his ability to reproduce with that control. He happily watches another cast, leaving the working entirely to the fisherman. He notices the unfinished honey cake still in his hand. His morning takes him on to the cleaner's shop.

@@ -4,6 +4,7 @@ work: domain/anvernish/book1/work
 status: draft
 origin: authored
 order: 104
+beats_id: domain/anvernish/book1/beats/105-a-morning-by-the-water
 act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
 pov: Kaelin
@@ -43,7 +44,7 @@ cast:
   appearing:
     - name: Kaelin
       id: domain/anvernish/world/bios/kaelin
-    - name: Baker
+    - name: Agnes Butterfield
       familiarity: personal
     - name: Fishermen
   impacting: []
