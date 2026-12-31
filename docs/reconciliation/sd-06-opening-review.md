@@ -31,4 +31,4 @@ Each row applies to the scene card and existing beats. Preserve the current page
 
 The road rescue already distributes the work. Keep equipment routine on arrival. Rapid healing before the Panther remains meaningful. The spine, acts, story review and relevant cards now distinguish recognition, perception and intervention. The baseline also reaches the biography, magic system, journey and strength question. No historical page approval transfers to this plan.
 
-**SD-05 follow-up.** Keep 140 → 145 → 150 together. Test the Rift before the road against the density of earlier switches in the [opening review](sd-05-historical-interludes.md).
+**SD-05 follow-up.** Keep 140 → 145 → 150 together. Test the Rift after the gift and before the tavern against the density of earlier switches in the [opening review](sd-05-historical-interludes.md).

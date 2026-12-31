@@ -3,7 +3,7 @@ type: scene
 work: domain/anvernish/book1/work
 status: draft
 origin: authored
-order: 105
+order: 104
 act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
 pov: Kaelin
@@ -30,10 +30,7 @@ reader_withhold:
   - Any suggestion that Kaelin can already alter another person's active weave, copy it by looking or reliably command the dimensions he sees.
   - His later multi-weaver identification, future Power development and the Panther intervention.
   - The Stonehollow assignment and the identity of the fourth soldier.
-transition: >-
-  Follow Kimmi's return with a change of viewpoint and pace in Highmere.
-  The training yard later demonstrates combat Time before
-  the tavern assignment. No continuous handoff or exact interval is required.
+transition: Stay with Kaelin into the commission. Follow the pleasure of observing into a practical problem.
 author_requirements:
   - Give the reader a concrete sense of something Kaelin likes and a choice he makes for himself. Familiarity with the baker may emerge naturally.
   - Let the reader experience the same work first through ordinary senses and then through Kaelin's conscious opening of weave-sight. Make the change perceptible without a lesson on magic.

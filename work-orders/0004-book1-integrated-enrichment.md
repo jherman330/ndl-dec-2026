@@ -289,7 +289,7 @@ The journey from Elderwood to the Ashen Peaks can cover real distance with selec
 
 [Decision 0048](../docs/decisions/0048-kimmi-initial-strength.md) records the separate author decision superseding the pre-awakening strength comparisons. R07 author review remains required for the cow in 100 and the trough in 145. Include dependent cards, observations and references such as the road card in 140. Do not reinterpret historical approvals or use unreviewed demonstrations to raise the new baseline. Childhood athleticism, accelerated healing, resilience and the later Vitality progression remain.
 
-**Opening outcomes approved.** [Diagnostic composition review next](#comprehensive-narrative-development). Keep individual enrichment and scene execution paused.
+**Opening composition integrated.** [Review the active cards next](#comprehensive-narrative-development). Keep individual enrichment and scene execution paused.
 
 ### SD-06 · Opening narrative and protagonist establishment — resolved at planning level
 
@@ -332,7 +332,8 @@ Use [integrate-literary-idea](../.cursor/skills/integrate-literary-idea/SKILL.md
 During this review, pause discretionary enrichment. Capture new ideas in the [register](../docs/reconciliation/literary-ideas.md) for later discussion. Address problems that materially affect the review as they arise. Recount the live plans and journeys when needed.
 
 - [x] [Working structure and production scope](../domain/anvernish/raw/decisions.md#opening-structure-and-first-manuscript-milestone). Act I ends at 150. Act II runs from 160 through 190. Act III continues immediately.
-- [x] [Cumulative reader exit criteria](../domain/anvernish/book1/spine/narrative-design-brief.md#opening-reader-exit-criteria) approved at all three stops. Review candidate placements and composition with the author before altering the plan.
+- [x] [Reader outcomes](../domain/anvernish/book1/spine/narrative-design-brief.md#opening-reader-exit-criteria) and [COMP-01–10](../domain/anvernish/raw/decisions.md#comp-01-through-comp-10--opening-composition) integrated. The two deferred memories stay outside the reading sequence.
+- [ ] Review five cards at a time in act order, starting with 000, 100, 105, 106-the-commission and 106-veiled-accord-inspection. Then 107–120, 130–150, 160–182 and 185–210. Review proposed viewpoints, milestones and space before execution. The commission and inspection share prefix 106. Use full IDs and act order. Scope for the historical Rift remains unset pending an appropriate historical baseline. Keep existing 180 prose and beats intact pending review of the split. Do not count them twice.
 
 The first manuscript milestone covers I, II and the opening of III through Kimmi’s survival, the contrast in recovery, Sylvan’s astonishment and acknowledgment of Brenna’s death. Stop before extended experimentation, deeper romantic development and the Sanctum decision. This is a review point within the grotto material. No scene break required.
 

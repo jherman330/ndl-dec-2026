@@ -1,0 +1,61 @@
+id: domain/anvernish/book1/scenes/200-the-broken-working
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 200
+act_id: domain/anvernish/book1/spine/act-3
+temporal_scope: book-present
+pov: Sylvan
+summary: Continue the scream in the clearing as Sylvan confronts the consequences of a stranger changing her working.
+literary_intent: Let an accomplished master’s uncertainty convey the magnitude of the intervention while both wounded people still need care.
+reader_learning:
+- She intended mercy. Something extraordinary occurred despite her precision. The onlookers cannot see what she sees.
+reader_wonder:
+- question_id: domain/anvernish/book1/questions/what-has-kaelin-changed
+  text: What has Kaelin changed in Kimmi?
+  state: introduced
+reader_withhold:
+- Mechanism, source of the excess, repeatability, multi-weaver diagnosis and Sylvan’s full history.
+author_requirements:
+- No intervening recap or jump to shelter. She already closed the breach. Account for Kaelin’s abdominal wounds as well as exhaustion. Let practical care begin earning cooperation.
+transition: Stay with the same survivors as they confront the need to move.
+cast:
+  appearing:
+  - name: Sylvan
+    id: domain/anvernish/world/bios/sylvan
+  - name: Kimmi
+    id: domain/anvernish/world/bios/kimmi
+    familiarity: stranger
+    name_known: false
+  - name: Kaelin
+    id: domain/anvernish/world/bios/kaelin
+    familiarity: stranger
+    name_known: false
+  - name: Garrick
+    id: domain/anvernish/world/bios/garrick
+    familiarity: stranger
+    name_known: false
+  - name: Torven
+    id: domain/anvernish/world/bios/torven
+    familiarity: stranger
+    name_known: false
+  impacting:
+  - name: Brenna
+    id: domain/anvernish/world/bios/brenna
+dependencies:
+  characters:
+  - domain/anvernish/world/bios/sylvan
+  - domain/anvernish/world/bios/kimmi
+  - domain/anvernish/world/bios/kaelin
+  - domain/anvernish/world/bios/garrick
+  - domain/anvernish/world/bios/torven
+  - domain/anvernish/world/bios/brenna
+  locations:
+  - elderwood
+  factions:
+  - the-watch
+  entities: []
+  artifacts:
+  - domain/anvernish/world/elderwood
+  - domain/anvernish/world/magic-system

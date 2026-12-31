@@ -1,0 +1,40 @@
+id: domain/anvernish/book1/scenes/109-the-rift
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 109
+act_id: domain/anvernish/book1/spine/act-1
+pov: Aldemar
+summary: Centuries before the Watch assignment, Aldemar opens a rift during an experiment.
+literary_intent: Turn the pleasure of Kaelin’s curiosity into wonder and apprehension at the reach of a master.
+reader_learning:
+- Aldemar already coordinates dimensions with extraordinary precision. Even he is horrified by what reaches through.
+reader_wonder:
+- question_id: domain/anvernish/book1/questions/what-came-through-the-rift
+  text: What reached through, and what became of Aldemar?
+  state: introduced
+reader_withhold:
+- Identity and face of the intruder, the ensuing battle, capture, host relationship, survival, resistance and connection to the lattice.
+author_requirements:
+- Historical viewpoint before captivity. End at the clawed hand and his horror. Leave exact demonstration open. Preserve warmth and friendship for the later return to his earlier life.
+transition: Cut to the present tavern. No character there acquires this knowledge.
+cast:
+  appearing:
+  - name: Aldemar
+    id: domain/anvernish/world/bios/aldemar
+  impacting:
+  - name: Nhaleth
+    id: domain/anvernish/world/bios/monsters/nhaleth
+    familiarity: stranger
+    name_known: false
+dependencies:
+  characters:
+  - domain/anvernish/world/bios/aldemar
+  locations: []
+  factions: []
+  entities:
+  - domain/anvernish/world/bios/monsters/nhaleth
+  artifacts:
+  - domain/anvernish/world/magic-system
+  - domain/anvernish/world/world

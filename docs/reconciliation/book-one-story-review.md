@@ -14,19 +14,19 @@ Time comes easily to him. With other threads he can lose half an afternoon to an
 
 He calls on a professional cleaner who has been working on an expensive commission for him. He spots something in the binding that she can put to use. She knows why his first suggestion would cause trouble, and he stays to watch her try a better one.
 
+Elsewhere on the frontier, Nysera has drawn one of the Veiled Accord’s oldest duties. For centuries the order has sent people into this region to look for signs of trouble around the site of an ancient imprisonment. If the old stories are to be believed, the prisoner has had centuries to plan an escape. Nysera has her doubts. She still owes the people who live here a careful inspection.
+
 In the Watch Quarter, Kaelin spars with Brenna and the other soldiers. Among the threads he can see, Time is one he knows how to use. For an instant he knows what is about to happen. He can afford a small, unhurried movement because he begins it so early. His companions have to find openings they can recognize for themselves. Helping one of them improve gives him as much pleasure as getting it right himself. Brenna has a practiced eye of her own, a dry tongue and no hesitation about putting his ideas to the test.
 
 Later Brenna sees Kaelin give Kimmi a small brooch. He leans in to whisper something she can’t hear. Kimmi beams. “Really?” With a squeal she jumps into his arms and he catches her, laughing. Brenna is left to wonder what he told her.
 
-At the tavern, Brenna and Kimmi have the easy familiarity of people used to working together. By evening a messenger has brought the Watch worrying, incomplete reports from Stonehollow. Ordered to take four, Kimmi names Brenna and picks the two soldiers at the dice. She trusts Brenna's judgment in the field. That still leaves one. Kaelin is already waiting by the horses. She counted him without looking.
+Centuries earlier, Aldemar follows the same impulse that keeps Kaelin watching the fishermen at work. He wants to know how much more the threads can do. Whole dimensions cooperate in his hands. His experiment opens a rift. A clawed hand reaches through. We leave him at the instant of his horror.
 
-Elsewhere on the frontier, Nysera has drawn one of the Veiled Accord’s oldest duties. For centuries the order has sent people into this region to look for signs of trouble around the site of an ancient imprisonment. If the old stories are to be believed, the prisoner has had centuries to plan an escape. Nysera has her doubts. She still owes the people who live here a careful inspection.
+At the tavern, Brenna and Kimmi have the easy familiarity of people used to working together. By evening a messenger has brought the Watch worrying, incomplete reports from Stonehollow. Ordered to take four, Kimmi names Brenna and picks the two soldiers at the dice. She trusts Brenna's judgment in the field. That still leaves one. Kaelin is already waiting by the horses. She counted him without looking.
 
 The story goes back to the schoolhouse where a Varkesh attack took both their families. Kaelin was twelve and Kimmi eight when the threads first came into focus unbidden and he saved her.
 
 Elsewhere, something immense tests a lattice. New strands replace broken ones. The spent strands keep accumulating.
-
-Centuries earlier, Aldemar follows the same impulse that keeps Kaelin watching the fishermen at work. He wants to know how much more the threads can do. Whole dimensions cooperate in his hands. His experiment opens a rift. A clawed hand reaches through. We leave him at the instant of his horror.
 
 The Watch rides on, knowing nothing of the lattice. Kaelin cuts around a bruise on the last apple and shares it with Kimmi. A memory of a warm evening with friends lets us see how long she has wanted something she has scarcely admitted to herself.
 
@@ -36,11 +36,13 @@ Back on the road, Kaelin turns the apple to find a strip of red neither has bitt
 
 At Stonehollow the assignment becomes a rescue. Renn and the children are in danger inside the mine. Kaelin can pick out threads in stone and see a pattern inside Kimmi lending her strength as she gets a loaded cart moving. How it works escapes him. Brenna helps Renn out, then turns her spear on the crawler. Kaelin has enough concentration left to look ahead or to watch her spear. He chooses the spear. Their timing gets them through. Kimmi comes out dripping with crawler gore.
 
-On Nysera’s rounds, stretches of country seem quieter than they should. Animals move. Feeding grounds change. What matters to her is whether those ordinary explanations still hold when she considers where the animals have gone. A quiet patch of woodland is easy to explain. A pattern of abandoned territories is harder.
-
 The survivors have time to feel the cost. Kimmi works with local defenders to secure the damaged gate and organize relief. She can stop to reassure a frightened young soldier and turn straight back to giving orders. When a grateful parent asks if it’s over, she has no easy answer.
 
 Once the wounded are cared for and her thigh is bandaged, Kimmi activates the brooch. The gore goes with the dust and grime. Her trousers are still torn, the dressing still in place. Now Brenna understands that hug, and Kaelin gets to see Kimmi enjoy his gift.
+
+On Nysera’s rounds, stretches of country seem quieter than they should. Animals move. Feeding grounds change. What matters to her is whether those ordinary explanations still hold when she considers where the animals have gone. A quiet patch of woodland is easy to explain. A pattern of abandoned territories is harder.
+
+Nysera has enough evidence to extend her inspection. She still cannot say what is driving the displacement. For the first time, she has to take seriously the possibility that the old warning was justified.
 
 The mine may simply have crossed into a creature’s territory. But animals keep fleeing toward Stonehollow along an approach where prospectors have suspended work. An experienced hunter felt something moving unseen there. Kimmi weighs what it will cost to ask her soldiers to go. With local protection and a request for support arranged, she gives them the night to recover. Later she finds Kaelin taking a moment alone and lets him have it.
 
@@ -50,9 +52,9 @@ Morning brings Kimmi an unexpected delight. The wounds Brenna dressed have alrea
 
 ## III · The Ancient World
 
-Kimmi has survived. Brenna is gone. Sylvan meant to end Kimmi’s suffering. Kaelin reached into the weave she was already working and saved her. Even Sylvan cannot readily explain what he did.
+Sylvan has closed the breach. She meant to end Kimmi’s suffering, and a wounded stranger changed her working in a way she cannot readily explain. Now two people need her care.
 
-Sylvan leads the survivors to a secluded waterfall grotto in Elderwood. As the danger recedes, they have to face Brenna’s death. Kimmi heals with astonishing speed. Kaelin needs far longer to recover from the effort of saving her.
+Garrick and Torven have to decide whether to trust her. They must get their companions to safety, see to Brenna and make sure word reaches the Watch. Sylvan leads them to a secluded waterfall grotto in Elderwood. Kimmi survives. Even the speed with which her thigh healed overnight scarcely prepares her for this recovery. Kaelin needs much longer. Brenna is gone.
 
 As his strength returns, the two begin to speak more openly about what they mean to each other. Their familiar humor has a place here alongside their grief for Brenna.
 
@@ -63,8 +65,6 @@ Sylvan continues her investigation during some of her absences. Each time she re
 Kaelin wants to understand how he saved Kimmi. Kimmi wants to understand what is happening inside her own body. Sylvan wants answers too, and she has begun to care what becomes of them. She decides to take them to the Sanctum of Embers, where generations of weavers went to learn.
 
 Deeper in Elderwood lies Verdant Hollow, home to Yigoryl. The first visit to this ancient sanctuary still has a place in their journey. Where it falls and what it contributes remain open.
-
-Nysera has enough evidence to extend her inspection. She still cannot say what is driving the displacement. For the first time, she has to take seriously the possibility that the old warning was justified.
 
 Following that inquiry brings her into contact with Kaelin and Kimmi. Now she has a second concern. She has seen enough to suspect what Kaelin might be capable of. The Accord has good historical reasons to fear a multi-weaver’s reach. Nysera needs to know what this particular man does with it.
 
@@ -136,4 +136,4 @@ The world shudders. Yigoryl reacts. With sorrow for the burden Kimmi must bear, 
 
 **SD-03 and SD-04 resolved at spine level.** A brief crossing can represent considerable time. Timberfall and any individual encounter must earn space. Let the Sanctum become a home for a while. Give pleasure and intimacy time to last before the reader sees fresh cause for dread. The Alpine Lion episode and other examples remain possibilities.
 
-**Opening structure approved.** [Working boundaries and milestone](sd-05-historical-interludes.md). Keep the apple return continuous. Test the Rift and lattice switches. The sight of the Sanctum and departure remain trial cuts.
+**COMP-01–10 integrated.** Follow the act rows for order. The first manuscript review stops at initial stabilization in 210. The sight of the Sanctum and departure remain trial cuts.

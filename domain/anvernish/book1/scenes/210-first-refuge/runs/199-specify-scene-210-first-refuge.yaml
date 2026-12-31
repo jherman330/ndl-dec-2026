@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/runs/199-specify-scene-210-first-refuge
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/210-first-refuge
+status: completed
+inputs:
+- domain/anvernish/book1/spine
+- domain/anvernish/book1/spine/act-3
+outputs:
+- domain/anvernish/book1/scenes/210-first-refuge
+prompt: COMP planning only. Draft card for cumulative reader outcomes. No beats, heatmap or prose.
+next_action: Review the card and its journey contributions with the author in sequence.

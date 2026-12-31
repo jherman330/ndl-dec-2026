@@ -7,6 +7,7 @@ order: 120
 act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
 
+pov: Kimmi
 literary_intent: >
   Reveal the established partnership between Kimmi and Kaelin
   through their actions, familiarity and effortless coordination.
@@ -111,3 +112,5 @@ dependencies:
     - watch
   entities: []
   artifacts: []
+author_requirements:
+- Preserve the shoulder-to-shoulder handoff to Childhood.

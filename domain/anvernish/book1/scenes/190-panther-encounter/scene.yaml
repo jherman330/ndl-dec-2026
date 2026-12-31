@@ -6,8 +6,9 @@ origin: authored
 order: 190
 act_id: domain/anvernish/book1/spine/act-2
 temporal_scope: book-present
+pov: Kimmi and Kaelin
 literary_intent: >-
-  End Act One with a devastating reversal: experienced soldiers and extraordinary protagonists fight competently yet discover they are catastrophically outmatched. The reader should feel renewed confidence give way to dread, shock, desperation and grief, then awe and fear at an uncontrolled magical intervention. Physical victory must feel like defeat. After combat, allow Kimmi's quiet recognition of Kaelin's feelings to carry the emotional climax. Sylvan's imposing arrival initially feels like a second threat, then reverses into apparent aid and finally astonishment at Kaelin's actions.
+  End Act II with a devastating reversal: experienced soldiers and extraordinary protagonists fight competently yet discover they are catastrophically outmatched. The reader should feel renewed confidence give way to dread, shock, desperation and grief, then awe and fear at an uncontrolled magical intervention. Physical victory must feel like defeat. After combat, allow Kimmi's quiet recognition of Kaelin's feelings to carry the emotional climax. Sylvan's imposing arrival initially feels like a second threat, then reverses into apparent aid and finally astonishment at Kaelin's actions.
 
   The reader should be able to visualize the battle as though watching a well-directed movie. The panther must feel unmistakably feline: explosive acceleration, extraordinary speed relative to its mass, hindquarter drive, claws used for traction and attack, and quiet movement that contradicts its size. Keep the woodland pocket, roots, fallen timber, depression, brush, canopy, and soldier positions intelligible. Target cinematic tactical clarity rather than exhaustive blow-by-blow choreography. Expand decisive exchanges and tactical reversals. Compress routine movement. Connecting attacks and positions may be reinvented. Required outcomes, deaths, injuries, equipment losses, and the emotional and magical aftermath stay.
 reader_learning:
@@ -17,10 +18,13 @@ reader_learning:
   - In desperation Kaelin has interfered with Sylvan's active weave. Whether he could do it again remains unknown.
   - The panther is a giant but natural feline predator whose speed, climb, and canopy attack can overwhelm competent soldiers.
 reader_wonder:
-  - Will Kimmi survive the uncontrolled influx of Vitality?
-  - Will Kaelin survive his injuries?
-  - Who is the towering stranger, and what has Kaelin done to her weave?
-  - Why is a normally patient predator attacking an organized patrol?
+- Will Kimmi survive the uncontrolled influx of Vitality?
+- Will Kaelin survive his injuries?
+- Who is the towering stranger, and what has Kaelin done to her weave?
+- Why is a normally patient predator attacking an organized patrol?
+- question_id: domain/anvernish/book1/questions/will-the-patrol-return
+  text: Will the five return safely from the prospect route?
+  state: resolved
 reader_withhold:
   - Confirmation of either protagonist's survival and the consequences of the intervention.
   - The full nature of Sylvan and her magic; the cause of the ecological disturbance.
@@ -28,26 +32,26 @@ reader_withhold:
 beats_id: domain/anvernish/book1/beats/190-panther-encounter
 summary: >-
   After overnight recovery the five Watch soldiers investigate the Elderwood. An unusually large but natural giant panther ambushes them. Brenna dies, Kimmi is mortally wounded, and Kaelin suffers severe abdominal lacerations. The survivors kill the animal. Sylvan arrives intending to ease Kimmi's passage by returning her fading essence to nature. Kaelin desperately opens the Vitality component of Sylvan's weave, causing an uncontrolled influx into Kimmi until Sylvan closes it. Kaelin collapses unconscious; Kimmi rises and screams. Author truth is that Kimmi survives and her Vitality awakens, but the page must not confirm either outcome.
-transition: >-
-  Cut on Kaelin unconscious and Kimmi screaming, with the immediate magical crisis unresolved to the reader. No recovery, explanation or reassurance before Act Two.
+transition: End Act II on unconscious Kaelin and Kimmi’s continuing scream. No reassurance. Act III resumes immediately through Sylvan in 200.
 author_requirements:
-  - Make the destination and limits clear before departure. Keep the trained five together after checking readiness. Local defenders remain in Stonehollow. The trail gives direction without requiring a guide. Preserve uncertainty about the danger.
-  - The Panther interrupts the reconnaissance en route. They neither reach the prospect nor pursue an identified animal. Keep travel concise.
-  - Establish local battlefield geometry through the approach. A roughly oval pocket of open woodland, about 25–35 paces across, lies along a narrow game trail. Massive trunks and exposed roots interrupt the open ground; a fallen trunk borders one side, a shallow wooded depression borders the opposite side, and dense brush closes the approaches. One particularly large climbable tree at the edge has overlapping branches and foliage around thirty feet above ground that conceal the panther. These are local staging features, not new named geography.
-  - Keep a consistent spatial model of the patrol, animal, weapons, cover and casualties. Use the open pocket for spear teamwork, roots and trunks for movement and obstruction, and canopy for the vertical reversal. Establish important features before their payoff. Exact positions and choreography are delegated; do not narrate a map or use every feature mechanically.
-  - Show Kaelin's Time-assisted anticipation rather than supernatural physical speed. His initial evasion mitigates the attack but cannot prevent impact. Kimmi's shield loss and numb arm establish her limits. Do not give either new combat powers. Timing and angle let Kimmi deflect the attack for an instant. She cannot overpower the animal.
-  - Preserve equipment and injury continuity from the approved aftermath and reconciled state; do not silently restore broken or discarded weapons. Kaelin is refreshed enough for duty and Kimmi's wounds have healed remarkably quickly.
-  - Brenna dies permanently. Garrick and Torven survive this encounter. Kaelin remains conscious until after opening Sylvan's weave; severe abdominal lacerations and exertion contribute to his collapse.
-  - Kaelin intervenes in an existing working. Keep the mechanics unexplained and reserve his first successful combination of dimensions for the Sanctum.
-  - 'Preferred emotional prose, if naturally integrated: "For once, she wasn''t wondering whether he cared for her the way she cared for him." Do not turn this recognition into a declaration or relationship resolution.'
-  - 'Sylvan is towering, composed and initially intimidating; survivors fear another threat. Her intent is compassionate acceptance of imminent death, not a healing attempt or hostile killing. Preferred dialogue, adaptable to voice: "Let go, little one. It is your time."'
-  - Render the intricate ordered Nature weave through Kaelin's weave-sight. His manipulation is clumsy, wild and desperate, not elegant or mastered. He forces open its Vitality component and the flow into Kimmi becomes uncontrolled until Sylvan closes it. Do not establish independent Vitality weaving by Kaelin or a repeatable technique. Let the reader recognize the familiar act of seeing before the shock of intervention. No new tutorial.
-  - Kimmi's body lifts under the influx and she screams, profoundly unlike her usual response to pain. End without explaining the effect or confirming recovery.
-  - "Make the panther unmistakably feline: explosive acceleration from stillness, speed out of proportion to its mass, hindquarter drive, claws for traction and attack, jaws and forelimbs in credible predatory attacks, and quiet movement despite enormous size. Size should amplify danger without making the animal cumbersome."
-  - At an appropriate point, the panther rapidly climbs approximately thirty feet into the canopy of the established massive tree, disappears from the soldiers' view, and later descends suddenly. Exploit the silence and uncertainty of that concealment. The precise choreography leading to Kimmi's catastrophic injury is flexible.
-  - Soldiers remain competent. The panther overcomes reasonable tactics through physical capability, not soldier incompetence. Brenna's death must be physically comprehensible. Connecting choreography is flexible. Do not treat existing attack sequences as required merely because they exist.
-  - Preserve the atmosphere before the encounter and the emotional and magical passages after the panther dies. Do not gratuitously rewrite those passages.
-  - "Do not introduce new magical capabilities. Kaelin's Time remains brief foreknowledge, not supernatural speed. Knowing an attack is coming does not guarantee his body can answer in time."
+- Make the destination and limits clear before departure. Keep the trained five together after checking readiness. Local defenders remain in Stonehollow. The trail gives direction without requiring a guide. Preserve uncertainty about the danger.
+- The Panther interrupts the reconnaissance en route. They neither reach the prospect nor pursue an identified animal. Keep travel concise.
+- Establish local battlefield geometry through the approach. A roughly oval pocket of open woodland, about 25–35 paces across, lies along a narrow game trail. Massive trunks and exposed roots interrupt the open ground; a fallen trunk borders one side, a shallow wooded depression borders the opposite side, and dense brush closes the approaches. One particularly large climbable tree at the edge has overlapping branches and foliage around thirty feet above ground that conceal the panther. These are local staging features, not new named geography.
+- Keep a consistent spatial model of the patrol, animal, weapons, cover and casualties. Use the open pocket for spear teamwork, roots and trunks for movement and obstruction, and canopy for the vertical reversal. Establish important features before their payoff. Exact positions and choreography are delegated; do not narrate a map or use every feature mechanically.
+- Show Kaelin's Time-assisted anticipation rather than supernatural physical speed. His initial evasion mitigates the attack but cannot prevent impact. Kimmi's shield loss and numb arm establish her limits. Do not give either new combat powers. Timing and angle let Kimmi deflect the attack for an instant. She cannot overpower the animal.
+- Preserve equipment and injury continuity from the approved aftermath and reconciled state; do not silently restore broken or discarded weapons. Kaelin is refreshed enough for duty and Kimmi's wounds have healed remarkably quickly.
+- Brenna dies permanently. Garrick and Torven survive this encounter. Kaelin remains conscious until after opening Sylvan's weave; severe abdominal lacerations and exertion contribute to his collapse.
+- Kaelin intervenes in an existing working. Keep the mechanics unexplained and reserve his first successful combination of dimensions for the Sanctum.
+- 'Preferred emotional prose, if naturally integrated: "For once, she wasn''t wondering whether he cared for her the way she cared for him." Do not turn this recognition into a declaration or relationship resolution.'
+- 'Sylvan is towering, composed and initially intimidating; survivors fear another threat. Her intent is compassionate acceptance of imminent death, not a healing attempt or hostile killing. Preferred dialogue, adaptable to voice: "Let go, little one. It is your time."'
+- Render the intricate ordered Nature weave through Kaelin's weave-sight. His manipulation is clumsy, wild and desperate, not elegant or mastered. He forces open its Vitality component and the flow into Kimmi becomes uncontrolled until Sylvan closes it. Do not establish independent Vitality weaving by Kaelin or a repeatable technique. Let the reader recognize the familiar act of seeing before the shock of intervention. No new tutorial.
+- Kimmi's body lifts under the influx and she screams, profoundly unlike her usual response to pain. End without explaining the effect or confirming recovery.
+- 'Make the panther unmistakably feline: explosive acceleration from stillness, speed out of proportion to its mass, hindquarter drive, claws for traction and attack, jaws and forelimbs in credible predatory attacks, and quiet movement despite enormous size. Size should amplify danger without making the animal cumbersome.'
+- At an appropriate point, the panther rapidly climbs approximately thirty feet into the canopy of the established massive tree, disappears from the soldiers' view, and later descends suddenly. Exploit the silence and uncertainty of that concealment. The precise choreography leading to Kimmi's catastrophic injury is flexible.
+- Soldiers remain competent. The panther overcomes reasonable tactics through physical capability, not soldier incompetence. Brenna's death must be physically comprehensible. Connecting choreography is flexible. Do not treat existing attack sequences as required merely because they exist.
+- Preserve the atmosphere before the encounter and the emotional and magical passages after the panther dies. Do not gratuitously rewrite those passages.
+- Do not introduce new magical capabilities. Kaelin's Time remains brief foreknowledge, not supernatural speed. Knowing an attack is coming does not guarantee his body can answer in time.
+- Keep the patrol within the agreed reconnaissance limits. Distinguish a troubling observation from a reason to turn back. Retain the timed deflection and the irreversible loss.
 cast:
   appearing:
     - name: Kimmi

@@ -6,6 +6,7 @@ origin: authored
 order: 145
 act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: youth
+pov: Kimmi
 literary_intent: >
   Show the happy lives Kimmi and Kaelin built after their shared loss.
   Two years before the book-present, Kimmi is eighteen and Kaelin twenty-two.
@@ -56,3 +57,5 @@ dependencies:
   factions: []
   entities: []
   artifacts: []
+author_requirements:
+- Compress around the friends, humor, attraction and private hesitation. Retain the toast’s warmth without the trough feat. Return directly to the apple.

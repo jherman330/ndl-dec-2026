@@ -13,6 +13,7 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/000-cold-open
   plan_id: act1-cold-open
+  note: Provisional space ~900 words.
 - order: 2
   title: Ordinary life
   status: written
@@ -23,15 +24,28 @@ scenes:
     role: reinforce
     status: proposed
     alignment: existing
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#vitality/adolescent-strength
+    role: reinforce
+    status: proposed
+    alignment: planned
+  note: Provisional space ~1200 words.
 - order: 3
   title: A Morning by the Water
   status: proposed
   scene_id: domain/anvernish/book1/scenes/105-a-morning-by-the-water
   plan_id: act1-morning-by-the-water
-  note: Kaelin's independent introduction. The training grounds follow, with room between them. Later glimpses of weave-sight can arise briefly in other scenes. Across the opening let the reader encounter a modest success outside Time and understand how little Kaelin makes of it. Riverward is one option. Keep his experiments private from the public.
+  note: Kaelin's independent introduction. Carry the morning directly into the commission. Later glimpses of weave-sight can arise briefly in other scenes. Across the opening let the reader encounter a modest success outside Time and understand how little Kaelin makes of it. Riverward is one option. Keep his experiments private from the public. Provisional space ~950 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/deliberate-weave-sight
     role: reinforce
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#recognizing-multi-weaving/unusual-gifts
+    role: delta
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#multi-weaver-identity/inherited-beliefs
+    role: texture
     status: proposed
     alignment: planned
 - order: 4
@@ -39,36 +53,90 @@ scenes:
   status: proposed
   scene_id: domain/anvernish/book1/scenes/106-the-commission
   plan_id: act1-commission
-  note: Kaelin returns to help a professional cleaner solve a problem by observation. Keep the purpose of the costly work private.
+  note: Kaelin returns to help a professional cleaner solve a problem by observation. Keep the purpose of the costly work private. Provisional space ~650 words.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/deliberate-weave-sight
+    role: reinforce
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/compartmentalized-attraction
+    role: texture
+    status: proposed
+    alignment: planned
 - order: 5
+  title: The Accord Inspection
+  status: proposed
+  plan_id: act1-nysera-inspection
+  scene_id: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+  note: Introduce Nysera through professional judgment and skepticism. Her first objective concerns the region, never the pair. Provisional space ~900 words.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/nysera-arc#duty-and-independent-judgment/loyal-accord-agent
+    role: delta
+    status: proposed
+    alignment: planned
+- order: 6
   title: The Training Grounds
   status: proposed
   scene_id: domain/anvernish/book1/scenes/107-the-training-grounds
   plan_id: act1-training-grounds
-  note: Ordinary practice among peers. Show Kaelin's practiced combat Time and investment in others' progress. Brenna influences the exercise through her own expertise. Exact adjacency remains open. A brief shift from perception to his own practiced Time can distinguish what he sees from what he does.
+  note: Follow the inspection with Kaelin’s practiced Time and Brenna’s independent judgment. Hand the experience to Brenna for the gift. Provisional space ~1250 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/practiced-combat-time
     role: reinforce
     status: proposed
     alignment: planned
-- order: 6
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility/chosen-duty
+    role: reinforce
+    status: proposed
+    alignment: planned
+- order: 7
   title: The Gift
   status: proposed
   scene_id: domain/anvernish/book1/scenes/108-the-gift
   plan_id: act1-gift
-  note: Brenna witnesses the brooch, unheard whisper and exuberant hug. Preserve the fourth soldier reveal and wait until mine recovery to demonstrate the gift.
-- order: 7
+  note: Brenna witnesses the brooch, unheard whisper and exuberant hug. Preserve the fourth soldier reveal and wait until mine recovery to demonstrate the gift. Provisional space ~500 words.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#romantic-vulnerability/lives-in-the-moment
+    role: reinforce
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/compartmentalized-attraction
+    role: texture
+    status: proposed
+    alignment: planned
+- order: 8
+  title: The rift
+  status: proposed
+  plan_id: act1-rift
+  note: Move from the gift to historical mastery before the tavern. End on the hand and horror. Withhold the fight, capture and survival. Provisional space ~1000 words.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/aldemar-arc#master-weaver-revelation/full-multi-weaver-mastery
+    role: delta
+    status: proposed
+    alignment: planned
+    note: Readers glimpse what Kaelin might become and what even mastery cannot guarantee.
+  - milestone_ref: domain/anvernish/book1/spine/aldemar-arc#horror-and-final-act/rift-catastrophe
+    role: delta
+    status: proposed
+    alignment: planned
+    note: Only the turn from confidence to horror reaches the page.
+  scene_id: domain/anvernish/book1/scenes/109-the-rift
+- order: 9
   title: The tavern
   status: written
   scene_id: domain/anvernish/book1/scenes/110-tavern
   plan_id: act1-tavern
-  note: Show Brenna and Kimmi at ease together. Let Kimmi's choice draw on professional trust. Preserve the fourth soldier question for outside.
+  note: Show Brenna and Kimmi at ease together. Let Kimmi's choice draw on professional trust. Preserve the fourth soldier question for outside. Provisional space ~1300 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility/chosen-duty
     role: reinforce
     status: proposed
     alignment: existing
-- order: 8
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/confidence-in-heroics
+    role: reinforce
+    status: proposed
+    alignment: planned
+- order: 10
   title: Outside the tavern
   status: written
   scene_id: domain/anvernish/book1/scenes/120-outside-tavern
@@ -78,7 +146,8 @@ scenes:
     role: reinforce
     status: proposed
     alignment: existing
-- order: 9
+  note: Provisional space ~650 words.
+- order: 11
   title: Childhood
   status: written
   scene_id: domain/anvernish/book1/scenes/130-childhood
@@ -100,12 +169,17 @@ scenes:
     role: delta
     status: proposed
     alignment: existing
-- order: 10
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility/protection-becomes-purpose
+    role: delta
+    status: proposed
+    alignment: planned
+  note: Provisional space ~1800 words.
+- order: 12
   title: The failing weave
   status: written
   scene_id: domain/anvernish/book1/scenes/135-failing-weave
   plan_id: act1-failing-weave
-  note: Standalone untitled interlude after childhood and before the road. Only the reader sees an obscured presence testing a lattice in an unnamed cavern. The Watch learns nothing from this cutaway.
+  note: Standalone untitled interlude after childhood and before the road. Only the reader sees an obscured presence testing a lattice in an unnamed cavern. The Watch learns nothing from this cutaway. Provisional space ~435 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/nhaleth-arc#release-and-aberrant-power/pressure-within-prison
     role: delta
@@ -115,50 +189,38 @@ scenes:
     role: delta
     status: proposed
     alignment: existing
-- order: 11
-  title: The rift
-  status: proposed
-  plan_id: act1-rift
-  note: Test late Act I after Kaelin's deliberate sight and Time. Keep the road apple, Youth and return together. Review the adjacent lattice cut. Aldemar's curiosity leads to the clawed hand and his horror. Cut there. Withhold the fight, capture and survival.
-  journey_tags:
-  - milestone_ref: domain/anvernish/book1/spine/aldemar-arc#master-weaver-revelation/full-multi-weaver-mastery
-    role: delta
-    status: proposed
-    alignment: planned
-    note: Readers glimpse what Kaelin might become and what even mastery cannot guarantee.
-  - milestone_ref: domain/anvernish/book1/spine/aldemar-arc#horror-and-final-act/rift-catastrophe
-    role: delta
-    status: proposed
-    alignment: planned
-    note: Only the turn from confidence to horror reaches the page.
-- order: 12
+- order: 13
   title: Still young
   status: maybe
   plan_id: act1-still-young
-  note: Kimmi still young after the childhood attack. Optional separate scene; do not duplicate the youth flashback.
-- order: 13
+  note: Deferred outside the reading sequence. Kimmi still young after the childhood attack. Optional separate scene; do not duplicate the youth flashback.
+- order: 14
   title: Joining the watch
   status: maybe
   plan_id: act1-joining-the-watch
-  note: Kimmi just joining the watch. Whether it is used stays open.
-- order: 14
+  note: Deferred outside the reading sequence. Kimmi just joining the watch. Whether it is used stays open.
+- order: 15
   title: The road to Stonehollow
   status: written
   scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
   plan_id: act1-road-to-stonehollow
-  note: Keep the Watch's banter, the stranded family's needs and the first signs of displacement in front. An optional moment of deliberate sight during the Silverrun crossing can show curiosity about a natural pattern. No diagnosis, new ferry magic or repeated lesson. Protect the apple handoff.
+  note: Keep the Watch's banter, the stranded family's needs and the first signs of displacement in front. An optional moment of deliberate sight during the Silverrun crossing can show curiosity about a natural pattern. No diagnosis, new ferry magic or repeated lesson. Protect the apple handoff. Provisional space ~1400 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/compartmentalized-attraction
     role: texture
     status: accepted
     alignment: existing
     note: Realized as texture on the approved road page. Not a delta.
-- order: 15
+  - milestone_ref: domain/anvernish/book1/spine/nhaleth-arc#reader-and-containment/regional-pattern
+    role: texture
+    status: proposed
+    alignment: planned
+- order: 16
   title: Youth flashback
   status: written
   plan_id: act1-ordinary-life-after
   scene_id: domain/anvernish/book1/scenes/145-youth-flashback
-  note: Two years earlier, Kimmi at eighteen enjoys her friends and tries to catch Kaelin's eye. Keep the teasing and his ambiguous response at twenty-two.
+  note: Two years earlier, Kimmi at eighteen enjoys her friends and tries to catch Kaelin's eye. Keep the teasing and his ambiguous response at twenty-two. Compress around the friendship and emotional risk. Preserve the apple transition. Provisional space ~1400 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#romantic-vulnerability/lives-in-the-moment
     role: delta
@@ -168,12 +230,16 @@ scenes:
     role: texture
     status: proposed
     alignment: planned
-- order: 16
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#romantic-vulnerability/retreats-from-vulnerability
+    role: texture
+    status: proposed
+    alignment: planned
+- order: 17
   title: Stonehollow approach
   status: written
   scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
   plan_id: act1-stonehollow-approach
-  note: Return from the apple and youth memories, then reach Stonehollow quickly. Keep mining-road worldbuilding. Escalate with tangible last-mile evidence. Do not restage fleeing wildlife or a creature encounter; the road already carries that function. Texture only.
+  note: Return from the apple and youth memories, then reach Stonehollow quickly. Keep mining-road worldbuilding. Escalate with tangible last-mile evidence. Do not restage fleeing wildlife or a creature encounter; the road already carries that function. Texture only. Provisional space ~960 words.
   journey_tags:
   - track_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility
     role: texture

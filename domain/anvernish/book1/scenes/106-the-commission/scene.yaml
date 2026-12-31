@@ -3,7 +3,7 @@ type: scene
 work: domain/anvernish/book1/work
 status: draft
 origin: authored
-order: 106
+order: 105
 act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
 pov: Kaelin
@@ -29,9 +29,7 @@ author_requirements:
   - Enter mid-problem. Kaelin might notice two strands interfering during a test. Let her catch a practical flaw in his suggestion, adjust the binding herself and test it again. Leave technical details open.
   - Stay close to the question occupying Kaelin now. End when they solve it, before delivery. Avoid coy substitutions for thoughts he would naturally have.
   - Kaelin knows the intended gift. His private experimentation informs his questions. Here he contributes observation and reasoning alone, leaving the binding to the cleaner. He keeps his small successes beyond Time private. No new capability, general charging law, price or required discount.
-transition: >-
-  Allow time for finishing and collection while Kaelin goes to the training
-  grounds. Leave the handoff offstage.
+transition: Cut to Nysera before returning to training. Allow time for the cleaner to finish. Leave collection offstage.
 cast:
   appearing:
     - name: Kaelin

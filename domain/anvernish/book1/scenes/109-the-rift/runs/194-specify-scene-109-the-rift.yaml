@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/runs/194-specify-scene-109-the-rift
+type: run
+work: domain/anvernish/book1/work
+skill: specify-scene
+target: domain/anvernish/book1/scenes/109-the-rift
+status: completed
+inputs:
+- domain/anvernish/book1/spine
+- domain/anvernish/book1/spine/act-1
+outputs:
+- domain/anvernish/book1/scenes/109-the-rift
+prompt: COMP planning only. Draft card for cumulative reader outcomes. No beats, heatmap or prose.
+next_action: Review the card and its journey contributions with the author in sequence.

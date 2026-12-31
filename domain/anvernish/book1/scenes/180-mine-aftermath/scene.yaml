@@ -6,17 +6,14 @@ origin: authored
 order: 180
 act_id: domain/anvernish/book1/spine/act-2
 temporal_scope: book-present
-literary_intent: >-
-  Deliver the human payoff of the rescue and turn a local victory into a larger mystery. Reveal the complementary personalities of Kimmi and Kaelin through their responses to success, shared duty and mutual understanding. Let the soldiers' perspective reinforce Kaelin's extraordinary but limited combat ability. Allow relief and grief to coexist before renewed purpose.
+pov: Kimmi and the soldiers
+literary_intent: Reward the rescue before another investigation. Let Kimmi restore order with local help. Enjoy the soldiers’ reactions and the brooch discovery alongside the human cost.
 reader_learning:
-  - The expensive Highmere commission was a personal cleaning brooch. Its practical use explains why Kimmi was so delighted.
-  - Kimmi earns trust through decisive orders and genuine care. She weighs her soldiers' safety alongside the danger to civilians.
-  - The suspended prospect gives the patrol a specific approach to assess and report on. All prospectors are accounted for.
-  - The rescue matters deeply to the settlement.
-  - The disturbances extend beyond the mine and are becoming worse.
-  - Kimmi and Kaelin understand each other and work effectively together.
-  - Meditation is part of Kaelin's established recovery discipline after magical exertion.
-  - Experienced soldiers recognize Kaelin's unusual combat judgment without understanding its mechanism.
+- The expensive Highmere commission was a personal cleaning brooch. Its practical use explains why Kimmi was so delighted.
+- Kimmi earns trust through decisive orders and genuine care. She weighs her soldiers' safety alongside the danger to civilians.
+- The rescue matters deeply to the settlement.
+- Kimmi and Kaelin understand each other and work effectively together.
+- Experienced soldiers recognize Kaelin's unusual combat judgment without understanding its mechanism.
 reader_wonder:
   - question_id: domain/anvernish/book1/questions/what-has-kaelin-commissioned
     text: What has Kaelin commissioned, for whom, and what does it do?
@@ -29,19 +26,13 @@ reader_withhold:
   - Sylvan's identity, involvement and intentions.
   - The demon and future magical developments.
 beats_id: domain/anvernish/book1/beats/180-mine-aftermath
-summary: >-
-  After the rescue, Kimmi and the local defenders secure Stonehollow. Kaelin's inquiries, reports of wildlife fleeing along a common approach and the withdrawal of a prospecting crew give the Watch a reason to assess that route before work resumes.
-transition: >-
-  After the decision to investigate the Elderwood in the morning, close late at night with Kimmi respecting Kaelin's solitude during recovery. End Scene 180 there. The stalking sequence belongs to the next independent scene and must not be realized within Scene 180.
+summary: Kimmi and local defenders secure the settlement. Families and soldiers absorb the rescue. Once injuries are treated, Brenna finally understands the gift.
+transition: Let readers enjoy success and the brooch reveal before cutting to Nysera. Resume local decisions in 182.
 author_requirements:
-  - Give Kimmi a brief, affectionate payoff with Kaelin and Brenna after urgent care. Let the change in her appearance explain the gift. Preserve the wound, dressing, torn clothing and damaged equipment. Keep the final private recovery moment intact.
-  - Let Kimmi accept local expertise. She can reassure a frightened young defender and return instantly to command. Avoid a speech or a display of infallibility.
-  - A grateful family's uncertainty gives the danger human weight. An experienced hunter's unease supports the decision without identifying a presence, its quarry or its cause.
-  - Account for outstanding mine rescue duties, defenses and reporting. Distinguish the known route to the prospect from evidence of what disturbed the animals.
-  - Preserve the actual mine encounter's injuries, fatigue, damaged equipment and civilian rescue outcome.
-  - Leave the precise mechanics of meditative recovery unspecified; do not introduce environmental power absorption or guarantee full recovery.
-  - Do not establish a new magical capability, romantic milestone, or definitive explanation of the disturbances.
-  - Do not establish a physical trail to the cause or imply that the party is specifically hunting the panther.
+- Give Kimmi a brief, affectionate payoff with Kaelin and Brenna after urgent care. Let the change in her appearance explain the gift. Preserve the wound, dressing, torn clothing and damaged equipment.
+- Let Kimmi accept local expertise. She can reassure a frightened young defender and return instantly to command. Avoid a speech or a display of infallibility.
+- Preserve the actual mine encounter's injuries, fatigue, damaged equipment and civilian rescue outcome.
+- Keep family relief, the unanswered fear and the different voices of Brenna, Torven and Garrick. Reserve the route decision and private recovery ending for 182. The current page and beats span both parts.
 cast:
   appearing:
     - name: Kimmi

@@ -6,6 +6,7 @@ origin: authored
 order: 100
 act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
+pov: Kimmi
 literary_intent: >
   Cut hard from the cold open into ordinary life, with no bridge
   and no look back at the primordial scene. Ground the reader in
@@ -38,14 +39,15 @@ reader_withhold:
 required_text:
   opening_line: Elsie was in the ditch again.
 author_requirements:
-  - Open with the exact line "Elsie was in the ditch again." Establish immediately afterward that Elsie is a cow.
-  - Convey Kimmi's strength, her unremarkable regard for it, her habit of helping, and her playful kindness through action. Do not explain those qualities in narrative summary.
-  - Do not turn the rescue into a deliberate display of strength.
-  - Account for her sword, shields and pack. Leave her hands free for the shared pull and avoid stacking feats of strength.
-  - Preserve the existing banter, enormous laugh, shields clanging together, gatepost interaction, and race toward Highmere wherever possible.
-  - The husband's comic fall into the ditch may remain if it can be naturally accommodated.
-  - Elsie does not return to the ditch. Kimmi's assistance genuinely resolves the family's predicament.
-  - Find a natural closing beat consistent with that resolved outcome.
+- Open with the exact line "Elsie was in the ditch again." Establish immediately afterward that Elsie is a cow.
+- Convey Kimmi's strength, her unremarkable regard for it, her habit of helping, and her playful kindness through action. Do not explain those qualities in narrative summary.
+- Do not turn the rescue into a deliberate display of strength.
+- Account for her sword, shields and pack. Leave her hands free for the shared pull and avoid stacking feats of strength.
+- Preserve the existing banter, enormous laugh, shields clanging together, gatepost interaction, and race toward Highmere wherever possible.
+- The husband's comic fall into the ditch may remain if it can be naturally accommodated.
+- Elsie does not return to the ditch. Kimmi's assistance genuinely resolves the family's predicament.
+- Find a natural closing beat consistent with that resolved outcome.
+- Let respect emerge through ordinary work and good humor. Save exceptional command under pressure for Stonehollow.
 transition: Abrupt cut from the cold open, with no bridge. Next shift to Kaelin's morning in Riverward.
 summary: On the outskirts of Highmere, Kimmi directs the rescue of a stranded cow. Her effort tips the balance while the others keep pulling.
 cast:

@@ -1,0 +1,64 @@
+id: domain/anvernish/book1/scenes/210-first-refuge
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 210
+act_id: domain/anvernish/book1/spine/act-3
+temporal_scope: book-present
+pov: Kimmi
+summary: At the waterfall grotto the immediate danger recedes. Kimmi survives and heals startlingly quickly while Kaelin remains badly depleted.
+literary_intent: Hold relief beside Brenna’s absence. Let the cost of Kaelin’s refusal register before the pair discuss what it means.
+reader_learning:
+- Healing outpaces even the thigh wound’s overnight recovery. Survival leaves losses no one can undo. Sylvan has questions of her own.
+reader_wonder:
+- question_id: domain/anvernish/book1/questions/what-has-kaelin-changed
+  text: What has Kaelin changed in Kimmi?
+  state: partially_answered
+- question_id: domain/anvernish/book1/questions/how-will-the-watch-carry-the-loss
+  text: How can the surviving Watch members care for their own and meet their obligations?
+  state: reinforced
+reader_withhold:
+- Precise Vitality changes, future mastery, a prison diagnosis, Sylvan’s buried history and any settled romantic commitment.
+author_requirements:
+- Use Kimmi once lucid. Keep the soldiers’ responsibilities visible and distinguish her grief as friend and captain from proof of fault. Preserve tenderness and room for humor. Do not force Kaelin to recover on her timetable.
+transition: End manuscript review at initial stabilization. Continue recovery here later, with experimentation, fuller vulnerability and the Sanctum decision still ahead.
+cast:
+  appearing:
+  - name: Sylvan
+    id: domain/anvernish/world/bios/sylvan
+    familiarity: stranger
+    name_known: false
+  - name: Kimmi
+    id: domain/anvernish/world/bios/kimmi
+  - name: Kaelin
+    id: domain/anvernish/world/bios/kaelin
+    familiarity: personal
+    name_known: true
+  - name: Garrick
+    id: domain/anvernish/world/bios/garrick
+    familiarity: personal
+    name_known: true
+  - name: Torven
+    id: domain/anvernish/world/bios/torven
+    familiarity: personal
+    name_known: true
+  impacting:
+  - name: Brenna
+    id: domain/anvernish/world/bios/brenna
+dependencies:
+  characters:
+  - domain/anvernish/world/bios/sylvan
+  - domain/anvernish/world/bios/kimmi
+  - domain/anvernish/world/bios/kaelin
+  - domain/anvernish/world/bios/garrick
+  - domain/anvernish/world/bios/torven
+  - domain/anvernish/world/bios/brenna
+  locations:
+  - elderwood
+  factions:
+  - the-watch
+  entities: []
+  artifacts:
+  - domain/anvernish/world/elderwood
+  - domain/anvernish/world/magic-system

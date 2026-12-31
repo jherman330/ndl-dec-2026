@@ -1,0 +1,53 @@
+id: domain/anvernish/book1/scenes/182-the-prospect-route
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 182
+act_id: domain/anvernish/book1/spine/act-2
+temporal_scope: book-present
+pov: Kimmi
+summary: The Watch weighs local reports, arranges protection and decides to assess the known approach to a suspended prospect after rest.
+literary_intent: Let the reader judge the risk with the captain. Competence includes taking counsel and setting limits.
+reader_learning:
+- A mine intrusion need not explain displaced wildlife. Reports along one approach and a hunter’s unease justify a bounded check. All prospectors are accounted for.
+- The five bring complementary skills. Continued protection, support requests, reporting and readiness matter. Kaelin carries the rescue with him.
+reader_wonder:
+- question_id: domain/anvernish/book1/questions/will-the-patrol-return
+  text: Will the five return safely from the prospect route?
+  state: introduced
+reader_withhold:
+- The disturbance’s cause, Sylvan’s identity and any certainty about a predator.
+author_requirements:
+- Reuse the decision, human concern and quiet ending of 180. Avoid retelling the rescue or replaying Nysera. Ground the choice of each soldier and establish a limit and reasons to turn back. Leave prospect details open.
+- Carry injuries and damaged gear forward. Let Kimmi respect Kaelin’s solitude during meditation without specifying mechanics or guaranteeing recovery.
+transition: Close the evening quietly. Cut to the unidentified hunter before the morning checks.
+cast:
+  appearing:
+  - name: Kimmi
+    id: domain/anvernish/world/bios/kimmi
+  - name: Kaelin
+    id: domain/anvernish/world/bios/kaelin
+  - name: Brenna
+    id: domain/anvernish/world/bios/brenna
+  - name: Garrick
+    id: domain/anvernish/world/bios/garrick
+  - name: Torven
+    id: domain/anvernish/world/bios/torven
+  impacting: []
+dependencies:
+  characters:
+  - domain/anvernish/world/bios/kimmi
+  - domain/anvernish/world/bios/kaelin
+  - domain/anvernish/world/bios/brenna
+  - domain/anvernish/world/bios/garrick
+  - domain/anvernish/world/bios/torven
+  locations:
+  - domain/anvernish/world/stonehollow
+  factions:
+  - the-watch
+  entities: []
+  artifacts:
+  - domain/anvernish/world/stonehollow
+  - domain/anvernish/world/elderwood
+  - domain/anvernish/world/geography

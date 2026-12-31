@@ -502,6 +502,18 @@ Use Option C for the first manuscript review. Include both opening acts and the 
 
 Author approved the [cumulative outcomes](../book1/spine/narrative-design-brief.md#opening-reader-exit-criteria) at the bridge, the Panther ending and immediate grotto stabilization. Act I earns trust in the captain. Stonehollow demonstrates exceptional command. Romantic curiosity suffices early. The diagnostic overlay and composition remain proposals pending author review.
 
+## COMP-01 through COMP-10 — Opening composition
+
+The author approved all ten working directions. Act rows own order and proposed associations. Review the cards before committing execution details. The [reader outcomes](../book1/spine/narrative-design-brief.md#opening-reader-exit-criteria) apply cumulatively. Word estimates in act notes are provisional.
+
+- COMP-01 follows Kaelin from the river into the commission. COMP-02 introduces Nysera before training and returns to her after the rescue payoff. Her evidence stays independent.
+- COMP-03 carries training into Brenna’s view of the gift. COMP-04 places the single Rift before the tavern and retains the reader-only lattice after Childhood. This supersedes the adjacent cuts and Act III fallback.
+- COMP-05 defers both optional memories. Compress Youth around the friends, attraction and private vulnerability. Keep the apple handoff intact.
+- COMP-06 protects investigation through relief and the brooch payoff. COMP-07 resumes the local decision after Nysera, with independent evidence, a bounded route to a suspended prospect, safeguards and a fit team of five. Treat 180’s existing page and beats as source material for 180 and 182. Keep its humor, soldier reactions and private ending available.
+- COMP-08 retains the scale and exact ending of 190 in II. COMP-09 resumes immediately through Sylvan. COMP-10 gives both surviving soldiers consequential responsibilities in the same crisis. Garrick’s perspective in 205 and Kimmi’s in 210 are proposals. Initial stabilization ends the manuscript milestone within III, before extended recovery and the fuller romantic opening.
+
+No prose, beats, new journeys or approvals of execution. [Next review](../../../work-orders/0004-book1-integrated-enrichment.md#comprehensive-narrative-development) follows the active cards in batches.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

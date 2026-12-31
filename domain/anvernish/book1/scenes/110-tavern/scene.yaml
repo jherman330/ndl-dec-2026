@@ -7,6 +7,7 @@ order: 110
 act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
 
+pov: Kimmi
 literary_intent: >
   Introduce Kimmi in her element among the soldiers of the watch.
   Establish her larger-than-life personality, athletic confidence,
@@ -162,3 +163,5 @@ dependencies:
   entities:
     - domain/anvernish/world/bios/monsters/varkesh
   artifacts: []
+author_requirements:
+- Preserve the needle, the drink and the banter. Let the soldier shift his weight before Kimmi tips the bench.

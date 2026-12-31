@@ -7,6 +7,7 @@ order: 170
 act_id: domain/anvernish/book1/spine/act-2
 temporal_scope: book-present
 
+pov: Kaelin and Kimmi
 literary_intent: >
   Deliver the first substantial combat spectacle of
   the novel through an urgent rescue mission while
@@ -247,21 +248,21 @@ transition: >
   party's next course of action for the aftermath scene.
 
 author_requirements:
-  - Leave Kimmi dripping with crawler gore across hair, clothing and armor. Keep her own injury and the crawler residue distinct. Carry the mess into recovery.
-  - Preserve the rescue of Renn and the three children as the overriding objective.
-  - Preserve the child dragging Renn by his coat, like a bird trying to drag a boot.
-  - Preserve Kaelin's deliberate three-thread Time weave and the discovery of magical craftsmanship.
-  - Preserve Kaelin exploiting foreknowledge rather than moving at supernatural speed.
-  - "Preserve Garrick's line: \"Good,\" he said, a little late."
-  - Preserve the discovery that the crawlers detect vibrations and the soldiers' exploitation of that behavior.
-  - Preserve Kimmi's extraordinary strength under genuine physical strain, the ore-cart solution, and Kaelin's sight of the red, green, and gold lattice.
-  - Preserve "The cart was what there was to see."
-  - Preserve Kaelin's accumulating magical exhaustion and eventual vulnerability.
-  - Preserve established injuries, the bent sword, rescue outcomes, and the crawler remaining alive below.
-  - "Preserve the closing: \"The rails were quiet now. He could hear the children breathing.\""
-  - Do not introduce new magical capabilities.
-  - Connecting choreography is flexible. Do not treat existing attack sequences as required merely because they exist.
-
+- Leave Kimmi dripping with crawler gore across hair, clothing and armor. Keep her own injury and the crawler residue distinct. Carry the mess into recovery.
+- Preserve the rescue of Renn and the three children as the overriding objective.
+- Preserve the child dragging Renn by his coat, like a bird trying to drag a boot.
+- Preserve Kaelin's deliberate three-thread Time weave and the discovery of magical craftsmanship.
+- Preserve Kaelin exploiting foreknowledge rather than moving at supernatural speed.
+- 'Preserve Garrick''s line: "Good," he said, a little late.'
+- Preserve the discovery that the crawlers detect vibrations and the soldiers' exploitation of that behavior.
+- Preserve Kimmi's extraordinary strength under genuine physical strain, the ore-cart solution, and Kaelin's sight of the red, green, and gold lattice.
+- Preserve "The cart was what there was to see."
+- Preserve Kaelin's accumulating magical exhaustion and eventual vulnerability.
+- Preserve established injuries, the bent sword, rescue outcomes, and the crawler remaining alive below.
+- 'Preserve the closing: "The rails were quiet now. He could hear the children breathing."'
+- Do not introduce new magical capabilities.
+- Connecting choreography is flexible. Do not treat existing attack sequences as required merely because they exist.
+- Protect uninterrupted rescue and the choice to trust Brenna’s spear. Keep the cart tactic grounded in leverage and instinctive strength.
 cast:
   appearing:
     - name: Kimmi

@@ -7,6 +7,7 @@ order: 150
 act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
 
+pov: Kimmi
 literary_intent: >
   Return naturally to the present following the childhood
   and Youth Flashback memories and continue the party's
@@ -94,11 +95,7 @@ summary: >
   Stonehollow, with the reader anticipating what the
   soldiers will discover inside.
 
-transition: >
-  Lead directly into the Stonehollow arrival and
-  investigation scene. Do not resolve the settlement's
-  situation or initiate the mine encounter.
-
+transition: End Act I on the leveled dinner pail and silence at the bridge. Continue directly into the investigation.
 author_requirements:
   - Return to the present after the existing childhood flashback and the Youth Flashback.
   - Preserve the existing 130-childhood prose without modification.

@@ -1,0 +1,38 @@
+id: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 106
+act_id: domain/anvernish/book1/spine/act-1
+temporal_scope: book-present
+pov: Nysera
+summary: Nysera inspects the region associated with an old Accord duty.
+literary_intent: Earn interest in a second investigation through her judgment, dry skepticism and care for people who depend on her diligence.
+reader_learning:
+- Her professional loyalty leaves room for doubt. Ordinary causes merit investigation.
+reader_wonder:
+- question_id: domain/anvernish/book1/questions/what-does-nyseras-inspection-reveal
+  text: Does the old warning still matter to Nysera’s work?
+  state: introduced
+reader_withhold:
+- The current condition of the prison, prisoner identity and any connection to the Watch.
+author_requirements:
+- Give her a field objective of her own. Keep route, assignment details and specific observations flexible. Distinguish inherited warnings from current institutional evidence and her own conclusions. No inspection of the cage.
+transition: Return to Highmere for training. Revisit her only once the evidence changes her assessment.
+cast:
+  appearing:
+  - name: Nysera
+    id: domain/anvernish/world/bios/nysera
+  impacting: []
+dependencies:
+  characters:
+  - domain/anvernish/world/bios/nysera
+  locations: []
+  factions:
+  - domain/anvernish/world/veiled-accord
+  entities: []
+  artifacts:
+  - domain/anvernish/world/veiled-accord
+  - domain/anvernish/world/geography
+  - domain/anvernish/world/timberfall

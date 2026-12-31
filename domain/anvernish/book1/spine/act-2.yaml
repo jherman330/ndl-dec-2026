@@ -18,12 +18,17 @@ scenes:
     role: reinforce
     status: proposed
     alignment: existing
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/confidence-in-heroics
+    role: reinforce
+    status: proposed
+    alignment: planned
+  note: Provisional space ~1200 words.
 - order: 2
   title: The mine fight
   status: written
   scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
   plan_id: act1-mine-fight
-  note: Cinematic mine rescue. Spatial clarity and crawler presence may be enhanced. Required outcomes, injuries, Time, the cart, and Kimmi's lattice stay. Connecting choreography is flexible. No new magical capability. Contrast the stone's unfamiliar patterns with his own practiced Time. He observes Kimmi's internal structure without touching or interpreting it. Kimmi emerges dripping with crawler gore. Preserve the mystery of the brooch through the rescue.
+  note: Cinematic mine rescue. Spatial clarity and crawler presence may be enhanced. Required outcomes, injuries, Time, the cart, and Kimmi's lattice stay. Connecting choreography is flexible. No new magical capability. Contrast the stone's unfamiliar patterns with his own practiced Time. He observes Kimmi's internal structure without touching or interpreting it. Kimmi emerges dripping with crawler gore. Preserve the mystery of the brooch through the rescue. Provisional space ~3300 words.
   journey_tags:
   - track_ref: domain/anvernish/book1/spine/kimmi-arc#vitality
     role: reinforce
@@ -43,12 +48,16 @@ scenes:
     role: reinforce
     status: proposed
     alignment: existing
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility/protection-changes-shape
+    role: reinforce
+    status: proposed
+    alignment: planned
 - order: 3
   title: Mine aftermath
   status: written
   plan_id: act1-aftermath
   scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
-  note: Preserve rescue payoff and soldier reactions. Kimmi restores order with local help, steadies a frightened defender and weighs the cost of sending her people to assess the woodland approach to a suspended prospect. Rest overnight. Close on Kaelin’s solitude. Once casualties are cared for, let Brenna and the reader discover the brooch's purpose through Kimmi's use.
+  note: Stay through rescue, relief, soldier reactions and the brooch payoff. The existing page also supplies material for 182. Count it once. Provisional space ~2000 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/responsibility-at-stonehollow
     role: delta
@@ -67,18 +76,57 @@ scenes:
     status: proposed
     alignment: planned
     beat_id: domain/anvernish/book1/beats/180-mine-aftermath#6
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility/stonehollow-becomes-personal
+    role: delta
+    status: proposed
+    alignment: planned
 - order: 4
+  title: Nysera extends the inquiry
+  status: proposed
+  plan_id: act2-nysera-at-work
+  note: Her own evidence changes her objective. No shared knowledge with the Watch. Return to the local decision in 182. Provisional space ~800 words.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/nysera-arc#duty-and-independent-judgment/independent-evidence
+    role: delta
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/nhaleth-arc#reader-and-containment/regional-pattern
+    role: delta
+    status: proposed
+    alignment: planned
+  scene_id: domain/anvernish/book1/scenes/181-the-regional-pattern
+- order: 5
+  title: The Prospect Route
+  status: proposed
+  plan_id: act2-prospect-route
+  scene_id: domain/anvernish/book1/scenes/182-the-prospect-route
+  note: Carry forward the latter part of 180. Bound the patrol, ensure protection and reporting, preserve private recovery and rest overnight. Provisional space ~1800 words.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/responsibility-at-stonehollow
+    role: reinforce
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility/stonehollow-becomes-personal
+    role: reinforce
+    status: proposed
+    alignment: planned
+- order: 6
   title: The hunt
   status: written
   plan_id: act1-hunt
   scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
-  note: Immediately after aftermath, an unidentified figure stalks through the forest. Readers may infer a connection to the disturbances without explicit confirmation. Sylvan is actually hunting the panther. Do not reveal her identity or quarry here.
-- order: 5
+  note: Immediately after aftermath, an unidentified figure stalks through the forest. Readers may infer a connection to the disturbances without explicit confirmation. Sylvan is actually hunting the panther. Do not reveal her identity or quarry here. Provisional space ~360 words.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/sylvan-arc#nature-revelation/silent-hunter
+    role: delta
+    status: proposed
+    alignment: planned
+- order: 7
   title: The panther
   status: written
   plan_id: act1-panther
   scene_id: domain/anvernish/book1/scenes/190-panther-encounter
-  note: Cinematic panther fight. Feline speed, climb, and canopy concealment may be enhanced. Brenna dies; Kimmi is mortally wounded. Sylvan arrives to ease her passage. Kaelin desperately opens Sylvan's weave and uncontrolled Vitality enters Kimmi. Author truth is survival and awakening; end on unconscious Kaelin and screaming Kimmi without confirming either outcome. Kimmi recognizes his attachment during the crisis; fuller emotional response belongs later. Connecting choreography is flexible. No new magical capability. Preserve the emotional and magical aftermath. Let readers recognize the familiar act of looking before the unprecedented intervention. After checking readiness the five follow the known route. The ambush interrupts reconnaissance before the prospect. Their losses establish no command error.
+  note: Cinematic panther fight. Feline speed, climb, and canopy concealment may be enhanced. Brenna dies; Kimmi is mortally wounded. Sylvan arrives to ease her passage. Kaelin desperately opens Sylvan's weave and uncontrolled Vitality enters Kimmi. Author truth is survival and awakening; end on unconscious Kaelin and screaming Kimmi without confirming either outcome. Kimmi recognizes his attachment during the crisis; fuller emotional response belongs later. Connecting choreography is flexible. No new magical capability. Preserve the emotional and magical aftermath. Let readers recognize the familiar act of looking before the unprecedented intervention. After checking readiness the five follow the known route. The ambush interrupts reconnaissance before the prospect. Their losses establish no command error. Provisional space ~4800 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#vitality/vitality-awakens
     role: delta
@@ -98,6 +146,14 @@ scenes:
     status: proposed
     alignment: planned
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/confronts-mortality
+    role: delta
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#romantic-vulnerability/recognizes-his-attachment
+    role: delta
+    status: proposed
+    alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/sylvan-arc#nature-revelation/nature-healing-revealed
     role: delta
     status: proposed
     alignment: planned

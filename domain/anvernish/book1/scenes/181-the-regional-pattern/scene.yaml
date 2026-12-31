@@ -1,0 +1,37 @@
+id: domain/anvernish/book1/scenes/181-the-regional-pattern
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 181
+act_id: domain/anvernish/book1/spine/act-2
+temporal_scope: book-present
+pov: Nysera
+summary: Displacement across territories changes Nysera’s assessment and objective.
+literary_intent: Reward the first inspection with a decision. Readers can connect independent lines of evidence.
+reader_learning:
+- Ordinary movements remain possible individually. The aggregate warrants extending her inquiry.
+reader_wonder:
+- question_id: domain/anvernish/book1/questions/what-does-nyseras-inspection-reveal
+  text: Does the old warning still matter to Nysera’s work?
+  state: partially_answered
+reader_withhold:
+- Containment failure as diagnosis, the prisoner’s identity, the Watch’s experience or foreknowledge of the ambush.
+author_requirements:
+- Use her own evidence. Leave geography, method and later convergence open. No compulsory meeting or Panther discovery.
+transition: Return to Kimmi making her own assessment from local reports.
+cast:
+  appearing:
+  - name: Nysera
+    id: domain/anvernish/world/bios/nysera
+  impacting: []
+dependencies:
+  characters:
+  - domain/anvernish/world/bios/nysera
+  locations: []
+  factions:
+  - domain/anvernish/world/veiled-accord
+  entities: []
+  artifacts:
+  - domain/anvernish/world/veiled-accord
+  - domain/anvernish/world/geography
