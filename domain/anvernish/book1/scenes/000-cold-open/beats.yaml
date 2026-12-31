@@ -19,4 +19,7 @@ beats:
   - id: domain/anvernish/book1/beats/000-cold-open#4
     order: 4
     beat_type: departure
-    action: He continues on his journey.
+    action: >-
+      The planet begins to orbit its new sun. The dragon watches it
+      complete one revolution, then continues on his journey. Behind
+      him, the shadows on the little stone begin to move.
