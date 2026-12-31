@@ -1,5 +1,7 @@
 # Book One integrated enrichment execution plan
 
+Resume from the [collaborative roadmap](#collaborative-roadmap). Earlier checkpoints preserve the decisions made at each stage.
+
 Baseline main: c65124481a6835a4c0a551780b0f06467d3c1ef4. Actual Git tag creation is unavailable through the connector; baseline branch baseline/book1-pre-enrichment-2026-12-28 preserves the commit. Work branch: book1-integrated-enrichment. No merge before author review.
 
 ## Phase 0 — Canon and Book One scope reconciliation (HITL prerequisite)
@@ -312,3 +314,25 @@ Review [300](../domain/anvernish/book1/scenes/300-the-alpine-lions/scene.yaml) a
 ### LI-02 · Planning integrated
 
 Review 106 and 108 before detailed execution. Preserve Brenna's limited viewpoint and the unanswered question until 180. Carry the gore and cleaning reveal into later page revisions of 170 and 180. Check possession and disclosure in intervening scenes during R07. [LI-09](../domain/anvernish/book1/spine/candidates/seed.md#li-09--concealed-multi-weaving) is deferred only. LI-08 and SD-05 remain open.
+
+## Collaborative roadmap
+
+Start with the first unchecked item. Record the outcome and link the evidence here as each item closes. Reuse completed work from earlier checkpoints. These passes organize the remaining author-led work across R06 and R07. R08 still requires final validation and author approval before autonomous enrichment resumes.
+
+### Finish collaborative spine design
+
+Use [integrate-literary-idea](../.cursor/skills/integrate-literary-idea/SKILL.md) to work through each choice with the author. Record the decision, including any deliberate deferral, and reconcile approved changes before the whole-book review.
+
+- [ ] **LI-09 · Concealed multi-weaving.** Discuss [Kaelin's opening abilities](../domain/anvernish/book1/spine/candidates/seed.md#li-09--concealed-multi-weaving), religious pressure, who knows what and the Panther breakthrough. The existing Time-only limit stands until explicitly revised.
+- [ ] **LI-08 · Cold-open orientation.** Compare [reader feedback](../domain/anvernish/raw/narrative-ideas/cold-open-reader-orientation.md) with the opening. Agree on what readers must grasp and what should remain mysterious. Separate disclosure approval from prose revision.
+- [ ] **SD-05 · Historical interludes.** Agree on the purpose and working placement of each return to the past. Check the apple transition, the rift, remembered joy and imprisonment against present-day momentum and Aldemar's concealed survival.
+
+### Comprehensive narrative development
+
+During this review, pause discretionary enrichment. Capture new ideas in the [register](../docs/reconciliation/literary-ideas.md) for later discussion. Address problems that materially affect the review as they arise. Recount the live plans and journeys when needed.
+
+1. [ ] **Read the whole story.** Rebuild the [standalone review](../docs/reconciliation/book-one-story-review.md) from the working spine and acts. Keep author knowledge in separate notes. Read for curiosity, emotional investment and momentum. Finish when the author confirms the synopsis represents the intended adventure and reactions are recorded.
+2. [ ] **Assess structure and pacing.** Use [assess-narrative-spine](../.cursor/skills/assess-narrative-spine/SKILL.md) and [earned-plot](../.cursor/skills/earned-plot/SKILL.md) where causality is doubtful. Deliver a prioritized assessment with provisional act lengths, pacing risks, thread switches, Nysera's convergence, romance, historical disclosures, escalating dread, climax and payoffs. Distinguish planned coverage from measured prose. Agree on structural changes before mapping.
+3. [ ] **Map journeys to the spine.** Generate the interactive journey overlay from the current book. Review every milestone for gaps, rushed development, long absences, overlap and premature knowledge. Distinguish demonstrations from advancement. Agree on placement ranges, existing associations and intentional deferrals. Keep broad placements provisional until scenes exist.
+4. [ ] **Develop individual scenes.** Expand broad movements, especially Acts III–V, with [author-book](../.cursor/skills/author-book/SKILL.md) and [specify-scene](../.cursor/skills/specify-scene/SKILL.md) as appropriate. Give each proposed scene a purpose and stable plan ID. Assign justified journey tags on act rows and regenerate the overlay. Finish when the author has reviewed the sequence and the remaining unmapped milestones are explained.
+5. [ ] **Reconcile scene readiness.** For R07, compare cards, beats, heatmaps, prose, observations, worldstate, disclosure and context against the approved plan. Deliver retain, revise, relocate, defer or regenerate recommendations and reconcile the [validation backlog](../docs/reconciliation/validation-backlog.md) against current diagnostics. Preserve approved pages and provenance. Review consequential changes with the author and document remaining blockers before R08.
