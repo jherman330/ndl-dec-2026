@@ -59,13 +59,19 @@ scenes:
     alignment: planned
     note: Provisional association only. Convergence on the journey or at the Sanctum remains possible.
 - order: 6
-  title: Before the fall
-  status: maybe
-  plan_id: act3-before-the-fall
-  note: Establish Aldemar's humanity and bond with Sylvan independently of mastery. Giant encounter optional. Placement open. Distinguish the brief playful memory at the Sanctum from a full historical interlude. Avoid repeating the prank.
-- order: 7
   title: The rift
   status: maybe
   plan_id: act3-rift
   alternative_to: act1-rift
-  note: Aldemar accidentally opens the rift. The Demon Lord stays off the page. Placement stays open. Alternate placement only if the Act 1 interlude moves here; do not repeat it. The page cuts on a clawed hand and Aldemar's horror. The battle and absorption occur afterward in fictional history but are not shown in this interlude.
+  note: Fallback only. If moved here, place this single Rift before The Man Behind the Legend. Preserve the Act I cut and transfer its associations once.
+- order: 7
+  title: The Man Behind the Legend
+  status: proposed
+  plan_id: act3-before-the-fall
+  note: After the Rift in reading order, earlier in life. Show Aldemar's intelligence, curiosity, generosity and humor through his friendship with a playful, fully engaged Sylvan. Let affection grow under the shadow of what readers have seen. Giant encounter optional. Reserve the sprig memory for 310.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/aldemar-arc#horror-and-final-act/heroic-confidence
+    role: reinforce
+    status: proposed
+    alignment: planned
+    note: Deepen affection for the person behind the mastery. His fictional history runs in the opposite order.

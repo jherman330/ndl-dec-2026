@@ -38,17 +38,17 @@ points:
   statement: An unidentified presence tests a lattice that still holds despite accumulating damage.
   serves: Give readers a suspicion unavailable to the Watch.
 - order: 9
+  title: The rift
+  statement: After Kaelin's deliberate sight and Time, Aldemar follows a familiar curiosity far beyond Kaelin's reach. End on the clawed hand and his horror. Test this cut before the road.
+  serves: Let wonder at what Kaelin could become give way to apprehension. Keep the aftermath hidden.
+- order: 10
   title: The road to Stonehollow
   statement: After the reader alone sees the lattice, the Watch rides toward Stonehollow. The road gradually gives them independent reasons for concern. Exact route, intermediate stops and elapsed time stay flexible.
   serves: Return to the adult assignment, put the party on the road, and let the country between Highmere and Stonehollow become visible.
-- order: 10
-  title: Youth
-  statement: The shared memory deepens the partnership on the road.
-  serves: Preserve the emotional opening material.
 - order: 11
-  title: The rift
-  statement: One early historical interlude after established Time and weave-sight. End on the hand and horror. Exact placement flexible. Conceal capture and survival.
-  serves: Reveal historical mastery and its limits.
+  title: Youth
+  statement: Keep the apple on the road, the Youth memory and the return to the shared apple at the approach uninterrupted across the provisional act boundary.
+  serves: Preserve the emotional opening material.
 - order: 12
   title: Stonehollow
   statement: Kimmi directs the search at Stonehollow. Kaelin deliberately opens his sight, works familiar Time threads and glimpses a pattern in Kimmi he cannot explain. After rescuing Renn and the children, Kimmi coordinates local protection. Wildlife incursions and reports from a recently abandoned prospect give her a route to assess for the settlement. She weighs the risk to her soldiers before committing them to reconnaissance. During a lull after the rescue Kimmi uses the brooch to clean away crawler gore. Brenna and the reader finally understand the gift.
@@ -82,6 +82,7 @@ points:
   title: From Elderwood to the Ashen Peaks
   statement: >-
     Let forest give way to mountain country and the remoteness of the Sanctum become apparent. A short passage can carry considerable travel time. Wings Above the Peaks is a travel fragment. Kaelin and Kimmi see enormous white-winged hunters soaring overhead with hardly a wingbeat. Let apprehension give way to wonder. Sylvan slips sprigs into Kimmi's belongings on the ascent. Keep their purpose a surprise and the lions distant.
+    The Man Behind the Legend takes us back before the Rift. Readers discover a generous, funny, intensely curious friend and the joy Sylvan once took in their shared life. Keep the giant encounter optional.
     Give space to conversation, a memorable experience or Nysera's convergence where it earns its place.
     Timberfall remains optional. Its trade with Stonehollow or the Accord might matter, but the journey needs no manufactured crisis.
   serves: Carry the party's questions into the mountains while reserving substantial room for life at the Sanctum.
@@ -104,7 +105,7 @@ points:
     Each return changes what readers know about its condition, the pressure on it or the presence within.
     The party gains no knowledge from these glimpses. Reserve the full appearance and scale of remaining restraint for Underhollow.
     The Great Archive preserves fragments of history. The Keepers carry its cultural consequences.
-    Historical interludes bring the past to life. Sylvan knows what it cost to imprison Nhaleth and sincerely believes Aldemar gone.
+    Later, The Imprisonment gives readers the lived cost of the binding. They may connect the catastrophe to Nhaleth without seeing what became of Aldemar. Sylvan sincerely believes him gone.
   serves: Make the Sanctum one of the book's major stays. Give warmth, humor and intimacy time to develop while readers increasingly fear for what survives here. Keep Aldemar's survival concealed.
 - order: 20
   title: Underhollow

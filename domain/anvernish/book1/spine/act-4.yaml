@@ -45,7 +45,13 @@ scenes:
   plan_id: act3-prison-confession
   note: The Archive preserves incomplete records. The Keepers convey what the catastrophe came to mean to their community. Sylvan contributes firsthand responsibility for imprisonment and her sincere belief that Aldemar was consumed. Let the accounts unfold gradually.
 - order: 5
-  title: Historical imprisonment
+  title: The Imprisonment
   status: proposed
   plan_id: act3-imprisonment
-  note: Historical interludes reveal lived experience beyond the records, including the binding and sacrifice. Avoid repeating testimony or exposing Aldemar's survival or resistance. Placement remains flexible.
+  note: Test late Act IV before Underhollow. Experience the cost of binding and sacrifice beyond Sylvan's account. Readers may connect the Rift to Nhaleth. Preserve Sylvan's sincere belief that Aldemar is gone. No view or clue establishing his physical presence, surviving consciousness or resistance. Reserve the full contemporary threat for Underhollow.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/sylvan-arc#guilt-and-forgiveness/buried-guilt
+    role: reinforce
+    status: proposed
+    alignment: planned
+    note: Readers understand the roots of grief and reserve long after Sylvan first felt them.

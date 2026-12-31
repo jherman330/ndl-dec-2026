@@ -486,6 +486,12 @@ The author accepted the [orientation recommendation](narrative-ideas/cold-open-r
 
 LI-08 follow-up · The author approved prose-v1 for 000. Promoted to canonical prose with the prior text archived as prose-v2. The new observation awaits separate review.
 
+## SD-05 — Aldemar in reader order
+
+Author approved The Rift, The Man Behind the Legend, Remembered Joy and The Imprisonment as a flexible sequence. Let the reader fear for Kaelin’s curiosity, grow attached to Aldemar and the younger Sylvan, then understand her grief. Keep the sprig memory brief inside 310. The giant remains optional. Try 4,000–6,000 words across the three interludes including roughly 800–1,200 for the Rift. Emotional effect governs length. Preserve the shared apple across Youth. Readers may connect the catastrophe to Nhaleth. Neither Aldemar’s body within him nor his surviving consciousness is disclosed in Book One. Sylvan believes him gone.
+
+Use existing journeys. Pause discretionary enrichment and [review the opening in the context of the whole book](../../../docs/reconciliation/sd-05-historical-interludes.md). All placements remain provisional.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

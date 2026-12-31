@@ -116,6 +116,22 @@ scenes:
     status: proposed
     alignment: existing
 - order: 11
+  title: The rift
+  status: proposed
+  plan_id: act1-rift
+  note: Test late Act I after Kaelin's deliberate sight and Time. Keep the road apple, Youth and return together. Review the adjacent lattice cut. Aldemar's curiosity leads to the clawed hand and his horror. Cut there. Withhold the fight, capture and survival.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/aldemar-arc#master-weaver-revelation/full-multi-weaver-mastery
+    role: delta
+    status: proposed
+    alignment: planned
+    note: Readers glimpse what Kaelin might become and what even mastery cannot guarantee.
+  - milestone_ref: domain/anvernish/book1/spine/aldemar-arc#horror-and-final-act/rift-catastrophe
+    role: delta
+    status: proposed
+    alignment: planned
+    note: Only the turn from confidence to horror reaches the page.
+- order: 12
   title: The road to Stonehollow
   status: written
   scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
@@ -127,7 +143,7 @@ scenes:
     status: accepted
     alignment: existing
     note: Realized as texture on the approved road page. Not a delta.
-- order: 12
+- order: 13
   title: Youth flashback
   status: written
   plan_id: act1-ordinary-life-after
@@ -142,18 +158,13 @@ scenes:
     role: texture
     status: proposed
     alignment: planned
-- order: 13
+- order: 14
   title: Still young
   status: maybe
   plan_id: act1-still-young
   note: Kimmi still young after the childhood attack. Optional separate scene; do not duplicate the youth flashback.
-- order: 14
+- order: 15
   title: Joining the watch
   status: maybe
   plan_id: act1-joining-the-watch
   note: Kimmi just joining the watch. Whether it is used stays open.
-- order: 15
-  title: The rift
-  status: proposed
-  plan_id: act1-rift
-  note: One early historical interlude after established Time and weave-sight. End on the hand and horror. Exact placement flexible. Conceal capture and survival.

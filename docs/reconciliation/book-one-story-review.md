@@ -26,9 +26,11 @@ The story goes back to the schoolhouse where a Varkesh attack took both their fa
 
 Elsewhere, something immense tests a lattice. New strands replace broken ones. The spent strands keep accumulating.
 
-The Watch rides on, knowing nothing of the lattice. The easy familiarity between Kimmi and Kaelin has years behind it. A memory of a warm evening with friends lets us see how long Kimmi has wanted something she has scarcely admitted to herself.
+Centuries earlier, Aldemar follows the same impulse that keeps Kaelin watching the fishermen at work. He wants to know how much more the threads can do. Whole dimensions cooperate in his hands. His experiment opens a rift. A clawed hand reaches through. We leave him at the instant of his horror.
 
-Centuries earlier, Aldemar works with the kinds of threads Kaelin can see. In his hands whole dimensions cooperate with a precision Kaelin can barely imagine. An experiment opens a rift. A clawed hand reaches through. We leave him at the instant of his horror.
+The Watch rides on, knowing nothing of the lattice. Kaelin cuts around a bruise on the last apple and shares it with Kimmi. A memory of a warm evening with friends lets us see how long she has wanted something she has scarcely admitted to herself.
+
+Back on the road, Kaelin turns the apple to find a strip of red neither has bitten. Their familiar teasing carries us toward Stonehollow.
 
 ## II · The Northern Frontier
 
@@ -66,7 +68,7 @@ Following that inquiry brings her into contact with Kaelin and Kimmi. Now she ha
 
 The shelter of Elderwood gives way to exposed mountain country. There is time on the road for conversation, and distance enough for the travelers to appreciate how far the Keepers live from the rest of the world.
 
-The way toward the Ashen Peaks opens a question about the past. What kind of person was the extraordinary weaver at the rift? A return to Aldemar’s life with Sylvan lets us know his warmth and curiosity and understand something of the companion she lost.
+On the way toward the Ashen Peaks we return to a time before the rift. We know what Aldemar’s curiosity will cost him. Now we discover how much fun it was to be curious alongside him. His quick wit, generosity and delight in figuring things out find a ready partner in Sylvan. For once we see her at ease in the life she shared with him.
 
 On the ascent, immense white wings circle above the travelers. Kaelin and Kimmi have time to be afraid before they begin to marvel at how little effort it takes those hunters to ride the air. Sylvan takes it all in stride.
 
@@ -96,7 +98,9 @@ The slow testing of the lattice has given way to violence. Something is striking
 
 The people living among the ancient wonders above have seen none of this.
 
-As the travelers learn, the catastrophe acquires a human history. The Archive preserves fragments. The Keepers live with the losses that changed their community. Sylvan remembers her own part in imprisoning Nhaleth. She believes he consumed Aldemar. A glimpse of the imprisonment itself gives weight to what Sylvan asked of Oruun and what it took to hold the demon.
+As the travelers learn, the catastrophe acquires a human history. The Archive preserves fragments. The Keepers live with the losses that changed their community. Sylvan remembers her own part in imprisoning Nhaleth. She believes he consumed Aldemar.
+
+We return to the binding itself. What Sylvan asked of Oruun and what it took to hold the demon give us a measure of her loss. We can begin to understand what came through the rift and dread what it would mean to face him again.
 
 Then Sylvan senses something amiss.
 
@@ -130,4 +134,4 @@ The world shudders. Yigoryl reacts. With sorrow for the burden Kimmi must bear, 
 
 **SD-03 and SD-04 resolved at spine level.** A brief crossing can represent considerable time. Timberfall and any individual encounter must earn space. Let the Sanctum become a home for a while. Give pleasure and intimacy time to last before the reader sees fresh cause for dread. The Alpine Lion episode and other examples remain possibilities.
 
-**SD-05 remains open for author discussion.** Historical interlude placement.
+**SD-05 resolved at spine level.** [Historical sequence and opening review](sd-05-historical-interludes.md). Read the Rift before the road provisionally. Test the clustered switches and act break together. Keep the apple transition continuous.

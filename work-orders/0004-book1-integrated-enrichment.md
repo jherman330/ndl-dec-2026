@@ -289,15 +289,15 @@ The journey from Elderwood to the Ashen Peaks can cover real distance with selec
 
 [Decision 0048](../docs/decisions/0048-kimmi-initial-strength.md) records the separate author decision superseding the pre-awakening strength comparisons. R07 author review remains required for the cow in 100 and the trough in 145. Include dependent cards, observations and references such as the road card in 140. Do not reinterpret historical approvals or use unreviewed demonstrations to raise the new baseline. Childhood athleticism, accelerated healing, resilience and the later Vitality progression remain.
 
-**SD-05 — Historical interlude placement remains open for collaborative discussion.** Detailed overlays, prose work and autonomous enrichment remain paused.
+**SD-05 resolved.** [Begin the Act I review](../docs/reconciliation/sd-05-historical-interludes.md) with the whole-book outline. Keep discretionary enrichment and scene execution paused.
 
 ### SD-06 · Opening narrative and protagonist establishment — resolved at planning level
 
-A Morning by the Water is approved as a concept. The [105 draft card](../domain/anvernish/book1/scenes/105-a-morning-by-the-water/scene.yaml) and Act I plan place Kaelin’s morning between 100 and 110. Await card review before expanding to beats, intensity or prose. The [107 draft card](../domain/anvernish/book1/scenes/107-the-training-grounds/scene.yaml) follows 105 before the tavern. It reinforces practiced combat Time and gives Brenna an independent contribution. Both new cards await review. Exact adjacency remains flexible. Opening integration complete. SD-05 remains open.
+A Morning by the Water is approved as a concept. The [105 draft card](../domain/anvernish/book1/scenes/105-a-morning-by-the-water/scene.yaml) and Act I plan place Kaelin’s morning between 100 and 110. Await card review before expanding to beats, intensity or prose. The [107 draft card](../domain/anvernish/book1/scenes/107-the-training-grounds/scene.yaml) follows 105 before the tavern. It reinforces practiced combat Time and gives Brenna an independent contribution. Both new cards await review. Exact adjacency remains flexible. Opening integration complete.
 
 R07 should review the held contexts against renumbered spine points from the tavern onward, including the older tavern anonymity assumptions. Keep archival records intact. The two active selections follow their original source points under the new numbering.
 
-[SD-06 review](../docs/reconciliation/sd-06-opening-review.md) closes the five planning findings under [0049](../docs/decisions/0049-kimmi-opening-strength.md). Carry the five page differences into R07. No new prose approvals. Next collaborative discussion is SD-05.
+[SD-06 review](../docs/reconciliation/sd-06-opening-review.md) closes the five planning findings under [0049](../docs/decisions/0049-kimmi-opening-strength.md). Carry the five page differences into R07. No new prose approvals.
 
 ### LI-03/04 · Planning integrated
 
@@ -309,7 +309,7 @@ Carry Sylvan's recognition into the grotto card when developed. Keep her investi
 
 ### LI-06/07 · Planning integrated
 
-Review [300](../domain/anvernish/book1/scenes/300-the-alpine-lions/scene.yaml) and [310](../domain/anvernish/book1/scenes/310-how-long-little-one/scene.yaml) before detailed execution. Wings Above the Peaks belongs on the ascent. Remembered Joy stays within Sylvan's present perspective. Preserve both before her departure. SD-05 remains open.
+Review [300](../domain/anvernish/book1/scenes/300-the-alpine-lions/scene.yaml) and [310](../domain/anvernish/book1/scenes/310-how-long-little-one/scene.yaml) before detailed execution. Wings Above the Peaks belongs on the ascent. Remembered Joy stays within Sylvan's present perspective. Preserve both before her departure.
 
 ### LI-02 · Planning integrated
 
@@ -325,7 +325,7 @@ Use [integrate-literary-idea](../.cursor/skills/integrate-literary-idea/SKILL.md
 
 - [x] **LI-09 · Concealed multi-weaving.** [Decision 0050 and clarification](../docs/decisions/0050-kaelin-early-multi-weaving.md) supersede both the Time-only limit and Power's fixed ordinal. Kaelin has used Power individually for trivial effects. His first successful combined weave joins Time and Power at the Sanctum. Preserve his mistaken self-assessment, Kimmi's confidence and the distinct Panther intervention. During R07 check the held scene contexts, particularly 130, 170, 180 and 190, against the revised opening and disclosure boundaries.
 - [x] **LI-08 · Cold-open orientation.** [Author approved v1](../domain/anvernish/raw/decisions.md#li-08--cold-open-orientation). Canonical prose identifies the dragon, planet and sun. Both names, motive and future remain open. Review the refreshed observation separately.
-- [ ] **SD-05 · Historical interludes.** Agree on the purpose and working placement of each return to the past. Check the apple transition, the rift, remembered joy and imprisonment against present-day momentum and Aldemar's concealed survival.
+- [x] **SD-05 · Historical interludes.** [Integrated](../docs/reconciliation/sd-05-historical-interludes.md). Next confirm Act I boundary and reader exit criteria, then test interleaving, causality, switching, scene density and word allocation. Preserve the apple return across any act labels.
 
 ### Comprehensive narrative development
 

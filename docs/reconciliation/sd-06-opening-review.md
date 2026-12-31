@@ -31,4 +31,4 @@ Each row applies to the scene card and existing beats. Preserve the current page
 
 The road rescue already distributes the work. Keep equipment routine on arrival. Rapid healing before the Panther remains meaningful. The spine, acts, story review and relevant cards now distinguish recognition, perception and intervention. The baseline also reaches the biography, magic system, journey and strength question. No historical page approval transfers to this plan.
 
-**Remaining pacing question for SD-05.** The illustrative rift after Youth could interrupt the apple transition back to the road. Weigh that interruption alongside the other switches when placing historical material. Placement stays open.
+**SD-05 follow-up.** Keep 140 → 145 → 150 together. Test the Rift before the road against the density of earlier switches in the [opening review](sd-05-historical-interludes.md).
