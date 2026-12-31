@@ -1,0 +1,80 @@
+id: domain/anvernish/book1/heatmaps/106-the-commission
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/106-the-commission
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    rationale: Move directly from the river into a brisk exchange, slowing briefly to catch the change in the working.
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: action_intensity
+    value: 1
+    rationale: The cleaner demonstrates a delicate adjustment while Kaelin watches.
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 2
+    rationale: A stubborn flaw and a second objection briefly delay success.
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 3
+    rationale: Shared pleasure in solving the difficulty rewards their patience.
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: character_development
+    value: 0
+    rationale: Both draw on existing skills. Kaelin gains no new magical control.
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: character_revelation
+    value: 6
+    rationale: Kaelin notices a subtle change and readily accepts the limits of his own practical judgment.
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: worldbuilding
+    value: 6
+    rationale: Ordinary shop work contrasts with the skill and expense of making a working portable.
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: mystery_and_intrigue
+    value: 6
+    rationale: The care invested in the commission raises questions about its purpose and recipient while the two focus on the immediate problem.
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: stakes
+    value: 2
+    rationale: The reliability of a costly personal commission matters to both participants.
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 4
+    rationale: Each has missed something the other catches, giving them an easy opportunity to tease.
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: narrative_progression
+    value: 4
+    rationale: Solving the difficulty brings the commission close to completion. Delivery waits.
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 4
+    rationale: The intricacy of a small working rewards close attention after the broader view on the river.
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: intimacy
+    value: 2
+    rationale: Their ease with disagreement suggests familiarity. The personal reason for the trouble stays private.
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: discovery
+    value: 5
+    rationale: The pair uncover a flaw and a practical constraint. The reader sees how their different skills complement each other.
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+objective_metrics:
+  beat_count: 5

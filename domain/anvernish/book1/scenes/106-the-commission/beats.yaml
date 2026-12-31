@@ -1,0 +1,31 @@
+id: domain/anvernish/book1/beats/106-the-commission
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/106-the-commission
+status: draft
+beats:
+  - id: domain/anvernish/book1/beats/106-the-commission#1
+    order: 1
+    beat_type: arrival
+    action: >-
+      From the river Kaelin goes to the cleaner's shop. She finishes serving an ordinary customer and welcomes him back. They pick up a problem they have been working on together in the costly commission for Kimmi's cleaning brooch.
+  - id: domain/anvernish/book1/beats/106-the-commission#2
+    order: 2
+    beat_type: setup
+    action: >-
+      The cleaner shows him where the working still gives her trouble as she reduces it to the size the commission requires. Kaelin opens his weave-sight and watches her make the attempt again.
+  - id: domain/anvernish/book1/beats/106-the-commission#3
+    order: 3
+    beat_type: recognition
+    action: >-
+      Kaelin notices a small change in the arrangement that the cleaner has missed. Perhaps two threads that lie neatly alongside one another cross as the working contracts. She doubts his reading until he tells her just when to look and she catches the change herself.
+  - id: domain/anvernish/book1/beats/106-the-commission#4
+    order: 4
+    beat_type: reversal
+    action: >-
+      Kaelin suggests a correction. The cleaner spots a weakness that would only become apparent with repeated use. Drawing on her experience, she devises a better adjustment and makes it herself. Kaelin follows the change by sight as she checks that the working holds.
+  - id: domain/anvernish/book1/beats/106-the-commission#5
+    order: 5
+    beat_type: departure
+    action: >-
+      They enjoy having solved it together, with room for a little teasing over what each missed. The cleaner still has work to finish. Kaelin leaves pleased, without collecting the commission.

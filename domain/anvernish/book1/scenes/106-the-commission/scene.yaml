@@ -4,6 +4,7 @@ work: domain/anvernish/book1/work
 status: draft
 origin: authored
 order: 105
+beats_id: domain/anvernish/book1/beats/106-the-commission
 act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
 pov: Kaelin
@@ -26,7 +27,7 @@ reader_withhold:
   - Kimmi's identity as recipient, the brooch's form and cleaning function, and the connection between this work and the later gift.
 author_requirements:
   - Keep the visit brief and companionable. Let the cleaner's everyday trade show in passing. Trust the reader's experience at the river and skip a second explanation of weave-sight.
-  - Kaelin notices something through weave-sight that changes how they approach the work. The cleaner contributes practical judgment he lacks. The solution depends on both. Leave the precise problem and resolution to beat development.
+  - Kaelin spots a change through weave-sight. The cleaner sees why his suggestion would fail with repeated use and makes the adjustment herself. Keep the exact thread arrangement and repair flexible and specific to this commission.
   - Stay with the question that genuinely occupies Kaelin as they work. Choose a stretch of the exchange where the purpose and recipient need no explanation. Avoid evasive thoughts or conspicuously vague dialogue. Leave before delivery.
   - Kaelin knows the intended gift. His private experimentation informs his questions. Here he contributes observation and reasoning alone, leaving the binding to the cleaner. He keeps his small successes beyond Time private. No new capability, general charging law, price or required discount.
 transition: Continue directly from the river in Kaelin's viewpoint. Orient readers to the shop through the work without restarting his morning or repeating the explanation of sight. Cut deliberately to Nysera after the collaboration. Allow time for the cleaner to finish. Leave collection offstage.
