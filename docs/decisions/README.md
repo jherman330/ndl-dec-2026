@@ -56,3 +56,4 @@ These records persist standing decisions so a closed question can be cited as ad
 | [0053-road-interlude.md](0053-road-interlude.md) | F3 resolved. Return to the adults before the roadside interlude. |
 | [0054-nysera-inspection.md](0054-nysera-inspection.md) | F4 resolved. Nysera’s character connects the inspection with her return. |
 | [0055-opening-composition.md](0055-opening-composition.md) | F5 and the opening assessment through Mine Aftermath closed at design level. |
+| [0056-extended-opening-review.md](0056-extended-opening-review.md) | E1–E2 integrated. E3 retained for a continuous read. E4–E5 reserved for beats. |

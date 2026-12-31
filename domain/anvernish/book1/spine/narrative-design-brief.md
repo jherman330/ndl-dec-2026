@@ -86,7 +86,7 @@ Let adventure, excitement and earned satisfaction give way to danger and devasta
 - **II2 · Investment.** Care who gets rescued and savor success. In Mine Aftermath, recognize through Brenna’s routine care that Kimmi already heals unusually quickly without directing it. Leave room to feel relief, humor, affection and ordinary companionship.
 - **II3 · Reconnaissance.** The mine can have an ordinary explanation. Understand the additional evidence, destination, purpose, safeguards and why Kimmi takes these soldiers. Judge the decision from what they know then.
 - **II4 · Loss.** Feel the limits of the team, Kimmi’s physical advantages and Kaelin’s familiar abilities. Brenna’s death is permanent and matters. Readers can question decisions without the story assigning Kimmi blame.
-- **II5 · Intervention.** Recognize Sylvan’s extraordinary skill and merciful intent, Kaelin’s refusal to lose Kimmi and his unprecedented interference with an active weave. Share Sylvan’s astonishment. End on the continuing scream with Kaelin unconscious. Leave survival, consequences, mechanics and repeatability unresolved on the page.
+- **II5 · Intervention.** Recognize Sylvan’s extraordinary skill and merciful intent, Kaelin’s refusal to lose Kimmi and his unprecedented interference with an active weave. Glimpse Sylvan’s momentary loss of composure before Kaelin collapses. End on the continuing scream with Kaelin unconscious. Leave survival, consequences, mechanics and repeatability unresolved on the page. Experience her astonishment, fear and struggle to regain control from within only in 200.
 
 ### First manuscript milestone · Immediate waterfall grotto aftermath
 

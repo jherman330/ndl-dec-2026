@@ -1,0 +1,197 @@
+# Anvernish • Opening through The Man Behind the Legend
+31 December 2026 · Advisory, not canon · Single-reviewer reassessment at d1c762d795e1e52c0d334cae4fa980dcd3b5461e
+
+**Ready with reservations for beat reconciliation.** Keep the sequence. The mine teaches us that a soldier who trusts a colleague can survive an impossible-looking exchange. The Panther forces the same choice and exacts a price even when the soldiers get it right. Preserve that difference. The principal risk comes after the kill, when a moving recognition, an act boundary and a change of magical viewpoint must all remain intelligible.
+
+No structural blocker found. Resolve E1 before adapting the end of 190. Test E2 and E3 during the source split and continuous read. No extra scene, journey or tagging sweep recommended. Detailed development of 205 and 210 remains outside this review.
+
+**Basis.** Repository paths relative to root. Compare domain/anvernish/book1/feedback/spine-assessment-2026-12-31.txt and docs/decisions/0051–0055. Under domain/anvernish/book1 use spine/spine.yaml (through point 18, later points for consequences), spine/act-1 through act-5, six character arcs, narrative-design-brief.md, questions and scenes/<slug>/scene.yaml. Rows below give exact slugs and plan IDs. Checked the CLI journey overlay, act-row placements, current canonical prose counts and targeted passages, especially 180 and 190. Used prior manuscript assessment for unchanged opening material. No full new line edit or observed-reader study. Existing beats and the stale 190 observation cannot certify revised pages. First readership assumed to enjoy character-led adventure fantasy, with no access to author history.
+
+## Pass 1 • Composition and approval audit
+
+### View A • Source inventory and cumulative reading time in words
+
+Whitespace count of each prose/prose.md once. A dash means unwritten. The two shared rows have no separate canonical file. Planned totals replace existing lengths. They are editorial scenarios, not forecasts or quotas. The range varies road and historical allowances only. Both 106 cards are distinct. Deferred memories excluded.
+
+| Scene | Planned lens | File | Plan | End at | Cause, choice, consequence and preservation |
+|---|---|---:|---:|---:|---|
+| 000-cold-open | External, close to the dragon | 901 | 900 | 900 | A creator shapes a planet. Scale opens the ancient-world question. Keep the abrupt change to the ditch. |
+| 100-ordinary-life | The farmers, observing the returning Watch | 1333 | 1200 | 2100 | Soldiers struggle with Elsie. Kimmi joins the pull. Farmers see help and strength together. Retain the tumble and recast the effortless exit. |
+| 105-a-morning-by-the-water | Kaelin | — | 950 | 3050 | Breakfast and the fishermen give Kaelin a reason to look for pleasure. Deliberate perception precedes any useful application. |
+| 106-the-commission | Kaelin | — | 650 | 3700 | He spots a difficulty the cleaner can solve. Shared expertise sustains the morning. Conceal function fairly, never by false internal ignorance. |
+| 106-veiled-accord-inspection | Nysera | — | 900 | 4600 | A bored guard meets a skeptical professional. She takes the rotation seriously. Character carries the long gap to 181. |
+| 107-the-training-grounds | Kaelin | — | 1250 | 5850 | Brenna exposes what his pupils cannot anticipate. His adjustment and her judgment earn later trust in her spear. |
+| 108-the-gift | Brenna | — | 500 | 6350 | Stay with Brenna as the whisper prompts exceptional delight. Familiar touch, the daughter's echo and the private answer carry into 110 and 180. |
+| 109-the-rift | Aldemar | — | 1000 | 7350 | Aldemar succeeds, then cold and a claw overturn discovery. Establish centuries and his name. Readers alone can compare Kaelin. |
+| 110-tavern | Kimmi | 1347 | 1300 | 8650 | The song and apprenticeship talk give way to duty. Tip the bench with weight shifted. Retain the moon and interrupted humor. |
+| 120-outside-tavern | Kimmi | 674 | 650 | 9300 | Kaelin prepares horses. The fourth choice, bread and shared dispatch reveal partnership. End shoulder to shoulder. |
+| 130-childhood | Kaelin | 1818 | 1800 | 11100 | Fear and unbidden perception bring the children together. Protect chalk, spiderweb, blanket and effort to help. No adult mastery. |
+| 132-the-first-day-out | Kimmi | from 140 | 600–800 | 11700–11900 | Return to those children grown, on duty and laughing. Reassign the departure and companionship from 140 once. |
+| 135-failing-weave | External | 435 | 435 | 12135–12335 | Pressure and incomplete repair introduce a reader-only danger. Brief external interruption before the ordinary ferry. |
+| 140-road-to-stonehollow | Kimmi | 1372 | 1400–1700 | 13535–14035 | Ferry, signs and family give the trip human stakes. A private, costly nudge before the apple distinguishes doing from seeing. |
+| 145-youth-flashback | Kimmi | 1992 | 1400 | 14935–15435 | The apple opens the evening. Remove trough and dependent reactions. Keep teasing and the clean sleeve. Kaelin remains unreadable. |
+| 150-stonehollow-approach | Kimmi | 962 | 960 | 15895–16395 | Resume the same apple. Irons, silence, wagon and pail turn concern for the brother into readiness. Stop before explanation. |
+| 160-stonehollow-investigation | Kimmi | 1118 | 1200 | 17095–17595 | The bridge question becomes a rescue. Failed local response and Renn's connection justify haste. Each soldier helps locate the need. |
+| 170-stonehollow-mine-encounter | Kaelin and Kimmi | 3188 | 3300 | 20395–20895 | Children in danger force a group solution. Clicks, cart leverage, trust in the spear and Garrick's return buy breathing. One crawler survives. |
+| 180-mine-aftermath | Kimmi and the soldiers | 3155 | 2000 | 22395–22895 | Families reunite. One waits. Treatment reveals healing before cleaning. Let the team enjoy the joke and the win. |
+| 181-the-regional-pattern | Nysera | — | 800 | 23195–23695 | Nysera revisits her judgment across territories and changes course. The Watch never inherits her evidence. |
+| 182-the-prospect-route | Kimmi | from 180 | 1800 | 24995–25495 | Halden supplies local evidence and coverage. Kimmi limits the objective and listens. Carry the meditation and chosen privacy here. |
+| 185-elderwood-hunt | External | 362 | 360 | 25355–25855 | The pursuit pays for the stranger's proximity. Preserve the unidentified movement without assigning hostility. |
+| 190-panther-encounter | Kimmi and Kaelin | 4392 | 4800 | 30155–30655 | Overnight recovery permits departure. Recognition prompts withdrawal too late. Teamwork kills the predator at irreversible cost. Love drives interference. |
+| 200-the-broken-working | Sylvan | — | 1000 | 31155–31655 | Same scream, new witness. Sylvan contains the flood, sees extraordinary absorption, cushions Kimmi and tends both. Survival now, prognosis later. |
+| 202-the-man-behind-the-legend | Undecided | — | 1000–1500 | 32155–33155 | Before the Rift, ordinary friendship gives the catastrophe a human cost. No romantic inference required. Return directly to Garrick. |
+
+**14 files, 23,049 current words.** Nine unwritten cards plus two drawing on shared material. Planned growth of 9,106–10,106 words is net after shortening and redistributing existing material. It cannot be used as the number of new words to draft. The 4,392-word Panther file already contains an ending assigned in part to 200. Its 4,800-word plan therefore allows more new battle material than the raw difference suggests. Count containment once.
+
+### View B • Movement, viewpoint and tension
+
+- 000–108, 6,350. Cosmic distance to two personal pleasures and professional competence. The 1,600-word river/shop run and 1,750-word yard/gift run are continuous. Nysera separates them. Keep the lens shift to Brenna inside the social event. A chapter reset here would spend the pleasure of recognition twice.
+- 109–130, 4,750. Delight curdles in the Rift, the tavern restores human scale, departure supplies a job, the shoulder image earns 1,800 words away. The first substantial cost is delaying travel just as the assignment starts. The child's fear explains the adult's attachment. Retain it if the return feels like recognition.
+- 132–150, 4,795–5,295. Adults return for 600–800 before the 435-word interruption. The ferry belongs to ordinary time. The private experiment, apple, 1,400-word memory and return must feel like one pause, with no new launch between them. Three excursions to the past through the bridge total about 4,200 words. Cut dependent trough material before reducing the friendship.
+- 150–180, overlapping the prior row at the approach, 7,460 uninterrupted words. The first present battle begins around 17,095–17,595 words, roughly 53% of this review window. Rescue urgency begins 1,200 words earlier. The wait earns its place through pleasure, missing-family stakes and the later use of Brenna's judgment. If pages drag, test repeated explanations and scene resets before moving the fight.
+- 181–185, 2,960 between the victory scene and Panther morning. Two independent lenses flank a decision. Risk of three consecutive interpretations of disturbed wildlife. Nysera changes her itinerary, Halden changes what the patrol can reasonably do, the hunter changes what readers fear. Keep the latter almost wordless. Nysera returns after roughly 18,000 words away. Recognition through her dry judgment is worth more than a recap of the guard.
+- 190–200, 5,800 continuously from morning through care, only part combat. Protect pleasure before fear, apparent parity, the retreat into branches, the collective kill without relief, then the much smaller scale of a hand finding a sleeve. Do not give every attack equal weight. The change to Sylvan carries the crisis forward. No outside cut during the fight or across the act break.
+- 202, 1,000–1,500. An intentional drop in pressure. The reader knows the future of this happy afternoon better than either friend. An independent historical lens is enough. Choose whose pleasure matters during development. Avoid signaling a deliberate recollection by a healer who has urgent work to do.
+
+**POV alternatives.** In 170 use Kaelin for the limit of anticipation, Kimmi for spatial decisions and rescue. The trust placed in Brenna is already visible from him. Try an outside glimpse only where it reveals what he cannot see. In 180 Brenna can close the gift loop naturally. In 190 favor Kimmi witnessing the impossible-looking run and then the look from Brenna. A further Brenna viewpoint risks turning attention toward her imminent death. Reserve a short return to Kimmi for the sleeve. Garrick earns the distinct civilian-scale view of the luminous event's consequences in 205. No replay of the magic required.
+
+## Pass 2 • Causality, agency and escalation
+
+The dispatch requests protection. Three mounted days with the crossing around day two permit matters to worsen. Patrols already out, local casualties and a recent failed rescue explain thin coverage. The stranded family's connection pays off through Renn. Do not date the children's predicament from dispatch. Check the ferry, evening departure and bypass against decision 0052 and subsequent three-day direction when reconciling prose.
+
+A live crawler and a failed intervention raise the cost of leaving. In 182 Halden can cover residents, gates and mine access with remaining Watch and guild resources while requesting support. His evidence concerns access to the suspended prospect. The five rest and reassess. Preserve the distinction between the mine and the destination. Recognition triggers an order to withdraw before the first chance to obey. Test the chain by removing all cutaways. The patrol should still have every reason it needs, and no reason to expect this particular predator.
+
+The predator is natural. Its wounds and repositioning make the second descent intelligible without proving supernatural direction. Brenna's wound to it matters after her death. The others make Kaelin's finish possible. Defeat of the animal precedes Sylvan's intervention. Her pursuit in 185 earns her arrival. Her intent would let Kimmi die. Kaelin's refusal changes the result, and Sylvan must still act to contain it. Neither rescuer substitutes for the other.
+
+## Pass 3 • Journey placement
+
+60 associations across 24 of 25 cards. 24 planned deltas, 27 reinforcements and 9 texture placements. No unresolved refs in the CLI overlay. 000 has no obligation to advance a human arc. Counts are associations, never a demand for 60 separate moments.
+
+| Exact scene slug | Plan ID | d change, r reinforcement, t texture (short reference) |
+|---|---|---|
+| 000-cold-open | act1-cold-open | — |
+| 100-ordinary-life | act1-ordinary-life | r:confidence-in-heroics, r:adolescent-strength |
+| 105-a-morning-by-the-water | act1-morning-by-the-water | r:deliberate-weave-sight, t:inherited-beliefs |
+| 106-the-commission | act1-commission | r:deliberate-weave-sight, t:compartmentalized-attraction |
+| 106-veiled-accord-inspection | act1-nysera-inspection | d:loyal-accord-agent |
+| 107-the-training-grounds | act1-training-grounds | r:practiced-combat-time, r:chosen-duty |
+| 108-the-gift | act1-gift | r:lives-in-the-moment, t:compartmentalized-attraction |
+| 109-the-rift | act1-rift | d:full-multi-weaver-mastery, d:rift-catastrophe |
+| 110-tavern | act1-tavern | r:chosen-duty, r:confidence-in-heroics |
+| 120-outside-tavern | act1-outside-tavern | r:mutual-childhood-bond |
+| 130-childhood | act1-childhood | d:first-sight-and-time, d:understimulated-childhood, d:mutual-childhood-bond, d:childhood-affection, d:protection-becomes-purpose |
+| 132-the-first-day-out | act1-first-day-out | r:mutual-childhood-bond |
+| 135-failing-weave | act1-failing-weave | d:pressure-within-prison, d:failing-lattice |
+| 140-road-to-stonehollow | act1-road-to-stonehollow | t:compartmentalized-attraction, d:unusual-gifts, t:regional-pattern |
+| 145-youth-flashback | act1-ordinary-life-after | d:lives-in-the-moment, t:compartmentalized-attraction, t:retreats-from-vulnerability |
+| 150-stonehollow-approach | act1-stonehollow-approach | t:protection-and-responsibility |
+| 160-stonehollow-investigation | act1-stonehollow-investigation | r:courage-and-maturity, r:confidence-in-heroics |
+| 170-stonehollow-mine-encounter | act1-mine-fight | r:vitality, r:practiced-combat-time, r:recognizes-kimmi-inner-weave, r:heroics-reinforced, r:protection-changes-shape |
+| 180-mine-aftermath | act1-aftermath | d:responsibility-at-stonehollow, r:adolescent-strength, t:protection-and-responsibility, r:lives-in-the-moment, r:practiced-combat-time, d:stonehollow-becomes-personal |
+| 181-the-regional-pattern | act2-nysera-at-work | d:independent-evidence, d:regional-pattern |
+| 182-the-prospect-route | act2-prospect-route | r:responsibility-at-stonehollow, r:stonehollow-becomes-personal |
+| 185-elderwood-hunt | act1-hunt | d:silent-hunter |
+| 190-panther-encounter | act1-panther | d:vitality-awakens, d:touches-sylvan-weave, d:attachment-breaks-through, d:control-meets-mortality, d:confronts-mortality, d:recognizes-his-attachment, d:nature-healing-revealed |
+| 200-the-broken-working | act3-broken-working | r:nature-healing-revealed, r:touches-sylvan-weave, r:vitality-awakens |
+| 202-the-man-behind-the-legend | act3-before-the-fall | r:heroic-confidence |
+
+**Interpretation.** Five deltas in 130 and seven in 190 are reasonable clusters. The childhood crisis creates a relationship. The Panther makes loss, love, magical action and the reader's changed understanding of Sylvan consequences of one crisis. Avoid seven distinct demonstrations. The reader's perception of an ancient expert changes even though her mastery does not. The tag in 202 supports curiosity and generosity. A scene proving public heroism would weaken this use of the existing milestone.
+
+**Placement gaps.** Direct comparison of arc milestone IDs with all five act plans below. Includes future, private, background and potentially deferred material. A missing direct reference is not a missing story event. Childhood strength and intermittent perception already have coverage in substance. The name and consequences of multi-weaving, later trust, balance, the staff and restrained danger belong downstream. Leave those unassigned until their actual developments are composed. Never surface a hidden truth to fill a row.
+
+- aldemar-arc horror-and-final-act haunted-by-the-dead
+- kaelin-arc protection-and-responsibility responsibility-beyond-control, wider-duty
+- kaelin-arc multi-weaver-identity questions-the-account, recognizes-himself, selective-disclosure, self-acceptance
+- kaelin-arc romantic-vulnerability chooses-vulnerability, accepts-the-risk-of-living
+- kaelin-arc magical-mastery intermittent-childhood-sight, helps-kimmi-balance-weave, power-awakens, amplified-strikes, projected-power, precise-power-discharge, compound-time-and-power, recognizes-restraint
+- kaelin-arc recognizing-multi-weaving naming-the-gift, meaning-of-the-name
+- kimmi-arc vitality exceptional-childhood, first-deliberate-weave, unbalanced-growth, structural-mastery, enhanced-durability, accelerated-recovery, staff-of-yigoryl
+- kimmi-arc courage-and-maturity distinguishes-courage-from-recklessness, accepts-individual-limits, mature-courage, beyond-her-command
+- kimmi-arc romantic-vulnerability wants-to-act, growing-longing, chooses-connection, growing-peace
+- nhaleth-arc release-and-aberrant-power knots-revealed, pressure-escalates, constrained-overmatch, fully-released
+- nhaleth-arc escape-and-replacement exploits-failing-binding, freedom-and-pursuit
+- nhaleth-arc reader-and-containment diminishing-margin, restrained-danger
+- nysera-arc acknowledged-cooperation fear-of-unassessable-power, observes-protective-actions, begrudging-respect, chooses-shared-danger, trusts-kaelin
+- nysera-arc distance-mastery established-hidden-hunter, shimmer-revealed, charged-bow-revealed, first-blink, combat-blink-integration
+- nysera-arc duty-and-independent-judgment moral-boundary-revealed, doctrine-meets-evidence, loyal-independent-judgment
+- sylvan-arc nature-revelation communion-with-life, treewalking-revealed, tests-kaelin, underhollow-full-mastery
+- sylvan-arc guilt-and-forgiveness old-wound-reopened, shared-judgment
+
+## Pass 4 • Reader discovery and exit criteria
+
+**Bridge, I1–I7.** I1 and I2 have separate evidence in the river, shop, yard and farm. Look for pleasure and teaching alongside effectiveness. I3 relies on familiar affection in public and private uncertainty in Youth. I4 has particularly strong Brenna material. A reader should also be able to distinguish the men without relying on their gear. I5 now has deliberate sight, teaching limited by Time, the private pebble and strength in company. I6 follows ordinary commerce into duty. I7 has a concrete unanswered signal amid longer supernatural questions. The order supports the intended exit. The bridge need not solve any of them.
+
+**Panther, II1–II5.** II1 depends on trust changing a combat choice. II2 needs both real celebration and the ordinary treatment of unusual healing. II3 requires a reader to describe the destination, limits and who protects the town without citing Nysera. II4 depends on the missing spear and renewed cooperation after the loss. II5 has a timing ambiguity, see E1. End on the scream with both outcomes uncertain. Forming a theory about interference is allowed. Understanding a repeatable method is not.
+
+**Grotto, G1–G5.** Only prerequisites assessed. Knowing two live in 200 leaves the costs, relative recovery and questions intact. G1 still needs the surviving soldiers and grief in 205–210. G2 needs a rate of recovery beyond the earlier thigh. G3 can grow from the contrast with 202. G4 must let Kimmi remember what she understood without assuming Kaelin knows she understood. G5 carries curiosity onward without a fresh emergency. Reassess all five through 210.
+
+### View C • Setup, payoff and limits on knowledge
+
+| Seed | Return | What may cross the boundary |
+|---|---|---|
+| River and Commission | Gift, 180 | Readers know he helped. The cleaner owns expertise. Whisper and delight may hint at value. Function waits for gore after treatment. The brooch leaves damage and dressings alone. |
+| Yard and Brenna's daughter | Tavern, mine, patrol morning | Her correction earns trust. Daughter and humor make her life specific. Avoid a retrospective farewell or repetition of the same daughter memory. |
+| Bread, blanket, apple and clean sleeve | 132, 145, 150, 190, 210 | Ordinary sharing and vulnerability become recognition. Neither an explicit romantic agreement nor knowledge of the magical aftermath follows from her touch. |
+| First sight, everyday observation, pebble | 170, 190, Sanctum | Seeing a lattice, moving a small object and interfering with an active weave are distinct. No independent Vitality, repeatability or combined Time and Power before the Sanctum. |
+| Shared pull and cart | 180, 190, 200, 210 | Established physical gifts precede awakening. Witnesses can see emitted light without perceiving threads. Even Sylvan cannot explain absorption. |
+| Guard and lattice | 140, 181, later prison glimpses | Reader suspicion can accumulate. Nysera changes course independently. No causal proof, Watch briefing or wildlife mystery needing closure. |
+| 185 | 190, 200, later recovery | Identification and explanation can arrive at different times. The hunter's proximity is earned even if her quarry is disclosed later. |
+| Rift and 202 | 310 and Imprisonment | Readers can compare men and miss a friend. Keep the specific sprig memory for 310. No host, survival or internal resistance clue. |
+| Optional early sanctuary | Act V refuge | Do not presume prior familiarity. Give the party a credible reason to accept safety if this is their first visit. Staff connection only at the ending. |
+
+## Pass 5 • Economy, continuity and preservation
+
+**Reuse directly where possible.** Preserve 000, the brief external 135 and the unnamed pursuit in 185. Protect the moon song, the interrupted reprise, fourth-soldier exchange, blanket, apple and pail. In 170 keep the children's breathing and the spear choice. Preserve the woman waiting in 180, the solitary meditation, the borrowed sword, the sleeve passage and the last two lines of 190.
+
+**Selectively reconcile.** Adapt the rescue, bench and childhood exertion to baseline. Keep the wonder in the mine under load without a Herculean lift. Retain family connections across the revised journey. Verify that travel evidence progresses rather than repeating the same sign. Preserve the costly distinction between Kaelin's anticipation and speed. Check the loss and availability of shields, numb arm, sword hand, functioning spears and both men's contributions before any prose expansion. Prefer cutting a redundant exchange over spending the silence in the canopy.
+
+**Redistribute before generating.** Move the beginning of 140 to 132 once. Keep the ferry after 135. Split 180 by dramatic purpose, preserving the quiet close in 182. In the existing 190 text the blade takes the throat and the working closes after Kaelin folds. The revised heart strike is preferred, the new containment timing required. Preserve the strongest recognizable work while relocating or changing incompatible passages. Do not reapprove the old observation or silently treat it as evidence for a new ending.
+
+## Pass 6 • Decision register
+
+### Comparison with the previous assessment
+
+| Prior issue | Status on plans | Test on pages |
+|---|---|---|
+| P0 and F1 | Fixed in direction. 140 protects the apple and private effort. Healing disclosure moved to 180. | Can a reader separate sight, Time, Power, ordinary quick healing and the brooch? |
+| F2 | Fixed in design. Travel, fresh emergency, local response and conditional reconnaissance are assigned. | Read dispatch to departure for stale durations, covers and witness knowledge. |
+| F3 | Improved. 132 precedes 135. The Hunt note now follows 182. | Does adult companionship land before another interruption? |
+| F4 | Improved. 181 requires a changed decision. | Does the reader recognize Nysera before a recap would be needed? |
+| F5 | Fixed in design. Connected morning and connected yard/gift. | Read without card headings. Cut duplicate starts and exits. |
+
+No previously resolved decision needs reopening. No approved Batch 5 movement missing in the plans. Outstanding changes are mostly in the old prose and beats. The following are proposals for discussion.
+
+### E1 • Where readers share Sylvan's astonishment — high priority, high confidence, editorial alignment
+
+II5 still asks readers to share her astonishment by the end of II. The 190 card keeps her thoughts out and 200 owns the failed recovery of control. Current 190 prose closes the breach after Kaelin loses consciousness. Taken literally together these instructions could close the crisis twice or break viewpoint. Counterevidence: a visible response can convey shock without entering her head. **Recommend** read II5 as visible disruption in 190, full understanding of her astonishment in 200. Preserve the existing final two lines. Alternative: reserve every sign of surprise for 200 and revise II5's deadline. Cleaner concealment, less immediate evidence of what he did. No new act boundary. Check that the reader can identify mercy, interference and terror before the break, and learns only afterward how improbable this was. One closure, one continuing scream.
+
+### E2 • Whose concern moves the patrol forward? — medium priority, high confidence, prior D3 still open
+
+180 tags Kaelin's obligation becoming personal as a change. 182 reinforces it. In 180 prose around lines 47–95 his listening and follow-up questions carry most of that evidence. The new split risks sending all of it to 182. Counterevidence: 182 explicitly protects his concern and the old scene already offers a natural seed. **Recommend** keep a short unmistakable instance of his attention staying with the families in 180, preserve the celebration as the emotional finish, and use the reports for the decision in 182. If doing so clouds the victory, put the change in 182 and adjust the two associations instead. Never stage the interview twice. Test whether readers know why he cares even without a direct order.
+
+### E3 • Time away from the wounded — medium priority, medium confidence, continuous-read test
+
+202 interrupts the evacuation for 1,000–1,500 words immediately after a death and an uncontrolled working. Readers may feel asked to leave Brenna and two dying friends. Counterevidence: 200 now confirms life and begins care. The warm friendship makes present reserve legible and relieves pressure without another investigation. **Recommend** keep 202 here. Let readers see that immediate care is in capable hands before the cut. Preserve the uncertainty of recovery. Return through Garrick's concrete responsibility for the living and the dead. If readers skim to learn whether anyone is helping, test the identical interlude after 205. That loses the direct contrast between two Sylvans and risks separating withdrawal from shelter. No placement change on speculation.
+
+### Execution checks, no further structural decisions
+
+- E4 • Medium impact, high confidence. Many attractive Panther images compete with the geography of the fight. The card already makes them flexible. A reader should be able to explain why withdrawal failed, whose wound enabled the kill and why the formation could not save Kimmi. Leave detailed selection to beats.
+- E5 • Low priority, medium confidence. Two consecutive inquiries in 181–182 could sound repetitive. Their objectives differ. Test whether the reader remembers where Nysera is going and what Halden needs checked. Trim overlapping evidence before moving either scene.
+- Preserve the unbroken scream and the 202 contrast. Judge the quiet history by the reader's desire to have known the friends. Do not require an overt explanation of the Kaelin parallel.
+
+### Ten-dimensional scorecard
+
+| Dimension | Status | Basis |
+|---|---|---|
+| Causality | Sound | Recent emergency, bounded prospect and independent hunt. Verify source split. |
+| Character agency | Sound | Kimmi listens and limits risk. The kill depends on the entire patrol. Two different decisions save Kimmi. |
+| Character journeys | Concern | E2 may move evidence away from its tag. No missing prerequisite requiring a new scene. |
+| Emotional pacing | Concern | E3. Relief and grief can coexist if care is legible. |
+| Reader journey | Concern | E1. Keep comprehension and magical reach distinct. |
+| Escalation | Sound | Competence wins at the mine, costs lives in the forest, cannot explain the flood. |
+| Setup and payoff | Sound | The spear, sleeve, brooch and hunter carry several purposes each. |
+| World integration | Sound | Local coverage, plausible threat assessment and magical ceilings on plan. E4 remains physical execution. |
+| Narrative momentum | Sound | Distinct turns in the quieter road and inquiry sections. E5 is a compression test. |
+| Resolution | Sound within scope | Bridge and scream deliver different promises. Survival is partial relief. Grotto resolution remains untested. |
+
+**Next review.** Discuss E1 and E2 together. Preserve E3 as a trial through 205–210. Then reconcile shared sources and existing beats before heatmaps and selective drafting. On continuous pages ask unprompted what the five chose, why the last formation failed and when the reader knew each protagonist would live. No claim of observed reader response, prose approval or full-book readiness.

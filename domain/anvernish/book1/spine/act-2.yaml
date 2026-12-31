@@ -105,6 +105,7 @@ scenes:
     beat_id: domain/anvernish/book1/beats/180-mine-aftermath#6
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility/stonehollow-becomes-personal
     role: delta
+    note: His attention stays with the people still hurting. Keep the operational discussion for 182.
     status: proposed
     alignment: planned
 - order: 4
@@ -135,6 +136,7 @@ scenes:
     alignment: planned
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility/stonehollow-becomes-personal
     role: reinforce
+    note: The concern already visible in 180 informs his contribution to the decision.
     status: proposed
     alignment: planned
 - order: 6
