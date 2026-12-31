@@ -452,6 +452,12 @@ Author approved planning integration of [installment 5](../book1/spine/candidate
 
 Replace the vague woodland edge objective in the plan. Escalating incursions, a hunter's unease and a withdrawn crew warrant assessing the approach to a recently suspended prospect. The five intend to report back and can turn back early. The Panther intercepts them en route. Keep the prospect's particulars open. No named quarry, cause diagnosis or finding of blame for Brenna's death. Preserve 185 and the current pages and approvals. Reconcile 180 and 190 during prose revision.
 
+## LI-05 — Sylvan recognizes a pattern
+
+Author approved planning integration of [Panther aftermath](narrative-ideas/panther-abnormal-behavior-aftermath.md). Sylvan investigates out of care for life. Individually plausible disturbances recur too often in one region to ignore. Her hunt precedes the attack. The predator's choice to engage an organized patrol adds evidence that she shares during recovery. Preserve the anonymous hunt and the Panther ending.
+
+The wider displacement has an established cause. The immediate reason for this animal's attack remains unknown. No new mechanism or formal title. Leave Sylvan free to consider serious explanations without fixing when she suspects Nhaleth. Her inquiry continues alongside her growing investment in the survivors. It need not prompt the visit to Yigoryl.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

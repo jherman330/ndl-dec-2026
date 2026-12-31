@@ -44,7 +44,9 @@ Kimmi has survived. Brenna is gone. Sylvan meant to end Kimmi’s suffering. Kae
 
 She leads the survivors to a secluded waterfall grotto in Elderwood. Kimmi recovers with astonishing speed. Kaelin needs much longer to recover from the effort of saving her. As his strength returns, the two begin to speak more openly about what they mean to each other. Their familiar humor has a place here alongside their grief for Brenna.
 
-Sylvan has her own affairs to attend to. She comes and goes, and each time she has more reason to take an interest in the pair. They have questions and they are trying things for themselves. Something about Kaelin keeps bringing Aldemar to mind. With the memory comes a guilt she has lived with for centuries. How far does she want to involve herself in their lives?
+Once the immediate danger has passed, Sylvan tells them what troubles her about the attack. A giant panther would usually wait for one of them to fall behind. This one attacked while they were together. She had already been tracking it. Animals abandoning familiar ground, stretches of quiet woodland — she has seen each before. Why so often now, in the same part of Elderwood?
+
+Sylvan continues her investigation during some of her absences. Each time she returns she has more reason to take an interest in the pair. They have questions and they are trying things for themselves. Something about Kaelin keeps bringing Aldemar to mind. With the memory comes a guilt she has lived with for centuries. How far does she want to involve herself in their lives?
 
 Kaelin wants to understand how he saved Kimmi. Kimmi wants to understand what is happening inside her own body. Sylvan wants answers too, and she has begun to care what becomes of them. She decides to take them to the Sanctum of Embers, where generations of weavers went to learn.
 

@@ -299,4 +299,8 @@ R07 should review the held contexts against renumbered spine points from the tav
 
 ### LI-03/04 · Planning integrated
 
-See the [idea register](../docs/reconciliation/literary-ideas.md). Carry the command sequence and limited reconnaissance into later revisions of 180 and 190. Preserve the private recovery close, anonymous hunt in 185 and Panther outcomes. LI-05 remains under evaluation. SD-05 stays open.
+See the [idea register](../docs/reconciliation/literary-ideas.md). Carry the command sequence and limited reconnaissance into later revisions of 180 and 190. Preserve the private recovery close, anonymous hunt in 185 and Panther outcomes.
+
+### LI-05 · Planning integrated
+
+Carry Sylvan's recognition into the grotto card when developed. Keep her investigative motive hidden in 185 and preserve the ending of 190. The precise trigger and timing of suspicion remain open. LI-06/07 await discussion. SD-05 stays open.
