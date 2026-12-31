@@ -49,7 +49,7 @@ scenes:
   status: proposed
   scene_id: domain/anvernish/book1/scenes/106-the-commission
   plan_id: act1-commission
-  note: Continue Kaelin's morning with a brief, enjoyable collaboration. His perception and the cleaner's practical expertise both matter. Keep the reader curious about the commission through their focus on the work. Provisional space ~650 words.
+  note: Continue from the river without a manuscript break. Let the shop emerge through Kaelin's collaboration with the cleaner. His perception and her practical expertise both matter. Keep the reader curious through their focus on the work. Break for Nysera. Provisional space ~650 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/deliberate-weave-sight
     role: reinforce
@@ -64,7 +64,7 @@ scenes:
   status: proposed
   plan_id: act1-nysera-inspection
   scene_id: domain/anvernish/book1/scenes/106-veiled-accord-inspection
-  note: Nysera interviews a bored guard at a remote Accord outpost. Their shared humor makes the old warning sound like a childhood scare story. Her attention to his account reveals professional care. A minor detail may merit checking. Save the regional pattern for 181. Provisional space ~900 words.
+  note: At the remote outpost Nysera shares a bored guard's dry amusement at the old warning and takes his experience seriously. Let the reader remember how she treats him. Keep evidence incidental. Save the regional pattern for 181. Provisional space ~900 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/nysera-arc#duty-and-independent-judgment/loyal-accord-agent
     role: delta
@@ -90,7 +90,7 @@ scenes:
   status: proposed
   scene_id: domain/anvernish/book1/scenes/108-the-gift
   plan_id: act1-gift
-  note: Brenna knows their embraces well. Kimmi’s sheer delight after the private whisper may briefly remind her of her daughter. Save the apprenticeship for the tavern, the fourth soldier for the horses and the brooch’s function for mine recovery. Provisional space ~500 words.
+  note: Continue the training occasion through Brenna's eyes without replaying it. Brenna knows their embraces well. Kimmi’s sheer delight after the private whisper may briefly remind her of her daughter. Save the apprenticeship for the tavern, the fourth soldier for the horses and the brooch’s function for mine recovery. Break for the Rift. Provisional space ~500 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#romantic-vulnerability/lives-in-the-moment
     role: reinforce
@@ -171,11 +171,28 @@ scenes:
     alignment: planned
   note: Provisional space ~1800 words.
 - order: 12
+  title: The First Day Out
+  status: proposed
+  scene_id: domain/anvernish/book1/scenes/132-the-first-day-out
+  plan_id: act1-first-day-out
+  note: >-
+    Cut directly from the shared blanket to the adults on the road.
+    Reuse the opening of 140 through Brenna's knucklebone. Enjoy all five
+    before the interlude. Roughly 600–800 words here and 1,400–1,700 in
+    140 if useful. Share 2,000–2,500 flexibly across the road only.
+    Count the existing pages once and leave room to come in shorter.
+  journey_tags:
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/mutual-childhood-bond
+    role: reinforce
+    status: proposed
+    alignment: planned
+    note: Readers see the children's enduring bond in the adults' easy companionship.
+- order: 13
   title: The failing weave
   status: written
   scene_id: domain/anvernish/book1/scenes/135-failing-weave
   plan_id: act1-failing-weave
-  note: Standalone untitled interlude after childhood and before the road. Only the reader sees an obscured presence testing a lattice in an unnamed cavern. The Watch learns nothing from this cutaway. Provisional space ~435 words.
+  note: Retain the untitled interlude intact at a travel break after 132 and before the ferry. No confirmed link to wildlife. Only the reader sees an obscured presence testing a lattice in an unnamed cavern. The Watch learns nothing from this cutaway. Provisional space ~435 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/nhaleth-arc#release-and-aberrant-power/pressure-within-prison
     role: delta
@@ -185,22 +202,22 @@ scenes:
     role: delta
     status: proposed
     alignment: existing
-- order: 13
+- order: 14
   title: Still young
   status: maybe
   plan_id: act1-still-young
   note: Deferred outside the reading sequence. Kimmi still young after the childhood attack. Optional separate scene; do not duplicate the youth flashback.
-- order: 14
+- order: 15
   title: Joining the watch
   status: maybe
   plan_id: act1-joining-the-watch
   note: Deferred outside the reading sequence. Kimmi just joining the watch. Whether it is used stays open.
-- order: 15
+- order: 16
   title: The road to Stonehollow
   status: written
   scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
   plan_id: act1-road-to-stonehollow
-  note: About three days mounted from Highmere to Stonehollow, bypassing Stoneford. Cross the Silverrun around day two and meet the stranded family on day three. Favor Kimmi's perspective. Enjoy the five soldiers' company on the road and at the ferry. Let Torven's observations and the stranded family's needs gradually bring the disturbance into focus. At the rest before the apple, only Kimmi witnesses the effort a tiny impulse of Power costs Kaelin. Favor the pebble and her affectionate practical response. No additional weave-sight demonstration. Preserve the shared apple transition into Youth. Provisional space ~1400 words.
+  note: Resume with ordinary ferry life around day two of three, bypassing Stoneford. Reach the stranded family on day three. Favor Kimmi's perspective. Enjoy the five soldiers' company on the road and at the ferry. Let Torven's observations and the stranded family's needs gradually bring the disturbance into focus. At the rest before the apple, only Kimmi witnesses the effort a tiny impulse of Power costs Kaelin. Favor the pebble and her affectionate practical response. No additional weave-sight demonstration. Preserve the shared apple transition into Youth. Flexible share ~1,400–1,700 words within the combined road allowance in 132.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/compartmentalized-attraction
     role: texture
@@ -216,7 +233,7 @@ scenes:
     role: texture
     status: proposed
     alignment: planned
-- order: 16
+- order: 17
   title: Youth flashback
   status: written
   plan_id: act1-ordinary-life-after
@@ -235,7 +252,7 @@ scenes:
     role: texture
     status: proposed
     alignment: planned
-- order: 17
+- order: 18
   title: Stonehollow approach
   status: written
   scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach

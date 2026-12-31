@@ -1,0 +1,64 @@
+id: domain/anvernish/book1/scenes/132-the-first-day-out
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 132
+act_id: domain/anvernish/book1/spine/act-1
+temporal_scope: book-present
+pov: Kimmi
+summary: >-
+  Return from the shared blanket to the five soldiers riding out of Highmere.
+  The evening departure and first day of travel give Kimmi and Kaelin time
+  to enjoy each other's company among friends. Brenna comes away from the
+  morning watering stop with a fifth knucklebone for her daughter.
+literary_intent: >-
+  Let readers feel the pleasure of finding those two frightened children
+  grown, happy and capable. Their easy coordination and the humor of the
+  company carry the contrast without anyone explaining it. Give the reader
+  time to settle into the ride and enjoy the inhabited countryside.
+reader_learning:
+  - Kimmi and Kaelin have built a good life with people they trust.
+  - The soldiers know one another well enough to appreciate what Brenna traded for the fifth bone.
+reader_wonder:
+  - What will the five find when they reach Stonehollow?
+reader_withhold:
+  - The prison, the cause of the disturbances and the later mine emergency.
+  - Kaelin's private use of Power and any explicit romantic resolution.
+author_requirements:
+  - Draw on the existing opening of 140 through the glove-buckle exchange. Count this material once. Preserve the miller, the night ride, the boy helping water the horses and Brenna's humor.
+  - Let both adults register as people enjoying the ride before leaving them. Use existing interactions and landscape. No added adventure, creature encounter or magical demonstration.
+  - Continue the same departure as 120. Reserve the Silverrun ferry, the observations on the far side, the family, private pebble and apple for 140.
+transition: >-
+  At a natural passage of time between the first day's companionship and
+  the crossing around day two, cut to the brief untitled interlude in 135.
+  Leave the exact break to development. No ominous cue from the patrol.
+cast:
+  appearing:
+    - name: Kimmi
+      id: domain/anvernish/world/bios/kimmi
+    - name: Kaelin
+      id: domain/anvernish/world/bios/kaelin
+    - name: Brenna
+      id: domain/anvernish/world/bios/brenna
+    - name: Garrick
+      id: domain/anvernish/world/bios/garrick
+    - name: Torven
+      id: domain/anvernish/world/bios/torven
+  impacting: []
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/kaelin
+    - domain/anvernish/world/bios/brenna
+    - domain/anvernish/world/bios/garrick
+    - domain/anvernish/world/bios/torven
+  locations:
+    - highmere
+    - the-northern-frontier
+  factions:
+    - watch
+  entities: []
+  artifacts:
+    - domain/anvernish/world/geography
+    - domain/anvernish/world/highmere

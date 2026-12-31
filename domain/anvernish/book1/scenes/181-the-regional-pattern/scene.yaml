@@ -8,7 +8,7 @@ act_id: domain/anvernish/book1/spine/act-2
 temporal_scope: book-present
 pov: Nysera
 summary: Displacement across territories changes Nysera’s assessment and objective.
-literary_intent: Reward the first inspection with a decision. Readers can connect independent lines of evidence.
+literary_intent: Reconnect readers with Nysera through her dry judgment and willingness to reconsider her own assumptions. Give the change in her objective more weight than the evidence itself.
 reader_learning:
 - Ordinary movements remain possible individually. The aggregate warrants extending her inquiry.
 reader_wonder:
@@ -18,6 +18,7 @@ reader_wonder:
 reader_withhold:
 - Containment failure as diagnosis, the prisoner’s identity, the Watch’s experience or foreknowledge of the ambush.
 author_requirements:
+- Keep the regional evidence brief. Let readers recognize the conscientious skeptic from the outpost in the way she weighs ordinary explanations and decides to keep looking. Avoid an inspection recap, a catalogue of animal movements or a separate wildlife mystery.
 - Use her own evidence. Leave geography, method and later convergence open. No compulsory meeting or Panther discovery.
 transition: Return to Kimmi making her own assessment from local reports.
 cast:

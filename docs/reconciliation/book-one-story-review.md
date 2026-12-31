@@ -28,9 +28,11 @@ Outside, Brenna, Garrick and Torven get ready to ride. Kimmi and Kaelin trade jo
 
 The story goes back to the schoolhouse where a Varkesh attack took both their families. Kaelin was twelve and Kimmi eight when the threads first came into focus unbidden and he saved her.
 
-Elsewhere, something immense tests a lattice. New strands replace broken ones. The spent strands keep accumulating.
+From the children sharing a blanket we return directly to the adults riding together. Their friends, the countryside and Brenna's trade for her daughter's fifth knucklebone give us time to enjoy the life they have now.
 
-The Watch rides on, knowing nothing of the lattice. The ride takes about three days. They cross the Silverrun by ferry and the signs of trouble accumulate. The stranded family brings the danger closer on the final afternoon. During a private moment at the rest, Kaelin works hard for a tiny effect with Power alone. Kimmi takes his efforts for granted. A pebble barely nudged by magic and easily moved by hand is the preferred joke. Kaelin cuts around a bruise on the last apple and shares it with Kimmi. A memory of a warm evening with friends lets us see how long she has wanted something she has scarcely admitted to herself.
+At a break in the journey, something immense tests a lattice. New strands replace broken ones. The spent strands keep accumulating.
+
+We return to the ferryman and the horses around the second day of the three-day ride. The Watch knows nothing of the lattice. The soldiers have their own reasons for concern as Torven reads the tracks. The stranded family brings the danger closer on the final afternoon. During a private moment at the rest, Kaelin works hard for a tiny effect with Power alone. Kimmi takes his efforts for granted. A pebble barely nudged by magic and easily moved by hand is the preferred joke. Kaelin cuts around a bruise on the last apple and shares it with Kimmi. A memory of a warm evening with friends lets us see how long she has wanted something she has scarcely admitted to herself.
 
 Back on the road, Kaelin turns the apple to find a strip of red neither has bitten. Their familiar teasing carries us toward Stonehollow. At the bridge Kimmi draws rein. A dinner pail sits level on a chip of slate. The only sound left is the water below.
 
@@ -42,9 +44,7 @@ The survivors have time to feel the cost. Kimmi works with local defenders to se
 
 Brenna treats Kimmi’s thigh without surprise at how quickly the wound has begun to close. Readers first see her unusual healing here. Once the wounded are cared for and her thigh is bandaged, Kimmi activates the brooch. The gore goes with the dust and grime. Her trousers are still torn, the dressing still in place. Now Brenna understands that hug, and Kaelin gets to see Kimmi enjoy his gift.
 
-On Nysera’s rounds, stretches of country seem quieter than they should. Animals move. Feeding grounds change. What matters to her is whether those ordinary explanations still hold when she considers where the animals have gone. A quiet patch of woodland is easy to explain. A pattern of abandoned territories is harder.
-
-Nysera has enough evidence to extend her inspection. She still cannot say what is driving the displacement. For the first time, she has to take seriously the possibility that the old warning was justified.
+Nysera would still share the guard’s joke. But what she could explain away at one post is harder to dismiss across several territories. She extends her inquiry without claiming to know the cause.
 
 The mine may simply have crossed into a creature’s territory. But animals keep fleeing toward Stonehollow along an approach where prospectors have suspended work. An experienced hunter felt something moving unseen there. Captain Rusk Halden helps Kimmi assess those reports and establish how the Watch and guild guards can protect residents and secure the mine despite their losses. Kimmi weighs what it will cost to ask her soldiers to go. With local protection and a request for support arranged, she gives them the night to recover. Later she finds Kaelin taking a moment alone and lets him have it.
 

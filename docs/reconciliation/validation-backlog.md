@@ -32,7 +32,16 @@ Each row represents one diagnostic. For V01–V07, decide which documents are re
 
 ## V22 · Act membership · resolved by S06
 
-`book1/scenes/135-failing-weave` declared Act One but was absent from its list. The written row now sits between Childhood and Road to Stonehollow.
+`book1/scenes/135-failing-weave` declared Act One but was absent from its list. The written row was restored. Following decision 0053 it sits between The First Day Out and Road to Stonehollow.
+
+## V25–V26 · Additional raw narrative ideas without front matter · open
+
+The 31 December opening review found 25 open diagnostics across V01–V21 and V23–V26. Both additional files predate the F3–F5 changes. Classify them with the other raw ideas before deciding how to handle their metadata.
+
+| ID | Class | File |
+|---|---|---|
+| V25 | Raw idea | `raw/narrative-ideas/cold-open-reader-orientation.md` |
+| V26 | Raw idea | `raw/narrative-ideas/panther-abnormal-behavior-aftermath.md` |
 
 ## V23–V24 · Panther continuity · open
 

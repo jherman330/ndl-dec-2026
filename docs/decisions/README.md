@@ -53,3 +53,6 @@ These records persist standing decisions so a closed question can be cited as ad
 | [0048-kimmi-initial-strength.md](0048-kimmi-initial-strength.md) | Revised initial strength and pending review of scenes 100 and 145. |
 | [0051-opening-magical-discovery.md](0051-opening-magical-discovery.md) | F1 resolved. Private Power in 140 and reader discovery of rapid healing in 180. |
 | [0052-stonehollow-response.md](0052-stonehollow-response.md) | F2 resolved. Dispatch, travel, local response and the fresh mine emergency. |
+| [0053-road-interlude.md](0053-road-interlude.md) | F3 resolved. Return to the adults before the roadside interlude. |
+| [0054-nysera-inspection.md](0054-nysera-inspection.md) | F4 resolved. Nysera’s character connects the inspection with her return. |
+| [0055-opening-composition.md](0055-opening-composition.md) | F5 and the opening assessment through Mine Aftermath closed at design level. |

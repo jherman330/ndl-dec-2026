@@ -100,6 +100,10 @@ Continue the same crisis into III. Relief, grief, tenderness, bewilderment and f
 
 ## Scene and spine design
 
+Keep separate NDL cards for distinct purposes and viewpoints. Choose manuscript breaks for the reader. In the opening, follow Kaelin from the water through the Commission as one morning. Cut away to Nysera. Return to Training Grounds and carry the gathering through the Gift, with a clear handoff from Kaelin to Brenna. Break for the Rift and return to the Tavern. Leave typography and chapter divisions open.
+
+During beat development, read each connected pair together and give each change of place or viewpoint one clear orientation. During context selection, check the preceding card's exit and any available closing prose against the receiving card's transition. Carry forward time, location, company, ongoing activity, tone and viewpoint knowledge. Respect each observer's limits, especially Brenna's distance from the whisper. In prose, avoid repeated arrivals, setting introductions, recaps and artificial endings. Read the joined pages before deciding whether pacing warrants cuts.
+
 At book level, examine whether the scenes collectively advance, reveal, reinforce, challenge, test or pay off the central narrative. A scene need not advance every journey or explicitly address the theme. Quiet intimacy, humor, atmosphere, combat, discovery, world texture and rest are legitimate contributions to the reader's experience. Assess their purpose in context rather than enforcing a scene-by-scene thematic quota.
 
 When expanding the draft spine, use the central question to look for consequential choices, credible motivation and escalating responsibility. Test whether the three journeys converge in the resolution while preserving the protagonists' agency. Use the narrative-spine assessment skill as a diagnostic lens, not a formula or a prose-generation instruction.

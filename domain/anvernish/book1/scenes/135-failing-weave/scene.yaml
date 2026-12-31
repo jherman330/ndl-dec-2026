@@ -8,7 +8,7 @@ act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
 pov: External
 literary_intent: >-
-  Brief disembodied cinematic interlude establishing the larger threat and magical wonder before the road to Stonehollow. Travel from living landscape into barren dark woodland and descend a vast distance into ancient stone. Reveal a beautiful immense prison under patient, intelligent pressure. Let accumulating broken threads imply deterioration despite repair.
+  Brief disembodied cinematic interlude during the ride to Stonehollow. Travel from living landscape into barren dark woodland and descend a vast distance into ancient stone. Reveal a beautiful immense prison under patient, intelligent pressure. Let accumulating broken threads imply deterioration despite repair.
 reader_learning:
   - An immense unidentified presence is confined by a vast magical lattice.
   - Broken strands are replaced by power from an unidentified source, yet spent strands accumulate below.
@@ -19,12 +19,14 @@ reader_wonder:
   - How long can the bindings hold?
 reader_withhold:
   - The prisoner's identity, human host, history, location name, Sylvan's involvement, mountain consciousness, repair source and eventual escape.
-  - Any confirmed causal explanation for the woodland disturbance.
+  - Any confirmed causal explanation for the woodland disturbance or link to regional wildlife behavior.
 beats_id: domain/anvernish/book1/beats/135-failing-weave
 summary: >-
   Author truth: the imprisoned demon within Aldemar is testing the ancient mountain prison. The reader sees only an obscured dark form, the immense lattice and repeated damage and repair. No escape occurs.
 transition: >-
-  Standalone untitled interlude after childhood and before the road. Return to the Watch in the next scene without a character witnessing or knowing this event.
+  Keep the existing untitled prose intact at a natural travel break after
+  132. Resume ordinary ferry traffic in 140. No member of the Watch witnesses
+  the lattice. Avoid a synchronized reaction or a causal bridge to the animals.
 author_requirements:
   - Roughly 300–450 words as flexible guidance; no dialogue, exposition, named viewpoint or internal monologue.
   - Use a disembodied mind's-eye sweep across terrain into barren dark woods, then a long descent into an immense cavern.

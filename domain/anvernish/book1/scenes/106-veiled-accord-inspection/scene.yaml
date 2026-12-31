@@ -22,9 +22,10 @@ reader_withhold:
 author_requirements:
 - Keep the interview companionable and understated. Let them share the joke about the duty. Give the guard the dignity of someone who knows his post.
 - Distinguish what has become folklore in conversation from what the Accord retains in its records and what Nysera has personally learned. Avoid a history lecture or any claim that the order has forgotten the imprisonment.
-- Consider a small irregularity the guard mentions in passing. Nysera can decide it merits an ordinary check without suspecting anything supernatural. Reserve the wider pattern and decision to extend her inquiry for 181.
-- Leave the dialogue, exact outpost location, route, irregularity and follow-up method for beat development. No inspection of the cage or implication of a permanent cordon.
-transition: Return to Highmere for training. Revisit her only once the evidence changes her assessment.
+- Let Nysera's dry humor put the guard at ease. She takes his boredom seriously enough to hear him out even when she shares his doubts. Give him room to surprise or amuse her.
+- Any irregularity can pass in a few words. The interview needs no planted clue, missing animal or promised callback. Save the broader assessment and decision to extend her inquiry for 181.
+- Leave dialogue, outpost location and method open. No inspection of the cage or implication of a permanent cordon.
+transition: Make a clear break from Kaelin's morning to Nysera at the outpost. Return to Highmere for training after the interview. Revisit Nysera only once the evidence changes her assessment.
 cast:
   appearing:
   - name: Nysera
