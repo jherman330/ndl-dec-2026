@@ -10,16 +10,16 @@ pov: Kimmi
 literary_intent: >
   Show the happy lives Kimmi and Kaelin built after their shared loss.
   Two years before the book-present, Kimmi is eighteen and Kaelin twenty-two.
-  Show Kimmi enjoying time with her own friends. Reveal her longstanding
-  attraction to Kaelin through playful flirting and a small private observation,
-  such as noticing his broad shoulders. His apparent obliviousness remains ambiguous.
-  Keep the scene warm, brief and funny; do not make their bond a debt for her rescue.
+  Let Kimmi's delight in her friends and her own quick humor carry the evening.
+  She can flirt easily with Kaelin but struggles to say what she wants most.
+  Keep his response open to interpretation through her eyes. Do not make
+  their bond a debt for her rescue.
 reader_learning:
   - Kimmi has a fulfilling social life and friends who can read her feelings.
   - Her attraction to Kaelin predates the present assignment.
   - Their shared history includes ordinary happiness.
 reader_wonder:
-  - Does Kaelin recognize her interest?
+  - How much does Kaelin recognize, and how much might he choose to leave unacknowledged?
 reader_withhold:
   - Kaelin's private romantic intentions.
   - Their eventual commitment and future magical developments.
@@ -27,13 +27,14 @@ beats_id: domain/anvernish/book1/beats/145-youth-flashback
 summary: >
   At a local social gathering near Highmere, Kimmi enjoys her friends and
   their teasing. Kaelin joins them.
-  She flirts lightly and notices him with more than platonic interest.
-  He enjoys their company but leaves for another communal activity without
-  responding as she hoped. Her friends recognize her interest and share her
-  affectionate exasperation. Exact activity, dialogue and gestures remain open.
+  Kimmi brushes his already clean sleeve. His warm reply gives her no
+  certainty about what he understood. When he goes to help raise the poles,
+  her friends delight in teasing her about the exchange. She can laugh
+  with them even as she feels the ache of what she cannot yet name aloud.
+  The evening remains hers to enjoy.
 transition: >
-  Return to the book-present road toward Stonehollow. The memory consumes no
-  present-day travel time.
+  Enter directly from the shared apple in 140 and resume that same moment
+  in 150. No intervening scene, explanation or elapsed road time.
 cast:
   appearing:
     - name: Kimmi
@@ -58,4 +59,6 @@ dependencies:
   entities: []
   artifacts: []
 author_requirements:
-- Compress around the friends, humor, attraction and private hesitation. Retain the toast’s warmth without the trough feat. Return directly to the apple.
+- Remove the trough incident and its callback in the toast during prose revision. Add no replacement feat of strength.
+- Protect the clean-sleeve exchange, the friends' teasing, the punctual goat joke and the warmth of the toast. Keep Kaelin's response ambiguous without portraying him as genuinely oblivious.
+- Compress selectively. Preserve the closing rhythm of fiddle and mallet, Kimmi's last glance at his shoulders and her return to her friends. Let the dialogue and emotional turn determine length.

@@ -204,7 +204,7 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
   plan_id: act1-road-to-stonehollow
-  note: Keep the Watch's banter, the stranded family's needs and the first signs of displacement in front. An optional moment of deliberate sight during the Silverrun crossing can show curiosity about a natural pattern. No diagnosis, new ferry magic or repeated lesson. Protect the apple handoff. Provisional space ~1400 words.
+  note: Favor Kimmi's perspective. Enjoy the five soldiers' company on the road and at the ferry. Let Torven's observations and the stranded family's needs gradually bring the disturbance into focus. No weave-sight demonstration needed. Preserve the shared apple transition into Youth. Provisional space ~1400 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/compartmentalized-attraction
     role: texture
@@ -220,7 +220,7 @@ scenes:
   status: written
   plan_id: act1-ordinary-life-after
   scene_id: domain/anvernish/book1/scenes/145-youth-flashback
-  note: Two years earlier, Kimmi at eighteen enjoys her friends and tries to catch Kaelin's eye. Keep the teasing and his ambiguous response at twenty-two. Compress around the friendship and emotional risk. Preserve the apple transition. Provisional space ~1400 words.
+  note: Two years earlier, eighteen-year-old Kimmi delights in her friends and finds flirting easier than admitting deeper feelings. Keep the clean-sleeve exchange, teasing and uncertainty about how much Kaelin, twenty-two, chooses to acknowledge. Cut the trough without another strength display. Preserve the uninterrupted shared apple on both sides. Compress selectively around the best dialogue and the warmth of the evening. Flexible estimate ~1400 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#romantic-vulnerability/lives-in-the-moment
     role: delta
@@ -239,7 +239,7 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
   plan_id: act1-stonehollow-approach
-  note: Return from the apple and youth memories, then reach Stonehollow quickly. Keep mining-road worldbuilding. Escalate with tangible last-mile evidence. Do not restage fleeing wildlife or a creature encounter; the road already carries that function. Texture only. Provisional space ~960 words.
+  note: Return directly from Youth to the shared apple. Let the unanswered Stonehollow irons and abandoned wagon turn companionship gradually to apprehension and readiness. Keep the soldiers' competing interpretations and Kimmi's concern for the woman's brother. No creature encounter or explanation. End Act I at the bridge with the leveled dinner pail and the sound of running water. Provisional space ~960 words.
   journey_tags:
   - track_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility
     role: texture
