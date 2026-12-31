@@ -223,15 +223,18 @@ def test_live_book_overlay_uses_current_projection() -> None:
     childhood_before = scene_prose_hash(CHILDHOOD, root=ROOT)
     projection = project_journeys(LIVE_WORK, root=ROOT)
     model = overlay_model(LIVE_WORK, root=ROOT)
-    assert model["counts"]["primary_plan_rows"] == len(projection["plan"]) == 34
+    assert model["counts"]["primary_plan_rows"] == len(projection["plan"]) == 36
     assert model["counts"]["alternatives"] == 1
     assert model["counts"]["tracks"] == 18
     assert model["counts"]["unmapped_milestones"] == len(projection["unmapped_milestones"])
     assert "act3-rift" not in {column["plan_id"] for column in model["columns"]}
     assert {column["act_order"] for column in model["columns"]} == {1, 2, 3, 4, 5}
     ids = [row["plan_id"] for row in projection["plan"]]
-    opening = ["act1-ordinary-life", "act1-morning-by-the-water", "act1-training-grounds", "act1-tavern"]
+    opening = ["act1-ordinary-life", "act1-morning-by-the-water", "act1-commission",
+               "act1-training-grounds", "act1-gift", "act1-tavern"]
     assert [key for key in ids if key in opening] == opening
+    assert projection["plan"][ids.index("act1-commission")]["scene_id"].endswith("/106-the-commission")
+    assert projection["plan"][ids.index("act1-gift")]["scene_id"].endswith("/108-the-gift")
     morning = projection["plan"][ids.index(opening[1])]
     assert morning["scene_id"] == "domain/anvernish/book1/scenes/105-a-morning-by-the-water"
     assert morning["journey_tags"][0]["role"] == "reinforce"

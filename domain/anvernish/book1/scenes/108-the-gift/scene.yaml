@@ -1,0 +1,61 @@
+id: domain/anvernish/book1/scenes/108-the-gift
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 108
+act_id: domain/anvernish/book1/spine/act-1
+temporal_scope: book-present
+pov: Brenna
+summary: >-
+  In Highmere, Brenna sees Kaelin give Kimmi a brooch and whisper its
+  purpose. She catches every bit of Kimmi's delight and none of the words
+  that prompted it.
+literary_intent: >-
+  Give Brenna the pleasure of noticing something about two friends.
+  Let the reader feel the value of Kaelin's attention before discovering
+  the practical use of the gift. Give their affection room to be easy.
+reader_learning:
+  - Kaelin went to considerable trouble for Kimmi. She treasures the brooch.
+  - Brenna recognizes their closeness and can find it privately amusing.
+reader_wonder:
+  - question_id: domain/anvernish/book1/questions/what-has-kaelin-commissioned
+    text: What has Kaelin commissioned, for whom, and what does it do?
+    state: partially_answered
+reader_withhold:
+  - The words of the whisper, the brooch's function and confirmation of the cleaner's part in making it.
+  - The identity of the fourth soldier in the forthcoming assignment.
+author_requirements:
+  - Stay with Brenna. She can see the exchange from a natural distance. Keep her interpretation her own and avoid ominous hindsight.
+  - Kimmi admires the brooch. Kaelin leans in and whispers what it does. Kimmi beams, asks “Really?”, squeals and jumps into his arms for an exuberant hug. Let him catch her and enjoy it.
+  - Show how much she values the gift in a small act of care. No demonstration yet. Neither needs to declare a romantic commitment.
+  - Keep this short. Leave the precise setting and surrounding dialogue open. Preserve the tavern entrance and the later discovery at the horses.
+transition: >-
+  Return to the company of the Watch for the tavern celebration before
+  news arrives from Stonehollow.
+cast:
+  appearing:
+    - name: Brenna
+      id: domain/anvernish/world/bios/brenna
+    - name: Kaelin
+      id: domain/anvernish/world/bios/kaelin
+      familiarity: personal
+      name_known: true
+    - name: Kimmi
+      id: domain/anvernish/world/bios/kimmi
+      familiarity: personal
+      name_known: true
+  impacting: []
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/brenna
+    - domain/anvernish/world/bios/kaelin
+    - domain/anvernish/world/bios/kimmi
+  locations:
+    - highmere
+  factions:
+    - the-watch
+  entities: []
+  artifacts:
+    - domain/anvernish/world/highmere
+    - domain/anvernish/world/magic-system

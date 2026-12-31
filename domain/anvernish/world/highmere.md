@@ -30,6 +30,8 @@ Existing Act One Watch tavern remains distinct; its established details take pre
 - The Golden Filament — Lorian Vale (62), studies persistent weaves in manufactured objects. Genuine magical items rare and expensive; established magic rules govern; no new weaving capability implied.
 
 ## Everyday commerce
+A professional cleaner uses practical weaving to care for garments and armor. Her ordinary business is accessible to customers who could never afford to commission a portable enchantment. Leave her name and premises open.
+
 - The Golden Crust — Agnes Butterfield (52), bread, honey cakes, fruit pastries, opens before sunrise.
 - The Flour Dust Bakery — Pippa Reed (26), enthusiastic inventive pastry baker.
 - The Copper Kettle — Martha Fenley (45), family restaurant, stews, roasted meats, vegetables, bread.

@@ -9,6 +9,7 @@ temporal_scope: book-present
 literary_intent: >-
   Deliver the human payoff of the rescue and turn a local victory into a larger mystery. Reveal the complementary personalities of Kimmi and Kaelin through their responses to success, shared duty and mutual understanding. Let the soldiers' perspective reinforce Kaelin's extraordinary but limited combat ability. Allow relief and grief to coexist before renewed purpose.
 reader_learning:
+  - The expensive Highmere commission was a personal cleaning brooch. Its practical use explains why Kimmi was so delighted.
   - Kimmi earns trust through decisive orders and genuine care. She weighs her soldiers' safety alongside the danger to civilians.
   - The suspended prospect gives the patrol a specific approach to assess and report on. All prospectors are accounted for.
   - The rescue matters deeply to the settlement.
@@ -17,6 +18,9 @@ reader_learning:
   - Meditation is part of Kaelin's established recovery discipline after magical exertion.
   - Experienced soldiers recognize Kaelin's unusual combat judgment without understanding its mechanism.
 reader_wonder:
+  - question_id: domain/anvernish/book1/questions/what-has-kaelin-commissioned
+    text: What has Kaelin commissioned, for whom, and what does it do?
+    state: resolved
   - question_id: domain/anvernish/book1/questions/what-larger-disturbance-might-explain-the-creatures
     text: What larger disturbance might explain the creatures' presence and behavior?
     state: reinforced
@@ -30,6 +34,7 @@ summary: >-
 transition: >-
   After the decision to investigate the Elderwood in the morning, close late at night with Kimmi respecting Kaelin's solitude during recovery. End Scene 180 there. The stalking sequence belongs to the next independent scene and must not be realized within Scene 180.
 author_requirements:
+  - Give Kimmi a brief, affectionate payoff with Kaelin and Brenna after urgent care. Let the change in her appearance explain the gift. Preserve the wound, dressing, torn clothing and damaged equipment. Keep the final private recovery moment intact.
   - Let Kimmi accept local expertise. She can reassure a frightened young defender and return instantly to command. Avoid a speech or a display of infallibility.
   - A grateful family's uncertainty gives the danger human weight. An experienced hunter's unease supports the decision without identifying a presence, its quarry or its cause.
   - Account for outstanding mine rescue duties, defenses and reporting. Distinguish the known route to the prospect from evidence of what disturbed the animals.

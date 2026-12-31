@@ -35,7 +35,7 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
   plan_id: act1-mine-fight
-  note: Cinematic mine rescue. Spatial clarity and crawler presence may be enhanced. Required outcomes, injuries, Time, the cart, and Kimmi's lattice stay. Connecting choreography is flexible. No new magical capability. Contrast the stone's unfamiliar patterns with his own practiced Time. He observes Kimmi's internal structure without touching or interpreting it.
+  note: Cinematic mine rescue. Spatial clarity and crawler presence may be enhanced. Required outcomes, injuries, Time, the cart, and Kimmi's lattice stay. Connecting choreography is flexible. No new magical capability. Contrast the stone's unfamiliar patterns with his own practiced Time. He observes Kimmi's internal structure without touching or interpreting it. Kimmi emerges dripping with crawler gore. Preserve the mystery of the brooch through the rescue.
   journey_tags:
   - track_ref: domain/anvernish/book1/spine/kimmi-arc#vitality
     role: reinforce
@@ -60,7 +60,7 @@ scenes:
   status: written
   plan_id: act1-aftermath
   scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
-  note: Preserve rescue payoff and soldier reactions. Kimmi restores order with local help, steadies a frightened defender and weighs the cost of sending her people to assess the woodland approach to a suspended prospect. Rest overnight. Close on Kaelin’s solitude.
+  note: Preserve rescue payoff and soldier reactions. Kimmi restores order with local help, steadies a frightened defender and weighs the cost of sending her people to assess the woodland approach to a suspended prospect. Rest overnight. Close on Kaelin’s solitude. Once casualties are cared for, let Brenna and the reader discover the brooch's purpose through Kimmi's use.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/responsibility-at-stonehollow
     role: delta

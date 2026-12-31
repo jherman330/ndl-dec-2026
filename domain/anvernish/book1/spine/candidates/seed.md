@@ -187,3 +187,7 @@ Treat this as a high-priority causality and characterization enrichment for the 
 ## Next installment
 
 Further author guidance may be added; no candidate spine generated yet.
+
+## LI-09 — Concealed multi-weaving
+
+Deferred author question, outside active canon. Could Kaelin already combine dimensions in simple, private workings, conceal them under pressure from the clergy's single-thread doctrine and develop serious multi-weaving later? Consider what he would fear, who could know and how his viewpoint could remain candid. Revisit the Time-only reader milestone, earlier demonstrations, identity journey and the uniqueness of intervening in Sylvan's working before adopting any change. LI-02 uses observation alone. No revision to Kaelin's powers is authorized here.

@@ -466,6 +466,12 @@ An elder female who knew Sylvan in youth still mothers her. Preserve her private
 
 The distant sighting and hidden sprigs belong on the ascent. First contact moves from the candidate mountain meeting to the Sanctum courtyard. The scent attracts attention and affection endures without it. Keep both perspectives before Sylvan's departure. Remembered Joy is a warm fragment of friendship with young Aldemar. This does not settle SD-05, establish romance or reveal survival. Cards 300 and 310 are drafts. Dialogue, choreography, detailed beats, heatmaps and prose await review.
 
+## LI-02 — The cleaning brooch
+
+Author approved planning integration of [installment 4A](../book1/spine/candidates/seed.md) with refinements. Replace the gore-only restriction with general personal cleaning under [the item rules](../world/magic-system.md#kimmis-cleaning-brooch-li-02). Two uses at full capacity. Combine the proposed commercial weaving and cleaner visits in one return to the skilled cleaner making it. Kaelin observes and collaborates within his existing capabilities. No Alpine Lion callback.
+
+The gift belongs to Brenna's viewpoint. Preserve the private whisper, Kimmi's delighted “Really?”, squeal and leap into Kaelin's arms. Brenna learns what it does with the reader during mine recovery. “Best. Present. Ever.” remains optional. Cards 106 and 108 are drafts. Later revisions of 170 and 180 must preserve injuries, urgent care and the quiet close. LI-09 is captured separately for discussion only.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

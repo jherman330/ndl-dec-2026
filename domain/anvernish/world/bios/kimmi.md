@@ -108,6 +108,10 @@ facts:
     confidence: observed
     stance: fact
     true_in: book-present
+  - statement: Kimmi owns and treasures the brooch Kaelin gives her. She knows its purpose from his private explanation.
+    confidence: observed
+    stance: fact
+    true_in: domain/anvernish/book1/scenes/108-the-gift
   - statement: Kimmi's and Kaelin's families are killed in the childhood attack.
     confidence: observed
     stance: fact

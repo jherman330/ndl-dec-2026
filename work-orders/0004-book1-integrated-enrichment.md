@@ -308,3 +308,7 @@ Carry Sylvan's recognition into the grotto card when developed. Keep her investi
 ### LI-06/07 · Planning integrated
 
 Review [300](../domain/anvernish/book1/scenes/300-the-alpine-lions/scene.yaml) and [310](../domain/anvernish/book1/scenes/310-how-long-little-one/scene.yaml) before detailed execution. Wings Above the Peaks belongs on the ascent. Remembered Joy stays within Sylvan's present perspective. Preserve both before her departure. SD-05 remains open.
+
+### LI-02 · Planning integrated
+
+Review 106 and 108 before detailed execution. Preserve Brenna's limited viewpoint and the unanswered question until 180. Carry the gore and cleaning reveal into later page revisions of 170 and 180. Check possession and disclosure in intervening scenes during R07. [LI-09](../domain/anvernish/book1/spine/candidates/seed.md#li-09--concealed-multi-weaving) is deferred only. LI-08 and SD-05 remain open.

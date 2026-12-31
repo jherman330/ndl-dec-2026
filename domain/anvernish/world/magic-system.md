@@ -305,6 +305,14 @@ The prison is a persistent binding and is deteriorating. Exact physical and magi
 
 The detailed mechanics of creating, sustaining, modifying, and dismantling permanent bindings are deferred.
 
+### Kimmi's cleaning brooch (LI-02)
+
+A costly custom commission from a Highmere cleaner. Even a skilled professional finds it difficult to bind her service into something small enough to wear. Kaelin contributed observations through weave-sight. The cleaner did the weaving. Exact price, materials, appearance and trigger remain open.
+
+Deliberate activation cleans the wearer, including skin, hair, clothing, armor and worn equipment. It removes blood, entrails, grime, mud, dust, sweat, stains and associated odors. Intentional color, finishes and protective oils remain. It leaves living tissue, clots, wounds and dressings alone. It cannot mend, heal, disinfect, neutralize poisons, prevent fresh dirt or clean bystanders and nearby objects.
+
+At full capacity it gives two complete cleanings. Capacity returns gradually and passively over roughly a day from empty and stops at two. Leave the energy source and construction open. This item establishes no general replenishment rule for other bindings.
+
 Yigoryl's staff comes from the heart of the mythic tree of all life. White. Gold inlay. About six feet. About forty pounds. Close to indestructible. It stands against the demon and has an unusual relationship with aberrant weaves. Whether it can change length is open. Its properties do not mean every artifact has a will, an affinity, or a bond with a wielder. Kimmi takes the staff later. That does not erase her earlier combat with sword, shield, and daggers.
 
 ## 16. Bodily enhancement

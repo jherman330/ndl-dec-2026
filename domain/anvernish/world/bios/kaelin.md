@@ -183,6 +183,7 @@ Aldemar always pushed boundaries. He accidentally opened a rift into the Demon L
 
 Kimmi is Vitality. They have known each other since the childhood attack. Both families died in that attack. The community raised them. Their relationship is already substantial when Book One begins. They operate as partners. There is attraction and attachment. They have not yet chosen each other as romantic partners. They trust each other with their lives. Admitting what they feel for each other is harder. They grow willing to risk that vulnerability together.
 
+He notices the small daily inconveniences Kimmi puts up with and takes pleasure in solving them for her. He is comfortable receiving her exuberant affection even when neither speaks about what it means.
 Kimmi is a capable, independent woman whom he respects and trusts. She becomes the more physically imposing combatant.
 
 Kimmi is a captain. She reports to Commander Aldric Venn, and that command is not current childhood. That superior is the local leader. The watch answers through that local leader to the crown.

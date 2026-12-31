@@ -10,7 +10,11 @@ Outside Highmere, Elsie is in the ditch again. Kimmi sets a few soldiers to pull
 
 In Highmere, Kaelin buys a favorite breakfast and settles where he can watch fishermen casting their nets on the Silverrun. One of them works a little magic into the job. Kaelin opens his weave-sight deliberately. He can follow some of the threads and loses the pattern in others. He has no idea how to reproduce the whole working. Trying to follow it is one of the pleasures of a morning to himself.
 
+He calls on a professional cleaner who has been working on an expensive commission for him. He spots something in the binding that she can put to use. She knows why his first suggestion would cause trouble, and he stays to watch her try a better one.
+
 In the Watch Quarter, Kaelin spars with Brenna and the other soldiers. Among the threads he can see, Time is one he knows how to use. For an instant he knows what is about to happen. He can afford a small, unhurried movement because he begins it so early. His companions have to find openings they can recognize for themselves. Helping one of them improve gives him as much pleasure as getting it right himself. Brenna has a practiced eye of her own, a dry tongue and no hesitation about putting his ideas to the test.
+
+Later Brenna sees Kaelin give Kimmi a small brooch. He leans in to whisper something she can’t hear. Kimmi beams. “Really?” With a squeal she jumps into his arms and he catches her, laughing. Brenna is left to wonder what he told her.
 
 At the tavern, Brenna and Kimmi have the easy familiarity of people used to working together. By evening a messenger has brought the Watch worrying, incomplete reports from Stonehollow. Ordered to take four, Kimmi names Brenna and picks the two soldiers at the dice. She trusts Brenna's judgment in the field. That still leaves one. Kaelin is already waiting by the horses. She counted him without looking.
 
@@ -26,11 +30,13 @@ Centuries earlier, Aldemar works with the kinds of threads Kaelin can see. In hi
 
 ## II · The Northern Frontier
 
-At Stonehollow the assignment becomes a rescue. Renn and the children are in danger inside the mine. Kaelin can pick out threads in stone and see a pattern inside Kimmi lending her strength as she gets a loaded cart moving. How it works escapes him. Brenna helps Renn out, then turns her spear on the crawler. Kaelin has enough concentration left to look ahead or to watch her spear. He chooses the spear. Their timing gets them through.
+At Stonehollow the assignment becomes a rescue. Renn and the children are in danger inside the mine. Kaelin can pick out threads in stone and see a pattern inside Kimmi lending her strength as she gets a loaded cart moving. How it works escapes him. Brenna helps Renn out, then turns her spear on the crawler. Kaelin has enough concentration left to look ahead or to watch her spear. He chooses the spear. Their timing gets them through. Kimmi comes out dripping with crawler gore.
 
 On Nysera’s rounds, stretches of country seem quieter than they should. Animals move. Feeding grounds change. What matters to her is whether those ordinary explanations still hold when she considers where the animals have gone. A quiet patch of woodland is easy to explain. A pattern of abandoned territories is harder.
 
 The survivors have time to feel the cost. Kimmi works with local defenders to secure the damaged gate and organize relief. She can stop to reassure a frightened young soldier and turn straight back to giving orders. When a grateful parent asks if it’s over, she has no easy answer.
+
+Once the wounded are cared for and her thigh is bandaged, Kimmi activates the brooch. The gore goes with the dust and grime. Her trousers are still torn, the dressing still in place. Now Brenna understands that hug, and Kaelin gets to see Kimmi enjoy his gift.
 
 The mine may simply have crossed into a creature’s territory. But animals keep fleeing toward Stonehollow along an approach where prospectors have suspended work. An experienced hunter felt something moving unseen there. Kimmi weighs what it will cost to ask her soldiers to go. With local protection and a request for support arranged, she gives them the night to recover. Later she finds Kaelin taking a moment alone and lets him have it.
 
