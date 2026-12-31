@@ -7,7 +7,7 @@ act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: primordial
 literary_intent: >
   Evoke wonder at the incomprehensible scale of primordial
-  existence. Depict a primordial dragon god traveling through
+  existence. Depict an unnamed primordial dragon traveling through
   emerging realities. Something about a barren planet catches
   his attention. Mildly curious about what might develop there,
   he casually creates a sun with his breath and continues
@@ -16,17 +16,19 @@ literary_intent: >
   Convey the enormous disparity between the magnitude of
   the event and its significance to the dragon.
 reader_learning:
-  - Beings of incomprehensible power exist.
-  - Creation on a cosmic scale can be effortless.
+  - A being of immense power and unmistakably draconic form moves through space as realities emerge.
+  - The little stone is a barren planet. A single casual breath creates its sun.
 reader_wonder:
-  - What is this being?
+  - What kind of being can do this with a breath?
   - What caught his attention?
   - What will become of the world?
 reader_withhold:
-  - The being is a primordial dragon god.
+  - The being's name, origin and nature beyond the draconic form. Leave divinity unresolved.
   - The barren rock is the future world of Avernesh.
-  - The fire becomes its sun.
-  - The specific reason the planet caught his attention.
+  - The future significance of this world and its connection to the story ahead.
+  - The particular reason this planet caught his attention. Leave it unexplained.
+author_requirements:
+  - Keep the first line and the closing image of moving shadows. Anchor the scale before returning to the image of a little stone. Preserve the lyrical voice and the ease of creation.
 required_text:
   opening_line: "He existed before time and space knew which direction to go."
 beats_id: domain/anvernish/book1/beats/000-cold-open

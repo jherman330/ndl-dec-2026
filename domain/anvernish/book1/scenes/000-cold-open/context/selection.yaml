@@ -1,4 +1,4 @@
-input_hash: f2746329318b10141e422da072085f0cdba16a5921f7a66bd1796b3cd391ce2a
+input_hash: 77e1b6b7a96260d0e6348e2bfd889103cd68cbc84b947ed0b3493bbaab9cf0a5
 inventory_includes: []
 requested_sources: []
 selected:
@@ -61,7 +61,7 @@ selected:
   rationale: Open magic questions that bound this opening, including magic origin, the relationship between dimensions and planes, the complete dimensional taxonomy, and the Power and Force boundary.
 - source_id: domain/anvernish/book1/spine
   section_id: point-1
-  rationale: Book direction for this cold open. The dragon looks upon the earth rock and makes a sun. The page does not name him. The reader is not told the rock is Avernesh or that the flame is the sun.
+  rationale: LI-08. Show the draconic form and make the planet and creation of its sun clear. Withhold both names and leave divinity open.
 projection:
 - kind: character
   text: 'Viewpoint familiarity for this scene. Knowing someone does not always mean knowing or using a name. Reader-facing identity secrets remain withheld even when the novelist knows them. - the primordial dragon: appears. Familiarity: stranger. the viewpoint does not know or use a personal name. The declared cast is an expectation, not an allowlist. Incidental people, creatures, and names may still appear.'
@@ -115,7 +115,7 @@ projection:
   - source_id: domain/anvernish/book1/spine
     section_id: point-1
 - kind: creation
-  text: This opening is the cold open. The dragon looks upon the earth rock and makes a sun. He moves on. The page does not name the dragon. The reader is not told the rock is Avernesh or that the flame is the sun. Something about the barren planet catches his attention. The specific reason the planet caught his attention is not established. No source gives that reason, and it is not an established withheld truth. Power concerns raw energy and physical power, and is the ability to impart, concentrate, and release extraordinary energy. Known later applications of Power weaving do not exhaust the dimension. Whether Power creates, transfers, or redirects energy is open. The sources do not establish a cosmological mechanism for the sun, and they do not lock a creation myth. Proposed ages named Primordial, Ancient, Great Civilizations, Catastrophe, and Present are scaffolding, not locked history. An unknown capability is not established merely because it is possible.
+  text: An unnamed dragon pauses over a barren planet in space and breathes its sun into existence. His interest remains unexplained. Power concerns raw energy and physical power, and is the ability to impart, concentrate, and release extraordinary energy. Known later applications of Power weaving do not exhaust the dimension. Whether Power creates, transfers, or redirects energy is open. The sources do not establish a cosmological mechanism for the sun, and they do not lock a creation myth. Proposed ages named Primordial, Ancient, Great Civilizations, Catastrophe, and Present are scaffolding, not locked history. An unknown capability is not established merely because it is possible.
   sources:
   - source_id: domain/anvernish/book1/spine
     section_id: point-1
@@ -213,7 +213,7 @@ unresolved_questions:
 - Whether mountains, forests, and other formations hold concentrated magic because of ancient imprints is open.
 - The Dragon Lord name from older raw discussion is not locked.
 contradictions:
-- The scene card and literary intent call the being a primordial dragon god. Standing world and magic sources say the dragon is close to a god, and whether it is a god is open. Preserve both. Do not silently settle the god question.
+- The older card called the dragon a god. LI-08 leaves that classification open in accord with the world sources.
 - World cosmology says whether the dragon and the demon lord know each other is open. Ancient powers and the magic-system ancient-powers section say they know each other. Preserve the conflict.
 - World cosmology and the dimensions table lock Power as the dragon's dimension, and the Power section says the dragon possesses extraordinary mastery of that dimension. Magic origin still leaves how the dragon relates to Power open. Preserve both.
 - Magic identity says a weaver does not request magic from a god, and magic is intrinsic to the world. Religion leaves which theology is true open, and origin leaves whether ancient beings are gods open. Do not invent a divine source for magic or for the sun.

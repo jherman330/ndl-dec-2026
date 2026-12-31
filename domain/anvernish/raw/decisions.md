@@ -480,6 +480,10 @@ The gift belongs to Brenna's viewpoint. Preserve the private whisper, Kimmi's de
 
 [Decision 0050, clarification](../../../docs/decisions/0050-kaelin-early-multi-weaving.md#author-clarification--first-successful-combination) replaces first access to Power at the Sanctum with growing control there. Earlier minor successes include Power used separately. No successful combination precedes the Sanctum. The Panther intervention does not count as constructing a combined weave.
 
+## LI-08 — Cold-open orientation
+
+The author accepted the [orientation recommendation](narrative-ideas/cold-open-reader-orientation.md). Readers may recognize the dragon, space, the barren planet and the sun he breathes into being. This supersedes the earlier concealment of the sun and of draconic form. Keep both names private. Do not settle divinity, explain the particular attraction of the planet or disclose its future. The original approval remains attached to the original text. Candidate prose-v1 awaits review.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

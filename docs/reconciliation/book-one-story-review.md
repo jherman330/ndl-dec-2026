@@ -4,7 +4,7 @@ Standalone story review including both SD-06 draft cards. This reading illustrat
 
 ## I · The Kingdom of Valdren
 
-A being of immense scale turns his attention to a little stone. By the time he moves on, shadows have begun to move there.
+A dragon moves through emerging realities. He pauses over a little stone, a barren planet alone in space, and breathes a sun into being. By the time he moves on, shadows have begun to move there.
 
 Outside Highmere, Elsie is in the ditch again. Kimmi sets a few soldiers to pulling. When they struggle she gets her hands on the rope too. That does it. The soldiers have a fine time laughing about their captain's latest exploit on the way home.
 
