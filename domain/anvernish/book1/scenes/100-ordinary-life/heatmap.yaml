@@ -8,12 +8,12 @@ status: draft
 scores:
   - dimension: pacing
     value: 4
-    rationale: Ordinary work, then a returning patrol that helps without stopping the homecoming. Steady, not rushed.
+    rationale: The family's repeated attempts give way to a brief halt for the rescue, then the race home.
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium
   - dimension: action_intensity
     value: 3
-    rationale: Physical struggle with livestock, then a brief effortless haul. No fight.
+    rationale: The soldiers strain together until Kimmi adds her strength. The sudden release sends the husband sprawling.
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium
   - dimension: dramatic_tension
@@ -52,8 +52,8 @@ scores:
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium
   - dimension: humor_and_levity
-    value: 4
-    rationale: Farm comedy, banter, the laugh, and a homecoming race. The cow stays free.
+    value: 8
+    rationale: Elsie's composure and the farmers' dry exchanges carry the comedy into the patrol's banter, the fall, the bow and the race. The couple get the last word.
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium
   - dimension: narrative_progression
@@ -73,6 +73,6 @@ scores:
     confidence: medium
   - dimension: discovery
     value: 4
-    rationale: The reader discovers ordinary Highmere life, the returning watch, and Kimmi's unremarkable strength.
+    rationale: The farmers reveal ordinary Highmere life and a captain who takes her unusual strength for granted.
     locator: domain/anvernish/book1/scenes/100-ordinary-life
     confidence: medium

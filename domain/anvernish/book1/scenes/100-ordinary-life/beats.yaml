@@ -12,34 +12,49 @@ beats:
       struggles to free their cow Elsie from a ditch. The scene
       opens with the line "Elsie was in the ditch again." Elsie
       is immediately established as a cow.
+      Elsie chews through repeated counts of three. The husband
+      pushes from the ditch while his wife pulls. Her father directs
+      from an upturned bucket. Three goats get past the boy on guard.
   - id: domain/anvernish/book1/beats/100-ordinary-life#2
     order: 2
     beat_type: arrival
     action: >
       Kimmi, Kaelin, Garrick, and the other watch troops approach
-      along the cart road, returning toward Highmere. Kimmi notices
-      the family struggling to free Elsie. She is carrying her
-      sword, her own shield, a second large shield, and a
-      patrol pack. Allow her to put gear down to help.
+      along the cart road, returning toward Highmere. The farmers
+      recognize their captain walking backwards and arguing with
+      the big soldier whose pack and shield she carries alongside
+      her own shield and sword. The old man remembers chasing her
+      out of a plum tree. The washing banter draws an enormous laugh
+      from Kimmi that scatters the rooks. Elsie flicks one ear.
+      Kimmi spots the family's trouble.
   - id: domain/anvernish/book1/beats/100-ordinary-life#3
     order: 3
     beat_type: payoff
     action: >
-      Kimmi directs a few soldiers on the rope. They struggle,
-      so she grabs it too. With everyone still pulling, her
-      added strength gets Elsie free. Her soldiers laugh about
-      her exploits and she gives as good as she gets. She
-      acknowledges the family with a casual nod or grin and
-      continues toward Highmere. The husband falls into the ditch
-      if that fall still follows naturally from the haul.
+      Kimmi sets a few soldiers to pulling the rope. When their
+      combined effort stalls, she sets down the pack, keeps both
+      shields secured on her back and her sword sheathed, and takes
+      the rope with both hands. The farmers see the soldiers still
+      straining beside her when her added effort gets Elsie moving.
+      The husband is pushing hard against the cow's rump when she
+      surges up the bank. Suddenly without support, he pitches
+      full length into the ditch. The soldiers cheer and tease
+      their captain. Kimmi gives as good as she gets, returns
+      the rope with a grin and retrieves the pack.
     state_change: Elsie is out of the ditch. The family's predicament is resolved.
   - id: domain/anvernish/book1/beats/100-ordinary-life#4
     order: 4
     beat_type: departure
     action: >
-      The existing homecoming comedy continues where it can: the
-      enormous laugh, the shields clanging together, the fair-haired
-      soldier catching Kimmi by the belt near the gatepost, and the
-      race toward Highmere. Garrick is that fair-haired soldier.
-      The farmers do not know his name. He is not Kaelin. Both men
-      have fair hair. Elsie does not return to the ditch.
+      Walking backwards again, Kimmi sees the husband rise with
+      weed over one ear and gives him a magnificent bow. The shields
+      clang together over her head. Garrick catches her by the belt
+      and steers her past the gatepost. She trusts the hand without
+      looking. The farmers see a fair-haired soldier without knowing
+      his name. Kaelin remains unidentified too. Kimmi and the wife
+      exchange waves. "Last one through my door scrubs the pots!"
+      starts the race toward Highmere. The big soldier protests
+      that Kimmi has his kit. She reminds him how little he has to
+      carry. Elsie settles to the turnip tops, safely out of the
+      ditch. Close on the soaked husband's "I had her moving."
+      His wife answers, "Of course you did."
