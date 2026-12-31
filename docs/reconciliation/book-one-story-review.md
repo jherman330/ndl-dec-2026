@@ -22,7 +22,7 @@ Later Brenna sees Kaelin give Kimmi a small brooch. He leans in to whisper somet
 
 Centuries earlier, Aldemar follows the same impulse that keeps Kaelin watching the fishermen at work. He brings threads from several dimensions together with extraordinary precision. The effort leaves him sweating. When a rift opens, he’s elated. He thinks he’s made a remarkable discovery. Then the whole room turns bitterly cold. The light fades inexplicably. A clawed hand reaches through. We leave Aldemar at the instant of his horror.
 
-Back in Highmere on the evening after the patrol’s return, the soldiers celebrate surviving the Varkesh. An embarrassing rescue story turns into a song about the moon over the ditch. Amid the laughter Brenna tells Kimmi her daughter starts at the tailor’s tomorrow. A messenger arrives during the second rendition. As the Watch hears the troubling, incomplete reports from Stonehollow, the singing dies away. Ordered to take four, Kimmi names Brenna and picks the two soldiers at the dice. She trusts Brenna's judgment in the field. That still leaves one. Kaelin is already waiting by the horses. She counted him without looking.
+Back in Highmere on the evening after the patrol’s return, the soldiers celebrate surviving the Varkesh. An embarrassing rescue story turns into a song about the moon over the ditch. Amid the laughter Brenna tells Kimmi her daughter starts at the tailor’s tomorrow. A messenger arrives during the second rendition. As the Watch hears the reports of strange wildlife and a request for protection on the ore road, the singing dies away. Ordered to take four, Kimmi names Brenna and picks the two soldiers at the dice. She trusts Brenna's judgment in the field. That still leaves one. Kaelin is already waiting by the horses. She counted him without looking.
 
 Outside, Brenna, Garrick and Torven get ready to ride. Kimmi and Kaelin trade jokes and compare what they heard. Both caught how old the report was. She offers him bread and he takes the smaller piece from her other hand. Neither looks down. At the mouth of the yard they draw up shoulder to shoulder, facing the dark.
 
@@ -30,23 +30,23 @@ The story goes back to the schoolhouse where a Varkesh attack took both their fa
 
 Elsewhere, something immense tests a lattice. New strands replace broken ones. The spent strands keep accumulating.
 
-The Watch rides on, knowing nothing of the lattice. Kaelin cuts around a bruise on the last apple and shares it with Kimmi. A memory of a warm evening with friends lets us see how long she has wanted something she has scarcely admitted to herself.
+The Watch rides on, knowing nothing of the lattice. The ride takes about three days. They cross the Silverrun by ferry and the signs of trouble accumulate. The stranded family brings the danger closer on the final afternoon. During a private moment at the rest, Kaelin works hard for a tiny effect with Power alone. Kimmi takes his efforts for granted. A pebble barely nudged by magic and easily moved by hand is the preferred joke. Kaelin cuts around a bruise on the last apple and shares it with Kimmi. A memory of a warm evening with friends lets us see how long she has wanted something she has scarcely admitted to herself.
 
 Back on the road, Kaelin turns the apple to find a strip of red neither has bitten. Their familiar teasing carries us toward Stonehollow. At the bridge Kimmi draws rein. A dinner pail sits level on a chip of slate. The only sound left is the water below.
 
 ## II · The Limits of Competence
 
-At Stonehollow the assignment becomes a rescue. Renn and the children are in danger inside the mine. Kaelin can pick out threads in stone and see a pattern inside Kimmi lending her strength as she gets a loaded cart moving. How it works escapes him. Brenna helps Renn out, then turns her spear on the crawler. Kaelin has enough concentration left to look ahead or to watch her spear. He chooses the spear. Their timing gets them through. Kimmi comes out dripping with crawler gore.
+At Stonehollow the assignment becomes a rescue. The local Watch has patrols out protecting the surrounding country. The trouble in the mining district is new. Renn has taken the children below, and the defenders who tried to reach them have lost several men to crawlers and withdrawn. The five arrive in time to help. Kaelin can pick out threads in stone and see a pattern inside Kimmi lending her strength as she gets a loaded cart moving. How it works escapes him. Brenna helps Renn out, then turns her spear on the crawler. Kaelin has enough concentration left to look ahead or to watch her spear. He chooses the spear. Their timing gets them through. Kimmi comes out dripping with crawler gore.
 
 The survivors have time to feel the cost. Kimmi works with local defenders to secure the damaged gate and organize relief. She can stop to reassure a frightened young soldier and turn straight back to giving orders. When a grateful parent asks if it’s over, she has no easy answer.
 
-Once the wounded are cared for and her thigh is bandaged, Kimmi activates the brooch. The gore goes with the dust and grime. Her trousers are still torn, the dressing still in place. Now Brenna understands that hug, and Kaelin gets to see Kimmi enjoy his gift.
+Brenna treats Kimmi’s thigh without surprise at how quickly the wound has begun to close. Readers first see her unusual healing here. Once the wounded are cared for and her thigh is bandaged, Kimmi activates the brooch. The gore goes with the dust and grime. Her trousers are still torn, the dressing still in place. Now Brenna understands that hug, and Kaelin gets to see Kimmi enjoy his gift.
 
 On Nysera’s rounds, stretches of country seem quieter than they should. Animals move. Feeding grounds change. What matters to her is whether those ordinary explanations still hold when she considers where the animals have gone. A quiet patch of woodland is easy to explain. A pattern of abandoned territories is harder.
 
 Nysera has enough evidence to extend her inspection. She still cannot say what is driving the displacement. For the first time, she has to take seriously the possibility that the old warning was justified.
 
-The mine may simply have crossed into a creature’s territory. But animals keep fleeing toward Stonehollow along an approach where prospectors have suspended work. An experienced hunter felt something moving unseen there. Kimmi weighs what it will cost to ask her soldiers to go. With local protection and a request for support arranged, she gives them the night to recover. Later she finds Kaelin taking a moment alone and lets him have it.
+The mine may simply have crossed into a creature’s territory. But animals keep fleeing toward Stonehollow along an approach where prospectors have suspended work. An experienced hunter felt something moving unseen there. Captain Rusk Halden helps Kimmi assess those reports and establish how the Watch and guild guards can protect residents and secure the mine despite their losses. Kimmi weighs what it will cost to ask her soldiers to go. With local protection and a request for support arranged, she gives them the night to recover. Later she finds Kaelin taking a moment alone and lets him have it.
 
 In the Elderwood, an unidentified figure follows a trail in the dark.
 

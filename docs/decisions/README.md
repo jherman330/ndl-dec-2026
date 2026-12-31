@@ -51,3 +51,5 @@ These records persist standing decisions so a closed question can be cited as ad
 | [0045-commander-aldric-venn.md](0045-commander-aldric-venn.md) | Kimmi's superior is Commander Aldric Venn. |
 | [0047-underhollow.md](0047-underhollow.md) | Underhollow confrontation, original cage location and Alpine Lion habitat. |
 | [0048-kimmi-initial-strength.md](0048-kimmi-initial-strength.md) | Revised initial strength and pending review of scenes 100 and 145. |
+| [0051-opening-magical-discovery.md](0051-opening-magical-discovery.md) | F1 resolved. Private Power in 140 and reader discovery of rapid healing in 180. |
+| [0052-stonehollow-response.md](0052-stonehollow-response.md) | F2 resolved. Dispatch, travel, local response and the fresh mine emergency. |

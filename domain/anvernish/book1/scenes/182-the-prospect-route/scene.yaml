@@ -7,7 +7,7 @@ order: 182
 act_id: domain/anvernish/book1/spine/act-2
 temporal_scope: book-present
 pov: Kimmi
-summary: The Watch weighs local reports, arranges protection and decides to assess the known approach to a suspended prospect after rest.
+summary: Kimmi consults Captain Rusk Halden about remaining defenses and local reports. With protection and reporting arranged, the five plan a limited assessment of the approach to the suspended prospect after rest and a readiness check.
 literary_intent: Let the reader judge the risk with the captain. Competence includes taking counsel and setting limits.
 reader_learning:
 - A mine intrusion need not explain displaced wildlife. Reports along one approach and a hunter’s unease justify a bounded check. All prospectors are accounted for.
@@ -19,6 +19,9 @@ reader_wonder:
 reader_withhold:
 - The disturbance’s cause, Sylvan’s identity and any certainty about a predator.
 author_requirements:
+- Introduce Halden here as local guard commander. Respect his distinct jurisdiction and the local Watch's existing patrol commitments. Let his knowledge of coverage and local reports inform Kimmi's judgment. No recap of the failed rescue or added briefing scene.
+- Establish who can actually hold the gates, protect residents and restrict mine access after the losses. Account for depleted numbers through available Watch and guild guards, reassignment or returning patrols as needed. Arrange the report and support request before departure. Do not count absent patrols twice or assume reinforcements have arrived.
+- Keep the active mine separate from the suspended prospect. Ground the bounded check in local evidence along that route, independent of the crawler attack. Preserve overnight recovery, the option to turn back and the need for each of the five.
 - Reuse the decision, human concern and quiet ending of 180. Avoid retelling the rescue or replaying Nysera. Ground the choice of each soldier and establish a limit and reasons to turn back. Leave prospect details open.
 - Carry injuries and damaged gear forward. Let Kimmi respect Kaelin’s solitude during meditation without specifying mechanics or guaranteeing recovery.
 transition: Close the evening quietly. Cut to the unidentified hunter before the morning checks.
@@ -34,6 +37,7 @@ cast:
     id: domain/anvernish/world/bios/garrick
   - name: Torven
     id: domain/anvernish/world/bios/torven
+  - name: Captain Rusk Halden
   impacting: []
 dependencies:
   characters:

@@ -16,7 +16,7 @@ points:
 - order: 3
   title: A Morning by the Water
   statement: Kaelin shares a warm exchange with his usual baker as he buys a favorite breakfast. Overlooking the Silverrun in Highmere's Riverward, he deliberately opens his weave-sight for the pleasure of following a fisherman's work. His morning continues at the cleaner's shop. Something he notices and something she knows from experience let them solve a problem together. Their attention stays on the work, leaving the commission's purpose private.
-  serves: Introduce Kaelin through his everyday pleasures. He sees more than he understands and understands more than he can manipulate. Leave combat Time to the training yard. Before the Panther, establish how much harder even a trivial effect outside Time is for him. Kimmi shares his secret. He has no idea that these results already qualify him as a multi-weaver.
+  serves: Introduce Kaelin through his everyday pleasures. He sees more than he understands and understands more than he can manipulate. Leave combat Time to the training yard. Leave the private evidence of limited Power to the road.
 - order: 4
   title: The Accord inspection
   statement: On a routine regional inspection, Nysera interviews a weary guard at a remote Accord outpost. They share a joke about a warning that generations of quiet duty have worn down to folklore. A small observation may warrant a second look.
@@ -31,7 +31,7 @@ points:
   serves: Let wonder at what Kaelin could become give way to apprehension. Give readers Aldemar’s name to recognize later at the Sanctum. Keep the intruder and Aldemar’s fate undisclosed.
 - order: 7
   title: The watch tavern
-  statement: Return from the Rift to Highmere on the evening after the patrol came home. The Watch celebrates at a familiar tavern. Kimmi does not own it. Kaelin sits quietly. A messenger interrupts the second round of the moon song with incomplete reports from Stonehollow and the mining outpost. The mystery is what is happening there. Her superior says take four. She names Brenna out of established professional trust and chooses the two soldiers at the dice. The take-four talk stays inside the tavern. The party leaves the same night.
+  statement: Return from the Rift to Highmere on the evening after the patrol came home. The Watch celebrates at a familiar tavern. Kimmi does not own it. Kaelin sits quietly. A messenger interrupts the second round of the moon song with incomplete reports from Stonehollow and the mining outpost. Miners requested ore-road protection. The dispatch concerns abnormal wildlife and predates the mine emergency. Her superior says take four. She names Brenna out of established professional trust and chooses the two soldiers at the dice. The take-four talk stays inside the tavern. The party leaves the same night.
   serves: Let the laughter and sudden silence carry the turn to duty. Readers know Kaelin and Brenna. Leave the fourth selection unconfirmed until the horses.
 - order: 8
   title: Outside the tavern
@@ -47,7 +47,7 @@ points:
   serves: Give readers a suspicion unavailable to the Watch.
 - order: 11
   title: The road to Stonehollow
-  statement: After the reader alone sees the lattice, the Watch rides toward Stonehollow. The road gradually gives them independent reasons for concern. Exact route, intermediate stops and elapsed time stay flexible.
+  statement: After the reader alone sees the lattice, the Watch rides toward Stonehollow. The road gradually gives them independent reasons for concern. The local Watch has deployed patrols. The routine mounted assignment takes about three days by way of the Silverrun ferry, bypassing Stoneford. Signs worsen along the way. At the rest before the apple, only Kimmi witnesses how hard Kaelin works for a tiny impulse of Power alone. His secret is familiar to her and he discounts its significance.
   serves: Return to the adult assignment, put the party on the road, and let the country between Highmere and Stonehollow become visible.
 - order: 12
   title: Youth and the Stonehollow approach
@@ -55,7 +55,7 @@ points:
   serves: Carry the intimacy of the road into quiet dread. The silence now demands investigation.
 - order: 13
   title: Stonehollow investigation and rescue
-  statement: Kimmi directs the rescue, taking counsel and making decisions under pressure. Kaelin sees Kimmi’s internal weave contributing strength and trusts Brenna’s spear. Stay with the five through the rescue and relief. Once the wounded have care, Kimmi uses the brooch. Brenna and readers understand the gift.
+  statement: The mine emergency begins shortly before arrival. With patrols already out, local defenders lose several men to crawlers and withdraw. The five learn this in the storehouse and act in time to rescue Renn and the children. Kaelin sees Kimmi’s internal weave contributing strength and trusts Brenna’s spear. Stay with the five through the rescue and relief. Brenna treats Kimmi’s thigh with familiar competence, revealing her already rapid healing to readers. Once the wounded have care, Kimmi uses the brooch. Brenna and readers understand the gift.
   serves: Put their partnership under pressure. Kaelin can see more than he can use. His curiosity has to yield to the rescue.
 - order: 14
   title: The inspection becomes an investigation
@@ -63,7 +63,7 @@ points:
   serves: Reward the reader's suspicions while Nysera earns her conclusions independently.
 - order: 15
   title: The prospect route
-  statement: Kimmi weighs independent local reports of displaced wildlife and a suspended prospect. Leave room for ordinary mine danger. Arrange protection, reporting, rest and limits on reconnaissance. Preserve Kaelin’s private recovery and the unidentified hunter’s night pursuit.
+  statement: Kimmi consults Captain Rusk Halden about depleted local coverage and independent reports along the approach to the suspended prospect. Leave room for ordinary mine danger. Arrange protection, reporting, rest and limits on reconnaissance. Preserve Kaelin’s private recovery and the unidentified hunter’s night pursuit.
   serves: Let readers understand why these five take this route and what would make them turn back.
 - order: 16
   title: The Panther

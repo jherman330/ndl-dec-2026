@@ -13,6 +13,7 @@ literary_intent: >
   carry the scene. Make room for those still waiting without casting a
   shadow over Brenna's happiness or hinting at her death.
 reader_learning:
+- Kimmi already heals unusually quickly without conscious effort. Even so, the thigh wound hurts and needs treatment.
 - The expensive Highmere commission was a personal cleaning brooch. Its practical use explains why Kimmi was so delighted.
 - Kimmi earns trust through decisive orders and genuine care. She weighs her soldiers' safety alongside the danger to civilians.
 - The rescue matters deeply to the settlement.
@@ -42,6 +43,9 @@ transition: >
   Save the reconnaissance decision and the quiet ending in which Kimmi
   respects Kaelin's need for solitude for 182.
 author_requirements:
+- The earlier defenders' losses stand alongside the rescue of Renn and all three children. Leave the waiting woman's connection open. Surviving locals can secure the approach and keep people away from the live crawler. Save the officer's reconnaissance discussion for 182.
+- Let readers first recognize Kimmi's accelerated healing as Brenna treats the thigh wound. Preserve the edges already beginning to close. Brenna knows what is usual for Kimmi and proceeds with professional care. No astonishment, diagnosis, fixed rate or instant recovery. Leave ample room for the change after the Panther.
+- Keep this instinctive response distinct from Kaelin's deliberate effort at the roadside and from the brooch's later cleaning. Trust the contrast without explaining it.
 - Protect the return to daylight, the barefoot boy's reunion, the smallest girl's reluctance to leave Renn, the ragged cheers and the woman watching from the doorway for someone who never comes.
 - Let local knowledge improve Kimmi's practical decisions. She can reassure a frightened young defender and return immediately to command. Avoid a speech or a display of infallibility.
 - Preserve Garrick's astonishment, Torven reconsidering what practice alone can explain and Brenna remembering how vulnerable Kaelin became when spent. Enrich their observations where useful without giving them knowledge of the magical mechanism.
@@ -102,3 +106,4 @@ dependencies:
     - domain/anvernish/world/geography
     - domain/anvernish/world/politics
     - domain/anvernish/world/magic-system
+    - domain/anvernish/world/stonehollow

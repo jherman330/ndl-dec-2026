@@ -43,6 +43,7 @@ literary_intent: >
   hedge and coarse hair.
 
 reader_learning:
+  - Kaelin can sometimes produce a tiny physical effect outside Time at disproportionate effort. Kimmi already knows and accepts this. He thinks little of its significance.
   - Garrick, Brenna, and Torven are distinct individuals
     with established relationships within the Watch.
   - Kimmi is an effective field commander as well as
@@ -77,6 +78,7 @@ reader_wonder:
     state: introduced
 
 reader_withhold:
+  - Explicit classification of Kaelin as a multi-weaver, the implications of his gift and later control or integration of dimensions.
   - The underlying cause of the disturbances.
   - The true nature and extent of Kimmi's latent abilities.
   - Future magical developments.
@@ -97,9 +99,10 @@ summary: >
   the party and the wider kingdom. Tracks begin to
   unsettle the reports. A woman from Stonehollow brings
   personal concern without a disaster briefing. A broken
-  hedge and coarse hair keep that concern alive. During
-  a necessary rest, a quiet moment of adult familiarity
-  between Kimmi and Kaelin. The childhood memory has
+  hedge and coarse hair keep that concern alive. At the rest,
+  Kimmi shares a private joke with Kaelin over the meager
+  result of his intense concentration on Power. Their familiar
+  ease carries into the shared apple. The childhood memory has
   already been read. This rest leads into the existing
   youth flashback.
 
@@ -124,10 +127,14 @@ author_requirements:
   - The youth flashback follows this scene's closing rest.
   - Do not narrate the youth events inside this scene.
   - Preserve the closing apple passage verbatim.
+  - Before the apple, give Kaelin and Kimmi a brief private moment outside the sight and hearing of Brenna, Garrick and Torven. Account for Brenna tending her horse nearby and the watch on the rise. Keep the patrol's duties intact.
+  - Prefer a tiny impulse of Power alone that barely nudges a pebble after intense concentration. Kimmi can simply pick it up and move it herself. Let affectionate amusement come from how ordinary this is to her. The object, gesture, teasing and exact staging remain flexible.
+  - Make the difference from practiced Time legible without a technical label or lecture. No sustained control, mixed working or manipulation of another weave. Kaelin has done small things before and misses their significance. Reserve dependable progress and first integration for the Sanctum.
   - Let the cart rescue turn on cooperation and practical judgment.
   - Stay with Kimmi unless a shift to Kaelin materially improves the scene. No further weave-sight demonstration is needed.
   - Preserve Brenna's knucklebone, the Silverrun ferry crossing and the five soldiers' banter. Let readers enjoy their company as Torven's observations and the stranded family's predicament gradually suggest a disturbance without explaining its cause.
-  - At continuity review, check the dispatch timing, departure, elapsed mornings, ferry crossing and arrival against the route.
+  - Keep the same-night departure. Allow about three days of ordinary mounted travel to Stonehollow, bypassing Stoneford. At prose revision replace the five-mornings cue. Allow the Silverrun ferry around the second day and the midafternoon cart encounter on the third. Preserve the encounters and companionship without adding an expedition or forced march.
+  - The sister left yesterday, before the mine emergency. Her concern, Torven's observations and the worsening signs stand on their own. Retain the short rest and enough daylight for the approach and rescue.
   - Do not reopen a shield-strap problem. The shield was properly secured at departure.
   - Continue using Garrick and Torven's names naturally.
 
@@ -173,3 +180,4 @@ dependencies:
     - domain/anvernish/world/world
     - domain/anvernish/world/geography
     - domain/anvernish/world/politics
+    - domain/anvernish/world/magic-system

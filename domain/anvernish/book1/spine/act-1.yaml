@@ -34,14 +34,10 @@ scenes:
   status: proposed
   scene_id: domain/anvernish/book1/scenes/105-a-morning-by-the-water
   plan_id: act1-morning-by-the-water
-  note: Enjoy Kaelin's familiar exchange with his baker and his unhurried curiosity by the river. Experience deliberate sight, partial understanding and the limits of control through his enjoyment. Keep clergy history to a passing hint at most. Carry the morning into the commission. A modest private success outside Time can surface here or elsewhere in the opening. Provisional space ~950 words.
+  note: Enjoy Kaelin's familiar exchange with his baker and his unhurried curiosity by the river. Experience deliberate sight, partial understanding and the limits of control through his enjoyment. Keep clergy history to a passing hint at most. Carry the morning into the commission. Save the private Power demonstration for 140. Provisional space ~950 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/deliberate-weave-sight
     role: reinforce
-    status: proposed
-    alignment: planned
-  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#recognizing-multi-weaving/unusual-gifts
-    role: delta
     status: proposed
     alignment: planned
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#multi-weaver-identity/inherited-beliefs
@@ -126,7 +122,7 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/110-tavern
   plan_id: act1-tavern
-  note: Celebrate the evening after the patrol returns, following Kaelin’s morning, practice and gift. Preserve the moon joke, song, interrupted reprise and silence, the bench comedy and Brenna’s pride in her daughter. Name familiar friends naturally. Confirm the fourth soldier outside. Provisional space ~1300 words.
+  note: Celebrate the evening after the patrol returns, following Kaelin’s morning, practice and gift. Preserve the moon joke, song, interrupted reprise and silence, the bench comedy and Brenna’s pride in her daughter. Name familiar friends naturally. The aging report requests protection on the ore road. Dispatch the five to investigate. Confirm the fourth soldier outside. Provisional space ~1300 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility/chosen-duty
     role: reinforce
@@ -204,13 +200,18 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
   plan_id: act1-road-to-stonehollow
-  note: Favor Kimmi's perspective. Enjoy the five soldiers' company on the road and at the ferry. Let Torven's observations and the stranded family's needs gradually bring the disturbance into focus. No weave-sight demonstration needed. Preserve the shared apple transition into Youth. Provisional space ~1400 words.
+  note: About three days mounted from Highmere to Stonehollow, bypassing Stoneford. Cross the Silverrun around day two and meet the stranded family on day three. Favor Kimmi's perspective. Enjoy the five soldiers' company on the road and at the ferry. Let Torven's observations and the stranded family's needs gradually bring the disturbance into focus. At the rest before the apple, only Kimmi witnesses the effort a tiny impulse of Power costs Kaelin. Favor the pebble and her affectionate practical response. No additional weave-sight demonstration. Preserve the shared apple transition into Youth. Provisional space ~1400 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#romantic-vulnerability/compartmentalized-attraction
     role: texture
     status: accepted
     alignment: existing
     note: Realized as texture on the approved road page. Not a delta.
+  - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#recognizing-multi-weaving/unusual-gifts
+    role: delta
+    status: proposed
+    alignment: planned
+    note: Readers discover the disparity between practiced Time and a tiny impulse of Power. Kimmi already knows. Kaelin has no new insight into his identity.
   - milestone_ref: domain/anvernish/book1/spine/nhaleth-arc#reader-and-containment/regional-pattern
     role: texture
     status: proposed

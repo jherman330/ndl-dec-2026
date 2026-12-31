@@ -22,7 +22,11 @@ scenes:
     role: reinforce
     status: proposed
     alignment: planned
-  note: Provisional space ~1200 words.
+  note: >-
+    The local Watch has patrols out. Remaining defenders just lost several men
+    to crawlers and withdrew. Reveal this through the storehouse exchanges.
+    The five can act now. Preserve local damage, the fresh emergency and the
+    immediate transition into the rescue. Provisional space ~1200 words.
 - order: 2
   title: The mine fight
   status: written
@@ -70,7 +74,7 @@ scenes:
   scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
   note: >-
     Give the reunions and the five soldiers' shared satisfaction room beside the
-    woman still waiting. Let local knowledge inform Kimmi's command. Keep the
+    woman still waiting. Let local knowledge inform Kimmi's command. Brenna’s matter-of-fact care of the thigh wound reveals Kimmi’s existing quick healing before the brooch is used. Keep the
     soldiers' discussion of Kaelin's anticipation and his credit to Garrick.
     Favor Brenna for the brooch discovery if natural. Enjoy the warmth before
     switching to Nysera. Reserve reconnaissance decisions and private recovery
@@ -81,6 +85,11 @@ scenes:
     role: delta
     status: proposed
     alignment: planned
+  - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#vitality/adolescent-strength
+    role: reinforce
+    status: proposed
+    alignment: planned
+    note: Brenna treats the thigh wound. Readers discover Kimmi's established quick healing. Neither her baseline nor her control changes here.
   - track_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility
     role: texture
     status: proposed
@@ -118,7 +127,7 @@ scenes:
   status: proposed
   plan_id: act2-prospect-route
   scene_id: domain/anvernish/book1/scenes/182-the-prospect-route
-  note: Carry forward the latter part of 180. Bound the patrol, ensure protection and reporting, preserve private recovery and rest overnight. Provisional space ~1800 words.
+  note: Carry forward the latter part of 180. Consult Captain Rusk Halden on coverage after losses and evidence along the prospect route. Secure local protection, reporting and support requests before a bounded patrol. Preserve private recovery and overnight rest. Provisional space ~1800 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/responsibility-at-stonehollow
     role: reinforce

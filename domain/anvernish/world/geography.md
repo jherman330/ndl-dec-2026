@@ -236,12 +236,13 @@ Valdren has an ocean coastline with fishing villages. Their names, locations, fi
 
 Travel uses roads, river craft, frontier trails, and mountain passes, and grows harder away from settled country.
 
-Approximate travel times, locked 21 December 2026. These are road and country times. They do not require the party to walk every named leg.
+The road and country estimates were locked on 21 December 2026. The mounted Watch itinerary was added on 31 December. The party need not travel every named leg.
 
 | Route | Travel time |
 |---|---|
 | Highmere to Stoneford | 5–7 days |
 | Stoneford to Stonehollow | 2–4 days |
+| Highmere to Stonehollow by the Watch's mounted route, bypassing Stoneford | About 3 days including the Silverrun ferry (Book One, [decision 0052](../../docs/decisions/0052-stonehollow-response.md)) |
 | Stonehollow to Timberfall | 2–4 days |
 | Timberfall to Northwatch | 3–6 days |
 | Stoneford to Ironreach | Historical estimate only: 3–5 days; sealed roads, current access and duration unresolved |

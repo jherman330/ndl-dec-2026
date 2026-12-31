@@ -1,0 +1,178 @@
+# Anvernish • The opening through Mine Aftermath
+31 December 2026 · Advisory, not canon · book1-integrated-enrichment at 1fc7ca6
+Author review record checked against 2f36431, 3c8bd14 and 1fc7ca6 planning state.
+
+## Verdict
+
+Keep the order for the first continuous read. Ready with reservations for detailed development. The rescue answers the most important promise of the quiet opening. We spend time learning how these people pay attention to one another, then see that attention save lives. Kaelin listening to Brenna in practice and finally watching her spear when he can no longer afford foresight is the strongest example. Give that choice more protection than any individual attack.
+
+No demonstrated structural defect requires a new scene, a cut or a changed act boundary. Resolve one contradictory planning instruction and decide how firmly to require two early magical clues. Test local agency and elapsed time before locking the rescue. The main pacing uncertainty is how often the reader must start again after the assignment.
+
+## Basis and limits
+
+Primary sources under domain/anvernish/book1 are spine/spine.yaml for the larger causal line, spine/act-1.yaml and act-2.yaml for order and associations, linked scenes/<slug>/scene.yaml for intent and the opening criteria in spine/narrative-design-brief.md. Cross-checks include journey-overlay JSON, Kaelin and Kimmi tracks, selected beats and canonical prose passages, world/geography.md, world/stonehollow.md and the Cavern Crawler biography. Later act plans and 181–182 supply context only. No reliance on scene numbering alone. Both 106 cards are distinct. Still Young and Joining the Watch are deferred.
+
+The six passes below combine the assess-narrative-spine rubric with targeted checks of earned choices, canon and reader information. No blind reader test, new observation, complete line edit or scoring of unwritten pages. Predictions are editorial. Word counts use whitespace splits of canonical prose.md files. The planned figures read flexible estimates from act notes. The twelve files total 18,295 words, including the unsplit 180. Do not add that total to the six new estimates to forecast the manuscript. No reliable split of the existing 180 into retained, moved and replaced words yet exists.
+
+## Pass 1 • Composition, switching and approval audit
+
+Each row records the approved direction found in planning, what still needs execution, the entry from the preceding scene and the effect to test. W = written, R = written with revision or reconciliation pending, U = unwritten. POV is the planned lens, not a count of words in a character's head.
+
+| Scene | Lens | State / file words | Plan | End at | Entry, purpose and implementation |
+|---|---|---:|---:|---:|---|
+| 000 Cold Open | external near dragon | W 901 | 900 | 900 | Unnamed creator, space, planet and moving shadows are on the page. Protect the change of scale without explaining the Watch's troubles. |
+| 100 Ordinary Life | farmers | R 1,333 | 1,200 | 2,100 | Cosmic creation to Elsie in a ditch earns the abrupt cut. Shared pull approved. The effortless rescue and final joke about never stopping still need reconciliation. Keep the farmers' comic judgment. |
+| 105 Morning | Kaelin | U | 950 | 3,050 | Next morning, familiar baker and fisherman give him an independent pleasure. Sight is a choice. No intervention. A private clue outside Time remains optional here. |
+| 106 Commission | Kaelin | U | 650 | 3,700 | Continue the morning without reintroducing sight. Cleaner and observer each supply something essential. Existing commission is being finished, making the later gift plausible. |
+| 106 Accord Inspection | Nysera | U | 900 | 4,600 | First independent present-day cut. Dry humor and a guard worth hearing supply a personal hook. An irregularity is optional. Preserve institutional distinctions. |
+| 107 Training Grounds | Kaelin | U | 1,250 | 5,850 | Back to Highmere. Brenna can win and correct his teaching. Another soldier's improvement gives the encounter an ending beyond the display. |
+| 108 Gift | Brenna | U | 500 | 6,350 | Carry the opponent into the observer. Whisper, delighted question and embrace are protected. Familiar affection, exceptional exuberance. Daughter association optional. |
+| 109 Rift | Aldemar | U | 1,000 | 7,350 | A second delighted discovery turns to horror. Name and centuries clear, strenuous multi-weaving, cold, dim light and claw. Time echo optional. Stop before answers. |
+| 110 Tavern | Kimmi | R 1,347 | 1,300 | 8,650 | Horror to ordinary joy, then messenger. Preserve daughter, moon song and interrupted reprise. Reconcile bench, identities and wet patrol gear with next evening. |
+| 120 Outside | Kimmi | R 674 | 650 | 9,300 | Bread leaves the room and joins the pair. Preserve initiative, dispatch age, fourth choice and banter. Existing dice labels need names. End shoulder to shoulder. |
+| 130 Childhood | Kaelin | R 1,818 | 1,800 | 11,100 | Shoulder image motivates the past. Frightened involuntary perception, instinct to help, spider, chalk and blanket protected. Check child's effort and avoid adult mastery. |
+| 135 Failing Weave | external | W 435 | 435 | 11,535 | From intimate loss to impersonal pressure. Unidentified presence, no explanation. Placement expressly provisional. |
+| 140 Road | Kimmi preferred | R 1,372 | 1,400 | 12,935 | Return to departures and ordinary travel. Knucklebone, ferry, tracks, family and shared apple protected. No required sight. Verify chronology and remove stale cross-instruction later. |
+| 145 Youth | Kimmi | R 1,992 | 1,400 | 14,335 | Apple suspends the road. Joy with friends, clean sleeve, teasing, uncertain reciprocation. Cut trough and dependent dialogue including Kaelin's reply and toast. Preserve music and mallet. |
+| 150 Approach | Kimmi | W 962 | 960 | 15,295 | Resume the same apple. Irons, competing explanations, wagon, brother, readiness and pail. End Act I hearing the water. No intervening creature. |
+| 160 Investigation | Kimmi | W 1,118 | 1,200 | 16,495 | Crossing turns absence into harm. Torven reads signs, Garrick connects the family, Brenna treats, Kaelin confirms the turn. Dain gives a destination. Enter on Renn's plea. |
+| 170 Mine Fight | Kaelin / Kimmi | R 3,188 | 3,300 | 19,795 | Continue the same emergency. Rail clicks, physical limits, gear, gore, tactical dependencies and lattice protected in plan. Reconcile loaded lift and recalled stair. Preserve breathing. |
+| 180 Mine Aftermath | Kimmi / soldiers | R 3,155 shared | 2,000 | 21,795 | Withdrawal into daylight, families, incomplete relief, care, combat talk and brooch. Local input and brooch still need page work. Route decision and private ending reserved for 182 around 181. |
+
+**Approval audit.** All four batches have their central choices represented at planning level. No missing approved scene found. One conflict remains in 140. Reader exit I5 has incomplete delivery assignments. A change awaiting prose or beat development is not a missing author decision. The current 180 beats still span the later decision, as its card acknowledges. The Act II note for the stalking interlude still says immediately after aftermath despite intervening 181–182. Follow ordered rows and reconcile that wording when reviewing the next section. Neither issue warrants moving a scene now.
+
+### Word-weighted composition
+
+| Movement | Words | Share | Dominant work and change |
+|---|---:|---:|---|
+| 000–100 | 2,100 | 9.6% | Vast wonder gives way to earthy comic confidence. |
+| 105–109 including both 106s | 5,250 | 24.1% | Curiosity, work, duty, sparring, affection, catastrophic discovery. Entirely unwritten. |
+| 110–120 | 1,950 | 8.9% | Collective pleasure becomes a specific assignment and departure. |
+| 130–135 | 2,235 | 10.3% | Childhood danger and comfort followed by reader-only dread. |
+| 140–150 | 3,760 | 17.3% | Travel, a 1,400-word memory, then concern becomes readiness. |
+| 160–180 | 6,500 | 29.8% | Immediate rescue, sustained danger, earned relief. |
+
+The messenger arrives within the 7,350–8,650 band. The mine starts at 16,495 words, 75.7% of this deliberately truncated sample, not of Book One. Sparring, the Rift and childhood violence provide earlier danger or action but only the mine puts the present team at sustained mortal risk. The bridge to fight takes just 1,200 words. From the apple's return through 180 there are 7,460 words in a continuous present-day line. Preserve that run.
+
+### Switching timeline
+
+External → farmers → Kaelin twice → Nysera → Kaelin → Brenna → Aldemar → Kimmi twice → Kaelin in childhood → external → Kimmi for four consecutive cards → shared fight → shared aftermath. Ten changes of named or framing lens in the first fifteen boundaries. Two of the six apparent early introductions can feel like continuations through location or relationships, especially 105 to Commission and 107 to 108. The four-card Kimmi run includes a time change.
+
+Single-lens plan allocations through 160 are Kimmi 6,910, Kaelin 4,650, farmers 1,200, Aldemar 1,000, Nysera 900, Brenna 500 and external 1,335. Another 5,300 are shared. No precise POV weights within those two scenes can be inferred. Kimmi's first sustained interior access is 110. Preserve the farmers' view but check whether she remains vivid through 108 after roughly 3,750 words away from center stage.
+
+Nysera exits around 4,600 and is due back after 21,795, a gap of 17,195 planned words. She needs a recognizable line of inquiry on return. The 109 flashback and 135 cutaway do separate jobs. One supplies a human mistake, the other shows continuing pressure. The 130 and 145 memories account for 3,200 words and explain different emotional facts. Counting 135, 3,635 of the 5,995 words from departure to the bridge leave the current ride. The ride itself gets 2,360. That imbalance merits a reading test, not a quota.
+
+## Pass 2 • Causality, agency and escalation
+
+- The opening binds separate events by theme before it binds them by plot. Kaelin's interest in ordinary craftsmanship motivates his help with the commission. He already wanted to do something for Kimmi. That makes the gift feel chosen. His daily curiosity also makes Aldemar's delight intelligible before anyone knows the consequences.
+- The outpost guard, Aldemar and the obscured presence do not pass evidence to the Watch. Their function is anticipation. A reader who guesses a connection still has real questions about the mechanism and the danger to these particular people.
+- The dispatch reports unusual animals and asks for extra protection. Sending a small party to listen and investigate is proportionate. It does not send five people knowingly to relieve a besieged town. Kaelin prepares horses before being named. He and Kimmi both attend to the report's age. The road gives them independent evidence to revise their assessment.
+- A stranded sister gives the patrol a personal connection, not a magical lead. Concern for her brother is already alive before Garrick makes the connection. Renn's choice to shelter the children makes him an agent. Dain's directions and the limited door protection turn a broad investigation into a time-critical rescue. The convergence is fortunate for emotional payoff but unnecessary for motivation. Even without the sister they would go.
+- The mine's strongest causal chain is perception → test → exploitation → cost → dependence. Foreknowledge buys time, physical infrastructure provides force, fatigue erodes the advantage, and Brenna, Torven and Garrick secure the exit. The surviving crawler makes withdrawal a success on the soldiers' own terms. Fight length is justified if each reversal changes the available choices.
+- The collective rescue resolves urgent danger. The empty lane denies total restoration. Preserve the larger question without letting it displace satisfaction. In 182 the decision to go farther needs independent grounds. A crawler in a mine does not justify pursuing a demon or even prove the disturbances share a cause.
+
+## Pass 3 • Journey overlay
+
+The NDL overlay reported no unresolved references. Association roles describe planning intent. A flashback may reveal a foundation after its present effect. No added tag is warranted for the unassigned cosmic opening merely to fill a blank.
+
+| Line | Planned progression and judgment |
+|---|---|
+| Kimmi, confidence to responsibility | 100 and 110 establish ease, 160 reinforces it through choices, 170 rewards it. The 180 shift is responsibility for survivors and tired soldiers simultaneously. Show her accepting local judgment and assessing actual needs. Let 182 test that responsibility in a decision. No implied prior fault. |
+| Kimmi, Vitality | Effort at 100, no feat at 145, red/green/gold under strain in 170, wound starting to close in 180. A reader discovery can be large while ability stays stable. Reserve deliberate reinforcement for after the Panther. I5 timing remains open. |
+| Kaelin, sight and mastery | 105 perception, Commission useful interpretation, 107 practiced Time, 130 involuntary origin, 170 skilled application and exhaustion, 180 professional witnesses. Each has a different job. Avoid a repeated tutorial in the shop or on the ferry. The mine confirms his earlier glimpse in the stair incident. Let the reader share the surprise without treating it as his first sight. |
+| Kaelin, identity | A weak isolated success does not imply integrated mastery or self-recognition. Clerical ridicule explains discretion. The river and the cleaner offer no license to take control of another person's working. Maintain room for the Panther breakthrough, the Sanctum's later integration and the gulf between him and Aldemar. |
+| Protection and trust | 120 shows coordination before 130 reveals why. In 170 choosing Brenna's spear changes how protection works. In 180 gratitude makes dependence explicit. Kaelin's personal investment beyond duty is tagged here, but the decision moves to 182. Preserve evidence of attention to people after immediate danger, then check the tag against the actual split. |
+| Relationship | 108 affection through a friend, 120 ordinary sharing, 130 loss and mutual comfort, 140 contact, 145 desire and hesitation, 150 unspoken continuation, 180 delight. Do not explain the same attraction seven times. Kimmi's hesitation is clearer than Kaelin's. A plausible inference of restraint suffices. Preserve later emotional opening at the grotto. |
+| Nysera and the Accord | Professional care in the face of folklore → her own regional pattern in 181. Each return needs changed judgment. Neither proximity in the book nor history gives her the Watch's information. |
+| Historical and threat lines | 109 gives mastery and catastrophe, 135 pressure without identity, 140 ordinary displacement. Later human portrait, Sylvan's memories and imprisonment can supply grief and context. Withhold Aldemar's survival, any internal struggle and explanation of Nhaleth's interest. Leave room for the ending's uncertainty. |
+
+## Pass 4 • Reader experience, curiosity and exit checks
+
+These are forecasts of delivery against the approved brief. No new acceptance criteria have been adopted.
+
+| At the bridge | Judgment and test |
+|---|---|
+| I1 Kaelin | Promising, highly dependent on unwritten pages. Can readers name an ordinary pleasure and a kindness as readily as a magical skill? His enjoyment of another soldier succeeding is the strongest test. |
+| I2 Kimmi | Supported if the farm rescue remains shared and humor survives. The approach's instruction to leave room for someone coming down the road is a better hint of command than another display. |
+| I3 Partnership | Strong behavioral evidence. Does the reader see what Kimmi risks in speaking and more than one plausible reason for Kaelin's silence? Do not demand certainty about him. |
+| I4 Soldiers | Brenna has several distinct relationships. Garrick and Torven need recognizable voices by 150, before their strongest exploits. Use the existing departures, track readings, irons and wagon conversation. Test whether a reader can tell them apart without referring to equipment. |
+| I5 Magic | Partial. Everyday weaving, practiced Time and unusual strength have homes. Quick healing and a tentative non-Time success lack equally reliable pre-bridge delivery. See F1. |
+| I6 World and duty | Strong local texture in work, trade and command. Check the sense of elapsed travel and who protects Stonehollow. |
+| I7 Anticipation | Strong question formation. At the bridge the immediate question should be about people in the town. Distinguish a suspected link among claw, lattice and animals from a solved history. |
+
+**At 180.** Use the scene intent and the early evidence for II1, earned confidence. A meaningful test is whether a reader can explain why all five mattered, name someone saved and understand the gift, while still worrying about someone outside that circle. Do not judge Panther or grotto outcomes yet. Humor after urgent care permits relief, while the unclaimed absence needs space without becoming a pointed omen about Brenna.
+
+**POV during combat and recovery.** Keep Kaelin the main source of the contrast between the patterns he sees and the few threads he controls. Kimmi earns a shift when a change in the rescue problem forces a decision he cannot see. Preserve the same physical landmarks across the handoff. An external view can register the unnerving precision while pursuing another objective. Prefer Brenna in 180 for the answer to 108. The soldiers' discussion already offers external evidence about Time, so a third battle lens must earn its cost with a distinct decision or feeling. If the shift during recovery feels arranged, let Kimmi see Brenna understand. Never replay the exchange or make the gift an excuse to inventory enchantment rules.
+
+**Knowledge boundaries.** The reader sees the rift and lattice. The Watch has a dispatch, tracks, witnesses and physical evidence. Nysera has her own inquiry. Kaelin knows what he saw in Kimmi but cannot explain or alter it. The soldiers can describe anticipation and its failure without making a collective diagnosis. Kimmi knows what the brooch does from 108, Brenna does not. Keeping people alive explains delayed use. A reader who guesses the gift early can still enjoy Brenna's discovery. Do not manufacture ignorance inside Kaelin's commission viewpoint.
+
+## Pass 5 • Setup, payoff, literary economy and continuity
+
+| Setup | Return and protection |
+|---|---|
+| 000 moving shadows, 109 diminishing light, 135 obscurity | A possible echo of scale and mystery. Avoid language that certifies one shared cause. |
+| 100 rope and collective pull | 170 rail, leverage and coordination. Repetition earns its space only if the second problem rewards ingenuity under pressure. |
+| 105 fisherman, 106 cleaner | 170 mineral patterns and practiced weaving. Everyday work teaches the limits of interpretation. No extra demonstration needed in 140. |
+| 106 commission, 108 whisper | 170 gore → 180 belated understanding. Preserve ordinary care, laughter, bandages, damaged cloth and equipment. Practical value carries affection. |
+| 107 Brenna's correction | 170 trust in her spear → 180 grounded judgment about exhaustion. She has authority apart from her future loss. |
+| 108 possible daughter association, 110 apprenticeship, 140 knucklebone | A life beyond the Watch. Keep details casual. No need to emphasize all three as reminders. |
+| 110 moon joke and interrupted song | Complete local comic payoff and tonal turn. Preserve the duration needed for the reprise. No forced callback. |
+| 110 loaf → 120 bread and shoulders → 130 chalk, blanket and shoulders | Present intimacy precedes its history. The spider and ordinary worries keep childhood specific. Preserve the echo without interpreting it. |
+| 140 apple → 145 sleeve, friends, goat joke, mallet → 150 apple | Shared ease frames unspoken risk. Keep the object continuous and take compression from trough-dependent business first. |
+| 140 sister → 150 concern → 160 Renn → 170 rescue → 180 reunions | Pays off a concrete concern without requiring the sister herself to reappear. The woman still waiting is a separate unanswered absence. |
+| 150 unanswered irons and running water → 160 scrape → 170 feet on rails and breathing → 180 voices | Sound carries information. The rail rhythm is required, its onset and disappearance flexible. Distinguish feet striking metal from the first impact and deliberate vibration tactics. Leave the roller-coaster analogy off the page. |
+
+**Continuity audit.** The farm return near supper, Kaelin's next morning, completed commission, practice, gift, following evening's celebration and same-night departure are compatible. Do not let old dialogue or wet equipment compress that into one evening. The dispatch is already days old. Five mornings to a Silverrun crossing do not establish that this is Stoneford. The geography estimates 5–7 days to Stoneford and a further 2–4 to Stonehollow if following that route. Confirm the crossing, road distance, afternoon light, rest, sister's departure yesterday and time of the fresh incursion. Preserve Dain's immediate time cue. Do not imply that the children have waited behind the latch since the first report.
+
+The gate trouble is local evidence. Stonehollow's 1,800–2,500 residents, fortified works, Watch and guild guards deserve credible scope. The family saw a coat on the stair, the dispatch mentions local Watch, the approach shows a tower, and 180 anticipates local support. These are useful anchors. Check that the storehouse reads as the affected pocket and that a present duty actually occupies local responders. Exact jurisdictions are open. The suspended prospect is separate from this active mine.
+
+Protect injury and equipment continuity from 170 to 182. The existing cart wheel is stuck at the weighing plate, so gravity alone cannot free it. Keep the mechanical advantage intelligible, the grade useful once free and the twisted blade damage separate. Preserve the colored-glass doubt in the stair memory if the physical feat changes. The working mine already supplies a tactical map and grating. Strengthen only where a reader loses the tally room, civilians or way out.
+
+## Pass 6 • Decision register
+
+### Required planning correction
+
+**P0 • One instruction conflicts with Youth. High confidence.** 140 still directs preservation of 145 prose without modification. The approved 145 card removes the trough and callback, and 150 correctly protects the apple. Preserving the current file during planning is compatible with both, but a permanent freeze would defeat the revision. At the next authorized edit, narrow 140 to the shared-apple continuity and preserve the current source until revision. No creative loss. Align the stale stalking-interlude shorthand when that later section is opened. No narrative artifact was changed in this assessment.
+
+### Material editorial concerns • proposed first discussion
+
+**F1 • When should readers recognize the two quieter magical baselines? High confidence in the gap, medium in the remedy.** I5 expects quick healing and tentative work outside Time by the bridge. 105 permits a hint, the act leaves it movable and the larger spine allows until the Panther. The dressed wound at 180 is excellent evidence for healing but comes late for I5. The contrast between seeing and doing is otherwise well supported. Prefer keeping I5, using a very brief private comparison at 105 and a familiar, low-key sign of recovery in existing Watch life before 150. No new injury subplot or lesson. If the latter feels conspicuous, explicitly defer reader recognition of healing to 180 while keeping the underlying trait. That costs early recognition but gains an unusually natural demonstration. Decide the timing, not the exact gesture.
+
+**F2 • Account for the local response at Stonehollow. Medium-high confidence.** 110 orders contact with the Watch. At 160 a wounded miner and sheltering civilians provide the decisive information. With a garrison and guild protection, readers may wonder who else is responding and why five visitors go in. Counterweight is the fresh incident, visible local traces and a direct rescue window. Prefer one economical indication, before urgency peaks, of what keeps local help elsewhere or why this group is nearest. Let local expertise matter in 180. Avoid an administrative stop, an additional disaster or a defense of the entire town. Verify the travel sequence at the same pass. Success means the reader knows why these five enter now without thinking the whole town waited days for them.
+
+**F3 • Does leaving the road twice dissipate urgency? High confidence in exposure, medium in effect.** After the dispatch the reader gets an intimate departure, 2,235 words away, 1,400 back on the road and another 1,400 away. The sister adds a specific human concern just before that last pause. Counterevidence is strong. The first memory earns the partnership, 135 is very brief, the second shows happiness rather than trauma, and at the apple no one yet knows about trapped children. Keep the order provisionally. Test the revised Youth first. At the opening of 150 can the reader still name the sister's concern, and does the interrupted apple feel intimate? If urgency fades, shorten the least distinctive social material. If the earlier return to the ride feels like a third beginning, compare 135 at a natural elapsed-time break on the road. That alternative risks interrupting the fellowship. Preserve the shoulders and apple pairs and never insert a cut between 150 and 180.
+
+### Discretionary opportunities
+
+**F4 • Make the long Nysera interval recoverable. Medium confidence.** A late return after 17,195 words may require reorientation. Her humor with the guard and independent evidence can sustain recognition. Favor one memorable, mundane detail whose significance changes in 181, allowing her to revise an inference. No added cutaway. If the first incident would telegraph a supernatural answer, rely on the professional question instead.
+
+**F5 • Protect the pleasure of the opening while watching for repeated introductions. Medium confidence.** Six consecutive unwritten cards carry nearly a quarter of the sample. Several involve someone noticing something unusual. Their dramatic ends differ, from enjoyment to solving a practical difficulty, coaching, giving and catastrophic discovery. Keep them for now. Read 105 and Commission as one morning, 107 and Gift as one social movement. If the sequence feels episodic, remove resets, repeated explanations and exits before cutting ordinary pleasure. Preserve the Rift's sharp ending. A reader may infer the brooch's function from the cleaner. The payoff should withstand that guess.
+
+### Beat and prose development checks
+
+**D1 • Make the mine legible without delaying rescue. High confidence in constraints, execution untested.** Existing geography and tactical dependencies already carry much of the fight. Extra description and Brenna switches can stall it. Add space only for changed danger, meaningful agency, the approach sound or a necessary view of weaving and the cart. Ask readers to locate the children and escape, explain why anticipation fails and name all three supporting contributions. Retain the bird and boot, Garrick's late reaction, the cart line, the remaining crawler and breathing.
+
+**D2 • Protect recovery from the next assignment. High confidence.** The existing 180 moves into forest evidence and tomorrow's decision before returning to treatment and soldier talk. The split and payoff are planned, not on the page. Keep the waiting woman, late cheers, tired jokes, Kaelin's credit to Garrick and Brenna's professional skepticism. Give the reveal room after care. Carry the private ending and route decision to 182 once. Avoid repeating a full interview on either side of Nysera. A shorter 180 saves words but risks making victory a corridor to the next mission.
+
+**D3 • Check the split of responsibility. Medium confidence.** 180 carries a Kaelin responsibility change. His attention to the mine man's account currently supplies evidence that could migrate wholesale to 182. The change may span both scenes. Retain human attention in 180 and reserve the operational choice for 182, or reassess the placement after division. Do not add a speech to satisfy a tag.
+
+### Ten-dimension scorecard
+
+| Dimension | Verdict | Evidence or follow-up |
+|---|---|---|
+| Causality | Sound with local question | Old warning and new attack are separable. Check F2. |
+| Character agency | Sound | Dain and Renn make choices, each soldier enables someone else. |
+| Character journeys | Concern about placement | F1 and D3. Growth is otherwise well differentiated from demonstrations. |
+| Emotional pacing | Provisional concern | F3, F5, D2. Preserve the accumulated joys. |
+| Reader journey | Partial delivery | I5 and F4. Maintain disclosure limits. |
+| Escalation | Sound | Report, physical evidence, immediate plea, costly withdrawal. |
+| Setup and payoff | Sound in plan | Brooch and spear offer different rewards. D2 pending execution. |
+| World integration | Concern | F2, elapsed travel and mechanical plausibility. |
+| Narrative momentum | Test on continuous read | F3. No evidence for a mandatory earlier fight. |
+| Resolution | Sound for this window | Four civilians rescued and one threat left below. Full Act II resolution outside scope. |
+
+### Review sequence and workflow lessons
+
+Resolve P0 on authorization. Discuss F1–F3 first, then F4–F5 if useful. Carry D1–D3 to development. Recheck the bridge criteria against continuous revised pages, then the emotional payoff at 180. Record what readers actually recall without giving them the answers first.
+
+The existing skill and overlay supported decision chains and disclosure. The most useful additions were the cumulative word clock, distinguishing scene intent from current pages and tracing which moments survive a split. Manual checks were needed for note-based allocations, shared prose, planned versus realized POV, old cross-card instructions and criteria without firm placement. This assessment establishes no need for new architecture. No further assessment window or tooling change is assumed.

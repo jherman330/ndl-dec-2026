@@ -28,6 +28,8 @@ literary_intent: >
   quickly while keeping the survivors safe.
 
 reader_learning:
+  - Local Watch patrols are already investigating the disturbances and protecting the surrounding country. Fewer defenders are immediately available in town.
+  - The mine emergency is recent. Local defenders tried to help, lost several men and had to withdraw. Kimmi has an intact team ready to act.
   - The disturbances have had tangible consequences
     for the inhabitants of Stonehollow.
   - The threat is more serious than an ordinary
@@ -61,10 +63,15 @@ beats_id: domain/anvernish/book1/beats/160-stonehollow-investigation
 summary: >
   Beyond the elk caught in the gate, the patrol finds survivors
   sheltering in the storehouse. Dain describes animals fleeing
-  together through the settlement. Renn, the brother of the woman
+  through the upper yard. Renn, the brother of the woman
   on the road, took the children into the mine for safety.
   The patrol learns for the first time that they are trapped
   in the old tally room with only a latch on the door.
+
+  With patrols already out, the defenders at hand have tried to
+  intervene. Cavern Crawlers overwhelmed them only shortly before
+  the five arrived. The survivors have withdrawn after losing
+  several men. Renn and the children still have a chance.
 
   Kimmi gives the wounded Dain a way to help without going back
   underground. She checks that the survivors can secure the
@@ -76,6 +83,9 @@ transition: >
   recap or lapse in time.
 
 author_requirements:
+- Convey the deployments and failed attempt economically through existing storehouse exchanges. Keep the damage localized. Preserve the strange mix of animals without a mass stampede or the collapse of town defenses.
+- Distinguish the earlier reports from the fresh crisis. Protect Dain's cup as evidence of how recently he escaped. Do not force him to witness the entire intervention or make the five pause for a battle account.
+- The attackers are crawlers in fictional truth. Let testimony establish lethal danger without granting the patrol an identification, count, tactical solution or knowledge beyond what witnesses could report. Preserve the first clear encounter in 170.
 - Do not resolve the underground threat in this scene.
 - Preserve the wind stirring the elk's fur, the candle beneath the bowl, the fox running alongside a hen, the survivors on flour sacks and Dain's account of the smallest child.
 - Keep Torven reading the tracks, Garrick asking about the missing miner and finding lamps, Brenna tending the injured and checking the door's defenses, and Kaelin quietly confirming Dain's directions.
@@ -120,3 +130,4 @@ dependencies:
     - domain/anvernish/world/world
     - domain/anvernish/world/geography
     - domain/anvernish/world/politics
+    - domain/anvernish/world/stonehollow
