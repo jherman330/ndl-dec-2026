@@ -1,0 +1,60 @@
+id: domain/anvernish/book1/scenes/310-how-long-little-one
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 310
+act_id: domain/anvernish/book1/spine/act-4
+temporal_scope: book-present
+pov: Sylvan
+summary: >-
+  An elder Alpine Lion welcomes Sylvan and takes her to task for her long
+  absence from their lives and from her own. Kimmi's delight in the prank
+  recalls a much younger friend. The elder hears Sylvan laugh again.
+literary_intent: >-
+  Let someone who knew Sylvan before her withdrawal recognize a change
+  Sylvan has barely noticed. Give the elder's rebuke the intimacy of
+  a friendship old enough to survive it. Let Sylvan enjoy the joke herself.
+reader_learning:
+  - The lions esteem Sylvan as a peer. One elder still feels entitled to mother her.
+  - A few words can carry a lifetime of affection, exasperation and longing.
+  - Sylvan once shared this kind of mischief and can still take pleasure in it.
+reader_wonder:
+  - How long has the elder waited to hear that laugh?
+reader_withhold:
+  - Aldemar's survival, internal struggle and any implications about a second consciousness.
+  - The catastrophe and its explanation within the warm memory.
+transition: >-
+  Return fully to the courtyard before Sylvan leaves on her own affairs.
+  This is a step toward shared life. Her guilt and reserve endure.
+author_requirements:
+  - Let the elder's private rebuke reach beyond missed visits to Sylvan's withdrawal from life. The title suggests the economy of the exchange. Exact wording stays open.
+  - The elder can begin during the courtyard encounter. Anchor any overlap in what only Sylvan experiences. Do not replay the landing or transfer private understanding to bystanders.
+  - Remembered Joy is a brief memory within Sylvan's viewpoint. The sprigs and Kimmi's pleasure recall a similar harmless prank on young Aldemar before his fall. Give him a human response of his own and let them laugh as friends. Leave him unnamed if natural. No implied romance, omen or historical lecture.
+  - Let the elder respond to Sylvan's genuine laughter with unmistakable pleasure, possibly without words. Leave room for quiet tenderness after the joke.
+cast:
+  appearing:
+    - name: Sylvan
+      id: domain/anvernish/world/bios/sylvan
+    - name: Elder Alpine Lion
+      id: domain/anvernish/world/bios/monsters/alpine-lions
+      familiarity: personal
+    - name: Kimmi
+      id: domain/anvernish/world/bios/kimmi
+    - name: Aldemar in memory
+      id: domain/anvernish/world/bios/aldemar
+      familiarity: personal
+  impacting: []
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/sylvan
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/aldemar
+  locations:
+    - sanctum-of-embers
+  factions: []
+  entities:
+    - domain/anvernish/world/bios/monsters/alpine-lions
+  artifacts:
+    - domain/anvernish/world/sanctum-of-embers
+    - domain/anvernish/world/magic-system

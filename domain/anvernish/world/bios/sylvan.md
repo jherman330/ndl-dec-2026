@@ -121,6 +121,7 @@ The imprisoned master was her companion. She believes he is gone. That history r
 Kaelin is a multi-weaver. After the panther she does not yet know that. She takes him to the temple seeking that answer. She stays with the work. Her interest in him is scholarly as well as practical: she has found something she cannot readily explain.
 
 Kimmi is Vitality. She is the woman the panther nearly kills, and the woman who comes back stronger. Kimmi is loud, expressive, playful, and impulsive. Sylvan is reserved, graceful, deliberate, and composed. A working direction is that Kimmi tries to make her laugh, and that Sylvan can come to care for Kimmi's enthusiasm for life. That direction is not locked. Not every exchange between them is a lesson.
+Alpine Lions are old friends who esteem her as a peer. One elder has known her since youth and still mothers her. Sylvan lets this friend rebuke her with a frankness few others could manage. Her dry composure conceals a playful streak. She once delighted in harmless pranks among friends, Aldemar included. That part of her can surface again in company she enjoys.
 
 Yigoryl is the life she tends. Their centuries-old bond is affectionate, familiar and reverent, primarily understood through impressions and subtle manifestations. Her bio is `domain/anvernish/world/bios/yigoryl.md`.
 

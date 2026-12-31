@@ -458,6 +458,14 @@ Author approved planning integration of [Panther aftermath](narrative-ideas/pant
 
 The wider displacement has an established cause. The immediate reason for this animal's attack remains unknown. No new mechanism or formal title. Leave Sylvan free to consider serious explanations without fixing when she suspects Nhaleth. Her inquiry continues alongside her growing investment in the survivors. It need not prompt the visit to Yigoryl.
 
+## LI-06 and LI-07 — Alpine Lions and remembered joy
+
+Author approved planning integration of [installment 4B and 4C](../book1/spine/candidates/seed.md) and the subsequent discussion. Resolve the Alpine Lion biography's communication question with limited empathic telepathy. Rich emotion carries sparse language. Roughly three horses in bulk is a visual guide. Their assumed authority over smaller creatures is a species attitude. Preserve their independence, Sylvan's peer status and Yigoryl's distinct communication.
+
+An elder female who knew Sylvan in youth still mothers her. Preserve her private rebuke about withdrawing from life and her delight in Sylvan's laughter. The elder is distinct from the proposed pair. Names, ages and individual assignments remain open.
+
+The distant sighting and hidden sprigs belong on the ascent. First contact moves from the candidate mountain meeting to the Sanctum courtyard. The scent attracts attention and affection endures without it. Keep both perspectives before Sylvan's departure. Remembered Joy is a warm fragment of friendship with young Aldemar. This does not settle SD-05, establish romance or reveal survival. Cards 300 and 310 are drafts. Dialogue, choreography, detailed beats, heatmaps and prose await review.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

@@ -1,0 +1,61 @@
+id: domain/anvernish/book1/scenes/300-the-alpine-lions
+type: scene
+work: domain/anvernish/book1/work
+status: draft
+origin: authored
+order: 300
+act_id: domain/anvernish/book1/spine/act-4
+temporal_scope: book-present
+pov: Kimmi
+summary: >-
+  On arrival at the Sanctum, Kimmi meets one of the creatures she watched
+  soaring above the ascent. A silent inspection in the courtyard turns
+  unexpectedly affectionate. Sylvan has tucked aromatic sprigs into her gear.
+literary_intent: >-
+  Let Kimmi reckon with the size and composure of a creature that seems
+  to be taking her measure. Give her time to wonder what it has decided.
+  Find the comedy in its thorough interest in her and in Sylvan's innocence.
+  Leave Kimmi as free to enjoy the encounter as the lion is to initiate it.
+reader_learning:
+  - These independent aerial hunters visit the Sanctum freely and recognize Sylvan as an old friend.
+  - The scent attracts attention. The lion chooses how to respond to Kimmi.
+reader_wonder:
+  - What about Kimmi has caught its attention?
+  - How much of this did Sylvan expect?
+reader_withhold:
+  - The sprigs' purpose until the initial inspection has had time to play out.
+  - Sylvan's private memories and the elder's unspoken judgments.
+transition: >-
+  Carry Kimmi's delight into Sylvan's perspective. Leave space for later
+  visits when the scent is gone and the lions still seek Kimmi out.
+author_requirements:
+  - First close contact here. Let a landing, abrupt birdlike head turns and long stillness establish dignity and tension. Keep the lion inscrutable at first.
+  - Allow a sniff, a disconcerting first lick and the weight of an affectionate head against Kimmi. Leave the exact sequence and who discovers the sprigs open.
+  - Preserve wild agency and the travelers' safety. No compulsion, training or command. Leave the individual lion, plant and its precise effect provisional.
+  - Keep the comedy in the change of expectations. No required Panther recollection or new healing demonstration.
+cast:
+  appearing:
+    - name: Kimmi
+      id: domain/anvernish/world/bios/kimmi
+    - name: Kaelin
+      id: domain/anvernish/world/bios/kaelin
+    - name: Sylvan
+      id: domain/anvernish/world/bios/sylvan
+    - name: Alpine Lion
+      id: domain/anvernish/world/bios/monsters/alpine-lions
+      familiarity: sight
+      name_known: false
+  impacting: []
+dependencies:
+  characters:
+    - domain/anvernish/world/bios/kimmi
+    - domain/anvernish/world/bios/kaelin
+    - domain/anvernish/world/bios/sylvan
+  locations:
+    - sanctum-of-embers
+  factions: []
+  entities:
+    - domain/anvernish/world/bios/monsters/alpine-lions
+  artifacts:
+    - domain/anvernish/world/sanctum-of-embers
+    - domain/anvernish/world/magic-system

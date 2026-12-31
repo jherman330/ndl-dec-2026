@@ -22,17 +22,17 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 3. **Appearance.** The text gives white, silver, or slate-gray fur, 25–35 foot wingspan, Tharion silver-gray with pale blue eyes, Vaelora ivory-white with amber eyes. The image shows a white winged lion with gold eyes and carved-looking body markings. Confirm the look.
 
-4. **Size and weight.** Wingspan is given. Body length and weight are open.
+4. **Size and weight.** Use roughly the bulk of three horses as a visual guide. Exact dimensions, mass and proposed wingspan remain open.
 
 5. **Ages.** Several centuries. Exact ages are open.
 
-6. **Communication.** Speech, magical communion, or both?
+6. **Communication.** Limited empathic telepathy established in LI-06. Range and exact rendering remain open.
 
 7. **Magical perception.** Confirm innate sensing without weaving, and set its limits.
 
 8. **Mountains.** They live and hunt in mountain country near dragon temples, including the Sanctum of Embers. They have no assigned prison or temple guardianship.
 
-9. **Book One.** When and where the party encounters them waits for scenes and beats. The raw block gives Tharion and Vaelora a mountain meeting with Sylvan and her companions. Those two names are not confirmed.
+9. **Book One.** See the ascent and Sanctum plans for placement. Tharion and Vaelora remain working names.
 
 10. **Kaelin and Kimmi.** The raw block says Kaelen. The locked names are Kaelin and Kimmi.
 
@@ -66,11 +66,13 @@ They have long-standing friendships with the Sanctum inhabitants and Sylvan; no 
 
 They are proud, reserved, territorial, and fiercely independent. Human affairs concern them little unless territory or survival is threatened.
 
+They take their superiority for granted. In their view most smaller creatures fall under their supervision. A human can be clever, courageous and plainly in need of someone to keep it out of trouble, much as a person might view an adventurous kitten. This is their own judgment about the world. It grants no actual jurisdiction. They may intervene protectively or grow possessive, each according to temperament. A fondness for one human is a personal choice.
+
 They are dangerous when provoked.
 
 ## 5. Relationships
 
-Sylvan is a friend and equal. She does not command them. They are not servants, familiars, or mounts.
+Sylvan is a friend and equal. She does not command them. They are not servants, familiars, or mounts. They regard her as a peer and hold her in almost reverent esteem. An older friend can feel that respect and still mother her.
 
 They sense the demon's disturbance. They are reluctant to intervene.
 
@@ -79,6 +81,8 @@ They sense the demon's disturbance. They are reluctant to intervene.
 Proposed: wingspan about 25–35 feet. Thick white, silver, or slate-gray fur. Broad shoulders. Enormous paws and claws. Feathered wings. Long tails for balance in flight. Resistance to cold and height.
 
 Powerful flight. Strength and agility. Extraordinary sight and hearing. Innate sensitivity to magical disturbance and powerful beings. Advanced reasoning and long-term memory. Meaningful communication with certain intelligent beings.
+
+They deliberately project rich emotion and simple intentions, sometimes an image or a few words. A very brief question can carry affection, impatience and years of missing someone at once. They can also say everything they intend without words. Their intelligence far exceeds the amount of language they transmit. Long explanations and access to another's private thoughts are outside this ability.
 
 They do not weave as human weavers weave.
 
@@ -106,7 +110,11 @@ They know their mountains. They can sense that something unnatural is stirring. 
 
 ## 10. Open
 
-Names, including Vaelora beside Vael. Look. Size and weight. Ages. Communication. Perception limits. Offspring. Whether the demon later breaks their neutrality. When and where the party encounters them waits for scenes and beats.
+Individual names, markings, measurements, lifespans, communication range, perception limits, offspring and the extent of neutrality remain open.
+
+## Sylvan's elder friend
+
+An elderly female, distinct from the proposed pair, knew Sylvan when she was young and remembers her joy before Aldemar's fall. Their closeness predates Sylvan's great accomplishments. She can scold Sylvan for staying away and for shutting herself out of the lives she protects. Maternal familiarity gives her unusual freedom to do so. She notices the return of Sylvan's mischief and takes particular delight in hearing her laugh. Name and exact age open.
 
 ## Tharion
 
@@ -137,7 +145,7 @@ If the Book One meeting is confirmed: she senses something unusual in Kaelin and
 She and Tharion are equals.
 
 ## Sanctum relationship — approved 27 December 2026
-Alpine lions have a longstanding friendship with inhabitants of the Sanctum of Embers, predating the catastrophe. They visit freely, including outdoor courtyards suitable for landing. They remain independent and are not domesticated, mounts or servants. See `domain/anvernish/world/sanctum-of-embers.md`. No prison guardianship or primary temple defense role is established. Exact communication mode remains open.
+Alpine lions have a longstanding friendship with inhabitants of the Sanctum of Embers, predating the catastrophe. They visit freely, including outdoor courtyards suitable for landing. They remain independent and are not domesticated, mounts or servants. No prison guardianship or primary temple defense role is established. The communication question left open here was resolved in LI-06.
 
 ## Behavior and ecology — approved 27 December 2026
 Griffon-like bearing: fierce, alert, rapid birdlike head movements, active scanning eyes, extraordinary eyesight, stillness alternating with explosive movement. Soar for hours on mountain thermals with little flapping. Apex aerial predators, agile and precise rather than lumbering winged cats. Independent territorial hunters and long-standing friends of the Sanctum, without primary guard duties. Hunt independently and may enjoy the challenge of elusive prey. Signature prey are craghoppers; also hunt stonehorns, snowback elk, boulder marmots and ridge runners. See world/ashen-peaks-ecology.md. No new conscious weaving, transport role or obligation to fight Nhaleth.

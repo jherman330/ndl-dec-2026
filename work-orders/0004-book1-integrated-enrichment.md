@@ -303,4 +303,8 @@ See the [idea register](../docs/reconciliation/literary-ideas.md). Carry the com
 
 ### LI-05 · Planning integrated
 
-Carry Sylvan's recognition into the grotto card when developed. Keep her investigative motive hidden in 185 and preserve the ending of 190. The precise trigger and timing of suspicion remain open. LI-06/07 await discussion. SD-05 stays open.
+Carry Sylvan's recognition into the grotto card when developed. Keep her investigative motive hidden in 185 and preserve the ending of 190. The precise trigger and timing of suspicion remain open.
+
+### LI-06/07 · Planning integrated
+
+Review [300](../domain/anvernish/book1/scenes/300-the-alpine-lions/scene.yaml) and [310](../domain/anvernish/book1/scenes/310-how-long-little-one/scene.yaml) before detailed execution. Wings Above the Peaks belongs on the ascent. Remembered Joy stays within Sylvan's present perspective. Preserve both before her departure. SD-05 remains open.

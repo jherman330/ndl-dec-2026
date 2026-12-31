@@ -223,7 +223,7 @@ def test_live_book_overlay_uses_current_projection() -> None:
     childhood_before = scene_prose_hash(CHILDHOOD, root=ROOT)
     projection = project_journeys(LIVE_WORK, root=ROOT)
     model = overlay_model(LIVE_WORK, root=ROOT)
-    assert model["counts"]["primary_plan_rows"] == len(projection["plan"]) == 32
+    assert model["counts"]["primary_plan_rows"] == len(projection["plan"]) == 34
     assert model["counts"]["alternatives"] == 1
     assert model["counts"]["tracks"] == 18
     assert model["counts"]["unmapped_milestones"] == len(projection["unmapped_milestones"])
@@ -239,7 +239,13 @@ def test_live_book_overlay_uses_current_projection() -> None:
     assert training["scene_id"] == "domain/anvernish/book1/scenes/107-the-training-grounds"
     assert training["journey_tags"][0]["milestone_ref"].endswith("/practiced-combat-time")
     assert training["journey_tags"][0]["role"] == "reinforce"
+    lions = projection["plan"][ids.index("sanctum-alpine-lions")]
+    elder = projection["plan"][ids.index("sanctum-elder")]
+    assert lions["scene_id"] == "domain/anvernish/book1/scenes/300-the-alpine-lions"
+    assert elder["scene_id"] == "domain/anvernish/book1/scenes/310-how-long-little-one"
+    assert elder["journey_tags"][0]["milestone_ref"].endswith("/growing-attachment")
     route = ["act1-panther", "act2-after-the-panther", "first-verdant-hollow",
+             "sanctum-alpine-lions", "sanctum-elder",
              "act2-temple", "act3-underhollow", "withdrawal", "act4-yigoryl", "act4-choosing"]
     assert [key for key in ids if key in route] == route
     assert ids[-1] == "act4-choosing"

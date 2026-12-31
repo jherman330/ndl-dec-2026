@@ -291,6 +291,8 @@ Nysera, the Veiled Accord archer, holds this one dimension. Her bio is `domain/a
 
 Plants and creatures can have innate magical properties without consciously weaving. Innate effects do not establish named dimensional affinities. Alpine Lions sense magical disturbance without weaving. The Dreadstalker is a separate unapproved future species concept; its proposed displacement is not a power of the Giant Panther.
 
+Alpine Lions communicate by limited empathic telepathy. Emotion carries most of the meaning, with simple intentions, images or occasional short phrases. This innate ability establishes no general telepathy dimension. Preserve the distinction from Yigoryl's ordinary impressions, his rare direct articulated communication and the staff's separate connection with Kimmi.
+
 Portal limits are open: whether the destination must be known or visited, range, duration, size, how many can pass, whether an anchor is required, whether a binding can prevent a portal, and whether a portal can cross planes.
 
 ## 15. Bindings and artifacts

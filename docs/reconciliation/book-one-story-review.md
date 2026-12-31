@@ -60,7 +60,13 @@ The shelter of Elderwood gives way to exposed mountain country. There is time on
 
 The way toward the Ashen Peaks opens a question about the past. What kind of person was the extraordinary weaver at the rift? A return to Aldemar’s life with Sylvan lets us know his warmth and curiosity and understand something of the companion she lost.
 
+On the ascent, immense white wings circle above the travelers. Kaelin and Kimmi have time to be afraid before they begin to marvel at how little effort it takes those hunters to ride the air. Sylvan takes it all in stride.
+
 ## IV · The Sanctum of Embers
+
+An Alpine Lion lands in the courtyard. It watches Kimmi, turns its head with a bird’s precision, then draws close enough to sniff her. A lick takes her by surprise. Soon she’s struggling to stay upright under the weight of its affection. Sylvan slipped fragrant sprigs into her gear on the ascent. Long after the scent fades the lions will still come looking for her.
+
+An elder who knew Sylvan in her youth has a few words for her. Sylvan feels just how badly she has been missed and how little patience her old friend has left for the way she keeps herself apart. Kimmi’s delight brings back a prank Sylvan once played on a young friend and the laughter they shared. Now the elder gets to hear Sylvan laugh again.
 
 In the mountains, a small community keeps faith with a place built for many more people. Sylvan leaves for a time on business of her own. Kaelin and Kimmi stay long enough to get used to things that astonish them on arrival. An ancient lift carries people between levels of the Sanctum. For the Keepers it is simply how they get around.
 
