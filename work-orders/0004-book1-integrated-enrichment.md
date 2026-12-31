@@ -289,7 +289,7 @@ The journey from Elderwood to the Ashen Peaks can cover real distance with selec
 
 [Decision 0048](../docs/decisions/0048-kimmi-initial-strength.md) records the separate author decision superseding the pre-awakening strength comparisons. R07 author review remains required for the cow in 100 and the trough in 145. Include dependent cards, observations and references such as the road card in 140. Do not reinterpret historical approvals or use unreviewed demonstrations to raise the new baseline. Childhood athleticism, accelerated healing, resilience and the later Vitality progression remain.
 
-**SD-05 resolved.** [Begin the Act I review](../docs/reconciliation/sd-05-historical-interludes.md) with the whole-book outline. Keep discretionary enrichment and scene execution paused.
+**SD-05 and opening structure resolved.** [Reader exit criteria next](#comprehensive-narrative-development). Keep individual enrichment and scene execution paused.
 
 ### SD-06 · Opening narrative and protagonist establishment — resolved at planning level
 
@@ -325,13 +325,18 @@ Use [integrate-literary-idea](../.cursor/skills/integrate-literary-idea/SKILL.md
 
 - [x] **LI-09 · Concealed multi-weaving.** [Decision 0050 and clarification](../docs/decisions/0050-kaelin-early-multi-weaving.md) supersede both the Time-only limit and Power's fixed ordinal. Kaelin has used Power individually for trivial effects. His first successful combined weave joins Time and Power at the Sanctum. Preserve his mistaken self-assessment, Kimmi's confidence and the distinct Panther intervention. During R07 check the held scene contexts, particularly 130, 170, 180 and 190, against the revised opening and disclosure boundaries.
 - [x] **LI-08 · Cold-open orientation.** [Author approved v1](../domain/anvernish/raw/decisions.md#li-08--cold-open-orientation). Canonical prose identifies the dragon, planet and sun. Both names, motive and future remain open. Review the refreshed observation separately.
-- [x] **SD-05 · Historical interludes.** [Integrated](../docs/reconciliation/sd-05-historical-interludes.md). Next confirm Act I boundary and reader exit criteria, then test interleaving, causality, switching, scene density and word allocation. Preserve the apple return across any act labels.
+- [x] **SD-05 · Historical interludes.** [Integrated](../docs/reconciliation/sd-05-historical-interludes.md). The apple returns before the bridge ending.
 
 ### Comprehensive narrative development
 
 During this review, pause discretionary enrichment. Capture new ideas in the [register](../docs/reconciliation/literary-ideas.md) for later discussion. Address problems that materially affect the review as they arise. Recount the live plans and journeys when needed.
 
-1. [ ] **Read the whole story.** Rebuild the [standalone review](../docs/reconciliation/book-one-story-review.md) from the working spine and acts. Keep author knowledge in separate notes. Read for curiosity, emotional investment and momentum. Finish when the author confirms the synopsis represents the intended adventure and reactions are recorded.
+- [x] [Working structure and production scope](../domain/anvernish/raw/decisions.md#opening-structure-and-first-manuscript-milestone). Act I ends at 150. Act II runs from 160 through 190. Act III continues immediately.
+- [ ] **Next author decision.** Agree separately on reader exit criteria at the bridge, at the scream and after initial stabilization at the waterfall grotto. Keep rescue mechanics open and distinguish reader inference from confirmed outcomes.
+
+The first manuscript milestone covers I, II and the opening of III through Kimmi’s survival, the contrast in recovery, Sylvan’s astonishment and acknowledgment of Brenna’s death. Stop before extended experimentation, deeper romantic development and the Sanctum decision. This is a review point within the grotto material. No scene break required.
+
+1. [ ] **Review the adventure.** Compare the [standalone review](../docs/reconciliation/book-one-story-review.md) with the spine in detail through that milestone and at high level thereafter. Allow merging, embedding, relocation, compression or deferral. Protect sustained adventure and distinguish viewpoint changes within an event from switching storylines. Test the first sight and departure cuts. Assess whether the Sanctum sustains its allocation through changing choices, relationships and pressure. The provisional 32–43k opening estimate and 25–35k Sanctum estimate are planning hypotheses only.
 2. [ ] **Assess structure and pacing.** Use [assess-narrative-spine](../.cursor/skills/assess-narrative-spine/SKILL.md) and [earned-plot](../.cursor/skills/earned-plot/SKILL.md) where causality is doubtful. Deliver a prioritized assessment with provisional act lengths, pacing risks, thread switches, Nysera's convergence, romance, historical disclosures, escalating dread, climax and payoffs. Distinguish planned coverage from measured prose. Agree on structural changes before mapping.
 3. [ ] **Map journeys to the spine.** Generate the interactive journey overlay from the current book. Review every milestone for gaps, rushed development, long absences, overlap and premature knowledge. Distinguish demonstrations from advancement. Agree on placement ranges, existing associations and intentional deferrals. Keep broad placements provisional until scenes exist.
 4. [ ] **Develop individual scenes.** Expand broad movements, especially Acts III–V, with [author-book](../.cursor/skills/author-book/SKILL.md) and [specify-scene](../.cursor/skills/specify-scene/SKILL.md) as appropriate. Give each proposed scene a purpose and stable plan ID. Assign justified journey tags on act rows and regenerate the overlay. Finish when the author has reviewed the sequence and the remaining unmapped milestones are explained.

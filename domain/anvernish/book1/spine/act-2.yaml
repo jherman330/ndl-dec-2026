@@ -5,22 +5,10 @@ status: draft
 origin: authored
 confidence: inferred
 order: 2
-label: The Northern Frontier
-premise: Stonehollow tests the Watch. The Panther changes the survivors without establishing fault for Brenna's death. No target length. In parallel, let accumulating evidence challenge Nysera's ordinary explanations. Each return must change her understanding, assessment of danger or next objective. Keep her evidence independent of the lattice interlude and the Watch.
+label: The Limits of Competence
+premise: Stonehollow tests the Watch. The Panther changes the survivors without establishing fault for Brenna's death. No target length. In parallel, let accumulating evidence challenge Nysera's ordinary explanations. Each return must change her understanding, assessment of danger or next objective. Keep her evidence independent of the lattice interlude and the Watch. Begin with the investigation. Let the rescue earn confidence in the team before the loss. End exactly where 190 ends, with Kaelin unconscious and Kimmi still screaming.
 scenes:
 - order: 1
-  title: Stonehollow approach
-  status: written
-  scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
-  plan_id: act1-stonehollow-approach
-  note: Return from the apple and youth memories, then reach Stonehollow quickly. Keep mining-road worldbuilding. Escalate with tangible last-mile evidence. Do not restage fleeing wildlife or a creature encounter; the road already carries that function. Texture only.
-  journey_tags:
-  - track_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility
-    role: texture
-    status: proposed
-    alignment: existing
-    note: Kaelin's practical care on the last climb. Texture only. Not a delta.
-- order: 2
   title: Stonehollow investigation
   status: written
   scene_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
@@ -30,7 +18,7 @@ scenes:
     role: reinforce
     status: proposed
     alignment: existing
-- order: 3
+- order: 2
   title: The mine fight
   status: written
   scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
@@ -55,7 +43,7 @@ scenes:
     role: reinforce
     status: proposed
     alignment: existing
-- order: 4
+- order: 3
   title: Mine aftermath
   status: written
   plan_id: act1-aftermath
@@ -79,13 +67,13 @@ scenes:
     status: proposed
     alignment: planned
     beat_id: domain/anvernish/book1/beats/180-mine-aftermath#6
-- order: 5
+- order: 4
   title: The hunt
   status: written
   plan_id: act1-hunt
   scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
   note: Immediately after aftermath, an unidentified figure stalks through the forest. Readers may infer a connection to the disturbances without explicit confirmation. Sylvan is actually hunting the panther. Do not reveal her identity or quarry here.
-- order: 6
+- order: 5
   title: The panther
   status: written
   plan_id: act1-panther

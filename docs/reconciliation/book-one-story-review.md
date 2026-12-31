@@ -30,9 +30,9 @@ Centuries earlier, Aldemar follows the same impulse that keeps Kaelin watching t
 
 The Watch rides on, knowing nothing of the lattice. Kaelin cuts around a bruise on the last apple and shares it with Kimmi. A memory of a warm evening with friends lets us see how long she has wanted something she has scarcely admitted to herself.
 
-Back on the road, Kaelin turns the apple to find a strip of red neither has bitten. Their familiar teasing carries us toward Stonehollow.
+Back on the road, Kaelin turns the apple to find a strip of red neither has bitten. Their familiar teasing carries us toward Stonehollow. At the bridge Kimmi draws rein. A dinner pail sits level on a chip of slate. The only sound left is the water below.
 
-## II · The Northern Frontier
+## II · The Limits of Competence
 
 At Stonehollow the assignment becomes a rescue. Renn and the children are in danger inside the mine. Kaelin can pick out threads in stone and see a pattern inside Kimmi lending her strength as she gets a loaded cart moving. How it works escapes him. Brenna helps Renn out, then turns her spear on the crawler. Kaelin has enough concentration left to look ahead or to watch her spear. He chooses the spear. Their timing gets them through. Kimmi comes out dripping with crawler gore.
 
@@ -52,7 +52,9 @@ Morning brings Kimmi an unexpected delight. The wounds Brenna dressed have alrea
 
 Kimmi has survived. Brenna is gone. Sylvan meant to end Kimmi’s suffering. Kaelin reached into the weave she was already working and saved her. Even Sylvan cannot readily explain what he did.
 
-She leads the survivors to a secluded waterfall grotto in Elderwood. Kimmi recovers with astonishing speed. Kaelin needs much longer to recover from the effort of saving her. As his strength returns, the two begin to speak more openly about what they mean to each other. Their familiar humor has a place here alongside their grief for Brenna.
+Sylvan leads the survivors to a secluded waterfall grotto in Elderwood. As the danger recedes, they have to face Brenna’s death. Kimmi heals with astonishing speed. Kaelin needs far longer to recover from the effort of saving her.
+
+As his strength returns, the two begin to speak more openly about what they mean to each other. Their familiar humor has a place here alongside their grief for Brenna.
 
 Once the immediate danger has passed, Sylvan tells them what troubles her about the attack. A giant panther would usually wait for one of them to fall behind. This one attacked while they were together. She had already been tracking it. Animals abandoning familiar ground, stretches of quiet woodland — she has seen each before. Why so often now, in the same part of Elderwood?
 
@@ -70,7 +72,7 @@ The shelter of Elderwood gives way to exposed mountain country. There is time on
 
 On the way toward the Ashen Peaks we return to a time before the rift. We know what Aldemar’s curiosity will cost him. Now we discover how much fun it was to be curious alongside him. His quick wit, generosity and delight in figuring things out find a ready partner in Sylvan. For once we see her at ease in the life she shared with him.
 
-On the ascent, immense white wings circle above the travelers. Kaelin and Kimmi have time to be afraid before they begin to marvel at how little effort it takes those hunters to ride the air. Sylvan takes it all in stride.
+On the ascent, immense white wings circle above the travelers. Kaelin and Kimmi have time to be afraid before they begin to marvel at how little effort it takes those hunters to ride the air. Sylvan takes it all in stride. They catch their first sight of the Sanctum of Embers.
 
 ## IV · The Sanctum of Embers
 
@@ -102,7 +104,7 @@ As the travelers learn, the catastrophe acquires a human history. The Archive pr
 
 We return to the binding itself. What Sylvan asked of Oruun and what it took to hold the demon give us a measure of her loss. We can begin to understand what came through the rift and dread what it would mean to face him again.
 
-Then Sylvan senses something amiss.
+Sylvan senses something amiss. The party leaves the Sanctum.
 
 ## V · The Cage and the Burden
 
@@ -134,4 +136,4 @@ The world shudders. Yigoryl reacts. With sorrow for the burden Kimmi must bear, 
 
 **SD-03 and SD-04 resolved at spine level.** A brief crossing can represent considerable time. Timberfall and any individual encounter must earn space. Let the Sanctum become a home for a while. Give pleasure and intimacy time to last before the reader sees fresh cause for dread. The Alpine Lion episode and other examples remain possibilities.
 
-**SD-05 resolved at spine level.** [Historical sequence and opening review](sd-05-historical-interludes.md). Read the Rift before the road provisionally. Test the clustered switches and act break together. Keep the apple transition continuous.
+**Opening structure approved.** [Working boundaries and milestone](sd-05-historical-interludes.md). Keep the apple return continuous. Test the Rift and lattice switches. The sight of the Sanctum and departure remain trial cuts.

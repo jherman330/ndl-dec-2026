@@ -492,6 +492,12 @@ Author approved The Rift, The Man Behind the Legend, Remembered Joy and The Impr
 
 Use existing journeys. Pause discretionary enrichment and [review the opening in the context of the whole book](../../../docs/reconciliation/sd-05-historical-interludes.md). All placements remain provisional.
 
+## Opening structure and first manuscript milestone
+
+The author approved all seven recommendations. Use Option A for the working five acts. Affection and curiosity give way to quiet dread at the Stonehollow bridge (150). Act II, The Limits of Competence, runs from investigation through the unchanged ending of 190. Adventure and a successful rescue earn confidence before devastating loss. Begin III in the same crisis without a cut away. Recovery, discovery and wonder carry us toward the Sanctum. Test first sight as the III close and departure as the IV close. Growth, intimacy and mounting dread must earn the Sanctum’s length. V moves from terror and desperation to uncertain hope at the staff gift.
+
+Use Option C for the first manuscript review. Include both opening acts and the immediate healing aftermath at the waterfall grotto. Stop once survival, unequal recovery, Sylvan’s surprise and the human cost are apparent. The rest of recovery belongs to the continuing adventure. All word estimates are provisional. Pause individual enrichment. Allow consolidation, relocation, compression and deferral. [Agree on reader outcomes before detailed review](../../../work-orders/0004-book1-integrated-enrichment.md#comprehensive-narrative-development).
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.
