@@ -23,11 +23,9 @@ literary_intent: >
   soldiers to enter the mine. The trapped children are
   first discovered during this investigation.
 
-  Keep the scene relatively concise and purposeful.
-  Favor narrative momentum over extended exposition.
-  Allow the novelist to determine the appropriate length
-  and invent circumstances consistent with established
-  fictional truth.
+  Once the soldiers learn the children are trapped, keep
+  every question and preparation focused on reaching them
+  quickly while keeping the survivors safe.
 
 reader_learning:
   - The disturbances have had tangible consequences
@@ -61,29 +59,27 @@ reader_withhold:
 beats_id: domain/anvernish/book1/beats/160-stonehollow-investigation
 
 summary: >
-  The party enters Stonehollow and investigates the
-  immediate situation.
+  Beyond the elk caught in the gate, the patrol finds survivors
+  sheltering in the storehouse. Dain describes animals fleeing
+  together through the settlement. Renn, the brother of the woman
+  on the road, took the children into the mine for safety.
+  The patrol learns for the first time that they are trapped
+  in the old tally room with only a latch on the door.
 
-  Through physical evidence, available testimony, or
-  direct encounters with inhabitants, the soldiers
-  establish a clearer understanding of what has happened.
-
-  Previously established civilian concerns and
-  commitments receive appropriate attention.
-
-  The investigation reveals that children are trapped
-  underground with Renn. This is the first discovery of
-  that danger. Kimmi assesses the situation, determines
-  a course of action, and leads the party toward the mine.
+  Kimmi gives the wounded Dain a way to help without going back
+  underground. She checks that the survivors can secure the
+  storehouse and leads the patrol to the mine.
 
 transition: >
-  Lead directly into the mine encounter with a clear
-  objective, immediate stakes, and mounting urgency.
-  Do not resolve the underground threat in this scene.
+  Preserve Renn's "Take her first." Carry Kimmi's entry under
+  the lintel directly into the mine fight without a cutaway,
+  recap or lapse in time.
 
 author_requirements:
 - Do not resolve the underground threat in this scene.
-- Show the shift between compassion and command through priorities, delegation and listening. Keep the rescue urgent.
+- Preserve the wind stirring the elk's fur, the candle beneath the bowl, the fox running alongside a hen, the survivors on flour sacks and Dain's account of the smallest child.
+- Keep Torven reading the tracks, Garrick asking about the missing miner and finding lamps, Brenna tending the injured and checking the door's defenses, and Kaelin quietly confirming Dain's directions.
+- Let Kimmi's compassion and authority emerge through listening, delegation and practical decisions. Refine those interactions only where needed. Add no separate leadership demonstration.
 cast:
   appearing:
     - name: Kimmi

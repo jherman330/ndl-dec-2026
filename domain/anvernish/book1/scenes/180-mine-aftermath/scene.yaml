@@ -7,7 +7,11 @@ order: 180
 act_id: domain/anvernish/book1/spine/act-2
 temporal_scope: book-present
 pov: Kimmi and the soldiers
-literary_intent: Reward the rescue before another investigation. Let Kimmi restore order with local help. Enjoy the soldiers’ reactions and the brooch discovery alongside the human cost.
+literary_intent: >
+  Give the five soldiers time to enjoy what they accomplished together.
+  Let the families' relief, the soldiers' affection and the return of humor
+  carry the scene. Make room for those still waiting without casting a
+  shadow over Brenna's happiness or hinting at her death.
 reader_learning:
 - The expensive Highmere commission was a personal cleaning brooch. Its practical use explains why Kimmi was so delighted.
 - Kimmi earns trust through decisive orders and genuine care. She weighs her soldiers' safety alongside the danger to civilians.
@@ -26,13 +30,26 @@ reader_withhold:
   - Sylvan's identity, involvement and intentions.
   - The demon and future magical developments.
 beats_id: domain/anvernish/book1/beats/180-mine-aftermath
-summary: Kimmi and local defenders secure the settlement. Families and soldiers absorb the rescue. Once injuries are treated, Brenna finally understands the gift.
-transition: Let readers enjoy success and the brooch reveal before cutting to Nysera. Resume local decisions in 182.
+summary: >
+  The patrol brings Renn and all three children back to the storehouse.
+  Families reclaim their children, but one woman keeps watching the road.
+  Kimmi listens to local defenders as they secure the settlement together.
+  As the wounded receive care and the soldiers share food, they compare
+  what they saw Kaelin do underground. After urgent care, Kimmi uses the
+  brooch and Brenna finally understands her friend's delight in Highmere.
+transition: >
+  Let the relief and the brooch discovery land before the cut to Nysera in 181.
+  Save the reconnaissance decision and the quiet ending in which Kimmi
+  respects Kaelin's need for solitude for 182.
 author_requirements:
-- Give Kimmi a brief, affectionate payoff with Kaelin and Brenna after urgent care. Let the change in her appearance explain the gift. Preserve the wound, dressing, torn clothing and damaged equipment.
-- Let Kimmi accept local expertise. She can reassure a frightened young defender and return instantly to command. Avoid a speech or a display of infallibility.
+- Protect the return to daylight, the barefoot boy's reunion, the smallest girl's reluctance to leave Renn, the ragged cheers and the woman watching from the doorway for someone who never comes.
+- Let local knowledge improve Kimmi's practical decisions. She can reassure a frightened young defender and return immediately to command. Avoid a speech or a display of infallibility.
+- Preserve Garrick's astonishment, Torven reconsidering what practice alone can explain and Brenna remembering how vulnerable Kaelin became when spent. Enrich their observations where useful without giving them knowledge of the magical mechanism.
+- Protect Kaelin's quiet credit to Garrick for pulling him through the grating and Garrick's dry reply. Let the soldiers enjoy one another's company.
+- Favor Brenna's perspective for the discovery if the shift feels natural. She witnessed the private whisper and exuberant embrace in 108. Let the change in Kimmi's appearance answer that mystery, with room for Kimmi's delight and the others' humor and affection.
+- The brooch removes crawler gore from hair, clothing and armor. It leaves wounds, dressings, torn cloth and damaged equipment as they are. Keep the practical limits visible without a magical explanation.
 - Preserve the actual mine encounter's injuries, fatigue, damaged equipment and civilian rescue outcome.
-- Keep family relief, the unanswered fear and the different voices of Brenna, Torven and Garrick. Reserve the route decision and private recovery ending for 182. The current page and beats span both parts.
+- Existing prose and beats span 180 and 182. Preserve material for both. Defer precise dialogue, viewpoint transitions and staging to development.
 cast:
   appearing:
     - name: Kimmi

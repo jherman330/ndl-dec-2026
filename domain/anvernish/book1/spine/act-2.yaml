@@ -28,7 +28,18 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
   plan_id: act1-mine-fight
-  note: Cinematic mine rescue. Spatial clarity and crawler presence may be enhanced. Required outcomes, injuries, Time, the cart, and Kimmi's lattice stay. Connecting choreography is flexible. No new magical capability. Contrast the stone's unfamiliar patterns with his own practiced Time. He observes Kimmi's internal structure without touching or interpreting it. Kimmi emerges dripping with crawler gore. Preserve the mystery of the brooch through the rescue. Provisional space ~3300 words.
+  note: >-
+    One uninterrupted rescue earns confidence in all five soldiers before the Panther.
+    Carry the battle forward through Kaelin's experience of Time and Kimmi's command
+    and rescue decisions. Brenna's perspective is optional. Give the crawlers a
+    distinct presence through movement and the rapid metallic clicks of feet on rails.
+    Contrast unfamiliar stone patterns with practiced Time. No new magical capability.
+    Kimmi uses leverage and momentum within her current strength limits. Kaelin
+    glimpses her lattice without understanding or touching it. Keep injuries, damage,
+    rescue outcomes and the surviving crawler. Carry Kimmi's gore into 180 without
+    revealing the brooch's function. About 3,300 words is a starting estimate.
+    Expand where creature presence, magical wonder, tactical clarity, suspense
+    or emotional engagement benefits.
   journey_tags:
   - track_ref: domain/anvernish/book1/spine/kimmi-arc#vitality
     role: reinforce
@@ -57,7 +68,14 @@ scenes:
   status: written
   plan_id: act1-aftermath
   scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
-  note: Stay through rescue, relief, soldier reactions and the brooch payoff. The existing page also supplies material for 182. Count it once. Provisional space ~2000 words.
+  note: >-
+    Give the reunions and the five soldiers' shared satisfaction room beside the
+    woman still waiting. Let local knowledge inform Kimmi's command. Keep the
+    soldiers' discussion of Kaelin's anticipation and his credit to Garrick.
+    Favor Brenna for the brooch discovery if natural. Enjoy the warmth before
+    switching to Nysera. Reserve reconnaissance decisions and private recovery
+    for 182. Count the shared prose once. Allow the emotional payoff to expand
+    beyond the provisional 2,000 words as needed.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/responsibility-at-stonehollow
     role: delta
