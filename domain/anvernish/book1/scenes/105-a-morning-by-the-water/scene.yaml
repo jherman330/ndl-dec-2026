@@ -8,12 +8,13 @@ act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
 pov: Kaelin
 summary: >-
-  A Morning by the Water. Kaelin buys a favorite breakfast from a baker he often
-  visits and finds a comfortable place overlooking the Silverrun in Riverward.
+  Kaelin enjoys a warm exchange with his usual baker, buys a favorite breakfast
+  and finds a comfortable place overlooking the Silverrun in Riverward.
   Fishermen cast their nets. One uses a practical weave in the work. Kaelin
   deliberately opens his weave-sight for the pleasure of watching it.
 literary_intent: >-
-  Give Kaelin the morning to himself. Let his tastes, the way he spends his
+  Follow the bustle of Kimmi's return with the quiet pleasures of a morning
+  in Kaelin's company. Let his tastes, the way he spends his
   free time and what holds his attention introduce a principal protagonist.
   Keep close to his perception as a familiar stretch of Highmere acquires
   another layer of detail. Let our first experience of his adult weave-sight
@@ -22,7 +23,7 @@ reader_learning:
   - Kaelin has pleasures and habits of his own outside the Watch.
   - A fisherman can use weaving as an ordinary part of working on the river.
   - Kaelin deliberately changes how he looks and can see magical threads and their arrangements in an active weave.
-  - He enjoys following the parts he recognizes even when the whole eludes him. Seeing the work does not give him the skill or access to reproduce it.
+  - He can see threads whose purpose escapes him. Even where he understands how they work together, that understanding alone gives him no command of them.
 reader_wonder:
   - What else does Kaelin notice in places he passes every day?
   - How much of the fisherman's work can he follow before he loses the pattern?
@@ -32,16 +33,18 @@ reader_withhold:
   - The Stonehollow assignment and the identity of the fourth soldier.
 transition: Stay with Kaelin into the commission. Follow the pleasure of observing into a practical problem.
 author_requirements:
-  - Give the reader a concrete sense of something Kaelin likes and a choice he makes for himself. Familiarity with the baker may emerge naturally.
+  - Let the warmth between Kaelin and the baker show that they know each other. Give readers time to enjoy an ordinary habit he looks forward to.
+  - Curiosity and pleasure alone draw him to the fisherman's work. Keep any hint of clerical ridicule fleeting and leave the history for later.
   - Let the reader experience the same work first through ordinary senses and then through Kaelin's conscious opening of weave-sight. Make the change perceptible without a lesson on magic.
   - Show where his understanding runs out while the fisherman continues working. The fisherman alone directs the working weave. Kaelin neither tests nor intervenes in it. A brief recollection of how much work even a trifling success outside Time once cost him could give the reader a clue. Keep the exact effect open and his pleasure in watching central.
-  - Use established single-dimension practice. A brief contact impulse assisting a cast is one possibility. Leave the task, dimension, mechanics, visual details, dialogue, purchase and exact vantage provisional.
+  - Use established single-dimension practice. Leave the precise weave, sensory details, choreography, dialogue, purchase and vantage to beat development.
   - Keep the morning warm, peaceful and lightly wondrous. Save combat anticipation for the training yard. No threat, magical breakthrough or plot summons is needed.
 cast:
   appearing:
     - name: Kaelin
       id: domain/anvernish/world/bios/kaelin
     - name: Baker
+      familiarity: personal
     - name: Fishermen
   impacting: []
 dependencies:

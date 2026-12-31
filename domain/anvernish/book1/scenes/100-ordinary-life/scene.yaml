@@ -6,14 +6,15 @@ origin: authored
 order: 100
 act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
-pov: Kimmi
+pov: The farmers, observing the returning Watch
 literary_intent: >
   Cut hard from the cold open into ordinary life, with no bridge
   and no look back at the primordial scene. Ground the reader in
   the agricultural outskirts of Highmere, where a farm family is
-  struggling to free their cow Elsie from a ditch. Kimmi and the
-  Watch come home along the road. She directs a few soldiers,
-  sees them struggle and adds her strength to theirs. They free Elsie,
+  struggling to free their cow Elsie from a ditch. Stay with the family
+  as they recognize the returning captain. At Kimmi's direction a few
+  soldiers take the rope and struggle together. She joins their pull
+  and the extra effort makes the difference. They free Elsie,
   share a laugh at her exploits and continue toward Highmere.
   The contrast is the point: mortal work, small trouble, and a
   captain who helps as if the help were ordinary.
@@ -21,7 +22,7 @@ reader_learning:
   - After the cosmic opening, life here is ordinary farm work and ordinary trouble.
   - Kimmi is a captain of the watch, returning toward Highmere with troops.
   - Kimmi is strong for her size and knows when to lend a hand.
-  - She knows this strength and regards it as unremarkable.
+  - Her matter-of-fact behavior suggests she takes her strength for granted.
   - She naturally uses that strength to help people around her.
   - She is playful, approachable, and fundamentally kind.
 reader_wonder:
@@ -41,39 +42,35 @@ required_text:
 author_requirements:
 - Open with the exact line "Elsie was in the ditch again." Establish immediately afterward that Elsie is a cow.
 - Convey Kimmi's strength, her unremarkable regard for it, her habit of helping, and her playful kindness through action. Do not explain those qualities in narrative summary.
-- Do not turn the rescue into a deliberate display of strength.
+- Keep to what the farmers see and hear. Let their exchanges and the troops' easy familiarity introduce Kimmi without entering her thoughts.
+- Make the soldiers' sustained effort count. Let the farmers notice how much Kimmi adds while everyone is still pulling. No effortless solo extraction or second feat.
 - Account for her sword, shields and pack. Leave her hands free for the shared pull and avoid stacking feats of strength.
-- Preserve the existing banter, enormous laugh, shields clanging together, gatepost interaction, and race toward Highmere wherever possible.
+- Preserve the farmers' dialogue, Elsie's composure, the soldiers' banter, Kimmi's enormous laugh and bow, the clanging shields, the belt catch at the gatepost and the race toward Highmere.
 - The husband's comic fall into the ditch may remain if it can be naturally accommodated.
 - Elsie does not return to the ditch. Kimmi's assistance genuinely resolves the family's predicament.
 - Find a natural closing beat consistent with that resolved outcome.
 - Let respect emerge through ordinary work and good humor. Save exceptional command under pressure for Stonehollow.
-transition: Abrupt cut from the cold open, with no bridge. Next shift to Kaelin's morning in Riverward.
-summary: On the outskirts of Highmere, Kimmi directs the rescue of a stranded cow. Her effort tips the balance while the others keep pulling.
+transition: Abrupt cut from the cold open, with no bridge. The patrol returns near supper. Keep the washing banter, leaving tonight's teasing distinct from the following evening's celebration. Shift to Kaelin in Riverward the next morning.
+summary: A farm family watches the returning captain set soldiers to work freeing Elsie. When their combined pull stalls, Kimmi takes the rope alongside them and tips the balance.
 cast:
   appearing:
     - name: unnamed farmers
-      familiarity: stranger
-      name_known: false
     - name: Elsie
-      familiarity: stranger
+      familiarity: personal
       name_known: true
       reason: The family's cow, named on the opening line.
     - name: Kimmi
       id: domain/anvernish/world/bios/kimmi
-      familiarity: personal
-      name_known: true
+      familiarity: sight
+      reason: The family recognizes the captain. Leave the extent of their acquaintance open.
     - name: Kaelin
       id: domain/anvernish/world/bios/kaelin
-      familiarity: personal
-      name_known: true
+      reason: Among the returning troops, unidentified to readers.
     - name: Garrick
       id: domain/anvernish/world/bios/garrick
-      familiarity: personal
-      name_known: false
+      reason: Readers see the fair-haired soldier steer the captain around the gatepost.
     - name: unnamed watch troops
-      familiarity: personal
-      name_known: false
+      familiarity: sight
   impacting: []
 dependencies:
   characters:

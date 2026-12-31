@@ -7,23 +7,30 @@ order: 106
 act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
 pov: Nysera
-summary: Nysera inspects the region associated with an old Accord duty.
-literary_intent: Earn interest in a second investigation through her judgment, dry skepticism and care for people who depend on her diligence.
+summary: Nysera visits a remote Accord observation outpost to interview a tired guard serving his rotation. They share a dry amusement at the old warning behind an apparently menial duty. She still wants to know what he has noticed.
+literary_intent: Let readers enjoy Nysera’s company through the ease with which she shares the guard’s skepticism and the care with which she listens to him. Let the distance between an ancient responsibility and an uneventful shift emerge in conversation.
 reader_learning:
-- Her professional loyalty leaves room for doubt. Ordinary causes merit investigation.
+- Generations have kept this regional watch with little to report. In everyday telling, the warning has taken on the flavor of a story adults use to keep children in line.
+- Nysera can doubt the story and still take a bored guard’s account seriously.
 reader_wonder:
 - question_id: domain/anvernish/book1/questions/what-does-nyseras-inspection-reveal
   text: Does the old warning still matter to Nysera’s work?
   state: introduced
 reader_withhold:
 - The current condition of the prison, prisoner identity and any connection to the Watch.
+- The precise site and workings of the prison. Neither speaker has access to the reader’s later glimpse of the lattice.
 author_requirements:
-- Give her a field objective of her own. Keep route, assignment details and specific observations flexible. Distinguish inherited warnings from current institutional evidence and her own conclusions. No inspection of the cage.
+- Keep the interview companionable and understated. Let them share the joke about the duty. Give the guard the dignity of someone who knows his post.
+- Distinguish what has become folklore in conversation from what the Accord retains in its records and what Nysera has personally learned. Avoid a history lecture or any claim that the order has forgotten the imprisonment.
+- Consider a small irregularity the guard mentions in passing. Nysera can decide it merits an ordinary check without suspecting anything supernatural. Reserve the wider pattern and decision to extend her inquiry for 181.
+- Leave the dialogue, exact outpost location, route, irregularity and follow-up method for beat development. No inspection of the cage or implication of a permanent cordon.
 transition: Return to Highmere for training. Revisit her only once the evidence changes her assessment.
 cast:
   appearing:
   - name: Nysera
     id: domain/anvernish/world/bios/nysera
+  - name: Accord guard on rotation
+    reason: A tired man bored with the posting who shares Nysera’s dry skepticism.
   impacting: []
 dependencies:
   characters:

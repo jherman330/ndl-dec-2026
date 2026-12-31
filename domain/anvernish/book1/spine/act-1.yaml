@@ -28,13 +28,13 @@ scenes:
     role: reinforce
     status: proposed
     alignment: planned
-  note: Provisional space ~1200 words.
+  note: Introduce Kimmi through the farmers' eyes. Soldiers struggle together before her added strength tips the balance. Preserve the comedy and easy trust. Save exceptional command for Stonehollow. Provisional space ~1200 words.
 - order: 3
   title: A Morning by the Water
   status: proposed
   scene_id: domain/anvernish/book1/scenes/105-a-morning-by-the-water
   plan_id: act1-morning-by-the-water
-  note: Kaelin's independent introduction. Carry the morning directly into the commission. Later glimpses of weave-sight can arise briefly in other scenes. Across the opening let the reader encounter a modest success outside Time and understand how little Kaelin makes of it. Riverward is one option. Keep his experiments private from the public. Provisional space ~950 words.
+  note: Enjoy Kaelin's familiar exchange with his baker and his unhurried curiosity by the river. Experience deliberate sight, partial understanding and the limits of control through his enjoyment. Keep clergy history to a passing hint at most. Carry the morning into the commission. A modest private success outside Time can surface here or elsewhere in the opening. Provisional space ~950 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/deliberate-weave-sight
     role: reinforce
@@ -53,7 +53,7 @@ scenes:
   status: proposed
   scene_id: domain/anvernish/book1/scenes/106-the-commission
   plan_id: act1-commission
-  note: Kaelin returns to help a professional cleaner solve a problem by observation. Keep the purpose of the costly work private. Provisional space ~650 words.
+  note: Continue Kaelin's morning with a brief, enjoyable collaboration. His perception and the cleaner's practical expertise both matter. Keep the reader curious about the commission through their focus on the work. Provisional space ~650 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/deliberate-weave-sight
     role: reinforce
@@ -68,7 +68,7 @@ scenes:
   status: proposed
   plan_id: act1-nysera-inspection
   scene_id: domain/anvernish/book1/scenes/106-veiled-accord-inspection
-  note: Introduce Nysera through professional judgment and skepticism. Her first objective concerns the region, never the pair. Provisional space ~900 words.
+  note: Nysera interviews a bored guard at a remote Accord outpost. Their shared humor makes the old warning sound like a childhood scare story. Her attention to his account reveals professional care. A minor detail may merit checking. Save the regional pattern for 181. Provisional space ~900 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/nysera-arc#duty-and-independent-judgment/loyal-accord-agent
     role: delta
@@ -79,7 +79,7 @@ scenes:
   status: proposed
   scene_id: domain/anvernish/book1/scenes/107-the-training-grounds
   plan_id: act1-training-grounds
-  note: Follow the inspection with Kaelin’s practiced Time and Brenna’s independent judgment. Hand the experience to Brenna for the gift. Provisional space ~1250 words.
+  note: Kaelin’s uncanny timing meets a familiar opponent who can sometimes outposition him. Brenna catches the hidden assumption in his coaching. Enjoy their humor and his delight when another soldier improves. Hand the perspective to Brenna for the gift. Provisional space ~1250 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/practiced-combat-time
     role: reinforce
@@ -94,7 +94,7 @@ scenes:
   status: proposed
   scene_id: domain/anvernish/book1/scenes/108-the-gift
   plan_id: act1-gift
-  note: Brenna witnesses the brooch, unheard whisper and exuberant hug. Preserve the fourth soldier reveal and wait until mine recovery to demonstrate the gift. Provisional space ~500 words.
+  note: Brenna knows their embraces well. Kimmi’s sheer delight after the private whisper may briefly remind her of her daughter. Save the apprenticeship for the tavern, the fourth soldier for the horses and the brooch’s function for mine recovery. Provisional space ~500 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#romantic-vulnerability/lives-in-the-moment
     role: reinforce
@@ -108,7 +108,7 @@ scenes:
   title: The rift
   status: proposed
   plan_id: act1-rift
-  note: Move from the gift to historical mastery before the tavern. End on the hand and horror. Withhold the fight, capture and survival. Provisional space ~1000 words.
+  note: After the gift, name Aldemar and place him centuries earlier. His demanding experiment combines several dimensions. A glimpse of Time could echo Kaelin. Let readers share his delight at apparent discovery before the cold and fading light. Cut on the clawed hand and his horror. Withhold identity, fight and fate. Provisional space ~1000 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/aldemar-arc#master-weaver-revelation/full-multi-weaver-mastery
     role: delta
@@ -126,7 +126,7 @@ scenes:
   status: written
   scene_id: domain/anvernish/book1/scenes/110-tavern
   plan_id: act1-tavern
-  note: Show Brenna and Kimmi at ease together. Let Kimmi's choice draw on professional trust. Preserve the fourth soldier question for outside. Provisional space ~1300 words.
+  note: Celebrate the evening after the patrol returns, following Kaelin’s morning, practice and gift. Preserve the moon joke, song, interrupted reprise and silence, the bench comedy and Brenna’s pride in her daughter. Name familiar friends naturally. Confirm the fourth soldier outside. Provisional space ~1300 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility/chosen-duty
     role: reinforce
@@ -146,7 +146,7 @@ scenes:
     role: reinforce
     status: proposed
     alignment: existing
-  note: Provisional space ~650 words.
+  note: Kaelin already has the horses ready. Let the fourth selection confirm their instinctive partnership. Use familiar names and distinguish Garrick and Torven within the banter. Preserve the dispatch exchange, unspoken sharing of bread and shoulder-to-shoulder cut straight to Childhood. Provisional space ~650 words.
 - order: 11
   title: Childhood
   status: written

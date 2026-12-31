@@ -6,10 +6,12 @@ origin: authored
 order: 109
 act_id: domain/anvernish/book1/spine/act-1
 pov: Aldemar
-summary: Centuries before the Watch assignment, Aldemar opens a rift during an experiment.
-literary_intent: Turn the pleasure of Kaelin’s curiosity into wonder and apprehension at the reach of a master.
+summary: Centuries before the present, Aldemar accidentally opens a rift during a demanding experiment. He takes it for a remarkable discovery. The room turns bitterly cold, the light dwindles and a clawed hand reaches through. Cut on his horror.
+literary_intent: Let readers recognize Kaelin’s curiosity in a master working at the limits of his understanding. Share Aldemar’s exhilaration long enough to believe he has succeeded before the room changes.
 reader_learning:
-- Aldemar already coordinates dimensions with extraordinary precision. Even he is horrified by what reaches through.
+- His name is Aldemar. This happened centuries before the Watch assignment.
+- He coordinates threads from several dimensions in a single sophisticated working. Even his extraordinary precision demands intense concentration and physical effort.
+- He wants to discover something about reality. The breach is accidental and he expects nothing to come through.
 reader_wonder:
 - question_id: domain/anvernish/book1/questions/what-came-through-the-rift
   text: What reached through, and what became of Aldemar?
@@ -17,7 +19,11 @@ reader_wonder:
 reader_withhold:
 - Identity and face of the intruder, the ensuing battle, capture, host relationship, survival, resistance and connection to the lattice.
 author_requirements:
-- Historical viewpoint before captivity. End at the clawed hand and his horror. Leave exact demonstration open. Preserve warmth and friendship for the later return to his earlier life.
+- Establish the historical distance and name Aldemar early. Leave the means of orientation open. Reserve the fuller portrait of his friendship with Sylvan for the later interlude.
+- Ground the experiment in scientific curiosity. He might be testing whether another plane exists and trying to observe it. He neither intends to open a passage nor attempts a summoning. Leave the hypothesis and mechanics open for beat development.
+- Let readers appreciate the complexity through his control of several dimensions and the effort it costs him. He is sweating. A brief use of Time to anticipate an immediate event could recall Kaelin in the yard. Leave the choice of dimensions open.
+- Let him believe he has achieved something remarkable. Give his genuine excitement room before unnatural cold fills the entire room and light inexplicably diminishes. The lamps may remain lit. Leave the cause unexplained.
+- A clawed hand reaches through. Aldemar’s excitement turns to genuine horror. Cut immediately, before any response or further glimpse.
 transition: Cut to the present tavern. No character there acquires this knowledge.
 cast:
   appearing:

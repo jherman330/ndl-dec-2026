@@ -9,18 +9,16 @@ temporal_scope: book-present
 
 pov: Kimmi
 literary_intent: >
-  Introduce Kimmi in her element among the soldiers of the watch.
-  Establish her larger-than-life personality, athletic confidence,
-  irreverent humor, charisma and
-  genuine bond with her troops.
+  Enjoy Kimmi in her element among soldiers the reader has begun
+  to know. Let their irreverent humor and affection carry the scene.
 
   Allow the reader to experience the warmth, noise, camaraderie
   and relief of soldiers celebrating their survival after a
   dangerous encounter.
 
   Let Kaelin's quiet presence contrast with the celebration.
-  Readers may recognize him from Riverward. Leave the connection
-  to the fourth soldier for the scene outside.
+  Use Kaelin's and Brenna's names naturally. Leave confirmation
+  of the fourth soldier for the horses outside.
 
   Reveal Kimmi's professional competence through the immediate
   change in her demeanor when news from Stonehollow arrives.
@@ -62,12 +60,11 @@ reader_learning:
     executes an order.
 
 reader_wonder:
-  - Why is the quiet soldier sitting apart from the celebration?
+  - Why is Kaelin sitting apart from the celebration?
   - What is happening at Stonehollow and the mining outpost?
   - Why does Kimmi name only three soldiers when instructed to take four?
 
 reader_withhold:
-  - Explicit identification of the quiet soldier here. Recognition is possible.
   - Kaelin's potential beyond the weave-sight and combat Time already shown.
   - The depth and history of Kimmi and Kaelin's relationship.
   - The identity of the fourth soldier Kimmi intends to take.
@@ -80,15 +77,15 @@ reader_withhold:
 beats_id: domain/anvernish/book1/beats/110-tavern
 
 summary: >
-  Kimmi and her troops arrive at a familiar Highmere tavern
-  following a difficult encounter with the Varkesh. The soldiers
+  The evening after the patrol returns to Highmere, Kimmi and
+  her troops gather to celebrate surviving the Varkesh. The soldiers
   celebrate their survival with drinks, exaggerated battle stories,
   bawdy songs and affectionate insults.
 
   Kimmi dominates the room through her personality rather than
   formal authority. Commander Aldric Venn sits near the fireplace,
-  away from the commotion. Kaelin, unnamed in the room,
-  has arrived ahead of the others and quietly enjoys a drink.
+  away from the commotion. Kaelin has arrived ahead of the
+  others and quietly enjoys a drink.
   Let Brenna's familiarity with Kimmi come through in the company of the troops. Avoid a second introduction or hints of her fate. Garrick and Torven are the two men at the dice.
 
   A messenger arrives with news from Stonehollow and the mining
@@ -164,4 +161,10 @@ dependencies:
     - domain/anvernish/world/bios/monsters/varkesh
   artifacts: []
 author_requirements:
-- Preserve the needle, the drink and the banter. Let the soldier shift his weight before Kimmi tips the bench.
+- Preserve the existing dialogue, shield kiss, patrol stories, bawdy humor and easy camaraderie through beat reconciliation and selective prose revision. Keep Brenna's glove, her pride in her daughter's apprenticeship and the bartender's offer to see her girl in the morning.
+- Protect the entire moon joke through both passes. Keep the belt rescue and thornbush exchange leading into the moon coming out over the ditch, the big man's enthusiastic singing and thigh-slapping, and Brenna's warning about the needle.
+- Preserve the messenger arriving during the second rendition and the unbidden silence as the news sinks in. Keep the abandoned dice and the sound of the bread knife on departure.
+- Keep the dropped needle, threatened drink, breeches joke and retorts. The soldier shifts his weight off the end Kimmi tips so Brenna can retrieve the needle. Avoid lifting a seated man one-handed.
+- Preserve the sudden change in Kimmi and the room. No extra display of command or magic. Readers may guess whom she counted but only three selections are explicit here.
+- For later revision, check the mud, wet gear and patrol tally against the intervening day. Keep the comic entrance without implying a direct trip from the gate. The dispatch and departure still fall on the same night.
+- 'Keep both sentences verbatim in later prose revision and protect them in beat reconciliation: “It had one verse and a great deal of moon in it.” and “No one had asked for the song to stop.”'
