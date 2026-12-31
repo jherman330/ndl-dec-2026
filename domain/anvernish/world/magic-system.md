@@ -193,7 +193,7 @@ Illustrative combinations, not established techniques:
 
 Accessing more than one dimension does not automatically confer the ability to combine them safely. The mechanics, limits, and risks of combination remain open.
 
-Kaelin integrates threads of Time and Power in a single weave before confronting Nhaleth. This is distinct from alternating dimensions or sustaining separate effects simultaneously. His control remains incomplete.
+At the Sanctum of Embers, Kaelin first succeeds in combining dimensions by integrating Time and Power in a single weave. Alternating dimensions or sustaining separate effects simultaneously would fall short. Changing Sylvan's existing weave at the Panther is a separate achievement whose mechanics remain unresolved. His control remains incomplete when he faces Nhaleth.
 
 The Sanctum of Embers was the only established historical multi-weaving school; its instruction was lost. The independent Veiled Accord monitors multi-weavers and extraordinary threats, sometimes helping or hindering them.
 
@@ -209,7 +209,7 @@ The Veiled Accord predates the catastrophe; its existing monitoring role and dis
 
 Kaelin and Aldemar are the only author-established living multi-weavers in present-day Eldara. This is author knowledge, not a public identification of Aldemar as alive or Kaelin as a multi-weaver before his discovery. It is not a worldwide limit. Overseas lands may have hundreds of multi-weavers and flourishing magical traditions; their actual existence, numbers and institutions are deliberately unresolved. Eldaran knowledge of those lands remains open.
 
-At the opening, Kaelin already qualifies through occasional, mundane effects beyond Time. Only Time responds reliably. He has no reliable combined working, and seeing a pattern confers no ability to reproduce it. Neither the dimensions of the early effects nor their precise nature are assigned. Power remains a Sanctum discovery. See [0050](../../docs/decisions/0050-kaelin-early-multi-weaving.md).
+At the opening, Kaelin already qualifies through occasional mundane effects using other dimensions individually, including Power. Only Time responds reliably. He has never combined dimensions. Seeing a pattern gives no guarantee he can reproduce it. Leave the early effects and his knowledge of their names open. See [0050](../../docs/decisions/0050-kaelin-early-multi-weaving.md).
 
 ## 10. Time
 
@@ -237,7 +237,7 @@ Known applications: a harder physical hit, then projected bolts of power. Those 
 
 Locked 21 December 2026. Power applications include amplification of a physical strike, a short discharge on contact, a projected bolt, an impulse that throws a target back, a wider wave, concentration of greater Power into a smaller release, and counterforce against an incoming impact. Power stays raw, direct, and formidable. It is not elaborate constructs, summoned weapons, or a universal solution to every physical problem.
 
-Kaelin gains Power later, from the temple. In Book One he likely will not reach wave and the broader set.
+Early traces of Power offer Kaelin no practical combat advantage. He develops control at the Sanctum. In Book One he likely will not reach wave and the broader set.
 
 Open: whether Power creates, transfers, or redirects energy; whether it can be stored or bound into an artifact; whether Power and Force are separate.
 
@@ -402,7 +402,7 @@ True, and not common knowledge:
 - Kimmi is Vitality.
 - Potency, Scale, Control, Reach, Complexity, and Efficiency and endurance apply to every dimension a weaver uses.
 - Fortune is not Kaelin's.
-- Kaelin has weave-sight and Time to start. Combat Time is about half a second ahead and shrinks with fatigue. Focused Time can reach up to a few seconds. Power comes later, from the temple. Power imparts, concentrates, and releases extraordinary energy.
+- Kaelin has weave-sight and Time to start. Combat Time is about half a second ahead and shrinks with fatigue. Focused Time can reach up to a few seconds. Practical control of Power develops at the Sanctum. Power imparts, concentrates, and releases extraordinary energy.
 - Time and Power are different dimensions. Each draws from a different place. Both burn Kaelin's available power equally.
 - Kaelin achieves genuine but incompletely mastered Time and Power integration before the confrontation. Its use against Nhaleth remains open.
 - Distance runs shimmer, then short jumps, then a portal. Shimmer displaces apparent position. Short jumps are blinks and change actual location.

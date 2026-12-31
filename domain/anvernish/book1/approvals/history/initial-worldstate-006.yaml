@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/history/initial-worldstate-006
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-31T02:55:16+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/worldstate/initial
+hashes:
+  worldstate: 7765f9707d7b8be4a44bc8d174062a7f4e7fc3d4e39927b199c00adeaaa78d78
+notes: LI-09 decision 0050. Author established private mundane effects outside Time, clerical ridicule, mistaken self-assessment by Kaelin and knowledge shared with Kimmi. Other conditions carried forward. No prose approval.
+historical: true
+revision: 6

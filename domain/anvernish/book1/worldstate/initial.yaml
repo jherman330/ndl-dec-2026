@@ -269,7 +269,7 @@ scopes:
   - subject: domain/anvernish/world/bios/kaelin
     dimension: capabilities
     key: private-experiments
-    fact: Kaelin already achieves occasional mundane effects beyond Time. He qualifies as a multi-weaver. Time alone is reliable.
+    fact: Kaelin already qualifies as a multi-weaver. His occasional mundane effects include Power and other dimensions used individually. Only Time is reliable. He has never successfully combined dimensions.
     presence: known
     duration: enduring
     sources:

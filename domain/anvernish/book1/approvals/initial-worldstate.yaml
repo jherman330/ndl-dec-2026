@@ -2,10 +2,10 @@ id: domain/anvernish/book1/approvals/initial-worldstate
 type: approval
 work: domain/anvernish/book1/work
 reviewer: author
-decided_at: '2026-12-31T02:55:16+00:00'
+decided_at: '2026-12-31T03:03:38+00:00'
 decision: approved
 artifact_ids:
 - domain/anvernish/book1/worldstate/initial
 hashes:
-  worldstate: 7765f9707d7b8be4a44bc8d174062a7f4e7fc3d4e39927b199c00adeaaa78d78
-notes: LI-09 decision 0050. Author established private mundane effects outside Time, clerical ridicule, mistaken self-assessment by Kaelin and knowledge shared with Kimmi. Other conditions carried forward. No prose approval.
+  worldstate: 333d5be00ed8ce326f5e7a696fcdc47595728ace3d98103beb163b0dfc48ab9e
+notes: Decision 0050 clarification. Minor early Power used individually, no successful combination until the Sanctum. Other opening conditions carried forward. No prose approval.

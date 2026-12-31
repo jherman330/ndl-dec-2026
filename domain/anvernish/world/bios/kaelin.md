@@ -48,7 +48,7 @@ facts:
     confidence: observed
     stance: fact
     true_in: book-present
-  - statement: Kaelin sees more than he understands. He uses Time reliably and occasionally produces small, mundane effects in other dimensions through difficult private experimentation.
+  - statement: Kaelin sees more than he understands. Only Time is reliable. His private experiments have produced trivial effects with Power and other dimensions individually. He has never combined dimensions at the opening.
     confidence: observed
     stance: fact
     true_in: book-present
@@ -72,7 +72,7 @@ facts:
     confidence: observed
     stance: fact
     true_in: domain/anvernish/book1/scenes/panther
-  - statement: Kaelin discovers Power at the Sanctum of Embers.
+  - statement: At the Sanctum of Embers Kaelin develops deliberate control of Power and first combines Time and Power in a single weave.
     confidence: observed
     stance: fact
     true_in: domain/anvernish/book1/scenes/sanctum
@@ -133,7 +133,7 @@ Kaelin is a central figure of Book One. He is human. He is 24. He is a rank-and-
 
 In the childhood scene he is 12. He is about six feet, with an average athletic build and broad shoulders. His hair is blond and cropped short. His eyes are blue. He often has a shadow of stubble. He is a strong, healthy young man, not excessively muscular or brutish.
 
-He has weave-sight and Time from the start. Power comes later, from the temple. Fortune is not his. He is one of the two author-established living multi-weavers in present-day Eldara. The other is the human inside the demon.
+He has weave-sight and Time from the start. Practical control of Power develops at the Sanctum. Fortune is not his. He is one of the two author-established living multi-weavers in present-day Eldara. The other is the human inside the demon.
 
 He is an accomplished swordsman and a weaver. He is generally content with his life before Book One. He has little interest in promotion, recognition, or military prestige. His position does not reflect his potential. Kimmi becomes the more physically imposing combatant. His distinction is swordsmanship, perception, intelligence, and weaving.
 
@@ -157,7 +157,7 @@ He and Kimmi serve on the watch. She is a captain. In the tavern he sits with hi
 
 The ride puts them where the panther is. The panther mortally wounds Kimmi. They meet Sylvan there. Kaelin manipulates Sylvan's weave and saves Kimmi. He does not access Vitality independently. That awakens Kimmi's inner weave.
 
-After the panther the party travels a fair amount to the mountains. At the Sanctum of Embers he discovers Power. Hits land harder, then bolts. His planned Power discovery occurs in the Chamber of First Threads; Aurex, Vael and Solis subsequently choose to accompany him. This is a future milestone, not an opening capability; precise scene placement remains pending. See raw/narrative-ideas/sanctum-ancient-weave-discovery.md.
+After the panther the party travels to the mountains. In the Chamber of First Threads Kaelin learns to make Power respond deliberately and increasingly consistently. Aurex, Vael and Solis subsequently choose to accompany him. He develops stronger strikes and later bolts. During the Sanctum stay he successfully combines Time and Power for the first time. The order of specific demonstrations remains flexible. See decision 0050 for the refinement to the earlier Sanctum discovery idea.
 
 ## 4. Character
 
@@ -206,11 +206,11 @@ Time is his first dimension. Combat Time is relatively instinctive through pract
 
 At the panther he changes Sylvan's existing weave. How he managed it, whether he can repeat it and what else he might do with that ability remain open. He can help Kimmi study her weave by comparing what he sees with what she feels. She makes the deliberate adjustments herself.
 
-He discovers Power at the Sanctum of Embers. Power is the ability to impart, concentrate, and release extraordinary energy. The Sanctum facilitates discovery. Applications include amplification of a sword strike, a short discharge on contact, a projected bolt, an impulse that throws an opponent back, a wider wave, concentration of greater Power into a smaller release, and counterforce against an incoming impact. Concentrated impact at the moment of contact is a signature use. Power stays raw, direct, and formidable. It is not elaborate constructs or a universal solution.
+His earlier small effects already include Power used on its own. Power is the ability to impart, concentrate, and release extraordinary energy. The Sanctum facilitates discovery. Applications include amplification of a sword strike, a short discharge on contact, a projected bolt, an impulse that throws an opponent back, a wider wave, concentration of greater Power into a smaller release, and counterforce against an incoming impact. Concentrated impact at the moment of contact is a signature use. Power stays raw, direct, and formidable. It is not elaborate constructs or a universal solution.
 
-In Book One he likely will not reach wave and the broader set. Early Book One Power is a harder strike, then bolts, then further applications as scenes allow.
+His first combat applications of Power develop at the Sanctum. A harder strike precedes bolts. Further applications depend on practice.
 
-He can access Time and Power. Alternating between them differs from using them simultaneously. Genuine integration joins threads from both in one weave. He achieves this before confronting Nhaleth, with incomplete mastery. Whether he can rely on it under combat pressure remains open. Perfect impact, delayed discharge, timed interception and a compound strike are possible experiments.
+Alternating between Time and Power differs from sustaining two separate effects simultaneously. At the Sanctum he first achieves genuine integration by joining threads from both in one weave. Whether he can rely on it under combat pressure remains open. Perfect impact, delayed discharge, timed interception and a compound strike are possible experiments.
 
 Time and Power are different dimensions. Each draws from a different place. Both burn his available power equally.
 
@@ -224,7 +224,7 @@ Magic mechanics live in `domain/anvernish/world/magic-system.md`. This bio recor
 
 Combat Time starts at about half a second and shrinks with fatigue. Focused Time is short and hard to hold in a fight.
 
-He does not start as a Power weaver. In Book One he likely will not reach wave and the broader Power set.
+His opening experiments with Power yield only minor, unreliable results. In Book One he likely will not reach wave and the broader Power set.
 
 He is not a Vitality weaver. He does not save Kimmi with a Vitality of his own.
 
@@ -242,7 +242,7 @@ Before Book One he knows Time as a practical capability. He knows his other smal
 
 After the panther he knows he did something he does not fully understand.
 
-The Sanctum gives him compelling evidence of what his earlier successes already meant. Discovering Power, accepting the name and understanding its consequences need not coincide.
+The Sanctum gives him compelling evidence of what his earlier successes already meant. Recognizing Power, gaining control, accepting the name multi-weaver and understanding its consequences need not coincide.
 
 He does not know that Aldemar survives inside Nhaleth.
 
@@ -258,7 +258,7 @@ He does not know that Aldemar survives inside Nhaleth.
 - He has weave-sight and Time to start. Combat Time is about half a second ahead and shrinks with fatigue. Focused Time can reach up to a few seconds.
 - Time is how he escaped the childhood attack. Kimmi is 8. He is 12. They are in a schoolhouse. Varkesh attack. He saves her. Both families die in that attack.
 - Fortune is not his.
-- Power comes later, from the temple. Power imparts, concentrates, and releases extraordinary energy.
+- Practical control of Power develops at the Sanctum. Power imparts, concentrates, and releases extraordinary energy.
 - In Book One he likely will not reach wave and the broader Power set.
 - He is one of the two author-established living multi-weavers in present-day Eldara.
 - He does multi-weave before the demon. Whether he multi-weaves against Nhaleth stays open.

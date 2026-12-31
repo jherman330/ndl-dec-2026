@@ -182,7 +182,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 18. **Personal arc.** How does accepting responsibility for defending life change her?
 19. **Staff attunement.** What follows from a closer connection with the staff?
 20. **Statue.** The raw JSON says she destroys a statue at Sylvan's home. That feat is not locked.
-21. **Temple.** The raw JSON says she participates in the dragon temple challenges. She is alive and already changing before Kaelin is handed Power. What she does in the temple is open.
+21. **Temple.** The raw JSON says she participates in the dragon temple challenges. She is alive and already changing before Kaelin develops practical control of Power. What she does in the temple is open.
 22. **Fatal versus mortal.** Confirm the panther lock stands over the raw "apparently fatal" line. This file follows the lock.
 23. **Writing guidance.** Section 3 of the raw notes is character-design guidance. Those lines stay in raw.
 24. **Draft cutoff.** The later 21 December decisions draft ends mid-sentence in progressive physical development. Later text of that draft was not received.
@@ -211,7 +211,7 @@ In the watch tavern she names three when Commander Aldric Venn says take four, a
 
 The ride puts them where the panther is. The panther mortally wounds her. They meet Sylvan. Sylvan opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves her. Her inner weave awakens. She comes back stronger and more rugged.
 
-After the panther the party travels a fair amount to the mountains. She is seen alive and already changing before Kaelin is handed Power at the Sanctum of Embers.
+After the panther the party travels a fair amount to the mountains. She is seen alive and already changing before Kaelin develops practical control of Power at the Sanctum of Embers.
 
 ## 4. Character
 

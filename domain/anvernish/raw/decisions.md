@@ -476,6 +476,10 @@ The gift belongs to Brenna's viewpoint. Preserve the private whisper, Kimmi's de
 
 [Decision 0050](../../../docs/decisions/0050-kaelin-early-multi-weaving.md) supersedes the exclusive Time restriction in LI-01 and resolves the deferred question from LI-02. Kaelin hides modest successes outside Time after early ridicule from the clergy. Kimmi knows. Kaelin sincerely thinks he falls short of the name. Preserve the cleaner's authorship of her binding, the Panther intervention, the Sanctum discovery of Power and later integration. Details of his first effects and the ridicule remain open.
 
+## LI-09 clarification — first combination at the Sanctum
+
+[Decision 0050, clarification](../../../docs/decisions/0050-kaelin-early-multi-weaving.md#author-clarification--first-successful-combination) replaces first access to Power at the Sanctum with growing control there. Earlier minor successes include Power used separately. No successful combination precedes the Sanctum. The Panther intervention does not count as constructing a combined weave.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

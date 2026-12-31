@@ -351,8 +351,8 @@ tracks:
       in other dimensions. A mundane success can mean little to him
       while allowing a reader to suspect more. He sees patterns he
       cannot explain and others he cannot use. This reveals existing
-      ability. Keep early effects modest and their sources open.
-      No reliable combination or change to another's active weave.
+      ability. Early effects include Power used alone. Keep the exact
+      effects open. No prior combination or intervention in another's active weave.
       A remembered experiment can do the work without a new scene.
       Leave precise demonstration and placement flexible.
       Do not reveal a definitive taxonomy of all threads or imply that all
@@ -435,20 +435,20 @@ tracks:
       This collaboration does not settle whether he could directly change
       her weave. Leave the extraordinary intervention at the panther unexplained.
   - id: power-awakens
-    title: Power opens at the Sanctum
+    title: Learning to control Power at the Sanctum
     delta: >-
-      At the Sanctum of Embers, Kaelin perceives and follows an unfamiliar
-      weave. He discovers that he can independently grasp and weave
-      Power threads. A dimension he can now learn to use deliberately
-      gives him compelling evidence of what earlier successes meant.
+      In the Chamber of First Threads, following an unfamiliar working
+      helps Kaelin turn meager successes with Power into deliberate
+      practice. A result he can work toward repeating makes it harder
+      to dismiss what he did in private.
     before: >-
-      Reliable Time, minor successes beyond it and one intervention
-      in an existing weave whose mechanics remain unresolved.
-    after: Independent access to both Time and Power, with little mastery of Power.
+      Reliable Time, occasional trivial effects including Power used alone
+      and one intervention in an existing weave whose mechanics remain unresolved.
+    after: He can practice Power deliberately. Control remains limited.
     disclosure: >-
       The Chamber of First Threads was designed for children. Let that contrast reveal lost knowledge and give humor room.
-      The Sanctum facilitates discovery rather
-      than making him immediately proficient. Power is raw extraordinary
+      The Sanctum gives him a way to learn.
+      Power is raw extraordinary
       energy that can be imparted, concentrated and released. Independent
       access to two dimensions is distinct from integrating them.
   - id: amplified-strikes
@@ -458,12 +458,12 @@ tracks:
       especially through his sword at the moment of contact. Initially
       he can deliver only a few such blows before exhausting himself.
       Practice brings greater control and economy.
-    before: Newly opened Power without practiced combat applications.
+    before: Growing control of Power without practiced combat applications.
     after: >-
       A formidable but limited augmentation of conventional swordsmanship
       and close-range impact.
     disclosure: >-
-      First practical Power application. Exact number of blows, damage
+      First practical combat application of Power. Exact number of blows, damage
       thresholds and pacing remain open. Time and Power draw from
       distinct dimensions but consume his available capacity; neither
       application permanently increases his physical strength.
@@ -489,13 +489,13 @@ tracks:
   - id: compound-time-and-power
     title: First genuine integration
     delta: >-
-      Before he faces Nhaleth, Kaelin succeeds in combining threads of
-      Time and Power in one weave. Alternating between them or maintaining
+      At the Sanctum, Kaelin first succeeds in combining dimensions. He weaves
+      Time and Power together. Alternating between them or maintaining
       two independent effects at once would fall short of this change.
     before: He can use each dimension independently.
     after: He has achieved integration but lacks dependable control under pressure.
     disclosure: >-
-      Leave the form, frequency and placement of the demonstration open.
+      Leave form, frequency and precise placement within the Sanctum stay open.
       No compound attack is required at Underhollow. His narrow success
       gives him neither Aldemar's practiced breadth nor power comparable
       to the force Nhaleth can exert even under restraint.
