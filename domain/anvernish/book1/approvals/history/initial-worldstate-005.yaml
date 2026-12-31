@@ -1,0 +1,13 @@
+id: domain/anvernish/book1/approvals/history/initial-worldstate-005
+type: approval
+work: domain/anvernish/book1/work
+reviewer: author
+decided_at: '2026-12-30T17:57:32+00:00'
+decision: approved
+artifact_ids:
+- domain/anvernish/book1/worldstate/initial
+hashes:
+  worldstate: 814bf907269f72bea91f9705ea8f1d379f6c8ff8c8f68ae7ab586eed8b79bbce
+notes: Decision 0049. Author set professional linebacker strength with instinctive weave support and retained early rapid healing. Youth trough removed from planning. Other conditions carried forward. No prose approval.
+historical: true
+revision: 5

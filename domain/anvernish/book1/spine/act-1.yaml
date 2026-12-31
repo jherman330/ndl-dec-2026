@@ -28,7 +28,7 @@ scenes:
   status: proposed
   scene_id: domain/anvernish/book1/scenes/105-a-morning-by-the-water
   plan_id: act1-morning-by-the-water
-  note: Kaelin's independent introduction. The training grounds follow, with room between them. Later glimpses of weave-sight can arise briefly in other scenes.
+  note: Kaelin's independent introduction. The training grounds follow, with room between them. Later glimpses of weave-sight can arise briefly in other scenes. Across the opening let the reader encounter a modest success outside Time and understand how little Kaelin makes of it. Riverward is one option. Keep his experiments private from the public.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/deliberate-weave-sight
     role: reinforce

@@ -209,6 +209,8 @@ The Veiled Accord predates the catastrophe; its existing monitoring role and dis
 
 Kaelin and Aldemar are the only author-established living multi-weavers in present-day Eldara. This is author knowledge, not a public identification of Aldemar as alive or Kaelin as a multi-weaver before his discovery. It is not a worldwide limit. Overseas lands may have hundreds of multi-weavers and flourishing magical traditions; their actual existence, numbers and institutions are deliberately unresolved. Eldaran knowledge of those lands remains open.
 
+At the opening, Kaelin already qualifies through occasional, mundane effects beyond Time. Only Time responds reliably. He has no reliable combined working, and seeing a pattern confers no ability to reproduce it. Neither the dimensions of the early effects nor their precise nature are assigned. Power remains a Sanctum discovery. See [0050](../../docs/decisions/0050-kaelin-early-multi-weaving.md).
+
 ## 10. Time
 
 Time concerns temporal relationships.

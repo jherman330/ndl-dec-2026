@@ -472,6 +472,10 @@ Author approved planning integration of [installment 4A](../book1/spine/candidat
 
 The gift belongs to Brenna's viewpoint. Preserve the private whisper, Kimmi's delighted “Really?”, squeal and leap into Kaelin's arms. Brenna learns what it does with the reader during mine recovery. “Best. Present. Ever.” remains optional. Cards 106 and 108 are drafts. Later revisions of 170 and 180 must preserve injuries, urgent care and the quiet close. LI-09 is captured separately for discussion only.
 
+## LI-09 — Private experiments and mistaken self-assessment
+
+[Decision 0050](../../../docs/decisions/0050-kaelin-early-multi-weaving.md) supersedes the exclusive Time restriction in LI-01 and resolves the deferred question from LI-02. Kaelin hides modest successes outside Time after early ridicule from the clergy. Kimmi knows. Kaelin sincerely thinks he falls short of the name. Preserve the cleaner's authorship of her binding, the Panther intervention, the Sanctum discovery of Power and later integration. Details of his first effects and the ridicule remain open.
+
 ## What was emptied
 
 On 19 December 2026 these working files were copied into the archive and then cleared: `world/overview.md`, `world/world.md`, `world/magic-system.md`, `world/order.md`, `world/climax.md`, `world/bios/`, `book1/spine.yaml`, `book1/scene-test.md`, and `book1/threads/`. `book1/work.yaml` stays as the book record.

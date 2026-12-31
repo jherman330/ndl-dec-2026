@@ -198,20 +198,20 @@ tracks:
   milestones:
   - id: inherited-beliefs
     title: A danger he thought he understood
-    delta: Kaelin knows the received account of multi-weavers and the fear attached to them.
-    disclosure: Familiarity with a belief need not imply unqualified agreement.
+    delta: Kaelin has heard the sermons and learned discretion from early clerical ridicule. He considers his occasional successes too trivial to qualify.
+    disclosure: He conceals experiments he knows about while honestly discounting the label. Kimmi already shares the secret.
   - id: questions-the-account
     title: The limits of the received history
     delta: Evidence that the familiar account is incomplete makes him question whose judgment he has inherited.
     after: He can entertain another account without dismissing the danger.
   - id: recognizes-himself
     title: The name applies to him
-    delta: He realizes that people who already trust him might judge him differently if they knew what he was.
+    delta: He recognizes that the name applies to him even at the scale of those early experiments. He realizes that people who trust him may judge him differently.
     disclosure: The personal impact may take longer to register than the magical discovery.
   - id: selective-disclosure
     title: Deciding whom to trust
     delta: He begins weighing who needs to know and whose judgment he trusts against the consequences of being known.
-    disclosure: No fixed confidant or public declaration.
+    disclosure: Kimmi's existing confidence is distinct from discussing the implications with her. Other confidants and public disclosure remain open.
   - id: self-acceptance
     title: Answerable for his choices
     delta: He accepts being a multi-weaver and takes responsibility for the risks his decisions create.
@@ -346,15 +346,15 @@ tracks:
       through Kaelin. Seeing does not mean seeing every weave, seeing
       across arbitrary distances, sustaining perception indefinitely or
       touching what he sees. Exact range, clarity and duration stay open.
-      Required pre-Panther reader milestone: clearly distinguish the breadth
-      of Kaelin's perception from his ability to deliberately manipulate
-      only Time threads. Let the reader experience that other dimensions
-      can be visible yet inaccessible to him; do not equate perception,
-      understanding, and control. This is a demonstration of an existing
-      limitation, not a new capability delta. Establish it before the
-      intervention in Sylvan's active weave, ideally through an ordinary
-      working weave (e.g. the Riverward morning) or his investigations
-      alongside Kimmi. Exact placement and presentation remain open.
+      Before the Panther, let readers feel how readily Time responds
+      alongside the effort and uncertain results of his private work
+      in other dimensions. A mundane success can mean little to him
+      while allowing a reader to suspect more. He sees patterns he
+      cannot explain and others he cannot use. This reveals existing
+      ability. Keep early effects modest and their sources open.
+      No reliable combination or change to another's active weave.
+      A remembered experiment can do the work without a new scene.
+      Leave precise demonstration and placement flexible.
       Do not reveal a definitive taxonomy of all threads or imply that all
       other weavers lack weave-sight; its prevalence remains unresolved.
   - id: recognizes-kimmi-inner-weave
@@ -408,10 +408,10 @@ tracks:
       that what she has witnessed should not be possible for an ordinary
       single-dimension weaver and begins to suspect his wider potential.
     before: >-
-      Practical Time and broad weave-sight. Only Time is independently
-      manipulable by him, and the reader has already experienced that
-      limitation. He has no established method for changing another
-      person's active weave.
+      Practiced Time, broad sight and elusive small effects outside
+      Time. His experiments have never given him a way to intervene
+      in another person's active working. Kimmi knows the scale of
+      his private efforts.
     after: >-
       He has changed an existing weave once under extraordinary pressure.
       The mechanism, repeatability and potential applications remain unknown.
@@ -439,11 +439,11 @@ tracks:
     delta: >-
       At the Sanctum of Embers, Kaelin perceives and follows an unfamiliar
       weave. He discovers that he can independently grasp and weave
-      Power threads, opening his second dimension and confirming that
-      he is a multi-weaver.
+      Power threads. A dimension he can now learn to use deliberately
+      gives him compelling evidence of what earlier successes meant.
     before: >-
-      Independent practical Time and evidence of exceptional manipulation
-      of an existing weave.
+      Reliable Time, minor successes beyond it and one intervention
+      in an existing weave whose mechanics remain unresolved.
     after: Independent access to both Time and Power, with little mastery of Power.
     disclosure: >-
       The Chamber of First Threads was designed for children. Let that contrast reveal lost knowledge and give humor room.
@@ -510,11 +510,11 @@ tracks:
   milestones:
   - id: unusual-gifts
     title: Evidence of unusual ability
-    delta: Kaelin experiences his gifts directly. Readers can compare his perceptions with visible effects. Kimmi knows what she witnesses and what he shares.
+    delta: Kimmi knows of his experiments before the book opens. Readers discover the disparity between practiced Time and his unreliable mundane effects elsewhere.
     disclosure: Nysera and Sylvan each require access to evidence. Familiarity with magic alone reveals nothing about Kaelin.
   - id: naming-the-gift
     title: Identifying a multi-weaver
-    delta: Kaelin applies the name to himself. Readers can infer the classification independently. Kimmi needs evidence or a disclosure of her own.
+    delta: Kaelin comes to apply the name to himself. Readers can infer it independently. Kimmi already knows the effects. When she understands their classification remains open.
     disclosure: Nysera may draw a professional conclusion and Sylvan may recognize a historical parallel. Neither conclusion automatically reaches anyone else. Nhaleth recognizes the potential at Underhollow privately.
   - id: meaning-of-the-name
     title: Understanding the consequences

@@ -313,7 +313,7 @@ Review [300](../domain/anvernish/book1/scenes/300-the-alpine-lions/scene.yaml) a
 
 ### LI-02 · Planning integrated
 
-Review 106 and 108 before detailed execution. Preserve Brenna's limited viewpoint and the unanswered question until 180. Carry the gore and cleaning reveal into later page revisions of 170 and 180. Check possession and disclosure in intervening scenes during R07. [LI-09](../domain/anvernish/book1/spine/candidates/seed.md#li-09--concealed-multi-weaving) is deferred only. LI-08 and SD-05 remain open.
+Review 106 and 108 before detailed execution. Preserve Brenna's limited viewpoint and the unanswered question until 180. Carry the gore and cleaning reveal into later page revisions of 170 and 180. Check possession and disclosure in intervening scenes during R07. LI-09 was deferred at this checkpoint and resolved in the roadmap below.
 
 ## Collaborative roadmap
 
@@ -323,7 +323,7 @@ Start with the first unchecked item. Record the outcome and link the evidence he
 
 Use [integrate-literary-idea](../.cursor/skills/integrate-literary-idea/SKILL.md) to work through each choice with the author. Record the decision, including any deliberate deferral, and reconcile approved changes before the whole-book review.
 
-- [ ] **LI-09 · Concealed multi-weaving.** Discuss [Kaelin's opening abilities](../domain/anvernish/book1/spine/candidates/seed.md#li-09--concealed-multi-weaving), religious pressure, who knows what and the Panther breakthrough. The existing Time-only limit stands until explicitly revised.
+- [x] **LI-09 · Concealed multi-weaving.** [Decision 0050](../docs/decisions/0050-kaelin-early-multi-weaving.md) supersedes the earlier deferral and exclusive Time limit. Before the Panther, readers should see how readily Time answers compared with Kaelin’s small private successes elsewhere. Preserve his mistaken self-assessment, Kimmi’s confidence and the Sanctum discovery of Power. Check actual disclosure during R07.
 - [ ] **LI-08 · Cold-open orientation.** Compare [reader feedback](../domain/anvernish/raw/narrative-ideas/cold-open-reader-orientation.md) with the opening. Agree on what readers must grasp and what should remain mysterious. Separate disclosure approval from prose revision.
 - [ ] **SD-05 · Historical interludes.** Agree on the purpose and working placement of each return to the past. Check the apple transition, the rift, remembered joy and imprisonment against present-day momentum and Aldemar's concealed survival.
 

@@ -10,6 +10,8 @@ Outside Highmere, Elsie is in the ditch again. Kimmi sets a few soldiers to pull
 
 In Highmere, Kaelin buys a favorite breakfast and settles where he can watch fishermen casting their nets on the Silverrun. One of them works a little magic into the job. Kaelin opens his weave-sight deliberately. He can follow some of the threads and loses the pattern in others. He has no idea how to reproduce the whole working. Trying to follow it is one of the pleasures of a morning to himself.
 
+Time comes easily to him. With other threads he can lose half an afternoon to an effect so small he’d be embarrassed to show anyone but Kimmi. She knows why he keeps quiet. The clergy laughed at him once. As for the fearsome multi-weavers in their sermons, he can scarcely imagine anyone putting him in that company.
+
 He calls on a professional cleaner who has been working on an expensive commission for him. He spots something in the binding that she can put to use. She knows why his first suggestion would cause trouble, and he stays to watch her try a better one.
 
 In the Watch Quarter, Kaelin spars with Brenna and the other soldiers. Among the threads he can see, Time is one he knows how to use. For an instant he knows what is about to happen. He can afford a small, unhurried movement because he begins it so early. His companions have to find openings they can recognize for themselves. Helping one of them improve gives him as much pleasure as getting it right himself. Brenna has a practiced eye of her own, a dry tongue and no hesitation about putting his ideas to the test.
@@ -87,6 +89,8 @@ At the Sanctum, Kimmi is discovering how quickly strength can outpace the struct
 Nysera gets to know Kimmi in her own right. She also has time to watch Kaelin at work and in company. What catches his curiosity? When does he hold back? How does he treat people who cannot match his power? Gradually she comes to trust his judgment. The old prison stories deserve more credit than she gave them. The old assumptions about people like Kaelin deserve a closer look.
 
 Kaelin encounters ancient weaving that draws him into experiments of his own. The Chamber of First Threads makes the threads accessible to a beginner. What he struggles to achieve was once part of a child’s education. There is room for laughter in that discovery. Aurex, Vael and Solis have their own ideas about which mortals are worth watching, and their favorites can change. It takes very few words for their amusement to become apparent. Kaelin learns to combine Time and Power. He can do it. He has a long way to go before he can rely on it.
+
+Learning to work with Power forces him to reconsider those little successes he once dismissed. If they counted all along, what will the people who trust him make of the name? Kimmi has kept his confidence for years. Understanding what it means for them both is a different matter.
 
 The slow testing of the lattice has given way to violence. Something is striking it, again and again, with enough force to distort the weave around it. We see only part of what is there. The lattice holds.
 

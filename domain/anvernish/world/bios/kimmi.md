@@ -108,6 +108,10 @@ facts:
     confidence: observed
     stance: fact
     true_in: book-present
+  - statement: Kimmi knows about Kaelin's private experiments and occasional small successes outside Time. She keeps his confidence. How she classifies them remains open.
+    confidence: observed
+    stance: fact
+    true_in: book-present
   - statement: Kimmi owns and treasures the brooch Kaelin gives her. She knows its purpose from his private explanation.
     confidence: observed
     stance: fact

@@ -266,6 +266,32 @@ scopes:
     - domain/anvernish/world/bios/kaelin
     - domain/anvernish/world/magic-system
     - docs/decisions/0009-kaelin-age-family-time-power.md
+  - subject: domain/anvernish/world/bios/kaelin
+    dimension: capabilities
+    key: private-experiments
+    fact: Kaelin already achieves occasional mundane effects beyond Time. He qualifies as a multi-weaver. Time alone is reliable.
+    presence: known
+    duration: enduring
+    sources:
+    - domain/anvernish/world/bios/kaelin
+    - docs/decisions/0050-kaelin-early-multi-weaving.md
+  - subject: domain/anvernish/world/bios/kaelin
+    dimension: belief
+    key: multi-weaver-identity
+    fact: Kaelin thinks his results too slight to qualify him as a multi-weaver. Earlier clerical ridicule taught him to hide the experiments.
+    presence: known
+    duration: temporary
+    sources:
+    - domain/anvernish/world/bios/kaelin
+  - subject: domain/anvernish/world/bios/kimmi
+    dimension: knowledge
+    key: kaelin-experiments
+    fact: Kimmi knows about the small effects and keeps Kaelin's confidence. Her interpretation is open.
+    presence: known
+    duration: enduring
+    sources:
+    - domain/anvernish/world/bios/kimmi
+    - docs/decisions/0050-kaelin-early-multi-weaving.md
   - subject: domain/anvernish/world/bios/kimmi
     dimension: relationship
     key: kaelin-partnership

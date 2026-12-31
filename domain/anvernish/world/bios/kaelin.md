@@ -48,7 +48,7 @@ facts:
     confidence: observed
     stance: fact
     true_in: book-present
-  - statement: Kaelin has weave-sight and practical Time.
+  - statement: Kaelin sees more than he understands. He uses Time reliably and occasionally produces small, mundane effects in other dimensions through difficult private experimentation.
     confidence: observed
     stance: fact
     true_in: book-present
@@ -151,6 +151,8 @@ He discovers an unusual capability without necessarily understanding its theoret
 
 Before Book One he has practical experience using Time, particularly with the sword. His theoretical knowledge of dimensional weaving may be considerably less developed than his practical ability.
 
+Early clerical ridicule taught him to keep his experiments private. Kimmi knows and keeps his confidence. Kaelin has heard the warnings about multi-weavers often enough. He measures himself against the formidable figures in those accounts and finds the comparison absurd. An afternoon of effort for a trifling result hardly seems to qualify. How the ridicule happened and what the clergy actually saw remain open.
+
 He and Kimmi serve on the watch. She is a captain. In the tavern he sits with his head down. When her superior says take four, his chair is empty. He is already at the horses.
 
 The ride puts them where the panther is. The panther mortally wounds Kimmi. They meet Sylvan there. Kaelin manipulates Sylvan's weave and saves Kimmi. He does not access Vitality independently. That awakens Kimmi's inner weave.
@@ -204,7 +206,7 @@ Time is his first dimension. Combat Time is relatively instinctive through pract
 
 At the panther he changes Sylvan's existing weave. How he managed it, whether he can repeat it and what else he might do with that ability remain open. He can help Kimmi study her weave by comparing what he sees with what she feels. She makes the deliberate adjustments herself.
 
-Power is his second dimension, discovered at the temple. Power is the ability to impart, concentrate, and release extraordinary energy. The Sanctum facilitates discovery. Applications include amplification of a sword strike, a short discharge on contact, a projected bolt, an impulse that throws an opponent back, a wider wave, concentration of greater Power into a smaller release, and counterforce against an incoming impact. Concentrated impact at the moment of contact is a signature use. Power stays raw, direct, and formidable. It is not elaborate constructs or a universal solution.
+He discovers Power at the Sanctum of Embers. Power is the ability to impart, concentrate, and release extraordinary energy. The Sanctum facilitates discovery. Applications include amplification of a sword strike, a short discharge on contact, a projected bolt, an impulse that throws an opponent back, a wider wave, concentration of greater Power into a smaller release, and counterforce against an incoming impact. Concentrated impact at the moment of contact is a signature use. Power stays raw, direct, and formidable. It is not elaborate constructs or a universal solution.
 
 In Book One he likely will not reach wave and the broader set. Early Book One Power is a harder strike, then bolts, then further applications as scenes allow.
 
@@ -236,11 +238,11 @@ Time and Power draw from different places. Both burn his available power equally
 
 He can see weaves. He does not start knowing what they are.
 
-Before Book One he knows Time as a practical capability.
+Before Book One he knows Time as a practical capability. He knows his other small successes are unusual enough to invite ridicule. He sincerely thinks the label multi-weaver does not apply to him.
 
 After the panther he knows he did something he does not fully understand.
 
-At the Sanctum, discovering Power confirms that he can access more than one dimension. That does not give him mastery.
+The Sanctum gives him compelling evidence of what his earlier successes already meant. Discovering Power, accepting the name and understanding its consequences need not coincide.
 
 He does not know that Aldemar survives inside Nhaleth.
 
