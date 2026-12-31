@@ -1,0 +1,14 @@
+id: domain/anvernish/book1/runs/192-observe-scene-000-cold-open
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/000-cold-open
+status: completed
+inputs:
+  - domain/anvernish/book1/scenes/000-cold-open
+  - domain/anvernish/book1/worldstate/initial
+outputs:
+  - domain/anvernish/book1/observations/000-cold-open
+  - domain/anvernish/book1/worldstate/000-cold-open
+prompt: Review approved LI-08 prose against the primordial baseline and store draft continuity and explicit reader revelations.
+next_action: Separate author review of the observation.

@@ -2,10 +2,10 @@ id: domain/anvernish/book1/approvals/000-cold-open-prose
 type: approval
 work: domain/anvernish/book1/work
 reviewer: author
-decided_at: '2026-12-22T21:07:42+00:00'
+decided_at: '2026-12-31T03:15:58+00:00'
 decision: approved
 artifact_ids:
 - domain/anvernish/book1/scenes/000-cold-open
 hashes:
-  prose: d17ed1683d3a396b042f762f637fa9971baf62570dbc97ca51de2bfb8012cd8f
-notes: Working narrative approval of current prose. Not editorially final.
+  prose: 73a8261b5097df8aa0c59325b5c0cee672fd02466f54b370e139d34ea552403d
+notes: Author approved LI-08 cold open prose-v1. Prose only.
