@@ -1,0 +1,80 @@
+id: domain/anvernish/book1/heatmaps/106-veiled-accord-inspection
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 3
+    rationale: The formal report relaxes into conversation. One follow-up and a parting joke keep the visit brief.
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: action_intensity
+    value: 0
+    rationale: The interview requires no physical exertion.
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 1
+    rationale: The slight irregularity admits an ordinary explanation.
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 2
+    rationale: Fatigue gives way to shared amusement and quiet respect.
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: character_development
+    value: 0
+    rationale: Nysera already takes her obligations seriously. She has no reason yet to change course.
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: character_revelation
+    value: 7
+    rationale: Her dry humor earns a candid answer and her patience shows the value she places on local experience.
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: worldbuilding
+    value: 6
+    rationale: The long continuity of an Accord duty sits alongside the survival of an old fear in family stories.
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: mystery_and_intrigue
+    value: 4
+    rationale: The warning leaves a question about the relevance of this duty without turning the observation into an omen.
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: stakes
+    value: 1
+    rationale: The immediate task is an accurate report on a quiet posting.
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 5
+    rationale: Two versions of a childhood warning break the formality. The guard gets the last word.
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: narrative_progression
+    value: 3
+    rationale: Nysera gathers a local account. The larger reassessment waits for evidence from elsewhere.
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 0
+    rationale: The extraordinary survives only in a familiar childhood story here.
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: intimacy
+    value: 2
+    rationale: A shared recollection briefly brings two professionals closer.
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: discovery
+    value: 4
+    rationale: Readers meet an independent investigator and learn how old the duty is through a routine exchange.
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+objective_metrics:
+  beat_count: 5

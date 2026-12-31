@@ -1,0 +1,31 @@
+id: domain/anvernish/book1/beats/106-veiled-accord-inspection
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+status: draft
+beats:
+  - id: domain/anvernish/book1/beats/106-veiled-accord-inspection#1
+    order: 1
+    beat_type: arrival
+    action: >-
+      Nysera finds a tired Accord guard partway through his rotation at a remote observation post. He gives her the formal report. She recognizes the effort it costs him to make another uneventful shift sound interesting.
+  - id: domain/anvernish/book1/beats/106-veiled-accord-inspection#2
+    order: 2
+    beat_type: setup
+    action: >-
+      Nysera's dry response puts him at ease. As they compare the routine with what earlier generations had to report, he finds something in the sheer persistence of the watch that makes her smile. A family connection to an earlier rotation is optional.
+  - id: domain/anvernish/book1/beats/106-veiled-accord-inspection#3
+    order: 3
+    beat_type: levity
+    action: >-
+      One remembers the warning adults used to frighten unruly children into behaving. The other recognizes it and supplies a variation from childhood. Both know the nameless bogeyman of the story. They share a moment of amusement at finding themselves on duty over a fear they outgrew years ago.
+  - id: domain/anvernish/book1/beats/106-veiled-accord-inspection#4
+    order: 4
+    beat_type: recognition
+    action: >-
+      Nysera asks what he has noticed in the course of those long quiet shifts. Given time to think, he mentions a small departure from routine, perhaps more movement than usual in the woods at night. She asks what makes it unusual here and listens to his ordinary explanation. She records the observation even though she finds his explanation quite plausible.
+  - id: domain/anvernish/book1/beats/106-veiled-accord-inspection#5
+    order: 5
+    beat_type: departure
+    action: >-
+      The guard gets the last dry observation as Nysera finishes the interview. She leaves with a warmer regard for him. His rotation continues and she carries on with her planned rounds.

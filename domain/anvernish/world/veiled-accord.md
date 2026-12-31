@@ -4,6 +4,10 @@ Author-approved and locked 26 December 2026.
 
 An ancient order of approximately 200 members, distinct from Valdren's Watch, headquartered in Timberfall with principal training grounds there. Its primary mandate is monitoring multi-weavers and other extraordinary matters of note or credible threats, with observation, records and intervention when credible threats arise. It sometimes helps and sometimes hinders; it distrusts their potential danger. No formal authority over Sylvan; specific records concerning her remain open. It also has substantial frontier defense responsibilities and frequently fights Varkesh. Generations of combat have given it the most extensive practical knowledge of Varkesh behavior in Valdren. Members include archers, scouts, swordsmen, trackers, scholars and magical specialists; not all are weavers.
 
+## The old warning
+
+Humanity has forgotten Nhaleth's name. An echo of him survives in human folklore as a nameless bogeyman invoked to frighten children into behaving. Families tell different versions. The Accord retains a history of the imprisonment. Its records, the stories told at home and the knowledge of any individual operative remain distinct.
+
 ## Protection and institutional judgment
 
 The order has considerable influence and generally acts to protect people from dangerous magical developments. History gives it good reason to take the potential of multi-weavers seriously. Centuries of institutional prejudice can also lead members to mistake a person's capacity for harm for evidence of intent. Individual agents exercise their own judgment.

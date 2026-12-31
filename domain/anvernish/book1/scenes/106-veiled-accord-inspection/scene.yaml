@@ -4,19 +4,21 @@ work: domain/anvernish/book1/work
 status: draft
 origin: authored
 order: 106
+beats_id: domain/anvernish/book1/beats/106-veiled-accord-inspection
 act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
 pov: Nysera
 summary: Nysera visits a remote Accord observation outpost to interview a tired guard serving his rotation. They share a dry amusement at the old warning behind an apparently menial duty. She still wants to know what he has noticed.
 literary_intent: Let readers enjoy Nysera’s company through the ease with which she shares the guard’s skepticism and the care with which she listens to him. Let the distance between an ancient responsibility and an uneventful shift emerge in conversation.
 reader_learning:
-- Generations have kept this regional watch with little to report. In everyday telling, the warning has taken on the flavor of a story adults use to keep children in line.
+- Generations have kept this regional watch with little to report. Nysera and the guard both remember parents invoking a nameless bogeyman to keep children in line.
 - Nysera can doubt the story and still take a bored guard’s account seriously.
 reader_wonder:
 - question_id: domain/anvernish/book1/questions/what-does-nyseras-inspection-reveal
   text: Does the old warning still matter to Nysera’s work?
   state: introduced
 reader_withhold:
+- The true name behind the childhood warning and confirmation that its bogeyman represents a real being.
 - The current condition of the prison, prisoner identity and any connection to the Watch.
 - The precise site and workings of the prison. Neither speaker has access to the reader’s later glimpse of the lattice.
 author_requirements:
