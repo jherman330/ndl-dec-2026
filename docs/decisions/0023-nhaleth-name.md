@@ -1,5 +1,7 @@
 # The demon's name is Nhaleth
 
+**Scope clarified by [ADR 0057](0057-nhaleth-manifestation.md).** The off-page limit concerns the full primordial being. Nhaleth is its manifestation in Avernesh.
+
 Status: accepted
 
 Date: 21 December 2026

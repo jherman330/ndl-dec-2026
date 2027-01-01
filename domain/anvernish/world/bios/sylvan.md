@@ -72,7 +72,7 @@ She belongs to the Elderwood, the Verdant Hollow, Yigoryl, and the old prison co
 
 Her chosen environment is nature. She can appreciate architecture, craftsmanship, books, food, and human ingenuity without wanting to live in a city. Her home holds centuries of journals, maps, observations, specimens, handwritten books, and records of magical phenomena.
 
-The dragon and the demon lord live in other dimensions. They do not cross paths with her. She knows of them. They probably think she is an ant.
+The dragon and the demon lord live in other dimensions. She never encounters either in full. She knows of them. They probably think she is an ant.
 
 ## 3. History
 
@@ -236,7 +236,7 @@ She studies. She knows enough to appreciate how much remains unknown.
 - Kimmi is Vitality.
 - Potency, Scale, Control, Reach, Complexity, and Efficiency and endurance apply to every dimension.
 - Forest deterioration does not weaken her.
-- The dragon and the demon lord do not cross paths with her. She knows of them. They probably think she is an ant.
+- Sylvan never encounters the Dragon or the Demon Lord in full. She knows of them. They probably think she is an ant.
 - At the panther she opens a weave to end Kimmi's pain. Kaelin manipulates that weave and saves Kimmi.
 - She believes Nhaleth consumed Aldemar.
 - To Oruun, her centuries and the sacrifice she asks are small.

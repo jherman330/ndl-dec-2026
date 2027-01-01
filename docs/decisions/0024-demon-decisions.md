@@ -1,5 +1,7 @@
 # Demon decisions
 
+**Identity clarified by [ADR 0057](0057-nhaleth-manifestation.md).** Read the rift encounter as contact with the Lord’s autonomous manifestation.
+
 Status: accepted
 
 Date: 21 December 2026

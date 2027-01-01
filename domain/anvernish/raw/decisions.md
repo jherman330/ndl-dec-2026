@@ -9,6 +9,10 @@ status: draft
 
 # Decision log
 
+## Nhaleth and the primordial Demon Lord · 2026-12-31T20:09:59-05:00
+
+[ADR 0057](../../docs/decisions/0057-nhaleth-manifestation.md) supersedes all earlier separate-entity readings. Nhaleth is the Demon Lord’s independently thinking manifestation through Aldemar’s accidental rift. Only the manifestation enters Avernesh. Earlier references to never meeting the Lord apply to the full primordial being. Keep the relationship author-only throughout Book One.
+
 Raw talk stays in the raw files. This log does not rewrite that talk. It records locks, open items, and contradictions so they can be deciphered.
 
 A raw block stays as it arrived, even when it disagrees with a later lock. A lock is a decision the author made. When a real file is rebuilt, read the raw files and this log, then write the clean file for review.

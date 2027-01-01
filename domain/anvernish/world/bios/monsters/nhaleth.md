@@ -22,7 +22,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 2. **Kind.** Locked. Nhaleth is a venom-like symbiote. It captured Aldemar centuries ago and wears him. People believe it consumed him. The outer body is about eight and a half feet. The hold distorts his weave. The demon learned his weaving.
 
-3. **Lord.** The demon lord lives in other dimensions, stays off the page, and is never met. The venom-like demon is what came through, not the lord. Destroying Nhaleth does not defeat the lord. Locked later the same day: the lord hates the Dragon. They know each other. Both are close to gods. The hatred stays off the page and may be referenced. The Demon Lord seeks malicious harm to the Dragon-associated world rather than conquest. Nhaleth is not its puppet.
+3. **Lord.** Author truth under ADR 0057. Through Aldemar’s accidental breach the primordial Demon Lord manifests as Nhaleth, the form this plane permits. The full Lord stays beyond the breach. Destroying Nhaleth does not defeat the lord. Locked later the same day: the lord hates the Dragon. They know each other. Both are close to gods. The hatred stays off the page and may be referenced. The Demon Lord seeks malicious harm to the Dragon-associated world rather than conquest. Nhaleth is not its puppet.
 
 4. **Prison.** Oruun has held Nhaleth for centuries. The binding is deteriorating; exact failure and escape mechanics remain open. Underhollow is the distinct lower emergence cave.
 
@@ -46,7 +46,7 @@ Items to decide, disambiguate, or give more attention. Answer by number.
 
 ## 1. Identity
 
-Nhaleth is the venom-like demon. It is not the demon lord.
+Nhaleth is the primordial Demon Lord in a symbiotic form with its own intelligence, personality and will. Its relationship to its source parallels that of the three lizards to the Dragon. Keep that identity concealed throughout Book One.
 
 It captured Aldemar centuries ago and wears him. The outer body is about eight and a half feet, immensely strong, and powerful in magic. The hold distorts what Aldemar could do, so Nhaleth does not have his full weave. It is still immensely powerful.
 
@@ -70,7 +70,7 @@ It needs a replacement host. Kaelin is that host, or at least the troublesome he
 
 Aldemar is the host. He is still inside. After the centuries he is a tormented shell.
 
-The Demon Lord hates the Dragon. They know each other. Both are close to gods. The lord stays off this plane.
+The Demon Lord hates the Dragon. They know each other. Both are close to gods. The Lord’s full presence stays beyond this plane.
 
 Oruun holds the prison and dislikes the demon.
 
@@ -107,7 +107,7 @@ People believe the demon was banished and that it consumed the master. Both beli
 - The outer body is about eight and a half feet.
 - It weaves only through the host; it can combine dimensions through Aldemar, but its aberrant structures are knots, not the master's elegant weaves.
 - It needs a replacement host. Kaelin is that host, or the troublesome hero it would kill so it can move to him.
-- The demon lord stays off the page. The lord hates the Dragon. They know each other. Both are close to gods.
+- The primordial Lord stays off the page in full. The lord hates the Dragon. They know each other. Both are close to gods.
 - The prison is failing and has not failed.
 - Its reach extends to Underhollow while the original cage still holds.
 

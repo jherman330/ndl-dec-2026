@@ -335,7 +335,7 @@ The demon is a venom-like symbiote. It captured the human centuries ago. People 
 
 An external entity can attach itself to a weaver and interfere with existing magical capability. A possessed weaver may remain alive. The possessing entity can learn or exploit the weaver's capability. Possession can alter or distort existing weaves. An aberrant weave may interact differently with certain artifacts.
 
-The venom-like demon is distinct from the demon lord. Neither entity establishes a Demonic dimension.
+Nhaleth is the autonomous, host-dependent manifestation of the Demon Lord in Avernesh. This establishes no Demonic weaving dimension.
 
 Locked 21 December 2026. Nhaleth weaves only through the host. Corruption is similar to possession. Nhaleth can live without a host, but that is painful and it will soon expire. Reversing possession is a one-off. No one knows the rule.
 
@@ -349,7 +349,7 @@ The dragon lives in other dimensions and cannot enter this plane in full because
 
 Aurex, Vael, and Solis are a tiny projection of the dragon. They are smaller than a hand, durable, and able to speak. Whether they share one mind is open.
 
-The demon lord lives in other dimensions, stays off the page, and is never met. It is so powerful it cannot yet be described. Locked 21 December 2026: the demon lord is close to a god. The lord hates the dragon. They know each other.
+The primordial Demon Lord inhabits the devastated realm glimpsed through Aldemar’s rift. The same dimensional constraints that limit the Dragon prevent the Lord’s full presence here. Nhaleth is the form the Lord takes across that breach, with independent intelligence and agency. The parallel with the Dragon’s three projections concerns their relationship to their source. Their abilities and mechanisms may differ. See ADR 0057. It is so powerful it cannot yet be described. Locked 21 December 2026: the demon lord is close to a god. The lord hates the dragon. They know each other.
 
 Ancient powers may assist, teach, empower, and fight alongside people. They do not independently resolve a central conflict, and they do not take away a person's agency.
 
@@ -409,7 +409,7 @@ True, and not common knowledge:
 - Meditation is Kimmi's lasting weave. A costly spend buys a little strength when that weave is gone.
 - A portal is not ordinary travel.
 - The dragon cannot fully enter this plane.
-- The demon lord is distinct from the venom-like demon, and is never met.
+- Only Nhaleth, the Demon Lord’s manifestation, enters this plane. The identity relationship stays hidden throughout Book One.
 - A similar magical outcome does not prove the same dimensional source.
 - An unknown capability is not established merely because it is possible.
 

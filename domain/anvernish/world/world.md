@@ -45,7 +45,7 @@ Physical life sits among other dimensions. A weaver draws on a dimension as thre
 
 Most people do not know what a dimension is. A one-thread weaver can be wrong about the source of the craft and still be good at it.
 
-The dragon lives in other dimensions. It cannot come into this plane in full. It is so powerful it cannot yet be described. Whether it is a god is open. A demon lord lives in other dimensions as well: so powerful it cannot yet be described, never met, and off this plane. Whether it is a god is open. They know each other; the Demon Lord hates the Dragon. They do not cross paths with Sylvan. She knows of them. They probably think she is an ant.
+The dragon lives in other dimensions. It cannot come into this plane in full. It is so powerful it cannot yet be described. Whether it is a god is open. A demon lord lives in other dimensions as well: so powerful it cannot yet be described, unable to enter this plane in full. Whether it is a god is open. They know each other; the Demon Lord hates the Dragon. Sylvan never encounters either primordial being in full. She knows of them. They probably think she is an ant.
 
 ## 4. Magic System
 
@@ -141,7 +141,7 @@ Established religious, commercial and criminal groups are in `factions.md`.
 
 Ancient powers may assist, teach, empower, and fight alongside people. They do not independently resolve a central conflict, and they do not take away a person's agency.
 
-Sylvan is an ancient human nature weaver. She is not an ancient power of the same kind as the dragon or Yigoryl. She weaves one dimension, Nature, and she is super powerful. She likes order. She fought with other weavers and helped imprison the demon long ago. She believes it consumed her friend. She knows of the dragon and the demon lord. They do not cross paths with her. They probably think she is an ant. Forest deterioration does not weaken her.
+Sylvan is an ancient human nature weaver. She is not an ancient power of the same kind as the dragon or Yigoryl. She weaves one dimension, Nature, and she is super powerful. She likes order. She fought with other weavers and helped imprison the demon long ago. She believes it consumed her friend. She knows of the dragon and the demon lord. She never encounters either in full. They probably think she is an ant. Forest deterioration does not weaken her.
 
 Yigoryl is a female primordial tree and the heart of life; see `bios/yigoryl.md` and `verdant-hollow.md`. Sylvan is her caretaker.
 
@@ -151,7 +151,7 @@ The dragon. Power. It lives in other dimensions and cannot come into this plane 
 
 The demon. Its name is Nhaleth. A venom-like symbiote. It captured Aldemar centuries ago and wears him. People believe it consumed him. The outer body is about eight and a half feet. The demon's hold distorts his weave. The prison is failing. Its bio is `domain/anvernish/world/bios/monsters/nhaleth.md`.
 
-The demon lord. It lives in other dimensions. Off the page. Never met. So powerful it cannot yet be described. It is close to a god. It hates the dragon. They know each other. The hatred stays off the page and may be referenced. The venom-like demon is what came through, not the lord. The Demon Lord desires malicious harm to the Dragon-associated world rather than territorial conquest; Nhaleth acts independently, not as a puppet.
+The primordial Demon Lord. Its native realm is the devastated landscape beyond Aldemar’s rift. The physics of Avernesh exclude its full presence. So powerful it cannot yet be described. It is close to a god. It hates the dragon. They know each other. The hatred stays off the page and may be referenced. Nhaleth is the Lord’s manifestation here, as the three lizards are the Dragon’s projection. This is author knowledge only (ADR 0057). The Demon Lord desires malicious harm to the Dragon-associated world rather than territorial conquest; Nhaleth acts independently, not as a puppet.
 
 ## 15. Creatures and Ecology
 
@@ -183,14 +183,14 @@ Ancient persistent magical artifacts and infrastructure are established in `sanc
 
 - Most weavers hold one thread. Multi-weavers are rare.
 - The only author-established living multi-weavers in present-day Eldara are Kaelin and the human inside the demon. Overseas prevalence is unknown.
-- Sylvan is an ancient human nature weaver. She weaves Nature only. She is super powerful. She is nothing like the dragon or the demon lord. They live in other dimensions. They do not cross paths with her. She knows of them. They probably think she is an ant.
+- Sylvan is an ancient human nature weaver. She weaves Nature only. She is super powerful. She is nothing like the dragon or the demon lord. They live in other dimensions. She never encounters either in full. She knows of them. They probably think she is an ant.
 - Nature is life. Sylvan can heal because Nature is life.
 - Kimmi is Vitality.
 - A portal is not ordinary travel.
 - Ancient powers may assist, teach, empower, and fight alongside people. They do not independently resolve a central conflict, and they do not take away a person's agency.
 - The lizards are a tiny projection of the dragon. They do not win a fight on their own.
 - The staff does not, by itself, end the demon.
-- The demon lord is never met.
+- The full Demon Lord stays off the page. Nhaleth can be encountered without revealing its primordial identity.
 - The dragon and the demon lord are so powerful they cannot yet be described. Whether either is a god is open.
 - The bond between two people is not a Love dimension.
 
@@ -211,7 +211,7 @@ True, and not common knowledge:
 - Kaelin is a living multi-weaver. The human inside the demon is the other.
 - The staff hates an aberrant weave.
 - Yigoryl is the planet's life energy to a degree. That fact is not told.
-- The demon lord exists and stays off this plane.
+- The Demon Lord can manifest here as Nhaleth but cannot enter in full.
 
 ## 19. Unresolved Decisions
 
