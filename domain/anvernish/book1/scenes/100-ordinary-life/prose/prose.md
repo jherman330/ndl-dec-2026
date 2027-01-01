@@ -54,17 +54,35 @@ He did not hold it. The cart road ran along the near edge of the turnips, and th
 
 It was an enormous laugh. There was far too much of it for the size of her. It crossed the field whole and scattered the rooks from the furrows. Elsie, who had been unmoved by the husband, the rope, two counts of three and a lifetime of the old man's advice, flicked one ear and stayed where she was.
 
-The captain glanced back over her shoulder. She saw the rope, the woman still holding it, and the husband thigh-deep in the water with his shoulder against Elsie's rump. Still talking, she reached out as she came level with the ditch. She took the wet rope out of the woman's hands, turned just far enough to face the way the column was going, and walked on.
+The captain glanced back over her shoulder. She saw the rope, the woman still holding it, and the husband thigh-deep in the water with his shoulder against Elsie's rump. She put two fingers to her mouth and whistled.
 
-The rope came taut. Elsie rose.
+"You three. Give her a hand."
 
-The captain kept walking, and the cow came up out of the black water after her, streaming, as if the ditch had finally remembered it was supposed to let go. The woman sat down hard. The goats departed. The husband, who had been leaning on Elsie with everything he had left, found there was no longer any cow to lean on and measured his full length in the ditch.
+The big one came over with two of his fellows. The woman was glad to see the size of him. She was gladder still to let go of the rope.
 
-The captain put the rope back into the woman's hands, gave her a nod and a grin, and turned to walk backwards again with the column.
+"On three," said her husband.
+
+They got Elsie up as far as she had been before and a little farther. There they stayed. The big man's heels cut two neat furrows in the road. Very slowly, and with all three men leaning back against her, Elsie began to let herself down.
+
+"Room for a little one?"
+
+The captain dropped the pack at the woman's feet and took hold between the big man and the end of the rope. She set one boot ahead of the other, sat back hard against the pull and stayed there, the cords standing out along her forearms.
+
+The furrows stopped getting longer.
+
+"Now, lads."
+
+The four of them took a step. Elsie unfolded a foreleg and put her hoof down on the bank. They took another and the cow came up out of the black water after them, streaming, as if the ditch had finally remembered it was supposed to let go. The woman sat down hard. The goats departed. The husband, who had been leaning on Elsie with everything he had left, found there was no longer any cow to lean on and measured his full length in the ditch.
 
 A cheer went up from the road.
 
-The captain had seen all of it. She watched the man rise from the water, black from hair to knees, with a strand of weed over one ear, and she clapped both hands across her mouth. It did no good. Still walking backwards, she swept him a low and magnificent bow, such as might be offered to a great lord, and both shields slid up and clanged together over her head. Blind beneath them, she carried on toward a gatepost. A fair-haired soldier caught the back of her belt and steered her round it. She didn't look to see whose hand it was. She only leaned her weight into it, let herself be steered, and went on grinning at the field.
+"Where were you the first time we pulled?" the big man demanded.
+
+"Carrying your pack."
+
+She gave the woman back her rope with a grin, shouldered the pack again and fell in backwards beside him.
+
+She watched the man rise from the water, black from hair to knees, with a strand of weed over one ear, and she clapped both hands across her mouth. It did no good. Still walking backwards, she swept him a low and magnificent bow, such as might be offered to a great lord, and both shields slid up and clanged together over her head. Blind beneath them, she carried on toward a gatepost. A fair-haired soldier caught the back of her belt and steered her round it. She didn't look to see whose hand it was. She only leaned her weight into it, let herself be steered, and went on grinning at the field.
 
 The woman found that she was grinning back. She lifted her hand, the rope still wound about it. The captain lifted hers. Then she swung round to face the city, hitched the pack higher, and filled her lungs.
 
@@ -76,6 +94,6 @@ The woman watched them go until she could not tell one from another and there wa
 
 Behind her Elsie stood on the bank, dripping, and put her head down to the turnip tops.
 
-Her husband, sitting in the wet grass, did not open his eyes. "Did she even stop?" he said.
+Her husband, sitting in the wet grass, did not open his eyes. "I had her moving."
 
-"No," said his wife.
+"Of course you did."

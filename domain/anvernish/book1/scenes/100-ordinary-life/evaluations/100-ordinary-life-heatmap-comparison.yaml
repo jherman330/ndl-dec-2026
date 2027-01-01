@@ -1,0 +1,27 @@
+id: domain/anvernish/book1/evaluations/100-ordinary-life-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/100-ordinary-life
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/100-ordinary-life
+    claim: "Prescribed to observed — intimacy 1 to 7, character revelation 5 to 8, character development 0 to 2."
+    reason: "The captain leans blindly into a soldier’s guiding hand. That practiced trust reveals an existing bond with little personal change."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/100-ordinary-life
+    claim: "Prescribed to observed — wonder and awe 1 to 6, discovery 4 to 6, action intensity 3 to 7."
+    reason: "Three men slide backward until the captain joins them. The furrows measure her surprising strength against sustained exertion."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/100-ordinary-life
+    claim: "Prescribed to observed — pacing 4 to 7, dramatic tension 2 to 5, stakes 1 to 5, narrative progression 4 to 5."
+    reason: "Repeated failures put tomorrow’s milk sale in doubt. The rescue resolves that thread and the race quickens the exit."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/100-ordinary-life
+    claim: "Prescribed to observed — emotional intensity 3 to 5, humor and levity 8 to 10, mystery and intrigue 2 to 5."
+    reason: "The exchanged grins bring the farmer into the soldiers’ comedy. Beneath it, unfamiliar mud and an interrupted demand leave pointed questions."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    severity: note

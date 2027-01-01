@@ -2,15 +2,15 @@ id: domain/anvernish/book1/observations/100-ordinary-life
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/100-ordinary-life
-status: approved
+status: draft
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/100-ordinary-life/prose/prose.md
-prose_hash: be2cfe70a5f35c95bbe3cf7728f08fb1d677600fe40b122696b1efcce1190675
+prose_hash: 390c458e6050b013de964a2d44c1e812eb274f6171ae06989c4b709a8300bb76
 prior_state:
   authoritative: true
   initial_baseline: approved
-  complete: true
-  include_draft: false
+  complete: false
+  include_draft: true
   as_of: initial
 events:
 - id: farmers-and-cow
@@ -48,18 +48,20 @@ events:
   - excerpt: Then they can want it while I wash.
     basis: explicit
 - id: captain-hauls-elsie
-  summary: The captain takes the rope as she passes and hauls Elsie out of the ditch without stopping. She returns the rope, nods and grins, and continues with the column. The husband falls into the ditch when Elsie comes free.
+  summary: The captain calls three soldiers to help. Their heels slip until she drops the pack and takes hold too. The four pull Elsie free and the husband falls. She retrieves the pack.
   basis: explicit
   evidence:
-  - excerpt: She took the wet rope out of the woman's hands, turned just far enough to face the way the column was going, and walked on.
+  - excerpt: The big man's heels cut two neat furrows in the road.
     basis: explicit
-  - excerpt: The rope came taut. Elsie rose.
+  - excerpt: The captain dropped the pack at the woman's feet
     basis: explicit
-  - excerpt: The captain kept walking, and the cow came up out of the black water after her, streaming
+  - excerpt: The furrows stopped getting longer.
     basis: explicit
-  - excerpt: The captain put the rope back into the woman's hands, gave her a nod and a grin, and turned to walk backwards again with the column.
+  - excerpt: The four of them took a step.
     basis: explicit
-  - excerpt: found there was no longer any cow to lean on and measured his full length in the ditch.
+  - excerpt: measured his full length in the ditch.
+    basis: explicit
+  - excerpt: shouldered the pack again
     basis: explicit
 - id: farmers-recognize-captain
   summary: The farmers at this ditch speak as if they know the captain. One of them says she is always carrying somebody's kit.
@@ -92,14 +94,14 @@ events:
   - excerpt: a knot of dark moving fast on the pale road toward the walls
     basis: explicit
 - id: elsie-stays-out
-  summary: After the watch has gone, Elsie remains out of the ditch. The husband asks whether the captain even stopped, and his wife says she did not.
+  summary: Elsie eats turnip tops on the bank. The husband claims credit and his wife humors him.
   basis: explicit
   evidence:
   - excerpt: Behind her Elsie stood on the bank, dripping, and put her head down to the turnip tops.
     basis: explicit
-  - excerpt: Did she even stop?
+  - excerpt: I had her moving.
     basis: explicit
-  - excerpt: No," said his wife.
+  - excerpt: Of course you did.
     basis: explicit
 worldstate_changes:
 - id: kimmi-location-current
@@ -271,16 +273,14 @@ reader_revelations:
   - excerpt: She's got the big lad's kit
     basis: explicit
 - id: captain-strength-shown-as-help
-  statement: The reader sees the small captain haul the cow free while walking on, then continue without stopping. The page does not explain why she is that strong.
+  statement: The small captain makes a decisive difference to three soldiers pulling together. The effort shows.
   basis: explicit
   evidence:
-  - excerpt: You couldn't miss her, though she was nearly the smallest of them.
+  - excerpt: the cords standing out along her forearms.
     basis: explicit
-  - excerpt: The rope came taut. Elsie rose.
+  - excerpt: The furrows stopped getting longer.
     basis: explicit
-  - excerpt: Did she even stop?
-    basis: explicit
-  - excerpt: No," said his wife.
+  - excerpt: The four of them took a step.
     basis: explicit
 - id: patrol-has-been-elsewhere
   statement: The reader can infer that the patrol has been somewhere unlike these fields, from the unfamiliar grey mud and the worn gear.
@@ -302,12 +302,10 @@ unresolved:
   - excerpt: going to want it tonight, Captain. You know they are.
     basis: unresolved
 - id: captain-strength-cause
-  question: Why the captain can haul the cow free while walking on is not explained.
+  question: What accounts for the small captain?s strength?
   evidence:
-  - excerpt: The rope came taut. Elsie rose.
-    basis: unresolved
-  - excerpt: The captain kept walking, and the cow came up out of the black water after her, streaming
-    basis: unresolved
+  - excerpt: The furrows stopped getting longer.
+    basis: explicit
 conflicts: []
 reconciliations:
 - subject: domain/anvernish/world/bios/kimmi
@@ -338,7 +336,7 @@ reconciliations:
   dimension: capabilities
   key: physical-strength
   disposition: no_recorded_update
-  notes: Hauling Elsie free while walking on demonstrates the already recorded extraordinary strength. It does not change that recorded condition, and the page does not explain the cause.
+  notes: Shared effort supports the existing athletic baseline. No magical explanation appears.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: relationship
   key: kaelin-partnership
@@ -377,17 +375,7 @@ enrichment:
     evidence:
     - excerpt: A fair-haired soldier caught the back of her belt and steered her round it.
       basis: inferred
-  - id: kimmi-haul-without-stopping
-    summary: Kimmi hauls Elsie free while walking on, returns the rope, and does not stop. The page shows the strength and the casual help. It does not add a new capability beyond the already recorded extraordinary strength.
-    basis: explicit
-    evidence:
-    - excerpt: The rope came taut. Elsie rose.
-      basis: explicit
-    - excerpt: Did she even stop?
-      basis: explicit
-    - excerpt: No," said his wife.
-      basis: explicit
   proposed_canon: []
-notes: Draft observation of the promoted ordinary-life page. Prior state is the approved book-present baseline. The captain is Kimmi. The fair-haired soldier who catches her belt is Garrick. The page does not name either of them. Elsie is the family's named cow. The laugh no longer frees the cow. Kimmi hauls Elsie out and Elsie remains out of the ditch. No enrichment is accepted in this draft.
+notes: Draft after the shared pull revision. The wife watches the marks in the road. Garrick remains unnamed on the page. No new capability established.
 freshness: current
-revision: 3
+revision: 4

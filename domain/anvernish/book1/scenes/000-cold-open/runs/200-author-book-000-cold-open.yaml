@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/200-author-book-000-cold-open
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/000-cold-open
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/000-cold-open
+- domain/anvernish/book1/beats/000-cold-open
+- domain/anvernish/book1/heatmaps/000-cold-open
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/000-cold-open/prose/prose.md
+- domain/anvernish/book1/observations/000-cold-open
+- domain/anvernish/book1/worldstate/000-cold-open
+- domain/anvernish/book1/heatmaps/000-cold-open-observed
+prompt: >-
+  Preserve the existing 901 words at 59148b2. Rebuilt selection from current world cosmology and ancient power sections. Reviewed full revision source and matching draft observation and derived state. The blind reading left the moving shadows open to interpretation. Higher observed discovery and revelation support the intended wonder. No corrective rewrite. Run-only HITL authorized labeled provisional supplements from verified draft observations, state inspection and preceding pages outside the authoritative selection. No approvals granted.
+next_action: >-
+  Cut directly to the farm. No primordial knowledge crosses to the family.

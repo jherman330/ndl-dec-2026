@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/000-cold-open-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/000-cold-open
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: "The rush through realities breaks at \"Then there was a stone.\" A full orbit fits in a sentence after the long inspection."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: high
+  - dimension: action_intensity
+    value: 4
+    rationale: "He \"waded through it and flung it wide\" with sustained movement but little exertion."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 3
+    rationale: "\"But it might not\" holds a small uncertainty that nothing actively opposes."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 4
+    rationale: "Curiosity in \"Still he lingered\" is quiet enough to register through duration alone."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: high
+  - dimension: character_development
+    value: 4
+    rationale: "\"At this one, he stopped.\" His purpose briefly changes before he resumes his old course."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: medium
+  - dimension: character_revelation
+    value: 7
+    rationale: "\"without turning his head\" makes the patience of his full orbit a surprise about his temperament."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: high
+  - dimension: worldbuilding
+    value: 8
+    rationale: "\"Where he moved became forward.\" Even direction depends on his passage, one of several rules made visible."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 6
+    rationale: "\"What might a thing like that do\" leaves both the outcome and his choice of this stone open."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: high
+  - dimension: stakes
+    value: 3
+    rationale: "\"Nothing grew there.\" The possibility of a future matters, though no living thing yet stands to lose it."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 3
+    rationale: "\"Nothing much had happened yet.\" The understatement after the birth of a sun gives a brief smile."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: medium
+  - dimension: narrative_progression
+    value: 7
+    rationale: "\"its path bent\" marks a lasting change from solitary drift to an orbit with moving shadows."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 10
+    rationale: "Even the debris is vast in \"shedding sparks the size of kingdoms\". Such shifts dominate."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: high
+  - dimension: intimacy
+    value: 1
+    rationale: "He \"brought one eye near\" with something like tenderness, though the stone cannot return it."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: medium
+  - dimension: discovery
+    value: 8
+    rationale: "The phrase \"the sun he had breathed into being\" connects a familiar cycle of light and dark to a single casual gesture."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    confidence: high

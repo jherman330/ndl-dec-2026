@@ -1,0 +1,27 @@
+id: domain/anvernish/book1/evaluations/000-cold-open-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/000-cold-open
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/000-cold-open
+    claim: "Prescribed to observed — pacing 3 to 6, action intensity 1 to 4, narrative progression 3 to 7."
+    reason: "The sentences linger over individual sights while the dragon crosses whole realities. His one breath permanently changes the stone’s path."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/000-cold-open
+    claim: "Prescribed to observed — character development 0 to 4, character revelation 3 to 7, emotional intensity 2 to 4, intimacy 0 to 1."
+    reason: "His curiosity has a visible duration. He gives this ordinary stone an entire orbit of attention. That temporary change of purpose reveals patience without establishing a lasting conversion or a reciprocal bond."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/000-cold-open
+    claim: "Prescribed to observed — worldbuilding 4 to 8, discovery 4 to 8, mystery and intrigue 8 to 6, wonder and awe 9 to 10."
+    reason: "The reader sees how direction, stars and moving shadows come about. The choice of this particular stone remains mysterious, but the scale of what the prose shows carries the opening."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/000-cold-open
+    claim: "Prescribed to observed — dramatic tension 1 to 3, stakes 0 to 3, humor and levity 0 to 3."
+    reason: "The stone might remain barren. That small prospect of a lost opportunity gives the wait some pressure, and the dry assessment after a whole year lets it ease."
+    locator: domain/anvernish/book1/scenes/000-cold-open
+    severity: note

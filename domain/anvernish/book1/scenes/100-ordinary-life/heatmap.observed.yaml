@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/100-ordinary-life-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/100-ordinary-life
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 7
+    rationale: "Repeated pulls mark time until \"Room for a little one?\" accelerates the rescue into a race home."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: high
+  - dimension: action_intensity
+    value: 7
+    rationale: "From \"threw her whole weight back\" to the soldiers cutting furrows, strenuous effort fills much of the scene."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: high
+  - dimension: dramatic_tension
+    value: 5
+    rationale: "\"Elsie began to let herself down\" puts success in doubt even with reinforcements."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: high
+  - dimension: emotional_intensity
+    value: 5
+    rationale: "\"The woman found that she was grinning back.\" Relief becomes shared delight after a frustrating evening."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: high
+  - dimension: character_development
+    value: 2
+    rationale: "\"She was gladder still to let go of the rope.\" The burden changes hands while attitudes largely hold."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: character_revelation
+    value: 8
+    rationale: "\"She's always got somebody's.\" The habitual kindness behind the captain’s ridiculous load complicates the first impression of a swaggering officer."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: high
+  - dimension: worldbuilding
+    value: 5
+    rationale: "\"before the market filled\" ties the farm to the city, and the returning watch brings the road beyond into view."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 5
+    rationale: "\"there was no grey mud\" makes the patrol’s origins a puzzle sharpened by an interrupted demand."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: high
+  - dimension: stakes
+    value: 5
+    rationale: "\"This one gave the best milk they had.\" Tomorrow’s market makes a stubborn cow a concrete household concern."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: high
+  - dimension: humor_and_levity
+    value: 10
+    rationale: "From \"Three goats had come through\" to the husband’s last claim, nearly every setback earns a laugh."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: high
+  - dimension: narrative_progression
+    value: 5
+    rationale: "\"Elsie stood on the bank\" settles the local trouble while the watch carries its unfinished business onward."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 6
+    rationale: "\"The furrows stopped getting longer.\" A small woman abruptly checks a force that dragged three soldiers."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
+  - dimension: intimacy
+    value: 7
+    rationale: "\"She only leaned her weight into it\" makes unthinking trust visible amid the teasing."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: high
+  - dimension: discovery
+    value: 6
+    rationale: "\"the cords standing out along her forearms\" precede proof that the smallest soldier can make the decisive difference."
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    confidence: medium
