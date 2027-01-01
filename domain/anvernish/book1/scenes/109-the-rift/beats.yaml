@@ -1,0 +1,42 @@
+id: domain/anvernish/book1/beats/109-the-rift
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/109-the-rift
+status: draft
+beats:
+  - id: domain/anvernish/book1/beats/109-the-rift#1
+    order: 1
+    beat_type: setup
+    action: >-
+      Centuries before the Watch assignment, Aldemar is at work in his study. He has spent long enough on the same problem to forget the meal beside him. He wants to find out whether another plane exists and whether he can observe it from here.
+  - id: domain/anvernish/book1/beats/109-the-rift#2
+    order: 2
+    beat_type: gain
+    action: >-
+      Aldemar brings threads from several dimensions into a single working. While keeping the whole arrangement steady he adjusts individual crossings, anticipating a shift in one figure just before it occurs. A fleeting use of Time can give him that head start. Sweat runs down his face as he holds the figures in alignment.
+  - id: domain/anvernish/book1/beats/109-the-rift#3
+    order: 3
+    beat_type: reveal
+    action: >-
+      A hazy patch opens within the working. Distant shapes acquire depth, what might be a line of mountains beyond a veil of mist. Aldemar leans closer, exhilarated. He has spent so long trying to prove there was anything there to see. For a little while his only impatience is for the view to clear.
+  - id: domain/anvernish/book1/beats/109-the-rift#4
+    order: 4
+    beat_type: recognition
+    action: >-
+      The haze thins. What he took for distant heights resolves into the broken outlines of immense structures. Below them stretches a dark, devastated waste. He picks out bodies among the ruins. He recoils from the opening.
+  - id: domain/anvernish/book1/beats/109-the-rift#5
+    order: 5
+    beat_type: reversal
+    action: >-
+      Aldemar backs away and tries to close the accidental breach. He starts dismantling the working with the same precision he used to assemble it. The opening resists him. He cannot close it in time.
+  - id: domain/anvernish/book1/beats/109-the-rift#6
+    order: 6
+    beat_type: other
+    beat_type_label: Unnatural terror
+    action: >-
+      Bitter cold spreads through the whole room. His sweat chills and his breath clouds. The lamps are still burning, yet the light falls short of objects he could see a moment ago. His throat goes dry. He finds himself trembling with a terror whose force he cannot account for.
+  - id: domain/anvernish/book1/beats/109-the-rift#7
+    order: 7
+    beat_type: reveal
+    action: >-
+      An enormous dark hand reaches through, clawed and horribly wrong in its proportions. Aldemar is appalled at the sight.

@@ -1,0 +1,80 @@
+id: domain/anvernish/book1/heatmaps/109-the-rift
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/109-the-rift
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: Dwell on the astonishing view before it clears. Shorten the intervals between failed closure, cold, dimming and the hand.
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+  - dimension: action_intensity
+    value: 2
+    rationale: Exertion shows in sweat and trembling. A recoil and an attempted closure precede the cut.
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 9
+    rationale: Let the experiment succeed before the danger becomes apparent. His inability to close the opening makes every subsequent change urgent.
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 8
+    rationale: Exhilaration lasts long enough to make the shift to visceral terror painful.
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+  - dimension: character_development
+    value: 2
+    rationale: The immediate collapse of confidence leaves the lasting consequences beyond the cut.
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+  - dimension: character_revelation
+    value: 6
+    rationale: Aldemar’s patience and delight in discovery show the person behind the dazzling skill.
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+  - dimension: worldbuilding
+    value: 7
+    rationale: A master coordinates several dimensions within one working and glimpses an inhabited world laid waste. Its history remains unknown.
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+  - dimension: mystery_and_intrigue
+    value: 10
+    rationale: What happened beyond the haze and what has reached back through the opening remain unanswered as the story jumps centuries forward.
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+  - dimension: stakes
+    value: 8
+    rationale: An observational experiment becomes an immediate threat when the breach stays open.
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 0
+    rationale: His happiness comes from discovery and needs no comic relief.
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+  - dimension: narrative_progression
+    value: 6
+    rationale: The accidental breach gives the historical thread its central question. The present company learns nothing from the cutaway.
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 10
+    rationale: The intricate working and the first glimpse of another plane invite readers to want what Aldemar wants before they fear it.
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+  - dimension: intimacy
+    value: 0
+    rationale: Aldemar works alone. His friendship with Sylvan belongs to a later interlude.
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+  - dimension: discovery
+    value: 9
+    rationale: First the shapes have depth, then the supposed mountains resolve into ruins. The final intrusion changes what the opening means.
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+objective_metrics:
+  beat_count: 7
