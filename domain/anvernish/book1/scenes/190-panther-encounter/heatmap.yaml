@@ -8,7 +8,7 @@ status: draft
 scores:
   - dimension: pacing
     value: 9
-    rationale: Compressed approach, explosive combat, brief dread and intimate aftermath.
+    rationale: Give the morning time, accelerate through contact, suspend movement overhead, then slow to the interval between two attempts.
     locator: domain/anvernish/book1/scenes/190-panther-encounter
     confidence: high
   - dimension: action_intensity
@@ -22,12 +22,12 @@ scores:
     confidence: high
   - dimension: dramatic_tension
     value: 10
-    rationale: Competence fails and survival is uncertain.
+    rationale: Withdrawal is cut off. A credible chance of winning gives way to unseen danger. Even apparent help becomes urgent.
     locator: domain/anvernish/book1/scenes/190-panther-encounter
     confidence: high
   - dimension: emotional_intensity
     value: 10
-    rationale: Permanent loss and impending death.
+    rationale: Brenna meets Kimmi’s eyes. Later Kimmi can offer only a touch. Neither exchange needs speech.
     locator: domain/anvernish/book1/scenes/190-panther-encounter
     confidence: high
   - dimension: character_development
@@ -37,7 +37,7 @@ scores:
     confidence: high
   - dimension: character_revelation
     value: 9
-    rationale: Attachment and Sylvan's nature emerge through action.
+    rationale: Brenna judges a fight she cannot safely enter yet. Kimmi and Kaelin each risk everything to protect the other.
     locator: domain/anvernish/book1/scenes/190-panther-encounter
     confidence: high
   - dimension: worldbuilding
@@ -57,12 +57,12 @@ scores:
     confidence: high
   - dimension: humor_and_levity
     value: 2
-    rationale: Brief morning confidence only.
+    rationale: Let the teasing about healing and dancing land fully before the trail turns quiet.
     locator: domain/anvernish/book1/scenes/190-panther-encounter
     confidence: high
   - dimension: narrative_progression
     value: 10
-    rationale: Act climax and major journey deltas.
+    rationale: All five contribute to the kill at irreversible cost. The intervention is still unfolding at the cut.
     locator: domain/anvernish/book1/scenes/190-panther-encounter
     confidence: high
   - dimension: wonder_and_awe
@@ -72,11 +72,13 @@ scores:
     confidence: high
   - dimension: intimacy
     value: 8
-    rationale: Quiet recognition amid impending loss.
+    rationale: The touch answers the clean sleeve in Youth and gives Kimmi a private certainty while Kaelin remains desperate.
     locator: domain/anvernish/book1/scenes/190-panther-encounter
     confidence: high
   - dimension: discovery
     value: 9
-    rationale: Manipulation of another weaver's work.
+    rationale: Kaelin breaches an active working. Neither a repeatable method nor the fate of either protagonist is known.
     locator: domain/anvernish/book1/scenes/190-panther-encounter
     confidence: high
+objective_metrics:
+  beat_count: 20
