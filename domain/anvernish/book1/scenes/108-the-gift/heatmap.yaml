@@ -1,0 +1,80 @@
+id: domain/anvernish/book1/heatmaps/108-the-gift
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/108-the-gift
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    rationale: Continue the bustle of practice, pause for the whisper and let the second touch of the clasp close the scene.
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: action_intensity
+    value: 2
+    rationale: A brief leap into familiar arms supplies the main physical movement.
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 0
+    rationale: Neither friend feels exposed or challenged.
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 7
+    rationale: Delight already evident at the gift spills over after the whisper, then settles into quiet care.
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: character_development
+    value: 0
+    rationale: Existing affection comes easily to both friends. No relationship decision follows.
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: character_revelation
+    value: 7
+    rationale: Brenna’s private memory reveals something of her life beyond the Watch. Kaelin’s pleasure in Kimmi’s response shows how much he cares.
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: worldbuilding
+    value: 1
+    rationale: Familiar activity in the practice yard continues in the background.
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: mystery_and_intrigue
+    value: 5
+    rationale: Brenna sees what Kaelin gives and misses the words that prompt such joy.
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: stakes
+    value: 0
+    rationale: The gift carries personal meaning without putting anything at risk.
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 6
+    rationale: The leap, laughter and Brenna’s quiet amusement keep the exchange playful.
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: narrative_progression
+    value: 3
+    rationale: The gift changes hands. The reason for the exuberant response remains open.
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 0
+    rationale: The moment belongs to ordinary human affection.
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: intimacy
+    value: 8
+    rationale: Two friends forget the busy yard around them. Brenna lets the exchange remain entirely theirs.
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: discovery
+    value: 3
+    rationale: The reader sees the brooch and its recipient while the whisper stays private.
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+objective_metrics:
+  beat_count: 5

@@ -1,0 +1,31 @@
+id: domain/anvernish/book1/beats/108-the-gift
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/108-the-gift
+status: draft
+beats:
+  - id: domain/anvernish/book1/beats/108-the-gift#1
+    order: 1
+    beat_type: setup
+    action: >-
+      Still pleased with the touch she scored on Kaelin, Brenna gathers her practice gear as the company winds down. She notices Kimmi join them and Kaelin draw her aside a little.
+  - id: domain/anvernish/book1/beats/108-the-gift#2
+    order: 2
+    beat_type: reveal
+    action: >-
+      Kaelin gives Kimmi a brooch. Brenna sees her turn it over in her hands, already delighted with it before Kaelin leans closer.
+  - id: domain/anvernish/book1/beats/108-the-gift#3
+    order: 3
+    beat_type: payoff
+    action: >-
+      Kaelin whispers in Kimmi's ear, too softly for Brenna to hear. Kimmi beams, asks “Really?”, squeals and jumps into his arms. He catches her, laughing at her delight. The two are wholly absorbed in each other amid the bustle of the yard.
+  - id: domain/anvernish/book1/beats/108-the-gift#4
+    order: 4
+    beat_type: reflection
+    action: >-
+      Brenna has seen them hug countless times. What stays with her is the instant before the squeal, when Kimmi could barely contain herself. For a moment she remembers that same look on her daughter's face on receiving something precious. She smiles to herself and goes back to her gear.
+  - id: domain/anvernish/book1/beats/108-the-gift#5
+    order: 5
+    beat_type: departure
+    action: >-
+      As the company gathers its belongings, Brenna notices Kimmi take particular care fastening the brooch. A moment later her fingers go back to check the clasp again.
