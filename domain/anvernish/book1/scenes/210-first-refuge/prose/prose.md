@@ -18,7 +18,7 @@ The water filled the whole hollow in the rock. She could hear the rush of it ove
 
 “Garrick.”
 
-He turned so quickly he nearly upset the cup.
+He turned so quickly his elbow nearly knocked the cup from the woman’s hand.
 
 “Is he breathing?”
 
@@ -50,7 +50,7 @@ She lay propped on her elbow, staring at the hand she hadn’t needed.
 
 “Where?”
 
-Kimmi tried to tell her. There was a deep ache along one side of her back and a hot tightness over the ribs. She could feel the pull of the skin when she drew a long breath. It hurt less than the three furrows in her thigh had hurt the morning after the mine.
+Kimmi tried to tell her. There was a deep ache along one side of her back and a hot tightness over the ribs. She could feel the pull of the skin when she drew a long breath.
 
 “How long have we been here?”
 
@@ -58,7 +58,11 @@ Kimmi tried to tell her. There was a deep ache along one side of her back and a 
 
 Cool fingers traveled down her back. They stopped, went up again and came to rest against her ribs. The woman bent close enough that a long strand of silver slipped forward out of her dark hair and tickled Kimmi’s arm.
 
-When she straightened she looked Kimmi full in the face. Her lips parted.
+“The edges have joined already.” The woman spoke so softly Kimmi barely heard her.
+
+It had taken the three shallow furrows in her thigh a whole night to do that.
+
+When she straightened the woman looked Kimmi full in the face. Her lips parted.
 
 Behind her Garrick said, “He’s trying to swallow.”
 

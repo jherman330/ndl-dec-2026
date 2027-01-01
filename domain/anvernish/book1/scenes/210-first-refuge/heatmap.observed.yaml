@@ -62,8 +62,8 @@ scores:
     locator: domain/anvernish/book1/scenes/210-first-refuge
     confidence: high
   - dimension: wonder_and_awe
-    value: 4
-    rationale: "\"the hand she hadn’t needed\" makes extraordinary healing register through a small, ordinary movement."
+    value: 5
+    rationale: "\"The edges have joined already.\" The healer’s hushed confirmation gives the unexpectedly easy turn a moment of wonder."
     locator: domain/anvernish/book1/scenes/210-first-refuge
     confidence: medium
   - dimension: intimacy
@@ -72,7 +72,7 @@ scores:
     locator: domain/anvernish/book1/scenes/210-first-refuge
     confidence: high
   - dimension: discovery
-    value: 8
-    rationale: "\"It’s only just gone.\" The short interval makes Kimmi’s recovery startling and the remembered tears finally acquire a name."
+    value: 9
+    rationale: "The shallower wounds took \"a whole night to do that\". The direct comparison confirms a striking acceleration in healing while Kaelin can barely swallow."
     locator: domain/anvernish/book1/scenes/210-first-refuge
     confidence: high

@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/249-observe-scene-210-first-refuge
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/210-first-refuge
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/210-first-refuge
+- domain/anvernish/book1/beats/210-first-refuge
+- domain/anvernish/book1/heatmaps/210-first-refuge
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/210-first-refuge/prose/prose.md
+- domain/anvernish/book1/observations/210-first-refuge
+- domain/anvernish/book1/worldstate/210-first-refuge
+prompt: >-
+  Kimmi’s certainty is personal. No joint commitment. Warning and family arrangements remain open.
+next_action: >-
+  Retain the provisional state and contributions without approving them.

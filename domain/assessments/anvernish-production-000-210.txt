@@ -1,0 +1,114 @@
+ANVERNISH   /   BOOK ONE
+Production retrospective through First Refuge
+31 December 2026
+
+Reading copy
+The accompanying manuscript contains all 27 scene bodies in act-plan order, including both 106 entries. Blank lines and spaced asterisks are reading aids. No chapter divisions are implied. Morning carries directly into the Commission. The rescue and its aftermath run together. The act change during the scream has no printed break. The race has a historical heading and a clear return to Garrick.
+
+Act I                         16 scenes     16,010 words
+Act II                         7 scenes     12,942 words
+Act III through First Refuge   4 scenes      4,480 words
+Total                         27 scenes     33,432 words
+
+NDL whitespace counts include temporal headings and exclude separators. Baseline 59148b2 held 23,049 words across fourteen scenes. Five scene bodies are unchanged, nine revised and thirteen newly filed. The last category includes relocated material. In particular 132 takes the gate, road and knucklebone from the earlier 140, 182 takes the inventory and private country from the earlier 180, and 200 recovers the failed corrections from the earlier 190. Each scene directory contains the current body, selection, evaluation evidence, observation, derived state and production record. Earlier candidates and observations remain available in their histories and Git.
+
+Scene                                      Words   Body        Observation   Prose hash prefix
+000-cold-open                                901   unchanged   draft      73a8261b5097
+100-ordinary-life                           1484   revised     draft      cd0cd57f2b18
+105-a-morning-by-the-water                  1024   new         draft      fc029ed5efb7
+106-the-commission                           677   new         draft      3f524440338e
+106-veiled-accord-inspection                 726   new         draft      39b79d2d072a
+107-the-training-grounds                    1145   new         draft      cf9f439f6925
+108-the-gift                                 410   new         draft      16f19e27f3d2
+109-the-rift                                 904   new         draft      dc4857dfdeb5
+110-tavern                                  1319   revised     draft      fc8c9ad71e7b
+120-outside-tavern                           657   revised     draft      0e3585d5b630
+130-childhood                               1818   unchanged   approved   00e6702c9282
+132-the-first-day-out                        651   new         draft      0659a177ccfb
+135-failing-weave                            435   unchanged   draft      49ebd7367f8a
+140-road-to-stonehollow                     1377   revised     draft      b0184d75d909
+145-youth-flashback                         1520   revised     draft      a26c465482aa
+150-stonehollow-approach                     962   unchanged   draft      413750358b51
+160-stonehollow-investigation               1210   revised     draft      9a0de3c02e3b
+170-stonehollow-mine-encounter              3451   revised     draft      86db383ae236
+180-mine-aftermath                          2395   revised     draft      e0b716a035a9
+181-the-regional-pattern                     425   new         draft      a74b9065b4ae
+182-the-prospect-route                      1071   new         draft      9e8e5ca5809e
+185-elderwood-hunt                           362   unchanged   draft      dab741a1cce8
+190-panther-encounter                       4028   revised     draft      8db03bf68f20
+200-the-broken-working                       993   new         draft      58472dd14d26
+202-the-man-behind-the-legend                735   new         draft      5439141a765e
+205-withdrawal-to-safety                    1260   new         draft      82c458609291
+210-first-refuge                            1492   new         draft      bde8434336e6
+
+EDITORIAL FINDINGS
+
+Read the boat race where it stands. The scream continues into Sylvan’s failed repair. The pulse, the soldier’s hand on the ribs and the dressing rising with breath let the reader leave both patients in care. The interruption lasts 735 words. A question about transport hangs across it and Garrick answers by counting breaths. The reader recognized the friendship and found the gift of tomorrow painful in light of the Rift. A continuous human reading is the best remaining test of whether that pause lasts too long.
+
+The distinction between direction and execution matters. The private gift, sleeve, fifth bone, shield throw, living beds, better sail and disputed race were already present in decisions or beats. Preserve those origins. Specific additions worth keeping include the following.
+
+• The bee holds Kaelin’s place at breakfast. Honey carries him into the cleaner’s shop. The reader saw genuine collaboration and suspected the connection to the brooch without learning the function.
+• The daughter’s scissors connect the lifted shoulders with the needle and apprenticeship. The dirty spoon, a boot offered for cleaning and Torven moving the bread let the company enjoy the result. The fifth bone’s return in Garrick’s keeping gives Kimmi a specific answer she can bear.
+• Aldemar’s third peak proves depth. Watching his page blow down the steps proves the opening admits matter. The beetle on the upturned hull and the missing bread make room for a friend alongside the experimenter.
+• A tune that goes up at the end gives the road back to the adults. Nysera’s pressed grass and imaginary dog let her apply her own standards to herself.
+• Brenna’s boot marks and the second end of the spear give her authority before the impossible footwork in the hollow. Kaelin’s anticipated opening behind the foreleg becomes available only after the other soldiers make it possible.
+• The leaf beside Kaelin’s ear reaches the cloak above Brenna’s boots. A reader used that leaf to understand transport. Kimmi turns for the account she cannot get. The rolled shirt answers an order without embarrassing her. The reader could stop listening for Kaelin’s breathing when the water filled the room again.
+
+Corrections supported by evidence
+The shared pull needed consistent sides of the gate. Distance replaced a misleading dimension name. Five saddled horses distinguish the messenger’s mount. Moving the sawpit to early afternoon on day three restores the family’s chance of reaching shelter. The crawler’s head begins clear of the track and the bent blade goes in Kaelin’s left hand. The storehouse arrival is in the afternoon. Torven’s inventory belongs to 182 alone, and his joke now invites Brenna to contradict him. The Panther uses the stump for the rebound and a living tree above the hollow for cover. Torven covers Garrick’s attempt to reach Brenna. First Refuge places the cup in the woman’s hand and compares the time wounds took to close. That last revision changed the observed discovery and wonder scores by one point each.
+
+Judgment calls and remaining copy review
+Keep the brief disorientation before the repeated irons and the perspective shift beneath the ground. They resolve locally. Do not add more intimacy to match a score or flatten the race because a reader found its play physically energetic. The scores are editorial readings. The early yard boundary, the commander’s chair, flour distance in Childhood, the last singer on the road, Dain’s timing and the count of children before entry, the bark landing near the far timber, the equipment staging in 182 and the referent of “And her?” in 200 deserve attention when reading continuously. The strong existing material survived without a general rewrite. Check quotation typography in a later copy pass. The anthology of individual evaluations cannot establish the response of an unbriefed human reader to the entire book.
+
+CONTINUITY AND GOVERNANCE
+
+All 27 scene observations match their manuscript hashes. Initial state is absent for the new historical scopes. No present-day knowledge was imported into them. The pre-existing Childhood observation remains approved. The other 26 are drafts. No new approval was granted. The revised Panther observation supersedes the stale evidence for this reading. Historical acceptance of earlier wording or enrichments stays in history. Review the prior Panther enrichment decisions against the new evidence before any future promotion.
+
+Run-only continuity supplement, provisional
+The author authorized this after the test showed that draft observations disappear from the deterministic novelist inventory. The inventory and selection remain separate from these working notes. Prior manuscript evidence, draft state and observation review supplied the following handoffs.
+
+• Yard to Gift to tavern. Company at the bucket. The daughter’s scissors are provisional. Protect the whisper. Rain belongs to the next evening. The dispatch remains secondhand.
+• Day one to approach. Fifth bone with Brenna. Ferry on day two, cart on day three. Kimmi alone sees the quartz move. No time passes during Youth. The failed rescue is recent.
+• Mine to prospect. Sword bent below, shield usable, thigh bound, mail and shoulder damaged, head cut and Time depleted. Cleaning leaves damage intact. Do not treat the original 180 plan as current. The morning check follows Halden’s arrangements.
+• Clearing to refuge. The breach remains open across the act boundary. The soldiers see light without gaining sight. Carry the living and the dead. Torven recovers the loaned sword, overriding the earlier dropped position for manuscript purposes. The broken shield remains behind. Garrick has the effects. Brenna’s family has yet to hear. No message has reached Halden. Neither a safe route nor final arrangements for Brenna have been settled.
+• Kimmi is lucid and healing unusually fast. Kaelin is still depleted. His earlier collapse and the clearing locations in the draft record are scene-local evidence. Some later updates, particularly the sword, patient positions and continuing care, live in events and immediate continuity rather than replacing every structured key. Check against 205 and 210 before reuse. Kimmi’s certainty is hers alone. No settled commitment or reproducible magical mechanism follows.
+
+Process findings
+The blind pass was valuable on physical staging, pronouns and causal distance. Informed review caught naming, handoffs and missing cover. All 27 have current informed syntheses, observed heatmaps and prescribed comparisons. The blind reports for 109, 120, 140, 170, 180, 190 and 210 predate targeted corrections. Their findings are historical evidence. The blind comment on repeated inventory reflects the earlier 180, which no longer includes it. Independent editorial checks of the corrected versions are separate from those first impressions.
+
+The only escalation needed was draft context. Asking before relying on invisible state was warranted. Future work would benefit from explicit provisional context support, a check for relocated material surviving twice and a final continuous blind read. Do not infer missing approval from a successful command. No tooling or skill changes here. Full validation through First Refuge left the same 23 missing front-matter problems from baseline and cleared the two stale Panther errors. Maintain that backlog separately.
+
+Provisional enrichment inventory
+These entries include existing incidental facts carried forward as well as new proposals. They are author-facing, may contain withheld information, and are not blanket recommendations for canon.
+
+100-ordinary-life / elsie-cow — The family's cow is named Elsie. She is an incidental farm animal on this page, not an established biography subject.
+100-ordinary-life / garrick-belt-assist — The fair-haired soldier who catches Kimmi by the belt near the gatepost is Garrick. The page does not name him. He is not Kaelin. Both men have fair hair.
+105-a-morning-by-the-water / cake-habit — Kaelin has a long payday habit of buying a corner honey cake. The duration concerns this purchase, not a date of enlistment.
+106-the-commission / sword-grip — Kaelin has a narrow scar below his first finger from the binding of a sword grip. The side remains unspecified.
+108-the-gift / scissors — Brenna remembers her daughter receiving scissors.
+110-tavern / aldric-venn-commander — Kimmi’s commander is Aldric Venn. He has a bad leg. The page does not name him.
+110-tavern / brenna-glove — The woman with the glove is Brenna. Brenna is named during the patrol story.
+110-tavern / garrick-and-torven-dice — The two men at the dice are Garrick and Torven. The page does not distinguish which man occupied which place at the table.
+110-tavern / kaelin-tavern-fair-haired — The fair-haired soldier seated against the wall is Kaelin. He is not Garrick. Both men have fair hair. Kaelin is named.
+110-tavern / aldric-venn-named — Kimmi’s commander, the officer by the hearth, is Commander Aldric Venn. The page does not name him.
+110-tavern / brenna-named — Kimmi names Brenna, the woman with the glove. She is one of the three Kimmi selects.
+110-tavern / garrick-named — Garrick is one of the two men at the dice whom Kimmi selects. The page does not name him or assign him a place at the table. He is the same Garrick who caught Kimmi’s belt in ordinary life.
+110-tavern / torven-named — Torven is one of the two men at the dice whom Kimmi selects. The page does not name him or assign him a place at the table.
+110-tavern / bartender-unnamed — The tavern bartender is a familiar unnamed presence and asks after his good knife.
+110-tavern / watch-tavern-gathering — The watch gathers at this tavern after coming in. The page does not say Kimmi owns it.
+120-outside-tavern / kaelin-fair-haired — Kaelin is already at the rail.
+120-outside-tavern / brenna-glove-and-split-lip — Brenna is the woman Kimmi named in the tavern and the woman who laces her boot at the trough outside.
+120-outside-tavern / brenna-split-lip — Brenna is the woman Kimmi selected in the tavern. The page names her as she laces her boot at the trough.
+120-outside-tavern / garrick-outside — Garrick is one of the two from the dice who come out with Kimmi. He asks whether anyone else is coming.
+120-outside-tavern / torven-outside — Torven is one of the two from the dice who come out with Kimmi. He asks who else is coming.
+132-the-first-day-out / game — Brenna knows exactly what her girl wants.
+135-failing-weave / obscured-prisoner — An unnamed darkness is confined by the lattice and tests it. Author truth identifies Nhaleth wearing Aldemar. The page does not establish a new identity.
+135-failing-weave / cavern-pillars-lattice — The original prison appears as an immense cavern with monumental uncut pillars and a suspended multicolored lattice. This confirms the author's cavern placement. It does not add further geography or repair mechanics.
+140-road-to-stonehollow / garrick-fair-haired-not-kaelin — Garrick is fair-haired. He is not Kaelin.
+140-road-to-stonehollow / stonehollow-woman — An unnamed woman traveling south from Stonehollow with a girl, a pony cart, and a hen. She left yesterday and is going to her sister’s.
+140-road-to-stonehollow / stonehollow-girl — An unnamed girl traveling with the woman. She went back for the hen and later talks Brenna through holding it.
+140-road-to-stonehollow / missing-miner-brother — The woman’s unnamed brother works at the Stonehollow mine and did not meet her at the lower gate.
+145-youth-flashback / kimmi-same-lane — Kimmi says she and Kaelin grew up in the same lane. Childhood already records that they lived three doors apart.
+145-youth-flashback / kaelin-youth-shoulders — At twenty-two Kaelin's shoulders are broader than they were a year earlier. Kimmi notices this privately. Adult biography already records broad shoulders.
+182-the-prospect-route / country — Their childhood habit lends meaning to the privacy Kimmi gives Kaelin.
+190-panther-encounter / anguish — Kimmi sees Kaelin in tears and reaches for his sleeve.

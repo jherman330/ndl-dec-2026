@@ -1,0 +1,97 @@
+events:
+- id: lucid
+  summary: Kimmi wakes and verifies Kaelin is breathing.
+  basis: explicit
+  evidence:
+  - excerpt: She let the air out of her own lungs
+    basis: explicit
+- id: loss
+  summary: Kimmi turns for Brenna’s report and grieves.
+  basis: explicit
+  evidence:
+  - excerpt: She got as far as turning her head.
+    basis: explicit
+- id: watch
+  summary: Torven keeps watch while the pair rest.
+  basis: explicit
+  evidence:
+  - excerpt: Torven stood at the edge of the falling water
+    basis: explicit
+worldstate_changes:
+- id: back
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: injury
+  key: panther-wounds
+  fact: Kimmi is lucid, mobile with assistance and healing faster than before. Still in pain.
+  effect: change
+  duration: temporary
+  evidence:
+  - excerpt: It hurt less than the three furrows in her thigh had hurt the morning after the mine.
+    basis: explicit
+  before: Breach closed. Kimmi breathes and the bleeding has slowed under Sylvan’s care.
+  sources:
+  - domain/anvernish/book1/scenes/210-first-refuge
+  stance: fact
+  confidence: observed
+  status: draft
+- id: effects
+  subject: domain/anvernish/world/bios/garrick
+  dimension: possessions
+  key: effects
+  fact: Garrick accounts for Brenna’s belongings including her daughter’s knucklebone.
+  effect: establish
+  duration: temporary
+  evidence:
+  - excerpt: '“There’s a little bone. She bought it on the road.”
+
+
+      “I’ve got it.”'
+    basis: explicit
+  sources:
+  - domain/anvernish/book1/scenes/210-first-refuge
+  stance: fact
+  confidence: observed
+  status: draft
+character_knowledge:
+- id: love
+  claim: Kimmi is certain Kaelin loves her.
+  basis: explicit
+  evidence:
+  - excerpt: He loved her.
+    basis: explicit
+  character: domain/anvernish/world/bios/kimmi
+  stance: belief
+unresolved:
+- id: return
+  question: How will the warning and the news reach home?
+  evidence:
+  - excerpt: “When I know it.”
+    basis: explicit
+notes: No commitment, notification or delivery. Depleted Kaelin still requires rest.
+immediate_continuity: []
+new_facts: []
+reader_revelations: []
+conflicts: []
+reconciliations: []
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates: []
+  character_information: []
+  proposed_canon: []
+scene_id: domain/anvernish/book1/scenes/210-first-refuge
+work: domain/anvernish/book1/work
+type: narrative-observation
+status: superseded
+freshness: historical
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/210-first-refuge/prose/prose.md
+prose_hash: d6ca9eecec67164d52dbebf1dffdae101402ea7502fccecad95ea0edad328450
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: false
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+id: domain/anvernish/book1/observations/history/210-first-refuge-001
+revision: 1

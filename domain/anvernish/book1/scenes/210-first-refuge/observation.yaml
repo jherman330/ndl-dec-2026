@@ -26,7 +26,7 @@ worldstate_changes:
   effect: change
   duration: temporary
   evidence:
-  - excerpt: It hurt less than the three furrows in her thigh had hurt the morning after the mine.
+  - excerpt: The edges have joined already.
     basis: explicit
   before: Breach closed. Kimmi breathes and the bleeding has slowed under Sylvan’s care.
   sources:
@@ -86,7 +86,7 @@ status: draft
 freshness: current
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/210-first-refuge/prose/prose.md
-prose_hash: d6ca9eecec67164d52dbebf1dffdae101402ea7502fccecad95ea0edad328450
+prose_hash: bde8434336e67e766a53205bf40319da8ede4604112815e80e13f412936d09e9
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -94,4 +94,4 @@ prior_state:
   include_draft: true
   as_of: domain/anvernish/book1/scenes/205-withdrawal-to-safety
 id: domain/anvernish/book1/observations/210-first-refuge
-revision: 1
+revision: 2

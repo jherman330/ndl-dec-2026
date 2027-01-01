@@ -1,0 +1,17 @@
+id: domain/anvernish/book1/evaluations/210-first-refuge-heatmap-comparison-bde8434336e6
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/210-first-refuge
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/210-first-refuge-observed
+    claim: For prose bde8434336e6, observed wonder rises from 4 to the prescribed 5. Discovery rises from 8 to 9 against a prescribed 8.
+    reason: The healer confirms that the wound edges have joined. Kimmi measures that brief interval against a full night for shallower wounds. The earlier surprise now has an external witness and a direct comparison.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/210-first-refuge-observed
+    claim: The other twelve scores and their earlier comparisons hold.
+    reason: Garrick’s elbow nearly knocks the cup from the woman’s hand. The clarified movement keeps his startled response and Kimmi’s wait for three breaths intact.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    severity: note
