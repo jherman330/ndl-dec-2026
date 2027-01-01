@@ -1,0 +1,29 @@
+input_hash: 1f3fe09db3894ec9d9cd594b5968f7925b6b5801240e20eb6a7415a453241fdf
+selected:
+- source_id: domain/anvernish/world/bios/aldemar
+  section_id: 4-character
+  rationale: Earlier friendship
+- source_id: domain/anvernish/world/bios/aldemar
+  section_id: 5-relationships
+  rationale: Earlier friendship
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: 5-relationships
+  rationale: Earlier friendship
+projection:
+- kind: character
+  text: Sylvan and Aldemar are friends, playful equals. He is generous and curious. She takes initiative and is eager for tomorrow. No romance, hindsight or tragedy.
+  sources:
+  - source_id: domain/anvernish/world/bios/aldemar
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/aldemar
+    section_id: 5-relationships
+  - source_id: domain/anvernish/world/bios/sylvan
+    section_id: 5-relationships
+inventory_includes: []
+requested_sources: []
+scene_id: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+work: domain/anvernish/book1/work
+type: context-selection
+status: draft
+freshness: current
+id: domain/anvernish/book1/scenes/202-the-man-behind-the-legend/context/selection

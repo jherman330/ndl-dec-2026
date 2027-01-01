@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/210-first-refuge-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/210-first-refuge
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    rationale: "\"She was waiting still.\" Long pauses around a missing reply slow a steady return to awareness and duty."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: high
+  - dimension: action_intensity
+    value: 2
+    rationale: "\"This time she did need the hand.\" Turning and moving closer cost effort within a largely still scene."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: high
+  - dimension: dramatic_tension
+    value: 7
+    rationale: "\"It moved.\" The wait for visible proof of a breath gives even the waterfall an obstructive force."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: high
+  - dimension: emotional_intensity
+    value: 10
+    rationale: "\"She cried until her back hurt too much to go on.\" Loss interrupts the very habit of asking for an account."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: high
+  - dimension: character_development
+    value: 8
+    rationale: "\"She let him go.\" Kimmi yields the report and allows others to carry responsibilities she tried to reclaim."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: high
+  - dimension: character_revelation
+    value: 9
+    rationale: "\"Who can sit down with her and tell her about her mother.\" Kimmi understands what the daughter will need beyond the news itself."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: high
+  - dimension: worldbuilding
+    value: 4
+    rationale: "\"Keep all hands off the prospect trail.\" The dispatch and relief arrangements show how a stranded patrol manages its duty."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 6
+    rationale: "\"Whatever she’d meant to ask, she kept it.\" An unexpectedly easy movement leaves the healer’s question hanging."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: high
+  - dimension: stakes
+    value: 8
+    rationale: "\"There’s very little left in him\" keeps Kaelin’s survival in doubt even as Kimmi wakes."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: high
+  - dimension: humor_and_levity
+    value: 4
+    rationale: "\"He rolled up his spare shirt\" delivers a gentle joke at the captain’s expense and a brief respite."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: high
+  - dimension: narrative_progression
+    value: 7
+    rationale: "The reassurance that \"He can rest now\" marks Kaelin’s stabilization after Kimmi wakes and confirms the warning that still has to travel."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 4
+    rationale: "\"the hand she hadn’t needed\" makes extraordinary healing register through a small, ordinary movement."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: medium
+  - dimension: intimacy
+    value: 10
+    rationale: "\"his cheek come down on the top of her head\" offers wordless company in grief before Kimmi reaches for Kaelin."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: high
+  - dimension: discovery
+    value: 8
+    rationale: "\"It’s only just gone.\" The short interval makes Kimmi’s recovery startling and the remembered tears finally acquire a name."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: high

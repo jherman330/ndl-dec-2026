@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/200-the-broken-working-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/200-the-broken-working
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/200-the-broken-working
+    claim: "Prescribed to observed — character development 2 to 8, dramatic tension 9 to 10."
+    reason: "Sylvan expects the crossings to burn through. When they keep opening, she changes her method and approaches even a pulse with unfamiliar caution. The shift is clear within this emergency. Its duration remains open."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/200-the-broken-working
+    claim: "Prescribed to observed — worldbuilding 5 to 9, discovery 9 to 10."
+    reason: "The pitch of stressed strands, the resistance of living tissue and the contrast between visible light and hidden crossings establish several working limits alongside the Sanctum comparison."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/200-the-broken-working
+    claim: "Prescribed to observed — intimacy 5 to 9."
+    reason: "A soldier gives Kimmi her name back in the middle of triage. Sylvan stays close enough to hear restrained tears and touches the dead woman’s cheek despite already knowing the answer."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    severity: note

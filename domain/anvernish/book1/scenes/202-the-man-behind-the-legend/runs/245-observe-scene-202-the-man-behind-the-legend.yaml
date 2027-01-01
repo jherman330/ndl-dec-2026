@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/245-observe-scene-202-the-man-behind-the-legend
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+- domain/anvernish/book1/beats/202-the-man-behind-the-legend
+- domain/anvernish/book1/heatmaps/202-the-man-behind-the-legend
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/202-the-man-behind-the-legend/prose/prose.md
+- domain/anvernish/book1/observations/202-the-man-behind-the-legend
+- domain/anvernish/book1/worldstate/202-the-man-behind-the-legend
+prompt: >-
+  Isolate before the Rift. No initial scope or enduring new claim.
+next_action: >-
+  Retain the provisional state and contributions without approving them.

@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/246-author-book-202-the-man-behind-the-legend
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+- domain/anvernish/book1/beats/202-the-man-behind-the-legend
+- domain/anvernish/book1/heatmaps/202-the-man-behind-the-legend
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/202-the-man-behind-the-legend/prose/prose.md
+- domain/anvernish/book1/observations/202-the-man-behind-the-legend
+- domain/anvernish/book1/worldstate/202-the-man-behind-the-legend
+- domain/anvernish/book1/heatmaps/202-the-man-behind-the-legend-observed
+prompt: >-
+  Keep Sylvan’s first-place beetle, improved rival sail and all-day surprise. The reader recognized friendship and curiosity before catastrophe.
+next_action: >-
+  Answer the transport question with Garrick.

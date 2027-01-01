@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/244-author-book-200-the-broken-working
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/200-the-broken-working
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/200-the-broken-working
+- domain/anvernish/book1/beats/200-the-broken-working
+- domain/anvernish/book1/heatmaps/200-the-broken-working
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/200-the-broken-working/prose/prose.md
+- domain/anvernish/book1/observations/200-the-broken-working
+- domain/anvernish/book1/worldstate/200-the-broken-working
+- domain/anvernish/book1/heatmaps/200-the-broken-working-observed
+prompt: >-
+  Resume on the singing strand. Borrow the old failed corrections and let mortal care answer the crisis before the cut. The brief ambiguity of her resolves at the trunk.
+next_action: >-
+  Take a short historical interval before answering Garrick.

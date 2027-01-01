@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/248-author-book-205-withdrawal-to-safety
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/205-withdrawal-to-safety
+- domain/anvernish/book1/beats/205-withdrawal-to-safety
+- domain/anvernish/book1/heatmaps/205-withdrawal-to-safety
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/205-withdrawal-to-safety/prose/prose.md
+- domain/anvernish/book1/observations/205-withdrawal-to-safety
+- domain/anvernish/book1/worldstate/205-withdrawal-to-safety
+- domain/anvernish/book1/heatmaps/205-withdrawal-to-safety-observed
+prompt: >-
+  Keep the leaf at the ear and boots, the tested support, and the halt on a changed breath. Count restarts at one.
+next_action: >-
+  Kimmi wakes at the falls.

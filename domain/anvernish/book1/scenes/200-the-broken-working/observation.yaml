@@ -1,0 +1,81 @@
+events:
+- id: closure
+  summary: Sylvan closes the breach after repeated failures.
+  basis: explicit
+  evidence:
+  - excerpt: The inner ring closed.
+    basis: explicit
+- id: care
+  summary: She stabilizes both patients.
+  basis: explicit
+  evidence:
+  - excerpt: She could keep them both alive for the present.
+    basis: explicit
+worldstate_changes:
+- id: back
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: injury
+  key: panther-wounds
+  fact: Breach closed. Kimmi breathes and the bleeding has slowed under Sylvan’s care.
+  effect: change
+  duration: temporary
+  evidence:
+  - excerpt: The bleeding had slowed and the pulse held steady.
+    basis: explicit
+  before: Kimmi is mortally wounded across the back. The working is open and she hangs screaming.
+  sources:
+  - domain/anvernish/book1/scenes/200-the-broken-working
+  stance: fact
+  confidence: observed
+  status: draft
+- id: care
+  subject: domain/anvernish/world/bios/kaelin
+  dimension: condition
+  key: care
+  fact: Kaelin is alive but depleted, with the worst bleeding controlled.
+  effect: establish
+  duration: temporary
+  evidence:
+  - excerpt: She closed the worst of the bleeding deep inside him first.
+    basis: explicit
+  sources:
+  - domain/anvernish/book1/scenes/200-the-broken-working
+  stance: fact
+  confidence: observed
+  status: draft
+reader_revelations:
+- id: light
+  statement: Light from the woman falls visibly on a soldier.
+  basis: explicit
+  evidence:
+  - excerpt: Light lay across his palms
+    basis: explicit
+notes: The soldier supplies Kimmi’s name only. No causal diagnosis.
+immediate_continuity: []
+new_facts: []
+character_knowledge: []
+unresolved: []
+conflicts: []
+reconciliations: []
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates: []
+  character_information: []
+  proposed_canon: []
+scene_id: domain/anvernish/book1/scenes/200-the-broken-working
+work: domain/anvernish/book1/work
+type: narrative-observation
+status: draft
+freshness: current
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/200-the-broken-working/prose/prose.md
+prose_hash: 58472dd14d26ebb73ffa4d378f12101f52cc022f8ab92ec74dd1648e1cec3a01
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: false
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/190-panther-encounter
+id: domain/anvernish/book1/observations/200-the-broken-working
+revision: 1

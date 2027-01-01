@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/202-the-man-behind-the-legend-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/202-the-man-behind-the-legend
+    claim: "Prescribed to observed — pacing 4 to 6, action intensity 1 to 5, mystery and intrigue 1 to 4, wonder and awe 2 to 3."
+    reason: "The puzzle at the white stone sends them repeatedly upstream and Aldemar into the rushes. By lantern light they have even taken up planks to see beneath the bridge."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/202-the-man-behind-the-legend
+    claim: "Prescribed to observed — emotional intensity 5 to 7, character development 0 to 3, character revelation 9 to 8, humor and levity 8 to 10, intimacy 7 to 10."
+    reason: "Aldemar offers his good sail under cover of boasting and Sylvan yields the chute. Small changes in how they compete reveal the mutual generosity behind the running joke."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/202-the-man-behind-the-legend
+    claim: "Prescribed to observed — dramatic tension 1 to 2, stakes 1 to 2, narrative progression 3 to 5."
+    reason: "A pause over the last peg puts tomorrow briefly in doubt for Aldemar. The promise of another whole day gives the game a future."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    severity: note

@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/210-first-refuge-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/210-first-refuge
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/210-first-refuge
+    claim: "Prescribed to observed — dramatic tension 4 to 7, stakes 6 to 8, pacing 4 to 5, wonder and awe 5 to 4."
+    reason: "The water masks Kaelin’s breathing. Kimmi must see three breaths to settle, and worry about him soon interrupts the stranger’s surprise at her recovery."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/210-first-refuge
+    claim: "Prescribed to observed — emotional intensity 9 to 10, character development 6 to 8, character revelation 8 to 9, intimacy 9 to 10."
+    reason: "Kimmi turns to ask a dead friend for her report. Grief takes her into Garrick’s arms and then into a decision about who should sit with Brenna’s daughter."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/210-first-refuge
+    claim: "Prescribed to observed — action intensity 1 to 2, worldbuilding 3 to 4, humor and levity 2 to 4, narrative progression 6 to 7."
+    reason: "Torven turns a request for support into a pillow and keeps the dispatch. The joke helps Kimmi accept an arrangement that lets her spend her remaining strength moving closer to Kaelin."
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    severity: note

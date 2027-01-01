@@ -1,0 +1,87 @@
+events:
+- id: test
+  summary: Garrick tests support before movement.
+  basis: explicit
+  evidence:
+  - excerpt: He tried it once more with his eyes shut.
+    basis: explicit
+- id: halt
+  summary: The party stops until Kaelin breathes freely.
+  basis: explicit
+  evidence:
+  - excerpt: Then the breath came all the way in.
+    basis: explicit
+- id: brenna
+  summary: Brenna travels under the cloak and rests near her spear.
+  basis: explicit
+  evidence:
+  - excerpt: straightened the cloak over her feet and laid her spear beside her.
+    basis: explicit
+worldstate_changes:
+- id: refuge
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: location
+  key: current
+  fact: The survivors and Brenna’s covered body are sheltered at the waterfall grotto.
+  effect: change
+  duration: temporary
+  evidence:
+  - excerpt: They settled the wounded side by side.
+    basis: explicit
+  before: Kimmi and the surviving party are in an open Elderwood pocket after leaving Stonehollow. Brenna is dead there. Kimmi is down and screaming. Kaelin is unconscious beside her. The unnamed towering woman is present.
+  sources:
+  - domain/anvernish/book1/scenes/205-withdrawal-to-safety
+  stance: fact
+  confidence: observed
+  status: draft
+- id: draft
+  subject: domain/anvernish/world/bios/torven
+  dimension: duty
+  key: warning
+  fact: Torven records a warning for Halden. It has not reached Stonehollow.
+  effect: establish
+  duration: temporary
+  evidence:
+  - excerpt: The paper would stay with them until they could carry it out.
+    basis: explicit
+  sources:
+  - domain/anvernish/book1/scenes/205-withdrawal-to-safety
+  stance: fact
+  confidence: observed
+  status: draft
+immediate_continuity:
+- id: blade
+  duration: immediate
+  summary: Torven recovers the borrowed sword.
+  evidence:
+  - excerpt: He found the borrowed sword almost at once.
+    basis: explicit
+notes: Ruined shield left. No final disposition of remains.
+new_facts: []
+character_knowledge: []
+reader_revelations: []
+unresolved: []
+conflicts: []
+reconciliations: []
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates: []
+  character_information: []
+  proposed_canon: []
+scene_id: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+work: domain/anvernish/book1/work
+type: narrative-observation
+status: draft
+freshness: current
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/205-withdrawal-to-safety/prose/prose.md
+prose_hash: 82c458609291f0743f656963d6bcc9f107c425430e9f56022312f1bfd47c9b9d
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: false
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/200-the-broken-working
+id: domain/anvernish/book1/observations/205-withdrawal-to-safety
+revision: 1

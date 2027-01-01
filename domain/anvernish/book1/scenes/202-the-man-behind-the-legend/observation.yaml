@@ -1,0 +1,46 @@
+events:
+- id: sail
+  summary: Aldemar puts the better sail on his friend’s boat.
+  basis: explicit
+  evidence:
+  - excerpt: That’s your good sail.
+    basis: explicit
+  - excerpt: That’s my boat.
+    basis: explicit
+- id: day
+  summary: Sylvan has arranged another day together.
+  basis: explicit
+  evidence:
+  - excerpt: She’d been saving that for him since breakfast.
+    basis: explicit
+notes: Before the Rift. No matching initial scope or present-day state change.
+worldstate_changes: []
+immediate_continuity: []
+new_facts: []
+character_knowledge: []
+reader_revelations: []
+unresolved: []
+conflicts: []
+reconciliations: []
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates: []
+  character_information: []
+  proposed_canon: []
+scene_id: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+work: domain/anvernish/book1/work
+type: narrative-observation
+status: draft
+freshness: current
+scope: historical-before-rift
+prose_ref: domain/anvernish/book1/scenes/202-the-man-behind-the-legend/prose/prose.md
+prose_hash: 5439141a765ed0958dac08a53b5e927aea99736cf7960d88e7cf1452273ef34c
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: false
+  include_draft: true
+  as_of: null
+id: domain/anvernish/book1/observations/202-the-man-behind-the-legend
+revision: 1

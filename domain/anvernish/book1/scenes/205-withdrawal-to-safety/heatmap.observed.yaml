@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/205-withdrawal-to-safety-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: "\"Everything stopped.\" A steady evacuation pauses for six breaths before the last stretch to shelter."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: high
+  - dimension: action_intensity
+    value: 5
+    rationale: "\"Garrick walked backward\" over steep terrain after testing the bed and helping lift the wounded."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: high
+  - dimension: dramatic_tension
+    value: 8
+    rationale: "\"The next breath caught in the same place.\" The repetition makes another loss feel imminent."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: high
+  - dimension: emotional_intensity
+    value: 9
+    rationale: "\"He wet his thumb and rubbed at the mark\" gives grief a precise task before Garrick can speak for Brenna."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: high
+  - dimension: character_development
+    value: 5
+    rationale: "\"All right\" marks a measured shift from blocking the stranger’s lift to trusting her with Kaelin."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+  - dimension: character_revelation
+    value: 9
+    rationale: "\"She comes with us\" reveals a line Garrick has prepared to defend even with two lives at risk."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: high
+  - dimension: worldbuilding
+    value: 7
+    rationale: "\"Those behind sank down as others rose ahead\" shows how living supports transfer weight over obstructed ground."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 4
+    rationale: "\"in words Garrick couldn’t make out\" leaves the healer’s means partly hidden while the workings of the beds become clear."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+  - dimension: stakes
+    value: 9
+    rationale: "\"they’ll both go to the bottom\" measures the danger of choosing the wrong path with helpless companions."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: high
+  - dimension: humor_and_levity
+    value: 0
+    rationale: "\"the still shape under the cloak\" accompanies the whole withdrawal without comic relief."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: high
+  - dimension: narrative_progression
+    value: 8
+    rationale: "\"The paper would stay with them\" sets a limit on success. They reach shelter while the trail warning remains undelivered."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 9
+    rationale: "Garrick sees \"a pale new leaf uncurl\" by Kaelin’s ear and lift the cloak over Brenna’s boots moments later. The scale of the working registers in that tiny movement."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: high
+  - dimension: intimacy
+    value: 10
+    rationale: "\"He put a hand on each of his friends\" makes counting breaths an act of devotion that continues beyond the last line."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: high
+  - dimension: discovery
+    value: 8
+    rationale: "\"he never felt a tug on his arm.\" The reader learns with Garrick that apparent motion comes from changing supports."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: high

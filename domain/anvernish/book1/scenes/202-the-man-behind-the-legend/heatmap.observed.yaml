@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/202-the-man-behind-the-legend-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: "\"They changed boats. They changed sides.\" Rapid trials carry the afternoon forward between slower exchanges over the sail and tomorrow."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: high
+  - dimension: action_intensity
+    value: 5
+    rationale: "\"Aldemar went headlong into a patch of rushes\" in a lively stretch of racing and dismantling planks."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: high
+  - dimension: dramatic_tension
+    value: 2
+    rationale: "\"I thought you had to go back tomorrow.\" A brief doubt about another day together interrupts the joking."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 7
+    rationale: "\"Slowly the most enormous grin spread across his face.\" Pleasure in company overtakes even the races."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: high
+  - dimension: character_development
+    value: 3
+    rationale: "\"You can have the chute.\" Sylvan yields a small advantage after a gift, with the friendship already secure."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: character_revelation
+    value: 8
+    rationale: "\"That’s your good sail.\" Aldemar quietly improves his rival’s chances, then defends his record down to the sinking boats."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: high
+  - dimension: worldbuilding
+    value: 2
+    rationale: "\"little plank bridge\" and makeshift boats give the riverside a few ordinary material details."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 4
+    rationale: "The observation that \"it’s always at that same white stone\" sets a small physical puzzle that occupies several runs."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: stakes
+    value: 2
+    rationale: "\"All day?\" Time together matters more than the tiny margin of victory."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 10
+    rationale: "\"Does he know what happened to the crew?\" Dry teasing, pratfalls and disputed results carry nearly every exchange."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: high
+  - dimension: narrative_progression
+    value: 5
+    rationale: "\"we’ll start above the bend.\" The two friends discover they have another day to share."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 3
+    rationale: "\"a little tongue of it pushed up against her palm.\" An invisible current prompts a moment of close fascination."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: intimacy
+    value: 10
+    rationale: "\"She’d been saving that for him since breakfast.\" The pleasure of anticipating his pleasure caps a day of mutual attention."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: high
+  - dimension: discovery
+    value: 7
+    rationale: "\"Day after. I went this morning and saw to it.\" After solving the current, the reader learns how deliberately Sylvan protected their time."
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: high

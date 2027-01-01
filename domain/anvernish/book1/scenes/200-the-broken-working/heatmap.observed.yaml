@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/200-the-broken-working-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/200-the-broken-working
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 8
+    rationale: "\"The singing stopped.\" A run of failed repairs and a breakthrough gives way to slower checks on three casualties."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: high
+  - dimension: action_intensity
+    value: 4
+    rationale: "\"was holding it down with both hands\" conveys sustained effort within a mostly stationary struggle."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: high
+  - dimension: dramatic_tension
+    value: 10
+    rationale: "\"She waited for the first to burn through.\" Each crossing could fail as another patient grows ominously still."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: high
+  - dimension: emotional_intensity
+    value: 9
+    rationale: "\"Neither man asked her again.\" Holding back tears and accepting the silent verdict give grief its weight."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: high
+  - dimension: character_development
+    value: 8
+    rationale: "\"with a care she would have thought quite unnecessary\" marks a lasting shift within the scene from certainty to caution."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: high
+  - dimension: character_revelation
+    value: 9
+    rationale: "\"She went to her all the same.\" Sylvan’s attention to a woman beyond help reveals tenderness even under extreme pressure."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: high
+  - dimension: worldbuilding
+    value: 9
+    rationale: "\"one of the better masters at the Sanctum of Embers\" sets a scale of expertise against the unprecedented breach and absorption."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 9
+    rationale: "\"what manner of weaver he was\" remains unknowable even to the maker of the working he broke."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: high
+  - dimension: stakes
+    value: 10
+    rationale: "\"She could keep them both alive for the present.\" Survival still depends on her presence after a confirmed death."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: high
+  - dimension: humor_and_levity
+    value: 0
+    rationale: "\"The woman went on screaming.\" No lighter beat interrupts fear or mourning."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: high
+  - dimension: narrative_progression
+    value: 9
+    rationale: "\"The inner ring closed.\" The flood ends and keeping two people alive now depends on sustained care and transport."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 10
+    rationale: "\"the bones stood out in silhouette.\" Light inside a body and scores of opening crossings sustain an extraordinary double vision."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: high
+  - dimension: intimacy
+    value: 9
+    rationale: "\"Her name’s Kimmi.\" A hand guided to her ribs and the insistence on a name bring strangers into close personal care."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: high
+  - dimension: discovery
+    value: 10
+    rationale: "\"Another crossing opened. A hundred more.\" Sylvan’s expectation of lethal failure gives the reader a measure of what Kimmi can absorb."
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: high

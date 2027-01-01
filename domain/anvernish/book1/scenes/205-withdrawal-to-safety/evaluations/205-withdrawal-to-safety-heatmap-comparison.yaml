@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/205-withdrawal-to-safety-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/205-withdrawal-to-safety
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/205-withdrawal-to-safety
+    claim: "Prescribed to observed — intimacy 6 to 10, emotional intensity 8 to 9, character revelation 8 to 9, humor and levity 1 to 0."
+    reason: "Garrick cleans Brenna’s cheek, arranges her spear and returns to counting his friends’ breaths. His care for all three fills the scene and leaves little room for relief."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/205-withdrawal-to-safety
+    claim: "Prescribed to observed — wonder and awe 6 to 9, discovery 5 to 8, worldbuilding 5 to 7, mystery and intrigue 3 to 4."
+    reason: "The root test and a single uncurling leaf let Garrick work out how the living beds move. Seeing the mechanism up close deepens the wonder."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/205-withdrawal-to-safety
+    claim: "Prescribed to observed — action intensity 4 to 5, dramatic tension 6 to 8, stakes 8 to 9, character development 4 to 5."
+    reason: "Two interrupted breaths stop the entire descent. The stranger responds before Garrick can explain and waits for his nod to move on."
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    severity: note

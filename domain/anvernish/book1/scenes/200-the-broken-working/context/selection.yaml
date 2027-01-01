@@ -1,0 +1,70 @@
+input_hash: d5201cdea692058db8915d1c9da7fef72dd4c08ad131e0507f250af76a2b4eec
+selected:
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 4-character
+  rationale: Individual company voices.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: 4-character
+  rationale: Individual company voices.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: 4-character
+  rationale: Individual company voices.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 4-character
+  rationale: Individual company voices.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 4-character
+  rationale: Individual company voices.
+- source_id: domain/anvernish/world/politics
+  section_id: 2-the-watch
+  rationale: Departure from Highmere
+- source_id: domain/anvernish/world/geography
+  section_id: 4-highmere
+  rationale: Departure from Highmere
+- source_id: domain/anvernish/world/bios/sylvan
+  section_id: 6-capabilities
+  rationale: Mastery through Nature, visible and private responses.
+- source_id: domain/anvernish/world/elderwood
+  section_id: geography-and-scale
+  rationale: Mastery through Nature, visible and private responses.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 3-threads-and-weaves
+  rationale: Mastery through Nature, visible and private responses.
+projection:
+- kind: character
+  text: Kimmi commands. Kaelin is her oldest friend. Brenna has dry humor and veteran judgment, Garrick is practical, Torven observant.
+  sources:
+  - source_id: domain/anvernish/world/bios/brenna
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/garrick
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/torven
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 4-character
+- kind: world
+  text: Highmere is the seat of the Watch. Kimmi commands four soldiers on a mounted investigation to Stonehollow.
+  sources:
+  - source_id: domain/anvernish/world/politics
+    section_id: 2-the-watch
+  - source_id: domain/anvernish/world/geography
+    section_id: 4-highmere
+- kind: character
+  text: Sylvan is an ancient master of Nature, long withdrawn. She sincerely believes Aldemar lost. No one in the patrol knows her. Her intervention offers care without a diagnosis or commitment.
+  sources:
+  - source_id: domain/anvernish/world/bios/sylvan
+    section_id: 6-capabilities
+  - source_id: domain/anvernish/world/elderwood
+    section_id: geography-and-scale
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 3-threads-and-weaves
+inventory_includes: []
+requested_sources: []
+scene_id: domain/anvernish/book1/scenes/200-the-broken-working
+work: domain/anvernish/book1/work
+type: context-selection
+status: draft
+freshness: current
+id: domain/anvernish/book1/scenes/200-the-broken-working/context/selection
