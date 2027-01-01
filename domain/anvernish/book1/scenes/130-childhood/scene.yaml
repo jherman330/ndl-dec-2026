@@ -27,10 +27,9 @@ literary_intent: >
   first experiences of weave-sight and Time are frightening, involuntary
   and beyond his understanding.
 
-  Let the later warnings of immediate danger belong to the
-  same involuntary perception he first experienced in the
-  schoolhouse. Let the cost of repeated glimpses remain subtle
-  alongside the fear and exertion of carrying Kimmi to safety.
+  Echo the bright threads of weave-sight when Time first gives him
+  glimpses of immediate danger. Keep the cost of repeated glimpses
+  subtle alongside the fear and exertion of carrying Kimmi to safety.
 
   Establish the watch as a competent protective institution
   whose soldiers willingly move toward danger to defend
@@ -53,8 +52,7 @@ reader_learning:
   - Kaelin experiences something extraordinary during the attack
     that allows him to narrowly avoid dangers he could not
     ordinarily anticipate.
-  - The later warnings of immediate danger belong to the same
-    unfamiliar perception he first experienced in the schoolhouse.
+  - The bright thread echoes the web as Kaelin begins seeing danger a moment ahead.
   - Those experiences are involuntary. Kaelin does not understand
     or control them.
   - At safety Kaelin is exhausted. How much the seeing cost him remains uncertain.
@@ -62,9 +60,7 @@ reader_learning:
     their adult relationship.
 
 reader_wonder:
-  - What did Kaelin perceive while looking at the spiderweb?
-  - How did Kaelin anticipate dangers he could not have seen?
-  - Was his survival extraordinary luck or something more?
+  - How did Kaelin learn to trust and control what first frightened him?
   - question_id: domain/anvernish/book1/questions/what-did-kaelins-childhood-seeing-cost-him
     text: What did that seeing cost him?
     state: introduced
@@ -124,6 +120,7 @@ summary: >
   and the reader.
 
 author_requirements:
+  - Use the current canonical manuscript for near-verbatim revision. Preserve the child's language and the repeated sensory details that let readers recognize what he cannot name.
   - Preserve the spider rebuilding its web, Kimmi asking for half and Kaelin giving her the larger piece of chalk.
   - Keep the brief effort at the bench within a strong child's reach. Leave the physical cause unexplained.
   - Protect Kaelin's frightened choice to go back, his relief at the watchman's direction, the thought of his mother, the shaking hands, Kimmi's question about her mam and the half of the blanket saved for him.

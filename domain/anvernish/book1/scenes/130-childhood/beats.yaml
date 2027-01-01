@@ -9,23 +9,13 @@ beats:
     order: 1
     beat_type: setup
     action: >
-      Establish an ordinary schoolhouse in a civilian
-      settlement in the vicinity of Highmere.
+      Twelve years earlier, in an ordinary schoolhouse near Highmere,
+      twelve-year-old Kaelin solves the miller's sum in his head by
+      rounding twenty-seven up to thirty and subtracting the excess.
+      His attention returns to a spider rebuilding its web.
 
-      Kaelin is twelve years old. Kimmi is eight.
-      They already know each other from growing up
-      near one another.
-
-      The schoolhouse provides ordinary childhood
-      education. It is not a school for magic or
-      weaving.
-
-      Kaelin is intelligent but distracted from the
-      lesson, studying a spiderweb near a window.
-
-      Allow the ordinary life of the classroom and
-      the personalities of the children to emerge
-      naturally before the attack.
+      Eight-year-old Kimmi lives three doors away. At her request
+      for half his chalk he gives her the larger piece.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/130-childhood#2
@@ -33,55 +23,27 @@ beats:
     beat_type: other
     beat_type_label: discovery
     action: >
-      While studying the spiderweb, Kaelin experiences
-      an unfamiliar change in his perception.
+      The spider stops. Inside a strand Kaelin sees another line.
+      The silk ends at the paint. The bright thread continues through
+      the sill and beyond the ditch into the ash trees. He sees bark
+      and light together. The thread draws taut with movement.
+      His slate falls as he tries to warn the teacher.
 
-      He becomes aware of something beyond the
-      physical strands of the web. His attention
-      shifts beyond the window toward the trees
-      outside.
-
-      He senses that something is wrong and rises
-      from his place, intending to draw attention
-      to it.
-
-      This is the first manifestation of Kaelin's
-      weave-sight. He has never previously experienced
-      weaving or magical perception.
-
-      Kaelin does not understand what he is seeing.
-      The reader experiences the phenomenon through
-      his limited childhood understanding.
+      This first involuntary weave-sight is beyond his understanding.
+      Keep the experience inside the child's perception.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/130-childhood#3
     order: 3
     beat_type: reversal
     action: >
-      Two Varkesh breach the schoolhouse. At least
-      one enters through a window and attacks
-      the teacher.
+      The window comes in whole, striking the teacher. A spotted,
+      hyena-like Varkesh, about nine feet tall, hunches beneath the
+      ceiling, scraping plaster. Claws curl paint from the wood.
 
-      During that initial attack on the teacher,
-      establish the Varkesh physically as an
-      approximately nine-foot-tall, spotted,
-      hyena-like creature with long, powerful
-      arms, hunched beneath the classroom ceiling.
-
-      Convey that scale through the classroom
-      and the attack itself. Do not pause the
-      violence for a detached creature description
-      or exposition.
-
-      The ordinary classroom erupts into confusion
-      and panic. Children freeze, scatter or attempt
-      to escape.
-
-      Establish the suddenness and brutality of
-      the attack through the children's experience.
-
-      The precise actions of the creatures, teacher
-      and other children are left to the novelist.
+      A second Varkesh blocks the road door. Slates break as children
+      freeze or scramble for escape. Daylight falls across the barley
+      sum when the wood door opens.
     emotional_change: >
       Ordinary childhood curiosity gives way to
       confusion, terror and immediate danger.
@@ -91,39 +53,27 @@ beats:
     order: 4
     beat_type: confrontation
     action: >
-      Kimmi attempts to escape the attack.
+      Kimmi turns back across the benches for a smaller boy whose
+      smock is pinned. With both hands she lifts one end of the
+      overturned bench just enough to free the cloth. Keep the effort
+      brief and credible for a strong eight-year-old.
 
-      Her unusual quickness and physical capability
-      for her age may become apparent, but she
-      remains a frightened eight-year-old child.
-
-      Another child near her is caught by one of
-      the Varkesh.
-
-      Kimmi becomes isolated, disoriented or trapped
-      without an obvious means of reaching safety.
-
-      The exact circumstances of her predicament
-      are left to the novelist.
+      He takes her hand. After a single step a Varkesh seizes his
+      smock and drags him away. Kimmi falls with her leg folded
+      under her and cannot stand. Leave the boy's fate uncertain.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/130-childhood#5
     order: 5
     beat_type: decision
     action: >
-      Kaelin recognizes that Kimmi is in danger.
+      Kaelin has a hand on the jamb and a clear way out. He shakes
+      off the girl pulling at his elbow and goes back for Kimmi,
+      cutting his palm on glass. She keeps repeating the boy's name.
 
-      Although terrified himself, he chooses to
-      go after her rather than concentrate solely
-      on his own escape.
-
-      He reaches Kimmi, gets her onto his back
-      and attempts to carry her to safety.
-
-      His decision arises from their existing
-      familiarity and his instinct to protect her,
-      not from confidence in magical abilities
-      or an expectation of defeating the creatures.
+      He crouches so she can climb onto his back. Her weight surprises
+      him. His hip hits a desk, her injured foot catches the doorpost
+      and the woodpile rattles as they get away. He is still terrified.
     emotional_change: >
       Fear remains present but is accompanied by
       determination and concern for Kimmi.
@@ -133,48 +83,19 @@ beats:
     order: 6
     beat_type: pursuit
     action: >
-      Kaelin carries Kimmi out of the schoolhouse
-      and through the attacked settlement.
+      A bright line recalls the web. This time Kaelin experiences a
+      horse falling while it is still on its feet. Preserve the repeated
+      harness note, the hoof at the trough and the refuge of the doorway.
+      Keep the red tassel and his reassurance to Kimmi.
 
-      The danger extends beyond the classroom.
-      Varkesh, fleeing civilians, frightened animals
-      and the surrounding destruction create an
-      unpredictable environment.
+      Behind the bakehouse, flour lies spilled in the lane. A glimpse
+      of a notched ear and the sound of claws precede the attack.
+      Kaelin lurches left, catching Kimmi's knee with his cut hand.
+      A Varkesh springs from the right wall and slides in the flour.
 
-      Kaelin begins experiencing instinctive
-      impressions of immediate future danger.
-
-      He senses where he can safely step or move
-      before the danger becomes apparent through
-      ordinary perception.
-
-      Those impressions belong to the same
-      involuntary perception he first experienced
-      while watching the spiderweb. A subtle
-      sensory connection to the earlier bright
-      lines may appear. The reader should be able
-      to recognize that something is warning him
-      or letting him perceive the immediate future.
-
-      Possible manifestations include narrowly
-      avoiding a collapsing horse or moving out
-      of the path of a creature emerging from
-      somewhere outside his field of vision.
-
-      These examples are illustrative rather than
-      prescribed choreography.
-
-      The experiences are involuntary, instinctive
-      and poorly understood. Repeated experiences
-      accumulate physical and mental strain.
-
-      Kaelin does not consciously manipulate Time,
-      slow the world, cast spells or understand
-      the nature of his emerging ability.
-
-      His survival may appear to be extraordinary
-      luck, although his emerging affinity for
-      Time is contributing to it.
+      These involuntary glimpses of the immediate future are Time.
+      He moves at ordinary speed, frightened and increasingly strained.
+      Leave the distinction from weave-sight implicit on the page.
     state_change: >
       Kaelin's affinity for Time manifests for
       the first time as instinctive perception
@@ -185,57 +106,29 @@ beats:
     order: 7
     beat_type: arrival
     action: >
-      The children flee toward a defensible refuge.
+      Watch shields come between the children and danger. A third
+      soldier closes the gap. A watchman with flour across his shield
+      directs them to the old stone yard at the bridge. Preserve
+      Kaelin's sudden relief at being told where to go.
 
-      They encounter members of the watch moving
-      toward the attacked settlement to repel
-      the Varkesh and protect civilians.
-
-      Demonstrate the competence and protective
-      purpose of the watch through its actions.
-
-      Soldiers may organize the defense, direct
-      fleeing civilians, establish safe routes
-      or otherwise provide meaningful assistance.
-
-      The precise refuge and military response
-      are left to the novelist.
+      The Watch counts children into safety while soldiers advance
+      into the smoke in twos and threes.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/130-childhood#8
     order: 8
     beat_type: payoff
     action: >
-      Kaelin and Kimmi reach relative safety
-      under the protection of the watch.
+      Kimmi cannot let go. A Watch woman helps both children onto
+      a bench. Fingers uncurl one at a time. Pressure behind Kaelin's
+      eyes and the unsteady wall leave the cost of seeing tangled
+      with fear and exertion. He steadies Kimmi's cup despite the shaking.
 
-      They remain frightened and exhausted,
-      but the immediate danger to them has passed.
-
-      Once fear and the need to carry Kimmi no
-      longer keep him moving, the accumulated
-      strain of the seeing becomes apparent.
-      The cost is physical and mental. It is not
-      a collapse or a medical emergency.
-
-      End with the children together. Preserve
-      the quiet sharing of the blanket.
-
-      The devastation of the settlement suggests
-      the possibility of considerable personal loss.
-
-      Both children lose their families as a
-      consequence of the attack, but this truth
-      is not confirmed to them or revealed to
-      the reader in this scene.
-
-      End with the children together, allowing
-      their shared experience and emerging bond
-      to carry the emotional significance.
-
-      Do not extend the scene into the discovery
-      of their families' deaths or their subsequent
-      upbringing.
+      Keep the pear tree, the thought of his mother's shutter and
+      Kimmi asking whether her mam can come in. The answer leaves
+      both families' fates open. Kimmi saves half the blanket for him.
+      They move along to make room for another boy and settle
+      shoulder to shoulder. End there.
     emotional_change: >
       Immediate terror gives way to relative relief,
       exhaustion and uncertainty about what has
