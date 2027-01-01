@@ -2,7 +2,7 @@
 
 Something struck wood hard enough to make the rails at the mouth of the mine sing. Kimmi went in with her shield up. Kaelin caught the edge of a hanging lamp with the back of his hand before it could strike her head, and the flame swayed down the tunnel ahead of them.
 
-Kimmi took the first left. The sound came up the rails to meet her.
+Kimmi kept to the left, watching for the turn. The sound came up the rails to meet her.
 
 A quick, hard click of metal on metal. Another, and a third, and then so many so close together that they ran into a single rattling roll. She could hear the separate blows again as they came nearer, a little run of six or eight on one rail answered half a breath later on the other. Whatever was coming up the grade had a great many feet.
 
@@ -88,11 +88,11 @@ Kaelin held still. From behind Garrick came the scrape of a bench leg. The wound
 
 “They’re listening through the floor,” Torven said.
 
-Kimmi glanced down the rails. They ran past the foot of the stairs, down to the low lip at the ore pass. The empty cart on the siding was too light to matter. The full one on the weighing plate stood between Kimmi and the road out, and the wounded crawler now stood on the rails in front of it, head toward the stairs, body across the grade.
+Kimmi glanced down the rails. They ran past the foot of the stairs, down to the low lip at the ore pass. The empty cart on the siding was too light to matter. The full one on the weighing plate stood between Kimmi and the road out, and the wounded crawler stood just clear of the downhill track, its head toward the stairs.
 
 “Garrick, when the track’s clear, take the children to Torven.” She shoved the dagger through her belt. “Kaelin, I need that one in front of the cart.”
 
-He looked down at the fallen sword. It lay close enough to reach without stepping off the sleeper. He picked it up by the grip and moved along the side of the cart. There was an iron seat for a hook on the sleeper just below it. He struck the seat once with the bend in the blade.
+He looked down at the fallen sword. It lay close enough to reach without stepping off the sleeper. Keeping his own sword in his right hand, he took Kimmi’s in his left and moved along the side of the cart. There was an iron seat for a hook on the sleeper just below it. He struck the seat once with the bend in the blade.
 
 The wounded crawler came around so quickly its hind feet slid. Kaelin struck again. This time he felt the answer through his boots. He caught the three threads and pulled them into place. He could see the head rise, see which jaw would go over the rail, but the knowledge came less cleanly now. The pain behind one eye went down into his teeth. He backed up without crossing his feet and hit the iron a third time. The crawler put its head between the rails.
 

@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/232-author-book-170-stonehollow-mine-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+- domain/anvernish/book1/beats/170-stonehollow-mine-encounter
+- domain/anvernish/book1/heatmaps/170-stonehollow-mine-encounter
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/170-stonehollow-mine-encounter/prose/prose.md
+- domain/anvernish/book1/observations/170-stonehollow-mine-encounter
+- domain/anvernish/book1/worldstate/170-stonehollow-mine-encounter
+- domain/anvernish/book1/heatmaps/170-stonehollow-mine-encounter-observed
+prompt: >-
+  Keep the rhythm off the stone, the lever under load, and the return for Kaelin. Blind reading prompted a clearer crawler position and an explicit free hand.
+next_action: >-
+  Carry the breathing straight into daylight.

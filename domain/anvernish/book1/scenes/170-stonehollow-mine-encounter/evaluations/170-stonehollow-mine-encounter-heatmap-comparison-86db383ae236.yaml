@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/evaluations/170-stonehollow-mine-encounter-heatmap-comparison-86db383ae236
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/170-stonehollow-mine-encounter-observed
+    claim: All fourteen scores and the earlier discrepancies hold for prose 86db383ae236.
+    reason: Kimmi watches for the turn. The crawler starts clear of the track, so drawing it between the rails has a visible purpose. Kaelin uses the bent blade in his left hand and keeps his own sword ready in his right. These details clarify the maneuver while preserving the pace and pressure of the rescue.
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    severity: note

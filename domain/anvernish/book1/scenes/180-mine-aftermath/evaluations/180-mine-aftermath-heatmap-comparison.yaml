@@ -1,0 +1,27 @@
+id: domain/anvernish/book1/evaluations/180-mine-aftermath-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/180-mine-aftermath
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/180-mine-aftermath
+    claim: "Prescribed to observed — intimacy 4 to 10, emotional intensity 7 to 10."
+    reason: "The child gripping Renn’s coat, Kaelin holding the counting hand and Kimmi touching the survivor’s neck carry closeness through reunion, grief and guilt."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/180-mine-aftermath
+    claim: "Prescribed to observed — action intensity 1 to 5, pacing 5 to 6, dramatic tension 3 to 6, stakes 6 to 8, narrative progression 6 to 8."
+    reason: "Kimmi bears Renn downhill and can barely manage the step herself. Organizing the road closure before accepting care keeps pressure on the wounded patrol."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/180-mine-aftermath
+    claim: "Prescribed to observed — character development 3 to 5, mystery and intrigue 3 to 5, worldbuilding 5 to 7."
+    reason: "The water queue revises the tally, and Torven questions what he thought he knew about Kaelin. Both exchanges expose limits to what witnesses can explain."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/180-mine-aftermath
+    claim: "Prescribed to observed — humor and levity 5 to 8, wonder and awe 4 to 6, discovery 7 to 9."
+    reason: "The clean torn threads separate the brooch’s effect from healing. Garrick’s boot and Brenna’s thumbprint turn the discovery into a sustained comedy."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    severity: note

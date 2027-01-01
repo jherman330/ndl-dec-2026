@@ -46,7 +46,7 @@ People pressed in with thanks that came out broken. A man kissed Kimmi’s knuck
 
 Across the lane, Kaelin had not joined the press.
 
-He stood by the joiner’s bench with a man Kimmi did not know: older, broad through the shoulders, a leather tally-cord at his belt and mine dust ground into the cracks of his hands. The man spoke with his head bent. Kaelin listened without interrupting. His face had gone quiet in the way it did when a fight was over and the next trouble had already shown him its teeth. The cut above his ear had dried dark. He held his left arm as if the shoulder still remembered the hook.
+He stood by the joiner’s bench with a man Kimmi did not know: older, broad through the shoulders, a leather tally-cord at his belt and mine dust ground into the cracks of his hands. The man spoke with his head bent. Kaelin listened without interrupting. The man stopped twice to count on his fingers. The second time Kaelin gently closed the old hand in his own and stood holding it while the man finished. The cut above his ear had dried dark. He held his left arm as if the shoulder still remembered the hook.
 
 Kimmi laughed at something the storehouse woman said about the boy refusing to put shoes on even now. The laugh was real. Then she looked again at Kaelin, and the laugh left her.
 
@@ -56,49 +56,39 @@ She handed the empty cup back to whoever had put it in her hand.
 
 Brenna did not look up from the bandage. “Wasn’t planning a stroll.”
 
-Kimmi crossed the lane. The celebration noise followed her a few steps and then fell behind, muffled by the storehouse wall. Kaelin glanced at her as she came up. He did not smile. That told her more than the talk around them had.
+“Who’s got the tally?” Kimmi asked.
 
-“This is the captain,” Kaelin said to the mine man.
+Three people pointed across the lane. The woman beside her shook her head.
 
-The man wiped his palms on his coat. “We keep the tally and the shifts. I was in the lower drift when the yard went. Came up to a fence in pieces and a boar standing in the sorting shed like it owned the place.” He swallowed. “Your man asked what the wood’s been doing. I’ll tell you the same I told him.”
+“He can tell you who went up to work. You want to know who came down, ask her.” She pointed to a little old woman sitting on a flour sack with her boots off. “She’s had them all past her for water.”
 
-Kimmi set her shield against the bench. The weight leaving her arm made the thigh wound throb. “Tell me.”
+The old woman could account for two men the one with the cord was still missing and sent a pair of willing legs to look for a third in the loft above the scales. The two men on the gate stair, she said, had been there since before daylight.
 
-“It didn’t start with the mine.” The man looked toward the tree line beyond the spoil heaps, where the Elderwood stood dark even in afternoon. “First it was the deer. We know deer. They come to the salt lick past the charcoal pits, and they come to the gardens if the fence is slack, and they run when a dog barks. This spring they started running when nothing barked. Whole herds, in daylight, through the lanes. Not grazing. Running. I saw a hind go through the wash yard with washing still on the lines. She took a sheet with her and never slowed.”
+“Get them relieved,” Kimmi told a young watchman by the door. “And I’ll need a pair of you on the ore road.”
 
-Kaelin’s eyes stayed on the man. “How long?”
+His hand went to the side of his neck. There was blood there in the creases between his fingers.
 
-“Long enough we stopped calling it a lean year and a hard winter.” The mine man rubbed his thumb along the tally-cord. “Then the other things. Foxes in the henhouse at noon. A badger under the smithy floor, which is not where a badger lives if it can help it. Elk at the gate, and you saw what was left of that. The wood used to keep its own. Now it throws them at us.”
+“How far up?”
 
-“And the children,” Kimmi said.
+“Show me where you can stop a man going up without having to chase him.”
 
-“Renn took them below because the yard wasn’t safe.” The man’s jaw worked. “We thought the mine was stone and sense. We were wrong about that too.”
+He came a step nearer the door. “By the water butt. There’s a chain we put across when they’re bringing a load down.”
 
-Kimmi looked at Kaelin. He gave the smallest nod, the one that meant he had heard the same story from more than one mouth and found no comfort in the agreement.
+“That’ll do nicely.”
 
-“Has anyone gone in after them?” she asked. “Into the wood.”
+“I went in with them,” he said. “I came out.”
 
-“Two hunters,” the man said. “They came back before dusk and would not say much, except that the birds were wrong. Not gone. Wrong. Sitting silent. Watching the paths.” He hesitated. “I don’t know what that means. I know it isn’t how this forest behaves. My father cut timber on that edge. I grew up knowing which animals belonged and which were only passing through. This isn’t passing through.”
+She put a hand on the back of his neck and held it there until he looked at her.
 
-A cheer went up again from the storehouse, thinner now, mixed with someone weeping. Kimmi heard it and felt the day tilt. The children were home. The settlement was still standing. And the wood that had driven deer through occupied lanes was still there, unchanged in its silence.
+“I’m glad you did. Will you see to the chain?”
 
-“Thank you,” she said. “Stay with your people. If you remember anything else that changed, and when, you bring it to me.”
+He nodded. On his way out he picked two men to go with him and sent another up to the gate with his orders.
 
-The mine man nodded and went back toward the scales, where Dain still stood looking at the road.
+The barefoot boy’s mother caught Kimmi by the sleeve. “Can it get out?”
 
-Kimmi waited until he was out of earshot. “You believe him.”
+“I don’t know,” Kimmi said. “There’s a grating down between it and us. Keep him here with you.”
 
-“I believe he knows his own forest,” Kaelin said. His voice was even. Tired lived under it. “The mine was a hole they ran into. The trouble came from the trees.”
-
-“Then we look at the trees.”
-
-“Tomorrow,” Kaelin said, and glanced at her leg. “If you try it tonight you’ll tear that open on the first root.”
-
-She almost argued. The argument rose in her the way it always did, bright and immediate. Then she felt the blood-stiff cloth, saw the way he held his left arm, and let the argument go.
-
-“Tomorrow,” she said. “Morning. We rest first.”
-
-They walked back into the work of staying alive.
+She watched until the chain came up across the road. By then it took both hands on the doorpost to get herself up the storehouse step.
 
 The storehouse had become a field hospital without anyone declaring it. Brenna finished Renn’s leg and turned to Kimmi with a look that did not invite debate. Kimmi sat on the flour sacks and let her cut the ruined cloth. The rake was long and ugly, three furrows where the crawler’s foot had found her, already trying to close at the edges the way her hurts always did, and still raw enough that the air stung. Brenna washed it with water that had been boiled on the storehouse hearth, packed it with clean linen, and bound it tight.
 
@@ -106,7 +96,7 @@ The storehouse had become a field hospital without anyone declaring it. Brenna f
 
 “I’ll do my best to disappoint you.”
 
-“You usually do the opposite.” Brenna’s mouth twitched. She tied the knot and sat back on her heels. For a moment her face went elsewhere, softer, as if she were seeing a smaller pair of feet than the ones she had just bandaged. Then she was Brenna again. “Garrick’s looking at Kaelin’s shoulder. Torven’s counting what’s still fit to carry.”
+“You usually do the opposite.” Brenna’s mouth twitched. She tied the knot and sat back on her heels. “Garrick’s looking at Kaelin’s shoulder. Torven’s counting what’s still fit to carry.”
 
 Garrick had Kaelin on a bench by the door. The torn mail had been peeled back. The hook had scored the padding and the skin beneath, not deep, but enough. Garrick cleaned it with the same boiled water and a gentleness that did not match his grin.
 
@@ -114,7 +104,7 @@ Garrick had Kaelin on a bench by the door. The torn mail had been peeled back. T
 
 “The rail didn’t telegraph,” Kaelin said.
 
-Garrick snorted. He glanced at Kimmi as she came over, then back at the wound. “I saw those jaws shut a hand’s breadth below his cheek. A hand’s breadth. I still don’t like remembering it.”
+Garrick snorted.
 
 Torven set a dented kettle on the bench and began laying out what they had left. Kimmi’s sword was not among the gear. It lay somewhere in the mine, bent, discarded. She had the dagger. She had the shield. Torven’s spearhead was nicked. Brenna’s spear had crawler grit dried in the socket. Garrick’s shield rim was scored white where plates had scraped it.
 
@@ -126,9 +116,9 @@ Torven set a dented kettle on the bench and began laying out what they had left.
 
 Food came because the settlement insisted: barley broth, hard cheese, bread that had been baked for people who might not come home to eat it. Kimmi made her soldiers eat before she finished her own bowl. Renn slept sitting up, chin on his chest, one hand still loosely closed as if a child’s fist belonged there. The smallest girl had been carried to a back room. From time to time a parent looked in at the watch as if to make sure they had not vanished.
 
-When the bowls were empty, the talk turned, as soldier talk did, to the thing that would not leave the mind.
+Brenna had got as far as wondering whether there might be another ladleful left in the pot when Garrick held a hand up beside her face.
 
-“I’ve seen him step out of trouble before,” Garrick said. He kept his voice down, but not so down that Kaelin, two benches away having his head wound checked, could not have heard if he chose. “Not luck. Not once. He moves like he already knows where the blow is going.”
+“That much,” he said. “That’s how far below his cheek those jaws came together. And I’ll swear to you he had the point going in before the thing turned.” He glanced over at Kaelin, two benches away having his head wound checked. “I’ve seen him step out of trouble before. He moves like he already knows where the blow is going.”
 
 Torven tore a piece of bread and considered it. “I’ve seen the same. Different yard, different mess. He was already leaving the place the other man meant to hit. I put it down to eyes and practice. Today I watched a crawler miss him by less than a finger, and I’m less fond of my own explanation.”
 
@@ -142,32 +132,44 @@ Kaelin came over for water. The talk stopped a half-beat, then resumed because s
 
 Garrick’s grin came back, smaller. “Somebody had to. You were busy being almost dead.”
 
-“Almost is a useful distance,” Kaelin said, and went to sit where the wall met the shadow. He closed his eyes. The pressure of the day showed in the set of his mouth.
+“Almost is a useful distance,” Kaelin said.
 
-Kimmi watched him a moment, then stood, testing the bound thigh. It held. She raised her voice enough for her people and for the settlement folk who had drifted close.
+Brenna lost the last spoonful of her broth. Kaelin was laughing too, his good hand pressed against the dressing above his ear.
 
-“Listen. The children are home. That’s the work we came up the mine road to finish, and it’s finished. The rest isn’t.” She looked from face to face: Garrick, Brenna, Torven, Kaelin opening his eyes. “Something is driving the wood out of itself. Deer through the lanes. Elk at the gate. Things in the mine that had no business coming up toward a tally room. We don’t know why. We will not guess a reason into being. At first light we go to the Elderwood edge and see what the ground can tell us. Tonight we sleep, we keep a watch, and we do not go wandering after dark to prove we’re brave.”
+“Here,” Kimmi said. “Before you put that down.”
 
-Torven nodded once. Brenna said, “Sensible,” as if the word surprised her. Garrick rubbed his scored shield rim and said, “I’ll take first watch with whoever’s still got two good eyes.”
+She held out a hand for Brenna’s spoon. A long, sticky thread stretched from the underside of her wrist to the edge of the table.
 
-Kimmi looked at Kaelin. He met her gaze and inclined his head. Partners, the old ease of it, even with blood dried in his hair.
+“You can keep it,” Brenna said.
 
-“Kaelin rests,” she said. “That’s an order if he needs one.”
+Kimmi turned the spoon this way and that, squinting into the bowl. She put up a finger and touched a stiff black tuft of hair above her eyebrow. It stayed where she’d put it.
 
-“I heard you,” Kaelin said.
+“Oh, I’ve been looking forward to this.”
 
-The settlement found them corners. Blankets. A place near the hearth for Renn. Kimmi took a pallet by the door where she could hear the lane. She meant to sleep. For a while she did, the shallow sleep of a body that had spent itself and still listened.
+She reached under the edge of her mail at the throat and put her thumb to the little brooch.
 
-She woke to the quiet that comes after a settlement has cried itself out. The hearth was coals. Garrick’s silhouette stood at the shutter crack. Torven snored once and turned. Brenna slept with her spear within reach, one arm flung over her eyes.
+Brenna saw the tuft fall softly back against Kimmi’s forehead.
 
-Kaelin’s blanket was empty.
+She leaned across the table. The stuff had been thick enough in the links over Kimmi’s breast to fill them level. Now she could see the weave of the shirt beneath. There was a bright new gouge across three of the rings. The shirt was white.
 
-Kimmi rose carefully. The thigh pulled, less fiercely than at dusk, still a warning. She took her dagger and went out into the lane. Night air smelled of woodsmoke and wet stone. The Elderwood was a darker dark beyond the roofs. Somewhere a dog whined and was hushed.
+Kimmi lifted her arms and turned them over, delighted. The long rents in her trouser leg hung open over Brenna’s knot, every ragged thread clean to the end. She ran both hands through her hair and held them out for inspection.
 
-She found him behind the storehouse, in the narrow lee between the wall and the stacked cordwood. He sat on the bare ground with his back straight and his hands loose on his knees. His eyes were closed. His breathing was slow, counted, the same quiet discipline she had seen him keep after other days that had taken more out of him than sword work alone. She had known that stillness since they were young enough to think hiding behind a woodpile was a private country. She did not need to name what he was doing. She knew the practice. She knew it was his, and that it asked to be left alone.
+And there it was again, that great beaming smile she’d turned on Kaelin in the practice yard just before she squealed.
 
-The cut above his ear looked black in the starlight. His left arm rested close. He did not stir when her boot scuffed grit.
+“Oh,” Brenna said. “I’d have jumped on him myself.”
 
-Kimmi stood a moment, long enough to be sure he was only sitting, only breathing, only doing the thing he did when the day had gone past ordinary tired. Then she turned and went back the way she had come, setting her feet down softly, leaving him the solitude he had chosen.
+Kaelin put his head down on his good arm. His shoulders shook.
 
-Inside, she lay down again and listened to the settlement breathe.
+“Does it do boots?” Garrick asked.
+
+Kimmi put a very clean boot out from under the table.
+
+He had one of his own halfway off before she told him it only worked on what she was wearing.
+
+“Well?” he said, holding it out to her.
+
+Torven moved the bread.
+
+Brenna was still laughing when she took back her spoon. There was a dirty thumbprint on the handle.
+
+It was hers.

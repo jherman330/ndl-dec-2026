@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/180-mine-aftermath-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/180-mine-aftermath
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: "\"Then the cheering thinned.\" Successive changes in mood carry the return forward before a long meal slows the pace."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: action_intensity
+    value: 5
+    rationale: "\"she took more of his weight\" during a taxing descent on an injured leg."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: dramatic_tension
+    value: 6
+    rationale: "\"Can it get out?\" A brief lull leaves real doubt about whether shelter will hold."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: emotional_intensity
+    value: 10
+    rationale: "\"No one came down that road.\" The abrupt silence after the reunions makes relief and grief equally immediate."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: character_development
+    value: 5
+    rationale: "\"I’m less fond of my own explanation.\" Torven revises a long-held reading of Kaelin’s skill."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: medium
+  - dimension: character_revelation
+    value: 8
+    rationale: "\"She shifted her weight and kept smiling\" shows how deliberately Kimmi turns her public face into reassurance."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: worldbuilding
+    value: 7
+    rationale: "\"She’s had them all past her for water.\" Local knowledge and improvised records determine how the settlement counts survivors."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 5
+    rationale: "\"Whatever it is, it isn’t a charm.\" The patrol’s uncertainty about Kaelin sustains a question even through the jokes."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: stakes
+    value: 8
+    rationale: "\"We can’t pretend we’re fresh.\" A depleted force must keep civilians clear of a surviving threat while people remain missing."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: humor_and_levity
+    value: 8
+    rationale: "\"Torven moved the bread.\" Dry understatement gives way to a sustained comic finish over the boots and spoon."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: narrative_progression
+    value: 8
+    rationale: "\"the chain came up across the road.\" The rescue concludes and a new defense takes shape while the wounded recover."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 6
+    rationale: "\"every ragged thread clean to the end\" makes a small domestic miracle visible without undoing the damage."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: intimacy
+    value: 10
+    rationale: "\"Kaelin gently closed the old hand in his own\" echoes the children’s grips. Touch carries care through almost every exchange."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
+  - dimension: discovery
+    value: 9
+    rationale: "\"The shirt was white.\" The brooch’s function emerges through a witness who finally understands the delighted response to the gift."
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    confidence: high
