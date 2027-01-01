@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/evaluations/190-panther-encounter-heatmap-comparison-8db03bf68f20
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/190-panther-encounter-observed
+    claim: All fourteen scores and earlier discrepancies hold for prose 8db03bf68f20.
+    reason: The tree above the hollow and the upright stump at the fallen timber clarify the panther’s route. Garrick starts for Brenna as Torven covers the opening, making their response visible without delaying the next attack. Combat and emotional intensity remain at the top of the scale.
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    severity: note

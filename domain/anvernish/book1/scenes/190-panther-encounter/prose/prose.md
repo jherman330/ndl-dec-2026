@@ -64,7 +64,7 @@ They spread without being told. Garrick took the left, where a fallen trunk lay 
 
 Torven stayed by the opening they'd come through.
 
-At the far edge stood a tree older than the rest, its trunk scarred by old climbs, its branches overlapping into a dark shelf of leaves high enough that the trunk disappeared into them. Kimmi marked it the way she marked a doorway: a place something could come from.
+At the far edge, just above the hollow, stood a tree older than the rest, its trunk scarred by old climbs, its branches overlapping into a dark shelf of leaves high enough that the trunk disappeared into them. Kimmi marked it the way she marked a doorway: a place something could come from.
 
 A growl came down out of the leaves.
 
@@ -110,7 +110,7 @@ He had the butt of his spear braced against the fallen timber. Kaelin could see 
 
 The cat went over it.
 
-Garrick ducked under a belly that seemed to go on forever. All four feet struck the trunk beyond him, claws tearing long pale strips out of the bark. The great head came around first. The spine bent, the tail lashed out for balance and the hind legs drove it off the tree at Garrick's open side.
+Garrick ducked under a belly that seemed to go on forever. All four feet struck the upright stump at the end of the fallen timber, claws tearing long pale strips out of the bark. The great head came around first. The spine bent, the tail lashed out for balance and the hind legs drove it off the tree at Garrick's open side.
 
 Kaelin met it there.
 
@@ -161,6 +161,8 @@ Her eyes were wide with disbelief.
 For a moment she and Kimmi looked straight at one another. Brenna's lips moved. A little blood bubbled up between them.
 
 Her eyes stayed open.
+
+Garrick started for her. Torven crossed behind him at a run, his spear out to cover the opening.
 
 The fern stirred where Kaelin was trying to get up. The great black head turned.
 

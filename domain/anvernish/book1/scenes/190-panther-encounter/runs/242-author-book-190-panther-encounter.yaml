@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/242-author-book-190-panther-encounter
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/190-panther-encounter
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/190-panther-encounter
+- domain/anvernish/book1/beats/190-panther-encounter
+- domain/anvernish/book1/heatmaps/190-panther-encounter
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/190-panther-encounter/prose/prose.md
+- domain/anvernish/book1/observations/190-panther-encounter
+- domain/anvernish/book1/worldstate/190-panther-encounter
+- domain/anvernish/book1/heatmaps/190-panther-encounter-observed
+prompt: >-
+  A change of angle earns a brief hope of victory. The opening Kaelin seeks returns only when three spears have made it possible. Clarified trunk positions and restored Torven covering Garrick. The sleeve comes between the two reaches.
+next_action: >-
+  Follow the scream without interruption.
