@@ -1,0 +1,80 @@
+id: domain/anvernish/book1/heatmaps/182-the-prospect-route
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/182-the-prospect-route
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    rationale: A short consultation gives way to stillness.
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: medium
+  - dimension: action_intensity
+    value: 1
+    rationale: Rest and recovery govern the evening.
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 4
+    rationale: Injuries temper the desire to act.
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 5
+    rationale: Concern becomes quiet tenderness.
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: medium
+  - dimension: character_development
+    value: 3
+    rationale: Kimmi changes her immediate plan after listening.
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: medium
+  - dimension: character_revelation
+    value: 7
+    rationale: Professional trust and private understanding carry equal weight.
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: medium
+  - dimension: worldbuilding
+    value: 4
+    rationale: Halden knows the route and the resources left to him.
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: medium
+  - dimension: mystery_and_intrigue
+    value: 3
+    rationale: The source of danger remains uncertain.
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: medium
+  - dimension: stakes
+    value: 5
+    rationale: People need defensible advice on access.
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 4
+    rationale: Torven can admit fatigue with a joke.
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: medium
+  - dimension: narrative_progression
+    value: 7
+    rationale: The five have a specific conditional assignment.
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 1
+    rationale: Meditation is familiar to Kimmi.
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: medium
+  - dimension: intimacy
+    value: 8
+    rationale: She knows when to leave him alone.
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: medium
+  - dimension: discovery
+    value: 4
+    rationale: Local reports narrow the practical question.
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: medium
+objective_metrics:
+  beat_count: 5

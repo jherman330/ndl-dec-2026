@@ -1,0 +1,80 @@
+id: domain/anvernish/book1/heatmaps/181-the-regional-pattern
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/181-the-regional-pattern
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    rationale: One comparison changes the course of a short scene.
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: action_intensity
+    value: 1
+    rationale: Movement confirms a decision.
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 3
+    rationale: Her comfortable explanation starts to cost her confidence.
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 3
+    rationale: Mild self-directed amusement gives way to attention.
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: character_development
+    value: 3
+    rationale: She revises her assessment.
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: character_revelation
+    value: 6
+    rationale: Professional honesty wins out over convenience.
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: worldbuilding
+    value: 3
+    rationale: Routine duties take her across territories.
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: mystery_and_intrigue
+    value: 5
+    rationale: The reach of the disturbance is unclear.
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: stakes
+    value: 3
+    rationale: Checking the extent warrants a detour.
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 4
+    rationale: Her own certainty is fair game for dry humor.
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: narrative_progression
+    value: 6
+    rationale: A new destination advances her independent inquiry.
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 0
+    rationale: The evidence is mundane.
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: intimacy
+    value: 1
+    rationale: A private change of mind.
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: discovery
+    value: 5
+    rationale: Distance changes the weight of familiar evidence.
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+objective_metrics:
+  beat_count: 3

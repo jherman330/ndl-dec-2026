@@ -8,7 +8,7 @@ status: draft
 scores:
   - dimension: pacing
     value: 5
-    rationale: Decompression with renewed direction.
+    rationale: Let the reunions and the soldiers’ laughter each have room.
     locator: domain/anvernish/book1/scenes/180-mine-aftermath
     confidence: high
   - dimension: action_intensity
@@ -17,8 +17,8 @@ scores:
     locator: domain/anvernish/book1/scenes/180-mine-aftermath
     confidence: high
   - dimension: dramatic_tension
-    value: 5
-    rationale: Growing concern.
+    value: 3
+    rationale: One woman still waits. The live crawler is guarded.
     locator: domain/anvernish/book1/scenes/180-mine-aftermath
     confidence: high
   - dimension: emotional_intensity
@@ -38,12 +38,12 @@ scores:
     confidence: high
   - dimension: worldbuilding
     value: 5
-    rationale: Settlement life and regional ecology.
+    rationale: Local defenders and families share the work of recovery.
     locator: domain/anvernish/book1/scenes/180-mine-aftermath
     confidence: high
   - dimension: mystery_and_intrigue
-    value: 8
-    rationale: Unexplained disturbances.
+    value: 3
+    rationale: The private gift finds its answer. The cause of the disturbance remains open.
     locator: domain/anvernish/book1/scenes/180-mine-aftermath
     confidence: high
   - dimension: stakes
@@ -57,13 +57,13 @@ scores:
     locator: domain/anvernish/book1/scenes/180-mine-aftermath
     confidence: high
   - dimension: narrative_progression
-    value: 8
-    rationale: Establish the next mission.
+    value: 6
+    rationale: Complete the rescue and repay the commission and gift.
     locator: domain/anvernish/book1/scenes/180-mine-aftermath
     confidence: high
   - dimension: wonder_and_awe
     value: 4
-    rationale: External perspective on established extraordinary ability.
+    rationale: Practical magic makes an extravagant mess disappear in an instant.
     locator: domain/anvernish/book1/scenes/180-mine-aftermath
     confidence: high
   - dimension: intimacy
@@ -73,6 +73,6 @@ scores:
     confidence: high
   - dimension: discovery
     value: 7
-    rationale: Recognition of a broader problem.
+    rationale: Familiar wound care reveals rapid healing before the brooch separately removes grime.
     locator: domain/anvernish/book1/scenes/180-mine-aftermath
     confidence: high

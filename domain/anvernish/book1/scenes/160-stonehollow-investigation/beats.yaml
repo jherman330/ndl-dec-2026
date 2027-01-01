@@ -9,14 +9,7 @@ beats:
     order: 1
     beat_type: arrival
     action: >
-      Continue directly from the preceding scene as
-      the soldiers enter Stonehollow.
-
-      Establish the immediate condition of the settlement
-      through a small number of meaningful details.
-
-      Allow the soldiers' behavior to reflect their
-      training and the uncertainty of the situation.
+      From the bridge Kimmi dismounts by the elk. Wind moves the fur. Torven reads the mixed tracks into the yard. Follow interrupted work and the candle under the bowl to the barred storehouse. The damage is local within a working fortified town.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/160-stonehollow-investigation#2
@@ -24,59 +17,26 @@ beats:
     beat_type: other
     beat_type_label: discovery
     action: >
-      The soldiers investigate and obtain actionable
-      information about the disturbances and their
-      consequences for the inhabitants.
-
-      Account for previously established reports and
-      civilian concerns where relevant.
-
-      The novelist may introduce survivors, witnesses,
-      physical evidence, or other appropriate means
-      of discovery.
-
-      Avoid resolving every outstanding question merely
-      because the party has reached its destination.
+      Garrick answers the challenge. Inside are families on flour sacks, injured people and a woman waiting for news. Brenna tends the wounded. The Watch sent patrols out over earlier reports. The few defenders here tried to intervene, lost several men and had to pull back. Use only what survivors know. Dain's fox running beside a hen conveys the confusion in the yard.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/160-stonehollow-investigation#3
     order: 3
     beat_type: reveal
     action: >
-      Reveal a situation that makes entering the mine
-      both necessary and urgent.
-
-      This is the first discovery that children are
-      trapped. Renn has taken them below. Establish
-      meaningful consequences of delay.
-
-      The circumstances must provide a credible
-      justification for Kimmi to expose herself and
-      her soldiers to the dangers underground.
+      Garrick asks after the missing miner. Renn is the road woman's brother. He took three children to the old tally room and they are in danger now. Dain looks at the cup still being poured when he escaped. Preserve the smallest child's need to be carried. No time for a second account.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/160-stonehollow-investigation#4
     order: 4
     beat_type: decision
     action: >
-      Kimmi assesses the available information and
-      determines a course of action.
-
-      Allow Kaelin and the other soldiers to contribute
-      observations or practical judgment where natural.
-
-      Demonstrate professional competence without
-      requiring extended tactical discussion.
+      Kimmi asks only what gets them there and back. Brenna checks how the door can be secured. Keep Dain from trying to go back by giving him a job he can do here. Kaelin quietly repeats his directions. Garrick finds lamps. Secure the horses and leave the storehouse barred.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/160-stonehollow-investigation#5
     order: 5
     beat_type: departure
     action: >
-      The party proceeds toward or across the threshold
-      of the mine with a clear immediate objective.
-
-      End with forward momentum and unresolved danger.
-      Reserve the substantive underground encounter
-      for the following scene.
+      Brenna and Torven cover the road until entry. First left, old tally room, straight back. Renn calls for them to take her first. Wood cracks and Kimmi ducks under the lintel already looking for the turn. Carry the sound straight into 170.
     flexibility: required

@@ -66,18 +66,7 @@ scores:
 
   - dimension: character_revelation
     value: 10
-    rationale: >
-      Reveal the fundamentally different magical
-      expressions and extraordinary combat identities
-      of both protagonists.
-
-      Kaelin exhibits impossible certainty through
-      deliberate weaving and accomplished swordsmanship.
-      Kimmi exhibits extraordinary physical force
-      supported by an instinctive internal weave.
-
-      Reveal their commitment to protecting others
-      and the individual competence of their companions.
+    rationale: Kaelin trusts Brenna when his certainty fails. Kimmi turns a jammed load into a weapon. Torven reads vibration and Garrick comes back for Kaelin.
     locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
     confidence: high
 

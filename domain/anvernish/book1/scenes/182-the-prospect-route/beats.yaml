@@ -1,0 +1,41 @@
+id: domain/anvernish/book1/beats/182-the-prospect-route
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/182-the-prospect-route
+status: proposed
+beats:
+  - id: domain/anvernish/book1/beats/182-the-prospect-route#1
+    order: 1
+    beat_type: other
+    beat_type_label: local advice
+    action: >-
+      Return to Kimmi with Captain Rusk Halden. Kaelin's earlier concern becomes a practical question about who still needs the road. Preserve the mine man's local judgment and the hunter's unease. Reports converge on the established prospect trail. Work there has stopped and everyone is accounted for. The mine remains a separate danger.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/182-the-prospect-route#2
+    order: 2
+    beat_type: other
+    beat_type_label: coverage
+    action: >-
+      Halden explains how the remaining Watch and guild guards cover residents, gates and the mine while patrols are out. Arrange a report and request support through local channels. Relief has yet to arrive. The five can check access together without stripping the settlement.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/182-the-prospect-route#3
+    order: 3
+    beat_type: other
+    beat_type_label: honest appraisal
+    action: >-
+      Keep Torven's inventory from the aftermath, including the nicked spearhead, scored shield and his joke about his knees. Kaelin urges waiting. Kimmi nearly argues, feels the pull of the dressing beneath cleaned but still torn cloth and sees him favor his left arm. She listens. Preserve the exchange about Brenna being fine.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/182-the-prospect-route#4
+    order: 4
+    beat_type: other
+    beat_type_label: bounded decision
+    action: >-
+      Rest overnight and keep watch. Only if fit and equipped in the morning will the five follow the known route as far as the old prospect, then return to advise on access and protection. Turn sooner for worsening conditions or danger beyond their brief. Keep Kimmi's insistence that Kaelin rests and his answering humor.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/182-the-prospect-route#5
+    order: 5
+    beat_type: other
+    beat_type_label: chosen solitude
+    action: >-
+      Reuse the closing night passage of 180 substantially intact. Kimmi wakes to an empty blanket and finds Kaelin behind the storehouse by the cordwood. Preserve the private country of childhood, his counted breaths and her quiet return. She leaves him the solitude he chose. His readiness remains untested.
+    flexibility: required

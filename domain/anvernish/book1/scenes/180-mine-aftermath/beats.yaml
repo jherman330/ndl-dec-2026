@@ -8,51 +8,51 @@ beats:
     order: 1
     beat_type: payoff
     action: >-
-      Reunite the three rescued children with their families. Allow cheers, tearful gratitude and grief for those lost; do not invent named casualties or resolve unconfirmed fates.
+      Follow Kimmi up into daylight with Renn and all three children. Protect the barefoot boy's reunion, little fingers clinging to Renn's coat, the ragged late cheers and the woman still watching the road after the last arrival. Leave her loss unnamed.
     flexibility: required
   - id: domain/anvernish/book1/beats/180-mine-aftermath#2
     order: 2
     beat_type: reveal
     action: >-
-      While Kimmi participates in the celebration, Kaelin questions the mine leader. Incursions from the Elderwood have worsened over time, and even ordinary wildlife behaves abnormally, such as frightened deer running through occupied parts of the settlement. The locals know the forest well enough to recognize the change. Keep the cause unknown.
+      Kimmi shares in the gratitude. Across the lane Kaelin listens to the man with the tally cord. His stillness catches her attention even amid the laughter. The practical questions wait until 182.
     flexibility: required
   - id: domain/anvernish/book1/beats/180-mine-aftermath#3
     order: 3
     beat_type: recognition
     action: >-
-      Kimmi notices Kaelin's serious demeanor, leaves the celebration and joins him, shifting naturally into her command role. She checks the mine tally with local leaders, ensuring any outstanding rescue has capable hands and the entrance is guarded. Coordinate care, coverage of the damaged gate and relief for tired defenders. Let local knowledge inform her orders. She pauses to steady a frightened young soldier, then goes straight back to work.
+      Kimmi checks the tally with locals. On their advice direct capable hands toward any outstanding need, relieve tired defenders and guard access against the crawler still below. Let her steady a frightened young defender and return to work in one exchange.
     flexibility: required
   - id: domain/anvernish/book1/beats/180-mine-aftermath#4
     order: 4
     beat_type: other
-    beat_type_label: command decision
+    beat_type_label: protection and treatment
     action: >-
-      A grateful parent wants to know whether the danger has passed. Kimmi cannot promise it. Compare the direction of repeated incursions with reports from prospectors who withdrew as wildlife grew dangerous. Everyone from the prospect is accounted for. A seasoned hunter sensed something moving unseen along that approach. His unease alone proves little. Kimmi weighs the risk of sending her soldiers against leaving the route unassessed.
+      A parent wants certainty Kimmi cannot give. Settle who will keep people clear of the mine. Once urgent work is covered, Brenna finishes Renn's leg and cuts away Kimmi's ruined cloth. The three raw furrows are already drawing together at the edges. Brenna cleans and binds them with practiced familiarity. Keep their dry exchange.
     flexibility: required
   - id: domain/anvernish/book1/beats/180-mine-aftermath#5
     order: 5
     beat_type: other
     beat_type_label: recovery
     action: >-
-      Once urgent duties are covered and Brenna has dressed Kimmi's thigh, Kimmi deliberately activates the brooch in a quiet moment with the soldiers. Crawler gore and ordinary grime vanish from hair, skin and worn gear. Torn cloth stays torn and the bandaged wound remains. Brenna finally understands the whisper. Give Kaelin a chance to enjoy Kimmi's appreciation. Exact banter, meal and equipment checks are flexible.
+      Garrick tends Kaelin's shoulder with unexpected gentleness. Keep the cut above his ear and his fatigue. Over food the five can finally enjoy being together. Kimmi still has her shield and dagger. Her bent sword is below.
     flexibility: required
   - id: domain/anvernish/book1/beats/180-mine-aftermath#6
     order: 6
     beat_type: other
     beat_type_label: soldier reaction
     action: >-
-      During recovery, soldiers discuss Kaelin's unnerving proximity to lethal blows, anchored in Garrick witnessing the crawler's jaws close a hand's breadth below Kaelin's cheek. Establish that companions have seen comparable judgment before, without inventing a detailed prior encounter. Allow admiration, bewilderment or unease; preserve the reality that he was injured when fatigued. If involved, Kaelin remains understated. No new knowledge of Time mechanics or capability.
+      Through Brenna, hear Garrick place the jaws a hand's breadth below Kaelin's cheek. Torven doubts practice accounts for it all. She saw him get hooked when spent. Preserve her warning about making a song of it. None can explain the mechanism.
     flexibility: required
   - id: domain/anvernish/book1/beats/180-mine-aftermath#7
     order: 7
     beat_type: payoff
     action: >-
-      Arrange a report and request for support through local channels. Leave protection with the local Watch and guild guards. Rest overnight. At first light, if fit, the patrol will assess the approach as far as the old prospect and return with a recommendation on access and protection. Turn back sooner if risk or condition warrants. Keep the cause unknown.
+      Kaelin credits Garrick for pulling him through the grating. Keep Garrick's reply about being busy being almost dead and let the laughter include Kaelin.
     flexibility: required
   - id: domain/anvernish/book1/beats/180-mine-aftermath#8
     order: 8
     beat_type: other
-    beat_type_label: quiet closing moment
+    beat_type_label: brooch discovery
     action: >-
-      Late that night, Kimmi notices Kaelin's absence and finds him secluded in meditation after the day's magical exertion. She recognizes the familiar practice from their shared history and quietly leaves him undisturbed. Keep the moment brief and grounded in Kimmi's perspective, without explaining his internal experience or introducing a new romantic or magical milestone. End on her respecting his solitude.
+      Stay with Brenna as Kimmi deliberately uses her brooch. Gore and grime disappear from hair, skin, cloth and armor. A torn leg and intact dressing remain. The dirt on the others stays put. Brenna finally understands the whisper and the squeal. Give Kimmi's delight, Kaelin's enjoyment and the soldiers' reactions room before leaving them.
     flexibility: required

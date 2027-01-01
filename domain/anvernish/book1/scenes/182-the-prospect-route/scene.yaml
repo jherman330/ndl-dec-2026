@@ -4,6 +4,7 @@ work: domain/anvernish/book1/work
 status: draft
 origin: authored
 order: 182
+beats_id: domain/anvernish/book1/beats/182-the-prospect-route
 act_id: domain/anvernish/book1/spine/act-2
 temporal_scope: book-present
 pov: Kimmi
@@ -25,6 +26,7 @@ reader_wonder:
 reader_withhold:
 - The disturbance’s cause, Sylvan’s identity and any certainty about a predator.
 author_requirements:
+- Draw the local exchange, equipment check, debate over rest and night ending from 180-mine-aftermath/prose/prose.md. Adapt the blood-stiff clothing cue after cleaning. Keep the dressing and the residual pain.
 - Let the concern Kaelin showed for the families in 180 shape what he asks or weighs as Kimmi decides. Avoid repeating the earlier exchange. At beat development distinguish this local question of safe access from Nysera’s independent change of course in 181. Each needs only the evidence that affects the choice.
 - Introduce Halden as local guard commander. Let his knowledge of the route and recent reports establish why this particular approach needs checking. Keep the active mine separate. A brief exchange suffices without a tactical briefing, wildlife survey or rescue recap.
 - Halden accounts for available Watch and guild guards covering residents, gates and mine access despite losses and absent patrols. Arrange reporting and a request for support without assuming reinforcements have arrived.

@@ -1,0 +1,27 @@
+id: domain/anvernish/book1/beats/181-the-regional-pattern
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/181-the-regional-pattern
+status: proposed
+beats:
+  - id: domain/anvernish/book1/beats/181-the-regional-pattern#1
+    order: 1
+    beat_type: other
+    beat_type_label: ordinary explanation
+    action: >-
+      Nysera has an ordinary explanation for the irregularity at the post and every intention of resuming her usual round. Let her dry amusement at the old warning extend to the time she has already spent checking it.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/181-the-regional-pattern#2
+    order: 2
+    beat_type: other
+    beat_type_label: second judgment
+    action: >-
+      Set one comparable observation from her own travels beside what she learned at the post. A local explanation works in either place alone. Across separate territories it requires a fresh coincidence each time. She catches herself excusing the repetition.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/181-the-regional-pattern#3
+    order: 3
+    beat_type: other
+    beat_type_label: changed itinerary
+    action: >-
+      She gives up her intended next stop and turns toward the edge of the affected country to check how far the disturbance extends. Show the change in the direction she actually takes. She still doubts the old story and has a sound professional reason to go anyway.
+    flexibility: required
