@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/185-elderwood-hunt-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/185-elderwood-hunt
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/185-elderwood-hunt
+    claim: "Prescribed to observed — pacing 6 to 4, action intensity 2 to 5, character revelation 3 to 5, character development 0 to 2."
+    reason: "Close attention to each footfall stretches a single turn across a sustained physical pursuit. The precision reveals skill while the change in heading suggests only a slight adjustment."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/185-elderwood-hunt
+    claim: "Prescribed to observed — dramatic tension 9 to 8, stakes 7 to 5, emotional intensity 3 to 5."
+    reason: "The silence after the rustle carries considerable dread. The scene gives little basis for identifying who stands to lose what."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/185-elderwood-hunt
+    claim: "Prescribed to observed — worldbuilding 3 to 4, wonder and awe 2 to 4, discovery 4 to 5."
+    reason: "A vine stays still and a shape reappears farther on. Small details of the terrain make the walker’s control feel uncanny."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    severity: note

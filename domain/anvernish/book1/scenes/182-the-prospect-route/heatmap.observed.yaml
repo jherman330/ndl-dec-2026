@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/182-the-prospect-route-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/182-the-prospect-route
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: "\"Kaelin’s blanket was empty.\" A quick search follows a longer stretch of deliberation and rest."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: high
+  - dimension: action_intensity
+    value: 2
+    rationale: "\"Kimmi rose carefully.\" The short walk outside asks some effort of a wounded leg."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: high
+  - dimension: dramatic_tension
+    value: 6
+    rationale: "\"Both farms below the pits have had their fences down twice this week.\" Repeated losses press against the need for rest."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: high
+  - dimension: emotional_intensity
+    value: 6
+    rationale: "\"She almost argued.\" Impatience yields to concern that later draws her out into the night."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: high
+  - dimension: character_development
+    value: 6
+    rationale: "\"She saw the way he held his left arm and let the argument go.\" Kimmi checks an instinct and accepts a delay."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: high
+  - dimension: character_revelation
+    value: 7
+    rationale: "\"leaving him the solitude he had chosen\" shows how precisely she judges when to stop looking after him."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: high
+  - dimension: worldbuilding
+    value: 7
+    rationale: "\"The charcoal burners use it this far.\" A line in salt connects overlapping livelihoods, patrol limits and the mine."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 8
+    rationale: "\"Sitting silent. Watching the paths.\" The hunters’ account gives the unexplained exodus a disturbing new feature."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: high
+  - dimension: stakes
+    value: 7
+    rationale: "\"Which I can’t.\" The cost of keeping workers home sharpens the danger of sending them into the wood."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: high
+  - dimension: humor_and_levity
+    value: 5
+    rationale: "\"Habit.\" Torven predicts Brenna’s reply and uses it as the punch line of his inventory."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: high
+  - dimension: narrative_progression
+    value: 8
+    rationale: "\"We come back and tell you about it.\" The patrol settles on a conditional scouting mission with a clear limit."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 2
+    rationale: "\"The Elderwood was a darker dark\" lends the distant trees a hint of uncanny scale."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: medium
+  - dimension: intimacy
+    value: 8
+    rationale: "\"She had known that stillness\" turns a private memory into care expressed through a quiet retreat."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: high
+  - dimension: discovery
+    value: 7
+    rationale: "\"Every one of them’s home.\" The question shifts from finding missing workers to whether they can safely return."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    confidence: high

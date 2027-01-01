@@ -48,7 +48,7 @@ scores:
     confidence: high
   - dimension: stakes
     value: 8
-    rationale: "\"We can’t pretend we’re fresh.\" A depleted force must keep civilians clear of a surviving threat while people remain missing."
+    rationale: "\"There’s a grating down between it and us.\" A wounded patrol and a barrier of uncertain strength stand between the surviving crawler and families sheltering nearby."
     locator: domain/anvernish/book1/scenes/180-mine-aftermath
     confidence: high
   - dimension: humor_and_levity

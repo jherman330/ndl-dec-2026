@@ -1,0 +1,68 @@
+events:
+- id: plan
+  summary: Halden covers the town while Kimmi requests support.
+  basis: explicit
+  evidence:
+  - excerpt: I’ve asked for more men.
+    basis: explicit
+  - excerpt: added her own request for relief
+    basis: explicit
+- id: rest
+  summary: Kimmi recognizes Kaelin’s recovery practice and leaves him undisturbed.
+  basis: explicit
+  evidence:
+  - excerpt: leaving him the solitude he had chosen.
+    basis: explicit
+worldstate_changes:
+- id: plan
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: duty
+  key: outpost
+  fact: Conditional morning check on foot as far as the old prospect, then report back.
+  effect: change
+  duration: immediate
+  evidence:
+  - excerpt: If all five of us are fit and we’ve got the gear
+    basis: explicit
+  before: The party returned Renn and three children. A chain and local defenders guard access to the mine.
+  sources:
+  - domain/anvernish/book1/scenes/182-the-prospect-route
+  stance: fact
+  confidence: observed
+  status: draft
+enrichment:
+  character_information:
+  - id: country
+    summary: Their childhood habit lends meaning to the privacy Kimmi gives Kaelin.
+    basis: explicit
+    evidence:
+    - excerpt: hiding behind a woodpile was a private country.
+      basis: explicit
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates: []
+  proposed_canon: []
+notes: No arrival of relief or completed recovery.
+immediate_continuity: []
+new_facts: []
+character_knowledge: []
+reader_revelations: []
+unresolved: []
+conflicts: []
+reconciliations: []
+scene_id: domain/anvernish/book1/scenes/182-the-prospect-route
+work: domain/anvernish/book1/work
+type: narrative-observation
+status: draft
+freshness: current
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/182-the-prospect-route/prose/prose.md
+prose_hash: 9e8e5ca5809e83d2b779e488dfa0b036a4421f4e050d6d91899e7598d703c33d
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: false
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/181-the-regional-pattern
+id: domain/anvernish/book1/observations/182-the-prospect-route
+revision: 1

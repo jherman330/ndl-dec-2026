@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/236-author-book-181-the-regional-pattern
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/181-the-regional-pattern
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/181-the-regional-pattern
+- domain/anvernish/book1/beats/181-the-regional-pattern
+- domain/anvernish/book1/heatmaps/181-the-regional-pattern
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/181-the-regional-pattern/prose/prose.md
+- domain/anvernish/book1/observations/181-the-regional-pattern
+- domain/anvernish/book1/worldstate/181-the-regional-pattern
+- domain/anvernish/book1/heatmaps/181-the-regional-pattern-observed
+prompt: >-
+  A pressed sample and a dog of her own invention turn professional skepticism on herself.
+next_action: >-
+  Return to the company.

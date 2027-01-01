@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/233-observe-scene-180-mine-aftermath
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/180-mine-aftermath
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/180-mine-aftermath
+- domain/anvernish/book1/beats/180-mine-aftermath
+- domain/anvernish/book1/heatmaps/180-mine-aftermath
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/180-mine-aftermath/prose/prose.md
+- domain/anvernish/book1/observations/180-mine-aftermath
+- domain/anvernish/book1/worldstate/180-mine-aftermath
+prompt: >-
+  Resolve rescue. Keep healing, care and cleaning distinct.
+next_action: >-
+  Retain the provisional state and contributions without approving them.

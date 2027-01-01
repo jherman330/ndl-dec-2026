@@ -1,0 +1,59 @@
+events:
+- id: judgment
+  summary: Nysera reconsiders her different explanations.
+  basis: explicit
+  evidence:
+  - excerpt: a dog of her own invention
+    basis: explicit
+- id: ridge
+  summary: She takes the upper route.
+  basis: explicit
+  evidence:
+  - excerpt: a long way below her.
+    basis: explicit
+worldstate_changes:
+- id: route
+  subject: domain/anvernish/world/bios/nysera
+  dimension: objective
+  key: range
+  fact: Nysera has diverted to check the extent of the disturbance.
+  effect: establish
+  duration: temporary
+  evidence:
+  - excerpt: She wanted to know how far this went.
+    basis: explicit
+  sources:
+  - domain/anvernish/book1/scenes/181-the-regional-pattern
+  stance: fact
+  confidence: observed
+  status: draft
+notes: No contact with Stonehollow or identification of a cause.
+immediate_continuity: []
+new_facts: []
+character_knowledge: []
+reader_revelations: []
+unresolved: []
+conflicts: []
+reconciliations: []
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates: []
+  character_information: []
+  proposed_canon: []
+scene_id: domain/anvernish/book1/scenes/181-the-regional-pattern
+work: domain/anvernish/book1/work
+type: narrative-observation
+status: draft
+freshness: current
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/181-the-regional-pattern/prose/prose.md
+prose_hash: a74b9065b4ae1d0ca8a2956cb4587fabb6b96e607cf04692280c1af6fec8246b
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: false
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/180-mine-aftermath
+id: domain/anvernish/book1/observations/181-the-regional-pattern
+revision: 1

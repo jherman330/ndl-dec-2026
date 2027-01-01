@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/239-observe-scene-185-elderwood-hunt
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/185-elderwood-hunt
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/185-elderwood-hunt
+- domain/anvernish/book1/beats/185-elderwood-hunt
+- domain/anvernish/book1/heatmaps/185-elderwood-hunt
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/185-elderwood-hunt/prose/prose.md
+- domain/anvernish/book1/observations/185-elderwood-hunt
+- domain/anvernish/book1/worldstate/185-elderwood-hunt
+prompt: >-
+  Refresh draft dependencies only. No party knowledge.
+next_action: >-
+  Retain the provisional state and contributions without approving them.

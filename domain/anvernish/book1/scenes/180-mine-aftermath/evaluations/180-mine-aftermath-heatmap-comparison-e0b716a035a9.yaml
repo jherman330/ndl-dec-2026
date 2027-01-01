@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/evaluations/180-mine-aftermath-heatmap-comparison-e0b716a035a9
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/180-mine-aftermath
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/180-mine-aftermath-observed
+    claim: All fourteen scores and earlier discrepancies hold for prose e0b716a035a9.
+    reason: The revised time reference and leather apron leave the reunions intact. Without Torven’s inventory, the mother’s question about escape and Kimmi’s uncertainty still keep the danger close. The meal and brooch sustain the comic finish.
+    locator: domain/anvernish/book1/scenes/180-mine-aftermath
+    severity: note

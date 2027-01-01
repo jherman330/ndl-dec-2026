@@ -1,0 +1,52 @@
+input_hash: abd83b6e09e9147af9d5a484b3623799001b9191aa5585eeb0873fd0bb9ead3f
+selected:
+- source_id: domain/anvernish/world/bios/nysera
+  section_id: 4-character
+  rationale: Preserve professional skepticism and discretion.
+- source_id: domain/anvernish/world/bios/nysera
+  section_id: 6-capabilities
+  rationale: Preserve professional skepticism and discretion.
+- source_id: domain/anvernish/world/bios/nysera
+  section_id: 8-knowledge-and-belief
+  rationale: Preserve professional skepticism and discretion.
+- source_id: domain/anvernish/world/veiled-accord
+  section_id: the-old-warning
+  rationale: Separate historic responsibility from local knowledge.
+- source_id: domain/anvernish/world/veiled-accord
+  section_id: the-old-prison-watch
+  rationale: Separate historic responsibility from local knowledge.
+- source_id: domain/anvernish/world/veiled-accord
+  section_id: the-veiled-accord
+  rationale: Separate historic responsibility from local knowledge.
+- source_id: domain/anvernish/world/geography
+  section_id: 10-the-northern-frontier
+  rationale: Separate historic responsibility from local knowledge.
+projection:
+- kind: character
+  text: Nysera observes before speaking and is quietly funny in good company. She is an independent operative of the Veiled Accord. She knows enough to check an unlikely account, never enough to diagnose the hidden cause from scattered signs.
+  sources:
+  - source_id: domain/anvernish/world/bios/nysera
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/nysera
+    section_id: 6-capabilities
+  - source_id: domain/anvernish/world/bios/nysera
+    section_id: 8-knowledge-and-belief
+- kind: faction
+  text: The Accord is headquartered and trains in Timberfall. It periodically surveys a frontier region associated with an ancient imprisonment. The institution preserves history. The nameless bogeyman survives in families as a chastisement for naughty children. Keep positions, names and current conditions of the prison undisclosed.
+  sources:
+  - source_id: domain/anvernish/world/veiled-accord
+    section_id: the-old-warning
+  - source_id: domain/anvernish/world/veiled-accord
+    section_id: the-old-prison-watch
+  - source_id: domain/anvernish/world/veiled-accord
+    section_id: the-veiled-accord
+  - source_id: domain/anvernish/world/geography
+    section_id: 10-the-northern-frontier
+inventory_includes: []
+requested_sources: []
+scene_id: domain/anvernish/book1/scenes/181-the-regional-pattern
+work: domain/anvernish/book1/work
+type: context-selection
+status: draft
+freshness: current
+id: domain/anvernish/book1/scenes/181-the-regional-pattern/context/selection

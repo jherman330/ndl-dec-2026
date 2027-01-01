@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/185-elderwood-hunt-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    rationale: "\"For a long moment nothing moved.\" A single change of direction punctuates a deliberately measured advance."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: action_intensity
+    value: 5
+    rationale: "\"the next placement of weight already chosen\" describes sustained precise movement without visible exertion."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: dramatic_tension
+    value: 8
+    rationale: "\"Each step took the walker nearer\" prolongs anticipation by steadily shrinking an unseen distance."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: emotional_intensity
+    value: 5
+    rationale: "\"After it the wood held its breath.\" Dread gathers through the suppression of ordinary sounds."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: medium
+  - dimension: character_development
+    value: 2
+    rationale: "\"changed its line by a few degrees\" suggests a tactical adjustment with no clear change of purpose."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: medium
+  - dimension: character_revelation
+    value: 5
+    rationale: "\"A shoulder passed a hanging vine and left the vine still.\" Control at that scale reveals a practiced hunter."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: worldbuilding
+    value: 4
+    rationale: "\"Water ticked from a leaf to the mold below.\" The wet forest becomes legible in small details while its rules remain obscure."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 10
+    rationale: "\"No face showed.\" Both identities and even the relationship between the rustle and the quarry stay withheld through the ending."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: stakes
+    value: 5
+    rationale: "\"something small bolted\" suggests vulnerability, though the target and the price of capture remain unclear."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 0
+    rationale: "\"the wood had already gone quiet\" leaves the pursuit entirely grave."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: narrative_progression
+    value: 5
+    rationale: "\"The pace stayed even and became a closing.\" A crossing becomes a pursuit that remains unfinished."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 4
+    rationale: "\"Then the shadow was there again, farther on\" gives the movement an uncanny quality without establishing its cause."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: medium
+  - dimension: intimacy
+    value: 0
+    rationale: "\"The figure did not look back.\" Solitary tracking allows no exchange of affection."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: high
+  - dimension: discovery
+    value: 5
+    rationale: "\"The shoulders settled.\" The reader can recognize intent in the posture before learning either identity."
+    locator: domain/anvernish/book1/scenes/185-elderwood-hunt
+    confidence: medium

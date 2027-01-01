@@ -34,7 +34,7 @@ scores:
   - {"dimension":"economy","value":9,"applicability":"applicable","confidence":"high","evidence":"I did."}
   - {"dimension":"pov_discipline","value":9,"applicability":"applicable","confidence":"high","evidence":"she could pick out two voices in it"}
   - {"dimension":"figurative_language","value":9,"applicability":"applicable","confidence":"high","evidence":"Sweat had dried in white scallops"}
-  - {"dimension":"dialogue","value":9,"applicability":"applicable","confidence":"high","evidence":"Someone worse. I like to have a man behind me."}
+  - {"dimension":"dialogue","value":9,"applicability":"applicable","confidence":"high","evidence":"“Someone worse,” Torven said. “I like to have a man behind me.”"}
   - {"dimension":"tonal_control","value":9,"applicability":"applicable","confidence":"high","evidence":"drew it halfway into its mouth and let it drop"}
   - {"dimension":"mechanics","value":9,"applicability":"applicable","confidence":"high","evidence":"She held the weight until Torven had the buckle through."}
 ---

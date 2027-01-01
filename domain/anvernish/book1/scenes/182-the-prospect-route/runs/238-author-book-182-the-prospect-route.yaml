@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/238-author-book-182-the-prospect-route
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/182-the-prospect-route
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/182-the-prospect-route
+- domain/anvernish/book1/beats/182-the-prospect-route
+- domain/anvernish/book1/heatmaps/182-the-prospect-route
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/182-the-prospect-route/prose/prose.md
+- domain/anvernish/book1/observations/182-the-prospect-route
+- domain/anvernish/book1/worldstate/182-the-prospect-route
+- domain/anvernish/book1/heatmaps/182-the-prospect-route-observed
+prompt: >-
+  Give Halden the chain key and the scattered reports practical consequences. Inventory and dry joke occur here only. Preserve the private country by the woodpile.
+next_action: >-
+  Cut to the unnamed hunter.

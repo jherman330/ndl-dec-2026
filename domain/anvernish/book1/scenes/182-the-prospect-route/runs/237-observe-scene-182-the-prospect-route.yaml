@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/237-observe-scene-182-the-prospect-route
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/182-the-prospect-route
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/182-the-prospect-route
+- domain/anvernish/book1/beats/182-the-prospect-route
+- domain/anvernish/book1/heatmaps/182-the-prospect-route
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/182-the-prospect-route/prose/prose.md
+- domain/anvernish/book1/observations/182-the-prospect-route
+- domain/anvernish/book1/worldstate/182-the-prospect-route
+prompt: >-
+  No relief or readiness yet. Record conditional objective.
+next_action: >-
+  Retain the provisional state and contributions without approving them.

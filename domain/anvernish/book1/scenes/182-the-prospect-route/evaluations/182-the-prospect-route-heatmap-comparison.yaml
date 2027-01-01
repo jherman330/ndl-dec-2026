@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/182-the-prospect-route-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/182-the-prospect-route
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/182-the-prospect-route
+    claim: "Prescribed to observed — mystery and intrigue 3 to 8, worldbuilding 4 to 7, discovery 4 to 7, wonder and awe 1 to 2."
+    reason: "The salt map connects jobs and repeated damage to a single trail. Silent birds watching the paths disturb a lifelong observer’s sense of how the forest behaves."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/182-the-prospect-route
+    claim: "Prescribed to observed — character development 3 to 6, dramatic tension 4 to 6, stakes 5 to 7, narrative progression 7 to 8, humor and levity 4 to 5."
+    reason: "Workers want to return and cannot be paid to wait. Torven’s joking inventory and Kaelin’s injury help Kimmi put conditions on a mission she wants to start immediately."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/182-the-prospect-route
+    claim: "Prescribed to observed — pacing 4 to 6, action intensity 1 to 2, emotional intensity 5 to 6."
+    reason: "The empty blanket briefly renews the worry after the decision to rest. Kimmi takes her dagger out into the lane before recognizing the familiar breathing."
+    locator: domain/anvernish/book1/scenes/182-the-prospect-route
+    severity: note

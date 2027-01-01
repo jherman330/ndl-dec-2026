@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/181-the-regional-pattern-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/181-the-regional-pattern
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/181-the-regional-pattern
+    claim: "Prescribed to observed — character development 3 to 7, discovery 5 to 8, mystery and intrigue 5 to 7, narrative progression 6 to 7."
+    reason: "The tracks across untouched feed overturn a conclusion Nysera has already written down. She changes both her account and her destination to test how far the pattern extends."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/181-the-regional-pattern
+    claim: "Prescribed to observed — humor and levity 4 to 7, dramatic tension 3 to 4, emotional intensity 3 to 4, character revelation 6 to 7, intimacy 1 to 0."
+    reason: "The imagined wolf makes a joke of her own loose reasoning. She applies the guard’s standard of evidence to herself in solitude."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/181-the-regional-pattern
+    claim: "Prescribed to observed — pacing 5 to 6, action intensity 1 to 3, worldbuilding 3 to 4, wonder and awe 0 to 2."
+    reason: "The pressed sample, wet climb and distant chimney give the fieldwork a physical cost and the inquiry a wider horizon."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    severity: note

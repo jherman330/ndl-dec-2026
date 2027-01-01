@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/181-the-regional-pattern-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/181-the-regional-pattern
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: "\"She put her boot back on.\" A brief roadside pause contains a reversal that sends her up the ridge by supper."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: high
+  - dimension: action_intensity
+    value: 3
+    rationale: "\"She’d walked through it that morning.\" Considerable travel surrounds a mostly seated reckoning."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: high
+  - dimension: dramatic_tension
+    value: 4
+    rationale: "\"Had she heard a dog?\" The pressure of an account she cannot defend displaces a comfortable certainty."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 4
+    rationale: "\"considerably more exacting\" conveys a sting of embarrassment strong enough to alter her plans."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: character_development
+    value: 7
+    rationale: "\"She wanted to know how far this went.\" She abandons a settled conclusion and trades supper at the post for a wider search."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: high
+  - dimension: character_revelation
+    value: 7
+    rationale: "\"She left the grass where it was.\" The investigator preserves inconvenient evidence even after catching herself guessing."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: high
+  - dimension: worldbuilding
+    value: 4
+    rationale: "\"between the leaves\" gives a glimpse of what a field report to the Accord can contain."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 7
+    rationale: "\"Two valleys with a ridge between them.\" Separate explanations fall away and the extent of the movement becomes the driving question."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: high
+  - dimension: stakes
+    value: 3
+    rationale: "\"a long way below her\" measures the immediate price in comfort while the larger danger remains speculative."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 7
+    rationale: "\"Given another valley she could probably manage a wolf.\" Self-mockery sustains the dry humor of the opening."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: high
+  - dimension: narrative_progression
+    value: 7
+    rationale: "\"By suppertime she could see the smoke\" confirms the change of route and the expansion of the investigation."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 2
+    rationale: "\"beyond the last of the farms\" hints at a larger landscape without lingering over its scale."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: medium
+  - dimension: intimacy
+    value: 0
+    rationale: "\"a dog of her own invention\" is a private admission in a scene spent entirely alone."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: high
+  - dimension: discovery
+    value: 8
+    rationale: "\"straight through the best of the feed\" lets the reader test the grass explanation and recognize the same movement across a ridge."
+    locator: domain/anvernish/book1/scenes/181-the-regional-pattern
+    confidence: high

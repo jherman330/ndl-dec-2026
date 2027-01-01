@@ -14,11 +14,11 @@ At the storehouse the shutters were still closed. Kimmi stopped in the lane and 
 
 “It’s me. Open.”
 
-The bar scraped. The door came in a hand’s width, then wider. The woman who had let them in that morning stood with both hands on the oak, flour dust pale on her sleeves. She looked past Kimmi at the children, and the bar slipped from her fingers and struck the floor.
+The bar scraped. The door came in a hand’s width, then wider. The woman who had let them in earlier stood with both hands on the oak, flour dust pale on her sleeves. She looked past Kimmi at the children, and the bar slipped from her fingers and struck the floor.
 
 Someone inside cried out. Then the storehouse emptied into the lane.
 
-A woman in a torn apron reached the barefoot boy first. She did not speak. She took him out of Garrick’s arms so quickly the boy’s dirty feet swung, and then she sat down in the mud with him in her lap and pressed her face into his hair. He began to cry as if he had been saving it. A man with white dust in the seams of his coat caught the child from Garrick’s belt and lifted him, turning him once as if to be sure of every limb. The boy said, “Renn stayed,” and the man said, “I know, I know,” and could not seem to stop saying it.
+A woman in a torn apron reached the barefoot boy first. She did not speak. She took him out of Garrick’s arms so quickly the boy’s dirty feet swung, and then she sat down in the mud with him in her lap and pressed her face into his hair. He began to cry as if he had been saving it. A man in a leather apron caught the child from Garrick’s belt and lifted him, turning him once as if to be sure of every limb. The boy said, “Renn stayed,” and the man said, “I know, I know,” and could not seem to stop saying it.
 
 The smallest girl would not leave Renn. Brenna crouched and waited. A young woman came through the crowd with her hands already out, then stopped, afraid to pull. Brenna shifted the child into those hands. The girl made a small sound and went, still looking back until Renn lifted his chin at her.
 
@@ -106,13 +106,7 @@ Garrick had Kaelin on a bench by the door. The torn mail had been peeled back. T
 
 Garrick snorted.
 
-Torven set a dented kettle on the bench and began laying out what they had left. Kimmi’s sword was not among the gear. It lay somewhere in the mine, bent, discarded. She had the dagger. She had the shield. Torven’s spearhead was nicked. Brenna’s spear had crawler grit dried in the socket. Garrick’s shield rim was scored white where plates had scraped it.
-
-“We can fight,” Torven said. “We can’t pretend we’re fresh. Kaelin’s left arm is a passenger till morning, maybe longer. Captain’s leg will hold if she doesn’t dance on it. My knees are older than this argument. Brenna’s fine, which she’ll deny out of habit.”
-
-“I’m fine,” Brenna said from the hearth.
-
-“See?” Torven poured water into cups. “Habit.”
+Kimmi’s sword was not among the gear. It lay somewhere in the mine, bent, discarded. She had the dagger. She had the shield.
 
 Food came because the settlement insisted: barley broth, hard cheese, bread that had been baked for people who might not come home to eat it. Kimmi made her soldiers eat before she finished her own bowl. Renn slept sitting up, chin on his chest, one hand still loosely closed as if a child’s fist belonged there. The smallest girl had been carried to a back room. From time to time a parent looked in at the watch as if to make sure they had not vanished.
 

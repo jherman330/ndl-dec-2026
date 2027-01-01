@@ -1,0 +1,70 @@
+input_hash: fe5645b7cfa6fae5148dfe1a6b63220ce314ff081214709ba4b1524405cb85d7
+selected:
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 4-character
+  rationale: Individual company voices.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: 4-character
+  rationale: Individual company voices.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: 4-character
+  rationale: Individual company voices.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 4-character
+  rationale: Individual company voices.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 4-character
+  rationale: Individual company voices.
+- source_id: domain/anvernish/world/politics
+  section_id: 2-the-watch
+  rationale: Departure from Highmere
+- source_id: domain/anvernish/world/geography
+  section_id: 4-highmere
+  rationale: Departure from Highmere
+- source_id: domain/anvernish/world/stonehollow
+  section_id: woodland-prospecting
+  rationale: Define local authority and reach.
+- source_id: domain/anvernish/world/stonehollow
+  section_id: local-cast
+  rationale: Define local authority and reach.
+- source_id: domain/anvernish/world/elderwood
+  section_id: geography-and-scale
+  rationale: Define local authority and reach.
+projection:
+- kind: character
+  text: Kimmi commands. Kaelin is her oldest friend. Brenna has dry humor and veteran judgment, Garrick is practical, Torven observant.
+  sources:
+  - source_id: domain/anvernish/world/bios/brenna
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/garrick
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/torven
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 4-character
+- kind: world
+  text: Highmere is the seat of the Watch. Kimmi commands four soldiers on a mounted investigation to Stonehollow.
+  sources:
+  - source_id: domain/anvernish/world/politics
+    section_id: 2-the-watch
+  - source_id: domain/anvernish/world/geography
+    section_id: 4-highmere
+- kind: world
+  text: Rusk Halden commands local guards. The established prospect is a limited destination inside Elderwood. The party has no knowledge of the Panther.
+  sources:
+  - source_id: domain/anvernish/world/stonehollow
+    section_id: woodland-prospecting
+  - source_id: domain/anvernish/world/stonehollow
+    section_id: local-cast
+  - source_id: domain/anvernish/world/elderwood
+    section_id: geography-and-scale
+inventory_includes: []
+requested_sources: []
+scene_id: domain/anvernish/book1/scenes/182-the-prospect-route
+work: domain/anvernish/book1/work
+type: context-selection
+status: draft
+freshness: current
+id: domain/anvernish/book1/scenes/182-the-prospect-route/context/selection

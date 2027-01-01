@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/240-author-book-185-elderwood-hunt
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/185-elderwood-hunt
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/185-elderwood-hunt
+- domain/anvernish/book1/beats/185-elderwood-hunt
+- domain/anvernish/book1/heatmaps/185-elderwood-hunt
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/185-elderwood-hunt/prose/prose.md
+- domain/anvernish/book1/observations/185-elderwood-hunt
+- domain/anvernish/book1/worldstate/185-elderwood-hunt
+- domain/anvernish/book1/heatmaps/185-elderwood-hunt-observed
+prompt: >-
+  Retain the grain of the wood, the quiet and the anonymous pursuit word for word.
+next_action: >-
+  Morning in Stonehollow.

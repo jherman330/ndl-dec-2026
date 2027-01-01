@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/235-observe-scene-181-the-regional-pattern
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/181-the-regional-pattern
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/181-the-regional-pattern
+- domain/anvernish/book1/beats/181-the-regional-pattern
+- domain/anvernish/book1/heatmaps/181-the-regional-pattern
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/181-the-regional-pattern/prose/prose.md
+- domain/anvernish/book1/observations/181-the-regional-pattern
+- domain/anvernish/book1/worldstate/181-the-regional-pattern
+prompt: >-
+  Carry changed route only. No diagnosis.
+next_action: >-
+  Retain the provisional state and contributions without approving them.

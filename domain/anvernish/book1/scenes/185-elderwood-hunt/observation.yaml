@@ -2,16 +2,16 @@ id: domain/anvernish/book1/observations/185-elderwood-hunt
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/185-elderwood-hunt
-status: approved
+status: draft
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/185-elderwood-hunt/prose/prose.md
 prose_hash: dab741a1cce8d33fa521f6756986189773d73ad86e65b1710317b3bc84e095b4
 prior_state:
   authoritative: true
   initial_baseline: approved
-  complete: true
+  complete: false
   include_draft: true
-  as_of: domain/anvernish/book1/scenes/180-mine-aftermath
+  as_of: domain/anvernish/book1/scenes/182-the-prospect-route
 events:
 - id: nocturnal-passage
   summary: An unnamed figure moves through the nocturnal Elderwood with precise, silent placement. No face shows. The wood around the walker has gone quiet.
@@ -171,12 +171,12 @@ reconciliations:
   dimension: location
   key: current
   disposition: remains
-  notes: The hunt page does not move the Watch. Approved aftermath state still places them in Stonehollow overnight.
+  notes: The hunt does not move the patrol from Stonehollow.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: duty
   key: outpost
   disposition: remains
-  notes: The morning Elderwood-edge investigation remains ordered and not yet begun.
+  notes: The prospect check remains conditional.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: injury
   key: thigh
@@ -216,6 +216,6 @@ enrichment:
   new_unnamed_candidates: []
   character_information: []
   proposed_canon: []
-notes: 'Approved observation of the approved hunt page. Prior aftermath state is authoritative. The page establishes an unnamed nocturnal presence closing on an unnamed quarry. Author truth, not reader knowledge: the figure is Sylvan tracking the panther, not the Watch. Apparent menace is not recorded as a canonical character attribute. Treewalking and specific magical tracking are not inferred. Watch injuries, fatigue, equipment, and overnight Stonehollow state remain from the aftermath. Journey placement is an interlude, not a Watch milestone. No enrichment is accepted.'
+notes: Unchanged hunt. No Watch knowledge. The unidentified figure is Sylvan tracking the panther in author context only.
 freshness: current
-revision: 1
+revision: 2
