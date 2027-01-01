@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/109-the-rift-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/109-the-rift
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 9
+    rationale: "\"The opening remained.\" From here almost every paragraph introduces another irreversible-looking change."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: high
+  - dimension: action_intensity
+    value: 5
+    rationale: "\"He backed away, drawing the edges together.\" Sustained fine effort gives way to a short physical struggle."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 9
+    rationale: "\"Then something pulled against him\" makes every further moment of exposure costly."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: high
+  - dimension: emotional_intensity
+    value: 10
+    rationale: "\"heels beat a little tattoo\" in a bodily terror as consuming as his earlier delight."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: high
+  - dimension: character_development
+    value: 7
+    rationale: "Once eager to see farther, he is now \"terrified that something would hear\" and intent on escaping notice."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: medium
+  - dimension: character_revelation
+    value: 8
+    rationale: "\"for the sheer pleasure\" explains why this exacting investigator keeps moving his head like a child at play."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: high
+  - dimension: worldbuilding
+    value: 9
+    rationale: "\"a slender strand of Time\" helps stabilize Space, yet the passage survives dismantling the apparatus of Power."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 10
+    rationale: "\"Something on the other side.\" Each answer about the distant place opens a more urgent question about its inhabitants."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: high
+  - dimension: stakes
+    value: 10
+    rationale: "\"the rest of the hand reached through\" puts Aldemar within immediate reach of a threat amid evidence of mass death."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: high
+  - dimension: humor_and_levity
+    value: 4
+    rationale: "\"For the third time\" makes the soup mishap a running joke confined to the opening."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: high
+  - dimension: narrative_progression
+    value: 10
+    rationale: "\"He could see his page blowing down the steps.\" A theoretical inquiry has created a two-way passage beyond his control."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 10
+    rationale: "\"There were windows in the mountains.\" An entire landscape changes scale in a sentence, followed by a hand that hardly seems to end."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: high
+  - dimension: intimacy
+    value: 0
+    rationale: "\"Something on the other side\" brings only dread into a solitary study."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: high
+  - dimension: discovery
+    value: 10
+    rationale: "\"A third peak came into view\" lets the reader test depth with Aldemar before discovering ruins, bodies and a way through."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    confidence: high

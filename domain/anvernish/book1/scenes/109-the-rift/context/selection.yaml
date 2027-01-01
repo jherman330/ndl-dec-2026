@@ -1,0 +1,42 @@
+input_hash: e5374bb641e1e65f7166d82f42c0768997e28d3c5afb757083f7939820a543d4
+selected:
+- source_id: domain/anvernish/world/bios/aldemar
+  section_id: 4-character
+  rationale: Experimenter at full mastery
+- source_id: domain/anvernish/world/bios/aldemar
+  section_id: 6-capabilities
+  rationale: Experimenter at full mastery
+- source_id: domain/anvernish/world/world
+  section_id: 3-cosmology
+  rationale: Separate author truth from the limited view.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 9-multidimensional-weaving
+  rationale: Separate author truth from the limited view.
+- source_id: domain/anvernish/world/bios/monsters/nhaleth
+  section_id: 1-identity
+  rationale: Separate author truth from the limited view.
+projection:
+- kind: character
+  text: Aldemar delights in discovery and can coordinate several dimensions even under great strain.
+  sources:
+  - source_id: domain/anvernish/world/bios/aldemar
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/aldemar
+    section_id: 6-capabilities
+- kind: world
+  text: A breach permits a manifestation of the primordial, not its whole passage. Keep its identity, nature and consequences off the page.
+  sources:
+  - source_id: domain/anvernish/world/world
+    section_id: 3-cosmology
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 9-multidimensional-weaving
+  - source_id: domain/anvernish/world/bios/monsters/nhaleth
+    section_id: 1-identity
+inventory_includes: []
+requested_sources: []
+scene_id: domain/anvernish/book1/scenes/109-the-rift
+work: domain/anvernish/book1/work
+type: context-selection
+status: draft
+freshness: current
+id: domain/anvernish/book1/scenes/109-the-rift/context/selection

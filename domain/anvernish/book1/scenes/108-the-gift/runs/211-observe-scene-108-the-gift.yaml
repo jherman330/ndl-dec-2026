@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/211-observe-scene-108-the-gift
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/108-the-gift
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/108-the-gift
+- domain/anvernish/book1/beats/108-the-gift
+- domain/anvernish/book1/heatmaps/108-the-gift
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/108-the-gift/prose/prose.md
+- domain/anvernish/book1/observations/108-the-gift
+- domain/anvernish/book1/worldstate/108-the-gift
+prompt: >-
+  Provisional scissors memory. Brooch worn. No function disclosed.
+next_action: >-
+  Retain the provisional state and contributions without approving them.

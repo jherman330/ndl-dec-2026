@@ -1,0 +1,65 @@
+events:
+- id: gift
+  summary: Kaelin gives Kimmi a brooch. She jumps into his arms after a whisper.
+  basis: explicit
+  evidence:
+  - excerpt: A brooch.
+    basis: explicit
+  - excerpt: jumped into his arms.
+    basis: explicit
+worldstate_changes:
+- id: pin
+  subject: domain/anvernish/world/bios/kimmi
+  dimension: possessions
+  key: brooch
+  fact: Kimmi wears the brooch pinned through her shirt.
+  effect: establish
+  duration: enduring
+  evidence:
+  - excerpt: She settled the point very carefully into the clasp
+    basis: explicit
+  sources:
+  - domain/anvernish/book1/scenes/108-the-gift
+  stance: fact
+  confidence: observed
+  status: draft
+enrichment:
+  character_information:
+  - id: scissors
+    summary: Brenna remembers her daughter receiving scissors.
+    basis: explicit
+    evidence:
+    - excerpt: a pair of scissors of her very own.
+      basis: explicit
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates: []
+  proposed_canon: []
+unresolved:
+- id: whisper
+  question: What did Kaelin tell her?
+  evidence:
+  - excerpt: Whatever he told her took some little while.
+    basis: explicit
+immediate_continuity: []
+new_facts: []
+character_knowledge: []
+reader_revelations: []
+conflicts: []
+reconciliations: []
+scene_id: domain/anvernish/book1/scenes/108-the-gift
+work: domain/anvernish/book1/work
+type: narrative-observation
+status: draft
+freshness: current
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/108-the-gift/prose/prose.md
+prose_hash: 16f19e27f3d2f0f8065efac40244229e75917a9020e390f2aa0d8f7b433dbf9b
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: false
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/107-the-training-grounds
+id: domain/anvernish/book1/observations/108-the-gift
+revision: 1

@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/108-the-gift-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/108-the-gift
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: "\"Whatever he told her took some little while.\" A measured wait gives way to a sudden leap and a quick backward glance in memory."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: high
+  - dimension: action_intensity
+    value: 3
+    rationale: "\"he had to take a couple of steps\" to absorb one exuberant jump."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: high
+  - dimension: dramatic_tension
+    value: 2
+    rationale: "\"some small chance of keeping the noise in\" supplies a playful instant of suspense."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 9
+    rationale: "\"Then she let out a squeal\" releases a joy so infectious it carries Brenna back to her daughter."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: high
+  - dimension: character_development
+    value: 2
+    rationale: "\"a hundred times\" establishes the embrace as familiar. Brenna gains a fresh association."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: character_revelation
+    value: 8
+    rationale: "\"the open pin safely away from his back\" reveals care even at the height of abandon."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: high
+  - dimension: worldbuilding
+    value: 2
+    rationale: "\"the argument at the bucket\" offers a small glimpse of informal authority in the yard."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: mystery_and_intrigue
+    value: 6
+    rationale: "\"Whatever he told her\" keeps the reason for the biggest reaction out of earshot through the close."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: high
+  - dimension: stakes
+    value: 1
+    rationale: "\"the open pin\" poses a fleeting risk already in hand."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 7
+    rationale: "\"then drank the water\" sets a mischievous tone sustained by the stray glove."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: high
+  - dimension: narrative_progression
+    value: 5
+    rationale: "\"her fingers went back to make sure.\" The gift has changed hands and already matters to its wearer."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 1
+    rationale: "\"the glint of the pin\" gives the brooch a flash of beauty with little sense of scale."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium
+  - dimension: intimacy
+    value: 10
+    rationale: "\"one arm tight around his neck\" anchors a moment of closeness that also brings a mother’s memory into the embrace."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: high
+  - dimension: discovery
+    value: 6
+    rationale: "\"a pair of scissors of her very own\" gives the reader Brenna’s way of recognizing the joy before the squeal."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    confidence: medium

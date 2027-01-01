@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/109-the-rift-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/109-the-rift
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/109-the-rift
+    claim: "Prescribed to observed — character development 2 to 7, emotional intensity 8 to 10, character revelation 6 to 8, humor and levity 0 to 4."
+    reason: "The soup mishap makes Aldemar’s absorption funny. His delight in looking gives way to an urgent wish to escape notice. The shift governs his next actions, though its duration remains open."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/109-the-rift
+    claim: "Prescribed to observed — pacing 6 to 9, action intensity 2 to 5, stakes 8 to 10, narrative progression 6 to 10."
+    reason: "The page goes out and a hand comes in. Resistance to closure makes the breach a struggle with an immediate threat to life, a decisive turn within the historical thread."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/109-the-rift
+    claim: "Prescribed to observed — worldbuilding 7 to 9, discovery 9 to 10."
+    reason: "Parallax, windows and the traveling sheet let the reader establish depth, habitation and physical passage in quick succession."
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    severity: note

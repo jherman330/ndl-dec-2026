@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/108-the-gift-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/108-the-gift
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/108-the-gift
+    claim: "Prescribed to observed — discovery 3 to 6, intimacy 8 to 10, emotional intensity 7 to 9, character revelation 7 to 8, character development 0 to 2."
+    reason: "Brenna recognizes the raised shoulders from her daughter’s delight in owning scissors. That discovery extends the intimacy to a second relationship while both bonds remain familiar."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/108-the-gift
+    claim: "Prescribed to observed — pacing 4 to 6, action intensity 2 to 3, dramatic tension 0 to 2, mystery and intrigue 5 to 6, narrative progression 3 to 5."
+    reason: "The unheard explanation briefly delays the leap. The quick return to the clasp confirms the brooch’s importance while the words remain private."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/108-the-gift
+    claim: "Prescribed to observed — worldbuilding 1 to 2, humor and levity 6 to 7, stakes 0 to 1, wonder and awe 0 to 1."
+    reason: "The mock hearing over water hints at the yard’s customs. The bright pin supplies a tiny practical hazard that Kimmi handles mid-embrace."
+    locator: domain/anvernish/book1/scenes/108-the-gift
+    severity: note
