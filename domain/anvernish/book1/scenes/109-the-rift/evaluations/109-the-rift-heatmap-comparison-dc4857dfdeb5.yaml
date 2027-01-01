@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/evaluations/109-the-rift-heatmap-comparison-dc4857dfdeb5
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/109-the-rift
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/109-the-rift-observed
+    claim: All fourteen observed scores and earlier discrepancies hold for prose dc4857dfdeb5.
+    reason: Both the twist and the release now name Distance. The worldbuilding rationale reflects that correction. The opening still survives the dismantled working, preserving the same discovery and threat.
+    locator: domain/anvernish/book1/scenes/109-the-rift
+    severity: note

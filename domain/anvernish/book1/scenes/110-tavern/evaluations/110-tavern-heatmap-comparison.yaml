@@ -1,0 +1,27 @@
+id: domain/anvernish/book1/evaluations/110-tavern-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/110-tavern
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/110-tavern
+    claim: "Prescribed to observed — intimacy 4 to 8, emotional intensity 5 to 7, character development 2 to 4."
+    reason: "The bartender takes on the morning visit Brenna must miss. The departing watch can count on the people staying behind, even as the order changes their plans."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/110-tavern
+    claim: "Prescribed to observed — pacing 5 to 8, action intensity 2 to 4, dramatic tension 5 to 7, stakes 5 to 8, narrative progression 7 to 9."
+    reason: "A stumbling rider, abandoned dice and a strap that parts under a tug compress the shift from celebration to a risky departure. The exact danger remains unknown."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/110-tavern
+    claim: "Prescribed to observed — mystery and intrigue 5 to 8, discovery 5 to 7, character revelation 9 to 8."
+    reason: "Kimmi tests the age and source of the reports. Three explicit selections for four places make the empty chair a second puzzle."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/110-tavern
+    claim: "Prescribed to observed — worldbuilding 6 to 7, wonder and awe 2 to 3."
+    reason: "The silent Varkesh gives a practical lesson in what the watch faces. The loaded bench briefly draws attention to Kimmi’s strength."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    severity: note

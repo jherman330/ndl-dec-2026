@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/110-tavern-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/110-tavern
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 8
+    rationale: "\"The door opened\" breaks a long run of stories. Questions, orders and departure follow in quick succession."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+  - dimension: action_intensity
+    value: 4
+    rationale: "\"She steadied him by the elbow\" amid short bursts of lifting and readying equipment."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+  - dimension: dramatic_tension
+    value: 7
+    rationale: "\"No one had asked for the song to stop.\" Uncertain reports suddenly hold the entire room silent."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+  - dimension: emotional_intensity
+    value: 7
+    rationale: "\"Brenna bit through her thread\" cuts short a mother’s pride with the abruptness of a summons."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+  - dimension: character_development
+    value: 4
+    rationale: "\"We leave as soon as we’re mounted.\" Plans change immediately while loyalties hold firm."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: medium
+  - dimension: character_revelation
+    value: 8
+    rationale: "\"Did he see any of this himself?\" The woman who deflected praise with jokes tests a report’s reliability under pressure."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+  - dimension: worldbuilding
+    value: 7
+    rationale: "\"The Varkesh in the water hadn’t made a sound.\" The veterans’ banter teaches how easily their quarry can hide."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 8
+    rationale: "\"a boar on the same track as the deer\" deepens a puzzle already several days old."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+  - dimension: stakes
+    value: 8
+    rationale: "\"the lower one came away in her hand.\" Equipment failure on the eve of a risky ride makes danger tangible alongside the lost family morning."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 8
+    rationale: "\"Nothing of mine.\" The withheld punch line sets up a whole run of jokes at the big man’s expense."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+  - dimension: narrative_progression
+    value: 9
+    rationale: "\"Get to Stonehollow.\" A fresh assignment ends the homecoming and sends the company out immediately."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 3
+    rationale: "\"Kimmi set him down.\" Lifting a bench with its occupant earns a flicker of astonishment inside a joke."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: medium
+  - dimension: intimacy
+    value: 8
+    rationale: "\"I’ll see your girl in the morning\" turns the barkeep’s familiarity into practical care as Brenna leaves."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high
+  - dimension: discovery
+    value: 7
+    rationale: "\"one on its corner against the other\" reveals how abruptly the room has changed, while the empty chair suggests someone moved ahead."
+    locator: domain/anvernish/book1/scenes/110-tavern
+    confidence: high

@@ -1,10 +1,10 @@
-Kimmi held the tavern door while Brenna and the two from the dice came out. The last was still buckling his sword belt. Behind him a bench scraped and somebody called for another round, and then the latch fell and Kimmi could hear the thin stream of water running into the trough.
+Kimmi held the tavern door while Brenna and the two from the dice came out. Torven was still buckling his sword belt. Behind him a bench scraped and somebody called for another round, and then the latch fell and Kimmi could hear the thin stream of water running into the trough.
 
-The man with the unbuckled belt looked back. “Who else are we taking?”
+Torven looked back. “Who else are we taking?”
 
 “Come on,” she said, and led him down the steps.
 
-The fair-haired soldier from the tavern stood at the hitch rail, drawing a girth snug. He put his shoulder against the mare’s flank until she quit holding her breath, then took up the slack.
+Kaelin stood at the hitch rail, drawing a girth snug. He put his shoulder against the mare’s flank until she quit holding her breath, then took up the slack.
 
 “Took you long enough.”
 
@@ -16,11 +16,11 @@ She laughed. Five horses stood along the rail, hers at the near end with the rei
 
 “Traitor,” she told her, and took out the heel of bread she’d found.
 
-The soldiers went to their horses. Brenna put a boot up on the trough to lace it tighter. One of the men had come out with his shield slung over his shoulder; when he swung it down to lash it to the saddle, the horse shied, and Kimmi caught the shield by its rim. She held it out flat and still. The horse blew warm into the hollow of it.
+The soldiers went to their horses. Brenna put a boot up on the trough to lace it tighter. Torven had come out with his shield slung over his shoulder; when he swung it down to lash it to the saddle, the horse shied, and Kimmi caught the shield by its rim. She held it out flat and still. The horse blew warm into the hollow of it.
 
 “Now he knows it’s wood,” she said. “Let him smell your hand.”
 
-She held the weight until the man had the buckle through. At the far end of the rail stood the messenger’s horse, bare-backed now. Sweat had dried in white scallops where the saddle had been. The animal nosed at a wisp of hay, drew it halfway into its mouth and let it drop.
+She held the weight until Torven had the buckle through. At the far end of the rail stood the messenger’s horse, bare-backed now. Sweat had dried in white scallops where the saddle had been. The animal nosed at a wisp of hay, drew it halfway into its mouth and let it drop.
 
 “Kaelin,” Kimmi said. “Did he say how old the word was?”
 
@@ -38,7 +38,7 @@ Kaelin ran a hand down his mare’s neck. “I’ll take the other side of the r
 
 “Good.” She broke the bread and held a piece out to him. He took the smaller one from her other hand. Neither of them looked down.
 
-The man who’d asked about the fourth had got his belt fastened at last. With one foot in the stirrup he glanced from Kaelin to Kimmi, then back at the shut door.
+Torven had got his belt fastened at last. With one foot in the stirrup he glanced from Kaelin to Kimmi, then back at the shut door.
 
 “Nobody else coming, then?”
 
@@ -46,10 +46,10 @@ The man who’d asked about the fourth had got his belt fastened at last. With o
 
 “Someone worse. I like to have a man behind me.”
 
-“You can have me there,” said the woman, pulling herself into the saddle. “But if you drop that shield again, I’m riding over it.”
+“You can have me there,” said Brenna, pulling herself into the saddle. “But if you drop that shield again, I’m riding over it.”
 
 Kimmi gave the lash a last tug on her way past. It held. She untied her gray and swung up, finishing the bread as she settled into the saddle. Across the lane a little shutter came to. The light stayed in the cracks.
 
 “Close enough to hear me,” she said to the three.
 
-The woman gathered her reins. The men turned their horses. Kaelin brought his mare level with the gray, leaving Kimmi room to turn without looking back to see if she needed it. She turned, and he came with her. At the mouth of the yard they drew up shoulder to shoulder, their horses facing the dark.
+Brenna gathered her reins. Garrick waited for Torven to get his other foot in the stirrup, and the two turned their horses together. Kaelin brought his mare level with the gray, leaving Kimmi room to turn without looking back to see if she needed it. She turned, and he came with her. At the mouth of the yard they drew up shoulder to shoulder, their horses facing the dark.

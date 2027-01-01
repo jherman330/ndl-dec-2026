@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/120-outside-tavern-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/120-outside-tavern
+    claim: "Prescribed to observed — intimacy 6 to 9, humor and levity 3 to 6, discovery 5 to 6, mystery and intrigue 6 to 5."
+    reason: "The fourth rider appears quickly. Two rounds of teasing frame a wordless division of bread and a coordinated turn that make the partnership the strongest impression."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/120-outside-tavern
+    claim: "Prescribed to observed — dramatic tension 4 to 5, emotional intensity 3 to 5, character development 1 to 3."
+    reason: "The horse dropping its hay brings back the rider’s difficulty speaking. Kimmi and Kaelin turn shared unease into an agreement to cover both sides of the road."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/120-outside-tavern
+    claim: "Prescribed to observed — action intensity 2 to 4, worldbuilding 3 to 4, wonder and awe 0 to 1."
+    reason: "Catching and steadying the shield gives the preparations physical weight and shows how the watch handles horses. The final darkness adds a trace of scale."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    severity: note

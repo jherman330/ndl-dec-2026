@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/216-author-book-110-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/110-tavern
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/110-tavern
+- domain/anvernish/book1/beats/110-tavern
+- domain/anvernish/book1/heatmaps/110-tavern
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/110-tavern/prose/prose.md
+- domain/anvernish/book1/observations/110-tavern
+- domain/anvernish/book1/worldstate/110-tavern
+- domain/anvernish/book1/heatmaps/110-tavern-observed
+prompt: >-
+  Preserve the moon and the tailor exchange. Rain, elapsed day, named friends and tipping the unloaded end are the selective changes. Reader uncertainty about the rider taking the chair is a copyedit question.
+next_action: >-
+  Follow the bread outside.

@@ -38,7 +38,7 @@ scores:
     confidence: high
   - dimension: worldbuilding
     value: 9
-    rationale: "\"a slender strand of Time\" helps stabilize Space, yet the passage survives dismantling the apparatus of Power."
+    rationale: "With \"a slender strand of Time\" Aldemar anticipates the leap of the Distance threads. The passage survives removal of all three kinds of thread."
     locator: domain/anvernish/book1/scenes/109-the-rift
     confidence: high
   - dimension: mystery_and_intrigue

@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/214-author-book-109-the-rift
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/109-the-rift
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/109-the-rift
+- domain/anvernish/book1/beats/109-the-rift
+- domain/anvernish/book1/heatmaps/109-the-rift
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/109-the-rift/prose/prose.md
+- domain/anvernish/book1/observations/109-the-rift
+- domain/anvernish/book1/worldstate/109-the-rift
+- domain/anvernish/book1/heatmaps/109-the-rift-observed
+prompt: >-
+  The third peak and drifting page prove depth and passage. Corrected Space to Distance after review. Retain the soup and interrupted discovery.
+next_action: >-
+  Return directly to the tavern.

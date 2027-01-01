@@ -6,7 +6,7 @@ This time he caught himself at it before he spoiled another page. He wiped the n
 
 It had acquired a twist.
 
-He went around the desk to look at it from the other side. From here the twist was very nearly impossible to see. One thread of Space lay along the length of another for the width of a thumbnail before they parted company again, each going on its way to a different corner of the figure. Somewhere along that little stretch they had exchanged places.
+He went around the desk to look at it from the other side. From here the twist was very nearly impossible to see. One thread of Distance lay along the length of another for the width of a thumbnail before they parted company again, each going on its way to a different corner of the figure. Somewhere along that little stretch they had exchanged places.
 
 And if he hadn't got up to move the soup he might have spent another six months trying to discover why all he could ever see through the middle of the thing was the wall of his study.
 
@@ -56,7 +56,7 @@ Aldemar drew back so sharply he struck the chair behind him. A corner of the upp
 
 He let go of Time.
 
-The two threads of Space came apart cleanly at his bidding. Working back from the last crossing to the first, he undid the intricate stays of Power. The paper slipped the rest of the way through as he freed the final strand.
+The two threads of Distance came apart cleanly at his bidding. Working back from the last crossing to the first, he undid the intricate stays of Power. The paper slipped the rest of the way through as he freed the final strand.
 
 The opening remained.
 

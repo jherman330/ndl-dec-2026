@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/120-outside-tavern-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/120-outside-tavern
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: "\"the latch fell\" begins a brisk transition through the hitching up, a pause over the report and the final turn."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+  - dimension: action_intensity
+    value: 4
+    rationale: "\"the horse shied\" prompts a quick catch amid sustained, easy physical work."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+  - dimension: dramatic_tension
+    value: 5
+    rationale: "\"Already old when the relay took it.\" Uncertainty grows as the exhausted horse gives the delay a visible cost."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+  - dimension: emotional_intensity
+    value: 5
+    rationale: "\"She remembered him stopping\" brings unease back through the laughter outside the closed door."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: medium
+  - dimension: character_development
+    value: 3
+    rationale: "\"I’ll take the other side of the road.\" A shared concern becomes a new practical commitment."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: medium
+  - dimension: character_revelation
+    value: 8
+    rationale: "\"He took the smaller one from her other hand.\" Quiet consideration shows beneath Kaelin’s teasing."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+  - dimension: worldbuilding
+    value: 4
+    rationale: "\"Let him smell your hand.\" A working detail grounds how these riders manage nervous horses."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 5
+    rationale: "\"Who else are we taking?\" The answer waits just outside, while the state of Stonehollow remains open."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+  - dimension: stakes
+    value: 5
+    rationale: "\"drew it halfway into its mouth and let it drop\" shows the toll of travel and suggests what delay could cost."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 6
+    rationale: "\"Someone worse.\" Torven’s reversal gives the second of two lively exchanges a sharp punch line."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+  - dimension: narrative_progression
+    value: 6
+    rationale: "\"the two turned their horses together.\" The assembled riders have a plan to collect fresher accounts on both sides of the road."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 1
+    rationale: "\"their horses facing the dark\" lends a faint sense of the unknown to a familiar yard."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: medium
+  - dimension: intimacy
+    value: 9
+    rationale: "\"Neither of them looked down.\" Unspoken coordination governs everything from sharing food to turning together."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high
+  - dimension: discovery
+    value: 6
+    rationale: "\"I was listening for that too\" confirms the pair independently noticed the same weakness in the report."
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    confidence: high

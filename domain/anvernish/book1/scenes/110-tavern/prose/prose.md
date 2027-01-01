@@ -1,6 +1,6 @@
 “If you’re going to kiss me,” Kimmi said, “let me put the shield down.”
 
-The man in the doorway kissed her square on the shield boss and got a mouthful of ditch water for his trouble. She caught him by the back of his coat as he spluttered, and the two of them came through the door together to a roar that shook dust out of the rafters.
+The man in the doorway kissed her square on the shield boss and got a mouthful of rainwater for his trouble. She caught him by the back of his coat as he spluttered, and the two of them came through the door together to a roar that shook dust out of the rafters.
 
 The bartender had six cups on the board before they got their cloaks off. He set a seventh a little apart and shouted, “That one’s for whoever brought my good knife home.”
 
@@ -8,13 +8,13 @@ The bartender had six cups on the board before they got their cloaks off. He set
 
 “In whose belly?”
 
-She laughed and ducked a wet cloak somebody had flung at a peg. The tavern smelt of onions browning in fat, and of wool that had been drying by the same fire since the lamps were lit. Her short black hair was stiff where the mud had dried in it. She raked a hand through it and left a sprinkling of grit on the board.
+She laughed and ducked a wet cloak somebody had flung at a peg. The tavern smelt of onions browning in fat, and of wool that had been drying by the same fire since the lamps were lit. She raked a hand through her short black hair and left a sprinkling of rain on the board.
 
-By the hearth her commander sat with his bad leg stretched toward the fire and two letters open on his knee. Somebody offered him a cup. He took it without lifting his eyes from the page, and shifted his boot just enough that nobody would trip over it. Against the wall, a fair-haired soldier sat with his head down over a drink. He’d gone ahead from the gate to turn in the patrol tally and still had the pale ditch clay drying in the seams of his boots. He’d found the one chair in the place that didn’t rock.
+By the hearth her commander sat with his bad leg stretched toward the fire and two letters open on his knee. Somebody offered him a cup. He took it without lifting his eyes from the page, and shifted his boot just enough that nobody would trip over it. Against the wall, Kaelin sat with his head down over a drink. They’d been back a day and he still had the pale ditch clay drying in the seams of his boots. He’d found the one chair in the place that didn’t rock.
 
 “I had the big one,” said the man who’d kissed her shield.
 
-“You had the ditch,” said a woman unpicking a torn seam in her glove. “The big one was deciding whether to come in after you.”
+“You had the ditch,” said Brenna, unpicking a torn seam in her glove. “The big one was deciding whether to come in after you.”
 
 “I heard it call from the far bank.”
 
@@ -44,11 +44,11 @@ Kimmi took a swallow. “I got hold of your belt and pulled.”
 
 “Nothing of mine.”
 
-Somebody started a song about the moon coming out over the ditch. It had one verse and a great deal of moon in it. The big man joined in louder than anybody, slapping time on his thigh until the woman with the glove told him to mind her needle. He moved his elbow. The needle rolled straight off the bench and down between it and the wall.
+Somebody started a song about the moon coming out over the ditch. It had one verse and a great deal of moon in it. The big man joined in louder than anybody, slapping time on his thigh until Brenna told him to mind her needle. He moved his elbow. The needle rolled straight off the bench and down between it and the wall.
 
 “Lift your feet,” said Kimmi.
 
-He did. She hooked one hand under the end of the bench and raised it with him still on it. His cup tipped toward his lap. The woman plucked her needle out of the dust.
+He did, hitching himself along to the far end. Kimmi hooked a hand under the empty end of the bench and tipped it up. His cup tipped toward his lap. Brenna plucked her needle out of the dust.
 
 “Down again, if you please,” he said. “I’ve only the one pair of breeches left.”
 
@@ -58,7 +58,7 @@ He considered her over the rim of his cup. “Captain, are you sure you’re not
 
 “Are you? I had a better look than most, and I still couldn’t say.”
 
-He folded over his cup. The man who’d kissed the shield slapped the board until the bartender made him stop, and the woman with the needle laughed so hard she had to sit and thread it again. When she got the thread through, she held it up to show Kimmi.
+He folded over his cup. The man who’d kissed the shield slapped the board until the bartender made him stop, and Brenna laughed so hard she had to sit and thread it again. When she got the thread through, she held it up to show Kimmi.
 
 “My girl can do that without looking now,” she said. “She starts at the tailor’s tomorrow. You’ll come by and see her?”
 
@@ -66,7 +66,7 @@ He folded over his cup. The man who’d kissed the shield slapped the board unti
 
 “You’d have to pay her extra for that.”
 
-At the table against the wall, the fair-haired soldier raised his cup. Without looking down he turned the nick in the rim away from his lip, as he did every time.
+At the table against the wall, Kaelin raised his cup. Without looking down he turned the nick in the rim away from his lip, as he did every time.
 
 The door opened in the middle of the second rendering of the moon song. A young man in a riding coat stood there with one spur gone. He had a folded dispatch inside his coat and was trying to get at it with fingers that wouldn’t close. The bartender reached for another cup. Kimmi set hers down. Across the room a chair leg scraped once.
 
@@ -94,7 +94,7 @@ Her commander folded the dispatch along its old crease. “Get to Stonehollow. L
 
 “You,” Kimmi said to Brenna. “And you two at the dice.” One had already reached down for his sword belt. The other stood with a heel on each of his cloak tails. “A sound shield apiece. Fill every skin you can carry. We leave as soon as we’re mounted.”
 
-The woman bit through her thread and drew the glove on.
+Brenna bit through her thread and drew the glove on.
 
 “I’ll see your girl in the morning,” the bartender told her. He was already cutting a loaf into quarters.
 

@@ -1,356 +1,349 @@
+character_knowledge:
+- basis: explicit
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi knows the relay report from Stonehollow and the mining outpost that deer had been standing in the mine yards at first light, that a hunter had seen a boar on the same track as the deer, that the night watch heard animals in the lower wood, and that the miners had asked for extra watch on the ore road. The rider did not see these things himself, and the word was already a few days old.
+  evidence:
+  - basis: explicit
+    excerpt: What did you see?
+  - basis: explicit
+    excerpt: deer had been standing in the mine yards at first light, not grazing.
+  - basis: explicit
+    excerpt: Did he see any of this himself?
+  - basis: explicit
+    excerpt: the word was already a few days old when he took it.
+  id: kimmi-knows-dispatch
+  stance: knowledge
+- basis: explicit
+  character: domain/anvernish/world/bios/kimmi
+  claim: Kimmi remembers the ditch fight, including the silent Varkesh in the water and the call from the far bank.
+  evidence:
+  - basis: explicit
+    excerpt: Kimmi remembered the call from across the ditch
+  id: kimmi-remembers-varkesh
+  stance: knowledge
+conflicts: []
+enrichment:
+  character_information:
+  - basis: inferred
+    evidence:
+    - basis: explicit
+      excerpt: By the hearth her commander sat with his bad leg stretched toward the fire
+    id: aldric-venn-commander
+    summary: Kimmi’s commander is Aldric Venn. He has a bad leg. The page does not name him.
+  - basis: explicit
+    evidence:
+    - basis: explicit
+      excerpt: “You,” Kimmi said to Brenna.
+    id: brenna-glove
+    summary: The woman with the glove is Brenna. Brenna is named during the patrol story.
+  - basis: inferred
+    evidence:
+    - basis: inferred
+      excerpt: “And you two at the dice.”
+    id: garrick-and-torven-dice
+    summary: The two men at the dice are Garrick and Torven. The page does not distinguish which man occupied which place at the table.
+  - basis: inferred
+    evidence:
+    - basis: inferred
+      excerpt: Against the wall, Kaelin sat with his head down over a drink.
+    id: kaelin-tavern-fair-haired
+    summary: The fair-haired soldier seated against the wall is Kaelin. He is not Garrick. Both men have fair hair. Kaelin is named.
+  new_named:
+  - basis: inferred
+    evidence:
+    - basis: inferred
+      excerpt: By the hearth her commander sat with his bad leg stretched toward the fire
+    - basis: inferred
+      excerpt: “Here,” said the officer by the hearth.
+    id: aldric-venn-named
+    name: Aldric Venn
+    summary: Kimmi’s commander, the officer by the hearth, is Commander Aldric Venn. The page does not name him.
+  - basis: explicit
+    evidence:
+    - basis: explicit
+      excerpt: “You,” Kimmi said to Brenna.
+    id: brenna-named
+    name: Brenna
+    summary: Kimmi names Brenna, the woman with the glove. She is one of the three Kimmi selects.
+  - basis: inferred
+    evidence:
+    - basis: inferred
+      excerpt: “And you two at the dice.”
+    id: garrick-named
+    name: Garrick
+    summary: Garrick is one of the two men at the dice whom Kimmi selects. The page does not name him or assign him a place at the table. He is the same Garrick who caught Kimmi’s belt in ordinary life.
+  - basis: inferred
+    evidence:
+    - basis: inferred
+      excerpt: “And you two at the dice.”
+    id: torven-named
+    name: Torven
+    summary: Torven is one of the two men at the dice whom Kimmi selects. The page does not name him or assign him a place at the table.
+  new_unnamed_candidates:
+  - basis: explicit
+    evidence:
+    - basis: explicit
+      excerpt: That one’s for whoever brought my good knife home.
+    id: bartender-unnamed
+    summary: The tavern bartender is a familiar unnamed presence and asks after his good knife.
+  proposed_canon:
+  - basis: inferred
+    evidence:
+    - basis: inferred
+      excerpt: the two of them came through the door together to a roar that shook dust out of the rafters.
+    id: watch-tavern-gathering
+    proposed_destination: domain/anvernish/world/geography
+    summary: The watch gathers at this tavern after coming in. The page does not say Kimmi owns it.
+  undeclared_established: []
+events:
+- basis: explicit
+  evidence:
+  - basis: explicit
+    excerpt: The man in the doorway kissed her square on the shield boss
+  - basis: explicit
+    excerpt: the two of them came through the door together
+  id: tavern-arrival
+  summary: Kimmi and a watchman come through the tavern door together after he kisses her shield boss.
+- basis: explicit
+  evidence:
+  - basis: explicit
+    excerpt: The Varkesh in the water hadn’t made a sound.
+  - basis: explicit
+    excerpt: a dry clucking sound that might have come from a bird settling to roost
+  id: ditch-fight-recounted
+  summary: Soldiers recount a ditch fight with Varkesh. Kimmi remembers a dry clucking call and a silent Varkesh in the water.
+- basis: explicit
+  evidence:
+  - basis: explicit
+    excerpt: I got hold of your belt and pulled.
+  id: kimmi-pulled-big-man
+  summary: Kimmi says she got the big watchman out by taking hold of his belt and pulling.
+- basis: explicit
+  evidence:
+  - basis: explicit
+    excerpt: Kimmi hooked a hand under the empty end of the bench and tipped it up.
+  id: bench-lift
+  summary: Kimmi tips the empty end after the man shifts his weight.
+- basis: explicit
+  evidence:
+  - basis: explicit
+    excerpt: Against the wall, Kaelin sat with his head down over a drink.
+  - basis: explicit
+    excerpt: he turned the nick in the rim away from his lip, as he did every time.
+  id: kaelin-present
+  summary: Kaelin sits apart and turns the nick in his cup.
+- basis: explicit
+  evidence:
+  - basis: explicit
+    excerpt: it came from Stonehollow, from the mining outpost.
+  - basis: explicit
+    excerpt: deer had been standing in the mine yards at first light, not grazing.
+  - basis: explicit
+    excerpt: a boar on the same track as the deer
+  - basis: explicit
+    excerpt: The night watch heard animals in the lower wood and could not say what they were.
+  - basis: explicit
+    excerpt: the word was already a few days old when he took it.
+  id: dispatch-arrives
+  summary: A rider brings a dispatch from Stonehollow and the mining outpost. The report is secondhand. Deer had been standing in the mine yards at first light, a hunter had seen a boar on the same track as the deer, and the night watch heard animals in the lower wood. The rider did not see these things himself. The word was already a few days old. The miners had asked for extra watch on the ore road.
+- basis: inferred
+  evidence:
+  - basis: explicit
+    excerpt: Get to Stonehollow. Look at the mining outpost. Hear the watch, and hear anyone coming south. Take four.
+  - basis: explicit
+    excerpt: “You,” Kimmi said to Brenna. “And you two at the dice.”
+  id: take-four-name-three
+  summary: Commander Aldric Venn orders Kimmi to get to Stonehollow, look at the mining outpost, hear the watch, and hear anyone coming south, and to take four. She names Brenna and the two men at the dice, Garrick and Torven. The page names Brenna and Stonehollow and does not name Garrick, Torven, or Aldric Venn.
+- basis: explicit
+  evidence:
+  - basis: explicit
+    excerpt: the lower one came away in her hand.
+  - basis: explicit
+    excerpt: She exchanged the shield for a sound one and hung the broken strap over the peg with hers.
+  id: shield-exchanged
+  summary: Kimmi’s shield strap breaks. She takes a sound shield and leaves the broken strap with hers.
+- basis: inferred
+  evidence:
+  - basis: explicit
+    excerpt: We leave as soon as we’re mounted.
+  - basis: explicit
+    excerpt: She opened the door and went out.
+  - basis: explicit
+    excerpt: the good chair stood pushed in, the cup with the nick in it half full.
+  id: kimmi-leaves-tavern
+  summary: Kimmi leaves the tavern. Kaelin’s chair is pushed in and his cup is half full. She has said they leave as soon as they are mounted.
+freshness: current
 id: domain/anvernish/book1/observations/110-tavern
-type: narrative-observation
-work: domain/anvernish/book1/work
-scene_id: domain/anvernish/book1/scenes/110-tavern
-status: approved
-scope: book-present
-prose_ref: domain/anvernish/book1/scenes/110-tavern/prose/prose.md
-prose_hash: 75c3cf1d69ade3a6fc76ab15b64cc4aed926bc5f79483b9b0f45af82316abead
+immediate_continuity:
+- duration: immediate
+  evidence:
+  - basis: explicit
+    excerpt: Take four.
+  - basis: explicit
+    excerpt: “You,” Kimmi said to Brenna. “And you two at the dice.”
+  id: three-named-fourth-kaelin
+  subject: domain/anvernish/world/bios/kimmi
+  summary: Kimmi names Brenna, Garrick, and Torven. The commander said take four. The fourth is Kaelin, who has already left the table. The page names Brenna and does not name Garrick, Torven, or Kaelin.
+- duration: immediate
+  evidence:
+  - basis: explicit
+    excerpt: the good chair stood pushed in, the cup with the nick in it half full.
+  id: kaelin-already-gone
+  summary: When Kimmi leaves, Kaelin’s chair is empty and his cup is half full.
+new_facts:
+- basis: explicit
+  evidence:
+  - basis: explicit
+    excerpt: The Varkesh in the water hadn’t made a sound.
+  - basis: explicit
+    excerpt: a dry clucking sound that might have come from a bird settling to roost
+  id: varkesh-water-silence
+  proposed_destination: domain/anvernish/world/bios/monsters/varkesh
+  statement: In the recounted ditch fight, the Varkesh in the water made no sound. A dry clucking call came from across the ditch.
+notes: Revised page names Kaelin and Brenna. The fourth remains implicit. Dispatch is secondhand.
 prior_state:
   authoritative: true
   initial_baseline: approved
-  complete: true
-  include_draft: false
-  as_of: domain/anvernish/book1/scenes/100-ordinary-life
-events:
-- id: tavern-arrival
-  summary: Kimmi and a watchman come through the tavern door together after he kisses her shield boss.
-  basis: explicit
+  complete: false
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/108-the-gift
+prose_hash: fc8c9ad71e7bc1a5b8a46bb39e3330f86b90f2213b36ae966d1a716c7a1235e7
+prose_ref: domain/anvernish/book1/scenes/110-tavern/prose/prose.md
+reader_revelations:
+- basis: explicit
   evidence:
-  - excerpt: The man in the doorway kissed her square on the shield boss
-    basis: explicit
-  - excerpt: the two of them came through the door together
-    basis: explicit
-- id: ditch-fight-recounted
-  summary: Soldiers recount a ditch fight with Varkesh. Kimmi remembers a dry clucking call and a silent Varkesh in the water.
-  basis: explicit
+  - basis: explicit
+    excerpt: Somebody started a song about the moon coming out over the ditch.
+  id: tavern-celebration
+  statement: The reader sees the watch celebrating survival after a dangerous encounter.
+- basis: explicit
   evidence:
-  - excerpt: The Varkesh in the water hadn’t made a sound.
-    basis: explicit
-  - excerpt: a dry clucking sound that might have come from a bird settling to roost
-    basis: explicit
-- id: kimmi-pulled-big-man
-  summary: Kimmi says she got the big watchman out by taking hold of his belt and pulling.
-  basis: explicit
-  evidence:
-  - excerpt: I got hold of your belt and pulled.
-    basis: explicit
-- id: bench-lift
-  summary: Kimmi lifts the bench with the big watchman still sitting on it so a needle can be recovered.
-  basis: explicit
-  evidence:
-  - excerpt: She hooked one hand under the end of the bench and raised it with him still on it.
-    basis: explicit
-- id: kaelin-present
-  summary: Kaelin sits apart as the fair-haired soldier against the wall, turns a nick in his cup, and is not named on the page. He is not Garrick.
-  basis: inferred
-  evidence:
-  - excerpt: Against the wall, a fair-haired soldier sat with his head down over a drink.
-    basis: explicit
-  - excerpt: he turned the nick in the rim away from his lip, as he did every time.
-    basis: explicit
-- id: dispatch-arrives
-  summary: A rider brings a dispatch from Stonehollow and the mining outpost. The report is secondhand. Deer had been standing in the mine yards at first light, a hunter had seen a boar on the same track as the deer, and the night watch heard animals in the lower wood. The rider did not see these things himself. The word was already a few days old. The miners had asked for extra watch on the ore road.
-  basis: explicit
-  evidence:
-  - excerpt: it came from Stonehollow, from the mining outpost.
-    basis: explicit
-  - excerpt: deer had been standing in the mine yards at first light, not grazing.
-    basis: explicit
-  - excerpt: a boar on the same track as the deer
-    basis: explicit
-  - excerpt: The night watch heard animals in the lower wood and could not say what they were.
-    basis: explicit
-  - excerpt: the word was already a few days old when he took it.
-    basis: explicit
-- id: take-four-name-three
-  summary: Commander Aldric Venn orders Kimmi to get to Stonehollow, look at the mining outpost, hear the watch, and hear anyone coming south, and to take four. She names Brenna and the two men at the dice, Garrick and Torven. The page names Brenna and Stonehollow and does not name Garrick, Torven, or Aldric Venn.
-  basis: inferred
-  evidence:
-  - excerpt: Get to Stonehollow. Look at the mining outpost. Hear the watch, and hear anyone coming south. Take four.
-    basis: explicit
-  - excerpt: “You,” Kimmi said to Brenna. “And you two at the dice.”
-    basis: explicit
-- id: shield-exchanged
-  summary: Kimmi’s shield strap breaks. She takes a sound shield and leaves the broken strap with hers.
-  basis: explicit
-  evidence:
-  - excerpt: the lower one came away in her hand.
-    basis: explicit
-  - excerpt: She exchanged the shield for a sound one and hung the broken strap over the peg with hers.
-    basis: explicit
-- id: kimmi-leaves-tavern
-  summary: Kimmi leaves the tavern. Kaelin’s chair is pushed in and his cup is half full. She has said they leave as soon as they are mounted.
-  basis: inferred
-  evidence:
-  - excerpt: We leave as soon as we’re mounted.
-    basis: explicit
-  - excerpt: She opened the door and went out.
-    basis: explicit
-  - excerpt: the good chair stood pushed in, the cup with the nick in it half full.
-    basis: explicit
-worldstate_changes:
-- id: kimmi-location-tavern
-  subject: domain/anvernish/world/bios/kimmi
-  dimension: location
+  - basis: explicit
+    excerpt: Get to Stonehollow. Look at the mining outpost. Hear the watch, and hear anyone coming south. Take four.
+  id: assignment-to-stonehollow
+  statement: The reader learns the watch is being sent to Stonehollow and the mining outpost after incomplete secondhand reports of animals behaving abnormally. The page names Brenna and Stonehollow and does not name Aldric Venn, Garrick, Torven, or Kaelin. The report does not establish missing people, a fallen settlement, or trapped children.
+reconciliations:
+- dimension: location
+  disposition: changed
   key: current
-  before: Kimmi is with the watch on the agricultural outskirts, moving toward Highmere.
-  fact: Kimmi is at the watch tavern in Highmere, then leaves through the tavern door.
-  effect: change
-  duration: immediate
-  presence: known
-  confidence: observed
-  stance: fact
-  sources:
-  - domain/anvernish/book1/scenes/110-tavern
-  reused_identity: true
-  evidence:
-  - excerpt: the two of them came through the door together
-    basis: explicit
-  - excerpt: She opened the door and went out.
-    basis: explicit
-- id: watch-at-tavern
+  subject: domain/anvernish/world/bios/kimmi
+- dimension: location
+  disposition: changed
+  key: current
   subject: the-watch
-  dimension: location
-  key: current
-  before: The watch is returning toward Highmere along the cart road, grey with dried mud from somewhere the local farmers do not recognize.
-  fact: The returning watch is gathered at the tavern in Highmere.
-  effect: change
-  duration: immediate
-  presence: known
-  confidence: observed
-  stance: fact
-  sources:
-  - domain/anvernish/book1/scenes/110-tavern
-  reused_identity: true
-  evidence:
-  - excerpt: the two of them came through the door together to a roar that shook dust out of the rafters.
-    basis: explicit
-- id: kimmi-shield-exchanged
-  subject: domain/anvernish/world/bios/kimmi
-  dimension: possessions
+- dimension: possessions
+  disposition: changed
   key: shield
-  before: Kimmi fights with a shield.
-  fact: Kimmi has exchanged her broken-strap shield for a sound shield. The broken strap hangs over the peg with her former shield.
-  effect: change
-  duration: temporary
-  presence: known
+  subject: domain/anvernish/world/bios/kimmi
+- dimension: possessions
+  disposition: no_recorded_update
+  key: borrowed-kit
+  notes: The tavern page does not show the borrowed kit. That omitted detail may remain unspecified unless it becomes narratively consequential.
+  subject: domain/anvernish/world/bios/kimmi
+- dimension: role
+  disposition: remains
+  key: watch-captain
+  subject: domain/anvernish/world/bios/kimmi
+- dimension: capabilities
+  disposition: no_recorded_update
+  key: physical-strength
+  notes: Tipping the unloaded end is consistent with established strength.
+  subject: domain/anvernish/world/bios/kimmi
+- dimension: relationship
+  disposition: no_recorded_update
+  key: kaelin-partnership
+  notes: Kaelin is present and unnamed. That does not change the established partnership.
+  subject: domain/anvernish/world/bios/kimmi
+- dimension: affiliation
+  disposition: remains
+  key: watch
+  subject: domain/anvernish/world/bios/kaelin
+- dimension: ecology
+  disposition: remains
+  key: flight-of-life
+  notes: The dispatch reports animals behaving abnormally near Stonehollow. That is consistent with the recorded flight toward settlements and does not establish the cause.
+  subject: domain/anvernish/world/world
+revision: 7
+scene_id: domain/anvernish/book1/scenes/110-tavern
+scope: book-present
+status: draft
+type: narrative-observation
+unresolved:
+- evidence:
+  - basis: unresolved
+    excerpt: Did he see any of this himself?
+  - basis: unresolved
+    excerpt: The rider looked at her blankly.
+  id: stonehollow-conditions
+  question: What is happening at Stonehollow and the mining outpost is not established. The rider took a secondhand report and did not see the reported animals himself.
+work: domain/anvernish/book1/work
+worldstate_changes:
+- before: Kimmi is with the watch on the agricultural outskirts, moving toward Highmere.
   confidence: observed
-  stance: fact
+  dimension: location
+  duration: immediate
+  effect: change
+  evidence:
+  - basis: explicit
+    excerpt: the two of them came through the door together
+  - basis: explicit
+    excerpt: She opened the door and went out.
+  fact: Kimmi is at the watch tavern in Highmere, then leaves through the tavern door.
+  id: kimmi-location-tavern
+  key: current
+  presence: known
+  reused_identity: true
   sources:
   - domain/anvernish/book1/scenes/110-tavern
-  reused_identity: true
-  evidence:
-  - excerpt: She exchanged the shield for a sound one and hung the broken strap over the peg with hers.
-    basis: explicit
-- id: outpost-assignment
-  subject: domain/anvernish/world/bios/kimmi
-  dimension: duty
-  key: outpost
-  fact: Commander Aldric Venn orders Kimmi to get to Stonehollow, look at the mining outpost, hear the watch, and hear anyone coming south. The page calls him her commander and names Stonehollow.
-  effect: establish
-  duration: immediate
-  presence: known
-  confidence: inferred
   stance: fact
+  subject: domain/anvernish/world/bios/kimmi
+- before: The watch is returning toward Highmere along the cart road, grey with dried mud from somewhere the local farmers do not recognize.
+  confidence: observed
+  dimension: location
+  duration: immediate
+  effect: change
+  evidence:
+  - basis: explicit
+    excerpt: the two of them came through the door together to a roar that shook dust out of the rafters.
+  fact: The returning watch is gathered at the tavern in Highmere.
+  id: watch-at-tavern
+  key: current
+  presence: known
+  reused_identity: true
+  sources:
+  - domain/anvernish/book1/scenes/110-tavern
+  stance: fact
+  subject: the-watch
+- before: Kimmi fights with a shield.
+  confidence: observed
+  dimension: possessions
+  duration: temporary
+  effect: change
+  evidence:
+  - basis: explicit
+    excerpt: She exchanged the shield for a sound one and hung the broken strap over the peg with hers.
+  fact: Kimmi has exchanged her broken-strap shield for a sound shield. The broken strap hangs over the peg with her former shield.
+  id: kimmi-shield-exchanged
+  key: shield
+  presence: known
+  reused_identity: true
+  sources:
+  - domain/anvernish/book1/scenes/110-tavern
+  stance: fact
+  subject: domain/anvernish/world/bios/kimmi
+- confidence: inferred
+  dimension: duty
+  duration: immediate
+  effect: establish
+  evidence:
+  - basis: explicit
+    excerpt: Get to Stonehollow. Look at the mining outpost. Hear the watch, and hear anyone coming south. Take four.
+  fact: Commander Aldric Venn orders Kimmi to get to Stonehollow, look at the mining outpost, hear the watch, and hear anyone coming south. The page calls him her commander and names Stonehollow.
+  id: outpost-assignment
+  key: outpost
+  presence: known
   sources:
   - domain/anvernish/book1/scenes/110-tavern
   - domain/anvernish/world/geography
-  evidence:
-  - excerpt: Get to Stonehollow. Look at the mining outpost. Hear the watch, and hear anyone coming south. Take four.
-    basis: explicit
-immediate_continuity:
-- id: three-named-fourth-kaelin
-  summary: Kimmi names Brenna, Garrick, and Torven. The commander said take four. The fourth is Kaelin, who has already left the table. The page names Brenna and does not name Garrick, Torven, or Kaelin.
-  duration: immediate
+  stance: fact
   subject: domain/anvernish/world/bios/kimmi
-  evidence:
-  - excerpt: Take four.
-    basis: explicit
-  - excerpt: “You,” Kimmi said to Brenna. “And you two at the dice.”
-    basis: explicit
-- id: kaelin-already-gone
-  summary: When Kimmi leaves, Kaelin’s chair is empty and his cup is half full. The page still calls him the fair-haired soldier by implication of the empty chair.
-  duration: immediate
-  evidence:
-  - excerpt: the good chair stood pushed in, the cup with the nick in it half full.
-    basis: explicit
-- id: mud-still-in-hair
-  summary: Kimmi still has dried mud in her hair from the return.
-  duration: temporary
-  subject: domain/anvernish/world/bios/kimmi
-  evidence:
-  - excerpt: Her short black hair was stiff where the mud had dried in it.
-    basis: explicit
-new_facts:
-- id: varkesh-water-silence
-  statement: In the recounted ditch fight, the Varkesh in the water made no sound. A dry clucking call came from across the ditch.
-  basis: explicit
-  proposed_destination: domain/anvernish/world/bios/monsters/varkesh
-  evidence:
-  - excerpt: The Varkesh in the water hadn’t made a sound.
-    basis: explicit
-  - excerpt: a dry clucking sound that might have come from a bird settling to roost
-    basis: explicit
-character_knowledge:
-- id: kimmi-knows-dispatch
-  character: domain/anvernish/world/bios/kimmi
-  claim: Kimmi knows the relay report from Stonehollow and the mining outpost that deer had been standing in the mine yards at first light, that a hunter had seen a boar on the same track as the deer, that the night watch heard animals in the lower wood, and that the miners had asked for extra watch on the ore road. The rider did not see these things himself, and the word was already a few days old.
-  stance: knowledge
-  basis: explicit
-  evidence:
-  - excerpt: What did you see?
-    basis: explicit
-  - excerpt: deer had been standing in the mine yards at first light, not grazing.
-    basis: explicit
-  - excerpt: Did he see any of this himself?
-    basis: explicit
-  - excerpt: the word was already a few days old when he took it.
-    basis: explicit
-- id: kimmi-remembers-varkesh
-  character: domain/anvernish/world/bios/kimmi
-  claim: Kimmi remembers the ditch fight, including the silent Varkesh in the water and the call from the far bank.
-  stance: knowledge
-  basis: explicit
-  evidence:
-  - excerpt: Kimmi remembered the call from across the ditch
-    basis: explicit
-reader_revelations:
-- id: tavern-celebration
-  statement: The reader sees the watch celebrating survival after a dangerous encounter.
-  basis: explicit
-  evidence:
-  - excerpt: Somebody started a song about the moon coming out over the ditch.
-    basis: explicit
-- id: assignment-to-stonehollow
-  statement: The reader learns the watch is being sent to Stonehollow and the mining outpost after incomplete secondhand reports of animals behaving abnormally. The page names Brenna and Stonehollow and does not name Aldric Venn, Garrick, Torven, or Kaelin. The report does not establish missing people, a fallen settlement, or trapped children.
-  basis: explicit
-  evidence:
-  - excerpt: Get to Stonehollow. Look at the mining outpost. Hear the watch, and hear anyone coming south. Take four.
-    basis: explicit
-unresolved:
-- id: stonehollow-conditions
-  question: What is happening at Stonehollow and the mining outpost is not established. The rider took a secondhand report and did not see the reported animals himself.
-  evidence:
-  - excerpt: Did he see any of this himself?
-    basis: unresolved
-  - excerpt: The rider looked at her blankly.
-    basis: unresolved
-conflicts: []
-reconciliations:
-- subject: domain/anvernish/world/bios/kimmi
-  dimension: location
-  key: current
-  disposition: changed
-- subject: the-watch
-  dimension: location
-  key: current
-  disposition: changed
-- subject: domain/anvernish/world/bios/kimmi
-  dimension: possessions
-  key: shield
-  disposition: changed
-- subject: domain/anvernish/world/bios/kimmi
-  dimension: possessions
-  key: borrowed-kit
-  disposition: no_recorded_update
-  notes: The tavern page does not show the borrowed kit. That omitted detail may remain unspecified unless it becomes narratively consequential.
-- subject: domain/anvernish/world/bios/kimmi
-  dimension: role
-  key: watch-captain
-  disposition: remains
-- subject: domain/anvernish/world/bios/kimmi
-  dimension: capabilities
-  key: physical-strength
-  disposition: no_recorded_update
-  notes: Lifting the occupied bench is consistent with established strength.
-- subject: domain/anvernish/world/bios/kimmi
-  dimension: relationship
-  key: kaelin-partnership
-  disposition: no_recorded_update
-  notes: Kaelin is present and unnamed. That does not change the established partnership.
-- subject: domain/anvernish/world/bios/kaelin
-  dimension: affiliation
-  key: watch
-  disposition: remains
-- subject: domain/anvernish/world/world
-  dimension: ecology
-  key: flight-of-life
-  disposition: remains
-  notes: The dispatch reports animals behaving abnormally near Stonehollow. That is consistent with the recorded flight toward settlements and does not establish the cause.
-enrichment:
-  undeclared_established: []
-  new_named:
-  - id: aldric-venn-named
-    name: Aldric Venn
-    summary: Kimmi’s commander, the officer by the hearth, is Commander Aldric Venn. The page does not name him.
-    basis: inferred
-    evidence:
-    - excerpt: By the hearth her commander sat with his bad leg stretched toward the fire
-      basis: inferred
-    - excerpt: “Here,” said the officer by the hearth.
-      basis: inferred
-  - id: brenna-named
-    name: Brenna
-    summary: Kimmi names Brenna, the woman with the glove. She is one of the three Kimmi selects.
-    basis: explicit
-    evidence:
-    - excerpt: “You,” Kimmi said to Brenna.
-      basis: explicit
-  - id: garrick-named
-    name: Garrick
-    summary: Garrick is one of the two men at the dice whom Kimmi selects. The page does not name him or assign him a place at the table. He is the same Garrick who caught Kimmi’s belt in ordinary life.
-    basis: inferred
-    evidence:
-    - excerpt: “And you two at the dice.”
-      basis: inferred
-  - id: torven-named
-    name: Torven
-    summary: Torven is one of the two men at the dice whom Kimmi selects. The page does not name him or assign him a place at the table.
-    basis: inferred
-    evidence:
-    - excerpt: “And you two at the dice.”
-      basis: inferred
-  new_unnamed_candidates:
-  - id: bartender-unnamed
-    summary: The tavern bartender is a familiar unnamed presence and asks after his good knife.
-    basis: explicit
-    evidence:
-    - excerpt: That one’s for whoever brought my good knife home.
-      basis: explicit
-  character_information:
-  - id: aldric-venn-commander
-    summary: Kimmi’s commander is Aldric Venn. He has a bad leg. The page does not name him.
-    basis: inferred
-    evidence:
-    - excerpt: By the hearth her commander sat with his bad leg stretched toward the fire
-      basis: explicit
-  - id: brenna-glove
-    summary: The woman with the glove is Brenna. The page names her when Kimmi selects her.
-    basis: explicit
-    evidence:
-    - excerpt: “You,” Kimmi said to Brenna.
-      basis: explicit
-  - id: garrick-and-torven-dice
-    summary: The two men at the dice are Garrick and Torven. The page does not distinguish which man occupied which place at the table.
-    basis: inferred
-    evidence:
-    - excerpt: “And you two at the dice.”
-      basis: inferred
-  - id: kaelin-tavern-fair-haired
-    summary: The fair-haired soldier seated against the wall is Kaelin. He is not Garrick. Both men have fair hair. The page does not name Kaelin here.
-    basis: inferred
-    evidence:
-    - excerpt: Against the wall, a fair-haired soldier sat with his head down over a drink.
-      basis: inferred
-  proposed_canon:
-  - id: watch-tavern-gathering
-    summary: The watch gathers at this tavern after coming in. The page does not say Kimmi owns it.
-    basis: inferred
-    proposed_destination: domain/anvernish/world/geography
-    evidence:
-    - excerpt: the two of them came through the door together to a roar that shook dust out of the rafters.
-      basis: inferred
-notes: Observation of the promoted and approved tavern page. Commander Aldric Venn assigns an investigative Stonehollow mission. The three Kimmi names are Brenna, Garrick, and Torven. The fourth is Kaelin. The page names Brenna and Stonehollow and does not name Aldric Venn, Garrick, Torven, or Kaelin. The briefing reports incomplete secondhand abnormalities and does not establish missing people, a fallen settlement, or trapped children. The party leaves the same night. No enrichment is accepted.
-freshness: current
-revision: 6

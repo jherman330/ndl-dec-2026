@@ -1,0 +1,56 @@
+events:
+- id: depth
+  summary: Aldemar establishes depth by moving his head.
+  basis: explicit
+  evidence:
+  - excerpt: A third peak came into view from behind the first.
+    basis: explicit
+- id: breach
+  summary: A page crosses even as Aldemar dismantles his work.
+  basis: explicit
+  evidence:
+  - excerpt: He could see his page blowing down the steps.
+    basis: explicit
+- id: hand
+  summary: A clawed hand enters his study.
+  basis: explicit
+  evidence:
+  - excerpt: the rest of the hand reached through
+    basis: explicit
+immediate_continuity:
+- id: opening
+  duration: immediate
+  summary: Aldemar has failed to close the breach.
+  evidence:
+  - excerpt: The opening remained.
+    basis: explicit
+notes: Historical only. Initial state lacks this scope. No identity or outcome inferred.
+worldstate_changes: []
+new_facts: []
+character_knowledge: []
+reader_revelations: []
+unresolved: []
+conflicts: []
+reconciliations: []
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates: []
+  character_information: []
+  proposed_canon: []
+scene_id: domain/anvernish/book1/scenes/109-the-rift
+work: domain/anvernish/book1/work
+type: narrative-observation
+status: draft
+freshness: current
+scope: historical-rift
+prose_ref: domain/anvernish/book1/scenes/109-the-rift/prose/prose.md
+prose_hash: dc4857dfdeb5495693cf85dceddbc31a0b80819e76eb15489acb83a3ae1ea85c
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: false
+  include_draft: true
+  as_of: null
+id: domain/anvernish/book1/observations/109-the-rift
+revision: 1
