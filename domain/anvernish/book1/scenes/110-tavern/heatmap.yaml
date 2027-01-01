@@ -57,11 +57,11 @@ scores:
     value: 9
     rationale: >
       Establish Kimmi's larger-than-life personality,
-      charisma, humor, extraordinary strength, rapport
+      charisma, humor, physical confidence, rapport
       with her soldiers and professional competence.
 
-      Introduce Kaelin indirectly through his contrasting
-      temperament and understated response to danger.
+      Contrast Kaelin's familiar quiet habits with the noise
+      around him and his immediate readiness when the rider enters.
     locator: domain/anvernish/book1/scenes/110-tavern
     confidence: high
 
@@ -78,10 +78,8 @@ scores:
   - dimension: mystery_and_intrigue
     value: 5
     rationale: >
-      Introduce curiosity about the quiet soldier, the
-      incomplete Stonehollow reports, and the identity of
-      the fourth soldier. The mystery is what is happening
-      at the named destination.
+      Leave readers wondering what explains the reports from
+      Stonehollow and whom Kimmi counts as the fourth soldier.
     locator: domain/anvernish/book1/scenes/110-tavern
     confidence: high
 
@@ -99,11 +97,9 @@ scores:
     value: 8
     rationale: >
       Humor is central to the tavern celebration and Kimmi's
-      characterization. Encourage bawdy songs, affectionate
-      insults, exaggerated stories and spontaneous banter.
-
-      Allow the humor to diminish naturally when the
-      new assignment becomes apparent.
+      characterization. Carry the thornbush joke through the moon
+      song, breeches and retort. The interruption of the reprise
+      makes the sudden silence register.
     locator: domain/anvernish/book1/scenes/110-tavern
     confidence: high
 
@@ -119,10 +115,9 @@ scores:
   - dimension: wonder_and_awe
     value: 2
     rationale: >
-      Kimmi's extraordinary strength may intrigue the reader,
-      but it is familiar to her companions. The scene should
-      remain grounded in human experience rather than
-      emphasizing supernatural spectacle.
+      Let the remembered Varkesh in the reeds briefly suggest
+      the strange dangers beyond the city. Keep the bench gag
+      grounded in ordinary leverage.
     locator: domain/anvernish/book1/scenes/110-tavern
     confidence: high
 

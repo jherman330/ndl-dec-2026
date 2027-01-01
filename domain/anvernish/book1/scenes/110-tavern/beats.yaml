@@ -9,11 +9,13 @@ beats:
     order: 1
     beat_type: arrival
     action: >
-      Kimmi and the returning soldiers of the watch arrive at
-      a familiar tavern in Highmere following a difficult
-      encounter with the Varkesh.
+      The evening after their return to Highmere, Kimmi and her
+      fellow soldiers arrive at their familiar tavern to celebrate
+      surviving the Varkesh. Keep the opening invitation to kiss her,
+      the splash from the shield boss and the bartender's seventh
+      cup for whoever brought his good knife home. Keep “In whose belly?”
 
-      They are tired, travel-worn and exhilarated to have
+      They are exhilarated to have
       survived. Their arrival brings greetings, hoots,
       hollers and immediate activity from the bartender,
       who knows Kimmi and the soldiers.
@@ -36,17 +38,12 @@ beats:
 
       Kaelin, who participated in the same patrol, has arrived
       ahead of the others and is quietly seated with a drink.
-      He is the fair-haired soldier against the wall. He is
-      not Garrick. Both men have fair hair.
+      He has found the one chair that does not rock.
 
-      Brenna is the woman with the glove. Garrick and Torven
-      are the two men at the dice. Their names need not be
-      spoken on the page. Which man occupies which place at
-      the dice table is not established.
-
-      Kaelin remains unnamed to the reader. He is comfortable
-      in his surroundings and does not seek attention.
-      Do not enter his thoughts or describe his abilities.
+      Brenna unpicks the torn seam in her glove. Use her name
+      and Kaelin's naturally from Kimmi's perspective. Garrick
+      and Torven are the two at dice. Distinguish them by their
+      actions without naming them here.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/110-tavern#3
@@ -63,10 +60,12 @@ beats:
       Allow the relief of surviving genuine danger to emerge
       naturally through their exuberance.
 
-      The novelist may invent appropriate battle anecdotes,
-      incidental soldiers, disagreements and humorous details
-      consistent with established fictional truths.
-    flexibility: flexible
+      Brenna punctures the boast about the big one. The man who
+      kissed the shield discovers a second Varkesh was in the
+      water with him. Keep Kimmi’s memory of the clucking call
+      and silent back rising from the reeds, the bartender tapping
+      the bung and the exchange about how the man would taste.
+    flexibility: required
 
   - id: domain/anvernish/book1/beats/110-tavern#4
     order: 4
@@ -75,15 +74,16 @@ beats:
       Kimmi becomes the center of the celebration through
       her personality, humor and rapport with the soldiers.
 
-      Her troops celebrate her exploits through a bawdy,
-      humorous song or drinking tale. Kimmi participates
-      willingly in the irreverence and gives as good as
-      she receives.
+      The big soldier asks about the belt rescue. Keep the thornbush
+      exchange through “Nothing of mine.” The moon comes out over
+      the ditch in song. “It had one verse and a great deal of moon
+      in it.” He sings loudest and slaps his thigh. Brenna warns
+      him about her needle. When he moves his elbow it rolls away.
 
       The big soldier shifts his weight. Kimmi tips the unloaded
       end of the bench for the needle. Keep the jeopardy to the drink.
-      Their stories may exaggerate the details of her exploits
-      without making her established capabilities meaningless.
+      Brenna retrieves the needle. Keep his appeal to spare the
+      only pair of breeches he has left.
 
       Establish affection, camaraderie and respect without
       requiring explicit declarations of loyalty.
@@ -93,43 +93,34 @@ beats:
     order: 5
     beat_type: levity
     action: >
-      A soldier makes a playful remark questioning whether
-      Kimmi is a man, playing on her reputation for
-      exploits among the patrol.
+      The big soldier considers her over his cup. “Captain, are
+      you sure you’re not a man?” Kimmi answers, “Are you? I had
+      a better look than most, and I still couldn’t say.”
 
-      Kimmi turns the joke back on him, questioning whether
-      he is a man, and the exchange produces laughter.
-
-      The exchange should feel affectionate, spontaneous
-      and consistent with the established relationships
-      among the soldiers.
-
-      The exact dialogue and surrounding circumstances
-      are left to the novelist.
-    flexibility: flexible
+      Keep the laughter and board slapping. Brenna laughs so hard
+      she has to thread the needle again. Showing Kimmi the threaded
+      needle leads to her pride in her daughter, tomorrow's start
+      at the tailor's and their exchange about the cost of keeping
+      quiet about Kimmi's coat.
+    flexibility: required
 
   - id: domain/anvernish/book1/beats/110-tavern#6
     order: 6
     beat_type: setup
     action: >
-      The quiet, fair-haired soldier remains a natural
-      part of the tavern environment without competing
-      with Kimmi for the reader's attention.
-
-      Kimmi may exchange a brief, familiar glance with him.
-      If present, the interaction should feel ordinary
-      rather than announcing a significant relationship.
-
-      Do not name him, explain his history, enter his
-      thoughts or reveal his abilities.
-    flexibility: flexible
+      Kaelin raises his cup and turns the nick in its rim away
+      from his lip without looking, as he always does. Stay with
+      what Kimmi notices in passing.
+    flexibility: required
 
   - id: domain/anvernish/book1/beats/110-tavern#7
     order: 7
     beat_type: reversal
     action: >
-      A messenger arrives carrying news from Stonehollow
-      and the mining outpost.
+      The messenger arrives during the second rendering of the
+      moon song, one spur gone, fingers too stiff to manage the
+      dispatch. The bartender reaches for a cup, Kimmi sets hers
+      down and a chair leg scrapes once across the room.
 
       The arrival introduces a genuine change in the
       circumstances of the evening. The report names
@@ -161,6 +152,12 @@ beats:
       incomplete Stonehollow report: what was seen, how
       old the word is, and what does not fit.
 
+      Keep her steadying the rider and bringing him to the fire.
+      The old report came through a relay. The miners want extra
+      protection on the ore road. “No one had asked for the song
+      to stop.” Keep the dice on the floor, one balanced against
+      the other.
+
       Demonstrate her competence through behavior, attention,
       questions and decisions rather than explaining it
       to the reader.
@@ -181,9 +178,10 @@ beats:
       the same night.
 
       Kimmi selects Brenna, Garrick, and Torven without
-      hesitation. She does not name Kaelin or explain the
-      apparent discrepancy. The reader hears Brenna's name.
-      Garrick, Torven, and Aldric Venn need not be named.
+      hesitation. She calls Brenna by name and addresses the
+      two at the dice together. One reaches for his sword belt,
+      the other stands on his cloak tails. She leaves the
+      fourth choice unspoken.
 
       She accepts the assignment and prepares to leave.
       The reader is left to wonder about the fourth soldier.
@@ -193,14 +191,12 @@ beats:
     order: 10
     beat_type: departure
     action: >
-      Kimmi departs the tavern to undertake the assignment.
-
-      The quiet soldier has also left without drawing
-      significant attention to himself.
-
-      The novelist may indicate his departure indirectly,
-      such as through his now-empty table or abandoned
-      drinking place.
+      Brenna bites through the thread and pulls on her glove.
+      The bartender offers to see her girl in the morning as he
+      quarters a loaf. Kimmi tests the strap, exchanges the failed
+      shield for a sound one and notices Kaelin's good chair
+      pushed in and his nicked cup half full. End on the knife
+      going through the crust as she leaves.
 
       Do not reveal his destination, identify him as the
       fourth soldier or depict his preparations with the
