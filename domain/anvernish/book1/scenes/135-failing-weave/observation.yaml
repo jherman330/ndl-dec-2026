@@ -2,16 +2,16 @@ id: domain/anvernish/book1/observations/135-failing-weave
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/135-failing-weave
-status: approved
+status: draft
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/135-failing-weave/prose/prose.md
 prose_hash: 49ebd7367f8a0010398076f6dbc14334f188adf14e4bcf1db121521ba10f40ec
 prior_state:
   authoritative: true
   initial_baseline: approved
-  complete: true
-  include_draft: false
-  as_of: domain/anvernish/book1/scenes/120-outside-tavern
+  complete: false
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/132-the-first-day-out
 events:
 - id: living-land-to-barren-wood
   summary: The view moves from living green country into a darkened wood where birds and small life are absent.
@@ -243,4 +243,4 @@ enrichment:
       basis: explicit
 notes: Observation of the approved Failing Weave page. No Watch character witnesses the event. Identity, repair source, and woodland cause stay unresolved for the reader. Enrichment remains unaccepted. Geography already records the author-confirmed cavern placement.
 freshness: current
-revision: 1
+revision: 2

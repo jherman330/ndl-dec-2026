@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/135-failing-weave-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/135-failing-weave
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/135-failing-weave
+    claim: "Prescribed to observed — character revelation 2 to 6, character development 0 to 1."
+    reason: "Waiting and choosing another curve invite a new reading of the darkness as a patient intelligence. Its method remains steady."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/135-failing-weave
+    claim: "Prescribed to observed — pacing 6 to 7, emotional intensity 4 to 6, narrative progression 5 to 7."
+    reason: "Rupture, apparent recovery and renewed pressure follow closely. The drift of spent strands turns relief into dread before the next test begins."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/135-failing-weave
+    claim: "Prescribed to observed — worldbuilding 8 to 9, stakes 9 to 8."
+    reason: "The repair demonstrates how the anchors work. Accumulated debris shows repeated damage, though the reader has yet to see a breach persist."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    severity: note

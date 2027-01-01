@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/132-the-first-day-out-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/132-the-first-day-out
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    rationale: "\"They rode till the moon went down\" covers hours quickly between leisurely encounters."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: high
+  - dimension: action_intensity
+    value: 4
+    rationale: "\"Garrick had to go after it.\" A short chase punctuates the steady physical rhythm of riding."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: high
+  - dimension: dramatic_tension
+    value: 1
+    rationale: "\"She waited for Garrick at the turn.\" Even the loose hoop costs barely a pause."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: high
+  - dimension: emotional_intensity
+    value: 6
+    rationale: "\"Kimmi laughed so hard the gray pricked up her ears.\" Joy repeatedly catches across the company."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: high
+  - dimension: character_development
+    value: 2
+    rationale: "\"This time he went up at the end.\" One small adjustment shows the teasing landed."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: character_revelation
+    value: 6
+    rationale: "\"You liked that buckle.\" Brenna’s trade reveals the affection behind her professed impatience."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: high
+  - dimension: worldbuilding
+    value: 5
+    rationale: "\"Sold it to me.\" Barter at a roadside trough gives family play and travel a shared economy."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 2
+    rationale: "\"She hasn’t heard anything out of Stonehollow.\" The unresolved question gets only a passing mention."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: stakes
+    value: 1
+    rationale: "\"a red streak across the palm\" is about the extent of injury at issue on this ride."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 9
+    rationale: "\"I’m trying to find out how far back I have to go.\" An expanding chorus of critics carries the joke to the closing line."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: high
+  - dimension: narrative_progression
+    value: 4
+    rationale: "\"From the top Kimmi could see\" a good stretch of their route. Distance accumulates with little new intelligence."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 4
+    rationale: "\"the horses’ legs grown impossibly long and thin\" lends a moment of strangeness to sunrise."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: intimacy
+    value: 7
+    rationale: "\"his knee against hers\" makes shared laughter physically contagious. Kimmi knows even Brenna’s taste in buckles."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: high
+  - dimension: discovery
+    value: 5
+    rationale: "\"My girl’s got four\" turns a curious purchase into a glimpse of a household ritual."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium

@@ -53,12 +53,12 @@ scores:
     confidence: medium
   - dimension: humor_and_levity
     value: 6
-    rationale: "\"Someone worse.\" Torven’s reversal gives the second of two lively exchanges a sharp punch line."
+    rationale: "Torven’s reply of \"Someone worse\" gives the second of two lively exchanges a sharp punch line."
     locator: domain/anvernish/book1/scenes/120-outside-tavern
     confidence: high
   - dimension: narrative_progression
     value: 6
-    rationale: "\"the two turned their horses together.\" The assembled riders have a plan to collect fresher accounts on both sides of the road."
+    rationale: "\"The men turned their horses.\" The assembled riders have a plan to collect fresher accounts on both sides of the road."
     locator: domain/anvernish/book1/scenes/120-outside-tavern
     confidence: high
   - dimension: wonder_and_awe

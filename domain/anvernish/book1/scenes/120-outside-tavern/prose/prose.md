@@ -12,7 +12,7 @@ Kaelin stood at the hitch rail, drawing a girth snug. He put his shoulder agains
 
 “I did.”
 
-She laughed. Five horses stood along the rail, hers at the near end with the reins looped short to keep her out of the gutter. She reached for Kimmi as soon as she came near enough and got her nose under the flap of her coat.
+She laughed. Five saddled horses stood along the rail, hers at the near end with the reins looped short to keep her out of the gutter. She reached for Kimmi as soon as she came near enough and got her nose under the flap of her coat.
 
 “Traitor,” she told her, and took out the heel of bread she’d found.
 
@@ -40,11 +40,11 @@ Kaelin ran a hand down his mare’s neck. “I’ll take the other side of the r
 
 Torven had got his belt fastened at last. With one foot in the stirrup he glanced from Kaelin to Kimmi, then back at the shut door.
 
-“Nobody else coming, then?”
+“Nobody else coming, then?” Garrick asked.
 
 “You were waiting for someone better?” Kaelin asked.
 
-“Someone worse. I like to have a man behind me.”
+“Someone worse,” Torven said. “I like to have a man behind me.”
 
 “You can have me there,” said Brenna, pulling herself into the saddle. “But if you drop that shield again, I’m riding over it.”
 
@@ -52,4 +52,4 @@ Kimmi gave the lash a last tug on her way past. It held. She untied her gray and
 
 “Close enough to hear me,” she said to the three.
 
-Brenna gathered her reins. Garrick waited for Torven to get his other foot in the stirrup, and the two turned their horses together. Kaelin brought his mare level with the gray, leaving Kimmi room to turn without looking back to see if she needed it. She turned, and he came with her. At the mouth of the yard they drew up shoulder to shoulder, their horses facing the dark.
+The woman gathered her reins. The men turned their horses. Kaelin brought his mare level with the gray, leaving Kimmi room to turn without looking back to see if she needed it. She turned, and he came with her. At the mouth of the yard they drew up shoulder to shoulder, their horses facing the dark.

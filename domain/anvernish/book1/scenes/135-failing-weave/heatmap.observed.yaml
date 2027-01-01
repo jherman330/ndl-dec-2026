@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/135-failing-weave-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/135-failing-weave
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 7
+    rationale: "\"The darkness leaned.\" A slow descent gives way to rupture, repair and a renewed test in rapid succession."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: action_intensity
+    value: 3
+    rationale: "\"The pillars took the pull.\" Considerable force registers through small movements and falling dust."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 9
+    rationale: "\"The sphere was whole again.\" Relief lasts only until the accumulated debris reveals how often it has failed."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: emotional_intensity
+    value: 6
+    rationale: "\"No bird lifted.\" Unease spreads through absence and intensifies into dread without a human witness."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: medium
+  - dimension: character_development
+    value: 1
+    rationale: "\"with the same unhurried weight\" suggests an existing method repeated with little change."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: medium
+  - dimension: character_revelation
+    value: 6
+    rationale: "\"It waited.\" The choice of another curve gives an apparently shapeless force the patience of an investigator."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: medium
+  - dimension: worldbuilding
+    value: 9
+    rationale: "\"New threads found the old anchors.\" The scene teaches the mechanics, location and visible residue of a self-repairing barrier."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 10
+    rationale: "\"The sphere was opaque.\" The force within and the source of the repairs remain unseen even as their contest dominates."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: stakes
+    value: 8
+    rationale: "\"Then a few strands broke.\" Visible damage to a vast restraint threatens release, with consequences still uncertain."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 0
+    rationale: "\"a pale drift of dead color\" sustains the unbroken gravity of the descent."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: narrative_progression
+    value: 7
+    rationale: "\"it moved to another curve\" renews the assault after an apparent resolution and establishes a pattern of testing."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 10
+    rationale: "\"distance lost its use.\" Monumental stone and a moving sphere of light sustain awe through the growing threat."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: intimacy
+    value: 0
+    rationale: "\"Whatever it held\" keeps even the only apparent will remote and inaccessible."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high
+  - dimension: discovery
+    value: 9
+    rationale: "\"They lay among others already spent\" turns one witnessed failure into evidence of a long history."
+    locator: domain/anvernish/book1/scenes/135-failing-weave
+    confidence: high

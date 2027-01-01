@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/140-road-to-stonehollow-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/140-road-to-stonehollow
+    claim: "Prescribed to observed — mystery and intrigue 4 to 8, dramatic tension 4 to 7, stakes 5 to 7, narrative progression 6 to 7."
+    reason: "Tracks going only one way, a brother who missed the gate and freshly broken branches bring the unanswered question close to the riders. The woman’s hesitation over the wood raises the immediate pressure."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/140-road-to-stonehollow
+    claim: "Prescribed to observed — action intensity 2 to 5, emotional intensity 4 to 7, humor and levity 7 to 6."
+    reason: "The team works together to free the cart. The woman’s regret over letting the girl go back for the hen lingers beyond the joke about biting."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/140-road-to-stonehollow
+    claim: "Prescribed to observed — character revelation 9 to 8, intimacy 7 to 9, discovery 6 to 8."
+    reason: "The scored line makes Kaelin’s tiny gain measurable. Kimmi checks who can see him, then the shared apple and paused blade hold attention on their private understanding."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    severity: note

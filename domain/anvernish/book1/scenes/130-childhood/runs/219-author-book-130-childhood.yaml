@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/219-author-book-130-childhood
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/130-childhood
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/130-childhood
+- domain/anvernish/book1/beats/130-childhood
+- domain/anvernish/book1/heatmaps/130-childhood
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/130-childhood/prose/prose.md
+- domain/anvernish/book1/observations/130-childhood
+- domain/anvernish/book1/worldstate/130-childhood
+- domain/anvernish/book1/heatmaps/130-childhood-observed
+prompt: >-
+  Retain the approved page and its historical observation. The flour location briefly confused a reader. Keep for copy review alongside the escape route.
+next_action: >-
+  Return to the adults at the gate.

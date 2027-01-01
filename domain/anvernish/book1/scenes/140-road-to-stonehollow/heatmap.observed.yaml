@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/140-road-to-stonehollow-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/140-road-to-stonehollow
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: "\"The next day\" compresses much of the journey before a roadside interview and a long, close pause over an apple."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+  - dimension: action_intensity
+    value: 5
+    rationale: "\"Kaelin set his shoulder to the high side\" in a brief coordinated effort amid sustained riding."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+  - dimension: dramatic_tension
+    value: 7
+    rationale: "\"Once we got past the wood.\" A short qualification makes the stretch ahead feel unsafe even after the cart is free."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+  - dimension: emotional_intensity
+    value: 7
+    rationale: "\"I don’t know why I let her.\" A mother’s second thoughts bring fear close before the quiet warmth of the rest."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+  - dimension: character_development
+    value: 3
+    rationale: "\"We’ll look for him\" adds a personal commitment to an existing assignment."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: medium
+  - dimension: character_revelation
+    value: 8
+    rationale: "\"I could feel it take hold.\" Kaelin takes satisfaction in a nearly invisible result, exposing an unexpected limit and persistence."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+  - dimension: worldbuilding
+    value: 7
+    rationale: "\"The ferryman took the horses two at a time\" opens a succession of working details about travel, trade and the care of mounts."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 8
+    rationale: "\"She heard something. She didn’t see it.\" Fresh damage and a missing brother make the unseen cause increasingly important."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+  - dimension: stakes
+    value: 7
+    rationale: "\"My brother said wait for him\" puts a specific missing person at the center of the risk ahead."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+  - dimension: humor_and_levity
+    value: 6
+    rationale: "\"You make it look so easy.\" A playful answer to a laborious exercise caps several lighter exchanges."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+  - dimension: narrative_progression
+    value: 7
+    rationale: "\"The broken twigs were still green\" brings the trail up to date after a firsthand report narrows the search."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 4
+    rationale: "\"The pebble stirred.\" A tiny displacement offers a brief glimpse of extraordinary effort at an intimate scale."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: medium
+  - dimension: intimacy
+    value: 9
+    rationale: "\"The blade paused.\" The small interruption and sustained shoulder contact give an ordinary shared apple unusual emotional weight."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high
+  - dimension: discovery
+    value: 8
+    rationale: "\"a good half a finger short of the line\" makes the narrow limits of Kaelin’s control measurable after the larger discoveries on the road."
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    confidence: high

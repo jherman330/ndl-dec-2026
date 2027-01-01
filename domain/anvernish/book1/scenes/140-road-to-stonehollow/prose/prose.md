@@ -1,26 +1,8 @@
-A miller was coming into Highmere as they rode out, flour on the black dog trotting under his cart. The gatekeeper made him pull in against the wall to let the horses pass. Kimmi thanked him as she went by. The miller raised a hand without opening his eyes.
-
-They trotted where they could see the road. Where the hedges grew in over it they walked, and Kaelin kept to the other verge as he’d said he would. Once an old woman with a milk pail answered him out of the dark. Then there was only the road under the horses and the frogs in the ditches.
-
-At first light a boy let them water the horses at his father’s trough. It was too high for the smallest horse, so he fetched a bucket and came back with it slopping over both hands. Brenna got down and went back with him for another. When she remounted she had two wet boot tops and a knucklebone in her palm.
-
-“He gave you that?” Kimmi asked.
-
-“Sold it to me. My girl’s got four and swears she can’t play with four.”
-
-“What did he charge you?”
-
-“The buckle off my old glove.”
-
-Kimmi glanced down at Brenna’s hands. “You liked that buckle.”
-
-“I liked not having to hear about the fifth bone before breakfast.”
-
-By the time they crossed the Silverrun they’d worn the shine off five mornings’ worth of dew. The ferryman took the horses two at a time and had them stand head to tail on his deck. On the north bank, women in rolled sleeves were picking through what the flood had left in the willows. One held up a good length of roof gutter and called to another to come see.
+They crossed the Silverrun on the second morning. The ferryman took the horses two at a time and had them stand head to tail on his deck. On the north bank, women in rolled sleeves were picking through what the flood had left in the willows. One held up a good length of roof gutter and called to another to come see.
 
 Beyond the river there were fewer hedges. Boys drove pigs out under oaks marked with axe cuts. At a sawpit a man rose out of the ground, white to the eyebrows with dust, and stood blinking at the five of them as they went past. Pairs of old paving stones showed through at intervals, the grass between them worn smooth.
 
-Torven drew his horse up at a seep in the road. He was broad enough that Kimmi often had to get around him to see what he was looking at. This time he leaned out of her way.
+The next day, a little before noon, Torven drew his horse up at a seep in the road. He was broad enough that Kimmi often had to get around him to see what he was looking at. This time he leaned out of her way.
 
 “See the small ones?”
 
@@ -94,6 +76,36 @@ They rode on as far as a stone watering trough fed by a spring. Kimmi’s mare s
 
 Brenna felt under her mare’s saddlecloth and came away with a wet palm. Kimmi told her to give the horse a little longer. Garrick carried the saddles away from the water and took a heel of bread up the rise without being asked.
 
-An old wall ran behind the trough. Kimmi sat on a fallen length of it and dug out the last apple she’d bought at the river. It had a brown patch the shape of her thumb. Kaelin came over, wiped his knife on his sleeve, and held out his hand. She gave him the apple. He sat beside her and cut around the bruise.
+On the other side of the old wall, well out of sight of the horses and their keepers, Kaelin was having trouble with a pebble.
+
+Kimmi could tell by the set of his mouth that he’d been at it for some time. She leaned over the stones. A small white chip of quartz lay in a patch of bare earth between his boots, with a line drawn in the dirt a finger’s breadth beyond it.
+
+“How long have you got?” she asked him.
+
+He held up a finger.
+
+She checked on the others. Brenna was down at the spring sponging her mare’s back. The two men were together on the rise. Kimmi came around the end of the wall and crouched beside him.
+
+A little muscle jumped in his cheek.
+
+The pebble stirred. A grain or two of dirt rolled out from under it and it came to rest again, a good half a finger short of the line.
+
+Kaelin blew out a long breath.
+
+“Power?” she asked softly.
+
+He nodded. “I had it right that time. I could feel it take hold.”
+
+“You want it over there?”
+
+“Yes.”
+
+She picked it up and put it on the line.
+
+He looked at her hand. “You make it look so easy.”
+
+She bumped him with her shoulder as she stood up. He was still grinning when he rubbed out the line with his boot.
+
+Kimmi sat on a fallen length of it and dug out the last apple she’d bought at the river. It had a brown patch the shape of her thumb. Kaelin came over, wiped his knife on his sleeve, and held out his hand. She gave him the apple. He sat beside her and cut around the bruise.
 
 Kimmi took the piece he offered. She ate it, watching him. He was close enough that she could see the pale stubble along his jaw and the nick on his knuckle where the knife had slipped some other day. The blade paused. He did not look at her. Then he went on cutting, his shoulder against hers, and kept his eyes on the apple.

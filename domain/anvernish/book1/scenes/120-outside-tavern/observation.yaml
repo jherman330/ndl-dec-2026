@@ -55,7 +55,7 @@ enrichment:
       excerpt: Kimmi held the tavern door while Brenna and the two from the dice came out.
     id: garrick-outside
     name: Garrick
-    summary: Garrick is one of the two from the dice who come out with Kimmi. He waits for Torven.
+    summary: Garrick is one of the two from the dice who come out with Kimmi. He asks whether anyone else is coming.
   - basis: inferred
     evidence:
     - basis: inferred
@@ -125,12 +125,12 @@ immediate_continuity:
 - duration: immediate
   evidence:
   - basis: explicit
-    excerpt: Five horses stood along the rail
+    excerpt: Five saddled horses stood along the rail
   - basis: explicit
     excerpt: Close enough to hear me,” she said to the three.
   id: five-riders
   subject: domain/anvernish/world/bios/kimmi
-  summary: Five horses stood at the rail. The party leaving is Kimmi, Kaelin, Garrick, Brenna, and Torven. All five are named.
+  summary: Five saddled horses stood at the rail. The party leaving is Kimmi, Kaelin, Garrick, Brenna, and Torven. All five are named.
 - duration: immediate
   evidence:
   - basis: explicit
@@ -159,7 +159,7 @@ prior_state:
   complete: false
   include_draft: true
   as_of: domain/anvernish/book1/scenes/110-tavern
-prose_hash: 55a832635ff5168fc0ee8da3d65207dccabdeb2fd2393a804abd13a61068ee95
+prose_hash: 0e3585d5b630b29daf318dc2f6efad989745df2f315484839d21a1d8f9ab7933
 prose_ref: domain/anvernish/book1/scenes/120-outside-tavern/prose/prose.md
 reader_revelations:
 - basis: explicit
@@ -221,7 +221,7 @@ reconciliations:
   key: current
   notes: The chosen party leaves the tavern yard. The traveling patrol is distinct from any remaining Watch personnel in Highmere. The remaining Highmere watch is not followed. Their later location is not shown.
   subject: the-watch
-revision: 9
+revision: 10
 scene_id: domain/anvernish/book1/scenes/120-outside-tavern
 scope: book-present
 status: draft

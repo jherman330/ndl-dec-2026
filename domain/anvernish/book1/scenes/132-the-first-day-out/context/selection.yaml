@@ -1,0 +1,57 @@
+input_hash: 20d6c94facd4f5addb3f480fe1ff4f1d1fc920072e1ab0fb471a14ca3f73eb96
+selected:
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 4-character
+  rationale: Individual company voices.
+- source_id: domain/anvernish/world/bios/garrick
+  section_id: 4-character
+  rationale: Individual company voices.
+- source_id: domain/anvernish/world/bios/torven
+  section_id: 4-character
+  rationale: Individual company voices.
+- source_id: domain/anvernish/world/bios/kimmi
+  section_id: 4-character
+  rationale: Individual company voices.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 4-character
+  rationale: Individual company voices.
+- source_id: domain/anvernish/world/politics
+  section_id: 2-the-watch
+  rationale: Departure from Highmere
+- source_id: domain/anvernish/world/geography
+  section_id: 4-highmere
+  rationale: Departure from Highmere
+- source_id: domain/anvernish/world/highmere
+  section_id: gates-and-access
+  rationale: Departure from Highmere
+projection:
+- kind: character
+  text: Kimmi commands. Kaelin is her oldest friend. Brenna has dry humor and veteran judgment, Garrick is practical, Torven observant.
+  sources:
+  - source_id: domain/anvernish/world/bios/brenna
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/garrick
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/torven
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/kimmi
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 4-character
+- kind: world
+  text: Highmere is the seat of the Watch. Kimmi commands four soldiers on a mounted investigation to Stonehollow.
+  sources:
+  - source_id: domain/anvernish/world/politics
+    section_id: 2-the-watch
+  - source_id: domain/anvernish/world/geography
+    section_id: 4-highmere
+  - source_id: domain/anvernish/world/highmere
+    section_id: gates-and-access
+inventory_includes: []
+requested_sources: []
+scene_id: domain/anvernish/book1/scenes/132-the-first-day-out
+work: domain/anvernish/book1/work
+type: context-selection
+status: draft
+freshness: current
+id: domain/anvernish/book1/scenes/132-the-first-day-out/context/selection

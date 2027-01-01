@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/130-childhood-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/130-childhood
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 9
+    rationale: "\"The horse was still on its feet.\" Successive reversals allow barely a breath between the leisurely schoolwork and the long wait at the gate."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+  - dimension: action_intensity
+    value: 9
+    rationale: "\"He wrenched himself to the left.\" Running under a child’s weight makes each sudden dodge punishing."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+  - dimension: dramatic_tension
+    value: 10
+    rationale: "\"There was nothing between him and the yard.\" Visible safety makes the danger of turning back immediate."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+  - dimension: emotional_intensity
+    value: 10
+    rationale: "\"The cup knocked against her teeth.\" Terror carries into the quiet of shelter and the wait for family."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+  - dimension: character_development
+    value: 8
+    rationale: "\"He shook off the girl's hand and went back.\" The decision redirects his flight and commits him to carrying Kimmi through danger."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: medium
+  - dimension: character_revelation
+    value: 9
+    rationale: "\"It was the boy's name\" reveals how completely the child Kimmi failed to save still occupies her even through injury."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+  - dimension: worldbuilding
+    value: 8
+    rationale: "\"A third watchman stepped into that gap.\" The coordinated defense answers the creatures’ paired calls and shows how the village survives."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 7
+    rationale: "\"When she comes\" leaves the fate of both families painfully uncertain as each arrival offers a possible answer."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: medium
+  - dimension: stakes
+    value: 10
+    rationale: "\"The boy vanished between the desks.\" Losing a child in mid-rescue makes death an immediate possibility for anyone."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+  - dimension: humor_and_levity
+    value: 1
+    rationale: "\"as if she meant to cut them into the slate\" gives Kimmi’s determination a fleeting comic edge."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: medium
+  - dimension: narrative_progression
+    value: 9
+    rationale: "\"The others went past Kaelin into the village.\" The children reach shelter as the defense moves into streets they fled."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 7
+    rationale: "\"Inside that strand, Kaelin saw another.\" The line continues through solid wood into an unfamiliar layer of the visible world."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+  - dimension: intimacy
+    value: 9
+    rationale: "\"she'd left half of it for him.\" Sharing a blanket returns the care of the opening chalk exchange after a terrifying separation."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high
+  - dimension: discovery
+    value: 9
+    rationale: "\"the same hard note\" confirms that Kaelin heard the fall ahead of time, knowledge the reader can apply to the next ambush."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    confidence: high

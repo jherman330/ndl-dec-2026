@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/220-observe-scene-132-the-first-day-out
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/132-the-first-day-out
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/132-the-first-day-out
+- domain/anvernish/book1/beats/132-the-first-day-out
+- domain/anvernish/book1/heatmaps/132-the-first-day-out
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/132-the-first-day-out/prose/prose.md
+- domain/anvernish/book1/observations/132-the-first-day-out
+- domain/anvernish/book1/worldstate/132-the-first-day-out
+prompt: >-
+  Record the fifth bone here, before the ferry.
+next_action: >-
+  Retain the provisional state and contributions without approving them.

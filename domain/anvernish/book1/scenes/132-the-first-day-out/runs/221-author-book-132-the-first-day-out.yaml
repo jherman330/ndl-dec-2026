@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/221-author-book-132-the-first-day-out
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/132-the-first-day-out
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/132-the-first-day-out
+- domain/anvernish/book1/beats/132-the-first-day-out
+- domain/anvernish/book1/heatmaps/132-the-first-day-out
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/132-the-first-day-out/prose/prose.md
+- domain/anvernish/book1/observations/132-the-first-day-out
+- domain/anvernish/book1/worldstate/132-the-first-day-out
+- domain/anvernish/book1/heatmaps/132-the-first-day-out-observed
+prompt: >-
+  Recover the miller and fifth bone from the road. The tune and runaway hoop give the adults room to laugh.
+next_action: >-
+  Leave the road on the returning tune.

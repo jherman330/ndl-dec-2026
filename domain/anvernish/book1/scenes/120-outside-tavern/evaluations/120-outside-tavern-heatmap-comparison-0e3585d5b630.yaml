@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/evaluations/120-outside-tavern-heatmap-comparison-0e3585d5b630
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/120-outside-tavern
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/120-outside-tavern-observed
+    claim: All fourteen scores and previous discrepancies hold for prose 0e3585d5b630.
+    reason: The five saddled mounts are distinct from the messenger’s horse. Garrick now asks the second question and Torven supplies the punch line. The shorter departure keeps the close coordination of the lead pair. The humor and progression quotations now follow this wording.
+    locator: domain/anvernish/book1/scenes/120-outside-tavern
+    severity: note

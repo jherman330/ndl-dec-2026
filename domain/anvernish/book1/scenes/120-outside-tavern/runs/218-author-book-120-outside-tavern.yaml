@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/218-author-book-120-outside-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/120-outside-tavern
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/120-outside-tavern
+- domain/anvernish/book1/beats/120-outside-tavern
+- domain/anvernish/book1/heatmaps/120-outside-tavern
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/120-outside-tavern/prose/prose.md
+- domain/anvernish/book1/observations/120-outside-tavern
+- domain/anvernish/book1/worldstate/120-outside-tavern
+- domain/anvernish/book1/heatmaps/120-outside-tavern-observed
+prompt: >-
+  Five saddled horses distinguish the mounts from the messenger’s. Split the teasing, restore the original closing paragraph.
+next_action: >-
+  Shoulder to shoulder into childhood.

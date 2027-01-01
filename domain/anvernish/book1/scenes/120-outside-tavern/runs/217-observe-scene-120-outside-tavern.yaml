@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/217-observe-scene-120-outside-tavern
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/120-outside-tavern
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/120-outside-tavern
+- domain/anvernish/book1/beats/120-outside-tavern
+- domain/anvernish/book1/heatmaps/120-outside-tavern
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/120-outside-tavern/prose/prose.md
+- domain/anvernish/book1/observations/120-outside-tavern
+- domain/anvernish/book1/worldstate/120-outside-tavern
+prompt: >-
+  All five are named. Preserve the unanswered conditions ahead.
+next_action: >-
+  Retain the provisional state and contributions without approving them.

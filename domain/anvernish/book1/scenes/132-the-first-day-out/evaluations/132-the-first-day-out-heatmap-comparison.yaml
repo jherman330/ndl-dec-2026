@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/132-the-first-day-out-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/132-the-first-day-out
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/132-the-first-day-out
+    claim: "Prescribed to observed — humor and levity 6 to 9, emotional intensity 4 to 6, character development 0 to 2, intimacy 6 to 7."
+    reason: "The singing joke recruits the riders one by one and returns in the corrected final note. The shared laughter gives the ride its shape."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/132-the-first-day-out
+    claim: "Prescribed to observed — discovery 2 to 5, character revelation 7 to 6."
+    reason: "The price of the fifth bone gives the reader a concrete measure of Brenna’s generosity and Kimmi’s attention to her."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/132-the-first-day-out
+    claim: "Prescribed to observed — pacing 4 to 5, action intensity 1 to 4, wonder and awe 1 to 4, mystery and intrigue 1 to 2, narrative progression 3 to 4."
+    reason: "An overnight ride, a chase after a hoop and the startling reach of the shadows keep the road lively. The single inquiry brings no news."
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    severity: note

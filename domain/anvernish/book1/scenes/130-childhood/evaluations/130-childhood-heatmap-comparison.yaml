@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/130-childhood-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/130-childhood
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/130-childhood
+    claim: "Prescribed to observed — narrative progression 6 to 9, character development 7 to 8, pacing 8 to 9, action intensity 8 to 9."
+    reason: "Within the childhood timeline, the open door, deliberate return and running escape transform Kaelin’s task in seconds. He now has to keep two children alive."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/130-childhood
+    claim: "Prescribed to observed — dramatic tension 9 to 10, emotional intensity 8 to 10, stakes 9 to 10, intimacy 8 to 9."
+    reason: "The snatched boy makes the danger immediate. The shaking cup and shared blanket carry the children’s fear and care into shelter while their families remain missing from view."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/130-childhood
+    claim: "Prescribed to observed — worldbuilding 7 to 8, wonder and awe 5 to 7, discovery 8 to 9, mystery and intrigue 7 to 7."
+    reason: "The line continuing past the silk and the repeated sound of the harness make perception uncanny. At the gate the strongest remaining question concerns the children’s families."
+    locator: domain/anvernish/book1/scenes/130-childhood
+    severity: note

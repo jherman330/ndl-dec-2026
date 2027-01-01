@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/222-author-book-135-failing-weave
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/135-failing-weave
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/135-failing-weave
+- domain/anvernish/book1/beats/135-failing-weave
+- domain/anvernish/book1/heatmaps/135-failing-weave
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/135-failing-weave/prose/prose.md
+- domain/anvernish/book1/observations/135-failing-weave
+- domain/anvernish/book1/worldstate/135-failing-weave
+- domain/anvernish/book1/heatmaps/135-failing-weave-observed
+prompt: >-
+  Retain the brief descent and patient intelligence. No attribution of wildlife events.
+next_action: >-
+  Return at the ferry.
