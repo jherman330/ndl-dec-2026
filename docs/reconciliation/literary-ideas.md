@@ -17,3 +17,12 @@ Keep one row per idea. Use plain language for captured, under discussion, approv
 | LI-09 | [Concealed multi-weaving](../../domain/anvernish/book1/spine/candidates/seed.md#li-09--concealed-multi-weaving) | Integrated in planning | [0050](../decisions/0050-kaelin-early-multi-weaving.md), [Kaelin](../../domain/anvernish/world/bios/kaelin.md), [journeys](../../domain/anvernish/book1/spine/kaelin-arc.yaml), [commission](../../domain/anvernish/book1/scenes/106-the-commission/scene.yaml) | Pending |
 
 **Enrichment paused.** The opening card review through 202 and high-level walkthrough of the remaining spine are complete. See the [composition checkpoint](sd-05-historical-interludes.md). Keep individual ideas on hold during integrated assessment and manuscript preparation.
+
+## V2 — Manuscript reading feedback
+
+New ideas captured during sequential manuscript review. This is a separate intake round; earlier LI-01 through LI-09 remain intact. Capture is not approval to revise prose or integrate canon.
+
+| ID | Idea and source | Progress | Affected scenes | Realized in prose |
+| --- | --- | --- | --- | --- |
+| V2-LI-01 | [Weave-sight reader orientation](../../domain/anvernish/raw/narrative-ideas/v2/weave-sight-reader-orientation.md) | Captured; author's fuller sensory description pending | [105](../../domain/anvernish/book1/scenes/105-a-morning-by-the-water/scene.yaml) | Pending |
+| V2-LI-02 | [Magical weaving clarity in the commission](../../domain/anvernish/raw/narrative-ideas/v2/commission-magical-weaving-clarity.md) | Captured; coordinate with V2-LI-01 | [106](../../domain/anvernish/book1/scenes/106-the-commission/scene.yaml) | Pending |
