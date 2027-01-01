@@ -26,8 +26,8 @@ scores:
   - dimension: dramatic_tension
     value: 4
     rationale: >
-      The dangerous assignment creates underlying urgency,
-      while the characters remain composed and capable.
+      The tired relay horse and aging report lend quiet urgency
+      to a prompt departure for an investigation.
     locator: domain/anvernish/book1/scenes/120-outside-tavern
     confidence: high
 
@@ -50,8 +50,8 @@ scores:
   - dimension: character_revelation
     value: 8
     rationale: >
-      Introduce Kaelin more directly and establish his
-      initiative, confidence and familiarity with Kimmi.
+      Kaelin's unprompted preparations and attention to the age
+      of the dispatch show how closely he and Kimmi work together.
       Reveal another dimension of Kimmi through her
       unquestioned trust in him.
     locator: domain/anvernish/book1/scenes/120-outside-tavern
@@ -77,8 +77,8 @@ scores:
   - dimension: stakes
     value: 5
     rationale: >
-      Carry forward the urgency and human consequences
-      of the outpost incursion established in the tavern.
+      The miners need protection on the ore road. The group
+      has incomplete information and no report of an attack.
     locator: domain/anvernish/book1/scenes/120-outside-tavern
     confidence: high
 
@@ -120,8 +120,7 @@ scores:
   - dimension: discovery
     value: 5
     rationale: >
-      The reader discovers Kaelin's identity and his
-      significance to Kimmi while remaining unaware
-      of his extraordinary capabilities and history.
+      Readers recognize how much the pair understand without
+      asking. Their shared history begins to unfold in Childhood.
     locator: domain/anvernish/book1/scenes/120-outside-tavern
     confidence: high
