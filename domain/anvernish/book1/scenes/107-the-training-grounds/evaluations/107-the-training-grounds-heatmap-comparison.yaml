@@ -1,0 +1,27 @@
+id: domain/anvernish/book1/evaluations/107-the-training-grounds-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/107-the-training-grounds
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/107-the-training-grounds
+    claim: "Prescribed to observed — character development 1 to 7, narrative progression 2 to 6, discovery 6 to 9."
+    reason: "Kaelin gives up foresight to find a cue anyone can use. The soldier then anticipates the butt strike on his own. Both changes shape the outcome, though their longer reach remains open."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/107-the-training-grounds
+    claim: "Prescribed to observed — pacing 6 to 9, action intensity 6 to 9, dramatic tension 3 to 6, stakes 1 to 3."
+    reason: "The strip boundary and the spear’s second end each turn apparent safety into a hit. Repeated physical reversals keep pressure high for a friendly bout."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/107-the-training-grounds
+    claim: "Prescribed to observed — worldbuilding 4 to 7, mystery and intrigue 2 to 4."
+    reason: "Seeing a blow he cannot avoid gives Time a concrete limit. The boot marks reveal how Brenna arranged it."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/107-the-training-grounds
+    claim: "Prescribed to observed — emotional intensity 3 to 7, humor and levity 6 to 8, intimacy 3 to 6."
+    reason: "The shared inspection of footprints, the thigh slap and the parting joke sustain both competitive delight and affection."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    severity: note

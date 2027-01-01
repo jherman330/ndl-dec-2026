@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/204-author-book-105-a-morning-by-the-water
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/105-a-morning-by-the-water
+- domain/anvernish/book1/beats/105-a-morning-by-the-water
+- domain/anvernish/book1/heatmaps/105-a-morning-by-the-water
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/105-a-morning-by-the-water/prose/prose.md
+- domain/anvernish/book1/observations/105-a-morning-by-the-water
+- domain/anvernish/book1/worldstate/105-a-morning-by-the-water
+- domain/anvernish/book1/heatmaps/105-a-morning-by-the-water-observed
+prompt: >-
+  Fresh manuscript from current selection and creative brief. Reviewed draft 100 carries the returning patrol, no knowledge of the prehistoric opening. Added the yesterday loaf dispute, brittle honey edge and bee. The fisherman corrected a particular expectation about release. A small discovery suits the unchanged larger arc. No correction required.
+next_action: >-
+  Carry the cake and the curiosity into the commission without resetting the morning.

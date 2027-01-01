@@ -1,0 +1,89 @@
+events:
+- id: anticipation
+  summary: Kaelin uses Time to slip to the other side before the thrust develops.
+  basis: explicit
+  evidence:
+  - excerpt: He was moving before her spear had traveled a hand's breadth.
+    basis: explicit
+- id: edge
+  summary: Brenna leads him to the grass. Even forewarned, he takes the touch.
+  basis: explicit
+  evidence:
+  - excerpt: You go to your right when I give you a choice.
+    basis: explicit
+  - excerpt: He tried to beat the spear down.
+    basis: explicit
+- id: lesson
+  summary: He abandons advance sight and is hit too. With space and a cue the soldier learns to beat both ends of the spear.
+  basis: explicit
+  evidence:
+  - excerpt: He let the threads slip apart.
+    basis: explicit
+  - excerpt: he was close enough to put his shoulder against hers and spoil it.
+    basis: explicit
+worldstate_changes:
+- id: at-practice
+  subject: domain/anvernish/world/bios/kaelin
+  dimension: location
+  key: current
+  fact: Kaelin is in the Highmere training yard as practice ends.
+  effect: change
+  duration: immediate
+  evidence:
+  - excerpt: Down the length of the yard men were putting up their weapons.
+    basis: explicit
+  sources:
+  - domain/anvernish/book1/scenes/107-the-training-grounds
+  stance: fact
+  confidence: observed
+  status: draft
+immediate_continuity:
+- id: yard
+  duration: immediate
+  summary: Brenna remains in the yard as the men queue for water.
+  evidence:
+  - excerpt: Brenna tucked her spear under her arm.
+    basis: explicit
+reader_revelations:
+- id: limit
+  statement: Foreknowledge cannot supply space for movement. Kaelin must work out another way to teach an ordinary fighter.
+  basis: explicit
+  evidence:
+  - excerpt: One more step took him out of the strip and lost him the bout.
+    basis: explicit
+character_knowledge:
+- id: cue
+  claim: Kaelin recognizes his habitual early movement with help from Brenna.
+  basis: explicit
+  evidence:
+  - excerpt: How early am I going?
+    basis: explicit
+  character: domain/anvernish/world/bios/kaelin
+  stance: inference
+notes: Brenna exploits a preference in this bout. Do not generalize it to every fight. The yard boundaries govern practice alone.
+new_facts: []
+unresolved: []
+conflicts: []
+reconciliations: []
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates: []
+  character_information: []
+  proposed_canon: []
+scene_id: domain/anvernish/book1/scenes/107-the-training-grounds
+work: domain/anvernish/book1/work
+type: narrative-observation
+status: draft
+freshness: current
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/107-the-training-grounds/prose/prose.md
+prose_hash: cf9f439f6925cb4ac0cf5e82fef684abf42083be394aff60b876bddc817a8ad3
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: false
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+id: domain/anvernish/book1/observations/107-the-training-grounds
+revision: 1

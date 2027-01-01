@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/207-observe-scene-106-veiled-accord-inspection
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/106-veiled-accord-inspection
+- domain/anvernish/book1/beats/106-veiled-accord-inspection
+- domain/anvernish/book1/heatmaps/106-veiled-accord-inspection
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/106-veiled-accord-inspection/prose/prose.md
+- domain/anvernish/book1/observations/106-veiled-accord-inspection
+- domain/anvernish/book1/worldstate/106-veiled-accord-inspection
+prompt: >-
+  Nysera carries a record of what a man heard. Direction and cause have different evidentiary weight. No named threat or canon promotion.
+next_action: >-
+  Retain the provisional state and contributions without approving them.

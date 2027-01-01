@@ -1,0 +1,65 @@
+input_hash: 31186f37061ee9bc4da9f9c04167f06844c376be48f553c9c3ff77f4b8b78175
+selected:
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 4-character
+  rationale: Anticipation, peer teaching and timing.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 6-capabilities
+  rationale: Anticipation, peer teaching and timing.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 10-time
+  rationale: Anticipation, peer teaching and timing.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 4-character
+  rationale: Experienced spear fighter with independent judgment.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 6-capabilities
+  rationale: Experienced spear fighter with independent judgment.
+- source_id: domain/anvernish/world/bios/brenna
+  section_id: 5-relationships
+  rationale: Experienced spear fighter with independent judgment.
+- source_id: domain/anvernish/world/geography
+  section_id: 4-highmere
+  rationale: Training belongs in the Watch Quarter.
+- source_id: domain/anvernish/world/politics
+  section_id: 2-the-watch
+  rationale: Training belongs in the Watch Quarter.
+- source_id: domain/anvernish/world/highmere
+  section_id: districts
+  rationale: Training belongs in the Watch Quarter.
+projection:
+- kind: character
+  text: Kaelin is a trained Watch swordsman. His combat Time lets him anticipate the next half second. He still has to make the movement physically, with space and time enough to do so. He enjoys teaching.
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 6-capabilities
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 10-time
+- kind: character
+  text: Brenna is a respected Watch peer, an experienced soldier who understands reach, timing and Kaelin’s limitations. Let her humor and authority come through shared work.
+  sources:
+  - source_id: domain/anvernish/world/bios/brenna
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/brenna
+    section_id: 6-capabilities
+  - source_id: domain/anvernish/world/bios/brenna
+    section_id: 5-relationships
+- kind: location
+  text: Highmere’s Watch Quarter has barracks, stables, armories and training yards. The patrol came back yesterday. This is practice among fellow soldiers.
+  sources:
+  - source_id: domain/anvernish/world/geography
+    section_id: 4-highmere
+  - source_id: domain/anvernish/world/politics
+    section_id: 2-the-watch
+  - source_id: domain/anvernish/world/highmere
+    section_id: districts
+inventory_includes: []
+requested_sources: []
+scene_id: domain/anvernish/book1/scenes/107-the-training-grounds
+work: domain/anvernish/book1/work
+type: context-selection
+status: draft
+freshness: current
+id: domain/anvernish/book1/scenes/107-the-training-grounds/context/selection

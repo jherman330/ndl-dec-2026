@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/107-the-training-grounds-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/107-the-training-grounds
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 9
+    rationale: "\"Again.\" A win gives way to a loss and a lesson that keeps changing hands with little pause."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: high
+  - dimension: action_intensity
+    value: 9
+    rationale: "\"Twice he had to knock the point wide\" in a nearly continuous series of vigorous exchanges."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: high
+  - dimension: dramatic_tension
+    value: 6
+    rationale: "\"One more step took him out of the strip\" closes the escape even when he can see the blow coming."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: high
+  - dimension: emotional_intensity
+    value: 7
+    rationale: "\"He rubbed his ribs, delighted.\" Pleasure in being outplayed grows into exuberance over another man’s success."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: high
+  - dimension: character_development
+    value: 7
+    rationale: "\"He let the threads slip apart.\" Kaelin abandons his first teaching method and learns the timing his pupil needs."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: high
+  - dimension: character_revelation
+    value: 8
+    rationale: "\"That pleased Kaelin best of all.\" The pupil recognizing his own skill matters more to Kaelin than winning."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: high
+  - dimension: worldbuilding
+    value: 7
+    rationale: "\"The brief certainty went with them.\" The yard shows both the tactical value and the limits of handling Time."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 4
+    rationale: "\"How early am I going?\" The puzzle of the failed demonstration is pointed but quickly answered."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: stakes
+    value: 3
+    rationale: "\"lost him the bout\" sets a modest competitive cost alongside bruises."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 8
+    rationale: "\"That's a comfort\" makes a direct hit into a joke shared across ranks of experience. Teasing lasts to the final line."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: high
+  - dimension: narrative_progression
+    value: 6
+    rationale: "\"he was close enough to put his shoulder against hers\" completes the pupil’s move from repeated failure to mastery of this exchange."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 6
+    rationale: "\"the small space of time that lay open to him\" makes an ordinary thrust briefly visible twice."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: high
+  - dimension: intimacy
+    value: 6
+    rationale: "\"Four. There's one under mine.\" The pair can linger together over the exact measure of his defeat."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: medium
+  - dimension: discovery
+    value: 9
+    rationale: "\"Wait till she puts her weight on it.\" The reader learns a usable cue after seeing why foresight alone fails as instruction."
+    locator: domain/anvernish/book1/scenes/107-the-training-grounds
+    confidence: high

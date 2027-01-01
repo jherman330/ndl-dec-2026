@@ -1,0 +1,27 @@
+id: domain/anvernish/book1/evaluations/106-the-commission-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/106-the-commission
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/106-the-commission
+    claim: "Prescribed to observed — character development 0 to 5, intimacy 2 to 6, discovery 5 to 8."
+    reason: "The cleaner turns Kaelin’s palm up and lets his own scar teach him to consider repeated wear. His judgment changes while his magical ability holds steady."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/106-the-commission
+    claim: "Prescribed to observed — pacing 4 to 7, dramatic tension 2 to 5, stakes 2 to 4, narrative progression 4 to 7."
+    reason: "The expensive working fails, the proposed fix proves short-lived in principle, and a second solution survives repeated tests. Those reversals keep the exchange brisk."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/106-the-commission
+    claim: "Prescribed to observed — action intensity 1 to 2, worldbuilding 6 to 8, mystery and intrigue 6 to 6."
+    reason: "Small adjustments reveal how tension travels. Intrigue matches the target, though the shifting threads draw more attention than the unnamed recipient."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/106-the-commission
+    claim: "Prescribed to observed — emotional intensity 3 to 4, character revelation 6 to 7, humor and levity 4 to 7."
+    reason: "The hands hidden under the table return to hold the frame. That running joke makes Kaelin’s absorption particularly legible."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    severity: note

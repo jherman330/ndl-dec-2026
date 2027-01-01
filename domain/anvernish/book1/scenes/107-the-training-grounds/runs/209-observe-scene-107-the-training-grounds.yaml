@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/209-observe-scene-107-the-training-grounds
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/107-the-training-grounds
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/107-the-training-grounds
+- domain/anvernish/book1/beats/107-the-training-grounds
+- domain/anvernish/book1/heatmaps/107-the-training-grounds
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/107-the-training-grounds/prose/prose.md
+- domain/anvernish/book1/observations/107-the-training-grounds
+- domain/anvernish/book1/worldstate/107-the-training-grounds
+prompt: >-
+  Observe the learned adjustment and ordinary limits.
+next_action: >-
+  Retain the provisional state and contributions without approving them.

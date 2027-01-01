@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/206-author-book-106-the-commission
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/106-the-commission
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/106-the-commission
+- domain/anvernish/book1/beats/106-the-commission
+- domain/anvernish/book1/heatmaps/106-the-commission
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/106-the-commission/prose/prose.md
+- domain/anvernish/book1/observations/106-the-commission
+- domain/anvernish/book1/worldstate/106-the-commission
+- domain/anvernish/book1/heatmaps/106-the-commission-observed
+prompt: >-
+  New scene following the river without a manuscript break. Carry provisional honey on his hands. Chose a frame, repeated contraction and a scar under the finger as a tradeswoman’s practical demonstration. The blind reading followed the repair without identifying the commission.
+next_action: >-
+  Cut to Nysera. Delivery remains offstage before the Gift.

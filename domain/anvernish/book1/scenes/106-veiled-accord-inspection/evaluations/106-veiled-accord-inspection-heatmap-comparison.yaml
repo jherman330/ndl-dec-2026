@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/106-veiled-accord-inspection-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/106-veiled-accord-inspection
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/106-veiled-accord-inspection
+    claim: "Prescribed to observed — mystery and intrigue 4 to 8, dramatic tension 1 to 4, stakes 1 to 3, discovery 4 to 7."
+    reason: "The guard supplies a before and after for the nighttime traffic. Against centuries of quiet the change invites suspicion, even with early feed a credible explanation."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/106-veiled-accord-inspection
+    claim: "Prescribed to observed — worldbuilding 6 to 8, wonder and awe 0 to 2, action intensity 0 to 1, pacing 3 to 4, narrative progression 3 to 5."
+    reason: "The carved countdown and old handwriting give a seated visit unusual historical depth. Recording the exact hollow gives Nysera a lead."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/106-veiled-accord-inspection
+    claim: "Prescribed to observed — intimacy 2 to 5, humor and levity 5 to 7, emotional intensity 2 to 3, character development 0 to 2, character revelation 7 to 6."
+    reason: "The two childhood stories carry the teasing into personal territory. Nysera warms to the guard and takes his account seriously, a small shift within an established habit of listening."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    severity: note

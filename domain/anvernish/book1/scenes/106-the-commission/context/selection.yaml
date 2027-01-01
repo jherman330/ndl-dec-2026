@@ -1,0 +1,42 @@
+input_hash: f25e1ba4470e7ac9f71633fad32099e394a8cdec2543e5de97835b585d79575d
+selected:
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 4-character
+  rationale: Keep contributions complementary.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 6-capabilities
+  rationale: Keep contributions complementary.
+- source_id: domain/anvernish/world/geography
+  section_id: 4-highmere
+  rationale: Separate ordinary trade from exceptional commission.
+- source_id: domain/anvernish/world/highmere
+  section_id: everyday-commerce
+  rationale: Separate ordinary trade from exceptional commission.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 4-weave-sight
+  rationale: Separate ordinary trade from exceptional commission.
+projection:
+- kind: character
+  text: Kaelin has a sharp eye for the instant when crossings move. He can observe an arrangement he cannot make. His own private experiments outside Time confer no skill at binding.
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 6-capabilities
+- kind: world
+  text: A professional cleaner in Highmere uses practical weaving for clothing and armor. A compact commission is expensive even for this capable woman. She does all the weaving. Keep attention on the timing of a fault as she reduces the scale. Any private purpose and future delivery stay outside the exchange.
+  sources:
+  - source_id: domain/anvernish/world/geography
+    section_id: 4-highmere
+  - source_id: domain/anvernish/world/highmere
+    section_id: everyday-commerce
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 4-weave-sight
+inventory_includes: []
+requested_sources: []
+scene_id: domain/anvernish/book1/scenes/106-the-commission
+work: domain/anvernish/book1/work
+type: context-selection
+status: draft
+freshness: current
+id: domain/anvernish/book1/scenes/106-the-commission/context/selection

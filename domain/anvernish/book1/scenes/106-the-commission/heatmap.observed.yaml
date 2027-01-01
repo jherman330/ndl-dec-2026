@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/106-the-commission-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/106-the-commission
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 7
+    rationale: "\"Once.\" A single word reverses an apparent solution, one of several quick turns around the worktable."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: high
+  - dimension: action_intensity
+    value: 2
+    rationale: "\"She worked the snarl apart a little at a time\" with sustained dexterity and little exertion."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: high
+  - dimension: dramatic_tension
+    value: 5
+    rationale: "\"a whole side of the working came loose\" gives the next attempt a visible risk of failure."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: high
+  - dimension: emotional_intensity
+    value: 4
+    rationale: "\"He bit the inside of his cheek.\" Amusement yields to enough absorption to forget his own precaution."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: character_development
+    value: 5
+    rationale: "\"He looked down at the turn he'd chosen.\" He now judges his fix by a week of use."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: high
+  - dimension: character_revelation
+    value: 7
+    rationale: "\"On the fourth try Kaelin realized he was holding the frame.\" Curiosity wins out over a very deliberate resolve."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: high
+  - dimension: worldbuilding
+    value: 8
+    rationale: "\"a little slack out of three turns farther along\" shows how tension travels and why skilled labor commands a price."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 6
+    rationale: "\"They do now.\" The difference between rest and motion becomes a puzzle both workers pursue."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: high
+  - dimension: stakes
+    value: 4
+    rationale: "\"a sum he'd had to go home and sit down to consider\" makes the outcome matter to his purse."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 7
+    rationale: "\"Not you\" lands amid a steady exchange of jokes about failure, labor and fees."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: high
+  - dimension: narrative_progression
+    value: 7
+    rationale: "\"She took the working down to the breadth of a copper.\" Repeated success clears the central obstacle while finishing remains."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 4
+    rationale: "\"a bright little snarl\" lends brief enchantment to an otherwise practical demonstration."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: intimacy
+    value: 6
+    rationale: "\"She took his hand and turned it palm up.\" A personal scar becomes a shared way to understand wear."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: medium
+  - dimension: discovery
+    value: 8
+    rationale: "\"With every drawing in and letting out\" reveals why a working fix could still wear through, a second discovery beyond the slipped thread."
+    locator: domain/anvernish/book1/scenes/106-the-commission
+    confidence: high

@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/208-author-book-106-veiled-accord-inspection
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/106-veiled-accord-inspection
+- domain/anvernish/book1/beats/106-veiled-accord-inspection
+- domain/anvernish/book1/heatmaps/106-veiled-accord-inspection
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/106-veiled-accord-inspection/prose/prose.md
+- domain/anvernish/book1/observations/106-veiled-accord-inspection
+- domain/anvernish/book1/worldstate/106-veiled-accord-inspection
+- domain/anvernish/book1/heatmaps/106-veiled-accord-inspection-observed
+prompt: >-
+  Fresh interview with no Watch knowledge. The grandfather’s table, sleeve marks, kettle and rival sack and pot stories give the guard a history. The blind reading inferred movement uphill. Keep the independent explanation of early feed credible.
+next_action: >-
+  Return to the yard in Highmere. Reserve assessment across territories for 181.

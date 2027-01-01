@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/210-author-book-107-the-training-grounds
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/107-the-training-grounds
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/107-the-training-grounds
+- domain/anvernish/book1/beats/107-the-training-grounds
+- domain/anvernish/book1/heatmaps/107-the-training-grounds
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/107-the-training-grounds/prose/prose.md
+- domain/anvernish/book1/observations/107-the-training-grounds
+- domain/anvernish/book1/worldstate/107-the-training-grounds
+- domain/anvernish/book1/heatmaps/107-the-training-grounds-observed
+prompt: >-
+  Boot tracks reveal the trap. The pupil adapts to both ends of the spear. Brief uncertainty about the grass resolves on the hit. Retain the timing.
+next_action: >-
+  Stay with the company for the gift.

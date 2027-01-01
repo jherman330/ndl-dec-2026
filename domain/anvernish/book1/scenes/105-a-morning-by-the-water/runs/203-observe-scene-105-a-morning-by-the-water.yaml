@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/203-observe-scene-105-a-morning-by-the-water
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/105-a-morning-by-the-water
+- domain/anvernish/book1/beats/105-a-morning-by-the-water
+- domain/anvernish/book1/heatmaps/105-a-morning-by-the-water
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/105-a-morning-by-the-water/prose/prose.md
+- domain/anvernish/book1/observations/105-a-morning-by-the-water
+- domain/anvernish/book1/worldstate/105-a-morning-by-the-water
+prompt: >-
+  The cake habit is a draft character contribution. The six years describe a purchase, not service. Corrected punctuation in the stored departure fact after a shell encoding substitution.
+next_action: >-
+  Retain the provisional state and contributions without approving them.

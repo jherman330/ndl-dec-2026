@@ -1,0 +1,55 @@
+input_hash: 64c827402f35df0ab35c372936fb941fba147455ef6c5181c7a7d53a00d0992b
+selected:
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 4-character
+  rationale: Keep the morning his own.
+- source_id: domain/anvernish/world/bios/kaelin
+  section_id: 6-capabilities
+  rationale: Keep the morning his own.
+- source_id: domain/anvernish/world/geography
+  section_id: 4-highmere
+  rationale: Hold the baker and fishermen in the established city.
+- source_id: domain/anvernish/world/highmere
+  section_id: everyday-commerce
+  rationale: Hold the baker and fishermen in the established city.
+- source_id: domain/anvernish/world/highmere
+  section_id: districts
+  rationale: Hold the baker and fishermen in the established city.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 4-weave-sight
+  rationale: Power and perceptual limits.
+- source_id: domain/anvernish/world/magic-system
+  section_id: 11-power
+  rationale: Power and perceptual limits.
+projection:
+- kind: character
+  text: Kaelin is a curious, observant twenty-four-year-old soldier who takes pleasure in working things out. His practiced dimension is Time. He can follow details of weaves well beyond his practical skill. He has no reason to put that to a test this morning.
+  sources:
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 4-character
+  - source_id: domain/anvernish/world/bios/kaelin
+    section_id: 6-capabilities
+- kind: location
+  text: At the Golden Crust, Agnes Butterfield, fifty-two, opens before sunrise and sells bread, fruit pastries and honey cakes. Riverward has fisheries, warehouses and boatyards along the Silverrun.
+  sources:
+  - source_id: domain/anvernish/world/geography
+    section_id: 4-highmere
+  - source_id: domain/anvernish/world/highmere
+    section_id: everyday-commerce
+  - source_id: domain/anvernish/world/highmere
+    section_id: districts
+- kind: magic
+  text: A well-timed impulse of Power can give the cast more reach. The fisherman alone does this. Deliberately opened sight shows natural and arranged threads together. Understanding an effect does not confer control.
+  sources:
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 4-weave-sight
+  - source_id: domain/anvernish/world/magic-system
+    section_id: 11-power
+inventory_includes: []
+requested_sources: []
+scene_id: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+work: domain/anvernish/book1/work
+type: context-selection
+status: draft
+freshness: current
+id: domain/anvernish/book1/scenes/105-a-morning-by-the-water/context/selection

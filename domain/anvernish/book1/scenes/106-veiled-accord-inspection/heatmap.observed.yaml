@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/106-veiled-accord-inspection-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    rationale: "\"He drew a breath.\" The leisurely account of boredom gives way to one consequential question about the night."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: high
+  - dimension: action_intensity
+    value: 1
+    rationale: "\"Nysera bent down.\" Looking under furniture is about as strenuous as this visit gets."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: high
+  - dimension: dramatic_tension
+    value: 4
+    rationale: "\"People?\" Brief alarm at the traffic subsides into uncertainty about the animals."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 3
+    rationale: "\"She came up smiling.\" Sympathy and amusement warm a routine inspection."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: high
+  - dimension: character_development
+    value: 2
+    rationale: "\"She liked him better for taking his time.\" Her opinion shifts slightly within an otherwise steady approach."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: character_revelation
+    value: 6
+    rationale: "\"along with his thought about the feed\" shows how carefully Nysera preserves another observer’s judgment."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: high
+  - dimension: worldbuilding
+    value: 8
+    rationale: "\"For centuries\" gives the duty historical depth while competing childhood threats show how the story travels."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 8
+    rationale: "\"Now some nights it's like somebody turning stock out through a gate.\" An unexplained surge of movement puts centuries of reassurance in doubt."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: high
+  - dimension: stakes
+    value: 3
+    rationale: "\"an imprisonment here\" hints at a cost to missing a warning, though immediate harm remains remote."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 7
+    rationale: "\"I was in bed.\" Deadpan replies carry the conversation from bad tea to the closing count."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: high
+  - dimension: narrative_progression
+    value: 5
+    rationale: "\"She had him show her where the sound came from\" turns an uneventful report into a precise lead."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 2
+    rationale: "\"the first hand in one of the copies\" gives a faint sense of the long reach of the watch."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: intimacy
+    value: 5
+    rationale: "\"With the sack?\" Recognition of a shared childhood fear draws guard and inspector into easy confidence."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: medium
+  - dimension: discovery
+    value: 7
+    rationale: "\"the odd one go by\" supplies a baseline that lets the reader recognize a change hidden in a report of nothing."
+    locator: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+    confidence: high

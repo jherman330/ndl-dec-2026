@@ -1,0 +1,92 @@
+events:
+- id: misalignment
+  summary: Kaelin gets the cleaner to watch a pair of threads at the moment of release.
+  basis: explicit
+  evidence:
+  - excerpt: One of the two threads had rolled under its neighbor and come up on the wrong side.
+    basis: explicit
+- id: wear
+  summary: The cleaner uses his old sword-grip injury to show why his suggested solution will wear. She redistributes slack elsewhere.
+  basis: explicit
+  evidence:
+  - excerpt: Bad binding on a sword grip.
+    basis: explicit
+  - excerpt: She left the troublesome pair alone and eased a little slack out of three turns farther along.
+    basis: explicit
+- id: success
+  summary: She achieves repeated contraction. He ends up holding the frame again.
+  basis: explicit
+  evidence:
+  - excerpt: On the fourth try Kaelin realized he was holding the frame.
+    basis: explicit
+worldstate_changes:
+- id: pending-order
+  subject: domain/anvernish/world/bios/kaelin
+  dimension: commitments
+  key: commission
+  fact: The professional cleaner still has finishing work on the commission when Kaelin leaves.
+  effect: establish
+  duration: temporary
+  evidence:
+  - excerpt: a good deal of finishing still to do.
+    basis: explicit
+  sources:
+  - domain/anvernish/book1/scenes/106-the-commission
+  stance: fact
+  confidence: observed
+  status: draft
+immediate_continuity:
+- id: shop-departure
+  duration: immediate
+  summary: Kaelin leaves the work with the cleaner.
+  evidence:
+  - excerpt: He left her laughing
+    basis: explicit
+reader_revelations:
+- id: price
+  statement: The small working has cost significant money and labor.
+  basis: explicit
+  evidence:
+  - excerpt: a sum he'd had to go home and sit down to consider.
+    basis: explicit
+unresolved:
+- id: purpose
+  question: What is the compact working for?
+  evidence:
+  - excerpt: She took the working down to the breadth of a copper.
+    basis: explicit
+enrichment:
+  character_information:
+  - id: sword-grip
+    summary: Kaelin has a narrow scar below his first finger from the binding of a sword grip. The side remains unspecified.
+    basis: explicit
+    evidence:
+    - excerpt: There was a narrow white scar in the thick skin below his first finger.
+      basis: explicit
+    - excerpt: Bad binding on a sword grip.
+      basis: explicit
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates: []
+  proposed_canon: []
+notes: The frame and slack are particular to this job. No general law of portable workings. Recipient and use remain off the page.
+new_facts: []
+character_knowledge: []
+conflicts: []
+reconciliations: []
+scene_id: domain/anvernish/book1/scenes/106-the-commission
+work: domain/anvernish/book1/work
+type: narrative-observation
+status: draft
+freshness: current
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/106-the-commission/prose/prose.md
+prose_hash: 3f524440338eac8fc30eed5dfe4e4802b610b42680a4c1b66bef5c0b60c731c3
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: false
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+id: domain/anvernish/book1/observations/106-the-commission
+revision: 1

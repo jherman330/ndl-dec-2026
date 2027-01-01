@@ -1,0 +1,103 @@
+events:
+- id: corner
+  summary: Agnes knows which cake Kaelin prefers and frees the crisp edge intact.
+  basis: explicit
+  evidence:
+  - excerpt: '"I know which one."'
+    basis: explicit
+  - excerpt: She got the whole of it up in one piece.
+    basis: explicit
+- id: second-look
+  summary: A cast catches his attention. With sight deliberately opened he follows Power at release.
+  basis: explicit
+  evidence:
+  - excerpt: Kaelin opened his sight.
+    basis: explicit
+  - excerpt: A pulse of Power ran the length of the folds and the net sprang away.
+    basis: explicit
+- id: bee
+  summary: He stays long enough to forget breakfast, then finishes it on his way to the cleaner.
+  basis: explicit
+  evidence:
+  - excerpt: He stayed for six more casts.
+    basis: explicit
+  - excerpt: He coaxed the bee onto a crumb on the mooring post
+    basis: explicit
+worldstate_changes:
+- id: river-departure
+  subject: domain/anvernish/world/bios/kaelin
+  dimension: location
+  key: current
+  fact: Kaelin has left the river landing for the cleaner?s shop.
+  effect: change
+  duration: immediate
+  evidence:
+  - excerpt: ate the rest on the way to the cleaner's.
+    basis: explicit
+  sources:
+  - domain/anvernish/book1/scenes/105-a-morning-by-the-water
+  stance: fact
+  confidence: observed
+  status: draft
+immediate_continuity:
+- id: next-stop
+  duration: immediate
+  summary: He is finishing his honey cake en route.
+  evidence:
+  - excerpt: ate the rest on the way to the cleaner's.
+    basis: explicit
+character_knowledge:
+- id: timing
+  character: domain/anvernish/world/bios/kaelin
+  claim: He revises his estimate of the instant of the push but cannot follow the complete pattern.
+  stance: knowledge
+  basis: explicit
+  evidence:
+  - excerpt: He'd been watching
+    basis: explicit
+  - excerpt: He lost the sense of the arrangement at the second crossing.
+    basis: explicit
+reader_revelations:
+- id: perception
+  statement: Voluntary sight allows him to see more than he can follow or do.
+  basis: explicit
+  evidence:
+  - excerpt: Kaelin opened his sight.
+    basis: explicit
+  - excerpt: Kaelin doubted he could have given so much as one lead that neat little kick
+    basis: explicit
+enrichment:
+  character_information:
+  - id: cake-habit
+    summary: Kaelin has a long payday habit of buying a corner honey cake. The duration concerns this purchase, not a date of enlistment.
+    basis: explicit
+    evidence:
+    - excerpt: The first thing Kaelin bought with his pay was a honey cake from the Golden Crust.
+      basis: explicit
+    - excerpt: He had been doing it for six years
+      basis: explicit
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates: []
+  proposed_canon: []
+notes: Agnes is already in Highmere?s profile. The fisherman?s particular technique is observed by Kaelin. No general rule for other weavers.
+new_facts: []
+unresolved: []
+conflicts: []
+reconciliations: []
+scene_id: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+work: domain/anvernish/book1/work
+type: narrative-observation
+status: superseded
+freshness: historical
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/105-a-morning-by-the-water/prose/prose.md
+prose_hash: fc029ed5efb7e81631a93238df37ddbae6360a391e218f54b08ea02d7ea9b35a
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: false
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/100-ordinary-life
+id: domain/anvernish/book1/observations/history/105-a-morning-by-the-water-001
+revision: 1

@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/105-a-morning-by-the-water-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/105-a-morning-by-the-water
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/105-a-morning-by-the-water
+    claim: "Prescribed to observed — character development 0 to 4, narrative progression 2 to 5, discovery 8 to 9, worldbuilding 6 to 8."
+    reason: "Seeing Power travel through the folded net corrects an old theory. The change is narrow but gives Kaelin and the reader a concrete advance in understanding."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/105-a-morning-by-the-water
+    claim: "Prescribed to observed — pacing 3 to 5, action intensity 1 to 3, dramatic tension 0 to 3, mystery and intrigue 3 to 5, stakes 0 to 1."
+    reason: "Repeated throws set the rhythm. Missing one costs little, yet each failed attempt to follow the crossings makes the next throw feel briefly urgent."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/105-a-morning-by-the-water
+    claim: "Prescribed to observed — intimacy 2 to 5, humor and levity 3 to 6, emotional intensity 3 to 5."
+    reason: "Agnes checks that Kaelin has come home whole under cover of a baking joke. His willing turn lets the affection register on both sides."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    severity: note

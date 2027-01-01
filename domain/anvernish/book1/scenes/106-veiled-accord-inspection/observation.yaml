@@ -1,0 +1,90 @@
+events:
+- id: rotation
+  summary: The two discuss his grandfather’s tally on the underside of the table.
+  basis: explicit
+  evidence:
+  - excerpt: He got down to the last four and they kept him another month.
+    basis: explicit
+- id: warning
+  summary: They compare stories told to frighten them into obedience.
+  basis: explicit
+  evidence:
+  - excerpt: Ours had a pot.
+    basis: explicit
+- id: interview
+  summary: Nysera checks which hollow the guard means and records his theory.
+  basis: explicit
+  evidence:
+  - excerpt: He went to some trouble to make sure she had the right hollow.
+    basis: explicit
+worldstate_changes:
+- id: field-note
+  subject: domain/anvernish/world/bios/nysera
+  dimension: knowledge
+  key: lookout-report
+  fact: Nysera has recorded a guard’s account of heavier night traffic in one hollow and his suggestion of early feed.
+  effect: establish
+  duration: temporary
+  evidence:
+  - excerpt: wrote it down, along with his thought about the feed.
+    basis: explicit
+  sources:
+  - domain/anvernish/book1/scenes/106-veiled-accord-inspection
+  stance: fact
+  confidence: observed
+  status: draft
+character_knowledge:
+- id: records
+  claim: Nysera has read old records at Timberfall.
+  basis: explicit
+  evidence:
+  - excerpt: one of the copies at Timberfall had given Nysera considerable difficulty.
+    basis: explicit
+  character: domain/anvernish/world/bios/nysera
+  stance: knowledge
+reader_revelations:
+- id: stories
+  statement: Stories told at home vary despite a common fear.
+  basis: explicit
+  evidence:
+  - excerpt: You had to be in bed before the lid came off.
+    basis: explicit
+immediate_continuity:
+- id: leaving
+  duration: immediate
+  summary: Nysera is ready to leave the guard at his station.
+  evidence:
+  - excerpt: By the time she had her pack on again
+    basis: explicit
+unresolved:
+- id: feed
+  question: Does new feed account for the change?
+  evidence:
+  - excerpt: Might be it's come in early.
+    basis: explicit
+notes: Local variants do not identify a real being. The guard reports sound, not a verified count or migration cause.
+new_facts: []
+conflicts: []
+reconciliations: []
+enrichment:
+  undeclared_established: []
+  new_named: []
+  new_unnamed_candidates: []
+  character_information: []
+  proposed_canon: []
+scene_id: domain/anvernish/book1/scenes/106-veiled-accord-inspection
+work: domain/anvernish/book1/work
+type: narrative-observation
+status: draft
+freshness: current
+scope: book-present
+prose_ref: domain/anvernish/book1/scenes/106-veiled-accord-inspection/prose/prose.md
+prose_hash: 39b79d2d072a2e75c96cf3f7f2b978950282e7358cb9566d6a05276491261858
+prior_state:
+  authoritative: true
+  initial_baseline: approved
+  complete: false
+  include_draft: true
+  as_of: domain/anvernish/book1/scenes/106-the-commission
+id: domain/anvernish/book1/observations/106-veiled-accord-inspection
+revision: 1

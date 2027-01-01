@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/105-a-morning-by-the-water-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 5
+    rationale: "\"He stayed for six more casts.\" Repetition slows the morning around a clear turn in understanding."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: high
+  - dimension: action_intensity
+    value: 3
+    rationale: "\"gathering a length of wet net\" takes steady work, mostly watched from a seat."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: high
+  - dimension: dramatic_tension
+    value: 3
+    rationale: "\"By the time he looked back\" gives each interruption the small cost of a missed cast."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: high
+  - dimension: emotional_intensity
+    value: 5
+    rationale: "\"He wanted very badly to see him do it again.\" Delight sharpens into impatience."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: high
+  - dimension: character_development
+    value: 4
+    rationale: "\"He'd had it wrong all that rainy afternoon.\" A working theory changes while his appetite for the puzzle persists."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: character_revelation
+    value: 7
+    rationale: "\"He'd taken one bite out of the cake.\" Forgetting a six-year treat reveals just how deeply craft absorbs him."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: high
+  - dimension: worldbuilding
+    value: 8
+    rationale: "\"a single thread came up through the landing\" connects ordinary materials to the Power a fisherman can use."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 5
+    rationale: "\"But how in the world did he get the outside edge to go first?\" A specific puzzle survives the first breakthrough."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: high
+  - dimension: stakes
+    value: 1
+    rationale: "\"Here he had the whole cast to himself.\" Only a rare opportunity to watch is at risk."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 6
+    rationale: "\"Done on both sides\" turns a homecoming inspection into a joke, one of several easy exchanges."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: high
+  - dimension: narrative_progression
+    value: 5
+    rationale: "\"by then the fellow was through with it.\" Kaelin solves the timing of a cast he has studied before."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 7
+    rationale: "\"The glare on the river broke into depth.\" A familiar surface opens onto intricate patterns even inside a boot."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: high
+  - dimension: intimacy
+    value: 5
+    rationale: "\"I know which one.\" Years of familiarity let Agnes anticipate the exact pleasure he wants."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: medium
+  - dimension: discovery
+    value: 9
+    rationale: "\"A pulse of Power ran the length of the folds\" lets the reader catch the decisive instant with Kaelin and reconsider the first throw."
+    locator: domain/anvernish/book1/scenes/105-a-morning-by-the-water
+    confidence: high

@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/205-observe-scene-106-the-commission
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/106-the-commission
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/106-the-commission
+- domain/anvernish/book1/beats/106-the-commission
+- domain/anvernish/book1/heatmaps/106-the-commission
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/106-the-commission/prose/prose.md
+- domain/anvernish/book1/observations/106-the-commission
+- domain/anvernish/book1/worldstate/106-the-commission
+prompt: >-
+  The portable working remains unfinished. Scar proposed for review, no binding rule or hand dominance inferred.
+next_action: >-
+  Retain the provisional state and contributions without approving them.
