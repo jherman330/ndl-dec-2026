@@ -1,0 +1,36 @@
+id: domain/anvernish/book1/beats/132-the-first-day-out
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/132-the-first-day-out
+status: draft
+beats:
+  - id: domain/anvernish/book1/beats/132-the-first-day-out#1
+    order: 1
+    beat_type: departure
+    action: >-
+      Return from the children sharing a blanket to Kimmi riding out of Highmere with Kaelin and their three friends. The gatekeeper makes room for them. Kimmi thanks the sleepy miller coming in with flour on the dog beneath his cart. Continue the departure already underway in 120.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/132-the-first-day-out#2
+    order: 2
+    beat_type: setup
+    action: >-
+      The five adjust their pace to what they can see beneath the hedges. Kaelin takes the opposite verge as promised. Keep the old woman's answer out of the dark and the quiet of hoofbeats and frogs in the ditches. Kimmi can rely on him without checking.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/132-the-first-day-out#3
+    order: 3
+    beat_type: levity
+    action: >-
+      As the road allows, Kaelin joins in an exchange that Kimmi genuinely enjoys. Give Garrick and Torven room to respond in their own ways. Shared teasing or a laugh between Kimmi and Kaelin would work. Leave the subject, timing and distribution of lines open.
+    flexibility: flexible
+  - id: domain/anvernish/book1/beats/132-the-first-day-out#4
+    order: 4
+    beat_type: recognition
+    action: >-
+      At first light a boy brings a slopping bucket for the smallest horse. Brenna goes back with him for another and returns with wet boot tops and a knucklebone. Kimmi recognizes what the old glove buckle meant to Brenna. Preserve their exchange through Brenna's answer about hearing of the fifth bone before breakfast.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/132-the-first-day-out#5
+    order: 5
+    beat_type: payoff
+    action: >-
+      The five ride on through the morning countryside. Let Kimmi enjoy the company and the ordinary life along the road. Allow time to pass while the ride is still pleasant. Break for 135 before the Silverrun crossing, with no warning from the riders or the landscape.
+    flexibility: required

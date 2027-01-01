@@ -1,0 +1,80 @@
+id: domain/anvernish/book1/heatmaps/132-the-first-day-out
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/132-the-first-day-out
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    rationale: The night passes quickly. Linger at the trough and let the morning ride unwind.
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: action_intensity
+    value: 1
+    rationale: Riding and watering horses are familiar work.
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 1
+    rationale: The investigation can wait while the five enjoy the road.
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 4
+    rationale: Relief comes from seeing the frightened children grown and happy among friends.
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: character_development
+    value: 0
+    rationale: The ride reveals bonds already formed.
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: character_revelation
+    value: 7
+    rationale: Kimmi knows what Brenna gave up. The price of the fifth bone tells us how well Brenna knows her daughter.
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: worldbuilding
+    value: 5
+    rationale: The miller, hedges and watering stop show the working country outside Highmere.
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: mystery_and_intrigue
+    value: 1
+    rationale: Stonehollow remains a distant question. The road offers no new clues.
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: stakes
+    value: 1
+    rationale: The immediate concerns are getting the horses watered and enjoying the ride.
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 6
+    rationale: Easy company gives Brenna room to land the breakfast joke.
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: narrative_progression
+    value: 3
+    rationale: The patrol clears Highmere and covers the first stretch toward Stonehollow.
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 1
+    rationale: Ordinary countryside holds the attention.
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: intimacy
+    value: 6
+    rationale: Shared amusement and quiet trust carry the warmth of the blanket into adult life.
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+  - dimension: discovery
+    value: 2
+    rationale: The small trade reveals a detail of life in Brenna’s household.
+    locator: domain/anvernish/book1/scenes/132-the-first-day-out
+    confidence: medium
+objective_metrics:
+  beat_count: 5

@@ -4,6 +4,7 @@ work: domain/anvernish/book1/work
 status: draft
 origin: authored
 order: 132
+beats_id: domain/anvernish/book1/beats/132-the-first-day-out
 act_id: domain/anvernish/book1/spine/act-1
 temporal_scope: book-present
 pov: Kimmi
@@ -26,6 +27,8 @@ reader_withhold:
   - The prison, the cause of the disturbances and the later mine emergency.
   - Kaelin's private use of Power and any explicit romantic resolution.
 author_requirements:
+  - Use the opening nine paragraphs of 140-road-to-stonehollow/prose/prose.md verbatim as the foundation, ending before the Silverrun paragraph. Supply that passage at manuscript development. Weave new material around it without repeating the departure from the tavern yard.
+  - Stay with Kimmi. Give Kaelin an active part in the fun and let Garrick and Torven sound like themselves. Leave the joke and who joins in open. Let the contrast with Childhood register without a spoken or remembered comparison.
   - Draw on the existing opening of 140 through the glove-buckle exchange. Count this material once. Preserve the miller, the night ride, the boy helping water the horses and Brenna's humor.
   - Let both adults register as people enjoying the ride before leaving them. Use existing interactions and landscape. No added adventure, creature encounter or magical demonstration.
   - Continue the same departure as 120. Reserve the Silverrun ferry, the observations on the far side, the family, private pebble and apple for 140.

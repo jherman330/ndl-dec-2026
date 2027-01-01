@@ -7,17 +7,12 @@ status: draft
 beats:
   - id: domain/anvernish/book1/beats/140-road-to-stonehollow#1
     order: 1
-    beat_type: departure
+    beat_type: arrival
     action: >
-      The five soldiers leave Highmere behind and begin
-      their journey toward Stonehollow. Establish the
-      practical reality of mounted travel and the
-      seriousness of the assignment. They are riding to
-      investigate incomplete reports from Stonehollow
-      and the mining outpost. They do not yet know that
-      people are missing or that children are trapped.
-      The shield was properly secured at departure.
-      Kaelin keeps to the other verge as he said he would.
+      Resume around day two at the Silverrun ferry. The ferryman
+      takes the horses two at a time, head to tail. Keep the ordinary
+      work along the banks. The five are investigating reports of
+      unusual wildlife and know nothing of a rescue emergency.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/140-road-to-stonehollow#2
@@ -25,11 +20,8 @@ beats:
     beat_type: exposition
     action: >
       Reveal the wider kingdom through compressed but
-      inhabited travel. Keep enough landscape, ferry,
-      countryside, and ordinary work that the journey
-      feels lived rather than summarized. Mark the
-      passage of several days, including the Silverrun
-      crossing.
+      inhabited travel beyond the crossing. Let changing countryside
+      and ordinary work carry the ride toward the third day.
     flexibility: flexible
 
   - id: domain/anvernish/book1/beats/140-road-to-stonehollow#3
@@ -38,12 +30,9 @@ beats:
     action: >
       Establish Garrick, Brenna, and Torven as distinct
       individuals through their behavior, conversation,
-      competencies, and relationships. Introduce Garrick
-      and Torven by name naturally. The reader already
-      knows Brenna. Avoid formal character introductions.
-      Brenna buying a knucklebone for her daughter and
-      Torven reading the animal tracks are the primary
-      supporting-cast revelations.
+      competencies, and relationships. Continue using familiar
+      names. Give Torven's reading of the tracks room to register
+      through Kimmi's experience of riding with him.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/140-road-to-stonehollow#4
