@@ -5,7 +5,7 @@ scene_id: domain/anvernish/book1/scenes/100-ordinary-life
 status: draft
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/100-ordinary-life/prose/prose.md
-prose_hash: 390c458e6050b013de964a2d44c1e812eb274f6171ae06989c4b709a8300bb76
+prose_hash: cd0cd57f2b18776b9ac564c86658cd7e9f36f9f66085c3291ab3f1c001f6821c
 prior_state:
   authoritative: true
   initial_baseline: approved
@@ -48,10 +48,10 @@ events:
   - excerpt: Then they can want it while I wash.
     basis: explicit
 - id: captain-hauls-elsie
-  summary: The captain calls three soldiers to help. Their heels slip until she drops the pack and takes hold too. The four pull Elsie free and the husband falls. She retrieves the pack.
+  summary: Three soldiers cross to the field with the captain. The captain calls three soldiers to help. Their heels slip until she drops the pack and takes hold too. The four pull Elsie free and the husband falls. She retrieves the pack.
   basis: explicit
   evidence:
-  - excerpt: The big man's heels cut two neat furrows in the road.
+  - excerpt: The big man's heels cut two neat furrows between the turnip rows.
     basis: explicit
   - excerpt: The captain dropped the pack at the woman's feet
     basis: explicit
@@ -378,4 +378,4 @@ enrichment:
   proposed_canon: []
 notes: Draft after the shared pull revision. The wife watches the marks in the road. Garrick remains unnamed on the page. No new capability established.
 freshness: current
-revision: 4
+revision: 5

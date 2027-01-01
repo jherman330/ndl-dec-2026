@@ -1,0 +1,19 @@
+id: domain/anvernish/book1/runs/201-observe-scene-100-ordinary-life
+type: run
+work: domain/anvernish/book1/work
+skill: observe-scene
+target: domain/anvernish/book1/scenes/100-ordinary-life
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/100-ordinary-life
+- domain/anvernish/book1/beats/100-ordinary-life
+- domain/anvernish/book1/heatmaps/100-ordinary-life
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/100-ordinary-life/prose/prose.md
+- domain/anvernish/book1/observations/100-ordinary-life
+- domain/anvernish/book1/worldstate/100-ordinary-life
+prompt: >-
+  Current page cd0cd57f2b18. Rechecked against the promoted shared-pull revision including the field gate and turnip rows. Retained supported farm and patrol observations. Removed the superseded solo-haul claim and proposal. The original approval belongs to its archived source. The new observation and state are draft only.
+next_action: >-
+  Carry the returning patrol and borrowed kit as immediate provisional context. No canonical approval.

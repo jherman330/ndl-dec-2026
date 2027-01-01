@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/evaluations/100-ordinary-life-heatmap-comparison-cd0cd57f2b18
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/100-ordinary-life
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/100-ordinary-life-observed
+    claim: All fourteen scores and the earlier comparison still hold for prose cd0cd57f2b18.
+    reason: The plank explains how the soldiers reach the rope and return. Moving the furrows between the turnip rows keeps the same measure of effort and the same sudden halt when the captain joins. All quoted evidence remains intact.
+    locator: domain/anvernish/book1/scenes/100-ordinary-life
+    severity: note

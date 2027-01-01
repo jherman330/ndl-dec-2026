@@ -58,11 +58,11 @@ The captain glanced back over her shoulder. She saw the rope, the woman still ho
 
 "You three. Give her a hand."
 
-The big one came over with two of his fellows. The woman was glad to see the size of him. She was gladder still to let go of the rope.
+The big one and two of his fellows came across the plank at the field gate, the captain at their heels. The woman was glad to see the size of him. She was gladder still to let go of the rope.
 
 "On three," said her husband.
 
-They got Elsie up as far as she had been before and a little farther. There they stayed. The big man's heels cut two neat furrows in the road. Very slowly, and with all three men leaning back against her, Elsie began to let herself down.
+They got Elsie up as far as she had been before and a little farther. There they stayed. The big man's heels cut two neat furrows between the turnip rows. Very slowly, and with all three men leaning back against her, Elsie began to let herself down.
 
 "Room for a little one?"
 
@@ -80,7 +80,7 @@ A cheer went up from the road.
 
 "Carrying your pack."
 
-She gave the woman back her rope with a grin, shouldered the pack again and fell in backwards beside him.
+She gave the woman back her rope with a grin, shouldered the pack again and followed him back to the plank. On the road she turned to walk backwards again.
 
 She watched the man rise from the water, black from hair to knees, with a strand of weed over one ear, and she clapped both hands across her mouth. It did no good. Still walking backwards, she swept him a low and magnificent bow, such as might be offered to a great lord, and both shields slid up and clanged together over her head. Blind beneath them, she carried on toward a gatepost. A fair-haired soldier caught the back of her belt and steered her round it. She didn't look to see whose hand it was. She only leaned her weight into it, let herself be steered, and went on grinning at the field.
 

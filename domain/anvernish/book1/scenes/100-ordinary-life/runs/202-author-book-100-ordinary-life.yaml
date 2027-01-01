@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/202-author-book-100-ordinary-life
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/100-ordinary-life
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/100-ordinary-life
+- domain/anvernish/book1/beats/100-ordinary-life
+- domain/anvernish/book1/heatmaps/100-ordinary-life
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/100-ordinary-life/prose/prose.md
+- domain/anvernish/book1/observations/100-ordinary-life
+- domain/anvernish/book1/worldstate/100-ordinary-life
+- domain/anvernish/book1/heatmaps/100-ordinary-life-observed
+prompt: >-
+  Selective revision. Original preserved in v6, initial shared-pull candidate v5, corrected v7. Protected the farmer and Watch voices, rooks, gatepost and race. Added the stopped furrows and the captain’s pack retort. Independent reading caught a bank change. Repaired by crossing at the gate and using the field side. Revised reading cd0cd57f2b18 found no staging issue. Scores still supported after that change.
+next_action: >-
+  Next morning belongs to Kaelin. The family’s view of the captain does not establish her magical mechanism.
