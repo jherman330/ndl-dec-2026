@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/228-author-book-150-stonehollow-approach
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/150-stonehollow-approach
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/150-stonehollow-approach
+- domain/anvernish/book1/beats/150-stonehollow-approach
+- domain/anvernish/book1/heatmaps/150-stonehollow-approach
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/150-stonehollow-approach/prose/prose.md
+- domain/anvernish/book1/observations/150-stonehollow-approach
+- domain/anvernish/book1/worldstate/150-stonehollow-approach
+- domain/anvernish/book1/heatmaps/150-stonehollow-approach-observed
+prompt: >-
+  Retain the page verbatim. The false reply and the irons resolve within the patrol’s discussion.
+next_action: >-
+  Cross the bridge without a diversion.

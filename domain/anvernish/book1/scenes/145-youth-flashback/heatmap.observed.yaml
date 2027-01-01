@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/145-youth-flashback-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/145-youth-flashback
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    rationale: "\"The younger ones stayed.\" The scene grants its company time to linger around a single shift from private attraction to public teasing."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: action_intensity
+    value: 2
+    rationale: "\"mallet rising and falling\" keeps physical work in the background of a seated conversation."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: dramatic_tension
+    value: 5
+    rationale: "\"With anyone else she would have known.\" The risk of being read presses against the wish to be understood."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: emotional_intensity
+    value: 8
+    rationale: "\"the old, familiar ache\" colors even the pleasures of the evening."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: character_development
+    value: 4
+    rationale: "\"because no one who mattered would make her ashamed of it\" marks a small move from hiding her face to looking freely."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: medium
+  - dimension: character_revelation
+    value: 8
+    rationale: "\"though there was no flour\" reveals the lengths Kimmi will go to for a moment of contact."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: worldbuilding
+    value: 4
+    rationale: "\"setting poles for the dancing\" gives the gathering a practical sense of how this community makes its own entertainment."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 5
+    rationale: "\"steady and unreadable\" leaves Kaelin’s understanding of the invitation open."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: stakes
+    value: 3
+    rationale: "\"I did not—\" briefly puts Kimmi’s composure at risk among sympathetic friends."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 9
+    rationale: "\"A punctual goat.\" Jokes build on earlier jokes all the way to the toast."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: narrative_progression
+    value: 4
+    rationale: "\"you brushed a clean sleeve\" makes private intention a shared topic while the promised dance remains ahead."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 1
+    rationale: "\"The lanterns swung a little\" lends ordinary beauty to the ending with barely a trace of awe."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: medium
+  - dimension: intimacy
+    value: 10
+    rationale: "\"He held it too\" makes the look mutual, and the friends’ affectionate teasing keeps closeness central even after he leaves."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: high
+  - dimension: discovery
+    value: 6
+    rationale: "\"You did\" confirms in three voices that what Kimmi thought she could keep private is plain to her friends."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    confidence: medium

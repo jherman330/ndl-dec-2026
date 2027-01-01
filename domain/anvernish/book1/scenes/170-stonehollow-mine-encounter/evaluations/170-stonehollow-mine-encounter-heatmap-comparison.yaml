@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/170-stonehollow-mine-encounter-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/170-stonehollow-mine-encounter
+    claim: "Prescribed to observed — intimacy 3 to 8, emotional intensity 8 to 9."
+    reason: "Renn peels one child’s fist from his coat. Beyond the grating the smallest reaches back for that same coat. The children’s attachment to him carries across the whole battle."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/170-stonehollow-mine-encounter
+    claim: "Prescribed to observed — character development 4 to 6, character revelation 10 to 9."
+    reason: "When another glimpse would cost him sight of Brenna’s point, Kaelin changes how he fights. His next cut depends on her timing."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/170-stonehollow-mine-encounter
+    claim: "Prescribed to observed — worldbuilding 7 to 9, mystery and intrigue 7 to 8, wonder and awe 10 to 9."
+    reason: "Torven’s discovery about vibration explains both the lure and the last diversion. The lattice remains mysterious, briefly sharing attention with the effort to free the wheel."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    severity: note

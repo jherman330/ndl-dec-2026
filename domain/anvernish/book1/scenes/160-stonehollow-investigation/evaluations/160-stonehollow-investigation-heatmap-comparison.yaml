@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/160-stonehollow-investigation-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/160-stonehollow-investigation
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/160-stonehollow-investigation
+    claim: "Prescribed to observed — intimacy 2 to 6, emotional intensity 6 to 9, character revelation 6 to 7, humor and levity 1 to 0."
+    reason: "Kaelin steps close enough for Dain to speak privately. That care and the quiet correction about the child’s condition make the fear personal throughout the questioning."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/160-stonehollow-investigation
+    claim: "Prescribed to observed — character development 2 to 6, pacing 8 to 9, action intensity 3 to 4, dramatic tension 9 to 10, stakes 9 to 10."
+    reason: "Kimmi’s promise commits her to returning with the children. The shift concerns immediate intention. The cracking wood turns a quick climb into a race to reach them."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/160-stonehollow-investigation
+    claim: "Prescribed to observed — worldbuilding 4 to 7, mystery and intrigue 8 to 9, discovery 7 to 9."
+    reason: "The tally room’s latch, unfinished exit and nearby pick rack teach the route and its risks while the attacker remains unseen."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    severity: note

@@ -28,6 +28,16 @@ A man with white dust in the seams of his coat pushed himself off a sack. "I cam
 
 He had a strip of sacking wound round his forearm. It slipped as he stood, and he set his good hand over it without looking down.
 
+"Where's your Watch?"
+
+"Most of them out on the roads," the woman said. "We've been sending word in from the farms all week. They sent patrols up both sides of the wood."
+
+"The ones still here went in after us," the man said. "I met them coming up. They'd barely got inside when something took the first man off his feet. Took two more trying to get him back. The rest had to come out."
+
+"Did you see what took them?"
+
+He shook his head. "I saw what it did to them."
+
 "What happened in the yard?" Kimmi asked.
 
 "It started with the deer. There was a boar in among them. I saw a fox go past with a hen running beside it." He looked down at his hand at last. "Then the fence came in. We had the children with us from the sorting shed. Renn got them below."

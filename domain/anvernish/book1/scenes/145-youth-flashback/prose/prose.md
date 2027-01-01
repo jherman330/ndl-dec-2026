@@ -12,53 +12,11 @@ Kimmi sat on the lip of a barrel with her friends around her, one knee drawn up,
 
 That settled the company into another round of laughter. Someone’s father called from the hall door that the stew was ready if anyone meant to eat before the dancing, and a few of the older folk drifted that way. The younger ones stayed. The yard belonged to them for a while.
 
-Near the well, three of the farm lads had been trying, with more noise than success, to shift a stone trough that had cracked along one side and needed moving before the frost. It was a long trough, hollowed from a single block, and it had sat in that place since before any of them were born. Two of the lads had their shoulders under one end. The third was directing them with the confidence of a man who was not lifting anything.
-
-Kimmi watched them for a moment, then set her cup down.
-
-“They will be at that until morning,” she said.
-
-“Leave them,” Mara said. “It is good for them.”
-
-Kimmi slid off the barrel. “It is good for the trough to be moved.”
-
-She crossed the yard with the easy stride of someone who had never learned to make herself smaller for the sake of other people’s expectations. The lads looked up. One of them, red-faced and grinning, said, “Come to supervise?”
-
-“Come to finish,” Kimmi said.
-
-She set her hands under the cracked end, found the balance of the stone, and lifted. The trough came up as if it had been waiting for her. Not a heave, not a grunt, not the braced and ugly effort the lads had been making. She simply took the weight, turned, and walked it three paces to the side of the well, where the ground was level and the old trough could sit until someone came with a cart. Then she set it down. The stone met the earth with a dull, satisfied sound.
-
-The yard went quiet for a breath, then filled again with the ordinary noise of people who had seen Kimmi do this sort of thing before and still enjoyed seeing it.
-
-“Show-off,” said the lad who had been directing.
-
-“You asked for help,” Kimmi said.
-
-“I did not.”
-
-“You were thinking it very loudly.”
-
-She dusted her palms on her skirt and went back to her friends. Tamsin was shaking her head. Lissa had both hands over her mouth, delighted. Mara only lifted her cup in a small salute, as if this were the natural order of the world and she had long since made peace with it.
-
-“One day,” Tamsin said, “you will lift the hall itself, and we will all have to eat in the rain.”
-
-“Only if the hall asks nicely.”
-
 They were still laughing when Kaelin came through the gate.
 
 He had the look of a man who had been somewhere useful and was not sorry to be done with it: sleeves rolled, hair a little disordered by the wind, a coil of rope over one shoulder that he set down by the hall steps without ceremony. He was twenty-two and carried himself with the quiet certainty of someone who did not need to announce his arrival. Kimmi saw him before her friends did. She always did.
 
 He came across the yard toward them, and the evening seemed to arrange itself around that fact.
-
-“You missed the trough,” Kimmi said.
-
-“I heard the trough,” Kaelin said. “Half the lane heard the trough. I assumed you had it in hand.”
-
-“I did.”
-
-“Then I missed nothing important.”
-
-Mara snorted into her cup. Lissa looked from one of them to the other with the bright, unhelpful interest of a person who enjoyed other people’s conversations more than her own.
 
 Kaelin took the empty place on the barrel beside Kimmi without asking, which was how they had always done it. He accepted the cup Tamsin offered, drank, and listened while Lissa explained the pie wager with the gravity of a magistrate. He considered this. Then he said, “If the pie is good, it will sound like a pie. If it is bad, it will sound like Lissa’s last attempt at a pie, which I believe made a noise like a dropped boot.”
 
@@ -140,7 +98,7 @@ Kimmi set the cup down and covered her face with both hands, laughing despite he
 
 “A punctual goat.”
 
-Lissa lifted her cup. “To punctual goats, and to clean sleeves, and to troughs that move when Kimmi asks them to.”
+Lissa lifted her cup. “To punctual goats and clean sleeves.”
 
 They drank. The lanterns swung a little in the wind. Across the yard the poles went up, one after another, and the first notes of a fiddle came from the hall door, thin and bright and promising. Kimmi sat among her friends with the warmth of the evening around her and the old, familiar ache of wanting something she had not yet found the courage to name aloud. It did not spoil the night. It belonged to it, the way laughter belonged to it, and the smell of bread, and the sound of Kaelin’s mallet keeping time with the work.
 

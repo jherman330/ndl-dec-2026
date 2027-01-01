@@ -2,15 +2,15 @@ id: domain/anvernish/book1/observations/145-youth-flashback
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/145-youth-flashback
-status: approved
+status: draft
 scope: youth
 prose_ref: domain/anvernish/book1/scenes/145-youth-flashback/prose/prose.md
-prose_hash: 64a7a55d6a21bbe6c6f6675d6c79877a17197b61cc5ba9e0d1c50dc1a448d70f
+prose_hash: a26c465482aaaa69aa5924344962b02823acbeb8a4130445aa0889a6131d0a47
 prior_state:
   authoritative: true
   initial_baseline: approved
-  complete: true
-  include_draft: false
+  complete: false
+  include_draft: true
   as_of: initial
 events:
 - id: evening-gathering
@@ -22,18 +22,6 @@ events:
   - excerpt: Kimmi sat on the lip of a barrel with her friends around her
     basis: explicit
   - excerpt: The younger ones stayed. The yard belonged to them for a while.
-    basis: explicit
-- id: trough-lifted
-  summary: Farm lads fail to move a cracked stone trough. Kimmi lifts it, walks it three paces, and sets it down beside the well. The yard treats this as something they have seen her do before.
-  basis: explicit
-  evidence:
-  - excerpt: Near the well, three of the farm lads had been trying, with more noise than success, to shift a stone trough that had cracked along one side and needed moving before the frost.
-    basis: explicit
-  - excerpt: She set her hands under the cracked end, found the balance of the stone, and lifted.
-    basis: explicit
-  - excerpt: Then she set it down. The stone met the earth with a dull, satisfied sound.
-    basis: explicit
-  - excerpt: The yard went quiet for a breath, then filled again with the ordinary noise of people who had seen Kimmi do this sort of thing before and still enjoyed seeing it.
     basis: explicit
 - id: kaelin-joins
   summary: Kaelin arrives from useful work, sits beside Kimmi without asking, and joins the friends' talk. Their ease is familiar.
@@ -147,15 +135,11 @@ character_knowledge:
   - excerpt: He looked, infuriatingly, as if he had not heard a word of any of it.
     basis: explicit
 reader_revelations:
-- id: happy-social-life-and-strength
-  statement: The reader sees Kimmi enjoying her own friends and lifting a stone trough the yard already associates with her. The lift is treated as familiar, not as a new discovery of power.
+- id: happy-social-life
+  statement: Kimmi enjoys the evening with her friends.
   basis: explicit
   evidence:
   - excerpt: and the laugh came easily, the way it did when the day had been ordinary and the night promised more of the same.
-    basis: explicit
-  - excerpt: The trough came up as if it had been waiting for her.
-    basis: explicit
-  - excerpt: people who had seen Kimmi do this sort of thing before
     basis: explicit
 - id: attraction-predates-present
   statement: The reader sees Kimmi's attraction to Kaelin in this youth gathering, two years before the book-present ages already recorded. She notices his shoulders, flirts, and feels disappointment when he leaves.
@@ -196,13 +180,6 @@ unresolved:
     basis: unresolved
   - excerpt: Someone called Kaelin’s name.
     basis: unresolved
-- id: youth-strength-limits
-  question: The trough lift confirms extraordinary youth strength. Whether that strength already includes later durability or healing is not shown.
-  evidence:
-  - excerpt: Not a heave, not a grunt, not the braced and ugly effort the lads had been making.
-    basis: unresolved
-  - excerpt: She simply took the weight, turned, and walked it three paces to the side of the well
-    basis: unresolved
 - id: settlement-name-and-highmere-distance
   question: The settlement remains unnamed. The page places Highmere's walls as a rumor on the southern horizon, too far to see. Childhood placed the schoolhouse a few miles from Highmere. The page does not reconcile those distances.
   evidence:
@@ -225,11 +202,6 @@ reconciliations:
   key: age
   disposition: remains
   notes: The page states that Kaelin is twenty-two.
-- subject: domain/anvernish/world/bios/kimmi
-  dimension: capabilities
-  key: youth-strength
-  disposition: remains
-  notes: Lifting the cracked stone trough confirms existing extraordinary youth strength. It is not a new unlock. Durability and healing are not shown.
 - subject: domain/anvernish/world/bios/kimmi
   dimension: family
   key: living
@@ -295,15 +267,7 @@ enrichment:
     true_in: youth
     identity_id: domain/anvernish/world/bios/tamsin
     subject: domain/anvernish/world/bios/tamsin
-  new_unnamed_candidates:
-  - id: farm-lads-unnamed
-    summary: Three unnamed farm lads try and fail to move the cracked trough. One directs the others. They are incidental to the gathering.
-    basis: explicit
-    evidence:
-    - excerpt: Near the well, three of the farm lads had been trying, with more noise than success, to shift a stone trough
-      basis: explicit
-    - excerpt: “Show-off,” said the lad who had been directing.
-      basis: explicit
+  new_unnamed_candidates: []
   character_information:
   - id: kimmi-same-lane
     summary: Kimmi says she and Kaelin grew up in the same lane. Childhood already records that they lived three doors apart.
@@ -325,19 +289,7 @@ enrichment:
       basis: explicit
     - excerpt: His shoulders were broader than they had been even a year ago
       basis: explicit
-  proposed_canon:
-  - id: youth-strength-already-familiar
-    summary: The youth page shows Kimmi lifting a cracked stone trough that three farm lads could not move. The yard treats this as familiar. This confirms existing youth strength and is not a new unlock.
-    basis: explicit
-    support: establish
-    depends_on:
-    - domain/anvernish/world/bios/kimmi
-    true_in: youth
-    evidence:
-    - excerpt: The trough came up as if it had been waiting for her.
-      basis: explicit
-    - excerpt: people who had seen Kimmi do this sort of thing before
-      basis: explicit
-notes: Observation of promoted youth prose-v1. The opening now marks the flashback as two years earlier, consistent with Kaelin at twenty-two and the established book-present ages. Youth prior state is the approved initial youth baseline. The gathering confirms existing youth strength and shows Kimmi's private attraction. Kaelin's awareness remains unresolved. Mara, Lissa, and Tamsin remain accepted as incidental named characters. Watch membership, settlement name, youth durability and healing, Highmere distance, and Kaelin's private intentions remain unresolved. The flashback consumes no book-present travel time. Youth conditions are not carried into book-present. Previous author enrichment decisions are preserved.
+  proposed_canon: []
+notes: Only the historically accepted identities of the friends carry over. No strength demonstration. Kaelin’s understanding remains open.
 freshness: current
-revision: 2
+revision: 3

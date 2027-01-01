@@ -1,0 +1,12 @@
+id: domain/anvernish/book1/evaluations/140-road-to-stonehollow-heatmap-comparison-b0184d75d909
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/140-road-to-stonehollow
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/140-road-to-stonehollow-observed
+    claim: All fourteen scores and the earlier discrepancies hold for prose b0184d75d909.
+    reason: The third-day jump now lands at the sawpit, placing it within the afternoon’s ride of the cart. Naming the broken wall locates the shared apple more clearly. The quick passage of travel time and the long private pause retain their rhythm.
+    locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
+    severity: note

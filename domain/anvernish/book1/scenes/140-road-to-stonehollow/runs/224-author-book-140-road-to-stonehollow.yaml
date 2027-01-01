@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/224-author-book-140-road-to-stonehollow
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/140-road-to-stonehollow
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/140-road-to-stonehollow
+- domain/anvernish/book1/beats/140-road-to-stonehollow
+- domain/anvernish/book1/heatmaps/140-road-to-stonehollow
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/140-road-to-stonehollow/prose/prose.md
+- domain/anvernish/book1/observations/140-road-to-stonehollow
+- domain/anvernish/book1/worldstate/140-road-to-stonehollow
+- domain/anvernish/book1/heatmaps/140-road-to-stonehollow-observed
+prompt: >-
+  Day two ferry and third day sawpit let the cart seek lodging nearby. Preserve the apple verbatim after the private quartz joke.
+next_action: >-
+  Follow the shoulder into the memory.

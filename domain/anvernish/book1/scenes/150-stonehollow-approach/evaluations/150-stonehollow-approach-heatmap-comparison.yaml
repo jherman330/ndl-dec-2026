@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/150-stonehollow-approach-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/150-stonehollow-approach
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/150-stonehollow-approach
+    claim: "Prescribed to observed — intimacy 4 to 7, emotional intensity 5 to 6."
+    reason: "The last strip of apple and the wind against Kimmi’s shoulder make physical closeness linger after the riders separate."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/150-stonehollow-approach
+    claim: "Prescribed to observed — pacing 7 to 6, worldbuilding 7 to 9, humor and levity 3 to 6, wonder and awe 4 to 6, discovery 7 to 8."
+    reason: "Two stories about Brenna’s uncle give the climb room for comedy. The repeated stumble lets readers hear the precise behavior of the irons before learning their value and how a fraud might imitate them."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/150-stonehollow-approach
+    claim: "Prescribed to observed — action intensity 2 to 3, character development 2 to 3, character revelation 5 to 6, stakes 8 to 6, narrative progression 8 to 7."
+    reason: "Kimmi doubts she could recognize the missing man and changes formation to let travelers through. The patrol reaches the bridge armed, with the danger still inferred."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    severity: note

@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/145-youth-flashback-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/145-youth-flashback
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/145-youth-flashback
+    claim: "Prescribed to observed — intimacy 6 to 10, emotional intensity 5 to 8, humor and levity 8 to 9."
+    reason: "The invented flour gives Kimmi an excuse for contact. Her friends recognize the gesture, tease her and make it safe to look again. Both kinds of closeness carry the evening."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/145-youth-flashback
+    claim: "Prescribed to observed — dramatic tension 2 to 5, mystery and intrigue 2 to 5, stakes 2 to 3, discovery 5 to 6."
+    reason: "All three friends read Kimmi clearly. Whether Kaelin also understands keeps the held glance in question long after he leaves."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/145-youth-flashback
+    claim: "Prescribed to observed — pacing 5 to 4, action intensity 1 to 2, character development 5 to 4, narrative progression 5 to 4, wonder and awe 0 to 1."
+    reason: "The lanterns and steady hammering stretch out the wait for the dance. Kimmi grows easier with being seen, while the invitation itself remains open."
+    locator: domain/anvernish/book1/scenes/145-youth-flashback
+    severity: note

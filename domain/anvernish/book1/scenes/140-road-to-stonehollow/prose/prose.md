@@ -1,8 +1,10 @@
 They crossed the Silverrun on the second morning. The ferryman took the horses two at a time and had them stand head to tail on his deck. On the north bank, women in rolled sleeves were picking through what the flood had left in the willows. One held up a good length of roof gutter and called to another to come see.
 
-Beyond the river there were fewer hedges. Boys drove pigs out under oaks marked with axe cuts. At a sawpit a man rose out of the ground, white to the eyebrows with dust, and stood blinking at the five of them as they went past. Pairs of old paving stones showed through at intervals, the grass between them worn smooth.
+Beyond the river there were fewer hedges. Boys drove pigs out under oaks marked with axe cuts.
 
-The next day, a little before noon, Torven drew his horse up at a seep in the road. He was broad enough that Kimmi often had to get around him to see what he was looking at. This time he leaned out of her way.
+Shortly after noon on the third day they passed a sawpit where a man rose out of the ground, white to the eyebrows with dust, and stood blinking at the five of them as they went past. Pairs of old paving stones showed through at intervals, the grass between them worn smooth.
+
+Torven drew his horse up at a seep in the road. He was broad enough that Kimmi often had to get around him to see what he was looking at. This time he leaned out of her way.
 
 “See the small ones?”
 
@@ -106,6 +108,6 @@ He looked at her hand. “You make it look so easy.”
 
 She bumped him with her shoulder as she stood up. He was still grinning when he rubbed out the line with his boot.
 
-Kimmi sat on a fallen length of it and dug out the last apple she’d bought at the river. It had a brown patch the shape of her thumb. Kaelin came over, wiped his knife on his sleeve, and held out his hand. She gave him the apple. He sat beside her and cut around the bruise.
+Kimmi sat on a fallen length of the wall and dug out the last apple she’d bought at the river. It had a brown patch the shape of her thumb. Kaelin came over, wiped his knife on his sleeve, and held out his hand. She gave him the apple. He sat beside her and cut around the bruise.
 
 Kimmi took the piece he offered. She ate it, watching him. He was close enough that she could see the pale stubble along his jaw and the nick on his knuckle where the knife had slipped some other day. The blade paused. He did not look at her. Then he went on cutting, his shoulder against hers, and kept his eyes on the apple.

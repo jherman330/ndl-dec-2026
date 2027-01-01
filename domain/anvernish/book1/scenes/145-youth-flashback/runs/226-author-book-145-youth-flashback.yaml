@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/226-author-book-145-youth-flashback
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/145-youth-flashback
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/145-youth-flashback
+- domain/anvernish/book1/beats/145-youth-flashback
+- domain/anvernish/book1/heatmaps/145-youth-flashback
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/145-youth-flashback/prose/prose.md
+- domain/anvernish/book1/observations/145-youth-flashback
+- domain/anvernish/book1/worldstate/145-youth-flashback
+- domain/anvernish/book1/heatmaps/145-youth-flashback-observed
+prompt: >-
+  Remove trough, callback and toast reference. Preserve the sleeve and friends through the last glance.
+next_action: >-
+  Return to the same apple.

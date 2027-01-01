@@ -2,15 +2,15 @@ id: domain/anvernish/book1/observations/160-stonehollow-investigation
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
-status: approved
+status: draft
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/160-stonehollow-investigation/prose/prose.md
-prose_hash: 3218dc8b90a5e76042d4188cc0f6a0985bf0988ee4c9935ab865bbe1687d5755
+prose_hash: 9a0de3c02e3b4872cc0d4b1ba556453027fd5ef71073879e4c76420233744cfb
 prior_state:
   authoritative: true
   initial_baseline: approved
-  complete: true
-  include_draft: false
+  complete: false
+  include_draft: true
   as_of: domain/anvernish/book1/scenes/150-stonehollow-approach
 events:
 - id: enter-stonehollow
@@ -30,6 +30,14 @@ events:
   - excerpt: Inside, people had made beds on the flour sacks.
     basis: explicit
   - excerpt: '"Anybody from the upper yard." The woman made herself look at Kimmi. "They ran into the mine. We could see them running from here."'
+    basis: explicit
+- id: watch
+  summary: Survivors report patrol deployments and three men taken in the failed attempt.
+  basis: explicit
+  evidence:
+  - excerpt: They sent patrols up both sides of the wood.
+    basis: explicit
+  - excerpt: Took two more trying to get him back.
     basis: explicit
 - id: dain-testimony
   summary: Dain, a miner with a bound forearm, says the trouble began with deer, a boar, and a fox running with a hen. The fence came in. Renn took the children below to the old tally room. Dain was sent out and heard Renn yelling for the children to get against the wall.
@@ -314,6 +322,6 @@ enrichment:
     true_in: book-present
   character_information: []
   proposed_canon: []
-notes: Observation of the approved Stonehollow investigation page, refreshed after the compressed approach observation. Prior approach state is authoritative. Investigation prose was not changed. The party learns children are trapped and enters the mine. Renn is identified as the missing miner. Accepted enrichment is preserved.
+notes: Survivor testimony. No identification or certainty about the missing men.
 freshness: current
-revision: 2
+revision: 3

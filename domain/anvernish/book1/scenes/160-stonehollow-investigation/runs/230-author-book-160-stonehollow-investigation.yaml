@@ -1,0 +1,20 @@
+id: domain/anvernish/book1/runs/230-author-book-160-stonehollow-investigation
+type: run
+work: domain/anvernish/book1/work
+skill: author-book
+target: domain/anvernish/book1/scenes/160-stonehollow-investigation
+status: completed
+inputs:
+- domain/anvernish/book1/scenes/160-stonehollow-investigation
+- domain/anvernish/book1/beats/160-stonehollow-investigation
+- domain/anvernish/book1/heatmaps/160-stonehollow-investigation
+- domain/assessments/anvernish-book-one-beats-000-210-2026-12-31.txt
+outputs:
+- domain/anvernish/book1/scenes/160-stonehollow-investigation/prose/prose.md
+- domain/anvernish/book1/observations/160-stonehollow-investigation
+- domain/anvernish/book1/worldstate/160-stonehollow-investigation
+- domain/anvernish/book1/heatmaps/160-stonehollow-investigation-observed
+prompt: >-
+  Economical testimony conveys deployments and losses before the urgent route dialogue. Head count confirmed on sight below.
+next_action: >-
+  Keep to the mine.

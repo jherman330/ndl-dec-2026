@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/150-stonehollow-approach-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: "\"They rode.\" The climb lingers over local stories before signs of trouble rapidly change the formation."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+  - dimension: action_intensity
+    value: 3
+    rationale: "\"Shields out\" adds a brief flurry of preparation to a steady mounted climb with little strain."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+  - dimension: dramatic_tension
+    value: 8
+    rationale: "\"Kimmi heard each one as it came down.\" Even falling dirt commands attention as the riders approach an unresponsive tower."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+  - dimension: emotional_intensity
+    value: 6
+    rationale: "\"she felt the wind where Kaelin’s shoulder had been.\" A keen sense of warmth lost gives way to apprehension."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+  - dimension: character_development
+    value: 3
+    rationale: "\"Take it with me.\" New evidence changes the plan for entering town within an established partnership."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: medium
+  - dimension: character_revelation
+    value: 6
+    rationale: "\"she had no idea how she’d know him.\" Kimmi’s private doubt exposes the limits of her promise to a stranger."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+  - dimension: worldbuilding
+    value: 9
+    rationale: "\"enough by itself to pay for a wagon\" ties an uncanny signaling technology to the cost of hauling ore down a difficult road."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 8
+    rationale: "\"Someone had wedged a chip of slate under it\" gives the abandoned pail an owner whose whereabouts suddenly matter."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+  - dimension: stakes
+    value: 6
+    rationale: "\"give them a way through\" anticipates people fleeing on a narrow road where the patrol itself could block escape."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 6
+    rationale: "\"He bought the boy dinner.\" A delayed punch line caps a lively pair of stories about Brenna’s uncle."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+  - dimension: narrative_progression
+    value: 7
+    rationale: "\"the first roofs of Stonehollow\" bring a newly armed patrol to the threshold of its destination."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 6
+    rationale: "\"with the same stumble on the second note\" makes a distant iron repeat even an accidental detail with uncanny precision."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+  - dimension: intimacy
+    value: 7
+    rationale: "\"He ate what she’d missed.\" Unhurried sharing down to the last scrap and a felt absence make the opening unusually close."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high
+  - dimension: discovery
+    value: 8
+    rationale: "\"one stroke from above\" teaches the reader to interpret silence in the cut before silence at the bridge takes on another meaning."
+    locator: domain/anvernish/book1/scenes/150-stonehollow-approach
+    confidence: high

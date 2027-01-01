@@ -2,15 +2,15 @@ id: domain/anvernish/book1/observations/150-stonehollow-approach
 type: narrative-observation
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/150-stonehollow-approach
-status: approved
+status: draft
 scope: book-present
 prose_ref: domain/anvernish/book1/scenes/150-stonehollow-approach/prose/prose.md
 prose_hash: 413750358b5130ee6ce343bc096afa88de3ae5d42e0632079c8d5143bc0e4a76
 prior_state:
   authoritative: true
   initial_baseline: approved
-  complete: true
-  include_draft: false
+  complete: false
+  include_draft: true
   as_of: domain/anvernish/book1/scenes/140-road-to-stonehollow
 events:
 - id: apple-rest-ends
@@ -351,4 +351,4 @@ enrichment:
   proposed_canon: []
 notes: Observation of promoted compressed approach prose-v3. Prior road state is authoritative. Owlbear encounter observations are removed because the page no longer depicts that creature. The owlbear remains world canon. Kimmi carries her shield. Borrowed-kit ends on this page because the road page no longer depicts that ending. The pack is ordinary expedition equipment. The party reaches the Stonehollow bridge after unanswered irons, an empty wagon, and downhill horse prints. Children are not yet known to be trapped. Accepted enrichment is preserved.
 freshness: current
-revision: 5
+revision: 6

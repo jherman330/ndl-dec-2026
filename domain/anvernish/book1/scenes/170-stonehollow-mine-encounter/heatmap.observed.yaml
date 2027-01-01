@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/170-stonehollow-mine-encounter-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 9
+    rationale: "\"The road out was open.\" The chain moves almost immediately, turning each apparent escape into the next crisis."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+  - dimension: action_intensity
+    value: 10
+    rationale: "\"She drove it up between the open jaws\" in a sustained close fight that leaves both rescuers bleeding."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+  - dimension: dramatic_tension
+    value: 10
+    rationale: "\"There was no time to get out of the way\" brings the pressure to a peak within a step of safety."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+  - dimension: emotional_intensity
+    value: 9
+    rationale: "\"You said stay with you.\" The child’s fear of leaving Renn gives the final sound of breathing its force."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+  - dimension: character_development
+    value: 6
+    rationale: "\"He watched the point.\" Kaelin gives up another glimpse and commits to timing his defense by Brenna’s movement."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: medium
+  - dimension: character_revelation
+    value: 9
+    rationale: "\"Here there was no glass.\" Kaelin’s earlier excuse falls away as the structure of Kimmi’s extraordinary strength becomes visible."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+  - dimension: worldbuilding
+    value: 9
+    rationale: "\"They’re listening through the floor\" connects crawler behavior to the workings of a mine whose rails can carry a lure."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 8
+    rationale: "\"On the stone she couldn’t hear it at all.\" Blind stretches of silence and the unexplained pattern inside Kimmi sustain different uncertainties."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+  - dimension: stakes
+    value: 10
+    rationale: "\"A hook tore through the mail\" shows how little protects even the armed adults guarding three children."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+  - dimension: humor_and_levity
+    value: 3
+    rationale: "\"He sounded offended.\" A dry complaint at the second arrival gives a brief release."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: medium
+  - dimension: narrative_progression
+    value: 9
+    rationale: "\"Torven dropped the grating.\" The patrol gets the children and Renn beyond a barrier with one crawler still alive."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 9
+    rationale: "\"At her spine the band widened into a lattice.\" Intricate moving color inside a straining body arrests attention in mid-fight."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+  - dimension: intimacy
+    value: 8
+    rationale: "The smallest child gathers \"a fistful of Renn’s coat\" after another child had to be pried loose. Both reach for safety in the same person."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high
+  - dimension: discovery
+    value: 10
+    rationale: "\"the knowledge came less cleanly now.\" Readers learn the cost of repeated foresight alongside the creatures’ senses and the hidden lattice."
+    locator: domain/anvernish/book1/scenes/170-stonehollow-mine-encounter
+    confidence: high

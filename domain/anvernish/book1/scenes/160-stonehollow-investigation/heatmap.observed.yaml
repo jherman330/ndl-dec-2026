@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/160-stonehollow-investigation-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/160-stonehollow-investigation
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 9
+    rationale: "\"He was pouring that when I came in.\" A glance at a cup shortens the timeline dramatically amid rapid questions and decisions."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+  - dimension: action_intensity
+    value: 4
+    rationale: "\"They climbed the ore road.\" Steady movement brackets a longer interview with violence audible just around the bend."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+  - dimension: dramatic_tension
+    value: 10
+    rationale: "\"It's got a latch.\" The room’s only defense seems painfully inadequate long before the wood cracks."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+  - dimension: emotional_intensity
+    value: 9
+    rationale: "\"She hasn't been asleep since he picked her up.\" The adult effort to soften a child’s condition deepens the fear for her."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+  - dimension: character_development
+    value: 6
+    rationale: "\"We'll bring them here.\" Kimmi commits the patrol to an immediate rescue with a definite stopping point."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: medium
+  - dimension: character_revelation
+    value: 7
+    rationale: "\"What do I pass before the turn?\" Kaelin redirects an injured volunteer’s impulse to help into a precise, useful answer."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+  - dimension: worldbuilding
+    value: 7
+    rationale: "\"A rack for the picks\" fixes the route in a working mine whose old counting room now serves as refuge."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 9
+    rationale: "\"I saw what it did to them.\" Witnesses narrow the location and timing while the force that took watchmen remains unseen."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+  - dimension: stakes
+    value: 10
+    rationale: "\"Take her first.\" A child needs carrying as the barrier begins to give under a threat that has already overcome armed adults."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+  - dimension: humor_and_levity
+    value: 0
+    rationale: "A man is \"coaxing a boy to drink\" without success. Even ordinary acts carry distress and leave no room for levity."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+  - dimension: narrative_progression
+    value: 9
+    rationale: "\"No one goes farther down.\" An investigation becomes a bounded rescue already underway at the cut."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 2
+    rationale: "\"a fox go past with a hen running beside it\" gives an instant of astonishment swallowed by fear."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: medium
+  - dimension: intimacy
+    value: 6
+    rationale: "\"he had only to speak to one man.\" Kaelin makes a private space for Dain amid a crowded emergency."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: medium
+  - dimension: discovery
+    value: 9
+    rationale: "\"Renn got them below.\" The missing brother’s role, the children’s location and the urgency of reaching them all become clear."
+    locator: domain/anvernish/book1/scenes/160-stonehollow-investigation
+    confidence: high

@@ -8,7 +8,7 @@ status: draft
 scores:
   - dimension: pacing
     value: 6
-    rationale: "\"The next day\" compresses much of the journey before a roadside interview and a long, close pause over an apple."
+    rationale: "\"Shortly after noon on the third day\" compresses much of the journey before a roadside interview and a long, close pause over an apple."
     locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
     confidence: high
   - dimension: action_intensity
