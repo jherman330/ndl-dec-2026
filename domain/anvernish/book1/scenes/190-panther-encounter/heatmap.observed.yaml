@@ -1,0 +1,78 @@
+id: domain/anvernish/book1/heatmaps/190-panther-encounter-observed
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/190-panther-encounter
+intent: observed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 9
+    rationale: "\"The paw came under it.\" Rapid reversals cut across shifts in viewpoint, with longer pauses for the forest and the rings."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: action_intensity
+    value: 10
+    rationale: "\"Both men bore down on the shafts.\" Sustained close combat takes the combined effort of the survivors."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: dramatic_tension
+    value: 10
+    rationale: "\"So little left to go out with the next one.\" The fight for a life continues past the kill down to a single breath."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: emotional_intensity
+    value: 10
+    rationale: "\"Kimmi could feel the tears hitting her face.\" Grief and refusal drive the final choices."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: character_development
+    value: 10
+    rationale: "\"For once, she wasn't wondering\" marks the end of Kimmi’s uncertainty, while Kaelin crosses into an act he cannot undo."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: character_revelation
+    value: 10
+    rationale: "\"He should have given back a step then.\" The precise fighter sacrifices every margin of safety when Kimmi falls."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: worldbuilding
+    value: 9
+    rationale: "\"one current running inward\" reveals a complex exchange between a breathing body and the living wood."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: mystery_and_intrigue
+    value: 10
+    rationale: "\"He could not have said where the excess came from.\" The stranger’s arrival opens a question that grows larger with the flood."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: stakes
+    value: 10
+    rationale: "\"two fingers to her throat\" give way to a silent withdrawal. One life is lost and two others hang in doubt."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: humor_and_levity
+    value: 4
+    rationale: "\"Told you I heal pretty.\" A few easy jokes brighten the morning before their premise turns painful."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: medium
+  - dimension: narrative_progression
+    value: 10
+    rationale: "\"The torn working opened.\" The failed reconnaissance becomes an uncontrolled intervention with consequences still unfolding."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: wonder_and_awe
+    value: 10
+    rationale: "\"All that green was in her.\" Scale keeps widening from a tree growing in another tree to an entire fabric of Nature."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: intimacy
+    value: 10
+    rationale: "\"Her hand found his sleeve.\" The slightest touch answers his desperate plea and reaches him through the weave."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high
+  - dimension: discovery
+    value: 10
+    rationale: "\"the pattern meant to let it go.\" The apparent rescue becomes an easing of death before the current reverses beyond expectation."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    confidence: high

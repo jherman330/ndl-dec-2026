@@ -1,0 +1,22 @@
+id: domain/anvernish/book1/evaluations/190-panther-encounter-heatmap-comparison
+type: evaluation
+work: domain/anvernish/book1/work
+status: draft
+scope:
+  - domain/anvernish/book1/scenes/190-panther-encounter
+challenges:
+  - target_id: domain/anvernish/book1/heatmaps/190-panther-encounter
+    claim: "Prescribed to observed — worldbuilding 5 to 9, wonder and awe 9 to 10, discovery 9 to 10, mystery and intrigue 9 to 10."
+    reason: "Beyond the forest and predator, the rings teach a detailed exchange between a dying body and the wood. The reversal makes the unexplained source of the excess the closing question."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/190-panther-encounter
+    claim: "Prescribed to observed — character development 9 to 10, character revelation 9 to 10, intimacy 8 to 10."
+    reason: "Kaelin gives up the step that would protect him. Kimmi’s certainty and the sleeve tug bring their private understanding into the very interval when he chooses to pull the current back."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    severity: note
+  - target_id: domain/anvernish/book1/heatmaps/190-panther-encounter
+    claim: "Prescribed to observed — humor and levity 2 to 4."
+    reason: "The healing boast, dancing challenge and running game of finding larger trees sustain a playful morning before the attack."
+    locator: domain/anvernish/book1/scenes/190-panther-encounter
+    severity: note
