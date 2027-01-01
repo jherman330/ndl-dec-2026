@@ -1,0 +1,48 @@
+id: domain/anvernish/book1/beats/210-first-refuge
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/210-first-refuge
+status: proposed
+beats:
+  - id: domain/anvernish/book1/beats/210-first-refuge#1
+    order: 1
+    beat_type: other
+    beat_type_label: first bearings
+    action: >-
+      Enter with Kimmi lucid enough to separate the waterfall from voices nearby. She finds Garrick and Torven at work and Kaelin under the stranger's care. The sound of the water makes her wait to hear him breathe. Let her establish that he is alive before asking more of him.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/210-first-refuge#2
+    order: 2
+    beat_type: other
+    beat_type_label: the difference
+    action: >-
+      A small shift she expects to be impossible proves manageable. The wound in her back has already changed more than the three furrows did in a night. The stranger checks it again, then looks at Kimmi with a question she leaves unasked. Kaelin still needs help and rest. His exhaustion has outlasted the immediate danger.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/210-first-refuge#3
+    order: 3
+    beat_type: other
+    beat_type_label: the missing answer
+    action: >-
+      Kimmi asks for the account as captain. Torven gives her what he can stand behind. Garrick tells her what they did for Brenna. Let the report falter at the place where Kimmi would ordinarily have wanted Brenna's account too. She remembers their last look. Give her grief room before the next practical question.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/210-first-refuge#4
+    order: 4
+    beat_type: other
+    beat_type_label: what is owed
+    action: >-
+      Confirm that the workers must be warned off the route. Torven has the details for Halden. Garrick can account for Brenna and her effects. Kimmi asks that the family hear from someone who knew her. Keep the timing and messenger open. She accepts the men's help with the watch and the report.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/210-first-refuge#5
+    order: 5
+    beat_type: other
+    beat_type_label: a little ordinary company
+    action: >-
+      An attempt to resume command from her resting place earns a familiar response from one of her soldiers. A flicker of humor is possible. She lets him finish the task instead of getting up to do it herself.
+    flexibility: flexible
+  - id: domain/anvernish/book1/beats/210-first-refuge#6
+    order: 6
+    beat_type: other
+    beat_type_label: staying near
+    action: >-
+      With the immediate needs covered, Kimmi stays beside Kaelin. She remembers the tears and knows he loves her. Let that certainty change the ease with which she offers care, without asking him to wake or answer her. He remains badly depleted. End with both safe enough to rest and someone else keeping watch.
+    flexibility: required

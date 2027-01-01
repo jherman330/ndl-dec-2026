@@ -4,9 +4,10 @@ work: domain/anvernish/book1/work
 status: draft
 origin: authored
 order: 202
+beats_id: domain/anvernish/book1/beats/202-the-man-behind-the-legend
 act_id: domain/anvernish/book1/spine/act-3
 temporal_scope: historical-before-rift
-pov: Undecided
+pov: Sylvan
 summary: Centuries earlier, before the Rift, Aldemar and Sylvan enjoy an ordinary stretch of life together as close friends.
 literary_intent: Give readers room to breathe and someone to miss. Let them discover how much fun it was to share Aldemar's curiosity and how eagerly Sylvan once looked forward to tomorrow.
 reader_learning:

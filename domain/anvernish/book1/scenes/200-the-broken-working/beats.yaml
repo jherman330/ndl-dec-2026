@@ -1,0 +1,41 @@
+id: domain/anvernish/book1/beats/200-the-broken-working
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/200-the-broken-working
+status: proposed
+beats:
+  - id: domain/anvernish/book1/beats/200-the-broken-working#1
+    order: 1
+    beat_type: other
+    beat_type_label: the failed correction
+    action: >-
+      Enter Sylvan's experience on the continuing scream. She draws a strand across the breach. The flow stretches it until it sings and her correction gives way. Preserve the nested rings and the disobedient strands from 190's manuscript here. The man who interfered lies unconscious. She would have expected such a reach from an exceptional Sanctum master. For an instant she is afraid.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/200-the-broken-working#2
+    order: 2
+    beat_type: other
+    beat_type_label: the second shock
+    action: >-
+      The suspended woman is taking in a flood Sylvan expects to kill her. No body Sylvan has seen has received so much and kept living. Light branches beneath the skin and falls across the hands of the two standing soldiers. They can see the light. The strained crossings within the working remain Sylvan's alone to follow.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/200-the-broken-working#3
+    order: 3
+    beat_type: other
+    beat_type_label: control
+    action: >-
+      She keeps the larger figure intact and works the damaged portion back inside it until the breach closes. The silence of the working comes before certainty about the woman. It has been a long time since Sylvan was so close to human affairs and longer since she faced a magical problem that frightened her this much.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/200-the-broken-working#4
+    order: 4
+    beat_type: other
+    beat_type_label: the landing
+    action: >-
+      Almost without attention she brings moss and leaves up to receive the falling woman. In the quiet she hears breathing. She checks the torn back and uses Nature to sustain the injured woman. The light alone tells her too little.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/200-the-broken-working#5
+    order: 5
+    beat_type: other
+    beat_type_label: two patients
+    action: >-
+      Sylvan puts one soldier where he can alert her to any change in the woman's breathing while she tends the man's abdominal wounds. His breathing is faint and his reserves spent. She checks the woman again. The woman beside the trunk is already dead. Both patients are alive and under care when attention can turn to moving them.
+    flexibility: required

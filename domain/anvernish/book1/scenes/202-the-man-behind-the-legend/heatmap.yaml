@@ -1,0 +1,80 @@
+id: domain/anvernish/book1/heatmaps/202-the-man-behind-the-legend
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    rationale: Give a small game time to absorb both friends.
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: action_intensity
+    value: 1
+    rationale: The stream is shallow and the stakes playful.
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 1
+    rationale: The outcome matters only to the competitors.
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 5
+    rationale: Affection grows through shared enjoyment.
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: character_development
+    value: 0
+    rationale: This is the friendship as it already exists.
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: character_revelation
+    value: 9
+    rationale: Aldemar improves his rival’s chances. Sylvan is first back upstream.
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: worldbuilding
+    value: 2
+    rationale: An ordinary pastime anchors the historical interval.
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: mystery_and_intrigue
+    value: 1
+    rationale: No new puzzle about the Rift.
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: stakes
+    value: 1
+    rationale: Only bragging rights are at stake.
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 8
+    rationale: Their ingenuity in defending incompatible results drives the joke.
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: narrative_progression
+    value: 3
+    rationale: The historical thread gains a personal reason to matter.
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 2
+    rationale: Curiosity attaches to an everyday current.
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: intimacy
+    value: 7
+    rationale: The two friends can waste time together without reserve.
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+  - dimension: discovery
+    value: 7
+    rationale: Readers meet the playful Sylvan and the generous man behind the experiment.
+    locator: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+    confidence: medium
+objective_metrics:
+  beat_count: 4

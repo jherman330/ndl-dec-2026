@@ -1,0 +1,80 @@
+id: domain/anvernish/book1/heatmaps/210-first-refuge
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/210-first-refuge
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 4
+    rationale: Allow pauses for recognition and grief after the evacuation.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: medium
+  - dimension: action_intensity
+    value: 1
+    rationale: Even a small movement matters.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 4
+    rationale: Kaelin’s slow recovery sustains concern.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 9
+    rationale: Love and grief become present together.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: medium
+  - dimension: character_development
+    value: 6
+    rationale: Kimmi begins to carry personal loss as captain.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: medium
+  - dimension: character_revelation
+    value: 8
+    rationale: Her willingness to accept care matters alongside her command.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: medium
+  - dimension: worldbuilding
+    value: 3
+    rationale: Water and shelter give the grotto its own identity.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: medium
+  - dimension: mystery_and_intrigue
+    value: 6
+    rationale: The speed of recovery troubles even the stranger.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: medium
+  - dimension: stakes
+    value: 6
+    rationale: Stability is recent and duties remain.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 2
+    rationale: A familiar response can briefly ease the strain.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: medium
+  - dimension: narrative_progression
+    value: 6
+    rationale: Both are stable enough to rest at the end of the manuscript interval.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 5
+    rationale: The extraordinary becomes apparent through an ordinary movement.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: medium
+  - dimension: intimacy
+    value: 9
+    rationale: Kimmi knows what she saw in his face and stays close.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: medium
+  - dimension: discovery
+    value: 8
+    rationale: Unequal recovery makes the change in Kimmi unmistakable.
+    locator: domain/anvernish/book1/scenes/210-first-refuge
+    confidence: medium
+objective_metrics:
+  beat_count: 6

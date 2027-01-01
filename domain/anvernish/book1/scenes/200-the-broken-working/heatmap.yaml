@@ -1,0 +1,80 @@
+id: domain/anvernish/book1/heatmaps/200-the-broken-working
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/200-the-broken-working
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 8
+    rationale: No pause at the act break. The first full breath comes after closure.
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: medium
+  - dimension: action_intensity
+    value: 4
+    rationale: The struggle takes place chiefly in the working.
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 9
+    rationale: A practiced correction fails while the patient is suspended.
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 9
+    rationale: A master feels fear and must still care for two strangers.
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: medium
+  - dimension: character_development
+    value: 2
+    rationale: Her involvement begins with immediate care.
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: medium
+  - dimension: character_revelation
+    value: 9
+    rationale: Effortless care follows an unprecedented failure of control.
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: medium
+  - dimension: worldbuilding
+    value: 5
+    rationale: The Sanctum comparison gives a measure of expertise.
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: medium
+  - dimension: mystery_and_intrigue
+    value: 9
+    rationale: Neither the breach nor the absorption is explained.
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: medium
+  - dimension: stakes
+    value: 10
+    rationale: Two lives remain in danger.
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 0
+    rationale: No release through humor.
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: medium
+  - dimension: narrative_progression
+    value: 9
+    rationale: The breach closes and both patients survive the first crisis.
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 10
+    rationale: An internal pattern casts physical light.
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: medium
+  - dimension: intimacy
+    value: 5
+    rationale: Someone stays close enough to hear the next breath.
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: medium
+  - dimension: discovery
+    value: 9
+    rationale: The same event looks even more extraordinary to an expert.
+    locator: domain/anvernish/book1/scenes/200-the-broken-working
+    confidence: medium
+objective_metrics:
+  beat_count: 5

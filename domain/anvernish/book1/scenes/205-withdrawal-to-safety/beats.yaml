@@ -1,0 +1,48 @@
+id: domain/anvernish/book1/beats/205-withdrawal-to-safety
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+status: proposed
+beats:
+  - id: domain/anvernish/book1/beats/205-withdrawal-to-safety#1
+    order: 1
+    beat_type: other
+    beat_type_label: the count
+    action: >-
+      Return to Garrick in the clearing with his hand close enough to feel Kimmi breathe. Kaelin is alive too. Two wounded friends cannot walk, two men can carry, and Brenna is still beside the trunk. Garrick knows what the stranger has done for the living. The light he saw tells him nothing about how.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/205-withdrawal-to-safety#2
+    order: 2
+    beat_type: other
+    beat_type_label: the route
+    action: >-
+      The stranger offers shelter by a waterfall. Torven weighs the broken ground on the way back against the protected footing she can show him. He checks the first stretch himself and chooses the line that will keep the wounded level. The prospect is abandoned. Nobody goes ahead alone.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/205-withdrawal-to-safety#3
+    order: 3
+    beat_type: other
+    beat_type_label: a test of trust
+    action: >-
+      At Garrick's insistence test the support before moving Kaelin. Sylvan draws living stems into low, closely woven cradles. Garrick leans his weight on one and feels the underside yield around a root while the bed stays level. She waits for his signal before the first transfer.
+    flexibility: flexible
+  - id: domain/anvernish/book1/beats/205-withdrawal-to-safety#4
+    order: 4
+    beat_type: other
+    beat_type_label: Brenna
+    action: >-
+      Garrick covers Brenna and insists she travel with them. The stranger makes room for a third covered burden. Torven gathers what gear they can carry, including Brenna's spear and the borrowed sword. Leave the ruined shield if necessary. The men agree the approach must be closed to workers pending a warning to Halden.
+    flexibility: required
+  - id: domain/anvernish/book1/beats/205-withdrawal-to-safety#5
+    order: 5
+    beat_type: other
+    beat_type_label: under escort
+    action: >-
+      Along the line Torven picked, successive growth takes the weight from below while the soldiers guide the beds over uneven ground. Garrick watches the rise and fall of Kaelin's chest. A change in breathing stops them until the stranger has checked him. Let that response earn the next stretch of trust.
+    flexibility: flexible
+  - id: domain/anvernish/book1/beats/205-withdrawal-to-safety#6
+    order: 6
+    beat_type: other
+    beat_type_label: waterfall
+    action: >-
+      At shelter Torven takes responsibility for recording the attack, their position relative to the prospect and the warning for Halden. Garrick sees to the covered body and stays with the patients. Keep the watch and the need for a safe return to report active. No message has yet reached Stonehollow.
+    flexibility: required

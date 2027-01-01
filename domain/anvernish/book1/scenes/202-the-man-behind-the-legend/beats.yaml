@@ -1,0 +1,34 @@
+id: domain/anvernish/book1/beats/202-the-man-behind-the-legend
+type: beats
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/202-the-man-behind-the-legend
+status: proposed
+beats:
+  - id: domain/anvernish/book1/beats/202-the-man-behind-the-legend#1
+    order: 1
+    beat_type: other
+    beat_type_label: an ordinary contest
+    action: >-
+      Centuries earlier, before the Rift, join Sylvan in the midst of a dispute with her friend Aldemar over whose little walnut-shell boat won a race in a shallow run of water. Hers reached the finish first. His reached it upright. Each has an excellent reason why this settles the matter.
+    flexibility: flexible
+  - id: domain/anvernish/book1/beats/202-the-man-behind-the-legend#2
+    order: 2
+    beat_type: other
+    beat_type_label: the interesting failure
+    action: >-
+      Aldemar notices that the losing boat always turns at the same stone. He wants to swap boats and try the run again. Sylvan has already rolled her sleeves up and gone upstream with both. Keep the pleasure of each anticipating the other's next idea.
+    flexibility: flexible
+  - id: domain/anvernish/book1/beats/202-the-man-behind-the-legend#3
+    order: 3
+    beat_type: other
+    beat_type_label: a fair advantage
+    action: >-
+      Sylvan catches him quietly fitting his better sail to her boat. He would like to race her best effort and is quite willing to argue that improving the opposition makes his eventual victory more impressive. She makes him take the difficult channel himself.
+    flexibility: flexible
+  - id: domain/anvernish/book1/beats/202-the-man-behind-the-legend#4
+    order: 4
+    beat_type: other
+    beat_type_label: another start
+    action: >-
+      Sylvan takes charge of tomorrow's plans while Aldemar is still making his case about today. End on the friends' shared delight in getting another whole day to try something together.
+    flexibility: required

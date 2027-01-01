@@ -1,0 +1,80 @@
+id: domain/anvernish/book1/heatmaps/205-withdrawal-to-safety
+type: heatmap
+work: domain/anvernish/book1/work
+scene_id: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+intent: prescribed
+rubric: fantasy.v2
+status: draft
+scores:
+  - dimension: pacing
+    value: 6
+    rationale: Each decision moves the party closer to shelter.
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+  - dimension: action_intensity
+    value: 4
+    rationale: Guiding wounded bodies past roots is exacting work.
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+  - dimension: dramatic_tension
+    value: 6
+    rationale: A change in breathing can stop the whole party.
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+  - dimension: emotional_intensity
+    value: 8
+    rationale: The third burden makes the loss tangible.
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+  - dimension: character_development
+    value: 4
+    rationale: Garrick gradually entrusts his friends to a stranger.
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+  - dimension: character_revelation
+    value: 8
+    rationale: Torven reads the route and Garrick tests what will carry them.
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+  - dimension: worldbuilding
+    value: 5
+    rationale: The familiar trail and a sheltered way diverge.
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+  - dimension: mystery_and_intrigue
+    value: 3
+    rationale: Garrick knows what helped without understanding the light.
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+  - dimension: stakes
+    value: 8
+    rationale: Both wounded companions must survive transport.
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+  - dimension: humor_and_levity
+    value: 1
+    rationale: Little room for levity during the transfer.
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+  - dimension: narrative_progression
+    value: 8
+    rationale: The survivors reach shelter with obligations outstanding.
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+  - dimension: wonder_and_awe
+    value: 6
+    rationale: Ordinary stems bear extraordinary loads.
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+  - dimension: intimacy
+    value: 6
+    rationale: Garrick attends to the dead as well as the living.
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+  - dimension: discovery
+    value: 5
+    rationale: Trust grows through a test and a response.
+    locator: domain/anvernish/book1/scenes/205-withdrawal-to-safety
+    confidence: medium
+objective_metrics:
+  beat_count: 6

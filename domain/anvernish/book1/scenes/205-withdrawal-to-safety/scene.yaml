@@ -4,6 +4,7 @@ work: domain/anvernish/book1/work
 status: draft
 origin: authored
 order: 205
+beats_id: domain/anvernish/book1/beats/205-withdrawal-to-safety
 act_id: domain/anvernish/book1/spine/act-3
 temporal_scope: book-present
 pov: Garrick
@@ -59,3 +60,4 @@ dependencies:
   artifacts:
   - domain/anvernish/world/elderwood
   - domain/anvernish/world/geography
+  - domain/anvernish/world/magic-system

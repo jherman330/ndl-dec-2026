@@ -4,6 +4,7 @@ work: domain/anvernish/book1/work
 status: draft
 origin: authored
 order: 200
+beats_id: domain/anvernish/book1/beats/200-the-broken-working
 act_id: domain/anvernish/book1/spine/act-3
 temporal_scope: book-present
 pov: Sylvan
