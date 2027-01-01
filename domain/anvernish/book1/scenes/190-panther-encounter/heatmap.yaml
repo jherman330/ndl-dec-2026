@@ -4,7 +4,7 @@ work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/190-panther-encounter
 intent: prescribed
 rubric: fantasy.v2
-status: draft
+status: approved
 scores:
   - dimension: pacing
     value: 9

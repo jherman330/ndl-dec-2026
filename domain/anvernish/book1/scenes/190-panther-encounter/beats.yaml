@@ -2,7 +2,7 @@ id: domain/anvernish/book1/beats/190-panther-encounter
 type: beats
 work: domain/anvernish/book1/work
 scene_id: domain/anvernish/book1/scenes/190-panther-encounter
-status: proposed
+status: approved
 beats:
   - id: domain/anvernish/book1/beats/190-panther-encounter#1
     order: 1
