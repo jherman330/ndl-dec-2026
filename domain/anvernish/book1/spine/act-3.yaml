@@ -24,6 +24,7 @@ scenes:
     status: proposed
     alignment: planned
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#vitality/vitality-awakens
+    beat_id: domain/anvernish/book1/beats/200-the-broken-working#2
     role: reinforce
     status: proposed
     alignment: planned
@@ -59,6 +60,7 @@ scenes:
   note: End first manuscript review here. Grief, unequal recovery and tenderness begin. Leave sustained experimentation and fuller intimacy for the continuing grotto stay. Provisional space ~1600 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/grieving-as-captain
+    beat_id: domain/anvernish/book1/beats/210-first-refuge#3
     role: delta
     status: proposed
     alignment: planned
@@ -75,6 +77,7 @@ scenes:
     status: proposed
     alignment: planned
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#romantic-vulnerability/recognizes-his-attachment
+    beat_id: domain/anvernish/book1/beats/210-first-refuge#6
     role: reinforce
     status: proposed
     alignment: planned

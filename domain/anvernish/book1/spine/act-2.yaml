@@ -52,6 +52,7 @@ scenes:
     beat_id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#6
     note: The cart tactic lets Kaelin glimpse the internal weave giving Kimmi strength under load. Deliberate Vitality development comes later.
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/practiced-combat-time
+    beat_id: domain/anvernish/book1/beats/170-stonehollow-mine-encounter#4
     role: reinforce
     status: proposed
     alignment: existing
@@ -86,6 +87,7 @@ scenes:
     status: proposed
     alignment: planned
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#vitality/adolescent-strength
+    beat_id: domain/anvernish/book1/beats/180-mine-aftermath#4
     role: reinforce
     status: proposed
     alignment: planned
@@ -104,6 +106,7 @@ scenes:
     alignment: planned
     beat_id: domain/anvernish/book1/beats/180-mine-aftermath#6
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#protection-and-responsibility/stonehollow-becomes-personal
+    beat_id: domain/anvernish/book1/beats/180-mine-aftermath#2
     role: delta
     note: His attention stays with the people still hurting. Keep the operational discussion for 182.
     status: proposed
@@ -115,6 +118,7 @@ scenes:
   note: Keep Nysera's dry humor and reasonable doubts. A few independent observations change what she does next, preferably where she goes. Let that choice advance her own inquiry toward later convergence. No wildlife subplot or shared knowledge with the Watch. Return to the local decision in 182. Provisional space ~800 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/nysera-arc#duty-and-independent-judgment/independent-evidence
+    beat_id: domain/anvernish/book1/beats/181-the-regional-pattern#3
     role: delta
     status: proposed
     alignment: planned
@@ -163,6 +167,7 @@ scenes:
     alignment: planned
     note: Locked panther awakening. Proposed planning intent only.
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/touches-sylvan-weave
+    beat_id: domain/anvernish/book1/beats/190-panther-encounter#12
     role: delta
     status: proposed
     alignment: planned
@@ -175,10 +180,12 @@ scenes:
     status: proposed
     alignment: planned
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#courage-and-maturity/confronts-mortality
+    beat_id: domain/anvernish/book1/beats/190-panther-encounter#7
     role: delta
     status: proposed
     alignment: planned
   - milestone_ref: domain/anvernish/book1/spine/kimmi-arc#romantic-vulnerability/recognizes-his-attachment
+    beat_id: domain/anvernish/book1/beats/190-panther-encounter#19
     role: delta
     status: proposed
     alignment: planned

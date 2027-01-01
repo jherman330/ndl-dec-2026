@@ -37,6 +37,7 @@ scenes:
   note: Enjoy Kaelin's familiar exchange with his baker and his unhurried curiosity by the river. Experience deliberate sight, partial understanding and the limits of control through his enjoyment. Keep clergy history to a passing hint at most. Carry the morning into the commission. Save the private Power demonstration for 140. Provisional space ~950 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/deliberate-weave-sight
+    beat_id: domain/anvernish/book1/beats/105-a-morning-by-the-water#4
     role: reinforce
     status: proposed
     alignment: planned
@@ -78,6 +79,7 @@ scenes:
   note: Kaelin’s uncanny timing meets a familiar opponent who can sometimes outposition him. Brenna catches the hidden assumption in his coaching. Enjoy their humor and his delight when another soldier improves. Hand the perspective to Brenna for the gift. Provisional space ~1250 words.
   journey_tags:
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#magical-mastery/practiced-combat-time
+    beat_id: domain/anvernish/book1/beats/107-the-training-grounds#2
     role: reinforce
     status: proposed
     alignment: planned
@@ -199,6 +201,7 @@ scenes:
     status: proposed
     alignment: existing
   - milestone_ref: domain/anvernish/book1/spine/nhaleth-arc#reader-and-containment/failing-lattice
+    beat_id: domain/anvernish/book1/beats/135-failing-weave#6
     role: delta
     status: proposed
     alignment: existing
@@ -225,6 +228,7 @@ scenes:
     alignment: existing
     note: Realized as texture on the approved road page. Not a delta.
   - milestone_ref: domain/anvernish/book1/spine/kaelin-arc#recognizing-multi-weaving/unusual-gifts
+    beat_id: domain/anvernish/book1/beats/140-road-to-stonehollow#6
     role: delta
     status: proposed
     alignment: planned
