@@ -12,8 +12,8 @@ scores:
     locator: domain/anvernish/book1/scenes/145-youth-flashback
     confidence: high
   - dimension: action_intensity
-    value: 2
-    rationale: Playful physical activity, no combat.
+    value: 1
+    rationale: Movement is incidental to the conversation and preparations for dancing.
     locator: domain/anvernish/book1/scenes/145-youth-flashback
     confidence: high
   - dimension: dramatic_tension
@@ -62,8 +62,8 @@ scores:
     locator: domain/anvernish/book1/scenes/145-youth-flashback
     confidence: high
   - dimension: wonder_and_awe
-    value: 3
-    rationale: Existing unusual strength.
+    value: 0
+    rationale: A familiar evening holds no magical display.
     locator: domain/anvernish/book1/scenes/145-youth-flashback
     confidence: high
   - dimension: intimacy

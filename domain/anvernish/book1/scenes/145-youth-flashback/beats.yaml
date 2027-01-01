@@ -8,31 +8,31 @@ beats:
     order: 1
     beat_type: setup
     action: >-
-      Establish Kimmi enjoying a communal gathering with her friends; show happiness and independent interests.
+      Two years earlier Kimmi is already laughing with Mara, Lissa and Tamsin. Keep the barrel, the pie wager and the friends' pleasure in one another before Kaelin arrives.
     flexibility: required
   - id: domain/anvernish/book1/beats/145-youth-flashback#3
     order: 2
     beat_type: arrival
     action: >-
-      Kaelin joins the group; their familiar humor and ease emerge naturally.
+      Kimmi spots him first. He takes his usual place beside her and joins the pie argument with the dropped-boot joke.
     flexibility: required
   - id: domain/anvernish/book1/beats/145-youth-flashback#4
     order: 3
     beat_type: other
     beat_type_label: character moment
     action: >-
-      Kimmi flirts lightly and privately notices something attractive about him, such as his broad shoulders. Leave the exact gesture and language to the novelist.
+      She notices his shoulders and brushes imaginary flour from his clean sleeve. Keep the two fingers, his glance down and back and the movement at the corner of his mouth. She can joke about sleeves more readily than say what she wants.
     flexibility: required
   - id: domain/anvernish/book1/beats/145-youth-flashback#5
     order: 4
     beat_type: other
     beat_type_label: character moment
     action: >-
-      Kaelin leaves for another communal activity without responding as she hoped. Do not establish whether he understood.
+      Called away to help set the lantern poles, he asks her to save him a dance. She threatens to give his place away. He smiles and goes to work. Her disappointment leaves room for him to have caught every hint.
     flexibility: required
   - id: domain/anvernish/book1/beats/145-youth-flashback#6
     order: 5
     beat_type: payoff
     action: >-
-      Her friends recognize her crush and share her amused exasperation. End warmly, without jealousy or humiliation.
+      Her friends take up the clean sleeve and his apparent devotion to poles. Keep the punctual goat, Tamsin offering to dance and the toast to goats and sleeves. Over the fiddle and mallet Kimmi looks once more at his shoulders and returns to her friends. The ache belongs to a happy evening. Return directly to the same apple.
     flexibility: required

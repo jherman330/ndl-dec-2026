@@ -39,7 +39,7 @@ scores:
 
   - dimension: character_revelation
     value: 9
-    rationale: Major opportunity to establish the traveling cast.
+    rationale: Torven reads the ground, Garrick settles the pony and Brenna handles the hen. Kimmi knows how hard the smallest push is for Kaelin.
     locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
     confidence: high
 
@@ -87,6 +87,6 @@ scores:
 
   - dimension: discovery
     value: 6
-    rationale: Reader discovers the wider world and supporting characters.
+    rationale: A tiny, effortful push reveals a second ability. Kimmi takes it for granted. The missing brother gives the widening disturbance a human face.
     locator: domain/anvernish/book1/scenes/140-road-to-stonehollow
     confidence: high

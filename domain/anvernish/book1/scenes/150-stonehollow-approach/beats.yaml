@@ -9,14 +9,7 @@ beats:
     order: 1
     beat_type: payoff
     action: >
-      Return to the present through a natural continuation
-      of the quiet moment between Kimmi and Kaelin at the
-      roadside resting place.
-
-      Allow the emotional resonance of the childhood
-      flashback and the Youth Flashback to remain implicit.
-      The characters need not discuss those memories or
-      acknowledge that a memory has occurred.
+      Resume the same bite as Kaelin turns the apple to the untouched strip of red. Kimmi hands back the core and he finishes what she missed. The memory of Youth ends without a word passing about it.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/150-stonehollow-approach#2
@@ -83,6 +76,7 @@ beats:
       hedge, or fleeing-creature demonstration. The
       evidence should become more concerning without
       identifying the underlying cause.
+      Retain the abandoned wagon and keep the question of the missing brother alive for Kimmi.
     flexibility: required
 
   - id: domain/anvernish/book1/beats/150-stonehollow-approach#6
@@ -120,13 +114,5 @@ beats:
     order: 8
     beat_type: arrival
     action: >
-      The party reaches the immediate approach to
-      Stonehollow.
-
-      Reveal enough of the settlement or its surrounding
-      conditions to create a compelling reason for the
-      reader to continue. A small abandoned human detail
-      at the bridge may carry that apprehension.
-
-      End before the substantive investigation begins.
+      From the bridge Kimmi sees the watchtower slit overlooking them. A chip of slate levels an abandoned dinner pail on the far parapet. She reins in. Keep the single ring of the bit and the sound of running water. End Act I here.
     flexibility: required
